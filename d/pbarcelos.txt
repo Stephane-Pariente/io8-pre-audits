@@ -1,4 +1,5 @@
 @pbarcelos|41.4|-8.8|pt|Barcelos
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Bagoeira|h|3|54|Rua Dr. Sidónio Pais, 495|4750-333|Barcelos|10i|1ew
 Flag Hotel Barcelos|h|3|37|Rua de S. Bento, n.º 7|4750-267|Barcelos|118|1ea
 Hotel Dom Nuno|h|2|27|Rua Dr. Francisco Torres,141|4750-160|Barcelos|11g|1et
@@ -27,9 +28,58 @@ Casa da Maria|ah||||||ju|1a4|o
 Casa da Santiago|ah||||||1mq|19k|o
 Quinta de Vilaça|mh||||||wp|2ga|o
 Residencial Arantes|mh||||||10r|1e5|o
-Residencial Solar da Estação|h|||Largo Marechal Gomes da Costa 1|||11t|1h0|o
+Residencial Solar da Estação|mh|||Largo Marechal Gomes da Costa 1|||11t|1h0|o
 Residência - Albergue Senhor do Galo|ah|||Largo de Guilherme Gomes Fernandes|4755-060||za|1cv|o
 Restaurante Pedra Furada|ah|||Rua Santa Leocádia 1415|4755-392||kd|1aa|o
-Top’Otel|h|||Rua Custódio José Gomes Vilas Boas 44|||z6|1dd|o
+Top’Otel|mh|||Rua Custódio José Gomes Vilas Boas 44|||z6|1dd|o
 Alojamento Flora|ap|||Travessa da Igreja 24|4750-779||16l|1ee|mo
 Correia Villa|ap|||Rua da Ajuda 17|4750-781||17d|1dx|mo
+Barcelos Way Guest House|mh|||Rua Miguel Ângelo|4755-054|Barcelinhos|z6|1dg||al
+Casa da Pimpa|mh|||Rua Central 665|4755-253|União das freguesias de Chorente, Góios, Courel, Pedra Furada e Gueral||||al
+Casa S. Sebastião|mh|||Rua Rua dos Caminheiros de Santiago 380|4750-064|Lijó|1a5|1en||al
+In Barcelos Hostel & Guest House|ah|||Rua Rua Infante Dom Henrique 64|4750-251|Barcelos||||al
+Casa Brasil|mh|||Rua Rua Nossa Senhora Franqueira 1808|4755-104|Carvalhal||||al
+Porta 11|mh|||Rua Rua São Francisco 11|4750-295|Barcelos||||al
+D. Manuel|mh|||Rua Rua Estrada Nova 905 1º andar|4755-602|Várzea||||al
+MOBILITY FRIENDS|ah|||Rua Loteamento do Jardim 1|4755-221|União das freguesias de Gamil e Midões||||al
+Casa de Fervença|mh|||Rua Rua Visconde Fervença 170|4755-235|Gilmonde||||al
+Casa da Ana Boutique Guest House|mh|||Rua Rua Visconde Leiria 37|4750-311|Barcelos||||al
+LeonChic Guest House|mh|||Rua Rua Igreja 1066|4750-713|União das freguesias de Campo e Tamel (São Pedro Fins)||||al
+CASA DO THEATRO|mh|||Largo Doutor Martins Lima 28 R/C|4750-318|Barcelos||||al
+Casa do Sino|mh|||Rua do Sino 17|4750-711|União das freguesias de Campo e Tamel (São Pedro Fins)||||al
+Solar das Fontes|mh|||Rua de Crujães 364|4755-536|Várzea||||al
+Lux'Otel City Lodge|mh|||Rua da Madalena 143|4750-315|Barcelos||||al
+Palm Houses - 1 C|mh|||Rua da Terra Negra 115  Fração B|4755-276|Macieira de Rates||||al
+Palm Houses - 2 D|mh|||Rua da Terra Negra 115  Fração C|4755-276|Macieira de Rates||||al
+Palm Houses - 3 E|mh|||Rua da Terra Negra 115  Fração D|4755-276|Macieira de Rates||||al
+Palm Houses - 4 F|mh|||Rua da Terra Negra 115  Fração E|4755-276|Macieira de Rates||||al
+Palm Houses - 5 G|mh|||Rua da Terra Negra 115  Fração F|4755-276|Macieira de Rates||||al
+Palm Houses - 6 H|mh|||Rua da Terra Negra 115  Fração G|4755-276|Macieira de Rates||||al
+Palm Houses - 7 B|mh|||Rua da Terra Negra 115  Fração H|4755-276|Macieira de Rates||||al
+Monte Village|mh|||Rua da Casa do Monte 223|4750-009|Abade de Neiva||||al
+Casa Palma Hostel|ah|||Avenida do Divino São Salvador 1152|4750-413|União das freguesias de Campo e Tamel (São Pedro Fins)||||al
+Habadia da Loja|mh|||Rua da Senhora Abadia 1060|4750-063|Lijó||||al
+Recanto do Cávado|mh|||Rua de São Miguel-o-Anjo 10|4755-062|Barcelinhos||||al
+RJVillas|mh|||Rua de Arrabalde 166|4750-652|Roriz||||al
+CASA DA OLIVEIRA|mr|||Rua Granja|4775-173|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|gf|1qc|m|al
+Quinta de Sendim|mr|||Travessa Espírito Santo 750|4750-785|Vila Boa|18e|1er|m|al
+Quinta da Cancela-Casa da Quinta|mr|||3ª Rua Cândido Batista de Sousa 275|4905-031|Balugães|1ul|18r|m|al
+CASA  DO FISCAL|mr|||Rua Rua Sá 386|4905-020|Aldreu|1l7|pz|m|al
+Casa da Avó Ana|mr|||Rua Rua Aldeia 24|4905-011|Aldreu|1jd|os|m|al
+Quinta da Lage|mr|||Rua Rua Penedos|4750-623|Perelhal|yp|sz|m|al
+Casa de Panque|mr|||Rua Rua Campilhós 1|4750-609|Panque|1t3|1od|m|al
+Encosta do Sol|mr|||Rua Rua Calvário 41|4750-024|Aborim|1ny|1bk|m|al
+Casa do Tanque|mr|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c8|1o2|m|al
+Casa da Escola|mr|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c6|1nx|m|al
+Casa do Prado|ap|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c5|1nw|m|al
+Casa do Caminho|ap|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c4|1nv|m|al
+Casa da Guarda|ap|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c4|1nv|m|al
+Casa da Ramada|ap|||Rua Rua Condessa Campanha 72|4775-111|União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães|c3|1nw|m|al
+Quinta das Carvalhas|mr|||Rua Rua Carvalhas 600-A|4905-097|Fragoso|1nd|on|m|al
+Casa do Paço|mr|||1ª Travessa Fontão 38|4905-129|Palme|1gw|js|m|al
+Casa do Souto|mr|||Largo Largo Souto 54|4905-021|Aldreu|1j9|p0|m|al
+DREAM BIG|mr|||Rua Rua São Salvador 391|4750-792|União das freguesias de Vila Cova e Feitos|13b|o1|m|al
+Moinho Novo|mr|||Parque Parque Merendas dos Moinhos|4755-378|Paradela|fw|uo|m|al
+CASA REBELO|qt|||Rua Rua Barreiro 284  CX102|4750-408|Cossourado|1tb|1ec|m|al
+Villa Clementina|mr|||Rua Rua Feital 215|4750-726|Tamel (São Veríssimo)|174|1n7|m|al
+Outeiro Villas|mr|||Rua Rua Ingleses 2|4750-795|União das freguesias de Vila Cova e Feitos|17y|qf|m|al

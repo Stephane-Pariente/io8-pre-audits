@@ -1,4 +1,5 @@
 @pmanteigas|40.2|-7.7|pt|Manteigas
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Serra da Estrela|h|4|91|Fonte Santa|6260-013|Manteigas (São Pedro)|1eg|16r
 INATEL Manteigas Hotel|h|3|24|Caldas de Manteigas - Apartado 17|6260-012|Manteigas (São Pedro)|1fj|170
 Casa de São Lourenço - Burel Panorama Hotel|h|5|21|Estrada Nacional 232, Km 49,3|6260-200|Manteigas (Santa Maria)|1oq|18h
@@ -14,10 +15,10 @@ Casa Raposa|ag||4|Lugar de sicó|6260-200|Manteigas (Santa Maria)|1lb|1bc
 Casa do Moinho|cc||4|Sítio dos Moinhos - Sra. dos Verdes|6260-045|Manteigas (Santa Maria)|1k3|18z
 SerraVale - House & Nature|cc||4|Quinta de Santo António|6260-191|Manteigas (São Pedro)|1i9|18y
 Solar da Castanha - Forest House|cc||3|Souto do Concelho|6260-043|Manteigas (Santa Maria)|1hr|1hj
-Casa Cerro da Correia - Local Lodge|mh|4||Cerro da Correia|||1m9|1ap|o
-Casa Mariolas|h|||Rua Souto Grande, Lote 13, 6260-059, Manteigas, Portugal|||1l5|192|o
-Casa d'Avenida|mh|||Travessa de Santo António 60|6260-109||1jl|18w|o
-Casa do Comendador|h||||||1hu|17h|o
+Casa Cerro da Correia - Local Lodge|mr|4||Cerro da Correia|||1m9|1ap|o
+Casa Mariolas|mr|||Rua Souto Grande, Lote 13, 6260-059, Manteigas, Portugal|||1l5|192|o
+Casa d'Avenida|mr|||Travessa de Santo António 60|6260-109||1jl|18w|o
+Casa do Comendador|mh||||||1hu|17h|o
 Descanso Serrano|mh|||Loteamento Do Olival 12|6260-062||1kp|1au|o
 Pensão Serradalto|ah|||Rua 1º de Maio|||1k4|19b|o
 Rampa|ah||||||1gi|171|o
@@ -25,3 +26,20 @@ Moinho do Zorrão|ch|||Estrada do Zorrão|6260-196||1k6|1bw|mo
 Parque Campismo Rural - Vale do Beijames|cp|||Quinta do Camalhão|6260-403|Verdelhos|1gl|1xx|m
 Parque de Campismo da Relva da Reboleira|cp|||Sitio da Relva da Reboleira|6260-048|Sameiro|1mu|1sb|m
 Vila Alzira|ch||||||1l5|123|mo
+Casa da Roda|mh|||Zona Caldas de Manteigas|6260-012|Manteigas (São Pedro)||||al
+Pensão Estrela|mh|||Rua Rua Doutor Sobral|6260-184|Manteigas (Santa Maria)||||al
+Villa Estrela|mh|||Estrada Estrada Lapa|6260-014|Manteigas (São Pedro)||||al
+Manel das Feijocas - Alojamento Local|mh|||Estrada Estrada Lapa|6260-014|Manteigas (São Pedro)||||al
+A Mansão do Mé-Mé|mh|||Largo Largo Liberdade 2-4|6260-148|Manteigas (Santa Maria)||||al
+Casa da Cerca|mr|||Estrada Lapa|6260-014|Manteigas (São Pedro)|1ho|196|m|al
+Casa da Quelha|mr|||Rua Sá da Bandeira 66|6260-178|Manteigas (São Pedro)|1jy|18j|m|al
+Casa de Manteigas|ap|||Rua Doutor Sobral 81|6260-184|Manteigas (São Pedro)|1k4|18f|m|al
+Arcadas da Vila|ap|||Rua Dr. Sobral 36|6260-184|Manteigas (Santa Maria)|1k6|18p|m|al
+CASA DAS OLIVEIRAS|mr|||Levada  Tinte|6260-060|Manteigas (Santa Maria)|1kz|1e0|m|al
+Quinta de Santa Clara|mr|||Estrada Estrada Nacional 232|6260-162|Manteigas (Santa Maria)|1kv|1d1|m|al
+Casinha à Beira Ribeiro|mr|||Travessa Travessa Gomes Abreu|6260-135|Manteigas (Santa Maria)|1kd|18j|m|al
+Alfátima - Alojamento Local|qt|||Estrada Estrada Lapa 134|6260-014|Manteigas (São Pedro)|1hs|18t|m|al
+Casa d'Avó|mr|||Rua Rua Tenente Coronel Biscaia Rabaça|6260-311|Sameiro|1ma|1mh|m|al
+A Primeira Casinha do Mé-Mé|ap|||Rua Rua Joaquim Pereira Matos 78 1 Dto||Manteigas (Santa Maria)|1kd|17z|m|al
+Casa do Moinho|mr|||Estrada Nacional Estrada Nacional 232|6260-311|Sameiro|1ld|1m6|m|al
+Casa da Sicó|mr|||Zona  Cerro Correia   Nascente|6260-033|Manteigas (Santa Maria)|1m8|1ap|m|al

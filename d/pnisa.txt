@@ -1,4 +1,5 @@
 @pnisa|39.3|-7.8|pt|Nisa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Monte Filipe Hotel & Spa|h|4|50|Estrada nacional 245|6050-048|Alpalhão|ve|1dq
 Quinta dos Ribeiros|ag||8|Estrada Nacional 245 Km 8|6050-048|Alpalhão|tm|1c5
 Monte da Aferrada|cc||6|Fonte da Aferrada|6050-049|Alpalhão|rs|19y
@@ -14,3 +15,9 @@ Chão da Velha Casas de Campo - Casa 46 do Sabonete|cc||1|Rua Principal, 46|6050
 Chão da Velha Casas de Campo - Casa do Fundo da Alueira|cc||1|Rua Principal - Casa do Fundo da Alueira|6050-472|São Matias|266|k9
 Chão da Velha Casas de Campo - Casa do Teimoso|cc||1|Rua Principal - Casa do Teimoso|6050-472|São Matias|26g|jx
 Residencial S. Luís|h||||||1nn|14m|o
+Residencial Nossa Senhora da Graça|mh|||Praça da República 90 B|6050-350|União das freguesias de Espírito Santo, Nossa Senhora da Graça e São Simão|1nv|15t||al
+São Luís Bed & Breakfast|mh|||Rua Visconde Vale da Sobreira 46 A|6050-305|União das freguesias de Espírito Santo, Nossa Senhora da Graça e São Simão||||al
+Alma Nova|mh|||Rua Rua Regata 1|6050-024|Alpalhão||||al
+CASA CENTRAL DE TOLOSA|ap|||Rua Rua Gonçalves Proença 82|6050-501|Tolosa|ym|n6|m|al
+Casa Tia Muda|mr|||Rua Rua Arneiro 6|6050-467|Montalvão|2a0|23l|m|al
+Casa do Alentejo|mr|||1ª Rua Rua da Cadeia  5|6050-053|Alpalhão|wp|1en|m|al

@@ -1,4 +1,5 @@
 @pgrandola|38.0|-9.1|pt|Grândola
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pestana Eco Village Aparthotel 4*|ha|4|150|Estrada Nacional 235-1, Via Longitudinal de Tróia|7570-789|Carvalhal|3la|1pv
 Tróia Design Hotel|ha|5|92|Marina de Tróia|7570-789|Carvalhal|3su|1ip
 Apartamentos Turísticos Tróia Marina|at|4|78|Tróia, Carvalhal, Grândola|7570-787|Carvalhal|3sz|1j6
@@ -50,8 +51,8 @@ Montum Farm Living|ag||4|EN 261 - Km 30,7 - CCI 3322, Vele Figueira|7570-756|Mel
 À Espera no Monte|cc||4|Courela das Macieiras  - Monte da Caveira, Melides|7570-454|Melides|189|2v4
 Olival|cc||3|Estrada da Boavista|7570-635|Melides|148|2wd
 Escola Das Bicas|cc||2|Escola das bicas, N261-1 Estrada Das Bicas|7570-337|União Das Freguesias De Grândola E Santa Margarida Da Serra|2an|3l8
-Casinha da Aldeia|h|3|||||14u|2v4|o
-Elodie's Country House|mh||||||1jr|45w|o
+Casinha da Aldeia|mr|3|||||14u|2v4|o
+Elodie's Country House|mr||||||1jr|45w|o
 Pensão Fim do Mundo|h||||||1ee|47d|o
 Spatia Melides|h||||||1qv|2qg|o
 Spot Troia - Boutique Suites|h||||||3kt|1t5|o
@@ -60,3 +61,154 @@ Hôtel (nom non renseigné)|h||||||1r|5aj|mo
 Hôtel (nom non renseigné)|h||||||td|49c|mo
 Maison d'hôtes (nom non renseigné)|mh||||||10a|2fm|mo
 Parque Campismo Praia da Galé|cp|3||Fontainhas do Mar|7570-689|Melides|1ko|2iz|m
+Pa.te.os|mh|||Campo  Coitada de Baixo|7570-769|Melides|15y|3a0||al
+(de) Nature - Comporta|mh|||Estrada Regional Estrada Regional 261 1516|7570-779|Carvalhal||||al
+Quinta Paixão|mh|||Rua Mimosas s/porta|7570-329|União das freguesias de Grândola e Santa Margarida da Serra||||al
+Casa dos Diogos|mh|||Rua 25 de Abril 5|7570-165|União das freguesias de Grândola e Santa Margarida da Serra||||al
+Comporta Lake|mh|||Estrada Nacional 261-1|7570-337|Melides||||al
+MontePico|mh|||Quinta Montepico - Aldeia do Pico - Caixa Postal 2131|7570-333|União das freguesias de Grândola e Santa Margarida da Serra||||al
+Lagoa Formosa|mh|||Beco dos Caniços - RIC 4620|7570-783|União das freguesias de Grândola e Santa Margarida da Serra||||al
+d.vagar|mh|||Rua Afonso de Albuquerque 32|7570-174|União das freguesias de Grândola e Santa Margarida da Serra||||al
+Casa das Dunas|ap|||Urbanização Casa das Dunas Lote 233 letra X|7570-788|Carvalhal|3it|1t9|m|al
+Casa do Pego|mr|||Acesso Acesso à Praia do Pego|7570-781|Carvalhal|29j|2km|m|al
+Pinhal da Coutada|mr|||Estrada Pinhal da Coutada|7570-769|Melides|158|393|m|al
+Lote 340|mr|||Loteamento Lote Lote - 340 Moradia 0|7570-788|Carvalhal|3jd|1su|m|al
+Casa Joanne|mr|||Caminho Municipal Sesmarias do Meio|7570-740|Melides|zz|2fi|m|al
+Hospedaria Pereira|ap|||Rua D. Nuno Alvares Pereira|7570-239|União das freguesias de Grândola e Santa Margarida da Serra|1ed|43y|m|al
+Brincalquimia|ap|||Rua Rio Azul Banda R3 Apart_F202|7570-789|Carvalhal|3ss|1j0|m|al
+Apartamento F505|ap|||Rua Rio Azul Banda R3 Apart_505|7570-789|Carvalhal|3sq|1j0|m|al
+Lote 3 - Alameda da Praia do Pego|mr|||Alameda Alameda da Praia do Pego Lote 3|7570-783|Carvalhal|297|2jl|m|al
+O Avelino|ap|||Avenida 18 de Dezembro 5|7570-779|Carvalhal|2dq|2qk|m|al
+A Casa da Ti Deolinda|ap|||Estrada Nacional EN 261|7570-512|Melides|152|2uc|m|al
+Escola da Boavista|mr|||Estrada Boavista|7570-635|Melides|107|3a3|m|al
+Soltroia Villa|mr|||Urbanização Soltroia Lote 349|7570-789|Carvalhal|3jn|1su|m|al
+Lote 339|mr|||Urbanização Soltroia Lote 339|7570-779|Carvalhal|3jb|1ss|m|al
+Monte do Lago|mr|||Rua Tiradores de Cortiça|7570-103|União das freguesias de Grândola e Santa Margarida da Serra|1m9|3z4|m|al
+Casa Formosa|mr|||Loteamento L3 Lagoa Travessa Lote nº 5|7570-785|Carvalhal|2dl|2im|m|al
+APP|mr|||Rua Rua dos Pescadores Lote 10|7570-782|Carvalhal|2dd|2il|m|al
+Maria Mar-Surf Guest House|mr|||Campo Monte do Remedeio|7570-401|Melides|13x|2th|m|al
+Troia Villa|mr|||Urbanização Soltroia Lote 192|7570-788|Carvalhal|3jo|1u5|m|al
+Troia - Welcome to Paradise|ap|||Rua Rio Azul Banda S3 Apto F214 2º piso|7570-779|Carvalhal|3sv|1j0|m|al
+Kochab Troia|mr|||Loteamento Soltroia Lote 207|7570-788|Carvalhal|3j6|1sv|m|al
+Casa da Duna|mr|||Urbanização Soltroia  Lote 195 Núcleo C1|7570-788|Carvalhal|3jp|1tv|m|al
+Rest in Portugal "Casas da Duna"|ap|||Urbanização Soltroia Núcleo C1 Lote 233|7570-779|Carvalhal|3iq|1t7|m|al
+Residêncial Vila Morena|ap|||Rua Dom Nuno Álvares Pereira|7570-239|União das freguesias de Grândola e Santa Margarida da Serra|1d3|446|m|al
+Casa do Vale|mr|||Rua Mina 8|7570-779|Carvalhal|2dx|2qz|m|al
+Soltroia Beach House|ap|||Urbanização Soltroia Lote 65 Núcleo C1 Bl.A2º Dto|7570-779|Carvalhal|3jc|1v9|m|al
+Casa Morgados Grândola Guesthouse|mr|||Rua 1º de Dezembro|7570-143|União das freguesias de Grândola e Santa Margarida da Serra|1dn|456|m|al
+CASA GRANDE|mr|||3ª Rua LOTEAMENTO L4|7570-784|Carvalhal|2cj|2jf|m|al
+MIGUEL BATISTA|mr|||Loteamento SOLTROIA LOTE 288|7570-779|Carvalhal|3ka|1tf|m|al
+Villa Atlantica|mr|||Loteamento Soltróia|7570-788|Carvalhal|3hu|1ux|m|al
+Soltroia-407|mr|||Loteamento Soltroia Lote 407|7570-788|Carvalhal|3ku|1u6|m|al
+Soltroia|ap|||Urbanização Soltroia Bloco C3 Lote 1 r/c Esq.|7570-788|Carvalhal|3k6|1tx|m|al
+Apartamento T2 Soltroia Rio|ap|||Urbanização Soltroia Bloco D nº 415|7570-788|Carvalhal|3k5|1ux|m|al
+L20|mr|||Loteamento Lote 20|7570-783|Carvalhal|2b2|2jj|m|al
+TROIAZIMBRA Apartamentos|ap|||Urbanização Soltroia - Lote 1 B1 1º Esq.|7570-788|Carvalhal|3jx|1u4|m|al
+Troia|ap|||Loteamento Soltroia - Lote 1 C5 1º Dto|7570-788|Carvalhal|3k4|1ty|m|al
+Casa dos Remos|mr|||Loteamento Lote 189  23|7570-788|Carvalhal|3j9|1vg|m|al
+Casa Soltróia - Lote 363|mr|||Urbanização Soltróia 363|7570-789|Carvalhal|3j8|1ta|m|al
+Monte da Matinha-Melides|mr|||Estrada da Vigia|7570-668|Melides|13m|2nl|m|al
+Troiadreams|ap|||Loteamento UNOP1 Apt- 305 3.º  P|7570-789|Carvalhal|3sq|1j0|m|al
+Vermar|ap|||Loteamento Soltroia L 183/184 Bloco C 2º B|7570-788|Carvalhal|3il|1tl|m|al
+Brejo da Amada|mr|||Quinta Herdade do Brejo da Amada, Lote 151, Caixa Postal 3950|7570-337|União das freguesias de Grândola e Santa Margarida da Serra|25f|3hb|m|al
+CASA DO CARVALHAL|mr|||Rua das Parras 3|7570-779|Carvalhal|2dk|2qa|m|al
+Casa da Horta|mr|||Loteamento Soltroia Lote 115|7570-788|Carvalhal|3id|1vo|m|al
+Quinta Palhavã - Soltróia|ap|||Loteamento Soltróia - Lote 183 e 184 Bloco B 2.º A|7570-788|Carvalhal|3il|1tj|m|al
+Monte das Oliveiras|mr|||Campo Coutada da Comporta parcela 148- B|7570-337|União das freguesias de Grândola e Santa Margarida da Serra|2aj|3gd|m|al
+Casa da Duna - Pego|mr|||Largo Pego|7570-783|Carvalhal|29z|2i8|m|al
+Villa Tróia|mr|||Loteamento Soltroia - Lote 341 Lote 341|7570-788|Carvalhal|3jf|1sx|m|al
+Tróia|ap|||Loteamento Soltroia - Lote 415 - Bloco E 415 1.º Esq.º|7570-788|Carvalhal|3k3|1uz|m|al
+Lote 378|mr|||Loteamento Soltroia - Lote 378 378-B|7570-788|Carvalhal|3kj|1ty|m|al
+Apartamento do Lago|ap|||Loteamento Soltroia - Lote 1 (Empreendimento do Lago) A1 2.º Esq.º|7570-788|Carvalhal|3k8|1tv|m|al
+Vilas Mediterrânicas II - A|mr|||Loteamento Soltroia - Lote 374 374 R/C A|7570-788|Carvalhal|3kg|1uc|m|al
+Vilas Mediterrânicas - A|mr|||Loteamento Soltroia - Lote 379  379  A|7570-788|Carvalhal|3kn|1tw|m|al
+À Espera na Aldeia|ap|||Rua Rua Nova 7 R/C Dt.º|7570-639|Melides|14u|2v6|m|al
+Espargalinho|mr|||Zona Valinho da Estrada|7570-769|Melides|1av|3e4|m|al
+Tróia Estuary Vila|mr|||Loteamento Soltroia - Lote 436 Lote 436|7570-788|Carvalhal|3jc|1vw|m|al
+Casa de Tróia|ap|||Rua Rua Rio Azul Banda F 3.º Apt. 604|7570-789|Carvalhal|3sp|1j0|m|al
+4U Apartments|ap|||Rua  Rua do Lago Banda G APT604|7570-789|Carvalhal|3sm|1ir|m|al
+Fonte da Serra|mr|||Campo  Coitada - Melides|7570-765|Melides|15c|3c6|m|al
+Soltroia Beach Villa|mr|||Urbanização  Urbanização Soltroia Lote 408|7570-788|Carvalhal|3ks|1u8|m|al
+Apartamento do Lago|ap|||Loteamento  Soltroia, Lote 1 C5 2.º Esq.º|7570-788|Carvalhal|3jw|1u8|m|al
+Yellow House|mr|||Loteamento  Soltroia - Lote 258 Lote 258|7570-788|Carvalhal|3jw|1uo|m|al
+Design 1|ap|||Loteamento  Urbanização Soltroia Lote 188 Edf. 2 _1º Dto|7570-788|Carvalhal|3j2|1tt|m|al
+Soltroia Villa|mr|||Loteamento Soltroia - Lote 206 206|7570-788|Carvalhal|3j8|1sw|m|al
+Apartamento Atlântico|ap|||Loteamento  Soltroia - Lote 183-184 B1H|7570-788|Carvalhal|3im|1tg|m|al
+Casa da Praia|mr|||Loteamento  Soltroia, Lote 170 170|7570-788|Carvalhal|3i4|1um|m|al
+AL|ap|||Urbanização Soltroia - Núcleo C1 191 2 G|7570-788|Carvalhal|3iv|1vo|m|al
+Casa da Alba|mr|||Rua Rua Parreiras 12|7570-625|Melides|14q|2vl|m|al
+Lunamonte|mr|||Quinta  Quinta Nova do Vale Abroteal - RIC 7008|7570-421|Melides|11j|37q|m|al
+Casa do Limoeiro|mr|||Rua Rua Amoreira 1|7570-620|Melides|14x|2vb|m|al
+Cyconia|mr|||Loteamento  Loteamento Soltroia Lote 269|7570-788|Carvalhal|3jb|1uq|m|al
+Casa do Quadro da Aldeia|mr|||Rua Rua Catarina Eufémia 4|7570-618|Melides|14o|2vj|m|al
+Vivenda Pinelas|mr|||Estrada Municipal  Estrada da Praia de Melides CP 1377|7570-483|Melides|11a|2ku|m|al
+Cruz Alba|mr|||Estrada Estrada Boavista|7570-635|Melides|13l|38i|m|al
+Monte Sol Nascente|mr|||Rua Rua B CCI 6000|7570-318|União das freguesias de Grândola e Santa Margarida da Serra|1qu|48u|m|al
+Entre Mar e Rio|ap|||Loteamento Loteamento Soltroia - Lote 416 - Apartamento 1 Lote 416 R/C A|7570-788|Carvalhal|3k5|1v2|m|al
+Casa da Palmeira|mr|||Urbanização  Soltroia Lote 346|7570-788|Carvalhal|3jp|1sz|m|al
+Kochab II|mr|||Urbanização  Urbanização Soltroia  Lote 355|7570-789|Carvalhal|3ji|1so|m|al
+Monte da Ameira|mr|||Quinta Parcela 126|7570-101|União das freguesias de Grândola e Santa Margarida da Serra|2ab|2ya|m|al
+Atlantic Beach Villas|mr|||Loteamento  Loteamento Soltroia - Lote 154 - Fração A 154 A|7570-788|Carvalhal|3ij|1tu|m|al
+Destino Troia|ap|||Rua Rua Azinheira - Banda S3 - Apartamento F-411 411 4.º|7570-789|Carvalhal|3sx|1j0|m|al
+Sea&Wild|mr|||Loteamento  Soltroia - Lote 143 143|7570-788|Carvalhal|3ip|1tz|m|al
+Casa da Lagoa|mr|||Loteamento  Loteamento L6 Lote 18|7570-783|Carvalhal|29c|2kj|m|al
+Melides Beach House|mr|||Rua Fontainhas do Mar 66|7570-401|Melides|1lg|2iy|m|al
+FP|mr|||Zona Sesmarias do Meio|7570-740|Melides|103|2f8|m|al
+Soltroia Mar|ap|||Loteamento Loteamento Soltroia - Lote 191 - Fração AM 191 2.º|7570-788|Carvalhal|3j0|1vj|m|al
+Casa do Sol|mr|||Rotunda Sol Troia, Lote 153B Lt 153B|7570-788|Carvalhal|3ik|1tx|m|al
+Península Mar (A)|mr|||Loteamento Loteamento Soltroia - Lote 190 A Lote 190 A|7570-788|Carvalhal|3j4|1vk|m|al
+AL|ap|||Urbanização Soltroia - Lote 268 268 R/C H|7570-788|Carvalhal|3je|1uu|m|al
+AL|mr|||Urbanização Soltroia - Lote 73 - Fração R Lote 73 R/C e 1.º|7570-788|Carvalhal|3io|1uv|m|al
+Monte Verde Villa|mr|||Zona Herdade da Comporta - Parcela 138-B|7570-337|União das freguesias de Grândola e Santa Margarida da Serra|247|38n|m|al
+O Cantinho dos Vieiras|mr|||Zona Courela da Zimbreira|7570-333|União das freguesias de Grândola e Santa Margarida da Serra|1sm|42y|m|al
+Moradia Louro|mr|||Praceta Praceta Apolónia Gonçalves 9|7570-347|União das freguesias de Grândola e Santa Margarida da Serra|1bu|44x|m|al
+Casa Menina do Mar-Praia do Carvalhal|mr|||Rua Rua Lagoa Travessa, Loteamento L2 24|7570-779|Carvalhal|2d7|2jf|m|al
+Luso Star Troia|ap|||Alameda Alameda Zambujeiro 311 1º G|7570-789|Carvalhal|3sm|1iq|m|al
+Sun7 House|mr|||Loteamento Soltroia  Lote 7|7570-788|Carvalhal|3jo|1uh|m|al
+HomeZ|ap|||Urbanização Urbanização Soltroia, Praia Atlântica lote188 Edif.2-Bl3 porta3, 1º D|7570-788|Carvalhal|3j0|1tr|m|al
+Casa da Figueira|mr|||Rua Rua 1º de Maio, Bairro Vale Pereiro 15 R/C|7570-146|União das freguesias de Grândola e Santa Margarida da Serra|1cx|47p|m|al
+Casa das Rolas|mr|||Rua Rua Alqueva, Lotes 387 e 388, Fração E  R/C|7570-788|Carvalhal|3ky|1tj|m|al
+Monte Maria|mr|||Zona Moinho do Vau|7570-649|Melides|12b|2mb|m|al
+Monte da Vinha Velha|mr|||Azinhaga Azinhaga Milharadas|7570-252|União das freguesias de Grândola e Santa Margarida da Serra|1j8|4aa|m|al
+AL|ap|||Avenida Avenida Alentejo Norte, Lote 233, Fração AC Lote 233 1.º|7570-788|Carvalhal|3ir|1t4|m|al
+Villa Melides|mr|||Estrada Estrada Boavista - Monte da Panasqueira|7570-635|Melides|12z|34m|m|al
+Casa dos Barcos|mr|||Loteamento Loteamento L5  Lote 34|7570-779|Carvalhal|2ao|2ix|m|al
+Cabanas do Pego|mr|||Rua Rua Casas de Colmo 17|7570-783|Carvalhal|2az|2je|m|al
+Casa do Pinhal|mr|||Estrada Nacional Estrada Nacional 261-1|7570-337|União das freguesias de Grândola e Santa Margarida da Serra|231|31h|m|al
+CARVALHAL CABANAS|mr|||Loteamento Loteamento L4 - Lote n.º 2|7570-783|Carvalhal|2cm|2jc|m|al
+Moradia Troia|mr|||Calçada Calçada Pinhal Lote 348|7570-788|Carvalhal|3jq|1sw|m|al
+Lodge Melides|mr|||Quinta  Quinta da Sónia|7570-401|Melides|168|2tp|m|al
+Villa Tróia Star|mr|||Avenida Avenida Grândola Lote 435|7570-788|Carvalhal|3ja|1vx|m|al
+Casa Silva|mr|||Rua Rua Vinha 6|7570-779|Carvalhal|2dp|2q5|m|al
+RD Villas 2|mr|||Estrada  Estrada de Grândola para o Tanganhal sem nº|7570-336|União das freguesias de Grândola e Santa Margarida da Serra|ov|47m|m|al
+La Maison Blue|mr|||Loteamento Loteamento L5 Lote 36|7570-779|Carvalhal|2ar|2j5|m|al
+"Casa Branca"|mr|||Zona  Sesmarias da Fonte|7570-222|Melides|107|2fj|m|al
+"Pego And Carvalhal Exclusive Retreat"|mr|||Rua Rua das Camarinheiras 9|7570-783|Carvalhal|2ch|2j9|m|al
+"Apt - F - 308"|ap|||Rua Rua da Azinheira, Banda F, Ap 3.08|7570-789|Carvalhal|3sv|1j0|m|al
+"Moradia 5"|mr|||Rua Rua de Almendres, 6 - Fração E 6|7570-788|Carvalhal|3jk|1ut|m|al
+Casa Sol Troia|ap|||Urbanização Sol Troia 390 B 1º B|7570-779|Carvalhal|3kv|1tp|m|al
+"Bairro Alto"|mr|||Cerca  Bairro Alto - Vigia|7570-420|Melides|12m|2hj|m|al
+"M and M"|mr|||Avenida Avenida de Grândola, Lote 376 - Fração C|7570-788|Carvalhal|3kg|1u9|m|al
+"Casa Amarela"|mr|||Rua Rua da Encosta 42|7570-783|Carvalhal|2ag|2lm|m|al
+CS|mr|||Campo N261|7570-505|Melides|1h6|2qb|m|al
+Casa das Conchas|ap|||Rua Rua do Zimbro, Banda E-S1, Apartamento 207|7570-789|Carvalhal|3sg|1ik|m|al
+"Casa do Pinhal"|mr|||Cerca Valença de Baixo - Vale Travesso|7570-401|Melides|100|2l6|m|al
+"Casa do Cercas"|mr|||Quinta  Brejos de Cilha do Pascoal|7570-109|União das freguesias de Grândola e Santa Margarida da Serra|1mw|4ub|m|al
+"Casa da Natureza"|mr|||Zona  Courela Novas - Sobreiras Altas|7570-743|Melides|1fv|3d2|m|al
+Monte Alentejano|mr|||Estrada Estrada Boavista|7570-635|Melides|z8|3ax|m|al
+Casa de Madeira na Herdade|mr|||Estrada Nacional N. 261 - Km 30,7 - CCI 3322|7570-756|Melides|xe|2ux|m|al
+Casa Penalva|mr|||Urbanização Urbanização Soltróia 86|7570-788|Carvalhal|3hx|1vf|m|al
+Monte da Cabeça do Cardo|mr|||Campo Monte da Cabeça do Cardo|7570-777|União das freguesias de Grândola e Santa Margarida da Serra|16o|41u|m|al
+Casa da Fernanda|mr|||Rua Rua Jornal O Grandolenese Bairro Vale Pereiro 11|7570-229|União das freguesias de Grândola e Santa Margarida da Serra|1e5|47a|m|al
+CosyTroia|ap|||Rua Rua Primeira, Banda R1, 1.º piso  1.04 1º piso|7570-789|Carvalhal|3se|1ik|m|al
+Lote 124 - Urbanização Soltroia|mr|||Urbanização Urbanização Soltroia  124|7570-788|Carvalhal|3iw|1vb|m|al
+Açude do Sul|mr|||Campo Quinta do Açude|7570-124|União das freguesias de Grândola e Santa Margarida da Serra|1u4|4gn|m|al
+Monte António Domingos|mr|||Quinta Sesmarias de Cima - Praia de Melides|7570-713|Melides|106|2g5|m|al
+"Atlantic 6"|ap|||Rua Rua de Almodôvar, Lotes 183 e 184, Bloco B, 1.º andar, apartamento C2  1.º|7570-788|Carvalhal|3il|1tj|m|al
+H4H - House four Holidays|ap|||Rua Rua da Giesta, Banda H - Apart. 108|7570-789|Carvalhal|3sh|1iz|m|al
+The Lake House|ap|||Loteamento Urbanização de Soltróia - Rua da Alagoa, Núcleo C-1, Lote 1 Bloco A2 R/C Dt.º|7570-788|Carvalhal|3k1|1u1|m|al
+Monte Lusitano|mr|||Azinhaga Milharadas|7570-252|União das freguesias de Grândola e Santa Margarida da Serra|1h6|4as|m|al
+Sossego da natureza/Monte alentejano|mr|||Campo  Foros do Monte Seco da Guarita- Murteiras - Grândola|7570-351|União das freguesias de Grândola e Santa Margarida da Serra|1gz|3yr|m|al
+Monte Pego Verde|mr|||Estrada Municipal Rua da Eira|7570-777|União das freguesias de Grândola e Santa Margarida da Serra|mh|412|m|al
+Quinta do Pinheiro|mr|||Estrada das Sobreiras Altas|7570-743|Melides|1fc|3c1|m|al
+A.L "Encanto"|ap|||Rua 25 de Abril 33|7570-158|União das freguesias de Grândola e Santa Margarida da Serra|1cp|454|m|al

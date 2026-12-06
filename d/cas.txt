@@ -1,10 +1,11 @@
 @cas|38.5|-9.6|pt|Cascais
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Kimpton Quinta da Marinha|h|5|198|Rua das Palmeiras, 247, Quinta da Marinha|2750-005|União Das Freguesias De Cascais E Estoril|1lk|13r
 Hotel Cascais Miragem|h|5|195|Avenida Marginal, 8554|2754-536|União Das Freguesias De Cascais E Estoril|1kb|1gk
 Sheraton Cascais Resort|ha|5|191|Rua das Palmeiras Lote 5 Qta da Marinha|2750-005|União Das Freguesias De Cascais E Estoril|1m6|12o
 Hotel Atlantis Sintra Estoril|h|4|178|Estrada Nacional nº 9, km 6|2645-545|Alcabideche|1wg|1ll
 Hotel Palácio do Estoril|h|5|161|Rua Particular|2769-504|União Das Freguesias De Cascais E Estoril|1kw|1kh
-Carcavelos Beach Hotel|h|4|154|Rua do Gurué, nº 16|2775-581|União Das Freguesias De Carcavelos E Parede|1ew|1zp
+Carcavelos Beach Hotel|h|4|154|Rua do Gurué, nº 16|2775-581|União Das Freguesias De Carcavelos E Parede|1ew|1zp|
 Pestana Cascais Aparthotel|ha|4|149|Avenida Manuel Júlio Carvalho e Costa 115|2754-518|União Das Freguesias De Cascais E Estoril|1il|18y
 The Oitavos Hotel|h|5|144|RUA THE OITAVOS, QUINTA DA MARINHA|2750-374|União Das Freguesias De Cascais E Estoril|1kb|114
 Evolution Cascais - Estoril Hotel|h|4|133|Avenida Marginal, 7034|2765-587|União Das Freguesias De Cascais E Estoril|1km|1l1
@@ -97,3 +98,75 @@ Nido Carcavelos|ap||||||1fy|248|mo
 Parque de Campismo e Caravanismo Orbitur Guincho|cp|3||EN 247-6 - Lugar de Areia - Guincho|2750-053|União Das Freguesias De Cascais E Estoril|1ps|10s|m
 Residência Estudantil|ap||||||1gm|21d|mo
 byseacle Lisbon Bike Surf Camp|ap||||||1g2|1zo|mo
+Palacio Albatroz|mh|||Rua Frederico Arouca|2750-353|União das freguesias de Cascais e Estoril||||al
+Toca dos Grilos|mh|||Rua São Pedro|2765-153|União das freguesias de Cascais e Estoril||||al
+Mobidicklodge|mh|||Rua Cabo 1|2755-669|Alcabideche||||al
+Na terra do mar|mh|||Largo Doutor Passos Vella 11|2750-464|União das freguesias de Cascais e Estoril||||al
+The Salty Pelican|ah|||Rua de Madrid 6|2765-424|União das freguesias de Cascais e Estoril||||al
+Vivenda Susana|mh|||Rua Alexandre Prista 189|2750-013|União das freguesias de Cascais e Estoril||||al
+Casa Blanca|mh|||Rua Rua Principal do Alto do Espargal 58|2785-046|São Domingos de Rana||||al
+CHIC FLATS & SUITES|mh|||Rua Rua Miguel Bombarda 371 e371A 1º Esquerdo|2775-003|União das freguesias de Carcavelos e Parede||||al
+Sui7es|mh|||Rua Rua Frederico Arouca 293A|2750-355|União das freguesias de Cascais e Estoril||||al
+Amazigh Guincho Hostel & Suites|ah|||Rua Passo Mau 33|2750-541|União das freguesias de Cascais e Estoril||||al
+Atlantic Panorama|mh|||1ª Rua Rua de S. Rafael 163|2750-082|União das freguesias de Cascais e Estoril||||al
+Casa da Maria -  Cascais|mh|||Praceta Nossa Senhora da Assunção 113  Moradia 4|2750-449|União das freguesias de Cascais e Estoril||||al
+Help Your Self Hostels  Parede|ah|||Praça Praça 5 de Outubro, "Vila Maria Romariz" 34-A|2775-184|União das freguesias de Carcavelos e Parede||||al
+Village Cascais Guest House|ah|||Avenida Avenida 25 de Abril 244||União das freguesias de Cascais e Estoril||||al
+Kika Home|mh|||Rua Rua São Macário 51|2765-152|União das freguesias de Cascais e Estoril||||al
+Turismo d'O Século|ah|||Avenida Avenida Marginal 4350|2765-582|União das freguesias de Cascais e Estoril||||al
+Parede Studios 2|mh|||Rua Rua Capitão Leitão 88 1º Dto|2775-226|União das freguesias de Carcavelos e Parede||||al
+Parede Studios 1|mh|||Rua Rua Capitão Leitão 88 1º Esquerdo|2775-226|União das freguesias de Carcavelos e Parede||||al
+Parede Studios 3|mh|||Rua Rua Capitão Leitão 88 2º Esquerdo|2775-226|União das freguesias de Carcavelos e Parede||||al
+Parede Studios 4|mh|||Rua Rua Capitão Leitão 88 2º Direito|2775-226|União das freguesias de Carcavelos e Parede||||al
+Um Espaço Acolhedor em Zona Calma e Arborizada|mh|||Rua Rua Cameleiras 64|2750-009|União das freguesias de Cascais e Estoril||||al
+Beach House Hostel|mh|||Rua Rua Lusíadas 15|2765-538|União das freguesias de Cascais e Estoril||||al
+Casa Vela|mh|||Rua Rua dos Bem Lembrados 17|2750-305|União das freguesias de Cascais e Estoril||||al
+Casa do Monte Leite|mh|||Rua Rua Monte Leite 479 A|2765-496|União das freguesias de Cascais e Estoril||||al
+Feel Cascais Center 2 br|mh|||Rua Rua Jaime Thompson 59 R/C Esq|2750-378|União das freguesias de Cascais e Estoril||||al
+Villa Zambujeiro|mh|||Rua Rua Gil Vicente 2|2775-198|União das freguesias de Carcavelos e Parede||||al
+Garden House|mh|||Rua Rua Conde Monte Real 13 2º Esq|2750-440|União das freguesias de Cascais e Estoril||||al
+Paradise Suites|mh|||Rua Rua Afonso de Albuquerque 24|2775-374|União das freguesias de Carcavelos e Parede||||al
+S.Pedro House|mh|||Rua Rua Eduardo Schwalbach 183 RC|2765-476|União das freguesias de Cascais e Estoril||||al
+Casa Joana|mh|||Rua Rua Poço Novo 164|2750-465|União das freguesias de Cascais e Estoril||||al
+Villas Dream View|mh|||Avenida Avenida Maristas 518 14º  Letra D|2775-242|União das freguesias de Carcavelos e Parede||||al
+Sunny Soul - Samira Bühler|mh|||Rua Rua Sargento Jacinto Gonçalves 123|2755-134|Alcabideche||||al
+LEGASEA - Cascais Guesthouse|ah|||Rua Rua Nova da Alfarrobeira 5|2750-452|União das freguesias de Cascais e Estoril||||al
+Westlight Cascais Chalet|mh|||Avenida Avenida Dom Carlos I, 92 com entrada tb pela Tenente Valadim 76 92 e 76|2750-310|União das freguesias de Cascais e Estoril||||al
+Atlântico|mh|||Praça Praça do Junqueiro 10 1º|2775-597|União das freguesias de Carcavelos e Parede||||al
+Wine Inn Cascais|mh|||Avenida Avenida 25 de Abril 181 1 Esquerdo|2750-511|União das freguesias de Cascais e Estoril||||al
+Wine Inn Carcavelos|mh|||Praça Praça Junqueiro 17 1 Esquerdo|2775-597|União das freguesias de Carcavelos e Parede||||al
+Moro's Friends House|mh|||Rua Rua Sant'Ana 1922|2750-581|União das freguesias de Cascais e Estoril||||al
+LEI HOME|mh|||Rua Rua Alcaide 141|2750-097|União das freguesias de Cascais e Estoril||||al
+SS Sao Pedro|mh|||Rua Rua Nunes dos Santos 13 RC|2765-546|União das freguesias de Cascais e Estoril||||al
+Estoril Studios|mh|||Rua Rua Campo Santo 756|2765-306|União das freguesias de Cascais e Estoril||||al
+Chalet Santa Rita|mh|||Rua Rua Escola 4 1 Esquerdo|2765-221|União das freguesias de Cascais e Estoril||||al
+Villa Maria|mh|||Rua Rua Diogo Cão 90|2750-159|União das freguesias de Cascais e Estoril||||al
+Botanique Guesthouse|mh|||Avenida Avenida Sintra 848|2750-494|União das freguesias de Cascais e Estoril||||al
+Alojamento Avencas|mh|||Rua Rua Almirante Nunes da Mata|2775-255|União das freguesias de Carcavelos e Parede||||al
+WH Cascais|mh|||Rua Rua da Torre BL B Nº99 3 C|2750-762|União das freguesias de Cascais e Estoril||||al
+Impact Beach House|ah|||Rua Rua João António Gaspar 623 A|2765-327|União das freguesias de Cascais e Estoril|1k8|1mf||al
+Estoril Riviera Apartments|mh|||Rua Rua Beira Litoral 149|2765-198|União das freguesias de Cascais e Estoril||||al
+B CASCAIS|mh|||Rua Alexandre Herculano 146|2750-284|União das freguesias de Cascais e Estoril||||al
+CASCAIS TRIPLET|mh|||Rua Alexandre Herculano 115 2 A|2750-284|União das freguesias de Cascais e Estoril||||al
+VILLA PIETRA ESTORIL GUESTHOUSE|mh|||Rua Caminho do Goulão 140|2645-153|Alcabideche||||al
+Chalet Lídia|mh|||Rua 5 de Outubro 108|2765-522|União das freguesias de Cascais e Estoril||||al
+Estoril Seafront Apartments|mh|||Avenida Marginal 6744 2 Esquerdo|2765-270|União das freguesias de Cascais e Estoril||||al
+Boutique Hotel Art4you Carcavelos Suites|mh|||Avenida Jorge V 219|2775-588|União das freguesias de Carcavelos e Parede||||al
+Villa do Sol|mh|||Rua Pôr do Sol 39|2775-679|União das freguesias de Carcavelos e Parede||||al
+Costal Spirit|mh|||Rua Banco 3b R/c Norte|2765-397|União das freguesias de Cascais e Estoril||||al
+CATELLA LOMBOS PORTUGAL|mh|||Rua Quinta da Lobita 2|2775-621|União das freguesias de Carcavelos e Parede||||al
+Milestone Carcavelos Nova|mh|||Rua da Holanda 1|2775-405|União das freguesias de Carcavelos e Parede||||al
+Cascais HomeAway|mh|||Rua Mário Clarel 23 R/C|2750-673|União das freguesias de Cascais e Estoril||||al
+Noah's Ark|mh|||Rua do Alto 160|2750-552|União das freguesias de Cascais e Estoril||||al
+Lar Maranata|mh|||Largo do Livramento 77 1º|2765-376|União das freguesias de Cascais e Estoril||||al
+HOSTEL SURF & SEA|ah|||Rua CANDIDO DOS REIS 254 A|2775-373|União das freguesias de Carcavelos e Parede||||al
+Estoril Village Guesthouse|mh|||Rua Samuel Gonçalves Sanches 290|2765-280|União das freguesias de Cascais e Estoril||||al
+Villa Medusa|mh|||Rua Doutor António Granjo 178|2775-155|União das freguesias de Carcavelos e Parede||||al
+Casa do Marmeleiro Guest House|mh|||Praceta Almada Negreiros 1|2755-210|Alcabideche||||al
+ESTORIL GUEST PALACE|mh|||Rua Mestre Aviz 134|2765-303|União das freguesias de Cascais e Estoril||||al
+SAN PEDRO ESTORIL BEACH HOUSE|mh|||Rua Sacadura Cabral 320|2765-551|União das freguesias de Cascais e Estoril||||al
+Espaço da Bela Vista|mh|||Rua da Bela Vista 84 1º Esquerdo|2750-304|União das freguesias de Cascais e Estoril||||al
+Amazing Seaview Apartment in Estoril|mh|||Rua Afonso de Albuquerque 141 3 ESQ|2765-461|União das freguesias de Cascais e Estoril||||al
+Salt&Flow|ah|||Rua Cândido dos Reis 254|2775-178|União das freguesias de Carcavelos e Parede||||al
+"Casa dos Pinheiros"|mh|||Rua Bartolomeu Dias 185|2755-215|Alcabideche||||al
+INF D HENRIQUE 106|ap|||Avenida Infante D. Henrique 106 8 A|2750-167|União das freguesias de Cascais e Estoril|1ip|1b3|m|al

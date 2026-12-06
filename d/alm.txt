@@ -1,9 +1,10 @@
 @alm|38.4|-9.4|pt|Almada
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Tryp Lisboa Caparica Mar|h|4|352|Av. General Humberto Delgado, nº 47|2829-506|Costa Da Caparica|1uz|19j
 Hotel Mercure Lisboa Almada|h|4|106|Rua Abel Salazar Nº 9 - 9 A|2805-313|União Das Freguesias De Almada, Cova Da Piedade, Pragal E Cacilhas|239|1rn
 Aroeira Lisbon Hotel - Sea & Golf|h|4|68|Av. Pinhal da Aroeira, nº 1|2820-112|União Das Freguesias De Charneca De Caparica E Sobreda|1dp|1qw
-Crowne Plaza Caparica Lisbon|ha|4|58|Largo Aldeia dos Capuchos|2825-017|União Das Freguesias De Caparica E Trafaria|1wv|1co
-Hotel Praia do Sol|h|2|54|Rua dos Pescadores, 12|2825-386|Costa Da Caparica|1vk|19i
+Crowne Plaza Caparica Lisbon|ha|4|58|Largo Aldeia dos Capuchos|2825-017|União Das Freguesias De Caparica E Trafaria|1wv|1co|
+Hotel Praia do Sol|h|2|54|Rua dos Pescadores, 12|2825-386|Costa Da Caparica|1vk|19i|
 WOT Costa da Caparica|h|2|28|Av.Drº.Aresta Branco, nº.22 - 22-A|2825-295|Costa Da Caparica|1vf|1ai
 Real Caparica Hotel **|h|2|20|Rua Mestre Manuel, 18|2825-358|Costa Da Caparica|1vi|19f
 Villa 3 Caparica|h|3|13|Rua Teresa Leitão de Barros 4|2820-574|União Das Freguesias De Charneca De Caparica E Sobreda|1sq|1lb
@@ -13,7 +14,7 @@ Akisol Caparica In II|h|||R. António Correia 2|2825-291||1w3|1at|o
 As três abelhinhas - Lar de Idosos|h|||Rua dos Lusíadas 11|||1ur|1qo|o
 Backpackers Hostel|ah|||Rua Dom João I 6|||1el|1r9|o
 Cada da Mata|h|||Rua 6 41|2825-412||1r7|1eo|o
-Caparica Sun Centre|h|||Rua Bernardo Santareno 3|||1zx|18l|o
+Caparica Sun Centre|ah|||Rua Bernardo Santareno 3|||1zx|18l|o
 Casa da Costa|mh|||Rua Doutor Castro Freire|2825-355||1wk|19e|o
 Casa do alfaiate home and breakfast|h|||Travessa do Campo 8|2800-050||26f|1us|o
 Charneca da Caparica Apartment|h|||Praceta Luís Galhardo 6|2820-454||1s3|1l9|o
@@ -23,7 +24,7 @@ Estrela Mar|mh|||Largo Vasco da Gama 7|||1w6|19g|o
 Fonte da Telha Beach Hostel|ah|||Avenida 1 de maio 66 - Praia Fonte da Telha, Costa da Caparica 66|||1cn|1l0|o
 INCOSTA- Hostel- sea, surf & sand|ah||||||1uf|1at|o
 Kuta Beach House|h|||Rua Bulhão Pato|2825-394||1w5|19s|o
-Mar e Sol Residencial|h|||Rua dos Pescadores 42|2825-322||1vs|1a2|o
+Mar e Sol Residencial|ah|||Rua dos Pescadores 42|2825-322||1vs|1a2|o
 Motel Lux Trafaria|mo||||2825-837||1zc|1dh|o
 Mélita - Lar de Idosos|h|||Rua dos Lusíadas 37|||1uv|1r6|o
 Natural Mystic Hostel|ah||||||1sn|1d2|o
@@ -72,3 +73,330 @@ Trafaria Apartments|ap|||Rua Jaime Artur Costa 4|2825-856||23h|1a6|mo
 Tubarinho Apartment|ap|||Rua Joaquim da Matosa Apt. 416|2825-343||1vp|193|mo
 Whatever Ocean Beach & Pool|ap|||Rua Joaquim da Matosa Apt.213|2825-343||1vq|195|mo
 portugalskiewakacje|ap||||||1ez|1rx|mo
+LOST CAPARICA SURF HOUSE|mh|||Rua DR BARROS DE CASTRO 17|2825-306|Costa da Caparica||||al
+GUI´S BEACH HOUSE HOSTEL|ah|||Rua I À RUA D. JOÃO V 6|2820-496|União das freguesias de Charneca de Caparica e Sobreda|1gl|1le||al
+Capa Rica|mh|||Rua dos Pescadores 9 e 9 A||Costa da Caparica||||al
+GOTA DÁGUA SURFCAMP|ah|||Rua VASCO DA GAMA 20|2825-838|União das freguesias de Caparica e Trafaria||||al
+ALMADITA HOSTEL|ah|||Rua CÂNDIDO DOS REIS 142 1º|2800-269|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+SPOT IN|mh|||Avenida GENERAL HUMBERTO DELGADO 41 R/C|2825-279|Costa da Caparica||||al
+VILLA MAGNÓLIA|mh|||Rua LUISA BARBOSA "A QUINTA" 22|2815-729|União das freguesias de Charneca de Caparica e Sobreda|1z3|1og||al
+BELA VISTA COTTAGE|mh|||Estrada Nacional 10.1 705|2825-041|União das freguesias de Caparica e Trafaria|1wh|1dz||al
+CARPE DIEM|mh|||Rua ALFREDO CALDEIRA 40 1º|2820-285|União das freguesias de Charneca de Caparica e Sobreda|1m5|1nr||al
+José & Ester House|mh|||Rua Rua Maria da Encarnação Jorge 2|2805-195|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+"LA MAGNOLIA" BED AND BREKFAST|mh|||Rua DA PONDEROSA 11|2820-192|Costa da Caparica|1rx|1e2||al
+HOSTEL YOGA AND ARTS|ah|||Rua MELVIN JONES 3|2800-168|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+COSTA DA CAPARICA OCEAN HOUSE|mh|||Avenida GENERAL HUMBERTO DELGADO 19 7º F|2825-278|Costa da Caparica||||al
+Surf Base|mh|||Rua ENGENHEIRO HENRIQUE MENDIA 18|2825-333|Costa da Caparica||||al
+ALEXANDRA MELO|mh|||Avenida Avenida 25 de Abril de 1974 49 9º ESQ|2800-304|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+APARTAMENTO CENTRO SUL|mh|||Praceta HENRIQUE CAETANO DE SOUSA 11 2º DTO|2805-114|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+FreeCaparicaStudio|mh|||1ª Rua João Azevedo 28 H|2825-433|Costa da Caparica||||al
+ALMADA B&B|mh|||Rua Rua Maria Judite de Carvalho 11 2 B|2810-409|União das freguesias de Laranjeiro e Feijó||||al
+CASA DO ALPENDRE|mh|||Rua NORBERTO ARAÚJO 27|2825-319|Costa da Caparica||||al
+SOUL SURF HOUSE|mh|||Avenida Avenida Afonso de Albuquerque 129  A|2825-450|Costa da Caparica||||al
+SOUSA HOUSE|mh|||Praça Praça Liberdade 17 3º D|2825-355|Costa da Caparica||||al
+Lisbon South Hostel|ah|||Rua Rua Capitão Leitão 43|2800-132|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+KONTIKI HOUSE|mh|||Rua Rua Holbeche Castelo Branco 9|2825-335|Costa da Caparica||||al
+OLÁ BELÉM|mh|||Azinhaga Azinhaga Formozinho 1 A/B|2825-109|União das freguesias de Caparica e Trafaria|24d|1i8||al
+KALI VICE|ah|||Avenida Avenida Oceano 51|2825-484|Costa da Caparica||||al
+SEA FOR YOURSELF|ah|||Rua INFANTE D. HENRIQUE 28|2825-450|Costa da Caparica||||al
+ESTALAGEM COLIBRI|mh|||Avenida Avenida 1º de Maio 10|2825-392|Costa da Caparica||||al
+NINA LANGERUD|mh|||Rua Rua Casimiro Freire 13|2820-406|União das freguesias de Charneca de Caparica e Sobreda|1ni|1ku||al
+BOA ESPERANÇA|mh|||Rua Rua Boa Esperança 19 4 D|2825-058|União das freguesias de Caparica e Trafaria||||al
+GENA|mh|||Rua Rua Dom Álvaro Abranches da Câmara 33 2º|2800-016|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+VILA MARIA SURF HOUSE byHOST-POINT|ah|||Rua Rua Vitorino José da Silva 9|2825-421|Costa da Caparica||||al
+"CASA DAS PAPOILAS"|mh|||Praceta Praceta Viana da Mota 7 3º DTº|2810-138|União das freguesias de Laranjeiro e Feijó||||al
+CARVALHÃO DUARTE|mh|||Rua Rua Carvalhão Duarte 11|2815-715|União das freguesias de Charneca de Caparica e Sobreda|1yp|1ni||al
+DOUBLE BEDROOM IN CAPARICA|mh|||Rua Rua do Mar 10|2825-074|Costa da Caparica||||al
+PERALTA 36 2º|mh|||Rua Rua Cândido dos Reis 36 2º|2800-270|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+BE LISBON HOSTEL CACILHAS|ah|||Rua Cândido dos Reis 127|2800-270|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Caparica Village|mh|||Rua rua joaquim agostinho  18 rc e|2825-434|Costa da Caparica||||al
+Caparica Sunny Rooms|mh|||Rua Rua Emídio Pinto 7 2 Dto|2825-463|Costa da Caparica||||al
+Mary Apartment|mh|||Avenida Avenida Dom Afonso Henriques 22 4 D|2800-010|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+GRV House|mh|||Rua Rua Meus Amores 27|2820-348|União das freguesias de Charneca de Caparica e Sobreda|1ko|1qi||al
+Caparica Spot|mh|||Rua Rua Facho 11 1º Esq.|2825-075|União das freguesias de Caparica e Trafaria||||al
+Green Element|ah|||Avenida Avenida Oceano 35 1|2825-483|Costa da Caparica||||al
+Gota d`Água Surf Suítes|mh|||Rua Rua Infante Dom Henrique 20|2825-456|Costa da Caparica||||al
+PH CHARNECA|mh|||Rua Rua Eugénio Salvador 57|2820-604|União das freguesias de Charneca de Caparica e Sobreda|1mp|1op||al
+K-RICA|mh|||Rua Rua Manuel de Agro Ferreira 2|2825-361|Costa da Caparica||||al
+Come Inn Costa Caparica|ah|||Avenida Avenida Afonso de Albuquerque 167 1 ander|2825-451|Costa da Caparica||||al
+NEW INN ALMADA|mh|||Praça Praça Gil Vicente 2 3 esquerdo|2800-098|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+The Magnet Projects|mh|||Avenida Avenida Oceano 25 1|2825-483|Costa da Caparica||||al
+Caparica Surfers Paradise|ah|||Rua Rua Pedro Álvares Cabral 3 A|2825-384|Costa da Caparica||||al
+Central Atlantic Beach Guesthouse|ah|||Travessa Travessa Vitorino José da Silva, 1/ Rua dos Pescadores, 31 1 1º, 2º ESQ|2825-386|Costa da Caparica||||al
+Rich Cover|mh|||Rua Rua Francisco Lázaro 5 R/C ESQ|2825-465|Costa da Caparica||||al
+Villa Nortada|mh|||Rua Rua Comandante Ramiro Correia 13|2820-428|União das freguesias de Charneca de Caparica e Sobreda|1o2|1k6||al
+Alojamento Local Casa do Avô|ah|||Estrada Nacional Estrada Nacional 10-1 207 1º B|2815-893|União das freguesias de Charneca de Caparica e Sobreda|1x1|1oe||al
+La Macarena   Guest House|mh|||Rua Rua Dom Francisco Xavier de Noronha 33 RC B e C|2800-092|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Almada Villa|mh|||Avenida Avenida Heliodoro Salgado 11|2800-099|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+THEORYNOMADROOMS AL CAPARICA|mh|||Rua Rua Parque 225 R/C|2825-897|União das freguesias de Caparica e Trafaria||||al
+Quinta de São Pedro|mh|||Rua Rua Movimento das Forças Armadas 86|2815-786|União das freguesias de Caparica e Trafaria||||al
+Luis Filipe Gonçalves Viana do Lago Blanco|mh|||Rua Rua Ciprestes 32 2 DTO|2820-555|União das freguesias de Charneca de Caparica e Sobreda||||al
+Mata Beach, Unipessoal Lda|ah|||Rua Rua Alcaide 5|2820-140|União das freguesias de Charneca de Caparica e Sobreda||||al
+Ana Cristina Cordeiro dos Santos Martins|mh|||Avenida Avenida Dom João I 1 R/C Dtº|2800-111|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+City House 1|mh|||Rua António de Sousa Pinto 6 r/chão  A|2805-261|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+SURFINN LISSABON|mh|||Avenida Oceano 26|2825-481|Costa da Caparica||||al
+Kanaloa Caparica Surf Lodge|mh|||Rua Esfinges 3|2820-145|União das freguesias de Charneca de Caparica e Sobreda||||al
+azinhaga dos formosinhos 14|mh|||Azinhaga Formozinho 14|2825-109|União das freguesias de Caparica e Trafaria||||al
+NAP Guest house|mh|||Avenida Dom Nuno Álvares Pereira 18 terceiro direito|2800-175|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Surf and Gather|ah|||Rua Infante Dom Henrique 27A|2825-456|Costa da Caparica||||al
+The Shed - Surf Lodge|mh|||Rua Bulhão Pato 4|2825-312|Costa da Caparica||||al
+AQUA VISTA APARTMENT|mh|||Rua Infante Dom Pedro 11 3 E|2805-220|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Casa de Sancho|mh|||Rua D. Sancho I 9 3 Esq|2804-506|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Almada Paradise|mh|||Rua Dom Francisco Xavier de Noronha 21 2 E|2800-092|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Sebastião 33|mh|||Avenida Dom Sebastião|2825-407|Costa da Caparica||||al
+Dona Filipa de Lencastre|mh|||Rua Dona Filipa de Lencastre 20|2820-066|União das freguesias de Charneca de Caparica e Sobreda||||al
+Casa do Tejo|mh|||Rua Augusto Maria da Silveira 20 1 Dt|2800-024|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Lucky Us|mh|||Largo Carlos da Maia 16D|2825-047|União das freguesias de Caparica e Trafaria||||al
+Salvador da Baía Guest House I|mh|||Rua de São Salvador da Baía 9 1.º|2800-201|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+ZION Guest house|mh|||Praceta do Mar 6|2820-112|União das freguesias de Charneca de Caparica e Sobreda||||al
+Lisbon City Beach|mh|||Rua 1º de Maio, Caminho do alto Vivenda SL|2825-109|União das freguesias de Caparica e Trafaria||||al
+.|mh|||Rua I Lt 174/175|2820-496|União das freguesias de Charneca de Caparica e Sobreda||||al
+Real Guest House|mh|||Avenida da República 12 R/C|2825-399|Costa da Caparica||||al
+Relax & Travel|mh|||Rua da Quinta das Amoreiras 13|2810-119|União das freguesias de Laranjeiro e Feijó||||al
+Aroeira Village|mh|||Avenida Infante Santo 24|2820-078|União das freguesias de Charneca de Caparica e Sobreda||||al
+Sea for your Self Hostel|ah|||Rua Infante Dom Henrique 28|2825-456|Costa da Caparica||||al
+Vila Lombok|mh|||Travessa Mestre Salvador Catita 5|2825-403|Costa da Caparica||||al
+ANTÓNIO NOBRE 47 SHARED APARTMENT|mh|||Rua António Nobre 4 7º DTO.|2800-259|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+House Of Calma Porto Brandão|mh|||Rua 1º de Maio 4|2825-109|União das freguesias de Caparica e Trafaria||||al
+Pátio Prior do Crato|mh|||Pátio Prior Crato 4 1|2800-189|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Sunset da Telha|ah|||Rua Professor Vitorino Nemésio 20 e 20-A|2820-117|União das freguesias de Charneca de Caparica e Sobreda||||al
+Terraço 26 - Sobreda House.|ah|||Rua Quinta da Graça 26|2815-815|União das freguesias de Charneca de Caparica e Sobreda||||al
+Charme de Caparica|mh|||Avenida Doutor Aresta Branco 20 A|2825-295|Costa da Caparica||||al
+WHY ALOJAMENTO LOCAL, LDA|mh|||Praceta Salvador José 6C R/C Direito|2825-286|Costa da Caparica||||al
+CHEZ NOUS CAPARICA|ah|||Rua de Cabo Verde 7|2825-313|Costa da Caparica||||al
+Salvador da Baía Guest House II|mh|||Rua de São Salvador da Baía 9 R/C|2800-201|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas||||al
+Longer Caparica|mh|||Rua de Cabo Verde 9|2825-313|Costa da Caparica||||al
+Refúgio da Piscina|mh|||Travessa Jacinto Freire de Andrade 3|2820-149|União das freguesias de Charneca de Caparica e Sobreda||||al
+AIDA RODRIGUES|mr|||Rua DAS URZES 35|2820-561|União das freguesias de Charneca de Caparica e Sobreda|1c2|1sf|m|al
+Aroeira Golf Design House|mr|||Rua Mimosas 20|1500-445|União das freguesias de Charneca de Caparica e Sobreda|1dj|1tb|m|al
+JOSE HENRIQUE DA CUNHA AFONSO FERNANDES|mr|||Rua DAMIÃO PERES 3 1º|2825-042|União das freguesias de Caparica e Trafaria|1un|1h4|m|al
+CASA DA AROEIRA|ap|||Rua DOS CIPRESTES 8 R7C ESQº|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1do|1um|m|al
+FRANCISCO PINTO|mr|||Rua DOS GLADÍOLOS 13|2820-556|União das freguesias de Charneca de Caparica e Sobreda|1bc|1pc|m|al
+VILLA ULISSES|mr|||Rua DAS URZES 2|2820-547|União das freguesias de Charneca de Caparica e Sobreda|1bz|1ss|m|al
+Lisbon Beach Villa|mr|||Rua Silenas 5|2820-569|União das freguesias de Charneca de Caparica e Sobreda|1bp|1ow|m|al
+ADRIANO MARTINS MENDES BATISTA|mr|||Rua DAS URZES 10|2820-547|União das freguesias de Charneca de Caparica e Sobreda|1c3|1sw|m|al
+Maria Isabel santiago|mr|||Rua das Mimosas 38|2820-564|União das freguesias de Charneca de Caparica e Sobreda|1dn|1sg|m|al
+The Lost Gil Paradise|mr|||Rua das Quintinhas 11|2820-352|União das freguesias de Charneca de Caparica e Sobreda|1ko|1ny|m|al
+Jacintus|mr|||Rua dos Jacintos 20|2820-569|União das freguesias de Charneca de Caparica e Sobreda|1bx|1ph|m|al
+Home Sweet Home|ap|||Praceta Ferreira de Mira 2 1 esq|2820-273|União das freguesias de Charneca de Caparica e Sobreda|1ri|1lj|m|al
+CELESTE LOPES GONÇALVES|mr|||Praceta DO TOJO 9|2820-570|União das freguesias de Charneca de Caparica e Sobreda|1az|1q4|m|al
+Stunning Villa at Aroeira GolfResort|mr|||Rua dos Girassóis 2|2820-538|União das freguesias de Charneca de Caparica e Sobreda|1cv|1p7|m|al
+Vivenda António OLiveira|mr|||Avenida Pinhal da Aroeira 21|2820-566|União das freguesias de Charneca de Caparica e Sobreda|1d5|1r5|m|al
+ALBERTO DELMAR DA ENCARNAÇÃO MACEDO|mr|||Rua DAS BEGÓNIAS 8|2820-534|União das freguesias de Charneca de Caparica e Sobreda|1d8|1qd|m|al
+Aroeira Retreat|mr|||Rua das Urzes 11|2820-547|União das freguesias de Charneca de Caparica e Sobreda|1c6|1ss|m|al
+Maria Celina Afonso Dinis Ferreira|mr|||Rua das Begónias 29|2820-535|União das freguesias de Charneca de Caparica e Sobreda|1db|1qu|m|al
+JOÃO BARATA|mr|||Rotunda DOS RANÚNCULOS 44|2820-568|União das freguesias de Charneca de Caparica e Sobreda|1ad|1q9|m|al
+CASA DO INGLÊS|mr|||Quinta DO ROBALO 6 E 7|2825-112|União das freguesias de Caparica e Trafaria|1ti|1gb|m|al
+EXCITING LISBON AROEIRA BEACH VILLA|ap|||Rua DOS PINHEIROS 8 R/C ESQUERDO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1e4|1r1|m|al
+CASA NÓRDICA|mr|||Rua DOS JARROS 1|2820-000|União das freguesias de Charneca de Caparica e Sobreda|1ar|1qy|m|al
+Quinta do Tagus Village|mr|||Azinhaga do Montinhoso|2825-025|União das freguesias de Caparica e Trafaria|23w|1fb|m|al
+VILA AROEIRA|mr|||Rua GLADÍOLOS 20|2820-001|União das freguesias de Charneca de Caparica e Sobreda|1bo|1p6|m|al
+AROEIRA GOLF RESORT|ap|||Rua DOS CIPRESTES 20 2 DIREITO|2820-100|União das freguesias de Charneca de Caparica e Sobreda|1dd|1ur|m|al
+Apartamento Caparica|ap|||Rua da Pecuária 35 O-2-2º|2820-320|União das freguesias de Charneca de Caparica e Sobreda|1me|1li|m|al
+VILLA AROEIRA|mr|||Rua DOS MIOSOTIS 12|2820-542|União das freguesias de Charneca de Caparica e Sobreda|1bh|1rt|m|al
+Villa Madresilva|ap|||Rua Rua Margaridas 13|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1a4|1pi|m|al
+APARTAMENTO COM VISTA|ap|||Rua DOS PINHEIROS 144 2º DIREITO||União das freguesias de Charneca de Caparica e Sobreda|1em|1u2|m|al
+APARTAMENTO AROEIRA GOLF|ap|||Rua DOS PINHEIROS 102 1º ESQUERDO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f4|1t9|m|al
+Herdade da Aroeira|mr|||Rua Rua Ranúnculos 104 21|2820-568|União das freguesias de Charneca de Caparica e Sobreda|1am|1nv|m|al
+MORADIA|mr|||Rua DOS JACINTOS 30|2820-556|União das freguesias de Charneca de Caparica e Sobreda|1bx|1p1|m|al
+VILLA AROEIRA GOLF RESORT|mr|||Rua DAS URZES 32|2820-547|União das freguesias de Charneca de Caparica e Sobreda|1c4|1sm|m|al
+14STARS|ap|||Rua DOS CIPRESTES 80 2 ESQ|2820-564|União das freguesias de Charneca de Caparica e Sobreda|1c6|1v1|m|al
+Villa Morena|mr|||Rua Rua Margaridas Lote 385 n.º 27  27|2820-563|União das freguesias de Charneca de Caparica e Sobreda|19x|1p1|m|al
+DOLPHIN AROEIRA BEACH VILLA|ap|||Rua DOS PINHEIROS 88 R/C DIREITO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f1|1sx|m|al
+JOSÉ ANIBAL GONÇALVES DOS SANTOS|ap|||Rua DOS PINHEIROS 120 1 DTO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f5|1ts|m|al
+AroeiraMIR|mr|||Rua Rua Cristiano Cruz 4|2820-056|União das freguesias de Charneca de Caparica e Sobreda|1fe|1t5|m|al
+AROEIRA PINE TREES GARDENS SURF & GOLF VILLA|ap|||Rua DOS CIPRESTES 72 R/C DIREITO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1c9|1v9|m|al
+Herdade da Aroeira|ap|||Rua Rua Pinheiros 18 1º Esq.|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1eb|1r9|m|al
+CASA DOS PINHEIROS II|ap|||Rua DOS PINHEIROS 134 2º ESQUERDO|2820-657|União das freguesias de Charneca de Caparica e Sobreda|1ev|1u1|m|al
+VILLA GIRASSOL|mr|||Rua JOSÉ ALAIZ 16|2820-379|União das freguesias de Charneca de Caparica e Sobreda|1i6|1qy|m|al
+CIPRESTES HOUSE|ap|||Rua DOS CIPRESTES 64 2 D|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1ch|1va|m|al
+SOL E MAR|ap|||Rua JERÓNIMO DIAS 6 2 ESQ|2825-466|Costa da Caparica|1x7|1ae|m|al
+Casa Azul|mr|||1ª Rua Rua Feliciano de Castilho 4|2820-672|União das freguesias de Charneca de Caparica e Sobreda|1p7|1j1|m|al
+ANA PAULA DO ROSARIO SILVA ALMEIDA PATRICIA|mr|||Rua OFELIA MARQUES 5|2820-519|União das freguesias de Charneca de Caparica e Sobreda|1kb|1ou|m|al
+Atlàntico Blue Beach House|ap|||1ª Rua Augusto Ricardo 1 2 C|2825-411|Costa da Caparica|1zo|18m|m|al
+chalet aroeira|mr|||Rua Rua Ninhos 10|2820-661|União das freguesias de Charneca de Caparica e Sobreda|1et|1po|m|al
+CASA FABRI|mr|||Rua DAS AZÁLEAS 4|2820-001|União das freguesias de Charneca de Caparica e Sobreda|1ay|1rh|m|al
+SEA BREEZE GOLF & BEACH VILLA|ap|||Rua DOS PINHEIROS 126 2º ESQUERDO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ez|1tx|m|al
+APARTAMENTO AROEIRA|ap|||Rua DOS PINHEIROS 118 R/C DIREITO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f6|1tq|m|al
+HOUSE NEAR CAPARICA|mr|||Rua DOS LIRIOS AO PINHAL DOS MEDOS LOTE 73|2820-001|União das freguesias de Charneca de Caparica e Sobreda|1jg|1mq|m|al
+BWELCOME ACCOMMODATION|ap|||Rua Rua Ciprestes 34 2º DTº|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1d2|1uw|m|al
+CASA DO VALE|ap|||Rua DO VALE LINHOSO 20 2º ESQUERDO|2815-807|União das freguesias de Charneca de Caparica e Sobreda|1wf|1mm|m|al
+CASA DOS CIPRESTES II|ap|||Rua DOS CIPRESTES 54 R/C ESQUERDO|2820-100|União das freguesias de Charneca de Caparica e Sobreda|1cn|1v3|m|al
+MORADIA AROEIRA|mr|||Rua Rua Rosa Ramalho 50|2820-121|União das freguesias de Charneca de Caparica e Sobreda|1i4|1ne|m|al
+CASA DA MAMÃ|ap|||Rua DOS PINHEIROS 22 R/C ESQUERDO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ec|1rc|m|al
+VILA JACINTOS|mr|||Rua Rua Jacintos 54|2820-558|União das freguesias de Charneca de Caparica e Sobreda|1bg|1ob|m|al
+SEPARTY|ap|||Rua VALE DA ROSA 44 1º FRENTE|2820-158|União das freguesias de Charneca de Caparica e Sobreda|1se|1i5|m|al
+VILA GIRASSOIS 4|mr|||Rua DOS GIRASSOIS 4|2820-538|União das freguesias de Charneca de Caparica e Sobreda|1cw|1p4|m|al
+AROEIRA YELLOW VILLA|mr|||Rua das Margaridas 6|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1a8|1pr|m|al
+Aroeira|ap|||Rua Rua Pinheiros 134 R/C direito|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ev|1u1|m|al
+Moradia / Vivenda|mr|||Avenida Avenida em areia .|2825-486|Costa da Caparica|1bm|1l8|m|al
+Happy House|mr|||Rua Rua Maria Luísa Fragoso 10|2820-102|União das freguesias de Charneca de Caparica e Sobreda|1i5|1nw|m|al
+Villa Jaune|mr|||Rua Rua António Andrade 1137|2820-287|União das freguesias de Charneca de Caparica e Sobreda|1o3|1lx|m|al
+Villa Sol|mr|||Rua Rua Mário Saraiva 14|2820-288|União das freguesias de Charneca de Caparica e Sobreda|1nm|1mq|m|al
+OS PIRATAS|mr|||Rua Rua Cândida Branca Flor 26|2820-318|União das freguesias de Charneca de Caparica e Sobreda|1nf|1nc|m|al
+Holiday Pestana Villa Narcisos|mr|||Rua Rua Margaridas 4|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1ac|1pv|m|al
+VIVENDA DA BELA VISTA|mr|||Rua Rua Pêra do Meio 20|2825-186|União das freguesias de Caparica e Trafaria|200|1f1|m|al
+Arriba|mr|||Rua Rua Ranúnculos 45|2820-568|União das freguesias de Charneca de Caparica e Sobreda|1ac|1q5|m|al
+BEAUTIFUL FAMILY HOUSE|mr|||Rua Rua Vale Fetal 21|2820-484|União das freguesias de Charneca de Caparica e Sobreda|1sl|1n1|m|al
+VILLA BRASIL|mr|||Rua Rua Pêro Vaz de Caminha 14|2820-643|União das freguesias de Charneca de Caparica e Sobreda|1l8|1l2|m|al
+Domus Principalis|ap|||Rua Rua dos Pinheiros 38 2º esq|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ek|1ro|m|al
+Apartamento Garden I|ap|||Rua Rua Ciprestes 70 R/C Direito|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1ca|1vb|m|al
+Moradia|mr|||Rua Rua Manuel Ribeiro de Pavia 10|2820-099|União das freguesias de Charneca de Caparica e Sobreda|1hy|1nv|m|al
+Apartamento|ap|||Rua dos Pinheiros 104 R/C Esq.|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f5|1tb|m|al
+CASA DOS CIPRESTES  III|ap|||Rua Rua Ciprestes 22 2º DIREITO|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1dc|1ur|m|al
+CASA DA PRAIA II|ap|||Rua Rua José Vicente da Costa 1 8º E|2825-351|Costa da Caparica|1uh|1bi|m|al
+VILA JASMIM|mr|||Rua Rua Jasmim 24|2820-559|União das freguesias de Charneca de Caparica e Sobreda|1cv|1ty|m|al
+VILLA MAGNOLIAS|mr|||Rua Rua Magnólias 22|2820-562|União das freguesias de Charneca de Caparica e Sobreda|1d3|1rq|m|al
+TATA|ap|||Rua Rua Manuel de Agro Ferreira 91 1º d|2825-364|Costa da Caparica|1xb|1aa|m|al
+alojamentos Weitzmann|mr|||Avenida Sacadura Cabral 168 e 168a|2820-660|União das freguesias de Charneca de Caparica e Sobreda|1eb|1nv|m|al
+AROEIRA PARADISE|mr|||Rua Rua Paraíso 14|2820-110|União das freguesias de Charneca de Caparica e Sobreda|1h4|1o6|m|al
+SUNSET CAPARICA APARTMENT|ap|||Rua Rua Helena Félix 45 2º ESQUERDO|2820-266|União das freguesias de Charneca de Caparica e Sobreda|1q5|1in|m|al
+Villa Baunilha|mr|||Rua Rua Alfazemas 28|2820-530|União das freguesias de Charneca de Caparica e Sobreda|1bw|1tb|m|al
+HERDADE AROEIRA|ap|||Rua Rua Pinheiros 78 R/C DIREITO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1eu|1sj|m|al
+BEACH PARK HOUSE|ap|||Rua Rua Manuel de Agro Ferreira 65 3º A|2825-362|Costa da Caparica|1x1|19h|m|al
+Garden V|ap|||Rua Rua Pinheiros 100 R/C ESQ|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f3|1t8|m|al
+CASA DA AROEIRA|mr|||Rua DAS MARGARIDAS 12|2820-690|União das freguesias de Charneca de Caparica e Sobreda|1a5|1pk|m|al
+Villa Gerbera|mr|||Rua Rua Margaridas 5|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1a8|1pt|m|al
+Aroeira's Paradise Villa|mr|||Avenida Avenida Egas Moniz|2820-062|União das freguesias de Charneca de Caparica e Sobreda|1dy|1mx|m|al
+Apartamento Garden IV|ap|||Rua Rua Ciprestes 18 R/C Dto|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1df|1ur|m|al
+DOMUS ARTEMISIA|ap|||Rua Rua António Sardinha 11 3º DIREITO|2820-365|União das freguesias de Charneca de Caparica e Sobreda|1jh|1q0|m|al
+LISBON COAST STUDIO|ap|||Rua Rua Emídio Pinto 6 R/C frente|2825-463|Costa da Caparica|1yz|198|m|al
+CASA DO LAGO|mr|||Rua Rua Silenas 12|2820-569|União das freguesias de Charneca de Caparica e Sobreda|1bi|1ow|m|al
+CASA DO FILIPE|ap|||Rua DOS CIPRESTES 68 2º ESQ|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1ce|1vb|m|al
+Exclusive-Apartmens Lisbon-Charneca de Caparica|ap|||Rua Rua Pinheiros 40 2º ESQ|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ek|1rr|m|al
+AROEIRA GARDENS GOLF & BEACH VILLA|mr|||Rua Rua Almada Negreiros 61|2820-027|União das freguesias de Charneca de Caparica e Sobreda|1fg|1p5|m|al
+POETS VILLA|mr|||Rua Rua Mário Casimiro 87|2820-655|União das freguesias de Charneca de Caparica e Sobreda|1oh|1o6|m|al
+VIVAVERDE|mr|||1ª Rua antonio quadros 14|2820-363|União das freguesias de Charneca de Caparica e Sobreda|1je|1pe|m|al
+Apartamento|ap|||2ª Rua Dos Pinheiros 30 R/C ESQ|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1eh|1ri|m|al
+Casa Capuchos|mr|||Estrada Nacional 10-1 724-A|2825-068|União das freguesias de Caparica e Trafaria|1wh|1dn|m|al
+Do Carmo Rodrigues|ap|||1ª Rua Padre Cruz ao Vale de Cavala 30B 1 Tras|2820-408|União das freguesias de Charneca de Caparica e Sobreda|1o0|1lb|m|al
+CASA DA CONCHA|ap|||Rua Rua Comandante Oliveira e Carmo 17 R/C a|2805-213|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas|22l|1tl|m|al
+Casa Marisol|mr|||1ª Rua Rua José Alvarez 11|2820-647|União das freguesias de Charneca de Caparica e Sobreda|1k8|1ph|m|al
+SUL VILLAGE|ap|||Rua QUINTINHA DA FOZ 38 R/C ESQ|2820-615|União das freguesias de Charneca de Caparica e Sobreda|1me|1o1|m|al
+Casa das Buganvilias|mr|||1ª Rua Rua das Buganvilias 21||União das freguesias de Charneca de Caparica e Sobreda|1e1|1t5|m|al
+ESTRELA DO LITORAL BEACH HOUSE|mr|||Estrada Estrada Fonte da Telha 5 ATRAS 181|2825-494|Costa da Caparica|1s0|1dj|m|al
+SUNNY MARISOL|ap|||Rua Rua António Sardinha 8 1º DIREITO|2820-365|União das freguesias de Charneca de Caparica e Sobreda|1jg|1q0|m|al
+CASA LINA|mr|||Rua Rua Josefa de Óbidos 5|2820-495|União das freguesias de Charneca de Caparica e Sobreda|1p5|1m0|m|al
+TRAFARIA GARDEN BEACH APARTMENTS|ap|||Avenida Avenida Bulhão Pato 65 R/C ESQ|2825-846|União das freguesias de Caparica e Trafaria|23a|1ay|m|al
+REBELSARDINE|mr|||Rua Rua Lírios ao Pinhal dos Medos 4|2820-650|União das freguesias de Charneca de Caparica e Sobreda|1jl|1mw|m|al
+HOLIDAY´S HOUSE|ap|||Rua VIEIRA DO MINHO 13 1º  ESQ|2820-630|União das freguesias de Charneca de Caparica e Sobreda|1k9|1oa|m|al
+Mimosa|mr|||Rua Rua Fernando Pessoa 2|2820-065|União das freguesias de Charneca de Caparica e Sobreda|1f0|1s7|m|al
+FAMILY IN|ap|||Rua Rua Basílio Teles 9 1º ESQ|2820-404|União das freguesias de Charneca de Caparica e Sobreda|1oa|1kg|m|al
+FAMILY VILA 5 MIN FROM BEACH byHOST-POINT|mr|||Travessa Travessa Venceslau de Morais 1|2820-018|União das freguesias de Charneca de Caparica e Sobreda|1nk|1j0|m|al
+Residencial Golf View|ap|||Rua Rua Ciprestes 6 2 Esq|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1dp|1uk|m|al
+Residencial Golf Gardens|ap|||Rua Rua Pinheiros 162 R/Ch Dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1e9|1ub|m|al
+Cosy Home Near the Sea|mr|||Rua Rua da Brieira 49 - -|2820-292|União das freguesias de Charneca de Caparica e Sobreda|1mk|1ls|m|al
+MELY HOUSE|ap|||Avenida Avenida Liberdade 42 1º DTº|2825-861|União das freguesias de Caparica e Trafaria|23b|1aq|m|al
+Apartment Golf II|ap|||Rua Rua Pinheiros 148 2º Esq|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ej|1u3|m|al
+Beach House|mr|||Rua Mario Casimiro 11|2820-001|União das freguesias de Charneca de Caparica e Sobreda|1ok|1lo|m|al
+Qta Brieira|ap|||Rua Rua Interior 41|2820-414|União das freguesias de Charneca de Caparica e Sobreda|1mh|1lv|m|al
+Palmtree Vila|mr|||1ª Rua Rua Vieira da silva 46|2820-137|União das freguesias de Charneca de Caparica e Sobreda|1g1|1pi|m|al
+LITTLE BOOMLAND|mr|||Estrada  ESTRADA NACIONAL 377/1 QUINTA DOS MORGADOS|2825-836|União das freguesias de Caparica e Trafaria|21s|1el|m|al
+Villa Cisne|mr|||Rua Rua Jasmim 12|2820-559|União das freguesias de Charneca de Caparica e Sobreda|1d2|1ti|m|al
+LISBON GOLF AND BEACH VILLA|mr|||Rua Rua Soeiro Pereira Gomes 65|2820-388|União das freguesias de Charneca de Caparica e Sobreda|1i9|1q9|m|al
+Aroeira|ap|||Rua Rua Ciprestes 42 1º Esq.|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1cw|1uz|m|al
+Vista Incrível|ap|||Rua dos Ciprestes 52 2 esquerdo|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1cp|1v3|m|al
+A Casinha de Férias|ap|||Praceta Praceta Fernando Gil 6 R/C D|2825-078|União das freguesias de Caparica e Trafaria|1wq|1ii|m|al
+Aroeira-Apartment Golf Beach|ap|||Rua Rua Ciprestes 76 2º dto.|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1c8|1v5|m|al
+Coincidencia Aroeira 2|ap|||Rua Rua Pinheiros 28 r/c dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ef|1rh|m|al
+Moradia com Piscina Costa da Caparica|mr|||Rua Rua Andorinhas 35|2820-398|União das freguesias de Charneca de Caparica e Sobreda|1m6|1ka|m|al
+Casa 86|mr|||Estrada do Robalo 86|2825-112|União das freguesias de Caparica e Trafaria|1ti|1fa|m|al
+Beautiful House in Caparica|mr|||Rua Rua Professor Egas Moniz 48|2820-176|União das freguesias de Charneca de Caparica e Sobreda|1ox|1m9|m|al
+Villa Charneca|mr|||Rua Rua Miguel Bombarda 35|2820-183|União das freguesias de Charneca de Caparica e Sobreda|1nl|1ji|m|al
+INSPIRAMAR GUEST HOUSE RELAXING & REBIRTHING|ap|||Rua Rua Manuel de Agro Ferreira 83 3º c|2825-362|Costa da Caparica|1x9|1a3|m|al
+Casa Del Rey|ap|||Estrada Estrada Poço Novo 9 1 ESQ|2820-427|União das freguesias de Charneca de Caparica e Sobreda|1lx|1ms|m|al
+Graça Alves|mr|||Rua Rua Antunes da Silva 51|2820-448|União das freguesias de Charneca de Caparica e Sobreda|1t9|1o4|m|al
+Villa Aroeira|mr|||Rua Rua Jorge de Sena 32|2820-085|União das freguesias de Charneca de Caparica e Sobreda|1g4|1on|m|al
+Caparica Beach House|ap|||Rua Rua António Quadros 2 1 A|2820-363|União das freguesias de Charneca de Caparica e Sobreda|1jh|1pm|m|al
+Arriba Beach & Country Villa|mr|||Rua Rua Teixeira de Pascoais 22|2820-160|União das freguesias de Charneca de Caparica e Sobreda|1p5|1j6|m|al
+ÉLIA|mr|||Rua Rua Francisco Valença 13|2820-078|União das freguesias de Charneca de Caparica e Sobreda|1dy|1oa|m|al
+PINHEIROS IV|ap|||Rua Rua Pinheiros 172 2º ESQ|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1e1|1u9|m|al
+Caparica Apartment|ap|||Rua Rua Almada 69 1 F|2825-462|Costa da Caparica|1x4|1ac|m|al
+Penthouse Bellevue|ap|||Avenida Avenida 25 de Abril de 1974 5 19 esq|2800-300|União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas|275|1y6|m|al
+Atlantic Surf Home|ap|||Rua Rua Manuel de Agro Ferreira 89 3º A|2825-364|Costa da Caparica|1xb|1a8|m|al
+Villa Bambu|mr|||Rua Rua dos Lótus 14|2820-541|União das freguesias de Charneca de Caparica e Sobreda|1d0|1q4|m|al
+Ana Luisa Cerqueira Ribeiro|ap|||Travessa Travessa Fernanda Alves 1 2 dt|2820-549|União das freguesias de Charneca de Caparica e Sobreda|1rl|1jr|m|al
+Apartment Pedro|ap|||Rua Rua Pinheiros 146 1º Dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1el|1u2|m|al
+Apartment zum Überwintern in Portugal|ap|||Rua Rua Ciprestes 30 2º Dto|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1d6|1uu|m|al
+TripGeo Pinhal da Aroeira Villa|mr|||Rua Rua Casal 29|2820-054|União das freguesias de Charneca de Caparica e Sobreda|1h5|1pg|m|al
+Amor & Mar|mr|||Praceta Praceta Dinis Dias 20|2825-049|União das freguesias de Caparica e Trafaria|1vu|1ii|m|al
+Apartament Mumu|ap|||Rua Rua Pinheiros 36 R/C Dtº|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ej|1rm|m|al
+ISIS's APARTMENT|ap|||Rua Rua Jerónimo Dias 8A R/C D|2825-466|Costa da Caparica|1x6|1ae|m|al
+Amazing Leisures - Little Leisure House|mr|||Avenida Avenida Sacadura Cabral 151|2820-658|União das freguesias de Charneca de Caparica e Sobreda|1ek|1ok|m|al
+Holiday Home|mr|||Rua Rua Padre Cruz 15|2820-301|União das freguesias de Charneca de Caparica e Sobreda|1nt|1mi|m|al
+Corner House|mr|||Rua Rua 27 de Julho 6|2825-895|União das freguesias de Caparica e Trafaria|23e|1af|m|al
+Basquinveste AL|mr|||Rua Rua Presidente Arriaga 8|2820-401|União das freguesias de Charneca de Caparica e Sobreda|1of|1lc|m|al
+Casa Ourives|mr|||Rua Rua Tojo 48|2820-571|União das freguesias de Charneca de Caparica e Sobreda|1b5|1or|m|al
+Apartment  Sea & GolfView|ap|||Rua Rua Ciprestes 56 1º Esq|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1cm|1v4|m|al
+Villa Praia Golfe|mr|||Rua Rua Buganvílias 23|2820-554|União das freguesias de Charneca de Caparica e Sobreda|1e3|1t4|m|al
+Comfortable near the Beach|mr|||Rua Rua Marco Cabaço 10|2820-644|União das freguesias de Charneca de Caparica e Sobreda|1ol|1ma|m|al
+Villa Marille|mr|||Rua Rua Cidade de Faro 6|2820-350|União das freguesias de Charneca de Caparica e Sobreda|1l6|1rc|m|al
+Casa Mar & Sol|mr|||Rua Rua Ramada Curto 18|2820-234|União das freguesias de Charneca de Caparica e Sobreda|1ry|1kd|m|al
+Nanda's Beach House|ap|||Rua Rua Almada 63 r/chão Esquerdo|2825-462|Costa da Caparica|1x2|1a8|m|al
+Moradia Aroeira Férias|mr|||Rua Rua Tomás de Melo 2|2820-136|União das freguesias de Charneca de Caparica e Sobreda|1fi|1q5|m|al
+JOÃO ANTONIO CORDEIRO DA SILVA COELHO|ap|||Rua Rua Manuel de Agro Ferreira 68 2º FRT|2825-362|Costa da Caparica|1x9|1a7|m|al
+AROEIRA I|ap|||Praceta Praceta José Marques Abreu 6 2 ESQ|2820-092|União das freguesias de Charneca de Caparica e Sobreda|1e8|1p9|m|al
+BLZ - BAMBUS LAGOA ZEN|mr|||Rua Rua Pinheirinho 39|2820-257|União das freguesias de Charneca de Caparica e Sobreda|1lw|1ni|m|al
+Mar & Sol Pool House|mr|||Rua Rua Avelino Cunhal 12|2820-046|União das freguesias de Charneca de Caparica e Sobreda|1jc|1o1|m|al
+CASA MATHILDE|ap|||Rua Manuel de Agro Ferreira 72 3 FRT|2825-362|Costa da Caparica|1xa|1ab|m|al
+VILLA ANITTA|mr|||Rua Rua Maria Matos 40|2820-502|União das freguesias de Charneca de Caparica e Sobreda|1mu|1ok|m|al
+Shanti House|mr|||Rua Rua António Soares 40|2820-039|União das freguesias de Charneca de Caparica e Sobreda|1iv|1nz|m|al
+Sol Costa Beach House|mr|||Rua Rua 5|2825-412|Costa da Caparica|1sh|1d3|m|al
+Villa Mena|mr|||Rua Rua Luís de Camões 8|2820-147|União das freguesias de Charneca de Caparica e Sobreda|1sy|1jb|m|al
+8454 - Rua da Capela, nO 9 (lote 28), 210|mr|||Rua Rua Capela 9 (lote28)  210|2820-252|União das freguesias de Charneca de Caparica e Sobreda|1o7|1os|m|al
+Atlanticwaterside|mr|||Rua Rua Bica 23|2820-142|União das freguesias de Charneca de Caparica e Sobreda|1rt|1j1|m|al
+Eolusa - Aroeira|ap|||Rua Rua Pinheiros 152 1 Esquerdo|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1eh|1u6|m|al
+Funny Beach House|ap|||Rua Rua Manuel de Agro Ferreira 91 2º D|2825-361|Costa da Caparica|1xb|1aa|m|al
+Aroeira|mr|||Avenida Avenida Egas Moniz 33|2820-062|União das freguesias de Charneca de Caparica e Sobreda|1da|1na|m|al
+Trafahouses|ap|||Estrada Nacional Estrada Nacional 377-1 27 2 esq|2825-871|União das freguesias de Caparica e Trafaria|22c|1bh|m|al
+Aroeira by the sea & golf apartment near lisboa|ap|||Rua Rua dos Pinheiros 24 1.º Dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ed|1re|m|al
+Hoso 43|mr|||Rua Rua Manuel de Agro Ferreira|2825-363|Costa da Caparica|1wu|18w|m|al
+Alojamento Mobilado para Turistas|mr|||Rua Rua 25 de Abril 26|2820-492|União das freguesias de Charneca de Caparica e Sobreda|1qd|1k1|m|al
+Solmar Villa|mr|||Rua Rua Solmar 13|2820-357|União das freguesias de Charneca de Caparica e Sobreda|1mb|1pa|m|al
+Casa Charneca|mr|||Rua Rua Beatriz Costa 34|2820-143|União das freguesias de Charneca de Caparica e Sobreda|1tm|1hs|m|al
+Marisol Sunset|mr|||Rua Rua Colina 10|2820-341|União das freguesias de Charneca de Caparica e Sobreda|1l5|1rg|m|al
+A casa da Ana e do Vasco|mr|||Avenida Avenida Dom Afonso Henriques 10A|2820-026|União das freguesias de Charneca de Caparica e Sobreda|1gr|1pq|m|al
+Cristina Maria Dos Anjos  Santos|ap|||Rua Rua Brieira 25|2820-292|União das freguesias de Charneca de Caparica e Sobreda|1mm|1lz|m|al
+Olivier Apartments - AlmAro6|mr|||Praceta Praceta Mário Cesariny 6|2820-053|União das freguesias de Charneca de Caparica e Sobreda|1g6|1ss|m|al
+Casa Marisol|ap|||Rua Rua Manuel Fevereiro 5 1 D|2820-383|União das freguesias de Charneca de Caparica e Sobreda|1j8|1pk|m|al
+Apartament Golf|ap|||Rua Rua Pinheiros 132 2 Esq|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ew|1u0|m|al
+Moradia Famliar Vila Aroeira|mr|||Rua Rua Begónias 14|2820-534|União das freguesias de Charneca de Caparica e Sobreda|1d8|1qo|m|al
+Casa do pinhal|mr|||Rua Rua José Escada 16|2820-087|União das freguesias de Charneca de Caparica e Sobreda|1gl|1pd|m|al
+Bunker11 Surfhouse|qt|||Rua Rua Antero de Figueiredo 11|2820-269|União das freguesias de Charneca de Caparica e Sobreda|1ri|1mf|m|al
+Casa de São Cristovão|mr|||Azinhaga Azinhaga Robalo|2825-112|União das freguesias de Caparica e Trafaria|1t9|1ft|m|al
+VIVENDA FÁTIMA|mr|||Rua Rua Fernando de Almeida 13|2825-123|União das freguesias de Caparica e Trafaria|1vt|1hu|m|al
+Aroeira garden|mr|||Rua Rua José Escada 20|2820-087|União das freguesias de Charneca de Caparica e Sobreda|1gj|1pf|m|al
+Studio Viaggio|ap|||Rua Rua Quintinha da Foz 34 RC DTO|2820-307|União das freguesias de Charneca de Caparica e Sobreda|1me|1nw|m|al
+CAPUCHOS TERRASSE|mr|||Rua Rua Estrelinha 6A e 6B R/C|2825-112|União das freguesias de Caparica e Trafaria|1w1|1ez|m|al
+Appartement Pinheiros|ap|||Rua Rua Pinheiros 42 1º Dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ek|1rt|m|al
+Casal Arriba|mr|||Rua Rua Foz do Rego Casal Arri|2820-144|União das freguesias de Charneca de Caparica e Sobreda|1rl|1h8|m|al
+Aroeira|mr|||Rua Fernando Calhau 8|2820-128|União das freguesias de Charneca de Caparica e Sobreda|1g5|1sz|m|al
+Apartamento Golf & Beach|ap|||Rua Rua Ciprestes 52 1 Dto.|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1cp|1v2|m|al
+Villa Rouault|mr|||Rua Rua Joaquim Bravo 49|2820-084|União das freguesias de Charneca de Caparica e Sobreda|1g4|1pn|m|al
+Villa Riverside|mr|||Rua Rua Vieira da Silva 48|2820-137|União das freguesias de Charneca de Caparica e Sobreda|1fz|1pk|m|al
+Caparica Beach Villa|mr|||Rua Rua Bica 5|2820-142|União das freguesias de Charneca de Caparica e Sobreda|1s5|1ix|m|al
+AROEIRA II|ap|||Rua Rua Ciprestes 54 2.º  ESQ.º|2820-555|União das freguesias de Charneca de Caparica e Sobreda|1cn|1v3|m|al
+The Green Ladybug's House|ap|||Rua Rua Pinheiros 96 RDC DIREITO|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f2|1t4|m|al
+Aroeira Bliss|ap|||Rua Rua Pinheiros 108 1 dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1f6|1te|m|al
+AROEIRA LISBON VILA GOLF & BEACH|mr|||Rua Rua Figueiredo de Bastos 10/11|2820-036|União das freguesias de Charneca de Caparica e Sobreda|1h1|1qx|m|al
+Vila Sol|mr|||Azinhaga Azinhaga Robalo 1|2825-112|União das freguesias de Caparica e Trafaria|1ur|1fc|m|al
+Toca do Lobo|mr|||Rua Rua São Francisco|2820-209|União das freguesias de Charneca de Caparica e Sobreda|1n8|1kj|m|al
+AL|mr|||Avenida Avenida Ilha da Madeira 18 e 18A|2820-077|União das freguesias de Charneca de Caparica e Sobreda|1i3|1ra|m|al
+LP11_HOUSES|ap|||Rua Rua Almada 63 R/c  Dt. F|2825-462|Costa da Caparica|1x2|1a7|m|al
+aroeira/pinheiros|ap|||Rua Rua Pinheiros 14 R/C dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1e9|1r6|m|al
+Botequim House|mr|||Rua Rua Emília Eduarda 4|2820-593|União das freguesias de Charneca de Caparica e Sobreda|1t5|1i8|m|al
+Cozy House|mr|||Rua Rua Direita Às Quintinhas 23|2820-303|União das freguesias de Charneca de Caparica e Sobreda|1mw|1oq|m|al
+Mar & Golf|ap|||Rua Rua Pinheiros 68 1º Dto|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1et|1sf|m|al
+Surf Getaway Caparica|ap|||Rua Rua Manuel da Fonseca 5 2 Frente|2820-381|União das freguesias de Charneca de Caparica e Sobreda|1jb|1pw|m|al
+Villa Sassi|mr|||Rua Rua Carlos de Oliveira 16|2820-051|União das freguesias de Charneca de Caparica e Sobreda|1g9|1o2|m|al
+GuestHouse Ruceel Aroeira|mr|||Travessa Travessa Pedro Álvares Cabral 5|2820-112|União das freguesias de Charneca de Caparica e Sobreda|1dy|1pj|m|al
+David Loïc Caillouey Coelho|mr|||Largo Largo Pescadores 55B|2825-486|Costa da Caparica|1cd|1kv|m|al
+Villa Paraiso da Caparica|mr|||Rua Rua Círio 10|2820-144|União das freguesias de Charneca de Caparica e Sobreda|1rt|1hr|m|al
+Vila do Jasmim, Herdade da Aroeira|mr|||Rua Rua Jasmim 6 e 6A|2820-559|União das freguesias de Charneca de Caparica e Sobreda|1d3|1t3|m|al
+Aroeira Golf & Beach House|ap|||Rua Rua Pinheiros 148 R/C Esq|2820-567|União das freguesias de Charneca de Caparica e Sobreda|1ek|1u3|m|al
+Casa Praia|ap|||Praceta Praceta Manuel Toucinho 1 1 F|2825-473|Costa da Caparica|1xg|1ap|m|al
+GAL Caparica House|mr|||Avenida Avenida Eira 8  Lt 65|2820-240|União das freguesias de Charneca de Caparica e Sobreda|1pr|1jc|m|al
+Imóvel - PADAMU - AREIAS|mr|||Rua Rua Areias 33|2820-005|União das freguesias de Charneca de Caparica e Sobreda|1od|1jb|m|al
+DDinis|ap|||Rua Rua Pedro Costa 1208 1º direito|2820-185|União das freguesias de Charneca de Caparica e Sobreda|1m3|1mx|m|al
+Villa da Oliveira|mr|||Rua Rua Margaridas 14|2820-563|União das freguesias de Charneca de Caparica e Sobreda|1a5|1ph|m|al
+Santi's Place|mr|||Rua Rua Adriano Correia de Oliveira 71|2820-023|União das freguesias de Charneca de Caparica e Sobreda|1fi|1pq|m|al

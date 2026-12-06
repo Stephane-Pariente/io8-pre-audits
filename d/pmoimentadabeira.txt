@@ -1,4 +1,5 @@
 @pmoimentadabeira|40.8|-7.8|pt|Moimenta da Beira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Verdeal|h|3|34|Quinta do Verdeal|3620-000|Arcozelos|1a7|1jw
 Solar Dos Correia Alves|th||11|TERREIRO DAS FREIRAS|3620-356|Moimenta Da Beira|1ee|1gk
 Moinho d'Antoninha|cc||10|LUGAR DO CABEÇO DE LEBRAIS|3620-198|Leomil|1bt|16d
@@ -12,3 +13,8 @@ Hôtel (nom non renseigné)|h||||||aj|i6|mo
 Motel (nom non renseigné)|mo||||||1cr|1gc|mo
 Motel (nom non renseigné)|mo||||||1cu|1g8|mo
 Parque de Campismo Barragem do Vilar|cp|3||Parque de Campismo da Barragem do Vilar|3620-521|Vilar|1fr|205|m
+Pico do Meio Dia|mh|||Avenida 25 de Abril 95|3620-304|Moimenta da Beira|1fc|1ek||al
+Residencial Novo Horizonte|mh|||Avenida Doutor Francisco Sá Carneiro 6|3620-305|Moimenta da Beira|1ct|1gf||al
+Casa de Paradussa|mh|||Rua  Rua Firmino Ribeiro 6|3620-200|Leomil|1h0|xy||al
+Maria Alice Mendes dos santos Serralheiro|mr|||Avenida 25 de Abril 148|3620-304|Moimenta da Beira|1f0|1ev|m|al
+Quartinho da Tia Dulce|ap|||Rua Cruzamento Paraduça|3620-168|Leomil|1ho|10m|m|al

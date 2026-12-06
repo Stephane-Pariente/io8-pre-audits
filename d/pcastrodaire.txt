@@ -1,11 +1,12 @@
 @pcastrodaire|40.7|-8.1|pt|Castro Daire
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Palace Hotel & SPA Asturias|h|4|110|Termas do Carvalhal|3600-398|União Das Freguesias De Mamouros, Alva E Ribolhos|16e|19x
 Hotel Montemuro|h|3|81|Termas do Carvalhal - Mamouros - Castro Daire|3600-398|União Das Freguesias De Mamouros, Alva E Ribolhos|165|19t
 Casa Campo das Bizarras|ag||10|Rua da Capela, 20- Fareja|3600-271|Castro Daire|1kx|1fp
 Quinta da Rabaçosa|cc||9|Quinta da Rabaçosa|3600-430|Mões|1dy|1sq
 Souto Villa|cc||6|Rua São Martinho  nº 6. Souto Alva|3600-030|União Das Freguesias De Mamouros, Alva E Ribolhos|19j|13h
 Casa do Arco|cc||5|Rua da Mocidade, Travessa 25 de Abril, Cimo de Aldeia - Mezio|3600-401|União Das Freguesias De Mezio E Moura Morta|26d|1l8
-Quinta de Cerdeiró|cc||5|Rua do Barreiro - Quinta de Cerdeiró|3600-430|Mões|174|1m9
+Quinta de Cerdeiró|cc||5|Rua do Barreiro - Quinta de Cerdeiró|3600-430|Mões|174|1m9|
 Casa Carolina|cc||4|Rua do Poço Ribeiro n.º 64|3600-563|Pinheiro|1oy|wz
 Aldeia Turística do Codeçal - Casa Marie Silvia Juan|cc||3|Codeçal|3600-372|Gosende|2cq|1g6
 Casa de São João|cc||3|Rua de São João, 16-A - Monteira|3600-475|Monteiras|1zi|1w0
@@ -20,3 +21,15 @@ Albergue de Ribolhos|ah||||||1eb|1bt|o
 Vitoria|h|||Avenida General Humberto Delgado 54|3600-187||1jw|1ab|o
 Casa Estevão|ap||||||1gg|lc|mo
 Casa dos Pobres|ch|||Rua Central 242|3600-559||1q7|xy|mo
+Pouso da Serra|mh|||1ª Rua Rua do Corgo 41|3600-270|Castro Daire|1qr|1hq||al
+Alojamento Local Jorge Galinheiro|mh|||Avenida Central 1433|3600-398|União das freguesias de Mamouros, Alva e Ribolhos||||al
+Residencial A Carvalha|mh|||Rua  Canos de Ferro 105|3600-105|Castro Daire||||al
+Residencial Vitoria|mh|||Avenida Avenida General Humberto Delgado 60 1º|3600-187|Castro Daire||||al
+Isabel do Couto - casa de charme|mh|||Largo Largo São Pedro 3|3600-186|Castro Daire||||al
+Vila Nazaré|mh|||Rua Rua Vale 2|3600-041|Mões||||al
+Albergue de Mões - Casa do Ladrilho|mh|||Avenida Avenida Principal 142|3600-430|Mões||||al
+Alojamento Guerreiro|mh|||Rua Forca 41|3600-430|Mões||||al
+QUINTA DA MALHADA|mr|||Quinta Quinta da Malhada|3600-054|Cabril|201|1p|m|al
+Casa Camelia|mr|||1ª Rua Rua S. Sebastião 1|3600-598|União das freguesias de Reriz e Gafanhão|1m2|oe|m|al
+CRISTIANE ALMEIDA|mr|||Rua CUTELO|3600-373|Gosende|2f3|1at|m|al
+Abrigo do Mezio - Country House|mr|||Rua Rua Principal 22|3600-405|União das freguesias de Mezio e Moura Morta|25j|1ss|m|al

@@ -1,4 +1,5 @@
 @paveiro|40.5|-8.8|pt|Aveiro
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Meliá Ria Hotel & Spa|h|4|128|Cais da Fonte Nova, Lote 5|3810-200|União Das Freguesias De Glória E Vera Cruz|12h|172
 Hotel Imperial|h|3|101|Rua Dr. Nascimento Leitão|3810-108|União Das Freguesias De Glória E Vera Cruz|12t|14x
 Hotel Afonso V|h|3|96|Rua Dr. Manuel das Neves, 65|3810-101|União Das Freguesias De Glória E Vera Cruz|124|16h
@@ -17,10 +18,10 @@ Hotel do Alboi|h|4|16|Rua da Liberdade nº 14|3810-126|União Das Freguesias De 
 Hotel*  Palmeira|h|1|15|Rua da Palmeira 7-11|3800-239|União Das Freguesias De Glória E Vera Cruz|13q|14k
 Galeria suite Hotel|h|2|12|Rua José Estêvão, nº 23|3800-202|União Das Freguesias De Glória E Vera Cruz|13e|14o
 Hotel das Salinas|h|3|9|Rua da Liberdade, nº 10 Glória|3810-126|União Das Freguesias De Glória E Vera Cruz|130|13r
-A Talha|ah||||||15r|1h6|o
+A Talha|mh||||||15r|1h6|o
 Aveiro Inn|mh|||Avenida Araújo e Silva 49|3810-049||11m|15b|o
 Aveiro Mizu|mh|||Rua de São Roque 13|||14e|14p|o
-Baga de Sal Wine Guesthouse|mh|||Rua do Gravito 11|3800-196||13v|15h|o
+Baga de Sal Wine Guesthouse|ah|||Rua do Gravito 11|3800-196||13v|15h|o
 Casa do Mercado|mh|||Cais dos Boitrões 7|3800-259||13r|145|o
 Dona Dolores House|mh|||Avenida Doutor Lourenço Peixinho 209|||140|17s|o
 Dormidas Ferro|mh||||||13l|14f|o
@@ -43,3 +44,72 @@ Condomínio Vera Cruz|ap|||Rua Dr. Arlindo Vicente|3800-260||13m|182|mo
 Maison d'hôtes (nom non renseigné)|mh||||||yx|1dr|mo
 Ninho do Sal|ch||||||14l|11n|mo
 Parque de Campismo e Caravanismo Orbitur S.Jacinto|cp|||EN 327, km 20 - S. Jacinto|3800-901|São Jacinto|1ka|n2|m
+Urban City|mh|||Rua Mercadores 24|3800-225|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Rossio Logde|mh|||Rua Tricanas 5|3800-272|União das freguesias de Glória e Vera Cruz||||al
+Welcome In Suites e Hostel|mh|||Avenida Doutor Lourenço Peixinho 115-119|3800-166|União das freguesias de Glória e Vera Cruz||||al
+Hospedaria Familiar|mh|||Rua Agostinho Pinheiro 19 1º esquerdo|3800-095|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Rossio Hostel, Lda|ah|||Rua João Afonso 1|3800-198|União das freguesias de Glória e Vera Cruz||||al
+Pensão Ferro - Alojamento Local|mh|||Rua Tenente Rezende 30|3800-220|União das freguesias de Glória e Vera Cruz||||al
+Residencial Sta Joana|mh|||Avenida Doutor Lourenço Peixinho 277 1º|3800-168|União das freguesias de Glória e Vera Cruz||||al
+Estrela Palace|mh|||Rua José Estevão 4|3800-201|União das freguesias de Glória e Vera Cruz||||al
+AVEIRO.train.STUDIOS|mh|||Avenida Avenida Lourenço Peixinho 239|3800-168|União das freguesias de Glória e Vera Cruz||||al
+Harbour49 - Flats & Suites|mh|||Rua Rua Tenente Rezende 47|3800-269|União das freguesias de Glória e Vera Cruz||||al
+AVEIRO ROSSIO BED & BREAKFAST|mh|||Rua Rua Velas 20|3800-274|União das freguesias de Glória e Vera Cruz||||al
+Apartamento Rua Infante D. Henrique|mh|||Rua Rua Infante Dom Henrique 13 1 esquerdo|3810-121|União das freguesias de Glória e Vera Cruz||||al
+Aveiro White House|mh|||Avenida Avenida Doutor Lourenço Peixinho 346|3800-163|União das freguesias de Glória e Vera Cruz||||al
+HOSTEL CIDADE AVEIRO|mh|||Rua Rua Príncipe Perfeito 18|3810-151|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Panoramic|mh|||Avenida Avenida Doutor Lourenço Peixinho|3800-165|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Central It´s ALL There|mh|||Rua Rua José Estevão 80 2|3800-201|Eixo e Eirol||||al
+Residência Blue|mh|||Rua Rua Capitão Souza Pizarro 70|3810-076|União das freguesias de Glória e Vera Cruz||||al
+Green House|mh|||1ª Rua Rua do Gravito 7 1º|3800-196|União das freguesias de Glória e Vera Cruz||||al
+Guest House Menina da Ria|ah|||Rua Rua Clube dos Galitos 21|3810-085|União das freguesias de Glória e Vera Cruz||||al
+Casa Verde|mh|||Rua Rua Antónia Rodrigues 67A Apenas r/c|3800-103|União das freguesias de Glória e Vera Cruz||||al
+Stay in Aveiro|mh|||Rua Rua Almirante Cândido dos Reis 129|3800-099|União das freguesias de Glória e Vera Cruz||||al
+A CASA DA TI LAURA 2|mh|||Rua Rua Direita da Escola 34/36|3800-555|Esgueira||||al
+Family House|ah|||Rua Rua Luís Cipriano 21|3810-128|União das freguesias de Glória e Vera Cruz||||al
+Casinha do Rossio|mh|||Rua Rua Velas 4A R/ch|3800-274|União das freguesias de Glória e Vera Cruz||||al
+Casa das Três Águias|mh|||Rua Rua Ribeira 53-55|3800-631|Cacia||||al
+Urban Suites|mh|||Avenida Avenida Doutor Lourenço Peixinho 220 1º|3800-161|União das freguesias de Glória e Vera Cruz||||al
+Quatro Anas "Casa" Hostel|ah|||Avenida Avenida 25 de Abril 39|3810-199|União das freguesias de Glória e Vera Cruz||||al
+CASA DA ESCOLA|mh|||Rua Rua Doutor Marques da Costa 57|3800-596|Cacia||||al
+Casa Irene|mh|||Rua Rua Manuel Firmino 11 2º|3800-213|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Train Guesthouse|mh|||Rua Rua Comandante Rocha e Cunha 135 1|3800-135|União das freguesias de Glória e Vera Cruz||||al
+CASA D'OLIVEIRA|mh|||Rua Rua Capela 5|3800-030|Esgueira||||al
+Amarras Guesthouse|mh|||Rua Rua Comandante Rocha e Cunha 76 1º|3800-134|União das freguesias de Glória e Vera Cruz||||al
+BLUE SALINAS SUITES|mh|||Rua Rua José Estêvão 84|3800-201|União das freguesias de Glória e Vera Cruz||||al
+Garden Hostel|ah|||Rua Rua Direita 356 1|3810-003|Aradas||||al
+VIC AVEIRO ARTS HOUSE|mh|||Rua Rua Príncipe Perfeito 14 2º|3810-151|União das freguesias de Glória e Vera Cruz||||al
+Gelfa Camping Atividades Trística|mh|||Avenida Avenida Doutor Lourenço Peixinho 194 1|3800-160|União das freguesias de Glória e Vera Cruz||||al
+Pensão Central|mh|||Largo Largo Praça do Peixe 27|3800-243|União das freguesias de Glória e Vera Cruz||||al
+SOLDOURO TRAIN SUITES|mh|||Rua Rua Almirante Cândido dos Reis 154 1º e 2º|3800-097|União das freguesias de Glória e Vera Cruz||||al
+ST3 Urban|mh|||Rua Rua São Roque 13 1º||União das freguesias de Glória e Vera Cruz||||al
+Casa das Camélias|mh|||Rua Rua Loureiro 14|3810-127|União das freguesias de Glória e Vera Cruz||||al
+DUQUE DÁVILA 2|mh|||Avenida Avenida Doutor Lourenço Peixinho 240 A 1º|3800-165|União das freguesias de Glória e Vera Cruz||||al
+DUQUE DÁVILA 3|mh|||Avenida Avenida Doutor Lourenço Peixinho 240 A 2º|3800-165|União das freguesias de Glória e Vera Cruz||||al
+RUN Combatentes|mh|||Rua Rua Combatentes da Grande Guerra 119|3810-087|União das freguesias de Glória e Vera Cruz||||al
+Besmart Residence|mh|||Rua Rua Dom Jorge de Lencastre 21|3800-142|União das freguesias de Glória e Vera Cruz||||al
+Guest House DML|mh|||Rua Rua Doutor António Christo 27, 29|3800-152|União das freguesias de Glória e Vera Cruz||||al
+Avenida 83|mh|||Avenida Doutor Lourenço Peixinho 83 5 esq|3800-165|União das freguesias de Glória e Vera Cruz||||al
+São Roque Sweet Burgo|mh|||Travessa São Roque 8|3800-258|União das freguesias de Glória e Vera Cruz||||al
+PATIO AVEIRO 79|mh|||Avenida Doutor Lourenço Peixinho 79|3800-165|União das freguesias de Glória e Vera Cruz||||al
+PALACETE SUIT AVEIRO|mh|||Avenida Doutor Lourenço Peixinho 69|3800-165|União das freguesias de Glória e Vera Cruz||||al
+Casa da Granja|mh|||Rua 1º Visconde da Granja 45 R/C|3800-244|União das freguesias de Glória e Vera Cruz||||al
+RUN Castro Matoso|mh|||Rua Castro Matoso 15|3810-079|União das freguesias de Glória e Vera Cruz||||al
+Avenida Concept Studios|mh|||Rua Engenheiro Silvério Pereira da Silva 3 1º|3800-175|União das freguesias de Glória e Vera Cruz||||al
+Aveiro Maias Village - ALvaRosa|mh|||Rua Maritona 44|3810-868|Oliveirinha||||al
+D´AVILA PEIXINHO 180|mh|||Avenida do Doutor Lourenço Peixinho 180|3800-161|União das freguesias de Glória e Vera Cruz||||al
+Glicínias Guest House|mh|||Viela do Coroado n6 3 esquerdo|3810-415|Aradas||||al
+Casa Arte Nova do Rossio|mh|||Largo do Rossio 4||União das freguesias de Glória e Vera Cruz||||al
+Quinta Salinas|mh|||Rua do Futebol Clube Bom-Sucesso 22|3810-501|União das freguesias de Glória e Vera Cruz||||al
+Casa das Camarinhas|mh|||Rua 25 de Abril 49|3800-901|Esgueira||||al
+Magnolia Inn|ah|||Avenida de Araújo e Silva 49-53|3810-049|União das freguesias de Glória e Vera Cruz||||al
+Amazonic Boutique Inn|ah|||Rua Gustavo Ferreira Pinto Bastos 18|3810-119|União das freguesias de Glória e Vera Cruz||||al
+Villa Rossio|mh|||Travessa do Rossio 1|3800-247|União das freguesias de Glória e Vera Cruz||||al
+DAVILA PEIXINHO 204|mh|||Avenida do Doutor Lourenço Peixinho 204 1º andar|3800-167|União das freguesias de Glória e Vera Cruz||||al
+Casa Manel|mh|||Rua do Tenente Rezende 8|3800-269|União das freguesias de Glória e Vera Cruz||||al
+Cais 75|mh|||Cais dos Remadores Olímpicos 75|3800-256|União das freguesias de Glória e Vera Cruz||||al
+Casa dos Alecrins|mh|||Rua Doutor Lourenço Peixinho 12-14|3800-043|Esgueira||||al
+Lagoon Essence Suites|mh|||Rua José Afonso 64 1.2A|3800-438|União das freguesias de Glória e Vera Cruz||||al
+Liceu 123|mh|||Rua de São Sebastião 123 3 Esquerdo|3810-187|União das freguesias de Glória e Vera Cruz||||al
+Villa da Garça|mh|||Rua Doutor Marques da Costa 247-249|3800-596|Cacia||||al
+Puro São Jacinto|ap|||Rua Flores|3800-901|São Jacinto|193|k1|m|al

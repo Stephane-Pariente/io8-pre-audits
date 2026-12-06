@@ -1,4 +1,5 @@
 @pcampomaior|38.9|-7.2|pt|Campo Maior
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Flag Hotel Campo Maior|h|3|34|Av. dos Combatentes da Grande Guerra|7370-070|Nossa Senhora Da Expectação|vj|112
 Agro Turismo Monte Alto|ag||8|Herdade do Monte Alto|7370-191|Nossa Senhora Da Graça Dos Degolados|1dm|le
 OLÍVALE Hotel Rural|hr|4|8|Quinta dos Pavoes|7370-211|Nossa Senhora Da Expectação|nn|14e
@@ -17,3 +18,8 @@ VintageHouse|ap||1|Rua Doutor Luis Abranches 16A|||vi|104|mo
 Flor de Charme|ap|||Rua Visconde Seabra 21|7370-121||vd|zu|mo
 Parque de Campismo Rural Camping Os Anjos|cp|||Estrada da sra da saude 1179|7370-150|Nossa Senhora Da Expectação|ub|165|m
 Parque de Campismo de Campo Maior|cp|3||Estrada Regional 243, junto á albufeira do Caia|7370-200|São João Baptista|tt|j1|m
+Hospedaria Serrano|mh|||1ª Rua Rua de Badajoz 42|7370-099|Nossa Senhora da Expectação||||al
+Hospedaria "O Salão"|mh|||1ª Rua Rua dos Combatentes da Grande Guerra 32|7370-050|Nossa Senhora da Expectação||||al
+Casa da Vila|mh|||Rua de Portalegre 34|7370-096|Nossa Senhora da Expectação||||al
+SINGULARYS|mh|||Rua de Badajoz 42|7370-099|Nossa Senhora da Expectação||||al
+Moinho da Capela|mr|||Campo Rural|7370-000|São João Baptista|pa|lf|m|al

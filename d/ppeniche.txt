@@ -1,4 +1,5 @@
 @ppeniche|39.2|-9.6|pt|Peniche
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 MH Peniche|h|4|120|Av. Monsenhor Manuel Bastos Rodrigues de Sousa, s/nº|2520-206|Peniche|17o|1tv
 Hotel MH Atlântico Golf|h|4|115|Av. do Golfe - Praia da Consolação|2525-150|Atouguia Da Baleia|11h|1wh
 Star Inn Peniche|h|3|102|Estrada do Baleal|2520-206|Peniche|17x|1tl
@@ -14,30 +15,30 @@ A Coutada|hr|3|36|Quinta da Coutada - Atouguia da Baleia|2525-026|Atouguia Da Ba
 Hotel Rural Quinta do Juncal|hr|3|10|Estrada Nacional 114|2525-801|Serra D'El-Rei|11e|2h6
 Ocean Guest House|mh||5||||17m|1of|o
 Highway To Swell Motel|mh||4|Rua Casal dos Ninhos 12|2520-053||1b1|23m|o
-Friendly Peniche Apartment|mh||2|Rua António Maria de Oliveira 27|2520-288||17e|1o9|o
+Friendly Peniche Apartment|ap||2|Rua António Maria de Oliveira 27|2520-288||17e|1o9|o
 33Hostel|ah|||Rua Padre António Marcelino 33|2520-||19a|27p|o
 Baleal Zensations|mh|||Rua Camilo Castelo Branco 38 B|2520-119||19n|21a|o
 Casa d'Arriba|mh||||||yh|1ur|o
 Casa das Marés|mh|||Rua Raul Brandão|||1d7|200|o
 Casa do Campo|ah|||Largo Bispo de Mariana 5|2520-229||185|1ox|o
 Casa do Farol|mh||||||yg|1uw|o
-Consolaçao Pedramar|ah||||||yp|1vb|o
+Consolaçao Pedramar|mh||||||yp|1vb|o
 Forte São João Baptista|ah||||||1mr|oy|o
 Malacuna|ah||||||1aw|249|o
-Mercearia d'Alegria|h|||Travessa da Horta 2|2520-503||19x|1pt|o
+Mercearia d'Alegria|mh|||Travessa da Horta 2|2520-503||19x|1pt|o
 Nineteen|mh||||||18m|1p8|o
 O Forte|mh|||Rua José Estevão|||16y|1p7|o
 Paul&Maria Guest Home|mh||||||1ae|1q5|o
-Peniche Hostel backpackers|ah||||||18c|1pf|o
-Residencial Maciel|h|3||Rua José Estevão 38|2520-466||17g|1pc|o
+Peniche Hostel backpackers|ap||||||18c|1pf|o
+Residencial Maciel|mh|3||Rua José Estevão 38|2520-466||17g|1pc|o
 Residential Ossiano's|h||||||175|1pg|o
-Residência Aviz|h||||||182|1p8|o
-Rimavier|h||||||17c|1pb|o
+Residência Aviz|mh||||||182|1p8|o
+Rimavier|mh||||||17c|1pb|o
 Soul Surfcamp|ah||||||1bw|21m|o
-Supertubos Beach Hotel|ah|||Avenida do Mar 58|2525-150||zb|1vk|o
+Supertubos Beach Hotel|mh|||Avenida do Mar 58|2525-150||zb|1vk|o
 The Surfcastle|mh||||||1c0|21e|o
-The Wave Baleal|h||||||1cc|205|o
-Tree The Company|h|||Rua da Liberdade 6-8|2520-324||19z|1pj|o
+The Wave Baleal|mh||||||1cc|205|o
+Tree The Company|mh|||Rua da Liberdade 6-8|2520-324||19z|1pj|o
 WOT Hostel Peniche|ah||||||18i|1pk|o
 WestSide Guesthouse|mh|||Rua 1 de Maio 9|2520-267||1ag|1p8|o
 Saudade Peniche Apartment|ap||2|Rua da Saudade 1|2520-333||17o|1on|mo
@@ -49,3 +50,544 @@ Parque de Campismo Ferrel|cp|3||Rua do Cataló, Lugar do Ninho do Corvo|2520-141
 PenichePraia - Bungalows, Campers & Spa|cp|3||Estrada Marginal Norte|2520-605|Peniche|1ay|1lv|m
 Silvercoast-Apartments|ap|||Rua El-Rei D Dinis 58|2525-127||v1|21h|mo
 Stay Ferrel|ch||||||19p|25b|mo
+CAPTAIN'S LOG HOUSE|ah|||Avenida do Mar 142|2520-101|Ferrel|1bj|232||al
+SURF, POOL & TENNIS BALEAL HOUSE|mh|||Rua Rua Joaquim Barardo 49-D|2520-059|Ferrel|1ao|232||al
+Peniche Kite & Surf Camp|mh|||Avenida Mariano Calado 51|2520-225|Peniche|1am|1pq||al
+H2O guesthouse|mh|||Rua Joaquim Barardo 7|2520-059|Ferrel|1bc|22z||al
+CASA GICO|mh|||Rua Joaquim António de Aguiar 54 - 56 1.º|2520-457|Peniche|17m|1oo||al
+SWORDFISH ECO HOUSE|mh|||Rua Rua Salvador Franco 40|2520-489|Peniche|17j|1p8||al
+THE CAPITAL|mh|||Rua Rua José Estevão 45|2520-467|Peniche|17e|1pd||al
+ALOJAMENTO BALEAL À VISTA|mh|||Avenida Avenida Mar 117|2520-101|Ferrel|1bp|21z||al
+Peniche Surf Camp|ah|||Avenida do Mar 162|2520-101|Ferrel|1bp|22b||al
+Pequena Baleia - Alojamento Local|mh|||Rua dos Pescadores 8|2520-006|Ferrel|1cj|1zw||al
+FAZ AS PAZES|mh|||Rua Nossa Senhora Esperança 68|2525-476|Atouguia da Baleia|xm|205||al
+BALEAL GUEST HOUSE|ah|||Rua Rua Lagido 1|2520-195|Ferrel|1bm|231||al
+DIAMANTE AZUL|mh|||Rua Marquês de Pombal 44|2520-476|Peniche|17r|1p5||al
+NEXT LEVEL SURF CAMP|ah|||Rua Rua Sol 23|2525-351|Atouguia da Baleia|12e|1wd||al
+MARAZUL|mh|||Largo Padre José Cândido da Costa Leal 1|2525-810|Serra d'El-Rei|10c|2jb||al
+SURF ATLANTIC|mh|||Travessa Cruz das Almas 26|2520-060|Ferrel|1aa|21z||al
+YEY Atouguia da Baleia|mh|||Rua Rua Porta do Sol 5|2525-077|Atouguia da Baleia|12l|24d||al
+GO4SURF BEACH LOFTS|mh|||Travessa da Salva Vidas|2520-507|Peniche|19o|1qw||al
+PENICHE HOSTELBACKPAKERS|ah|||Rua Arquitecto Paulino Montez 6 1.º FRENTE|2520-293|Peniche|18c|1pg||al
+RESIDENCIA SÃO JOÃO|mh|||Rua Elias Garcia 8|2520-434|Peniche|17f|1pb||al
+Martin's Lodge|ah|||Rua Cidade de Seia 7 10.º D|2520-303|Peniche|17y|1si||al
+VILLA BERLENGA|mh|||Rua José Júlio 12|2525-325|Atouguia da Baleia|160|2ds||al
+MAKE IT COOL|mh|||Rua Por do Sol 2|2525-478|Atouguia da Baleia|wi|20m||al
+CASA BERLENGA À VISTA|mh|||Rua do Norte 12|2520-641|Peniche|1a8|1j1||al
+SURF HOUSE HELENA|mh|||Rua Casal dos Ninhos 3|2520-053|Ferrel|1ay|23u||al
+D. Inês de Castro|mh|||Estrada Nacional 114 75|2525-403|Atouguia da Baleia|123|278||al
+Ocean Side Lda|mh|||Rua Camilo Castelo Branco 38-B|2520-119|Ferrel|19n|21c||al
+ECO HOSTEL|ah|||Largo Largo Nossa Senhora Guia 3|2520-104|Ferrel|19i|26u||al
+Planet Surf Portugal|ah|||Rua Rua Cataló 65|2520-141|Ferrel|1bn|26d||al
+Nobu, Unipessoal LDA|mh|||Avenida do Mar 72|2520-205|Peniche|175|1pf||al
+RESIDENCIAL CRISTAL|mh|||Rua 1º de Dezembro 3|2520-264|Peniche|180|1ow||al
+ALOJAMENTO SÃO JOSÉ|mh|||Largo São José 5 1.º andar|2525-028|Atouguia da Baleia|12x|23r||al
+BOA ONDA GUEST HOUSE PENICHE|mh|||Rua Doutor Francisco Sá Carneiro Lote 1|2525-443|Atouguia da Baleia|yp|1vn||al
+A.R SURF HOUSE PENICHE|ah|||Rua Camilo Castelo Branco 51|2520-119|Ferrel|19r|21g||al
+PENICHE BLUE WAVE HOME|mh|||Rua Rua Luís de Camões 2|2525-351|Atouguia da Baleia|12t|1wl||al
+PENICHE BEACH HOSTEL|mh|||Avenida Mariano Calado 30 2.º ESQ. FRT|2520-225|Peniche|1ad|1qc||al
+CASA DA MALIA|mh|||Travessa Travessa Cruz das Almas 28|2520-060|Ferrel|1ab|21v||al
+POPULAR|mh|||Largo Ribeira 40|2520-619|Peniche|16u|1pg||al
+CASA DA PRAIA|mh|||Rua Floreiras 54  Direito|2525-150|Atouguia da Baleia|ze|1vm||al
+CASINHA DO SURF - BALEAL|mh|||Travessa Pedras Muitas 1-B R/Chão AC|2520-050|Ferrel||||al
+Casa Alegria by CosyCasa|mh|||Rua Alegria 41|2520-308|Peniche|1a0|1q3||al
+CASA DO BECO EDUARDO PEDRO|mh|||Beco Eduardo Pedro 49 1.º Esquerdo|2525-447|Atouguia da Baleia|ye|1v9||al
+DIAMANTE AZUL 2|mh|||Rua Rua Remos 11|2520-427|Peniche|16q|1ne||al
+José Luis dos Santos Serafim|mh|||Largo São Pedro 6 R/C Esquerdo|2520-234|Peniche||||al
+Freesurf Camp & Hostel|ah|||Rua Cataló 61-A|2520-141|Ferrel|1bi|269||al
+CASA DA FRANCESA|mh|||Avenida da Praia 90 2.º Direito|2525-431|Atouguia da Baleia|yl|1v1||al
+SUPERTUBOS HOUSE|mh|||Rua Luis de Camões 17|2525-351|Atouguia da Baleia|12j|1wo||al
+GREEN HOUSE|mh|||Rua Rua Casal dos Ninhos 4-A|2520-053|Ferrel|1b0|23s||al
+A CASA DOS PADRINHOS|mh|||Rua Nossa Senhora da Esperança 36|2525-476|Atouguia da Baleia|xu|1zt||al
+IN MY HOUSE BALEAL|mh|||Rua Rua Rio da Catrina 4|2520-197|Ferrel|18z|24s||al
+33 HOSTEL|ah|||Rua Rua Padre António Marcelino 33|2520-163|Ferrel|19a|27q||al
+LAGIDO ESTUDIOS|mh|||Avenida Avenida Mar 182|2520-101|Ferrel|1bw|21j||al
+Wellness24h|mh|||Rua Rua Angola 5|2525-221|Atouguia da Baleia|158|2eb||al
+HOUSE LOVELY&BLUE|mh|||Rua Rua Pôr do Sol 4 R/C|2520-008|Ferrel|1c9|200||al
+SILVER COAST BEACH RESIDENCE|mh|||Avenida Avenida Mar 123|2520-101|Ferrel|1bt|21k||al
+WEST SIDE|mh|||Rua Rua 1º de Maio 9|2520-267|Peniche|1ag|1p8||al
+BEE A GUEST|mh|||Rua Rua Luis Correia Peixoto 39|2520-556|Peniche|1al|1qh||al
+ALEX SURF HOSTEL|ah|||Rua Rua Pedras Muitas 21|2520-050|Ferrel|1bh|239||al
+ISAURA HOME|mh|||Rua Rua Afonso de Albuquerque 20||Peniche|178|1p6||al
+RIVERS HOUSE|mh|||Rua Rua Ouro 4|2525-058|Atouguia da Baleia|12e|24k||al
+Balili Surf House|mh|||Rua Dr Formosinho Sanches 18|2520-007|Ferrel|1ce|204||al
+Ó DA CASA|mh|||Rua RUA LATINO COELHO 34|2520-470|Peniche|17v|1p0||al
+PORTINHO DO MEIO|mh|||Rua Rua Vasco da Gama 75 1º FRT|2520-492|Peniche|178|1pg||al
+hello guest houses|mh|||Rua Rua 25 de Abril 76|2520-112|Ferrel|19t|24v||al
+ANANAS SURFHOUSE PENICHE - BALEAL|mh|||Rua Rua Joaquim Barardo 49_A|2520-059|Ferrel|1ap|232||al
+VISTA BERLENGA|mh|||Rua Rua Doutor Francisco Sá Carneiro 57 3.º Direito|2520-430|Peniche|18o|1mf||al
+BALEAL4SURF|mh|||Avenida Avenida do Mar 113 E|2520-101|Ferrel|1bn|227||al
+CASTAWAY GUEST HOUSE|ah|||Rua Rua das Quintinhas 20|2520-133|Ferrel|1a1|25o||al
+Casa do Bairro by CosyCasa|mh|||Rua Rendilheiras 21|2520-354|Peniche|1a6|1pz||al
+OCEANPEARL|mh|||Avenida Avenida Mar 121 R/C  B|2520-101|Ferrel|1bp|21o||al
+WolfHouse|mh|||Rua Rua Luís de Camões 32|2525-351|Atouguia da Baleia|127|1wl||al
+PENICHE SEA LEGEND|mh|||Rua Rua Marechal Gomes Freire de Andrade 27|2520-475|Peniche|17y|1oz||al
+RIVERS SURFCAMP|mh|||Estrada Nacional Estrada Nacional 114 13|2525-024|Atouguia da Baleia|140|20q||al
+PENICHE SURF CAMP - CASA DE PENICHE|mh|||Rua Rua Garrett 30|2520-441|Peniche|17q|1ot||al
+Supertubos West Surf|mh|||Rua Imaculado Coração de Maria 24|2525-351|Atouguia da Baleia|12d|1wf||al
+RUMA-LAND|mh|||Rua Rua Frei Domingos Sanches 19|2525-771|Atouguia da Baleia||||al
+CASASUPERTUBOS APART 1-8|mh|||Rua Rua 1º de Dezembro 9 a|2525-235|Atouguia da Baleia|128|2bw||al
+CASINHA PESTANA|mh|||Rua Rua Palmeira 16|2525-233|Atouguia da Baleia|12s|2be||al
+BALEAL4SURF 2|mh|||Rua Rua Lagido 21|2520-195|Ferrel|1bx|230||al
+Ferrel Surf House|mh|||Avenida Avenida Praia 25 1.º|2520-051|Ferrel|1au|217||al
+SANTA MARIA DO MAR GUEST HOUSE|mh|||Largo Largo Remédios|2520-641|Peniche||||al
+BALEAL SURF & WILD BEACH|mh|||Rua Rua Joaquim Barardo 29 LOTE 12|2520-059|Ferrel|1b5|230||al
+SALTY PELICAN|ah|||Avenida Avenida Praia 37|2520-051|Ferrel|1am|217||al
+OCEAN STUDIO|mh|||Largo Largo Remédios 4 1º DRT|2520-641|Peniche|1a6|1j9||al
+Tiki Lodge|mh|||Rua Rua Amigos do Baleal 46|2520-052|Ferrel|1ad|21b||al
+TI'SURFHOUSE|mh|||Rua Rua Fernando Pessoa 25|2520-157|Ferrel|19a|212||al
+Golf and Surf Holiday House|mh|||Rua Rua José Júlio 7|2525-325|Atouguia da Baleia|15z|2dq||al
+CHAKAS SURF HOUSE|mh|||Rua Rua Pedrógãos LT 1|2525-762|Atouguia da Baleia||||al
+ARRIBAS DO MAR HOUSES|mh|||Avenida Avenida do Mar 121|2520-050|Ferrel|1bt|21n||al
+PATIO DO MAR|mh|||Rua Rua Fonte 59|2525-438|Atouguia da Baleia|z8|1vr||al
+SESSENTA E SEIS PENICHE|mh|||Rua Rua António Cervantes 66 2.º|2520-278|Peniche|18l|1l6||al
+SURF BREAK|ah|||Rua Rua Gualdina 26|2520-197|Ferrel||||al
+SURF ROYAL GUESTHOUSE|mh|||Rua Rua Liberdade 34|2520-125|Ferrel|19h|24y||al
+MARIANO 23|mh|||Rua Rua Alegria 23|2525-816|Serra d'El-Rei|11l|2kg||al
+DELMAR SURF HOUSE|mh|||Rua Rua Imaculada Coração de Maria 15|2525-351|Atouguia da Baleia|12o|1wj||al
+LILA'S HOUSE|mh|||Rua Rua Salvador Franco 4 2º DRT|2520-489|Peniche|17t|1p8||al
+PENICHE SURF LODGE 2|mh|||Rua Rua Luís Correia Peixoto 24|2520-556|Peniche|1at|1qg||al
+CASA AFONSO|mh|||Rua Rua Quintinhas 10|2520-133|Ferrel|19z|25s||al
+APARTAMENTO ZONA HISTÓRICA|mh|||Travessa Travessa Quintais 12 R/C Direito|2520-542|Peniche|17z|1p3||al
+VILLA GUESTHOUSE|mh|||Estrada Nacional Estrada Nacional 114 23|2525-024|Atouguia da Baleia|12s|241||al
+CASA DOS ARCOS|mh|||Avenida Avenida Mar 98 1º ESQUERDO|2520-101|Ferrel|1au|24c||al
+OFFSHORE RUSTIC HOUSE|mh|||Estrada Estrada Remédios 84|2520-222|Peniche|19m|1kq||al
+ABRIGO DO MOLEIRO|mh|||Rua Rua Golfeiros|2525-243|Atouguia da Baleia||||al
+RIDE|mh|||Rua Rua Bartolomeu Dias Lote 5|2520-117|Ferrel||||al
+OCEAN HOUSE|mh|||Rua Rua Gualdino 4-A|2520-057|Ferrel||||al
+SILVER SEAHORSE I|mh|||Avenida Avenida da Praia S/N R/C Esquerdo|2525-431|Atouguia da Baleia||||al
+SILVER SEAHORSE II|mh|||Avenida Avenida da Praia S/N 1.º|2525-431|Atouguia da Baleia||||al
+CASA & QUARTO DA PRAIA|mh|||Rua Rua Nossa Senhora Fátima 9|2520-382|Peniche|18c|1m9||al
+CASA DO TITOU|mh|||Largo Largo Catrola 6|2520-105|Ferrel||||al
+CASA DO PAU DE FIO|mh|||Rua Rua Paz 10 1º|2520-128|Ferrel|19u|26t||al
+SANDHOUSE|mh|||Rua Rua 25 de Abril 87|2520-112|Ferrel|19u|24e||al
+SOUL SURFER II|mh|||Rua Rua Marquês Pombal 94 r/c|2520-476|Peniche|17g|1p3||al
+DREAM COAST|ah|||Avenida Avenida Cerco 11|2520-635|Ferrel|1an|27j||al
+YEY Baleal|mh|||Avenida Avenida Mar 162 1.º|2520-101|Ferrel|1bq|22b||al
+MONIZ SURF LODGE|mh|||Rua Rua Palmeira 32|2520-127|Ferrel||||al
+CHARLIE'S LODGE|mh|||Rua Rua Nossa Senhora Guia 18|2520-135|Ferrel|18w|26c||al
+Sao Pualo GUESTHOUSE|mh|||Largo Largo São Paulo 1 3º|2520-235|Peniche|17n|1of||al
+Martin's Villa|mh|||Casal Estrada Nacional 114 3 - -|2525-553|Atouguia da Baleia||||al
+Casa das Rendas by CosyCasa|mh|||Rua Rua das Rendilheiras 13|2520-354|Peniche|1a4|1q2||al
+Ethic'Surf House|mh|||Avenida Avenida Mar 49 1.º Direito|2520-101|Ferrel|1a3|25e||al
+ÂNCORA GUEST HOUSE|mh|||Rua Rua Outeiro 43 1º|2520-146|Ferrel|1a8|27c||al
+GOLD APARTMENT BALEAL|mh|||Avenida Avenida Mar 89A 1º DTO|2520-101|Ferrel|1b1|23t||al
+BERLENGA BED & BREAKFAST|mh|||Rua  Rua Rampa da Berlenga 2|2520-644|Peniche|1nl|q2||al
+CLOUD TO CHILL|mh|||Avenida Avenida Mar 91  A|2520-101|Ferrel|1b2|23s||al
+Maré Alta Alojamentos I|mh|||Avenida Avenida Escolas 7 R/C Direito|2520-204|Peniche|17w|1om||al
+O BEIJA FLOR|mh|||Rua Rua Poço 11|2525-403|Atouguia da Baleia||||al
+Ilheu 25 rc|mh|||Rua Rua Doutor João de Matos Bilhau 25 R/C|2520-452|Peniche|18h|1n3||al
+KOKUA SURFARM|mh|||Rua Rua Flores 65|2525-241|Atouguia da Baleia||||al
+SOULSURFCAMP|ah|||Avenida Avenida Mar 180|2520-101|Ferrel|1bx|21l||al
+PERFECT SHORE GUEST HOUSE|mh|||Rua Rua Dom Dinis 9|2520-152|Ferrel|19c|28a||al
+PENICHE FARMHOUSE|mh|||Rua Rua Saudade 39|2525-518|Atouguia da Baleia|uv|238||al
+SILVIR HOUSE|mh|||Rua Rua Boa Viagem 16|2520-310|Peniche|1a3|1qo||al
+WEST COAST PENICHE SUITS|mh|||Rua Rua António Cervantes 14|2520-277|Peniche||||al
+ALMAGREIRA HOUSE|mh|||Rua Rua Bica 1 2º FRT|2520-101|Ferrel||||al
+CASA DO CORAL|mh|||Estrada Estrada Remédios 53|2520-223|Peniche||||al
+WATERS HOUSE|mh|||Rua Rua Luís Correia Peixoto 32  Fracção B|2520-556|Peniche||||al
+VILLA UMA|mh|||Travessa Travessa da Lagoa Seca 5|2520-648|Peniche||||al
+SAVANA HOUSE PENICHE|mh|||Rua Rua Estado Português da Índia 15 3 Frt|2520-400|Peniche||||al
+Ocean View Baleal Digital Villa|mh|||Avenida Avenida do Mar 170 R/C  1ºBL.N|2520-101|Ferrel||||al
+Casa Belos Ares|mh|||Rua Rua dos Belos Ares 16|2520-118|Ferrel||||al
+Hugo and Mickael Place|mh|||Rua dos Covos 1 3 Esquerdo|2520-413|Peniche||||al
+AHOY SURF HOUSE LDA|mh|||Travessa Travessa Dom Dinis 4A|2520-187|Ferrel||||al
+BALCON SUR MER|mh|||Rua Rua Praia 13A 1 f|2525-760|Atouguia da Baleia||||al
+Brisa do Mar|mh|||Avenida Avenida Praia 11|2525-471|Atouguia da Baleia||||al
+Wolley - Peniche Guest House|mh|||Rua Rua Joaquim António de Aguiar 20|2520-457|Peniche||||al
+Casa Dias|mh|||Rua Rua Moçambique 94|2520-375|Peniche||||al
+Baleal Surf Emotions|mh|||Rua Rua Cruz das Almas 112|2520-054|Ferrel||||al
+Casa Boytac by CosyCasa|mh|||Rua Rua Alegria 76|2520-308|Peniche||||al
+LULU´S   -GUEST HOUSE-|mh|||Rua Praia 34 R/C esq.|2525-760|Atouguia da Baleia||||al
+Onda|mh|||Avenida Avenida do Mar 121-A Sótão Fração "I"|2520-101|Ferrel||||al
+In Tune|mh|||Rua António Maria de Oliveira  13 1.|2520-288|Peniche||||al
+Casa do Largo|mh|||Largo Largo Nossa Senhora Conceição 9|2525-027|Atouguia da Baleia||||al
+NaluBeachBungalows|mh|||Rua Rua Francisco Jerónimo Ribeiro 6|2525-441|Atouguia da Baleia||||al
+Gold Apartamento 1|mh|||Largo Doutor Manuel Pedrosa 21 1º|2520-106|Ferrel||||al
+Gold Apartamento 2|mh|||Largo Doutor Manuel Pedrosa 21 2º|2520-106|Ferrel||||al
+MND Golden House|mh|||Rua Campo da Bola Lote 5|2520-196|Ferrel||||al
+Alojamento do Páteo I|mh|||Rua António Conceição Bento 55 R/C ESQ.|2520-285|Peniche||||al
+Alojamento do Páteo II|mh|||Rua António Conceição Bento 55 R/C DIREITO|2520-285|Peniche||||al
+Lugar da Praia|mh|||Rua de Nossa Senhora Esperança 16 R/C|2525-476|Atouguia da Baleia||||al
+Carlos josé SANTOS SIMOES|mh|||Rua do Cantor 1 rdc|2520-100|Ferrel||||al
+Surf Soul|mh|||Estrada dos Remédios 20|2520-220|Peniche||||al
+CASA DAS 7 JANELAS|mh|||Praça Jacob Rodrigues Pereira 22||Peniche||||al
+Classic and Cozy|mh|||Rua Cruz das Almas 21|2520-054|Ferrel||||al
+Baleal Paradise Inn|mh|||Rua do Lagido 7|2520-054|Ferrel||||al
+DU MAR A|mh|||Rua António Cervantes 142|2520-283|Peniche||||al
+DU MAR B|mh|||Rua António Cervantes 140|2520-283|Peniche||||al
+Casa da Tauria|ah|||Largo de Nossa Senhora Conceição 1|2525-027|Atouguia da Baleia||||al
+MALACUNA PENICHE|ah|||Avenida do Mar 85|2520-101|Ferrel||||al
+Supertubos Peniche Apartments|mh|||Avenida da Praia 56, Lote 2 2º  Frente Esq|2525-431|Atouguia da Baleia||||al
+Baleal Beach Stay|mh|||Rua Cruz das Almas 78|2520-054|Ferrel||||al
+Casa Oasis by CosyCasa|mh|||Rua São João 34|2520-386|Peniche||||al
+Briando Beach House|mh|||Travessa Travessa Bela Morais 13|2520-048|Ferrel||||al
+Baleal Bay Guesthouse|mh|||Rua Camilo Castelo Branco 46|2520-119|Ferrel||||al
+João Cabral|mh|||Rua Bartolomeu Dias 62 2º D|2520-117|Ferrel||||al
+Casa do Jardim|mh|||Rua António Conceição Bento 22, 24 RC|2520-285|Peniche||||al
+BALEAL SOL ALOJAMENTOS - 2|ap|||Avenida Mar 87 R/Chão Centro|2520-101|Ferrel|1at|245|m|al
+HOLIDAYONJ R|ap|||Rua Bica 9 1.º andar Esq. Tráz|2520-101|Ferrel|1a3|24t|m|al
+Casa Pedro|mr|||Avenida Mar 170A|2520-101|Ferrel|1bu|21v|m|al
+Pedro Castelo Filipe Moreira dos Santos|mr|||Rua Ferreira de Castro 15  Esquerdo|2520-158|Ferrel|198|20y|m|al
+SURPRISE BALANCE|mr|||Rua do Lagido 19|2520-195|Ferrel|1bw|230|m|al
+Maria da Nazaré Henriques Amaro Barardo|mr|||Rua do Lagido 30|2520-195|Ferrel|1bx|22w|m|al
+Nuno Paulo Pedro Maia|ap|||Rua Cidade de Seia 4 1.º FRENTE DTO|2520-303|Peniche|182|1sl|m|al
+Hugo René Van de Voorde|ap|||Rua da Bica 9 2.º ESQ.|2520-116|Ferrel|1a3|24t|m|al
+CASASUPERTUBOS VILLA 9|mr|||Rua 1º de Dezembro 9|2525-235|Atouguia da Baleia|128|2bw|m|al
+CASA CLARA|mr|||Rua Murtinhal 18|2525-321|Atouguia da Baleia|165|2dv|m|al
+Baleal à Vista|mr|||Rua do Casarão 33|2520-056|Ferrel|1b8|239|m|al
+Peniche Surf House|mr|||Travessa das Naus 1|2520-515|Peniche|17e|1nc|m|al
+Apartamento T1, Rua Dr. Francisco Sá Carneiro, A-9|ap|||Rua Doutor Francisco Sá Carneiro 9 R/C DTO.|2525-443|Atouguia da Baleia|yz|1vu|m|al
+Inês Botelho Cruz|mr|||Rua Pôr do Sol 18|2520-008|Ferrel|1cp|1zy|m|al
+Sunshine House|mr|||Rua Pôr do Sol 17|2525-478|Atouguia da Baleia|y7|1v8|m|al
+HOLIDAYONJ J|ap|||Rua da Bica 11 R/C DTO. FRT.|2520-101|Ferrel|1a0|24u|m|al
+Marcelino Lourenço Pereira|ap|||Praceta do Sol 1 1.º ESQ.|2520-059|Ferrel|1b1|237|m|al
+Shellfish, surf, and sunshine|ap|||Estrada dos Remédios 15 1.º ESQ.|2520-221|Peniche|192|1lp|m|al
+Maximiano Guerra dos Santos|mr|||Rua Doutor Francisco Sá Carneiro Lote 8  Esquerdo|2525-443|Atouguia da Baleia|yw|1vv|m|al
+CASA ROCHA MAR|ap|||Avenida Mar 115|2520-101|Ferrel|1bo|222|m|al
+António Maximino Emídio|mr|||Travessa Pôr do Sol 2 R/C|2525-001|Atouguia da Baleia|yi|1v1|m|al
+Johannes Jacobus Jansen|ap|||Rua do Picadeiro Lote 15 R/C DTO.|2525-150|Atouguia da Baleia|zf|1wi|m|al
+Moradia Óscar Salgado|mr|||Estrada da Seixeira 79|2525-022|Atouguia da Baleia|10t|22v|m|al
+António Manuel Nobre Mota|ap|||Avenida das Escolas 12 R/C ESQ.|2520-204|Peniche|17u|1oh|m|al
+CASA MÁRIO|mr|||Avenida do Mar 174C|2520-101|Ferrel|1bx|21q|m|al
+Vitor Manuel de Sousa Branco|ap|||Rua Infante Dom Henrique 1 R/C B|2520-160|Ferrel|19h|20z|m|al
+DORMS & DOUBLES|mr|||Rua Padre Cruz 8|2525-449|Atouguia da Baleia|y9|1w0|m|al
+Maximiano Guerra dos Santos|mr|||Rua José da Conceição Bento 17|2525-446|Atouguia da Baleia|y6|1vt|m|al
+Casa Penedo do Forno|mr|||Rua do Lagido 13|2520-195|Ferrel|1bs|230|m|al
+AL - PENICHE MAR|ap|||Avenida Monsenhor Manuel Bastos Rodrigues de Sousa 47 2.º DTO.|2520-206|Peniche|18m|1s2|m|al
+O Búzio|ap|||Rua da Bica 9 R/C FRENTE ESQ|2520-101|Ferrel|1ac|24p|m|al
+SURFING INN PENICHE|mr|||Travessa Cruz das Almas 24|2520-060|Ferrel|1aa|223|m|al
+Apartamento Isabela|ap|||Rua Lapa 16 RC Direito|2520-005|Ferrel|1cr|200|m|al
+SURFING BALEAL|mr|||Rua Ferreira de Castro 14A|2520-158|Ferrel|197|20y|m|al
+CASA CARLOS|mr|||Avenida do Mar 170|2520-101|Ferrel|1bu|21y|m|al
+CASA DA NESPEREIRA|mr|||Rua Garrett 49|2520-441|Peniche|17p|1or|m|al
+Marina Dulce Carvalho Ribeiro Guerra Moniz Ribeiro|ap|||Rua Pôr do Sol 18A 1.º|2520-005|Ferrel|1cp|1zy|m|al
+José António Luis Laureano|mr|||Rua José Conceição Bento 21A|2525-446|Atouguia da Baleia|y5|1vw|m|al
+Isaura Henriques|mr|||Rua Elias Garcia 10|2520-434|Peniche|17f|1pb|m|al
+CASINHA|mr|||Rua Rua Raúl Brandão 14|2520-009|Ferrel|1d2|200|m|al
+Casa de Geraldes|mr|||Rua Padre Hélder Veríssimo 16|2525-536|Atouguia da Baleia|uo|23h|m|al
+APARTAMENTOS DO MAR 1|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 2|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 3|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 4|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 5|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 6|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 7|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 8|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+APARTAMENTOS DO MAR 9|ap|||Rua António Cervantes 6|2520-277|Peniche|172|1pe|m|al
+CASA DA BICA|ap|||Rua da Bica 8 1.º andar Esquerdo|2520-101|Ferrel|1ab|24p|m|al
+Virgolino Nicolau Gomes Jesus|ap|||Rua da Fonte, Lote H  1.º FRENTE DTO|2525-438|Atouguia da Baleia|z7|1vl|m|al
+CASA / VIVENDA / CHALET - FERREL|mr|||Largo José Carlos 4|2520-107|Ferrel|19o|279|m|al
+CASA DOS AVÓS|ap|||Rua Garrett 17 1.º andar|2520-442|Peniche|17p|1p3|m|al
+CASA MANELICO|mr|||Rua António Cervantes 1 e 3|2520-277|Peniche|172|1pd|m|al
+Casa Boa Viagem|mr|||Rua Boa Viagem 6 - 8|2520-310|Peniche|1a3|1qq|m|al
+CAIS DAS DESCOBERTAS - APARTAMENTO 1|ap|||Avenida do Mar 9|2520-205|Peniche|16v|1pd|m|al
+Casa do Tiago|ap|||Rua Eng. Carlos Alberto Guerreiro 18 R/Chão Direito|2520-058|Ferrel|174|1vl|m|al
+Marlin House|ap|||Rua Joaquim Barardo 25 1.º andar|2520-059|Ferrel|1b6|230|m|al
+Surf Peniche - Ocean View|ap|||Rua Papôa 6 1A|2520-618|Peniche|1ax|1qh|m|al
+CASA JOANA|mr|||Rua Berlenga 4|2525-757|Atouguia da Baleia|un|1z9|m|al
+batorihouse|ap|||Rua Botado 25 3 esquerdo|2525-150|Atouguia da Baleia|zc|1w6|m|al
+Apartamento Marta|ap|||Avenida Mar 95 RC Esq|2520-101|Ferrel|1b6|23k|m|al
+Casa Catarina|mr|||Avenida Mar 170-B|2520-101|Ferrel|1bu|21w|m|al
+APARTAMENTO ILHA BALEAL|ap|||Travessa Pôr do Sol 3 1.º andar A|2520-015|Ferrel|1c9|201|m|al
+EREMITA BALEAL BEACH LODGE|mr|||Avenida Mar 174 H|2520-050|Ferrel|1bv|21q|m|al
+PRAIAS RESIDENCE|ap|||Rua Cidade de Seia 2 2.º Frt - esq.|2520-303|Peniche|183|1sk|m|al
+Ligia Maria dos Santos Silva Ferreira|mr|||Travessa Cruz das Almas 21|2520-060|Ferrel|1a9|223|m|al
+CASA DAS ROSAS GUEST HOUSE|qt|||Rua São Marcos 70|2520-390|Peniche|178|1nw|m|al
+CASA DO PORTÃO AZUL - Apartamento Espadarte|ap|||Rua Berlenga 22 1.º Direito|2525-757|Atouguia da Baleia|uq|1z2|m|al
+Casa Paulo|ap|||Avenida Mar 174B|2520-101|Ferrel|1bx|21r|m|al
+Casa Indigo|ap|||Avenida Mar 170Z|2520-101|Ferrel|1bv|21z|m|al
+CASAS BALTAZAR 1|ap|||Avenida Mariano Calado 9 R/Chão Esquerdo|2520-226|Peniche|1a7|1qc|m|al
+CASA DAS VARANDAS AMARELAS|ap|||1ª Rua Por do Sol 1 2º FtS|2525-450|Atouguia da Baleia|y5|1y0|m|al
+APARTAMENTO QUARTO CRESCENTE - 4|ap|||Rua Doutor João de Matos Bilhau 11A 2.º Esquerdo|2520-452|Peniche|187|1ob|m|al
+APARTAMENTO DA ROTUNDA|ap|||Avenida da Praia 2 2.º NC|2525-431|Atouguia da Baleia|yl|1w9|m|al
+Casa Coelho|ap|||Avenida da Praia 90 2.º  Esquerdo|2525-431|Atouguia da Baleia|yl|1v1|m|al
+ALOJAMENTO NOÉMIA GOMES|ap|||Largo São José 13 3.º Direito|2525-028|Atouguia da Baleia|12v|23v|m|al
+APARTAMENTO ARTUR GOMES|ap|||Rua Macedo LOTE 1 1.º Esquerdo|2525-447|Atouguia da Baleia|yh|1uz|m|al
+APARTAMENTO T2 PRACETA FRANCISCO CUSTÓDIO|ap|||Praceta Francisco Custódio LOTE E R/C  F|2525-435|Atouguia da Baleia|yy|1vj|m|al
+MARÉ CHEIA: BEACH AND SURF APARTMENT 2|ap|||Rua Pôr do Sol 8 2.º ESQ-FRT|2525-450|Atouguia da Baleia|ye|1ux|m|al
+APARTAMENTO LUIS E DUARTE SILVA|ap|||Rua Doutora Raquel Ribeiro 2 2.º Esquerdo|2525-443|Atouguia da Baleia|yx|1wj|m|al
+Apartamento Antonio|ap|||Avenida Avenida Mar 97 2 Q|2520-101|Ferrel|1ao|24n|m|al
+Casa Helena|mr|||Avenida Avenida Mar 170 X|2520-101|Ferrel|1bx|21w|m|al
+Casa Hetty|mr|||Rua Rua Cerco 4|2520-142|Ferrel|1al|27z|m|al
+CASA MIKA|ap|||Avenida Avenida Mar 170 I|2520-101|Ferrel|1bw|21x|m|al
+CONSOLAÇÃO SURF AND BEACH APARTAMENT|ap|||Travessa Travessa Paz 2 R/C- D|2525-451|Atouguia da Baleia|yg|1vp|m|al
+Casa Christian et Martine|mr|||Rua Rua Santo António 23 MOR 2|2525-763|Atouguia da Baleia|tw|21h|m|al
+CASAL MOINHO|mr|||Rua Rua Imaculada Coração de Maria 8|2525-351|Atouguia da Baleia|12u|1wg|m|al
+BALEAL VILLA 17B|mr|||Rua Rua Ferreira de Castro 17  B|2520-158|Ferrel|19b|20y|m|al
+CASA DOS ALMOCREVES|ap|||Travessa Travessa Almocreves 4 1º DIREITO|2520-199|Ferrel|19u|26x|m|al
+Casa Verde Mar|ap|||Caminho da Nora, Rua Fonte da Nora 5 1º Esq.|2520-306|Peniche|1a2|1lr|m|al
+CASA LAGIDO BALEAL|mr|||Rua Rua Lagido 6|2520-195|Ferrel|1cb|1zz|m|al
+CASA RODRIGUES|ap|||Travessa Travessa Pedras Muitas 1  FRAÇÃO AG|2520-050|Ferrel|1bj|23j|m|al
+D WAN GUEST HOUSE|mr|||Rua Rua Amoreiras 28|2520-337|Peniche|17c|1op|m|al
+CASA GONÇALVES|ap|||Rua Rua Salvador Franco 49 2.º Direito|2520-489|Peniche|17j|1p9|m|al
+SURFIES BALEAL|mr|||Rua Rua Gualdino 1 R/C|2520-057|Ferrel|1bo|21z|m|al
+CASA GAMBÔA|ap|||Rua Rua Cidade de Seia LOTE 2 R/C ESQUERDO|2520-303|Peniche|183|1sk|m|al
+CASA AIRES|ap|||Rua Rua Paulino Montez 125 2.º DIREITO|2520-296|Peniche|190|1mb|m|al
+BALEAL SALGADO|ap|||Rua Rua Salgado 9 R/C ESQUERDO|2520-193|Ferrel|17c|1w3|m|al
+LAGIDO APARTMENT|ap|||Avenida Avenida Mar 172 R/C ESQUERDO|2520-101|Ferrel|1bu|21t|m|al
+Peniche Beach Apartment - Fishermen|ap|||Rua Rua Cidade de Seia 12 2.º Frt-Esq|2520-303|Peniche|17w|1sf|m|al
+Sol Village Beach Apartment|ap|||Rua Rua Salgado 1-3 R/C ESQ. FTE.|2520-193|Ferrel|17i|1w4|m|al
+CASA BALEIA|ap|||Avenida Avenida Mar 128-A  M|2520-050|Ferrel|1be|23j|m|al
+CASA SARDINHA|ap|||Avenida Avenida Mar 128-A  N|2520-050|Ferrel|1bf|23j|m|al
+APARTMENTS PENICHE|ap|||Rua Rua Marquês Pombal 94 1º ESQUERDO|2520-476|Peniche|17g|1p3|m|al
+CASA SUSANA|ap|||Avenida Avenida Mar 174  D||Ferrel|1bv|21q|m|al
+MARIA FÉ CORREIA - APARTAMENTO 1|ap|||Rua Rua Mocidade 2 R/C Esquerdo|2525-473|Atouguia da Baleia|yd|1xp|m|al
+BRUNO JORGE DANTAS TEIXEIRA|ap|||Rua Rua Picadeiro 17 3.º Direito|2525-150|Atouguia da Baleia|zh|1w9|m|al
+SANTANA BALEAL BEACH HOUSE|mr|||Rua Rua Infante Dom Henrique 34-A|2520-160|Ferrel|19r|21a|m|al
+THE APARTMENTS BALEAL|ap|||Avenida Avenida Mar 128 1º ESQUERDO|2520-050|Ferrel|1bc|23k|m|al
+Apartamento Luciana|ap|||Rua Rua Infante Dom Henrique 1 RC D|2520-160|Ferrel|19h|210|m|al
+CASA DE CIMA|ap|||Avenida Avenida 25 de Abril 60 1.º ESQUERDO|2520-202|Peniche|19v|1py|m|al
+SWORDFISH HOLIDAY HOME|mr|||Rua Rua António Cervantes 124|2520-278|Peniche|179|1og|m|al
+BALEAL BEACH EXCLUSIVE|ap|||Largo Largo Doutor Manuel Pedrosa 14 1.º ESQUERDO|2520-106|Ferrel|19o|26f|m|al
+Rogério Lopes Barardo|mr|||Rua Rua Lagido 28|2520-195|Ferrel|1bw|22x|m|al
+APARTAMENTO PORTO DE AREIA|ap|||Rua Rua do Lapadusso 18 1º DTC|2520-214|Peniche|17f|1mk|m|al
+Casa das Andorinhas|ap|||Rua Rua Ilha da Madeira, Lote 3  1.º Direito|2520-321|Peniche|1ap|1p0|m|al
+BEST HOUSES 21|ap|||Avenida Avenida Mar 174  A|2520-101|Ferrel|1bv|21q|m|al
+SUN & WAVE APARTMENT|ap|||Avenida Avenida Monsenhor Manuel Bastos Rodrigues de Sousa LT "L" 3.º Direito|2520-206|Peniche|185|1so|m|al
+THE TRAVELLERS HOUSE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 4 1.º B|2520-193|Ferrel|17h|1vm|m|al
+BALI HOUSE|mr|||Rua Rua José Formosinho Sanchez 33|2520-007|Ferrel|1cg|203|m|al
+CASA FERREIRA|mr|||Travessa Travessa Poço Grande 1|2525-293|Atouguia da Baleia|tn|23r|m|al
+SOL E PRAIA - PENICHE II|ap|||Rua Rua António Videira 15 1.º ESQ. E|2520-291|Peniche|19e|1p7|m|al
+SOL E PRAIA - PENICHE I|ap|||Rua Rua Arquiteto Paulino Montez 121 3.º Esquerdo|2520-296|Peniche|18z|1me|m|al
+4 ELEMENTS APARTMENT|ap|||Rua Rua Amália Rodrigues 4 2.º DRT|2520-553|Peniche|18t|1l1|m|al
+Baleal House - Casa do Baleal|mr|||Rua Pedras Muitas 17|2520-050|Ferrel|1bj|238|m|al
+TOWN HOUSE BALEAL VIEW|mr|||Rua Rua do Moinho 31|2525-320|Atouguia da Baleia|16e|2em|m|al
+CASA A VOLTA DO MAR|ap|||Rua Rua António Maria de Oliveira 21 C R/Chão Direito|2520-288|Peniche|17i|1oa|m|al
+CASA PEDRAS MUITAS|mr|||Rua Rua das Pedras Muitas 2|2520-050|Ferrel|1bx|234|m|al
+SUN HOUSE BALEAL|mr|||Rua Rua Amigos do Baleal 41|2520-052|Ferrel|1ad|21f|m|al
+GUERREIRO HOUSE|ap|||Travessa Travessa Horta 19 1º ESQ.|2520-503|Peniche|19t|1pu|m|al
+SAND AND SEA|ap|||Rua Rua Salgado 12 2º DRT|2520-193|Ferrel|17c|1vy|m|al
+SOL E PRAIA - CONSOLAÇÃO I|ap|||Rua Rua Doutor Francisco Sá Carneiro A-13|2525-443|Atouguia da Baleia|z0|1vx|m|al
+CASA DO GIRASSOL|ap|||Rua Rua Alegria 63 1º ESQ.|2520-308|Peniche|19z|1px|m|al
+SABORES DO OESTE|ap|||Rua Rua Amoreiras 25E 1.º|2520-336|Peniche|174|1oo|m|al
+SUNSETS SUPERTUBOS|ap|||Rua Rua Sol 3 R/Chão|2525-351|Atouguia da Baleia|12v|1wd|m|al
+Apartamento Estrela do Mar|ap|||Rua Rua Picadeiro 14 1 Frente|2525-150|Atouguia da Baleia|zg|1wi|m|al
+António Pedro Catarino|ap|||Rua Rua São Francisco Xavier 4 1.º Esquerdo|2520-159|Ferrel|19n|25v|m|al
+APARTAMENTO CELESTE CARDOSO|ap|||Rua Rua Doutor Francisco Sá Carneiro 77 R/Chão Esquerdo|2520-432|Peniche|18x|1lo|m|al
+TENNIS COURT & POOL APARTMENT|ap|||Rua Rua Casal dos Ninhos 23  Fração O|2520-053|Ferrel|1au|237|m|al
+CIMA BALEAL HOUSE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 16 1.º FRT-ESQ|2520-193|Ferrel|176|1vl|m|al
+HAPPY STAY|ap|||Rua Rua Bica 7 1.º Esq.Frente|2520-101|Ferrel|1a6|24t|m|al
+CASA SÃO JOÃO T0|ap|||Travessa Travessa São João 7 1.º Direito|2520-523|Peniche|1a4|1q7|m|al
+MARECHAL 1|ap|||Rua Rua Marechal Gomes Freire de Andrade 22 1.º|2520-475|Peniche|17y|1ox|m|al
+PALMTREE GUESTHOUSE II|ap|||Rua Rua Liberdade - Adro da Ajuda 11 1.º Esquerdo|2520-325|Peniche|19x|1pg|m|al
+APARTAMENTO DOS NOIVOS|ap|||Rua Rua Infante Dom Henrique 4 4.º B|2520-160|Ferrel|19t|213|m|al
+SAND CASTLE|ap|||Rua Rua Clemente 28 R/Chão Direito|2520-143|Ferrel|19b|27i|m|al
+CRICKET APARTMENTS|ap|||Rua Rua Santo António 3 R/Chão Esq. Nasc|2520-136|Ferrel|1a8|275|m|al
+MARECHAL 2|ap|||Rua Rua Marechal Gomes Freire de Andrade 22 2.º|2520-475|Peniche|17y|1ox|m|al
+APARTAMENTO DA FELICIDADE|ap|||Rua Rua Bartolomeu Dias 6 R/c PORTA G|2520-117|Ferrel|19k|21f|m|al
+APARTAMENTO MAR À VISTA|ap|||Rua Rua Salvador Franco 1 4.º Direito|2520-489|Peniche|17u|1pa|m|al
+HORTÊNSIA'S HOUSE|ap|||Rua Rua 1º de Dezembro 36-A 1.º|2520-265|Peniche|17u|1ot|m|al
+ESTRELINHA 2|ap|||Rua Rua Redes 2 2.º ESQUERDO|2520-353|Peniche|194|1mp|m|al
+CASA PÔR DO SOL|mr|||Rua Rua Pôr do Sol 2|2520-008|Ferrel|1c8|201|m|al
+SHORT DRIVE TO TOP BEACHES|qt|||Rua Rua Liberdade 33|2525-240|Atouguia da Baleia|130|2bo|m|al
+STARFISH HOUSE|ap|||Rua Rua Amoreiras 29 R/Chão|2520-336|Peniche|172|1oo|m|al
+APARTAMENTO CATARINA JOAQUIM|ap|||Rua Rua Cruz das Almas Lote 35 1.º Direito|2520-306|Peniche|196|1ma|m|al
+VITAMIN SEA, THE SEA VIEW|ap|||Avenida Avenida Mar 121 1.º Direito|2520-101|Ferrel|1bp|21o|m|al
+APARTAMENTO BERLENGA|ap|||Rua Rua Cidade de Seia 7 7.º A|2520-303|Peniche|17x|1sn|m|al
+BALEAL HOUSE, IS|ap|||Rua Rua Infante Dom Henrique Lote 4 3.º A|2520-160|Ferrel|19u|213|m|al
+APARTAMENTO LUISA|ap|||Rua Rua São João 23 1.º|2520-386|Peniche|1a6|1q7|m|al
+SITACIM.COM - FRAÇÃO S|ap|||Rua Rua Bica 9 1.º Fracção S|2520-101|Ferrel|1a3|24t|m|al
+José Manuel Antunes Duarte|ap|||Rua Rua do Fialho, Lote 22 15 R/Chão Esquerdo|2520-206|Peniche|18l|1rw|m|al
+BEST HOUSES 23|ap|||Rua Rua da Bica 7|2520-101|Ferrel|1a6|24t|m|al
+CASA DA SERRA|mr|||Rua Rua Bairro Novo 17|2525-829|Serra d'El-Rei|120|2ke|m|al
+Garrett 33|ap|||Rua Rua Garrett 33|2520-444|Peniche|17p|1ox|m|al
+Villa Ferrel|mr|||Rua Rua Dom Pedro I 30|2520-153|Ferrel|18u|28e|m|al
+Casa de Praia|mr|||Rua Rua da Praia 17|2525-760|Atouguia da Baleia|um|1yp|m|al
+La SOURCE|ap|||Rua Rua Fialho 13 1º DRT|2520-555|Peniche|18k|1rx|m|al
+CASA FÉRIAS CONSOLAÇÃO|ap|||Rua Rua Botado 28 2º  Dtr|2525-150|Atouguia da Baleia|zg|1w1|m|al
+Apartamento Baleal|ap|||Avenida Avenida Mar 95A RC ESQ|2520-050|Ferrel|1b6|23k|m|al
+CASA CENTENÁRIA|mr|||Travessa Travessa Emigrantes 4|2525-878|Serra d'El-Rei|zy|2jq|m|al
+Tennis Terrace & Pool -TINGELGARD 1|ap|||Rua Rua Casal dos Ninhos 27  Apart. J|2520-053|Ferrel|1au|232|m|al
+APARTAMENTO PRAIA SOL VILLAGE|ap|||Rua Rua Infante Dom Henrique 57 R/C Drt|2520-160|Ferrel|19g|218|m|al
+AREIA AZUL|ap|||Avenida Avenida Monsenhor Manuel Bastos Rodrigues de Sousa 35- lote 9 3º frt|2520-206|Peniche|18g|1sb|m|al
+BALEAL SURF BEACH APARTMENT|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 16 R/C DRT-FRT|2520-193|Ferrel|176|1vl|m|al
+APARTMENT NEAR THE BEACH|ap|||Avenida Avenida Monsenhor Manuel Bastos Rodrigues de Sousa 35 4º  FTR|2520-206|Peniche|18g|1sb|m|al
+Silver Coast - Casa da Ilha|mr|||Rua Rua Lapa 7|2520-005|Ferrel|1cs|200|m|al
+OCEANWAY|ap|||Avenida Avenida Mar 97 1º DIREITO|2520-101|Ferrel|1bd|233|m|al
+APARTAMENTO SOLVILLAGE PARADISE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 4 R/C C|2520-193|Ferrel|17h|1vm|m|al
+ARTHOUSE|mr|||Rua Rua Vasco da Gama 20|2520-492|Peniche|17c|1pf|m|al
+Casa da Liberdade|mr|||Rua Rua Timor 12 1º Direito|2525-054|Atouguia da Baleia|11u|24k|m|al
+PRAIA E SURF|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 6 R/C ESQUERDO|2520-193|Ferrel|17f|1vl|m|al
+FC- HOLIDAY DREAM|ap|||Avenida Avenida Mar 128 FRACAO J|2520-101|Ferrel|1bc|23j|m|al
+FC - SURF PARADISE|ap|||Avenida Avenida Mar 128 FRAÇÃO O|2520-101|Ferrel|1bc|23j|m|al
+FC - SUNSET BEACH|ap|||Avenida Avenida Mar 128 FRAÇÃO AB|2520-101|Ferrel|1bc|23j|m|al
+FC - OCEAN BREEZE|ap|||Avenida Avenida Mar 128 FRAÇÃO AE|2520-101|Ferrel|1bc|23k|m|al
+FC - OCEAN VIEW|ap|||Avenida Avenida Mar 121 FRAÇÃO H|2520-101|Ferrel|1bt|21o|m|al
+Family House in Baleal|ap|||Travessa do Casarão 5 r/c|2520-001|Ferrel|1b7|236|m|al
+CASA DAS MARIAS|ap|||Rua Rua Bica 7 FRAÇÃO Z 1º  DRT-FRT C|2520-101|Ferrel|1a5|24t|m|al
+CASA DA FALÉSIA 28|mr|||Rua Rua Falésia 28|2520-313|Peniche|16p|1nx|m|al
+RIADVILLAGE|mr|||Rua Rua Principal 44|2525-351|Atouguia da Baleia|11r|1ww|m|al
+Baleal 4|ap|||Rua Rua Infante Dom Henrique 4 3 D|2520-160|Ferrel|19p|212|m|al
+Baleal Beach apartment|ap|||Rua da Bica 6|2520-101|Ferrel|1ac|24p|m|al
+BEACHOUSE|mr|||Rua Rua Francisco Jerónimo Ribeiro 8 R/C|2525-445|Atouguia da Baleia|yn|1v1|m|al
+Casa da Praia|ap|||Rua Rua Pôr do Sol 8 R\C Dtº|2525-450|Atouguia da Baleia|yf|1v1|m|al
+BALEAL PRAIA|mr|||Travessa Travessa Major Baltazar 2|2520-007|Ferrel|1cj|203|m|al
+SKYHOUSE|ap|||Rua Rua Doutor João de Matos Bilhau 9 3º ESQUERDO|2520-452|Peniche|188|1od|m|al
+Casa|ap|||Rua da Biquinha, Bloco B 20 R/C Esq.|2520-123|Ferrel|19r|26c|m|al
+MABOBO INN|ap|||Rua Rua 1º de Maio 16 R/C Direito|2520-267|Peniche|1a4|1ou|m|al
+CASA PENICHE|ap|||Rua Rua Maria Aurora 11 R/C Direito|2520-633|Peniche|1ad|1nl|m|al
+Casa Zulmira|mr|||Rua Rua Talefe 22|2520-150|Ferrel|1ao|288|m|al
+CASA MARÉ|qt|||Rua Rua Filipa de Vilhena 30|2520-437|Peniche|16z|1lu|m|al
+MARESIA HOUSE|ap|||Rua Rua Infante Dom Henrique LOTE 3 R/C F|2520-160|Ferrel|19m|211|m|al
+Baleal Waves View|ap|||Rua Rua Infante Dom Henrique 4 6 C|2520-160|Ferrel|19p|212|m|al
+CASA DO PERCEBAL|ap|||Rua Rua Doutora Raquel Ribeiro 2 2º Dto|2525-443|Atouguia da Baleia|yw|1wh|m|al
+Yann Ehrbar|ap|||1ª Rua Rua Casal dos Ninhos 27 1º F Esq|2520-053|Ferrel|1au|232|m|al
+Peniche's Blue & White|ap|||Travessa Travessa da Horta 8A 2º Direito|2520-503|Peniche|19v|1ps|m|al
+CASA DO MAR|ap|||Rua Rua Heróis do Ultramar 7 1º ESQUERDO|2520-423|Peniche|18i|1od|m|al
+By the sea - holiday apartment|ap|||Rua Rua Vice Almirante Alfredo Howel 19 1.º Direito|2520-047|Ferrel|1a0|267|m|al
+CASA TRINDADE|ap|||Rua Rua Dálias 9 R/C|2520-345|Peniche|18z|1l6|m|al
+Tom Edward Kitson|mr|||Rua Rua Imaculada Coração de Maria 11|2525-351|Atouguia da Baleia|12p|1wj|m|al
+CJST|ap|||Rua Rua Bica 7 1º P|2520-101|Ferrel|1a5|24t|m|al
+BEST HOUSES 4|ap|||Avenida Avenida Mar 96 1º|2520-205|Peniche|16z|1pe|m|al
+ALOJAMENTO NUNO MOÇO|ap|||Rua Rua Cidade de Seia Lote 2 1.º Frente Esq|2520-303|Peniche|183|1sk|m|al
+ATLANTIC SURF|ap|||Rua Rua Brejo 1 1º  ESQUERDO|2520-140|Ferrel|19h|26i|m|al
+CASA DO FORTE|ap|||Avenida Avenida da Praia 100 2.º|2525-431|Atouguia da Baleia|yl|1us|m|al
+ON THE DUNES|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 2 1.º Esquerdo|2520-193|Ferrel|17i|1vm|m|al
+BALEIA DUPLEX|ap|||Rua Rua Padre Joaquim Maria Sousa 34 2.º Direito|2525-076|Atouguia da Baleia|10x|24p|m|al
+Appartement avec vue sur mer|ap|||Rua Rua Alexandre Herculano 62 3.º Esquerdo|2520-273|Peniche|18a|1pe|m|al
+Villa Oliveira|mr|||Rua das Gafas 22|2525-408|Atouguia da Baleia|11o|28l|m|al
+GAMBOA SURF APARTMENT|ap|||Rua Rua Arquiteto Paulino Montez 127 2.º Direito|2520-296|Peniche|193|1m3|m|al
+Casa Laura|mr|||Rua Rua José Formosinho Sanchez 31|2520-007|Ferrel|1cf|202|m|al
+28 HOUSE BALEAL ISLAND|mr|||Rua Rua Pôr do Sol 28|2520-008|Ferrel|1d0|1zy|m|al
+CASA SALMÃO|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 23 1.º Direito|2520-193|Ferrel|170|1vr|m|al
+Peniche's Blue & Yellow|ap|||Rua Rua Cidade de Seia 10 1º Esquerdo|2520-303|Peniche|17x|1sg|m|al
+Os Girassóis Peniche|mr|||Rua Rua Cabo Avelar Pessoa 28 R/C|2520-300|Peniche|174|1lx|m|al
+D WAN 4|mr|||Rua Rua Casal dos Ninhos 26|2520-001|Ferrel|1ay|23e|m|al
+BEST HOUSES 5|ap|||Rua Rua Bartolomeu Dias Lote 6 R/C Fração M|2520-117|Ferrel|19k|21h|m|al
+The Coast Nest|ap|||Rua Rua Cruz das Almas 8 6.º Esq.Tardoz||Peniche|199|1m7|m|al
+SEA VIEW GUEST HOUSE|ap|||Travessa Travessa Galhalhás 17 2.º Esquerdo|2520-365|Peniche|197|1p6|m|al
+NICK SURF HOUSE|mr|||Travessa Travessa Moínho Velho 18|2520-532|Peniche|18h|1md|m|al
+Vivenda Sol e Mar|mr|||Avenida Avenida do Mar 184-B|2520-101|Ferrel|1bx|21g|m|al
+APARTAMENTO DA MURALHA|ap|||Rua Rua Alexandre Herculano 62 3º DTO|2520-273|Peniche|18a|1pe|m|al
+Dunas Apartamento|ap|||Rua Rua Nossa Senhora da Boa Viagem Lote H 1.º Direito|2520-310|Peniche|180|1sf|m|al
+CASA DAS BICICLETAS|mr|||Rua Rua Elias Garcia 17|2520-434|Peniche|17e|1pa|m|al
+APARTAMENTO PORTELA|ap|||Rua Rua Alegria 8 R/C Esquerdo|2520-120|Ferrel|1a3|25y|m|al
+La Chambre D'hôtes de Vos Envies|ap|||Rua Rua Saudade 44|2525-518|Atouguia da Baleia|v1|234|m|al
+SERENITY HOUSE PENICHE|ap|||Rua Rua Lapadusso 35 2.º Esquerdo|2520-370|Peniche|17i|1lx|m|al
+APARTMENT SKY SURF PENICHE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 7 R/C Esquerdo|2520-193|Ferrel|17e|1vr|m|al
+CASA DA CONSOLAÇÃO|ap|||Rua Rua José Conceição Bento 14 Cave Esquerdo|2525-446|Atouguia da Baleia|y3|1vq|m|al
+SURF PENTHOUSE|ap|||Rua Rua Bica 7 2.º AA|2520-101|Ferrel|1a5|24t|m|al
+APARTAMENTO CASIMIRO|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 16 R/C Esq.Frente|2520-193|Ferrel|175|1vm|m|al
+SOL E PRAIA - PENICHE III|ap|||Avenida Avenida Paulo VI 55 3º ESQ|2520-207|Peniche|19c|1m4|m|al
+APARTAMENTO SANTOS SILVA|ap|||Rua Rua Arquiteto Paulino Montez 118 9.º F|2520-295|Peniche|191|1mk|m|al
+A CASA DO CENTRO|ap|||Largo Largo Bispo Mariana 3 3.º Esquerdo|2520-229|Peniche|185|1oz|m|al
+CASA LUISA|ap|||Largo Largo Navegantes 3 r/c ESQUERDO|2520-246|Peniche|1a2|1qd|m|al
+CASA CARINA|ap|||Largo Largo Socorro 2 R/C DIREITO|2520-241|Peniche|1a2|1qc|m|al
+PORTO LOBOS FARMHOUSE, LDA.|ap|||Travessa Travessa Vasco da Gama B 1º|2520-190|Ferrel|19k|269|m|al
+BALEAL SEA HOUSE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 15 1º ESQ.-FRT|2520-193|Ferrel|175|1vr|m|al
+CASA DA LUZ|ap|||Travessa Travessa Luz 1 R/C|2520-504|Peniche|1a4|1qo|m|al
+CASA DAS PALMEIRAS|mr|||Rua Rua Penedo do Forno 16|2520-050|Ferrel|1bn|235|m|al
+Maria Fátima Vinhas E Mende|ap|||Avenida Avenida Dr. Mariano Calado 24 1.º EsqRecuado|2520-225|Peniche|1ab|1qd|m|al
+APARTAMENTO VANESSA ALEXANDRE|ap|||Rua Rua Doutor Renato Fortes 16 2.º Direito|2520-433|Peniche|180|1l1|m|al
+BALEAL MANGAS HOUSE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 17 2.º Direito|2520-193|Ferrel|174|1vr|m|al
+EARTH ELEMENT|ap|||Rua Rua Cidade de Seia 10 R/C FDRT|2520-303|Peniche|17x|1sg|m|al
+CALHAU|ap|||Rua Rua António Maria de Oliveira 27 1º DRT|2520-288|Peniche|17f|1oa|m|al
+CASA DO GATO QUE QUERIA SER PESCADOR|mr|||Rua Rua Ondas 11  Tardoz|2520-352|Peniche|16t|1ny|m|al
+CASA DE FÉRIAS 123|ap|||Rua Rua Nossa Senhora Boa Viagem Lote G 1.º Frente Esq|2520-303|Peniche|181|1sh|m|al
+CASA TUBARÃO|ap|||Rua Rua Afonso de Albuquerque 53-A R/C DRT|2520-270|Peniche|179|1or|m|al
+CASA DE VERÃO|ap|||Rua Rua Casalinho do Pescador LOTE 5|2525-773|Atouguia da Baleia|uf|1yw|m|al
+LITTLE AUSTRALIA|ap|||Rua Rua Casal dos Ninhos 23 2º Esquerdo Q|2520-053|Ferrel|1au|237|m|al
+T2 FALÉSIA DO MAR|ap|||Rua Rua Pôr do Sol 7|2525-450|Atouguia da Baleia|yc|1v3|m|al
+ALCINA'S GUESTHOUSE|ap|||Rua Rua Doutor Renato Fortes 12 1.º Esquerdo|2520-433|Peniche|188|1la|m|al
+Beach House - Villa / Peniche at Praia Consolação|mr|||Rua Rua das Floreiras  37|2525-001|Atouguia da Baleia|zb|1vy|m|al
+Praia, Sol, Férias, Escapadinhas e Surf|ap|||Avenida Avenida Praia 92 1.º Fração B|2525-431|Atouguia da Baleia|yl|1uz|m|al
+Baleal Vista Piscina - Palmeiras|ap|||Rua Rua Casal dos Ninhos 25 R/C Fração B|2520-053|Ferrel|1au|235|m|al
+APARTAMENTO AVENIDA DO MAR|ap|||Avenida Avenida Mar 97  F|2520-050|Ferrel|1bd|233|m|al
+CASA DO BALOIÇO|ap|||Rua Rua António Conceição Bento 7 3º|2520-285|Peniche|18w|1pc|m|al
+LOCALSURF LODGE|ap|||Rua Rua Fonte H 2º FRT-ESQ|2525-438|Atouguia da Baleia|z7|1vl|m|al
+CONSOLAÇÃO 90|ap|||Avenida Avenida Praia 90 1º ESQUERDO|2525-431|Atouguia da Baleia|yl|1v1|m|al
+25|ap|||Rua Rua Casal dos Ninhos 25 R/C ESQUERDO|2520-053|Ferrel|1au|235|m|al
+LOCALSURF BALEAL TOWNHOUSE|ap|||Rua Rua Infante Dom Henrique 36-B  D|2520-160|Ferrel|19t|219|m|al
+BALEAL EXCLUSIVE - SEAVIEW & POOL|ap|||Rua Rua Gualdino 4 1º Q|2520-057|Ferrel|1bm|21v|m|al
+CASA DA MARGINAL - AVENIDA DO MAR|ap|||Rua Rua Vasco da Gama 75 3.º Direito|2520-492|Peniche|177|1pg|m|al
+CASA BALEAL À VISTA|mr|||Rua Rua Bela Morais 14|2520-048|Ferrel|1bs|22q|m|al
+APARTAMENTO QUINTA DAS PALMEIRAS|ap|||Rua Rua Joaquim Barardo 17 1º|2520-059|Ferrel|1b7|230|m|al
+BEST HOUSES 22|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 21 2º ESQUERDO|2520-193|Ferrel|171|1vr|m|al
+CASA DE FÉRIAS - PENICHE|ap|||Rua Rua Armando Sampaio Sena 12 3.º Esquerdo|2520-200|Peniche|18q|1lh|m|al
+CASA DE PENICHE|mr|||Rua Rua Falésia 4|2520-313|Peniche|16u|1o2|m|al
+O Refugio na Vila|mr|||Rua Rua Palmeira 13-A|2525-823|Serra d'El-Rei|zs|2js|m|al
+BBA|ap|||Rua Rua Infante Dom Henrique Lote 2 7 D|2520-160|Ferrel|19j|20z|m|al
+CASINHA DE S. PEDRO|ap|||Rua Rua Pedro António Monteiro 7 R/C|2520-481|Peniche|177|1p2|m|al
+TWO CL APARTMENT BEACH|ap|||Rua Rua Fonte Lote  H R/C  ESQUERDO|2525-438|Atouguia da Baleia|z7|1vl|m|al
+PÔR DO SOL SOBRE ATLÂNTICO|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 18 3.º Direito|2520-193|Ferrel|174|1vl|m|al
+W.H.House|qt|||Estrada Nacional Estrada Nacional 114 71|2525-026|Atouguia da Baleia|131|22p|m|al
+Planeta dos Tecidos,LDA|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 7 R/C esq|2520-193|Ferrel|17e|1vs|m|al
+COSMOS RETREAT BALEAL|ap|||Rua Rua Bela Morais 13 r/c|2520-048|Ferrel|1bq|22s|m|al
+CASA DA ROMÃ 1|ap|||Rua Rua Doutor Manuel Ribeiro Ferreira 31  DIREITO|2525-074|Atouguia da Baleia|12c|242|m|al
+CASA HOOG|ap|||Rua Rua Joaquim Barardo 40 1º|2520-059|Ferrel|1az|22x|m|al
+CASA DOS TELHADOS|ap|||Rua Rua António Maria de Oliveira 21c 2.º Esquerdo|2520-288|Peniche|17i|1oa|m|al
+OCEAN TREE FERREL|mr|||Rua Rua Maria da Avó 1|2525-326|Atouguia da Baleia|163|2dj|m|al
+CASA DOS MÂNTUAS|mr|||Rua Rua Rio da Catrina 14|2520-197|Ferrel|18s|24s|m|al
+Bay House|ap|||Largo Rua Eng Carlos Alberto Guerreiro, n.º 7, 1.º E, Sol Village II, Baleal, Ferrel  7 1  E|2520-001|Ferrel|17e|1vs|m|al
+BEST HOUSES 18|ap|||Rua Rua Picadeiro 20 R/C DIREITO|2525-150|Atouguia da Baleia|zd|1we|m|al
+maries|ap|||Travessa Travessa Desembargador 18 1º DRT|2520-529|Peniche|18o|1ph|m|al
+Peregrine House|ap|||Rua Rua do Salgado - Urbanização Baleal Sol Village 2 7 2.º Direito|2520-001|Ferrel|17e|1w4|m|al
+The Surf Farm - Peniche|qt|||Rua Rua Casal Cruz 88|2525-036|Atouguia da Baleia|10c|24i|m|al
+BIGboss Sharko|ap|||Rua Rua Cabo Avelar Pessoa 47 3º esquerdo|2520-300|Peniche|174|1lq|m|al
+Chill & Surf Apartment|ap|||Rua Rua do Gualdino 4A 1º Esq|2520-101|Ferrel|1bk|21u|m|al
+Best Houses 43|ap|||Rua Rua Salgado 7 4º Esq|2520-193|Ferrel|17e|1w3|m|al
+Modern & Spacious 1Bdr 350m From Beach & Center|ap|||Rua Rua Sacadura Cabral 33 2o Frente|2520-488|Peniche|17u|1nh|m|al
+Casa Romero|ap|||Rua Rua Salgado 12 R/C DT|2520-193|Ferrel|17b|1vy|m|al
+FERREL VILA|qt|||Rua Rua Outeiro 66|2520-146|Ferrel|1a9|277|m|al
+Baleal Ocean Breeze|mr|||Rua Rua Infante Dom Henrique 35A|2520-160|Ferrel|19r|21a|m|al
+AZOKA BY THE SEA|mr|||Travessa Travessa Proletários 21 e 23|2520-540|Peniche|17f|1oy|m|al
+VISTA OCEANO|ap|||Rua Rua União  e Travessa da Bica Moradia16|2525-761|Atouguia da Baleia|tr|211|m|al
+Casa do AZULejo - Green|ap|||Rua Rua Marechal Gomes Freire de Andrade 85A|2520-475|Peniche|17g|1oz|m|al
+Casa do AZULejo - Blue|ap|||Rua Rua Marechal Gomes Freire de Andrade 87|2520-475|Peniche|17g|1oz|m|al
+Casa do AZULejo - Orange|ap|||Travessa Travessa Proletários 10|2520-540|Peniche|17f|1oz|m|al
+Teresa Esteves Chagas Patricio|ap|||Rua Rua Marquês Pombal 55|2520-476|Peniche|17g|1p5|m|al
+CASA BETA|ap|||Rua Rua Filipa de Vilhena 26 1º|2520-437|Peniche|16y|1lv|m|al
+CASINHA DA AVÓ 1|ap|||Rua Rua Mocidade 4 R/C DRT|2525-473|Atouguia da Baleia|yb|1xp|m|al
+CASA DAS DUNAS|qt|||Rua Rua Estado Português da Índia 13 1º|2520-400|Peniche|18b|1ox|m|al
+OCEAN SURF HOUSE|mr|||Rua Rua Nossa Senhora Fátima 24|2520-136|Ferrel|1a6|27o|m|al
+LOCAL SURF BSV2|ap|||Rua Rua Salgado 3 R/C DF|2520-193|Ferrel|17g|1w4|m|al
+CASA VILELA|mr|||Travessa Travessa Proletários 25|2520-541|Peniche|17f|1ox|m|al
+Brisa D'Ouro|ap|||Rua Rua José António Ferreira 1 R/C ESQUERDO|2520-554|Peniche|18m|1l6|m|al
+BALEAL HOLIDAY DELUXE|ap|||Avenida Avenida Mar 89C 1º ESQUERDO|2520-050|Ferrel|1b1|23t|m|al
+BALEAL PENTHOUSE|ap|||Avenida Avenida Mar 89D 2º|2520-050|Ferrel|1b1|23t|m|al
+9ninestories|mr|||Rua Rua Amigos do Baleal 9|2520-052|Ferrel|1ab|21i|m|al
+Best Houses 116|ap|||Rua Rua Saudade 30 R/C|2520-129|Ferrel|19j|27a|m|al
+3studios|ap|||Rua Rua Vasco da Gama 3 R/C|2520-492|Peniche|17m|1pe|m|al
+es7udios|ap|||Rua Rua Vasco da Gama 7 R/C|2520-492|Peniche|17m|1pe|m|al
+e5tudios|qt|||Rua Rua Vasco da Gama 5 1º|2520-492|Peniche|17m|1pe|m|al
+DREAM BEACH II|ap|||Rua Rua Cidade de Seia 7 4º B|2520-303|Peniche|17x|1sn|m|al
+A CASA DA ANA|ap|||Rua Rua Ilha da Madeira lote 1 2º frt-drt|2520-321|Peniche|1al|1p2|m|al
+JOSÉ SERRA - ALOJAMENTO LOCAL PENICHE|ap|||Rua Rua Cidade de Seia 12 1.º frt drt|2520-303|Peniche|17w|1sf|m|al
+BALEAL SOL|ap|||Rua Rua Salgado 4 2º esq.-frt|2520-193|Ferrel|17h|1vy|m|al
+CASAL DO GÓIS|mr|||Rua Rua Flores 21|2525-241|Atouguia da Baleia|12c|2ay|m|al
+Papua Lazy Days|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 20 2.º Direito|2520-193|Ferrel|173|1vl|m|al
+MARÉ CHEIA: BEACH AND SURF APARTMENT 1 C|ap|||Rua Rua Andrade 27 1º DTO|2525-436|Atouguia da Baleia|y9|1vy|m|al
+RN HOUSE|qt|||Rua Rua Infante Dom Henrique 2 4ºA|2520-160|Ferrel|19j|20z|m|al
+NATURE'S NEST GUEST HOUSE|qt|||Rua Rua José Conceição Bento 19|2525-446|Atouguia da Baleia|y6|1vu|m|al
+VIBES BALEAL|ap|||Avenida Avenida Mar 89 B 1.º Esquerdo|2520-050|Ferrel|1b1|23t|m|al
+OCEAN PEARL BALEAL|ap|||Avenida Avenida Mar 89 A R/Chão|2520-101|Ferrel|1b1|23t|m|al
+Apartamento T2 R/C, Consolação|ap|||Rua Rua Francisco Jerónimo Ribeiro 7 R/C NAS|2525-445|Atouguia da Baleia|yl|1v4|m|al
+Le Parisien|ap|||Rua Rua 4 de Agosto 49 1.º Frente|2525-814|Serra d'El-Rei|11f|2k7|m|al
+A CASINHA DA RELVA LONGA|ap|||Rua Rua Juncal 2 R/C|2525-479|Atouguia da Baleia|ya|1y0|m|al
+BEST HOUSES 38|ap|||Rua Rua Cidade de Seia 3 3º ESQUERDO|2520-303|Peniche|181|1st|m|al
+SUNSHINE RETREAT|ap|||Rua Rua Luís de Camões 12 R/C DTO|2520-162|Ferrel|19k|24k|m|al
+Pipe Dream|qt|||Rua Rua Jardim 18|2520-144|Ferrel|1ah|26c|m|al
+BILLY BEACH HOUSE|qt|||Rua Rua Casarão 36 - lote7 2º Q|2520-056|Ferrel|1ba|233|m|al
+Casa da praia|ap|||Avenida Avenida 25 de Abril 40 2 ESQ|2520-202|Peniche|19x|1q3|m|al
+BERLENGA|ap|||Rua Rua Gualdino 4A RC Direito Fr|2520-057|Ferrel|1bl|21u|m|al
+SILVER COAST SUITS|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 8 1º DTR|2520-193|Ferrel|17e|1vl|m|al
+SILVER COAST SUITS II|ap|||Rua Rua Saudade 11 1º F|2525-518|Atouguia da Baleia|vg|238|m|al
+CASA TOBIAS|ap|||Avenida Avenida Praia LOTE4 R/C DTO|2525-431|Atouguia da Baleia|yl|1wh|m|al
+BEST HOUSES 13|ap|||Rua Rua António Conceição Bento 6 - D 2.º Direito|2520-285|Peniche|190|1pa|m|al
+BIQUINHA HOUSE|qt|||Rua Rua Biquinha 20 Bloco B 1º I|2520-123|Ferrel|19r|26c|m|al
+APARTMENT BY THE SEA|ap|||Avenida Avenida Mar 172 R/C DTR|2520-101|Ferrel|1bu|21s|m|al
+ROOF TERRACE W/360º BALEAL BEACH VIEW|ap|||Rua Rua Cidade de Seia LOTE 1 1º DRT|2520-303|Peniche|182|1st|m|al
+PENICHE BEACH FRONT|ap|||Rua Rua Fialho 5 - LT 16 3.º Frente|2520-555|Peniche|18e|1s4|m|al
+BLUE HOUSE LUL|ap|||Rua Rua Infante Dom Henrique 4 1.º Direito|2520-160|Ferrel|19t|213|m|al
+West Sea House|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 9 3º Esq|2520-193|Ferrel|17d|1vs|m|al
+The Haven Baleal|ap|||Avenida Avenida do Mar 89A 1º Esq|2520-051|Ferrel|1b1|23t|m|al
+Seaside Deluxe Flat|ap|||Rua Rua Cova de Dominique 8 1º ESQUERDO|2520-557|Peniche|17r|1jd|m|al
+Filipe's House|ap|||Rua Rua Salgado 4 2.º Dto.Tardoz|2520-193|Ferrel|17g|1vz|m|al
+Tilli'n'Joe's Beach House|ap|||Rua Rua Alberto Hipólito 11 r/c|2525-753|Atouguia da Baleia|un|1zf|m|al
+THE SURFERS' BELVEDERE|ap|||Rua Rua Engenheiro Carlos Alberto Guerreiro 19 4.º Esquerdo|2520-193|Ferrel|174|1vr|m|al
+KERALA 49|ap|||Rua Rua Vasco da Gama 49 2.º Esquerdo|2520-492|Peniche|17c|1pg|m|al
+CASA DE FÉRIAS - BALEAL|ap|||Avenida Avenida Mar 33 R/Chão Direito|2520-101|Ferrel|19x|25n|m|al
+CASASUPERTUBOS APART 12|ap|||Rua Rua Afonso de Albuquerque 12 R/C|2520-269|Peniche|178|1p8|m|al
+H BOSS|ap|||Rua Rua Cidade de Viseu 34 1º|2520-304|Peniche|17c|1lk|m|al
+Maresia - Beachfront Peniche Apartment|ap|||Rua Rua Infante Dom Henrique Lote 4 4 D|2520-160|Ferrel|19t|213|m|al

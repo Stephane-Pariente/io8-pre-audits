@@ -1,13 +1,26 @@
 @pmesaofrio|41.0|-8.0|pt|Mesão Frio
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 CS Solar da Rede Hotel|h|5|29|Santa Cristina|5040-329|Mesão Frio (Santo André)|19j|zf
 Hotel Douro Scala|hr|5|59|Rua do Outeiro, nº 130|5040-154|Cidadelhe|19x|15m
 Casas de Campo Vila Marim|cc||13|Rua de S. Mamede|5040-444|Vila Marim|1en|132
 Casa d'Além|cc||6|Rua do Souto, n.º 52|5040-211|Oliveira|1cq|1bb
-Casa da Quinta de Vale D' Arados|ag||6|Caminho das Pedreiras - Oliveira|5040-211|Fontelas|19n|1bt
+Casa da Quinta de Vale D' Arados|ag||6|Caminho das Pedreiras - Oliveira|5040-211|Fontelas|19n|1bt|
 Quinta Barqueiros D`Ouro|ag||5|Rua do Bairrinho, nº 127|5040-102|Barqueiros|11f|rh
 Casas da Escola de Cidadelhe|cc||4|Rua de São Vicente|5040-154|Cidadelhe|1at|16v
 Quinta do Bosque|mh||4||||18z|s1|o
 Quinta da Boa Passagem|cc||3|Quinta da Boa Passagem, Porto de Rei - Barqueiros|5040-117|Barqueiros|xp|p6
-Quintinha do Miradouro|h||||||1da|113|o
+Quintinha do Miradouro|mr||||||1da|113|o
 Casa da Recosta|ch||||||wv|ol|mo
 Maison d'hôtes (nom non renseigné)|mh||||||18v|yw|mo
+Quinta Vila Pouca Grande|mh|||Rua Granjão 115|5040-461|Vila Marim||||al
+CASA DE CANILHAS|mr|||Rua Ervedal|5040-330|Mesão Frio (Santo André)|18m|x2|m|al
+CASA DA BEBEREIRA|mr|||2ª Rua DA REDE 2428|5040-481|Vila Marim|18a|12w|m|al
+IMAGINÁRIO D'EL REI|mr|||Rua Rua Imaginário 57|5040-295|Mesão Frio (Santo André)|187|xk|m|al
+MOINHO DO GRANJÃO|mr|||Rua Rua Granjão 160|5040-461|Vila Marim|17x|179|m|al
+CASA RÚSTICA DOURO|mr|||Travessa Travessa Sobreiro 86|5040-171|Cidadelhe|1ba|176|m|al
+Cardenha do Douro|mr|||Rua Rua Pombal 60|5040-213|Oliveira|1d4|1ba|m|al
+CASA NO DOURO|ap|||Rua Rua Quinta de São José 4|5040-296|Mesão Frio (Santo André)|1ah|tj|m|al
+CASA DE S. JOSÉ|mr|||Rua Rua Porta do Douro 21|5040-336|Mesão Frio (Santo André)|1ai|t4|m|al
+CASA DE TEMPORADA|mr|||Rua Rua Rojão de Cima 516|5040-334|Mesão Frio (Santo André)|1c4|vc|m|al
+CASA VALE DO DOURO|mr|||Rua Rua Vale do Couto 319|5040-315|Mesão Frio (Santo André)|18e|vq|m|al
+QUINTA DO SALGUEIRAL|mr|||Rua Rua Salgueiral 21|5040-456|Vila Marim|1di|141|m|al

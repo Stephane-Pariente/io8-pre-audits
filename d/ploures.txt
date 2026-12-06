@@ -1,4 +1,5 @@
 @ploures|38.6|-9.3|pt|Loures
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Lisboa Aeroporto|h|3|188|Rua Vasco da Gama, 5|2685-244|União Das Freguesias De Moscavide E Portela|1fs|1ep
 Ibis Styles Lisboa Aeroporto|h|4|126|Rua José Fonseca de Carvalho, n.º 2, 2A, 2B, 2C, 2D|2685-869|União Das Freguesias De Sacavém E Prior Velho|1gp|1cd
 Stay Hotel Lisboa Vasco da Gama|h|3|125|Rua do Ferro, nº 7-A e 7-B|2680-459|União Das Freguesias De Camarate, Unhos E Apelação|1jd|18z
@@ -18,3 +19,24 @@ Appartement touristique (nom non renseigné)|ap||||||2di|1dn|mo
 Chalet (nom non renseigné)|ch||||||1m4|1jc|mo
 Praceta Duque de Lafões|ap|||Praceta Duque de Lafões N2 2|2660-504||1nb|11a|mo
 Sleep In Bucelas|ap||||||2b9|1f2|mo
+Real Home|mh|||Rua Rua Tenente Possidónio Coelho 20 1º -|2685-096|União das freguesias de Sacavém e Prior Velho||||al
+A View to the River Tejo - I.B.G. HOME|mh|||Rua Rua Amélia Rey Colaço 18 11º Esq|2685-184|União das freguesias de Moscavide e Portela||||al
+Welcome2lx Lda|mh|||1ª Rua Antonio Maria Pais 4 1|1885-001|União das freguesias de Moscavide e Portela||||al
+Bento de Jesus 1 - I.B.G. HOME|mh|||Rua Rua Bento de Jesus Caraça 65 1 Dto|1885-017|União das freguesias de Moscavide e Portela||||al
+BED&SHOWER Moscavide - Self Check-in|mh|||Rua Rua Doutor António Souto Lopes|1885-006|União das freguesias de Moscavide e Portela||||al
+7 Loures Rooms|ah|||Rua Rua Juncal 34|2660-177|União das freguesias de Santo Antão e São Julião do Tojal||||al
+Quinta do Boição - AL|mh|||Rua Comandante Sacadura Cabral - Quinta do Boição 22|2670-632|Bucelas||||al
+Plena Vita|mh|||Rua Rua Manuel Francisco Soromenho 10 R/C, 1º|2670-452|Loures||||al
+Hall 92|mh|||Rua Rua Liberdade 92|2660-181|União das freguesias de Santo Antão e São Julião do Tojal||||al
+Casa Bellavista|mh|||Rua Rua Zeca Afonso 8 6.º B|2690-395|União das freguesias de Santa Iria de Azoia, São João da Talha e Bobadela||||al
+Right Place|mh|||Rua Tenente Possidónio Coelho 3 A RC DT|2685-096|União das freguesias de Sacavém e Prior Velho||||al
+Be Lisbon Hostel Loures|ah|||Rua MANUEL FRANCISCO SOROMENHO 44|2670-012|Loures||||al
+Formosa Apartments|mh|||Rua Formosa 5|2695-447|União das freguesias de Santa Iria de Azoia, São João da Talha e Bobadela||||al
+Serenity near Lisbon|mh|||Rua Alfredo Dinis Alex 5A|2670-694|Fanhões||||al
+Matching|mh|||Rua da República 69|2670-474|Loures||||al
+OLIVEIRAS PARK|mh|||Alameda Doutor Francisco Sá Carneiro 17 4 esq|2680-040|União das freguesias de Camarate, Unhos e Apelação||||al
+Bento Jesus 3 Apartment - SixtyFive Boutique Home|mh|||Rua Bento de Jesus Caraça 65 3º Esquerdo|1885-017|União das freguesias de Moscavide e Portela||||al
+Lisbon Stay|mh|||Praceta Augusto Ferreira Geirinhas 5|2685-084|União das freguesias de Sacavém e Prior Velho||||al
+Carlotta Living|mh|||Rua José Manuel Cerqueira Afonso dos Santos 6 RC Esquerdo|2685-344|União das freguesias de Sacavém e Prior Velho||||al
+"Bucelas Guest" Wine and Pool by Salero|mh|||Rua General Humberto Delgado 29|2670-678|Bucelas||||al
+António Maria Vasconcelos Jardim Fernandes do Boição|mr|||Rua  Rua Comandante Sacadura Cabral - Quinta do Boição 22|2670-632|Bucelas|2ee|1dx|m|al

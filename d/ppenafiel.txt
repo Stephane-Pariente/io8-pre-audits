@@ -1,4 +1,5 @@
 @ppenafiel|41.0|-8.5|pt|Penafiel
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Termas de S. Vicente Palace Hotel & Spa|h|4|130|Termas de S. Vicente|4575-373|Termas De São Vicente|wn|1kw
 Penafiel Park Hotel & Spa|h|4|69|Rua Província de Pontevedra s/ n|4560-232|Penafiel|1kw|1qd
 Penahotel|h|3|50|Rua do Parque|4560-508|Penafiel|1lz|1q0
@@ -33,3 +34,13 @@ Quinta do Quintino|mh||||||1i7|1qe|o
 Villa Cancelos|mh||||||f9|19z|o
 A Casa dos Amigos|ap|||Rua do Areal 567|4575-392||v3|1m4|mo
 Hôtel (nom non renseigné)|h||||||s7|1ly|mo
+QUINTA VALE DE CAMPOS|mh|||1ª Rua RUA DA TAPADA 92|4560-017|Abragão||||al
+QUINTA CORES DO MUNDO|mh|||Rua Rua Central de Esmegilde 615|4560-368|Paço de Sousa||||al
+QUINTA DO BAIRRO|mh|||Travessa Travessa Bairro s/n|4575-161|Capela||||al
+Refúgio do Tâmega|mh|||Rua Outeiro Longo 140|4560-210|Luzim e Vila Cova||||al
+Casa do Espigueiro|mh|||Rua Castelo 207|4560-184|Lagares e Figueira||||al
+Quinta de Segade|mh|||Rua de Santo António de Segade|4560-042|Bustelo||||al
+Casa de Agrelos|mh|||Calçada de Agrelos 148|4575-121|Recezinhos (São Martinho)||||al
+Quinta da Conca|mh|||Rua do Rio Tâmega 548|4575-418|Termas de São Vicente||||al
+Fonte Velha Restaurante e Alojamento Local|mh|||Rua da Cova 248|4560-057|Castelões||||al
+Alamela Houses|ah|||Rua da Alamela 118|4560-562|Guilhufe e Urrô||||al

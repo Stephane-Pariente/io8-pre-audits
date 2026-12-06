@@ -1,4 +1,5 @@
 @parouca|40.8|-8.4|pt|Arouca
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 MS Collection Arouca|h|5|53|Largo de Santa Mafalda|4540-108|União Das Freguesias De Arouca E Burgo|zg|16l
 Hotel S. Pedro|h|3|50|Av. Reinaldo Noronha, 24|4540-105|União Das Freguesias De Arouca E Burgo|101|17x
 Casa de Noronha Lima - Historic Stay|th||13|Lugar de Carvalhais sn|4540-028|Alvarenga|1bj|1so
@@ -23,14 +24,14 @@ Casa do Vau - Alvarenga|ag||4|Lugar do Vau - Alvarenga|4540-036|Alvarenga|1d7|1n
 Passadiço Art and River House|cc||4|Lugar da Paradinha, s/n|4540-040|Alvarenga|11u|1qx
 Casa do Lagar|cc||3|Lugar da Boavista|4540-022|Alvarenga|1as|1wh
 Casa do Paúl|cc||3|Espiunca - Arouca|4540-344|União Das Freguesias De Canelas E Espiunca|1h3|1fg
-Quinta da Mestra|cc||3|Lugar do Soto, Freguesia do Burgo|4540-226|União Das Freguesias De Arouca E Burgo|x6|12t
+Quinta da Mestra|cc||3|Lugar do Soto, Freguesia do Burgo|4540-226|União Das Freguesias De Arouca E Burgo|x6|12t|
 Quinta das Pedrosas|ag||3|Circular Externa da Vila de Arouca, 88 - A|4540-209|União Das Freguesias De Arouca E Burgo|ww|14y
 Quinta de Bouças - Alvarenga|ag||3|Lugar de Bouças, Arouca|4540-023|Alvarenga|1ek|1mx
 Quinta do Rossado|cc||2|Quinta do Rossado, lugar do Rossado, Urrô, Arouca|4540-661|Urrô|xo|vn
 Casa do Paúl - Estúdio|cc||1|Cantinho do Paúl, 37 B|4540-344|União Das Freguesias De Canelas E Espiunca|1h2|1fh
-Quinta de Alvarenga|h|3|||4540||1a6|1t1|o
-Quinta do Bôco|h||||||10y|18p|o
-Villa Tavares Suítes|mh||||||10x|16f|o
+Quinta de Alvarenga|mr|3|||4540||1a6|1t1|o
+Quinta do Bôco|mr||||||10y|18p|o
+Villa Tavares Suítes|qt||||||10x|16f|o
 Alvarenga Apartments|ap||||||1aq|1v0|mo
 Appartement touristique (nom non renseigné)|ap||||||16t|1mz|mo
 Casa de Fragoselas|ch||||||sc|261|mo
@@ -42,3 +43,111 @@ Maison d'hôtes (nom non renseigné)|mh||||||3a|st|mo
 Paiva Valley|ap||||||1ci|1q7|mo
 Quinta das Ameixas|ap||||||xe|vz|mo
 Rent|ch||||||1iq|1mt|mo
+Quintinha de Donim|mh|||Rua Donim 911|4540-038|Alvarenga|1hs|1ku||al
+Hospedaria Silva|mh|||Estrada Nacional  EN 225/Santo sn sn|4540-046|Alvarenga|1av|1uo||al
+Arouca Guest House|mh|||Avenida Avenida dos Descobrimentos 4|4540-104|União das freguesias de Arouca e Burgo|107|15l||al
+Casa Portela|mh|||Rua Rua Portela 26|4540-273|Chave|v3|at||al
+Central Suites Arouca|mh|||Avenida Avenida Reinaldo de Noronha|4540-105|União das freguesias de Arouca e Burgo|139|152||al
+Casa do Burgo|ah|||Avenida 25 de Abril 1788|4540-204|União das freguesias de Arouca e Burgo|zc|11n||al
+Casa da Madrinha|mh|||Cantinho Rua Cantinho do Espinheiro 114 r\c e 1º|4540-431|União das freguesias de Arouca e Burgo||||al
+Casa do Vidoeiro|mr|||Rua  Sem Nome|4540-241|União das freguesias de Cabreiros e Albergaria da Serra|jn|19a|m|al
+A Avozinha - Alojamento|mr|||1ª Rua 1º de Maio 6|4540-113|União das freguesias de Arouca e Burgo|zt|170|m|al
+Arouca Passadiços Alojamento|mr|||Rua Principal, S/N|4540-209|União das freguesias de Arouca e Burgo|vq|13y|m|al
+Casa da Longra|mr|||Arruamento Vitego|4540-058|Alvarenga|1bc|1x3|m|al
+Apartamento Alegria|ap|||Rua Abel Botelho 7 2º Direito|4540-114|União das freguesias de Arouca e Burgo|zw|163|m|al
+Casas Peralta - Amarela|mr|||Rua Cabreiros|4540-241|União das freguesias de Cabreiros e Albergaria da Serra|gh|1mj|m|al
+CASA CABEIRA|mr|||Aldeamento  Lugar da Paradinha|4540-063|Alvarenga|116|1r7|m|al
+Casa do Centro|mr|||Avenida 25 de Abril 13|4540-102|União das freguesias de Arouca e Burgo|zp|173|m|al
+Casa Rústica|mr|||Rua Lugar da Cavada s/n n/a n/a|4540-477|Rossas|t8|s3|m|al
+Praça Guest House|ap|||Praça Brandão de Vasconcelos 1 1º Esq|4540-110|União das freguesias de Arouca e Burgo|zr|16r|m|al
+Casa de Vilarinho|mr|||Arruamento Vilarinho|4540-257|União das freguesias de Canelas e Espiunca|16u|1n0|m|al
+SaberAmar Little Country|mr|||Arruamento Várzea Afonso|4540-000|Tropeço|13y|om|m|al
+Casa do Milhaço|mr|||Caminho Municipal  Milhaço S/N S/N S/N|4540-213|União das freguesias de Arouca e Burgo|xs|11o|m|al
+Casa da Árvore|mr|||Arruamento Paradinha|4540-063|Alvarenga|11r|1qz|m|al
+Quinta do Arieiro|mr|||Arruamento Arieiro|4540-515|Santa Eulália|zr|ye|m|al
+Arouca Casa Campestre|mr|||1ª Rua Lugar de Laranjeira|4540-305|Escariz|121|-43|m|al
+Quinta da Ribeirinha|qt|||Arruamento Quinta da Ribeirinha - Vila Nova|4540-228|União das freguesias de Arouca e Burgo|zw|136|m|al
+Quintãs Farm Houses|ap|||1ª Rua Rua dos Bombeiros Voluntários de Arouca|4540-202|União das freguesias de Arouca e Burgo|zp|16y|m|al
+Quintãs Farm Houses|ap|||1ª Rua Rua do Bombeiros Voluntarios de Arouca|4540-202|União das freguesias de Arouca e Burgo|zh|17m|m|al
+Casa do Volframio|mr|||Arruamento Rio de Frades|4540-243|União das freguesias de Cabreiros e Albergaria da Serra|lx|1l9|m|al
+Casa Junior|mr|||Rua Dr. Simões Junior 1|4540-136|União das freguesias de Arouca e Burgo|108|17c|m|al
+Arouca à Varanda|mr|||Arruamento Pernouzela|4540-181|União das freguesias de Arouca e Burgo|11q|179|m|al
+Casa do Tanque|mr|||Rua Figueiredo Sobrinho 18|4540-133|União das freguesias de Arouca e Burgo|10h|16m|m|al
+Casa do Lonho|mr|||Arruamento Fundo de Vila|4540-444|Moldes|x9|1fo|m|al
+Alagoas4Family - Country House|mr|||Estrada Municipal M519 s/n|4540-292|Escariz|y1|2f|m|al
+Alojamento do Reguengo|mr|||Arruamento Aldeia|4540-449|Moldes|wc|1c3|m|al
+Casa Sr. Chico|mr|||Arruamento Trancoso|4540-048|Alvarenga|1aa|1vp|m|al
+Casa d' Alvite|mr|||Largo  Alvite de Cima|4540-295|Escariz|10q|-1q|m|al
+Quinta da Laranjeira|ap|||1ª Rua  santo andré|4540-305|Escariz|122|-42|m|al
+Quinta da Regadas|mr|||Arruamento Quinta  da Regadas|4540-732|Santa Eulália|xa|ww|m|al
+Bellavista|mr|||Rua Mafalda Valente 102|4540-197|União das freguesias de Arouca e Burgo|111|17h|m|al
+Vinha do Souto|mr|||Arruamento  Vinha do Souto|4540-687|Várzea|y3|q6|m|al
+São Miguel|mr|||Rua Rua Cidade de Poligny 6|4540-202|União das freguesias de Arouca e Burgo|zq|14b|m|al
+Eiras|mr|||Travessa Travessa São José 41|4540-423|Mansores|105|8m|m|al
+Casa da Corga|mr|||Arruamento  Vila Cova|4540-348|União das freguesias de Canelas e Espiunca|1eb|19a|m|al
+Casa dos Sonhos|ap|||Rua Rua Boavista 17 R/C|4540-122|União das freguesias de Arouca e Burgo|z3|16r|m|al
+Quinta de São Paio|mr|||Aldeamento  Vila Viçosa|4540-349|União das freguesias de Canelas e Espiunca|1m7|1ep|m|al
+Chieira Casa de Campo|mr|||Quinta  Quinta da Chieira|4540-031|Alvarenga|19x|1t1|m|al
+Quinta da Guerra|mr|||Arruamento  Nogueira|4540-651|Urrô|x6|ve|m|al
+Casa da Avenida|mr|||Avenida Avenida 25 de Abril 3|4540-102|União das freguesias de Arouca e Burgo|zq|179|m|al
+Casa das Bocelinhas|qt|||Caminho Municipal  Caminho Municipal|4540-209|União das freguesias de Arouca e Burgo|wi|13t|m|al
+Casa da Vila|mr|||Rua Rua Dom Afonso Henriques 4|4540-128|União das freguesias de Arouca e Burgo|z5|160|m|al
+Quinta Zé do Coval|mr|||Arruamento  Rua do Coval|4540-276|Chave|u6|5q|m|al
+O pêssego|mr|||Rua Rua Central de Belece 289|4540-573|São Miguel do Mato|1ae|-6|m|al
+AROUCANATUR|mr|||Estrada Nacional Estrada Nacional 511-1|4540-513|Santa Eulália|qh|z1|m|al
+O palheiro|mr|||Travessa Travessa São José 40|4540-423|Mansores|105|8n|m|al
+Moinhos de Pedra Má|mr|||2ª Rua  Sem Nome|4540-682|Várzea|xh|qv|m|al
+Casa da Viela|mr|||Arruamento  Adaúfe|4540-431|Moldes|os|18i|m|al
+CASA DAS SANTIAGAS|mr|||Rua Rua Cancela 88|4540-576|São Miguel do Mato|1cm|-28|m|al
+Casa do Adro|mr|||1ª Rua  Sem Nome||União das freguesias de Canelas e Espiunca|1he|1f9|m|al
+Casas Peralta - Marialva|mr|||Rua Rua Doutor Teixeira de Brito 14|4540-137|União das freguesias de Arouca e Burgo|zx|176|m|al
+Cottage da Paradinha|mr|||Zona  Aldeia da Paradinha 000 000 000|4540-053|Alvarenga|11o|1qz|m|al
+Ti`Justina country house|mr|||Arruamento  Provizende|4540-486|Rossas|pl|o9|m|al
+Central House|ap|||Avenida Avenida 25 de Abril 11|4540-102|União das freguesias de Arouca e Burgo|zp|172|m|al
+Casa dos Amigos|mr|||Estrada  Cimo do Burgo|4540-204|União das freguesias de Arouca e Burgo|z9|121|m|al
+Casa da Cavada|mr|||Estrada Estrada Municipal|4540-343|União das freguesias de Canelas e Espiunca|1h8|1ej|m|al
+CASA DO CASAL|mr|||Casal  Lugar do Casal s/n|4540-673|Várzea|z7|qh|m|al
+Casa do Sol|ap|||Praça Praça Brandão de Vasconcelos 1 1DRT Trase|4540-110|União das freguesias de Arouca e Burgo|zt|16v|m|al
+O Chouzal|mr|||Rua  Rua da Carreira|4540-403|União das freguesias de Covelo de Paivó e Janarde|xi|22e|m|al
+Casa da Ameixieira|mr|||Rua  Ameixieira|4540-513|Santa Eulália|qi|zf|m|al
+Village Guest House|qt|||Rua Rua Mafalda Valente 115|4540-197|União das freguesias de Arouca e Burgo|110|17f|m|al
+Casa Vieira Lobo|mr|||Rua Rua São Miguel|4540-659|Urrô|z7|u2|m|al
+Casa Matriz|ap|||Rua Rua Dom Afonso Henriques 33 1.º|4540-128|União das freguesias de Arouca e Burgo|z9|15y|m|al
+Casa da Ana- Um refúgio na Montanha|mr|||Estrada Estrada Passadiços do Paiva S/Nº|4540-252|União das freguesias de Canelas e Espiunca|1at|1h9|m|al
+CASA AVÓS DA COSTA|mr|||Largo Largo Várzea da Costa|4540-349|União das freguesias de Canelas e Espiunca|1kx|1ei|m|al
+Cantinho do Paúl|mr|||Estrada Estrada Vila Viçosa|4540-349|União das freguesias de Canelas e Espiunca|1ks|1ex|m|al
+Casa do Sobrado|mr|||Estrada Estrada Municipal 0 0 0|4540-011|União das freguesias de Cabreiros e Albergaria da Serra|j9|yd|m|al
+Montinho 313|mr|||Rua Engenheiro Augusto Barata da Rocha 313|4540-160|União das freguesias de Arouca e Burgo|zp|19k|m|al
+Martins House|qt|||Estrada Vila Viçosa|4540-349|União das freguesias de Canelas e Espiunca|1kp|1ex|m|al
+Casa de Arouca - Arouca Suites|mr|||Rua Doutor Figueiredo Sobrinho|4540-133|União das freguesias de Arouca e Burgo|10i|16k|m|al
+Casa de Baixo|mr|||Rua Vilarinho|4540-257|União das freguesias de Canelas e Espiunca|16b|1mv|m|al
+Casa Tia Vina|mr|||Rua São João|4540-486|Rossas|p0|nu|m|al
+Casinha da Vila|mr|||Rua Doutor Teixeira de Brito 3|4540-137|União das freguesias de Arouca e Burgo|zu|17c|m|al
+A casa do Abílio|mr|||Estrada Nacional 225|4540-021|Alvarenga|1b4|1v6|m|al
+Os Teixeirinhas|mr|||Rua de Santa Bárbara 847|4540-604|Tropeço|11v|nv|m|al
+O Cantinho do Sobreiral|mr|||Rua do Sobreiral|4540-663|Urrô|yk|tz|m|al
+Granary House - Casa Espigueiro Arouca|mr|||Rua da Cavada|4540-477|Rossas|t8|s3|m|al
+Arouca Guest House 2|ap|||Rua Dom Afonso Henriques 29 R/C|4540-128|União das freguesias de Arouca e Burgo|z8|15y|m|al
+Noninha House|mr|||Zona Noninha Caixa 126|4540-039|Alvarenga|1gl|29e|m|al
+Casa da Figueira|mr|||Rua da Igreja|4540-402|União das freguesias de Covelo de Paivó e Janarde|z2|1xi|m|al
+Casinha de Arouca|mr|||Rua do Palheirinho|4540-347|União das freguesias de Canelas e Espiunca|1iw|1ap|m|al
+CASA DA ECOVIA|ap|||Estrada ESTRADA DO VALE DO ARDA 551 1 E|4540-515|Santa Eulália|zm|y6|m|al
+Mountain Experience - Serra da Freita|mr|||Rua Principal do Merujal 523|4540-640|Urrô|ko|s6|m|al
+Quinta Trindade|mr|||Estrada Municipal 1250|4540-449|Moldes|wy|1bb|m|al
+Central Home|ap|||Avenida 25 de Abril 18 1 ESQ|4540-102|União das freguesias de Arouca e Burgo|zp|16m|m|al
+PAIVA RIVER SUITES|mr|||Estrada Regional 326-1 Fração A|4540-047|Alvarenga|18j|1t3|m|al
+Casa da Ribeira|mr|||Rua Escola de Lázaro 319|4540-580|São Miguel do Mato|1hd|75|m|al
+Casa de Fráguas|mr|||Rua de Fráguas 511|4540-668|Urrô|w3|we|m|al
+Casa dos Passadiços|mr|||Rua do Cruzeiro|4540-347|União das freguesias de Canelas e Espiunca|1j1|1aj|m|al
+Horizontes de Arouca|mr|||Rua dos Aros 35|4540-183|União das freguesias de Arouca e Burgo|zk|17y|m|al
+Alojamento Dom João|ap|||Rua Dom João I|4540-195|União das freguesias de Arouca e Burgo|zp|14p|m|al
+Casa Paramô|qt|||Rua Paramô 175|4540-381|Fermedo|17z|-2z|m|al
+CASA ANDERSEN|ap|||Avenida de Trancoso|4540-048|Alvarenga|1a7|1vr|m|al
+Paiva River Country House|mr|||Caminho da Portela 40|4540-347|União das freguesias de Canelas e Espiunca|1ir|1ao|m|al
+Cantinho da Cavadinha|mr|||1ª Rua Cantinho da Quinta da Cavadinha 8 - -|4540-209|União das freguesias de Arouca e Burgo|v7|14o|m|al
+Casas Peralta - Outeiro|mr|||Estrada Outeiro|4540-449|Moldes|wx|1ao|m|al
+Casa Aconchego da Chica|mr|||Caminho das Eiras|4540-348|União das freguesias de Canelas e Espiunca|1ep|190|m|al
+Varanda das Oliveiras|mr|||Cantinho da Mata 38|4540-420|Mansores|12q|dk|m|al
+Quinta dos Côtes|mr|||Rua do Cruzeiro|4540-347|União das freguesias de Canelas e Espiunca|1iz|1al|m|al
+Refúgio da Cancela|mr|||Rua da Cancela 361|4540-576|São Miguel do Mato|1d3|-1u|m|al
+CASA CIMO LUGAR|mr|||Rua da Cancela 82|4540-576|São Miguel do Mato|1cr|-2b|m|al

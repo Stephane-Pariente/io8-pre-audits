@@ -1,4 +1,5 @@
 @palbergariaavelha|40.5|-8.7|pt|Albergaria-a-Velha
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Alameda|h|2|18|Estrada Nacional nº1 - Cavada Nova|3850-165|Macinhata Do Vouga|1dc|1rm
 Prestige|h|1|11|ZONA IDUSTRIAL DE ALBERGARIA ARRUAMENTO E FRAÇÃO D|3850-184|Albergaria-A-Velha E Valmaior|1km|1ko
 Casa de Fontes|th||10|Rua da Capela, Alquerubim, Albergaria-a-Velha|3850-365|Alquerubim|wm|1gz
@@ -10,11 +11,11 @@ Albergue de Peregrinos Rainha Dona Teresa|ah|||Avenida Bernardino Máximo de Alb
 Casa|mh|||Rua Bento Álvares Ferreira 30|3850-016||1f7|1p3|o
 Casa Católico|ah|||Rua das Silveiras 22|3850-000||215|1nh|o
 Casa da Alameda|h||||||1gy|1p1|o
-Estalagem dos Padres|h||||||1hf|1pm|o
-Hotel Ribeirotel|h||||||1l1|1nu|o
-Motel Eclipse|mo||||||1fj|13v|o
+Estalagem dos Padres|mh||||||1hf|1pm|o
+Hotel Ribeirotel|mh||||||1l1|1nu|o
+Motel Eclipse|mh||||||1fj|13v|o
 Pensão Restaurante Parente|mh||||||1hi|1pi|o
-Quinta da Fontoura|h||||||105|1l7|o
+Quinta da Fontoura|mr||||||105|1l7|o
 Casa dos Ingleses|ch||||||1sm|1td|mo
 Chalet (nom non renseigné)|ch||||||1x8|1yi|mo
 Chalet (nom non renseigné)|ch||||||1x1|1yk|mo
@@ -24,3 +25,33 @@ Chalet (nom non renseigné)|ch||||||1w4|1yj|mo
 Chalet (nom non renseigné)|ch||||||1uu|1yt|mo
 Chalet (nom non renseigné)|ch||||||1w5|1yd|mo
 Chalet (nom non renseigné)|ch||||||1w5|1y7|mo
+Restaurante Pensão Parentes|ah|||Rua Dr. Brito Guimarães 11|3850-021|Albergaria-a-Velha e Valmaior|1hi|1pi||al
+Guest House A Loja do Cantoneiro|ah|||Rua Rua Caima 2|3850-574|Branca|1vc|1qg||al
+Eco-Hostel|ah|||Calçada Quinta da Relvas, Calçada Relvas S/N|3850-503|Branca|20v|1qc||al
+Estúdio Albergaria|mh|||Avenida Avenida Doutor Bernardino Máximo Albuquerque 65/B R/Chão|3850-017|Albergaria-a-Velha e Valmaior|1fy|1o4||al
+CURRAIS MINI HOSTEL E SUITES|ah|||Rua Vale do Lobo 11|3850-501|Branca|1ur|1l3||al
+Cozy Guest House|mh|||Rua Senhora Socorro 33|3850-134|Albergaria-a-Velha e Valmaior|1ka|1pj||al
+Vale da Silva Villas|mr|||Zona  Vale da Silva|3850-805|São João de Loure e Frossos|15u|1aj|m|al
+Casa Vale da Mulher|mr|||Rua Vale da Mulher 7|3850-644|São João de Loure e Frossos|192|17o|m|al
+Casa da Guida|mr|||Rua Rua Rato 35 1.º|3850-361|Alquerubim|12z|1k8|m|al
+Quinta da Avó Amélia|mr|||1ª Rua Rua Doutor Alberto Nogueira Lemos 33-35|3850-361|Alquerubim|zy|1l6|m|al
+Quinta do Vale Grande|mr|||Rua Sitio Vale Grande 9001|3850-361|Alquerubim|114|1kp|m|al
+António da Cunha Duarte Justo|mr|||Rua Rua Padre Artur Pires Conceição 9|3850-565|Branca|22f|1qn|m|al
+Quinta das Águias|mr|||Rua Rua Doutor Augusto de Castro 2|3850-483|Angeja|1b0|1aj|m|al
+Quinta do Soldado|mr|||Rua Rua Póvoas de Beduído|3850-361|Alquerubim|10c|1ke|m|al
+12 - Casa D'Avó|mr|||Rua Rua Padre António Dias de Almeida 12|3850-574|Branca|1vi|1re|m|al
+casadaeiraangeja de Fernando Nogueira|ap|||Estrada Rua dos Pinheiros 56 - -|3850-441|Angeja|1e1|140|m|al
+RETIRO DA RIBEIRA|mr|||Rua  Ribeira 7|3850-464|Angeja|1dr|160|m|al
+Espaço Palácio do Rio|mr|||Estrada Nacional Est.Nac. n 16 - Santo António Vale Maior|3850-822|Albergaria-a-Velha e Valmaior|1i6|1v3|m|al
+SUNRISE STUDIO|ap|||Rua Rua Américo Martins Pereira 29 3.º ESQ. NASC.|3850-837|Albergaria-a-Velha e Valmaior|1gk|1pn|m|al
+Terreno das Mimosas|qt|||Rua Rua Santo Estevão 21|3850-362|Alquerubim|wc|1cm|m|al
+Casa do Chafariz do Fontão|mr|||Rua Rua Doutor Augusto de Castro 45|3850-483|Angeja|1b7|1ap|m|al
+CASA CAMPO SÃO MARTINHO|mr|||Rua  S. Martinho 1|3850-828|Albergaria-a-Velha e Valmaior|1if|21i|m|al
+PARADISE PROPERTY|mr|||Rua Rua Doutor Hernâni Miranda 20|3850-063|Albergaria-a-Velha e Valmaior|1ha|1rk|m|al
+Monte d' Alcobaar - Rooftop Exclusive|ap|||Praça Praça Doutor António Albuquerque Pinho 8 8 DB|3850-055|Albergaria-a-Velha e Valmaior|1gk|1p7|m|al
+Citrustreehouse|mr|||Rua Rua Doutor Augusto de Castro 22|3850-483|Angeja|1b9|1b2|m|al
+MANELA|mr|||Rua Rua Santa Marta 4|3850-360|Alquerubim|x8|1ja|m|al
+Refúgio do Lago|qt|||Rua Rua Comendador Augusto Martins Pereira 143|3850-612|São João de Loure e Frossos|181|18e|m|al
+Charm House Casa da Eira|mr|||Viela Viela Chão do Moinho 2|3850-483|Angeja|1b4|1ax|m|al
+1º de Maio|ap|||Rua Rua 1º de Maio 11 2º Esq|3850-003|Albergaria-a-Velha e Valmaior|1gr|1pc|m|al
+A Casa da Bela Vista|mr|||Rua Bela Vista 21 Fração B|3850-365|Alquerubim|x7|1g6|m|al

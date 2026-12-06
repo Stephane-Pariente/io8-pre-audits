@@ -1,4 +1,5 @@
 @ses|38.3|-9.3|pt|Sesimbra
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 OceanSesimbra|ha|4|207|Rua 4 de Maio Lote 50, Altinho de São João|2970-621|Sesimbra (Santiago)|14t|1hl
 Hotel do Mar|h|4|168|Rua General Humberto Delgado, 10|2970-628|Sesimbra (Santiago)|13z|1hj
 SANA Sesimbra Excellence Concept Hotel|h|4|100|Avenida 25 de Abril,11|2970-634|Sesimbra (Santiago)|13l|1k0
@@ -40,3 +41,32 @@ Parque de Campismo de Fetais|cp|||Rua da Fonte n.º 4 Fetais|2970-063|Sesimbra (
 Sesimbra By The Sea|ap|||Rua das Varandas para o Mar 19|2970-644||13q|1lf|mo
 Turim Sesimbra Village|ap|||Avenida 25 de Abril 6|||13i|1ke|mo
 casa Sesimbra|ap||||||1ai|1g3|mo
+CASA DA PRAÇA - GUESTHOUSE SESIMBRA|mh|||Largo Largo Bombaldes 18|2970-656|Sesimbra (Santiago)||||al
+Casa Teresinha|mh|||Rua Rua Alexandre Herculano 273|2970-294|Sesimbra (Castelo)||||al
+Alojamento Espigas|mh|||Estrada Nacional Estrada Nacional 379|2970-181|Sesimbra (Castelo)||||al
+CASA RIO DA PRATA|mh|||Rua Rua Campos 12|2970-069|Sesimbra (Castelo)||||al
+CASA DO VALE|mh|||Rua Rua Pinhal do Vale|2970-073|Sesimbra (Castelo)||||al
+SENHORA DO CABO|mh|||Rua PINHEIRINHOS|2970-000|Sesimbra (Castelo)||||al
+Mandala House|mh|||Rua Rua Teófilo Braga 19|2970-870|Sesimbra (Castelo)||||al
+CASA DA LAGOA DE ALBUFEIRA|mh|||Rua Rua Damião de Góis 10 e 10 A|2970-426|Sesimbra (Castelo)||||al
+Mana Kai B&B|mh|||Rua Rua Rio Mondego 10|2970-159|Sesimbra (Castelo)||||al
+Sublime Sun & Van, by Meco Stays|mh|||Rua Rua Marconi 45|2970-102|Sesimbra (Castelo)||||al
+VILLA ARMANBEL|mh|||Rua Rua Rio Mondego 28|2970-159|Sesimbra (Castelo)||||al
+O Patio|mh|||Rua Rua Alegria 52L1|2975-011|Quinta do Conde||||al
+Residencial Silva|mh|||Rua Rua Luísa Tody 2310|2975-288|Quinta do Conde||||al
+Prainha House|mh|||Avenida Naufragos 49 3º C|2970-637|Sesimbra (Santiago)||||al
+Casa de Sant'Ana|mh|||Quinta Perú|2970-001|Sesimbra (Castelo)||||al
+Cristina Maria da Conceição Passos Lopes Neves Gomes|mh|||Estrada Pedreiras 77|2970-578|Sesimbra (Castelo)||||al
+Casa do Guarda|mh|||Quinta HERDADE DO PERU|2970-001|Sesimbra (Castelo)||||al
+Casa Joao Gato|mh|||Quinta HERDADE DO PERU|2970-001|Sesimbra (Castelo)||||al
+Amelia Guest House|mh|||Rua Sá de Miranda 1786|2975-296|Quinta do Conde||||al
+Villa Famele Wave|mh|||Rua dos Curvais 12  C|2970-071|Sesimbra (Castelo)||||al
+Casa do Pateo|mh|||Rua das Giestas|2970-365|Sesimbra (Castelo)||||al
+As Praias|mh|||Rua da Esperança 28|2970-596|Sesimbra (Castelo)||||al
+ALFAMIANO|mh|||Estrada Nacional 377  1º|2970-004|Sesimbra (Castelo)||||al
+Quinta dos Amarelos|mh|||Rua da Quinta 5|2970-065|Sesimbra (Castelo)||||al
+Casa de Campo|mh|||Rua Vasco da Gama 12|2970-460|Sesimbra (Castelo)||||al
+Castelo Sereno|mh|||Rua António José de Almeida 1013 -1014|2975-316|Quinta do Conde||||al
+Casa Anacleto|mr|||Rua Vale Paraíso|2925-054|Sesimbra (Castelo)|15e|1hn|m|al
+A SUBIDITA|mr|||Rua Rua Assenta 16|2970-150|Sesimbra (Castelo)|14s|1fa|m|al
+Casas Com Gente LDA|ap|||Rua Rua Conceição Morais 3 3 Tz|2970-681|Sesimbra (Santiago)|148|1k9|m|al

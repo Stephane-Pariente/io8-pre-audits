@@ -1,4 +1,5 @@
 @pvalenca|41.8|-8.8|pt|Valença
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lara Hotel - Sociedade Turística Do Minho Lda|h|3|54|AVENIDA DOS BOMBEIROS VOLUNTÁRIOS|4930-645|União Das Freguesias De Valença, Cristelo Covo E Arão|1qs|177
 Hotel Valença do Minho|h|3|36|Av. Miguel Dantas|4930-678|União Das Freguesias De Valença, Cristelo Covo E Arão|1p4|188
 Hotel Padre Cruz|h|2|31|Estrada Nacional 13 Nº 1253|4930-515|São Pedro Da Torre|1e9|10y
@@ -11,17 +12,32 @@ Casa Do Diogo|th||6|RUA EIDO DE CIMA, 2|4930-011|União Das Freguesias De Valen�
 Quinta Grande da Raposeira|ag||6|Lugar da Raposeira, Caixa 104|4930-639|União Das Freguesias De Valença, Cristelo Covo E Arão|1rs|14h
 Valados Do Outeiro - Casa de Campo,lda|cc||5|Caminho de Fujacos, 498|4930-412|União Das Freguesias De Gondomil E Sanfins|1pu|1xr
 Quinta da Devesa|cc||4|Estrada da Devesa 487 , Mira , Cerdal , Valença do Minho|4930-106|Cerdal|1cb|1g8
-Albergue Quinta Estrada Romana|mh||3||||1dl|19y|o
+Albergue Quinta Estrada Romana|ah||3||||1dl|19y|o
 Albergue São Teotónio|ah|||Rua José Maria Gonçalves|||1qn|16r|o
 Alojamento Local|mh||||||1so|16y|o
-Alojamento da Vila|h|||Rua José Rodrigues 34|||1sa|173|o
+Alojamento da Vila|mh|||Rua José Rodrigues 34|||1sa|173|o
 Alvorada Medieval|ah||||||1hr|11o|o
 El Sabio|ah||||||17d|1ag|o
 Hostal Residencial|ah||||||1fi|139|o
 PilgerPause|ah||||||17d|1ag|o
-Quinta do Caminho, AL|h||||||1f8|1aa|o
+Quinta do Caminho, AL|ah||||||1f8|1aa|o
 Residencial Minho|h||||||1rf|19w|o
 Residencial Portas do Sol|mh||||||1rv|174|o
 Residencial S. Gião|h||||||1qw|17n|o
 Valença Guesthouse|h|||Urbanização Santa Luzia 1|4930-651||1pl|19t|o
 Maison d'hôtes (nom non renseigné)|mh||||||1ra|19q|mo
+Casa do Poço|mh|||Calçada Gaviarra nº 2 2|4930-680|União das freguesias de Valença, Cristelo Covo e Arão||||al
+RESIDENCIAL STOP|mh|||Estrada Estrada Nacional 13 130|4930-515|São Pedro da Torre||||al
+QUINTA DE REAL|mh|||Rua Rua Real 150|4930-254|Fontoura||||al
+Quinta do Sobral|mh|||Rua  Rua do Sobral 3|4930-326|União das freguesias de Gandra e Taião||||al
+VERDVILLAGE|mh|||1ª Rua  Igreja|4930-812|União das freguesias de Valença, Cristelo Covo e Arão||||al
+As Casinhas do Moinho|mh|||Rua Rua Paratudo|4930-319|União das freguesias de Gandra e Taião||||al
+ALMA CANDIDA|mh|||Estrada Nacional 101 1153|4930-352|Friestas||||al
+Casa Correio Boutique Hotel|mh|||Praça República|4930-702|União das freguesias de Valença, Cristelo Covo e Arão||||al
+ALOJAMENTO DA VILA GOLDEN|mh|||Rua Conselheiro Lopes Silva 48|4930-714|União das freguesias de Valença, Cristelo Covo e Arão||||al
+Estalagem Restaurante Monte do Faro|ah|||Parque do Monte de Faro SN|4930-376|Ganfei||||al
+Casa de Gandra|mr|||1ª Rua Lugar do Paço 15|4930-316|União das freguesias de Gandra e Taião|1ma|1h5|m|al
+Casa do Avó Manuel|mr|||1ª Rua  Rua da Varzea S/N|4930-258|Fontoura|18s|17g|m|al
+Casa da Quinta do Cruzeiro|qt|||Estrada Municipal  Lugar do Barrio S/N|4930-246|Fontoura|179|1a7|m|al
+MORADIA VILAR|mr|||Rua Rua Casconha 47|4930-091|Cerdal|1bo|1cq|m|al
+Casinha Barros|mr|||Rua da Esqueireira 1|4930-307|União das freguesias de Gandra e Taião|1pk|1bb|m|al

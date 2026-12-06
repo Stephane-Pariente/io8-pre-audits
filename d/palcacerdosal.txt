@@ -1,6 +1,7 @@
 @palcacerdosal|38.1|-8.9|pt|Alcácer do Sal
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pousada Castelo de Alcácer|po||35|Pousada de D. Afonso II|7580-197|Alcácer Do Sal (Santa Maria Do Castelo)|23n|2z8
-Hotel -Apartamento ALMALUSA COMPORTA|ha|3|31|Rua do Secador, 3|7580-000|Comporta|25i|vj
+Hotel -Apartamento ALMALUSA COMPORTA|ha|3|31|Rua do Secador, 3|7580-000|Comporta|25i|vj|
 Hotel Cegonha|h|2|20|Travessa do Ferrador|7580-114|Alcácer Do Sal (Santiago)|23i|30o
 Hotel Ordem de Santiago|h|3|19|Rua Rui Coelho, nº 47|7580-168|Alcácer Do Sal (Santiago)|23e|313
 Vale do Gaio Hotel|h|4|14|Barragem de Vale do Gaio|7595-034|Torrão|15p|4o8
@@ -20,15 +21,15 @@ Terra Rica|ag||5|Caeirinha|7580-701|Santa Susana|2os|4eu
 Monte do Olival|cc||4|Monte do Olival, CCI 2407|7580-516|Alcácer Do Sal (Santiago)|2bt|3jh
 Montinhos|ag||4|Herdade dos Montinhos|7580-096|Alcácer Do Sal (Santiago)|2aw|3ny
 Herdades Da Ameira|cc||1|Estrada Ameiras de Baixo|7580-303|Alcácer Do Sal (Santa Maria Do Castelo)|276|2u5
-Casa do Rio|mh||||||23a|2zp|o
-Casas da Tia Emília|mh||||||2du|15l|o
+Casa do Rio|mr||||||23a|2zp|o
+Casas da Tia Emília|mr||||||2du|15l|o
 Centro de Retiros Thubten Phuntsog Gephel Ling|mh|||Estrada Nacional 253, Herdade Corte Pereiro|7580-247||2zc|446|o
 Herdade das Parchanas|mh||||7595-020||1dv|3v0|o
 Marinês|mh||||||23e|2z2|o
 Monte da Cegonha|h|3|||7580-091||1ek|3fa|o
-O Tordo|mh|||Rua de Beja 11|7595-125||1ig|57f|o
-Residencial Santa Susana|h|||Rua 25 de Abril|7580-713||2op|3x9|o
-Salácia|h||||||23c|318|o
+O Tordo|mr|||Rua de Beja 11|7595-125||1ig|57f|o
+Residencial Santa Susana|mh|||Rua 25 de Abril|7580-713||2op|3x9|o
+Salácia|ap||||||23c|318|o
 Auberge de jeunesse (nom non renseigné)|ah||||||1qn|14e|mo
 Casa dos Budas|ch||||||2zg|44a|mo
 Casa dos Lamas|ch||||||2zd|44n|mo
@@ -37,3 +38,187 @@ Chalet (nom non renseigné)|ch||||||1ep|3f3|mo
 Cocoon Eco Design Lodges|cp|||Herdade da Comporta, 105|7580-621|Comporta|1pr|1l8|m
 Recantus Comporta|ap||||||269|vi|mo
 Vila Nova de Santa Susana|ch||||||2zi|470|mo
+FLOR DO SAL|mh|||Rua 1º. de Maio 12|7580-000|Alcácer do Sal (Santiago)|22x|31u||al
+VERDE E MAR|mh|||Loteamento Lote 121|7580-611|Comporta|1qo|14g||al
+O Barco do Sado|mh|||Zona Carrasqueira|7580-613|Comporta|2dl|166||al
+Route 2 Torrão|mh|||Rua de Beja 51 1º|7595-125|Torrão|1i4|571||al
+BUDDHA PEACEFUL OASIS|mh|||Estrada Nacional Estrada Nacional 253|7580-706|Santa Susana|2zc|446||al
+LOVELY ALENTEJO|mh|||Zona Zona de Actividades Económicas do Torrão Lote 10|7595-109|Torrão|1h0|59c||al
+4Ever Palace Design&Nature|mh|||Rua Rua Oriola Lt 42 e 43|7580-521|Alcácer do Sal (Santiago)|23u|34b||al
+Green and Sea, Comporta Retreat|mh|||Rua Rua Pinheiros|7580-685|Comporta|1qo|14h||al
+B.Hostel|ah|||Loteamento  Brejos da Carregueira de Cima Lote 122|7580-611|Comporta|1ql|14b||al
+Joao Brito e Cunha|mh|||Estrada Nacional 253-1 63|7580-610|Comporta||||al
+Lote 68 - Casa principal|mh|||Estrada Nacional 253 68|7580-611|Comporta||||al
+Vistas do Torrão|mh|||Rua do Cónego 8|7595-132|Torrão|1hz|57i||al
+Brisa da Comporta|mh|||Rua das Mimosas 12|7580-611|Comporta||||al
+Cantinho do Céu|mh|||Rua Doutor Augusto Martins Gonçalves 9|7580-154|Alcácer do Sal (Santiago)||||al
+Luminar Nature Accomodation|mh|||Travessa Travessa do Alecrim 21|7580-521|Alcácer do Sal (Santiago)||||al
+Casas do Alecrim|mr|||Rua Alecrim 12|7580-640|Comporta|25f|vm|m|al
+Vila Nova Santa Susana|mr|||Estrada Nacional Courela das Figueiras EN253  303|7580-713|Santa Susana|2za|46i|m|al
+Azul Comporta|mr|||Rua São Pedro 5|7580-639|Comporta|26a|vf|m|al
+CABANAS BRANCAS|mr|||Zona Caminho do Pinhal CCI-3667|7580-613|Comporta|2c6|11k|m|al
+CASA DE FÉRIAS|mr|||Loteamento Lote 44 CCI-3574|7580-680|Comporta|2ap|zm|m|al
+APARTAMENTOS 1869|ap|||Rua da República  45|7580-135|Alcácer do Sal (Santa Maria do Castelo)|23d|30b|m|al
+Montinho|ap|||3ª Azinhaga Moinho de Jalis|7595-133|Torrão|1lq|5bo|m|al
+CASA DO CERRADO|mr|||Quinta Cerrado da Pedra|7580-302|Alcácer do Sal (Santa Maria do Castelo)|25f|2vi|m|al
+Casa Garrano|mr|||Zona Brejo da Carregueira de Baixo 77|7580-685|Comporta|1rz|154|m|al
+QUINTA DO MONTE|mr|||Zona Cabeço da Abelha-Torrão|7595-015|Torrão|1e7|3y7|m|al
+Comporta - Wood & Blue|mr|||Loteamento  Loteamento do Possanco 115 - -|7580-680|Comporta|2av|y1|m|al
+Casa da Boavista|mr|||Zona Herdade da Boavista e Sampaio|7580-080|Alcácer do Sal (Santiago)|1zn|491|m|al
+Casa da Boavista1|mr|||Zona Herdade da Boavista e Sampaio|7580-080|Alcácer do Sal (Santiago)|1zp|491|m|al
+LA CIGOGNE|mr|||Zona Milbrejos-batão|7595-011|Torrão|t2|3u6|m|al
+ValentinaPlace|ap|||Avenida Avenida João Soares Branco 21|7580-093|Alcácer do Sal (Santiago)|23e|30k|m|al
+Comporta 75|mr|||Rua Rua dos Cedros 75|7580-685|Comporta|1ru|156|m|al
+Arêz Blue|mr|||Rua Rua Elias Lote 2|7580-015|Alcácer do Sal (Santiago)|1ip|37h|m|al
+Casa Grande Comporta|mr|||Rua Comporta - Lote 533|7580-610|Comporta|24w|vq|m|al
+Casa Pequena Comporta|mr|||Rua 25 de Abril 25|7580-610|Comporta|251|vn|m|al
+CASA DA FONTE NOVA|ap|||Calçada Calçada Fonte Nova 9|7580-100|Alcácer do Sal (Santa Maria do Castelo)|23j|305|m|al
+Casa do Sossego|mr|||Rua Rua Doutor Luís Filipe Bandeira 5|7580-321|Alcácer do Sal (Santa Maria do Castelo)|2b3|26p|m|al
+Monte da Rolinha|mr|||Quinta Monte da Rolinha|7595-170|Torrão|1l8|58h|m|al
+Casa Azul|mr|||Loteamento Possanco II Lote 4|7580-680|Comporta|2al|y9|m|al
+Alentejo Paradise|mr|||1ª Rua Rua de São Vicente 34|7580-036|Alcácer do Sal (Santiago)|24q|33j|m|al
+Herdade da Comporta Villa|mr|||Rua Jasmim 66|7580-307|Comporta|1rp|14y|m|al
+Destiny House|ap|||Avenida Avenida João Soares Branco 85 r/chão D|7580-246|Alcácer do Sal (Santa Maria do Castelo)|236|2yv|m|al
+Comporta Villas & Suites|mr|||Loteamento Loteamento dos Brejos da Carregueira de Cima Lote 92|7580-685|Comporta|1rl|159|m|al
+COMPORTA NATURE & BEACH|mr|||Loteamento Loteamento do Possanco Lote 40|7580-680|Comporta|2au|zo|m|al
+CASA AQUA COMPORTA|mr|||Zona Zona do Possanco|7580-610|Comporta|2bt|zl|m|al
+GSB Apartamentos|ap|||Calçada da Misericórdia 12|7580-146|Alcácer do Sal (Santiago)|23j|30g|m|al
+DOGORRO|mr|||Rua Rua Catarina Eufémia 9|7580-089|Alcácer do Sal (Santiago)|1i1|39n|m|al
+Casa Oliveira|ap|||Rua Rua Palmeiras 9|7580-637|Comporta|260|wa|m|al
+MONTE DE ALBERGARIA|mr|||Rua Rua 1º de Maio Foros de A|7580-311|Alcácer do Sal (Santa Maria do Castelo)|1j2|2q0|m|al
+Casa do Museu|mr|||Rua Rua do Municipio 9|7580-189|Alcácer do Sal (Santa Maria do Castelo)|23c|2zj|m|al
+QUINTA DE SANTA EMÍLIA|mr|||Quinta  Quinta de Santa Emília|7580-555|São Martinho|2uy|2ts|m|al
+SADO RIVER|ap|||Rua Rua de São Pedro 52 C|7580-142|Alcácer do Sal (Santa Maria do Castelo)|238|2yu|m|al
+Casa da Paz|mr|||Rua Rua Jerónimos 11|7580-311|Alcácer do Sal (Santa Maria do Castelo)|1gv|2ny|m|al
+Estúdio F|ap|||Avenida Avenida João Soares Branco 85 2 A|7580-246|Alcácer do Sal (Santa Maria do Castelo)|236|2yv|m|al
+The Boat House|mr|||1ª Rua Calçada 31 de Janeiro 3|7580-098|Alcácer do Sal (Santiago)|23p|304|m|al
+Mondina 19 - Comporta Villa|mr|||Rua da Mondina 19||Comporta|24z|vm|m|al
+Refúgio do Castelo|mr|||Rua Rua Torres 2|7580-140|Alcácer do Sal (Santa Maria do Castelo)|23r|300|m|al
+Monte dos Rolas|mr|||Rua Olival dos Mártires|7580-131|Alcácer do Sal (Santa Maria do Castelo)|249|2wn|m|al
+Casa Branca|mr|||Rua dos Platanos 93|7580-307|Comporta|1rm|15a|m|al
+LOVE & RELAX IN SANTA SUSANA|mr|||Aldeamento Estrada Nacional 253|7580-713|Santa Susana|2za|46j|m|al
+Comporta Family House|mr|||Largo Largo Luís de Camões 20|7580-626|Comporta|25w|vg|m|al
+Casa do Colmo|mr|||Rua Rua Quintais 13|7580-613|Comporta|2dr|15i|m|al
+III Casa de Alcácer|ap|||Avenida Avenida João Soares Branco 85 1 D|7580-246|Alcácer do Sal (Santa Maria do Castelo)|236|2yv|m|al
+Comporta House|mr|||Aldeamento Aldeamento do Possanco Lote 5|7580-680|Comporta|2at|zd|m|al
+Lote 37|mr|||Rua Rua Oliveiras Lote 37|7580-683|Comporta|25c|wl|m|al
+Loft contemporâneo em Alcácer do Sal|ap|||Rua Rua de São Pedro 52 C 1.º  B|7580-142|Alcácer do Sal (Santa Maria do Castelo)|238|2yu|m|al
+Casa Azul do Sado|mr|||Bairro  Bairro de Montevil 6|7580-321|Alcácer do Sal (Santa Maria do Castelo)|2am|26x|m|al
+USPEH|mr|||Rua Rua Pinhal Lote 35|7580-685|Comporta|1qy|14e|m|al
+Casa das Pergolas|mr|||Rua Rua Plátanos 97|7580-685|Comporta|1rk|159|m|al
+CABO DA VILA 32|ap|||Rua Rua do Cabo da Vila 32 1.º|7580-151|Alcácer do Sal (Santiago)|22r|32b|m|al
+Hello Comporta Beach Apartment|ap|||Rua Pedro Nunes 13 1º AD|7580-652|Comporta|25l|vk|m|al
+L106|mr|||Rua Rua do Pinhal, Lote 106|7580-611|Comporta|1ra|14t|m|al
+Casas do Olival|ap|||Rua Rua Douradas 5 2.º|7580-139|Alcácer do Sal (Santiago)|23f|30h|m|al
+Comporta Beach House|mr|||Rua Rua São Pedro 7|7580-639|Comporta|26a|vf|m|al
+Terraço|mr|||Largo Largo Luís de Camões 8|7580-626|Comporta|25t|vh|m|al
+«CASA DO MAR»|mr|||Rua Rua Mar 8|7580-645|Comporta|267|wa|m|al
+Ana Maria de Matos Gonçalves|ap|||Avenida Avenida João Soares Branco 85 1º direito|7580-246|Alcácer do Sal (Santa Maria do Castelo)|237|2yv|m|al
+CASA COMPORTA|mr|||Rua Rua Pinhal 105|7580-685|Comporta|1rc|14u|m|al
+PACHAMAMA|mr|||Estrada Nacional Estrada Nacional 253 - Fazenda de Baixo|7580-305|Alcácer do Sal (Santa Maria do Castelo)|21j|2xb|m|al
+Casas do Olival|ap|||Rua Rua Doutor Mendes 7|7580-155|Alcácer do Sal (Santiago)|23h|30z|m|al
+THE LEMON HOUSE|mr|||Rua Rua Pinhal 91|7580-685|Comporta|1rq|155|m|al
+HOUSE 40 - COMPORTA|mr|||Rua Rua 25 de Abril 40|7580-621|Comporta|251|vo|m|al
+Casa do Arrozal|mr|||Rua Rua Esperança 3|7580-009|Alcácer do Sal (Santiago)|1ip|37j|m|al
+São Miguel Lighthouse|mr|||Beco Beco São Miguel 1 R/C -||Alcácer do Sal (Santiago)|23k|309|m|al
+Venâncio Alojamentos|mr|||Rua Rua 1 de Maio 26  J|7580-067|Alcácer do Sal (Santiago)|25b|32p|m|al
+CASA PALOMA|mr|||Arruamento Possanco 32|7580-680|Comporta|2ai|101|m|al
+GSB Apartamentos - R Republica 46 1ºDto|ap|||Rua Rua República 46 1 Dto|7580-135|Alcácer do Sal (Santa Maria do Castelo)|23e|30a|m|al
+AT ALCÁCER|ap|||Alto Alto São Miguel 6 1|7580-219|Alcácer do Sal (Santiago)|23j|30d|m|al
+Cabana Comporta|mr|||Rua Rua Zeca Afonso 7|7580-621|Comporta|24t|vx|m|al
+Beach House in Comporta|mr|||Estrada Nacional Estrada Nacional 261 6  B||Comporta|1xi|xt|m|al
+ALCÁCER MOM'S LOFT|ap|||Rua Rua São Pedro 52-C R/C B|7580-142|Alcácer do Sal (Santa Maria do Castelo)|238|2yv|m|al
+Holidays Home Comporta|mr|||Rua Rua Oliveiras 20|7580-683|Comporta|25i|wm|m|al
+APARTAMENTO DO FERRADOR|ap|||Travessa Travessa Ferrador 9 3º Esq|7580-180|Alcácer do Sal (Santiago)|23k|30q|m|al
+Casa dos Clérigos|mr|||Rua Rua Professor Francisco Gentil 33|7580-066|Alcácer do Sal (Santiago)|25b|32u|m|al
+Casa Vista Rio|ap|||Avenida Avenida João Soares Branco 85 2.º C|7580-246|Alcácer do Sal (Santa Maria do Castelo)|237|2yv|m|al
+PÁTIO DOS AÇOUGUES|mr|||Rua Rua José Pomba Cupido 16|7580-218|Alcácer do Sal (Santa Maria do Castelo)|23q|301|m|al
+BREJOS VILLA|mr|||Rua  Rua do Pinhal 112|7580-611|Comporta|1r0|14l|m|al
+CASAS DA HORTA|mr|||Rua Rua Apeadeiro de Vale Guiso|7580-011|Alcácer do Sal (Santiago)|1hq|2xz|m|al
+ST. SUSANA COTTAGE|mr|||Aldeamento  Arruamento Lote 105|7580-713|Santa Susana|2za|46k|m|al
+A CASA DO LARGO|mr|||Largo Largo Açougues 2|7580-105|Alcácer do Sal (Santiago)|23s|305|m|al
+CASA DA LANTERNA|mr|||Rua Rua Pinhal Lote 40|7580-685|Comporta|1r3|14i|m|al
+Casa dos Brejos|mr|||Rua Rua Alecrim 115|7580-685|Comporta|1qv|14h|m|al
+COTTAGE COMPORTA|mr|||Rua Rua Doutor Luís Filipe Bandeira 22|7580-321|Alcácer do Sal (Santa Maria do Castelo)|2an|273|m|al
+Casa Maria|mr|||Rua Rua Conde 8|7580-144|Alcácer do Sal (Santa Maria do Castelo)|23e|2zp|m|al
+Casa dos Manos|mr|||Rua Rua Alecrim 114|7580-685|Comporta|1qx|14i|m|al
+CASA DA ESTEVA|mr|||Rua Rua Esteva 68|7580-685|Comporta|1rs|152|m|al
+Casa dos Avós|mr|||Travessa Travessa Paço 5|7580-183|Alcácer do Sal (Santiago)|23m|30f|m|al
+Grazina's House|mr|||Rua Rua Fraternidade 16|7580-631|Comporta|266|vv|m|al
+Casa de Arroz com piscina|mr|||Largo do Canal 4|7580-680|Comporta|2b2|yd|m|al
+CASA DA PIMENTEIRA|mr|||Rua Rua Pinhal Lote 110|7580-685|Comporta|1r4|14o|m|al
+Castelo de Arêz|mr|||Zona  Herdade do Castelo de Arêz|7580-508|Alcácer do Sal (Santiago)|21w|3aq|m|al
+Casa Mahali|mr|||Rua Rua Fraternidade 5|7580-631|Comporta|260|w1|m|al
+Quinta do Pinhal|mr|||Avenida Rua da Fonte do Pinhal 32|7580-249|Alcácer do Sal (Santiago)|27h|2zy|m|al
+G & R Dois Amores|qt|||Rua Rua Torres 60|7595-124|Torrão|1ii|56u|m|al
+HOUSE WITH A VIEW|mr|||Rua Rua Restauração 11|7580-136|Alcácer do Sal (Santiago)|23r|30m|m|al
+CASA BOA HORA|mr|||Loteamento de Brejos da Carregueira de Cima 88|7580-646|Comporta|1rr|156|m|al
+Casa Mondina de Alcácer do Sal|ap|||Largo Campos Valdez 13|7580-104|Alcácer do Sal (Santiago)|23e|30u|m|al
+Maison Comporta|mr|||Travessa Travessa Laranjeiras 1|7580-653|Comporta|266|vq|m|al
+Casa do Povo|mr|||Rua Rua Mondina|7580-222|Alcácer do Sal (Santa Maria do Castelo)|24a|2zi|m|al
+ALMOCREVES|ap|||Rua Rua Almocreves 28|7580-150|Alcácer do Sal (Santa Maria do Castelo)|23d|2zl|m|al
+Cabanas|mr|||Arruamento Brejo da Carregueira Lote 80|7580-611|Comporta|1rx|158|m|al
+Cantinho d'Alcácer do Sal|qt|||Rua Rua Doutor Miguel Bombarda 10|7580-156|Alcácer do Sal (Santiago)|238|31l|m|al
+COMPORTA CENTRO|mr|||Rua Rua Mar 9|7580-645|Comporta|268|w6|m|al
+Casa Idalia|mr|||Rua Rua Mar 13|7580-645|Comporta|269|w5|m|al
+Casa Chico Crispim Comporta|mr|||Rua Rua Fraternidade 9|7580-631|Comporta|268|w7|m|al
+CASA CLARA|mr|||Rua Rua Laranjeiras Lote 59|7580-685|Comporta|1rj|14w|m|al
+The Place Alcácer do Sal|ap|||Rua Rua Rui Salema 33 2.º|7580-169|Alcácer do Sal (Santa Maria do Castelo)|23b|2zt|m|al
+Casa da Travessa - Alcácer|ap|||Rua Rua Douradas 28|7580-139|Alcácer do Sal (Santa Maria do Castelo)|23g|30e|m|al
+Mili House Comporta|mr|||Rua Rua Palmeiras 3|7580-637|Comporta|261|w9|m|al
+Quintinha do Sal|qt|||Rua Rua Malmequeres lote 108|7580-305|Alcácer do Sal (Santa Maria do Castelo)|215|2yo|m|al
+Comporta Center Villa|mr|||Rua Rua Palmeiras 63|7580-637|Comporta|268|w7|m|al
+CASA DO MERCADO|ap|||Largo Largo Mercado 19|7580-196|Alcácer do Sal (Santiago)|22z|321|m|al
+SANTA LUZIA|ap|||Estrada Estrada Santa Luzia 1 1.º Lote|7580-101|Alcácer do Sal (Santa Maria do Castelo)|23g|2yo|m|al
+COMPORTAMAR|mr|||Rua Rua Mar 6|7580-645|Comporta|266|wa|m|al
+Vivenda Alegre|mr|||Estrada Nacional Estrada Nacional 253, Condomínio Vila Nova Santa Susana Courela das Figueirinhas, Vivenda 105|7580-713|Santa Susana|2za|46k|m|al
+Cotovias - AL|mr|||Rua Rua Quinta do Pinhal 16|7580-206|Alcácer do Sal (Santiago)|287|311|m|al
+Casa do Meio|mr|||Rua Rua Várzea 42|7580-685|Comporta|1r6|14j|m|al
+Consolação 26|mr|||Calçada Consolação 26|7580-194|Alcácer do Sal (Santiago)|23o|30d|m|al
+Ó Maria|ap|||Calçada Doutor Joaquim José Alegre 32 R/C|7580-102|Alcácer do Sal (Santiago)|23m|30i|m|al
+A CASA DO ARÊZ|mr|||Rua Principal 1|7580-016|Alcácer do Sal (Santiago)|1j4|37y|m|al
+Link Alcácer|ap|||Avenida João Soares Branco 85 1 A|7580-246|Alcácer do Sal (Santa Maria do Castelo)|236|2yv|m|al
+Carrasqueira|mr|||Rua 25 Abril Lt 12|7580-613|Comporta|2dp|152|m|al
+Villa Comporta|mr|||Rua Rua Dom Afonso Henriques 5 e 7|7580-649|Comporta|268|vj|m|al
+Alcácer Central Apartments I|ap|||Rua Rui Coelho 17 R/C Esq.|7580-168|Alcácer do Sal (Santiago)|23b|31a|m|al
+CASA DA ALDEIA|mr|||Rua 25 de Abril 4|7580-065|Santa Susana|2oj|3x2|m|al
+Casa Graciosa|mr|||Rua 25 de Abril 16|7580-621|Comporta|24s|vp|m|al
+CASA DA AVÓ|mr|||Rua Liberdade 10|7580-042|Alcácer do Sal (Santiago)|24m|34g|m|al
+Courela do Monte Novo|mr|||Estrada Nacional 253|7580-706|Santa Susana|2zw|4cb|m|al
+CASA DO SADO|mr|||Rua Sado 6|7580-647|Comporta|263|w3|m|al
+BySado|ap|||Travessa Cadeia 2 1|7580-171|Alcácer do Sal (Santa Maria do Castelo)|238|2zc|m|al
+Casa Azul Comporta|mr|||Rua 25 de Abril 12|7580-621|Comporta|24s|vp|m|al
+CASA BUGANVILLA|mr|||Rua da Restauração 9|7580-136|Alcácer do Sal (Santiago)|23s|30m|m|al
+Quarto em Lavradores - Torrão|mr|||Rua Rua dos Lavradores 3|7595-139|Torrão|1hz|57t|m|al
+Quinta as Andorinhas|mr|||Largo Doutor Evaristo Gago 2|7580-551|São Martinho|3ab|34m|m|al
+CABANA DO RIO|mr|||Rua do Mar 27|7580-613|Comporta|267|w8|m|al
+CASA TERRACOTA|mr|||Rua dos Quintais 11|7580-680|Comporta|2aw|zc|m|al
+Quinta da Alentegria|mr|||Azinhaga do Areeiro|7580-522|Alcácer do Sal (Santiago)|25v|32c|m|al
+AL KOBEL|mr|||Rua dos Plátanos 84|7580-685|Comporta|1rx|15h|m|al
+CASA ROSA|qt|||Rua A 1|7595-112|Torrão|1hj|58t|m|al
+Casa da Xica|mr|||Travessa Fonte do Poço de Cima 10|7595-167|Torrão|1ic|57h|m|al
+Vila Sado|mr|||Rua Cândido dos Reis 9 e 11|7580-132|Alcácer do Sal (Santa Maria do Castelo)|23a|2zq|m|al
+TreeHouse Comporta|mr|||Rua das Piteiras 10 L119 A|7580-685|Comporta|1qi|143|m|al
+Square House|mr|||Rua das Piteiras 10 L119 B|7580-685|Comporta|1qi|143|m|al
+Casa dos Bonitos|mr|||Caminho Courela do Poço Serra dos Mendes Casebres|7580-000|Santa Susana|3ag|3tv|m|al
+TORRAMO|mr|||Rua de Beja, 2|7595-125|Torrão|1io|57j|m|al
+Casa Sulydance|mr|||Rua Padre Daniel Bernardo Fernandes 10|7595-045|Torrão|1i6|58w|m|al
+VILLA DA MILA - Zona da Comporta, Alcácer|mr|||Rua 1º de Maio 4|7580-096|Alcácer do Sal (Santiago)|29h|3mc|m|al
+da Calçada ao Rio|mr|||Calçada Doutor Joaquim José Alegre 34|7580-102|Alcácer do Sal (Santiago)|23l|30h|m|al
+Casa da Mezzanine|mr|||Rua dos Lavradores 23|7595-139|Torrão|1hw|57q|m|al
+No42Alcacer|mr|||Rua 5 de Outubro 42|7580-128|Alcácer do Sal (Santiago)|234|31z|m|al
+Casa do Sol II|mr|||Rua Ananias Grosso Lote 20|7595-036|Torrão|vq|4er|m|al
+Bento Caraça Paradise|mr|||Rua Professor Bento de Jesus Caraça 10|7580-034|Alcácer do Sal (Santiago)|23c|324|m|al
+GSB Apartamentos - R Hospital Velho 12 1º|ap|||Rua do Hospital Velho 12 1|7580-146|Alcácer do Sal (Santa Maria do Castelo)|23e|302|m|al
+Gonçalo Santos|mr|||Rua do Pinhal 33|7580-685|Comporta|1qx|149|m|al
+Comporta 245|mr|||Rua 24 de Junho 5|7580-628|Comporta|25k|vs|m|al
+Casas da Barrosinha IV|mr|||Estrada Nacional EN 5 - Herdade da Barrosinha 4|7580-514|Alcácer do Sal (Santiago)|20q|38m|m|al
+Nuno Carvalho Martins|mr|||Rua do Pinhal 113|7580-685|Comporta|1qz|14k|m|al
+CASANADA|mr|||Rua de São Pedro 4|7580-639|Comporta|26a|vh|m|al
+Villa Palafitico|mr|||Rua do Velho Eucalipto 10 CCI 3660|7580-613|Comporta|2du|14j|m|al
+Casa Lia|mr|||Rua da Esteva 70|7580-685|Comporta|1rw|150|m|al
+ADS1_JSB_000_0D0|ap|||Rua de São Pedro 19 RC D|7580-142|Alcácer do Sal (Santa Maria do Castelo)|239|2z7|m|al
+Villa Bohème|mr|||Rua 1.º de Maio 46|7580-611|Comporta|25a|wh|m|al
+Casa Comporta Bliss|mr|||Loteamento dos Brejos da Carregueira de Baixo 35|7580-611|Comporta|1ol|123|m|al
+Casa Água de Arroz|mr|||Rua Doutor Evaristo Gago 14|7580-014|Alcácer do Sal (Santiago)|1jc|386|m|al
+Mermaid Cottage|mr|||Rua 25 Abril 15|7580-613|Alcácer do Sal (Santiago)|24i|34f|m|al

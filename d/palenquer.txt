@@ -1,4 +1,5 @@
 @palenquer|39.0|-9.3|pt|Alenquer
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Quinta do Convento Nossa Senhora da Visitação|th||4|Rua do Convento|2580-442|Vila Verde Dos Francos|19z|1ge
 Quinta da Torre, Casas de Campo|cc||14|Quinta da Torre|2580-251|Ota|tb|2mc
 Quinta de São João Baptista|ag||7|Rua Manuel Baptista, 2|2580-261|União Das Freguesias De Ribafria E Pereiro De Palhacana|9i|1hw
@@ -6,3 +7,88 @@ Quinta do Covanco II|ag||7|Estrada da Varzea-Quinta do Covanco|2580-376|União D
 Aba da Serra|cc||5|Rua de Baco, 25|2580-010|União Das Freguesias De Abrigada E Cabanas De Torres|141|265
 AlenquerRusticCampingPark|cp|||EN Nº 9, KM 94|2580-383|União Das Freguesias De Alenquer (Santo Estêvão E Triana)|gg|23q|m
 Sóis Montejunto Eco Lodge|cp|||Sóis Montejunto Eco Lodge. Caminho do Fole, Portela do Sol|2580-438|Vila Verde Dos Francos|187|1ob|m
+Sanches Hospedaria|mh|||Rua Joaquim Falé Lote 1|2580-000|União das freguesias de Alenquer (Santo Estêvão e Triana)|d1|2d6||al
+AL Embaixador|mh|||Largo Largo Palmira Bastos 16 1º|2580-370|União das freguesias de Alenquer (Santo Estêvão e Triana)|ej|294||al
+Halte Alojamento|mh|||Rua Rua Gago Coutinho 13 1º|2580-568|União das freguesias de Alenquer (Santo Estêvão e Triana)|dq|2bm||al
+Halte Alojamento|mh|||Rua Rua José Maria Dantas Pereira de Andrade 12|2580-355|União das freguesias de Alenquer (Santo Estêvão e Triana)|cp|27f||al
+Quinta da Bichinha|mh|||Estrada Municipal Estrada Municipal 521|2580-413|Ventosa|vr|1f9||al
+Hostel da Vila|ah|||Rua Rua Triana 75|2580-373|União das freguesias de Alenquer (Santo Estêvão e Triana)|fa|297||al
+Quinta Ribeira do Labrador|mh|||Rua Rua Principal 2|2580-179|Meca|kp|1zz||al
+GUESTHOUSE LARGO DA RAÍNHA|mh|||Rua Rua Círio de Geraldes 16|2580-087|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|q2|1g5||al
+Gamboas Place|mh|||Rua Rua Damião de Góis 15|2580-205|Olhalvo|rm|1tx||al
+Quintinha do Outeiro|mh|||Largo Outeiro 11|2580-172|Meca|pb|24n||al
+Casalinho do Rui Bento|mh|||Estrada Principal|2580-134|União das freguesias de Carregado e Cadafais||||al
+Quinta do Serrado, Santuário Dewachen|mh|||Rua da Pipa 7|2580-083|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|nz|1b0||al
+Casa D'Albarróis|mh|||Rua de Santa Quitéria 57|2580-366|União das freguesias de Alenquer (Santo Estêvão e Triana)|h4|24c||al
+Quinta do Casal de Santo António|mr|||Rua das Flores 10|2580-511|União das freguesias de Carregado e Cadafais|b0|2l2|m|al
+MOINHO DO LEBRE|mr|||Rua Dr. Francisco de Sá Carneiro s/n -- --|2580-408|Ventosa|zp|1p5|m|al
+AU CLAIRE DES VIGNES|mr|||Subida Poço Mouro s/n|2580-101|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|lr|1iy|m|al
+Casa do Limoeiro|mr|||Rua Rua Francisca de Meira 3|2580-081|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|n4|1g2|m|al
+Quinta de São Martinho|mr|||Rua Rua São Martinho 18|2580-627|União das freguesias de Alenquer (Santo Estêvão e Triana)|ei|2a1|m|al
+Wash Lovers Vila Presépio|ap|||Largo Largo Palmira Bastos 16 1º Direito|2580-370|União das freguesias de Alenquer (Santo Estêvão e Triana)|ei|294|m|al
+Moinho da Penuda|mr|||Estrada Municipal Estrada Municipal 1105 Qtª Penuda|2580-559|União das freguesias de Ribafria e Pereiro de Palhacana|j2|1lw|m|al
+Parque das Tilias|mr|||Alameda Alameda Águas|2580-283|União das freguesias de Alenquer (Santo Estêvão e Triana)|gg|296|m|al
+Alojamento das Fontes|mr|||Rua Rua Fontes 34|2580-567|União das freguesias de Alenquer (Santo Estêvão e Triana)|d9|2ab|m|al
+Casal do Forno|mr|||Rua Rua Antigo Forno da Cal 10|2580-233|Olhalvo|uy|1xl|m|al
+Vila Sol|mr|||Rua Rua Albarrois 36|2580-396|União das freguesias de Alenquer (Santo Estêvão e Triana)|fz|24w|m|al
+Casal dos Cucos|mr|||Rua Rua Cova da Arroteia 4|2580-157|Carnota|7m|1wb|m|al
+Casa do Beco|mr|||Beco  Beco Curto 7|2580-178|Meca|ks|1y6|m|al
+Maximatéria - S.A.|mr|||Estrada Nacional Estrada Nacional 3 Km 3|2580-596|União das freguesias de Carregado e Cadafais|8v|2qb|m|al
+Cork Oak Tree House|mr|||Rua Rua Principal|2580-556|União das freguesias de Ribafria e Pereiro de Palhacana|dq|1l2|m|al
+Quinta das Marés|mr|||Rua Rua Atalhadoiros|2580-067|União das freguesias de Abrigada e Cabanas de Torres|11p|2bt|m|al
+CAMBEIROS-GUESTHOUSE|mr|||Caminho Caminho Poço Mouro 13|2580-101|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|lh|1ja|m|al
+Mountain House Upon Lisbon|mr|||Rua Rua Moinhos 20|2580-121|União das freguesias de Abrigada e Cabanas de Torres|17l|1sr|m|al
+Quinta do Banco|mr|||Rua Rua Dom Pedro D'Eça 28|2580-101|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|nf|1ks|m|al
+Solar by Flat|ap|||Rua Rua da Liberdade nº19 E 4 A|2580-463|União das freguesias de Carregado e Cadafais|6r|2gg|m|al
+Casa Velha|mr|||Rua Rua Doutor Bento Pereira do Carmo 24|2580-360|União das freguesias de Alenquer (Santo Estêvão e Triana)|f1|296|m|al
+Casa do Castelo|mr|||Rua Rua Detrás da Misericórdia 31 1.º B|2580-297|União das freguesias de Alenquer (Santo Estêvão e Triana)|ff|28e|m|al
+Casa da Paz|mr|||Rua Rua Paz 2|2580-405|Ventosa|xi|1qk|m|al
+Quinta de D. Carlos|mr|||Quinta  Quinta D. Carlos|2580-179|União das freguesias de Alenquer (Santo Estêvão e Triana)|fd|28h|m|al
+QUINTA DA PONTINHA|mr|||Estrada Estrada Pontinha 3|2580-654|União das freguesias de Alenquer (Santo Estêvão e Triana)|gz|2ej|m|al
+CASA DA VILA|mr|||Calçada Calçada Moisés Carmo 2|2580-323|União das freguesias de Alenquer (Santo Estêvão e Triana)|fu|297|m|al
+Alojamento Santa Catarina|mr|||Rua Rua Gago Coutinho 39|2580-568|União das freguesias de Alenquer (Santo Estêvão e Triana)|e1|2al|m|al
+Casa Agrícola dos Avós|mr|||Beco Beco José Elias 3|2580-258|União das freguesias de Ribafria e Pereiro de Palhacana|by|1gv|m|al
+Casa da Varanda|mr|||Praça Praça Dona Gertrudes Maria do Egipto 4|2580-557|União das freguesias de Ribafria e Pereiro de Palhacana|h9|1l0|m|al
+Páteo das Laranjeiras|ap|||Estrada Nacional Estrada Nacional 1 21|2580-067|União das freguesias de Abrigada e Cabanas de Torres|11z|2bm|m|al
+Couraça 7|ap|||Travessa Travessa Torre da Couraça 7|2580-343|União das freguesias de Alenquer (Santo Estêvão e Triana)|g2|29f|m|al
+Couraça 3|ap|||Travessa Travessa Torre da Couraça 3 R/C|2580-343|União das freguesias de Alenquer (Santo Estêvão e Triana)|g3|29g|m|al
+Fábrica 8|ap|||Travessa Travessa Fábrica 8|2580-302|União das freguesias de Alenquer (Santo Estêvão e Triana)|g1|29h|m|al
+Fábrica 6|ap|||Travessa Travessa Fábrica 6|2580-302|União das freguesias de Alenquer (Santo Estêvão e Triana)|g1|29h|m|al
+Quinta da Corujeira|mr|||Arruamento  Estrada Nacional 115-49Km|2580-085|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|i8|1bp|m|al
+Casinha da Encosta|mr|||Escadinhas Escadinhas Encosta 6  B|2580-375|União das freguesias de Alenquer (Santo Estêvão e Triana)|f6|28r|m|al
+Carregado House close to Lisbon|mr|||Rua Rua Principal 32 R/C|2580-509|União das freguesias de Carregado e Cadafais|71|2fa|m|al
+Férias Inesquecíveis|qt|||Rua Rua João Rafael 3|2580-132|União das freguesias de Carregado e Cadafais|5d|2cj|m|al
+Casal da Cana|mr|||Caminho Caminho Casal da Cana 10|2580-413|Ventosa|wb|1ci|m|al
+AM21|ap|||Travessa Travessa Largo 2 1|2580-409|Ventosa|ud|1ki|m|al
+Quinta do Selão|mr|||Rua Rua Mato Grande, Quinta do Selão|2580-122|União das freguesias de Abrigada e Cabanas de Torres|12m|1sa|m|al
+DAMIÃO 36|ap|||Calçada Calçada Damião de Góis 36|2580-296|União das freguesias de Alenquer (Santo Estêvão e Triana)|g1|29g|m|al
+Felicita Díaz Asensio Asensio|mr|||Rua Rua Castelo 33|2580-101|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|n6|1l4|m|al
+HIGH VILLA|mr|||Avenida Avenida António Maria Jalles 178|2580-285|União das freguesias de Alenquer (Santo Estêvão e Triana)|ej|28k|m|al
+Quinta do Archino|qt|||Estrada Estrada Archino 18|2580-241|Ota|xq|2nq|m|al
+Apartamento Miss Triana|ap|||Rua Rua Triana 40A|2580-373|União das freguesias de Alenquer (Santo Estêvão e Triana)|ev|291|m|al
+Quinta de Santo António - Palhacana|mr|||Rua Principal 14|2580-256|União das freguesias de Ribafria e Pereiro de Palhacana|dr|1cl|m|al
+Vivenda Alexandre|mr|||Travessa Travessa da Mioqueira 2|2580-442|Vila Verde dos Francos|17h|1fz|m|al
+TreeWindBee|mr|||Rua José Bento Machado Pipalete 41|2580-346|União das freguesias de Alenquer (Santo Estêvão e Triana)|e6|1zr|m|al
+Casa de Santo António|mr|||Rua António Sérgio 26|2580-376|União das freguesias de Alenquer (Santo Estêvão e Triana)|gs|2gg|m|al
+Apartamento Jalles|ap|||Avenida António Maria Jalles 50 1º Frente|2580-285|União das freguesias de Alenquer (Santo Estêvão e Triana)|dt|2a3|m|al
+CAS'AMARO|mr|||Rua Joaquim Casimiro 20|2580-081|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|o3|1ed|m|al
+MOUNTVIEW|qt|||Estrada Municipal 115-2|2580-441|Vila Verde dos Francos|1bx|1av|m|al
+Casa Azul|mr|||Rua Combatentes da Grande Guerra 18|2580-232|Olhalvo|t1|1td|m|al
+Casa Vale|mr|||Rua Fontes 49|2580-567|União das freguesias de Alenquer (Santo Estêvão e Triana)|d4|2ad|m|al
+Casal de Santo António|mr|||Rua Maria Helena Araújo Ribeiro Pinto Assoreira 36|2580-548|União das freguesias de Alenquer (Santo Estêvão e Triana)|bm|2bk|m|al
+Professor Doutor Pedro da Cunha 28|ap|||Rua Professor Doutor Pedro da Cunha 28 R/C Esq|2580-538|União das freguesias de Alenquer (Santo Estêvão e Triana)|d1|2bg|m|al
+Pinto Barreiros|mr|||Rua Pinto Barreiros 67/69 R/C|2580-499|União das freguesias de Carregado e Cadafais|5v|2hn|m|al
+Ferraguda|mr|||Rua das Cerejeiras 1 R/C|2580-508|União das freguesias de Carregado e Cadafais|85|2dl|m|al
+Lovely house|ap|||Avenida Doutor Teófilo Carvalho dos Santos 17 R/C Direito|2580-564|União das freguesias de Alenquer (Santo Estêvão e Triana)|cv|2ba|m|al
+CASA 25|mr|||Rua Damião de Góis 25|2580-358|União das freguesias de Alenquer (Santo Estêvão e Triana)|9r|21f|m|al
+Alenquer 4BR|mr|||Rua Nossa Senhora Conceição 9|2580-354|União das freguesias de Alenquer (Santo Estêvão e Triana)|g5|21r|m|al
+Alenquer - Sacadura Cabral|ap|||Rua Sacadura Cabral 44 4 A|2580-371|União das freguesias de Alenquer (Santo Estêvão e Triana)|e9|29e|m|al
+Casa Da Sulipa|mr|||Rua Nossa Senhora Conceição 21|2580-258|União das freguesias de Ribafria e Pereiro de Palhacana|c4|1hg|m|al
+Quinta da Gaia - Country House|mr|||Rua Quinta da Gaia|2580-654|União das freguesias de Alenquer (Santo Estêvão e Triana)|fq|2dt|m|al
+Vila das Acacías|mr|||Rua das Acácias|2580-366|União das freguesias de Alenquer (Santo Estêvão e Triana)|gr|24u|m|al
+Alenquer House|mr|||Rua Fogaça de Lamy 9|2580-081|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|mk|1g8|m|al
+Casal da Cabreira|mr|||Rua da Cabreira 42 R/C|2580-012|União das freguesias de Alenquer (Santo Estêvão e Triana)|b9|257|m|al
+Casais da Marmeleira 2|mr|||Rua Principal 2|2580-132|União das freguesias de Carregado e Cadafais|62|2e2|m|al
+Arneiro Garden House|mr|||Rua Principal 9|2580-082|União das freguesias de Aldeia Galega da Merceana e Aldeia Gavinha|s0|1ca|m|al
+Cantinho dos Camponeses|mr|||Pátio do Amorim 94 RC|2580-347|União das freguesias de Alenquer (Santo Estêvão e Triana)|bn|2h3|m|al
+Paredes|mr|||Rua Principal 10 R/C|2580-577|União das freguesias de Alenquer (Santo Estêvão e Triana)|do|2am|m|al

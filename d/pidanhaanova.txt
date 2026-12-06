@@ -1,4 +1,5 @@
 @pidanhaanova|39.7|-7.4|pt|Idanha-a-Nova
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Residência Portuguesa|h|2|56|Termas de Monfortinho|6060-072|União Das Freguesias De Monfortinho E Salvaterra Do Extremo|2ae|40h
 Idanha Natura Empreendimentos Hoteleiros, LDA|h|3|50|Estrada Nacional nº240|6060-261|Ladoeiro|12i|1cj
 Hotel Fonte Santa|h|4|42|Termas de Monfortinho|6060-072|União Das Freguesias De Monfortinho E Salvaterra Do Extremo|2bf|41e
@@ -29,3 +30,25 @@ Casas da Villa - Monsanto e Colmeia|cc||1|Rua do Pardieiro, 7  Monsanto|6060-094
 Cantinho da Laura|h||||||2m1|2ye|o
 HI Idanha-a-Nova|ah|||Praça da República 32|6060-184||1pd|19a|o
 Parque de Campismo E Caravanismo Municípal de Idanha-A-Nova|cp|3||EN 354-1, km 8|6060-134|União Das Freguesias De Idanha-A-Nova E Alcafozes|1xc|1nn|m
+A Casa Mais Portuguesa|mh|||Rua Marquês da Graciosa 9-11|6060-091|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Casa de David|mh|||Rua Cruzeiro 3|6060-081|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Beira Baixa|mh|||Rua Padre Alfredo 7|6060-071|União das freguesias de Monfortinho e Salvaterra do Extremo||||al
+Quinta da Alvarinheira|mh|||Estrada Nacional Quinta de Santo António da Alvarinheira - Estrada Nacional|6060-621|Oledo||||al
+Alojamento Famíliar|mh|||Rua Rua Fragueiras 2|6060-072|União das freguesias de Monfortinho e Salvaterra do Extremo||||al
+Casa dos Avos|mh|||Rua Rua Barreiros 19|6060-324|Penha Garcia||||al
+O Tachinho|mh|||Estrada Nacional Estrada Nacional 240 4|6060-261|Ladoeiro||||al
+Quinta do Vale Coelheiro|mh|||Quinta Sítio do Vale Coelheiro|6060-501|União das freguesias de Monfortinho e Salvaterra do Extremo|1s0|346||al
+Casa Maria Celeste|mh|||Rua Rua Dr. José Gardete Martins 18|6060-072|União das freguesias de Monfortinho e Salvaterra do Extremo||||al
+Alojamento Familiar II|mh|||Rua Rua Fragueiras 2|6060-072|União das freguesias de Monfortinho e Salvaterra do Extremo||||al
+Casa do Castello Monsanto|mh|||Rua Rua Sol Velho 5|6060-091|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Por do Sol|mh|||Rua Rua General Humberto Delgado 15|6060-443|Rosmaninhal||||al
+Casa Vinte & Cinco Alojamento Local|mh|||Rua Rua Quintais 25|6060-369|Penha Garcia||||al
+on the rocks - monsanto|mh|||Rua Rua Fonte do Ferreiro|6060-091|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Casa do Cedro|mh|||Avenida Avenida Medina 13|6060-051|Medelim||||al
+Idanha Hostal|ah|||Rua Doutor João Esteves Perdigoto 21|6060-100|União das freguesias de Idanha-a-Nova e Alcafozes||||al
+Casa da Idanha|mh|||Rua de São Lourenço 9|6060-703|União das freguesias de Idanha-a-Nova e Alcafozes||||al
+Casa do Ribeiro do Freixo|mh|||Estrada Nacional 354|6060-191|Ladoeiro||||al
+Casa Pedra da Paciência|mh|||Rua da Nossa Senhora Castelo 6|6060-091|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Casa Laura Joao|mh|||Rua da Soenga|6060-091|União das freguesias de Monsanto e Idanha-a-Velha||||al
+Casa de Santo Huberto|mh|||Rua da Santa 56|6060-419|Rosmaninhal||||al
+Casas da Villa - Casa Oliveira|mr|||Rua Rua Fonte|6060-094|União das freguesias de Monsanto e Idanha-a-Velha|2pi|25b|m|al

@@ -1,4 +1,5 @@
 @pesposende|41.3|-8.9|pt|Esposende
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Axis Ofir Beach Resort Hotel|h|4|192|Rua Raul Sousa Martins Nº 99|4740-405|Fão|1o4|vp
 Hotel Suave Mar|h|3|81|Av. Eng. Arantes e Oliveira, 144|4740-204|Marinhas|1uu|vm
 Apulia Praia Hotel|h|4|44|Avª da Praia, nº 45 - Apulia|4740-033|Apúlia|1fi|yx
@@ -11,17 +12,17 @@ Albergue de São Miguel|ah||2|Rua de São Miguel 3|4740-571||1zo|wx|o
 Esposende Holiday Stay|mh||2|Avenida de Banhos 634|4740-202||1wx|uj|o
 Albergue Santiago da Costa|ah|||Avenida da Praia 67|4740033||1fg|zc|o
 Albergue Ultreya|h||||||2df|wy|o
-Alojamento Local 1° De Maio|ah||||||1fi|xx|o
+Alojamento Local 1° De Maio|mr||||||1fi|xx|o
 Antas Guest House|ah||||||2af|we|o
 Costa Selvagem|ah||||||203|ww|o
 Esposende Garden|mh|||R. 19 de Agosto|4740-224||1s6|ws|o
 Estalagem Zende|h|||Avenida Doutor Henrique Barros Lima|4740-203||1uc|wx|o
-Home of Pligrims d’Apúlia|ah|||Rua do Açude 22|4740051||1eh|zg|o
-Hostel Eleven|ah|||Rua Narciso Ferreira 57|4740-281||1ry|xe|o
-Marinhas Bed & Breakfast|ah|||Avenida 19 de Agosto 5049|4740||22n|uu|o
+Home of Pligrims d’Apúlia|mr|||Rua do Açude 22|4740051||1eh|zg|o
+Hostel Eleven|mr|||Rua Narciso Ferreira 57|4740-281||1ry|xe|o
+Marinhas Bed & Breakfast|mh|||Avenida 19 de Agosto 5049|4740||22n|uu|o
 Pousada da Juventude do Cávado|ah||||||1ml|10y|o
 Sea Soul Hostel|ah||||||1v6|w2|o
-Sleep&Go|mh|||Avenida de São Martinho 7|4740-471||1p8|zm|o
+Sleep&Go|ah|||Avenida de São Martinho 7|4740-471||1p8|zm|o
 The Spot Hostel Ofir|ah||||||1me|zm|o
 Casa Milia|ap|||Rua 5 de Agosto 3|4740-577||21q|wa|mo
 Casa da Azenha Branca|ch||||||2el|v1|mo
@@ -30,3 +31,82 @@ Home Slleping|ap|||Rua do Outeiro 15|4740013||2dk|um|mo
 Parque de Campismo de Belinho - Associacao Recreativa e Cultural "Os Belinhenses"|cp|3||Caminho da Neves, 200|4740-161|Belinho|2be|ro|m
 Parque de Campismo de Fão|cp|||Rua S. João de Deus - Fão|4740-380|Fão|1lk|xx|m
 Torres de Ofir|ap||||||1ok|ve|mo
+ESPOSENDEGUESTHOUSE|mh|||Rua Rua Conde Agralongo 29|4740-239|Esposende|1s4|wu||al
+CLUBE PINHAL DA FOZ|ah|||Rua Rua João Ferreira da Silva LOTE 25 LOTE 25|4740-270|Esposende|1un|w3||al
+INN ESPOSENDE|ah|||Rua Rua Conde Agralongo 22|4740-239|Esposende||||al
+CMB GUESTHOUSE APULIA|mh|||Rua Rua Cónego 18 2.º|4740-053|Apúlia||||al
+CANTINHO D' AVÓ|mh|||Rua Rua Funil 11|4740-056|Apúlia||||al
+Casa do Alto|mh|||Rua Engenheiro Alexandre Losa Faria 4|4740-372|Fão||||al
+SETE AZENHAS|mh|||Rua Outeiro 21|4740-013|Antas||||al
+DUNAS D`OFIR VILLAGE|ah|||Travessa Jarros 59|4740-337|Fão||||al
+Casa do Vale|mh|||Rua dos Sargaceiros 31 3|4740-060|Apúlia||||al
+Casa das Quintas|mh|||Rua das Quintas 38|4740-448|Forjães||||al
+House Park - Alojamento e Turismo, Lda|mh|||Rua da Ponte Dom Luís Filipe n.º 71|4740-209|Esposende||||al
+Casa da D. Odete|mh|||Beco da estrada Velha  105|4740-577|Marinhas||||al
+The Green Backpackers Hostel by Geyra|ah|||Beco da Colónia 9  Nascente|4740-032|Apúlia||||al
+Vivenda Laranjeira|mr|||Rua Mina 6 B|4740-522|Marinhas|1zj|wa|m|al
+Aldeamento Azul|ap|||Rua Bairros 34 1.º Direito|4740-522|Apúlia|1fj|z4|m|al
+Casa do Pintor|mr|||Rua da Formiga 5|4740-493|Gemeses|1oy|17t|m|al
+BlueVilla|mr|||Rua João Paulo II 7|4740-031|Apúlia|1ih|wf|m|al
+Casa do Adao|mr|||Rua Nossa Senhora Neves 6|4740-312|Marinhas|22e|vv|m|al
+Casa do Costa|ap|||Rua 25 de Abril  2º Esqº|4740-398|Fão|1l8|y2|m|al
+Villa In Esposende|mr|||Travessa Pinheirinho 2|4740-575|Marinhas|1v6|ww|m|al
+Apartamento 2|ap|||Rua Facho 44 r/chao|4740-055|Apúlia|1g1|xw|m|al
+Apartamento 3|ap|||Rua Facho 44 1º|4740-055|Apúlia|1g0|xv|m|al
+Apartamento 4|ap|||Rua Facho 44 1º|4740-055|Apúlia|1g1|xu|m|al
+Apartamento 8|ap|||Rua Facho 44 2º|4740-055|Apúlia|1g0|xw|m|al
+Apartamento 7|ap|||Rua Facho 44 2º|4740-055|Apúlia|1g1|xv|m|al
+Apartamento 10|ap|||Rua Facho 44 2º|4740-055|Apúlia|1g1|xv|m|al
+Vivenda  Barbosa|mr|||Praceta 1º de Maio 216|4740-472|Gandra|1nk|12l|m|al
+Villa Spozendus|mr|||Avenida Engenheiro Eduardo Arantes e Oliveira 128|4740-204|Esposende|1uk|vm|m|al
+Casa Padre Gil|mr|||Rua Rua da Carda 3|4740-522|Marinhas|1zi|uf|m|al
+Casa do Vale T3 Esposende|mr|||Rua Rua Areia Nova 46|4740-310|Marinhas|203|tz|m|al
+Casa da Praia|ap|||Rua Rua 25 de Abril 2|4740-398|Fão|1lu|y8|m|al
+Edifício Solmar|ap|||Rua Rua Francisco Regado Galo 5  1ºDrt|4740-522|Marinhas|1zc|u8|m|al
+Casa Capoto|mr|||Rua Rua Abelheira 21|4740-521|Marinhas|213|y4|m|al
+Casa da Matriz|mr|||Rua Rua Prior Gonçalo Viana 18-A|4740-375|Fão|1n1|zg|m|al
+Casa do Arantes|mr|||Rua Rua Cândido Vinha s/n|4740-419|União das freguesias de Fonte Boa e Rio Tinto|1kv|17t|m|al
+Villa Marinhas|mr|||Avenida Avenida 19 de Agosto 3957|4740-575|Esposende|1t4|xw|m|al
+Quintinha da caniçada|mr|||Rua Rua Manuel Barros 6|4740-473|Gandra|1py|133|m|al
+Apartamento Apúlia Mar|ap|||Travessa Travessa Fonte da Senhora 129 1º Sul|4740-084|Apúlia|1er|ym|m|al
+villa.esposende|mr|||Rua Rua Artesãos 12|4740-258|Marinhas|1wh|uv|m|al
+Casa da Barca|mr|||Largo Largo Barca 1|4740-493|Gemeses|1oa|17a|m|al
+CASA PAÇO|mr|||Rua Rua Revolução de Abril 749|4740-475|Gandra|1p7|11k|m|al
+Casa do Avô Grande|mr|||Rua Rua Senhora Paz 7|4740-577|Marinhas|235|wi|m|al
+Casa de Goios|mr|||Rua Rua Estrada Real 36|4740-532|Marinhas|1v6|12u|m|al
+Casa de Fão|mr|||Rua  Azevedo Coutinho 27|4740-320|Fão|1n1|zx|m|al
+GKS GUEST HOUSE|ap|||Rua Rua Nossa Senhora Graça 1 1.º Fraçao H|4740-562|Esposende|1sm|xd|m|al
+Casa Rosalia|mr|||Rua Rua Porfírio Gomes Moreira 34|4740-286|Marinhas|1vi|vv|m|al
+Casa do Afonso|mr|||Rua Rua Padre Avelino Alves 98|4740-016|Antas|2dz|10e|m|al
+fração autónoma designada pela letra "b" do tipo t2|ap|||Rua Rua Sargaceiros 56 1.º|4740-060|Apúlia|1fn|xf|m|al
+AZENHA DA MOURA|mr|||Rua Rua Abelheira 1020|4740-638|Vila Chã|239|12h|m|al
+Elementfish - Water sport Camp|mr|||Travessa Travessa Padre Manuel Sá Pereira|4740-405|Fão|1o8|w6|m|al
+Magic Parrot - Esposende - AL|mr|||Rua Rua das Dunas 166|4740-247|Marinhas|1vp|u3|m|al
+Apartamento Ana|ap|||Travessa Travessa Furado 18  2.º Esquerdo|4740-031|Apúlia|1h4|wq|m|al
+River Windows|mr|||Rua Rua Padre Alaio 2|4740-373|Fão|1n3|102|m|al
+CASA DAS ALMAS|mr|||Rua Rua São Cláudio 61|4740-181|Curvos|1z2|19m|m|al
+Moleiro's Country House|mr|||Travessa Travessa Alto da Formiga 85|4740-493|Gemeses|1p0|17u|m|al
+Alojamento Bela Vista|ap|||Rua Rua Facho Bloco 4 1.º Drt|4740-055|Apúlia|1g0|xu|m|al
+VARANDAS NA PRAIA|ap|||Rua Rua Cónego BLOCO B 2º  ESQº|4740-053|Apúlia|1fd|xs|m|al
+Luxury House|ap|||Rua Pinhal da Foz 31 R/C Esq.|4740-255|Esposende|1ue|wg|m|al
+Liiiving in Ofir   Manor Pool House|mr|||Rua Rua Senhora Graça 19|4740-419|União das freguesias de Fonte Boa e Rio Tinto|1le|186|m|al
+CASA MARCILLE|ap|||Rua Rua Sargaceiros 70 1º ESQº|4740-060|Apúlia|1i8|wv|m|al
+NIBHO APARTMENT|ap|||Travessa Travessa Areia Nova 15 R/CHÃO||Marinhas|1zz|u0|m|al
+MILLHOUSEDUNE|mr|||Rua Rua Dunas LOTE 4|4740-247|Marinhas|1vn|u3|m|al
+Xergão|mr|||Rua Capitão Jorge Larcher 361  C17|4740-341|Fão|1mu|xw|m|al
+Casa do Pinhal|mr|||Rua Rua Padre Manuel Sá Pereira S/N|4740-405|Fão|1qu|uo|m|al
+CASA DE PRAIA|mr|||Rua Rua Capitão Jorge Larcher 12 B|4740-341|Fão|1mw|yr|m|al
+T2 DUNAS|ap|||Avenida Avenida Banhos 634 1.º BL 2|4740-202|Marinhas|1ww|va|m|al
+CASA VERDE|mr|||Rua Rua Nossa Senhora Guadalupe 8|4740-493|Gandra|1q1|13t|m|al
+Parrot In The Lilies|ap|||Rua Rua 25 de Abril 46 r/Chão|4740-398|Fão|1lb|yc|m|al
+T3|mr|||1ª Rua Rua do Silva 2 1|4740-059|Apúlia|1eh|102|m|al
+CASA DO OURIÇO|mr|||Rua Rua Foz do Neiva S/N|4740-013|Antas|2d7|tt|m|al
+CASA RITA|ap|||Rua Rua Combatentes de Ultramar 204 BL B-1º Dtº|4740-260|Marinhas|1wp|w5|m|al
+CASA MARIA MANUELA MESQUITA|mr|||Rua Rua Capitão Jorge Larcher 12|4740-341|Fão|1mw|yt|m|al
+SEA LA VIE|mr|||Rua Rua Barcos|4740-405|Fão|1oh|vi|m|al
+VIVENDA LOPES|mr|||Rua Rua Comandante Augusto José Teixeira 20|4740-343|Fão|1mg|yr|m|al
+CASA DO SOL|mr|||Travessa Travessa João Paulo II 18|4740-031|Apúlia|1if|wj|m|al
+CASA DO PATIO|mr|||Arruamento  Sem Nome/ ALDEAMENTO BONANCA 7|4740-320|Fão|1mt|wm|m|al
+SUN & SAND GUESTHOUSE|mr|||Rua Rua Francisco Regado Galo 24|4740-522|Marinhas|1zc|u8|m|al
+CASA GALUXAS|mr|||Rua Rua 25 de Abril 65|4740-398|Gandra|1p6|11o|m|al
+VIVENDA RAFAEL|mr|||Rua Rua Caldeirão 189|4740-406|Fão|1ly|13g|m|al

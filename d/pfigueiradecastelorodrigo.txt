@@ -1,4 +1,5 @@
 @pfigueiradecastelorodrigo|40.7|-7.2|pt|Figueira de Castelo Rodrigo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Colmeal Countryside Hotel|h|4|11|Quinta do Colmeal|6440-061|União Das Freguesias Do Colmeal E Vilar Torpim|176|1fc
 Convento de Santa Maria de Aguiar|th||7|Convento de Santa Maria de Aguiar|6440-032|Castelo Rodrigo|1d6|1zo
 Casa dos Poços|cc||11|Rua do Meio, 3|6440-281|União Das Freguesias Do Colmeal E Vilar Torpim|ym|1w9
@@ -16,3 +17,11 @@ Colmeal Casa do Campo do Largo|cc||3|Quinta do Colmeal|6440-061|União Das Fregu
 Hospedaria do Convento - Turismo de Habitação|mh||||6440-032||1d6|1zp|o
 Bairro cruz da vila|ch|||5|||1iy|1tz|mo
 Cruz da Vila|ch|||Estrada Nacional 332 5|6440-112||1fa|1tv|mo
+Bago D'Ouro|mh|||Largo Faias 29|6440-071|Escalhão||||al
+Café Ponto Certo|mh|||Rua Estrada Nacional, 332 2|6440-281|União das freguesias do Colmeal e Vilar Torpim||||al
+Pensão Figueirense|mh|||Avenida Avenida 25 de Abril 125|6440-111|Figueira de Castelo Rodrigo||||al
+Transmontano da Beira|mh|||Largo Largo Serpa Pinto 1|6440-118|Figueira de Castelo Rodrigo||||al
+Arco Iris|mh|||Avenida Avenida Doutor Francisco Sá Carneiro 12/14|6440-102|Figueira de Castelo Rodrigo||||al
+Turpino|ah|||Travessa Travessa Trás 11|6440-281|União das freguesias do Colmeal e Vilar Torpim||||al
+Casa Coa Douro|mh|||Rua Rua Igreja 56,58|6440-271|União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo||||al
+LAGARTOCA- Alojamento do Lagarto|ah|||Rua Misericórdia|6440-271|União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo||||al

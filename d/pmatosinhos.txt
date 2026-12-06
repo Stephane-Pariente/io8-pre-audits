@@ -1,4 +1,5 @@
 @pmatosinhos|41.0|-8.9|pt|Matosinhos
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Axis Porto Business & Spa Hotel|h|4|145|Rua Maria Feliciana S/N|4465-283|São Mamede De Infesta|1g6|2c2
 Moov Hotel Matosinhos Sul|h|3|143|AV. REPUBLICA 184|4450-237|Matosinhos|1dz|1le
 Holiday Inn Express Porto - Exponor|h|3|134|Av. Dr. António Macedo, N.º 163|4450-617|Leça Da Palmeira|1i4|1ma
@@ -34,7 +35,7 @@ Hotel Smiling Places|h|||Avenida da Liberdade 467|4485-301||24q|1d4|o
 Hotel Spa Miramaia|h|||Rua de Santana|||1ne|27d|o
 Leão de Ouro|mh||||||1fi|1l3|o
 Motel Flamingo|mo||||||1ow|1l0|o
-MyTrip Porto|h||||||1e6|1mr|o
+MyTrip Porto|mh||||||1e6|1mr|o
 O Valentil Hotel|h||||||1f1|1kv|o
 Pensão Central|mh||||||1er|1mc|o
 S. Francisco|mh||||||1dz|1mj|o
@@ -52,3 +53,29 @@ Harbour Inn|ap|||Rua do Godinho 15|4450-148||1e9|1l8|mo
 O Sardinhas|ap||||||1fo|1lf|mo
 Ocean Porto|ap||||||1ek|1mf|mo
 Parque de Campismo e Caravanismo Orbitur Angeiras|cp|3||Rua de Angeiras - Angeiras|4455-039|Lavra|22o|1dx|m
+ATLANTIC HOSTEL PORTO|mh|||Rua Ator Vasco Santana 441|4460-437|Senhora da Hora||||al
+PENSAO RESIDENCIAL LUSO-BRASILEIRA|ah|||Rua Doutor Augusto Cardia Pires 54-70|4450-623|Leça da Palmeira||||al
+D' El Rei B&B|mh|||Rua Brito Capelo 843|4450-076|Matosinhos||||al
+N. JOTA - IMOBILIARIA E GESTÃO LDA|mh|||Rua TRONCO - VIA NORTE, AMIEIRA S/N|4465-274|São Mamede de Infesta|1f5|26c||al
+CASA MANUEL|mh|||Rua Rua Fonte 117A|4465-135|São Mamede de Infesta||||al
+CASA OLINDA|mh|||Rua Rua Fonte 123|4465-135|São Mamede de Infesta||||al
+Hospedaria Praia Mar|ah|||Rua Rua Brito Capelo 915|4450-072|Matosinhos||||al
+Caravela|mh|||Rua Rua Almeiriga Norte 2764|4455-418|Perafita||||al
+Oportocean Hostel|ah|||1ª Rua Estrada da Circunvalação 14044|4460-286|Senhora da Hora||||al
+Casa da Madorninha|mh|||Viela Viela Madorninha 51|4460-355|Senhora da Hora||||al
+SPACIOUS SUITE|mh|||Rua Rua Conde Alto Mearim 1444 4º ESQ|4450-031|Matosinhos||||al
+PORTUGUESE HOUSE|mh|||Rua Rua Conde Alto Mearim 535|4450-034|Matosinhos||||al
+Isabel AP|mh|||1ª Rua Godinho Faria 472|4465-150|São Mamede de Infesta||||al
+Oportocean Suites|mh|||Estrada Estrada Circunvalação 14036|4460-286|Senhora da Hora||||al
+Casa Rietsch|mh|||Rua Rua Tomaz Ribeiro 234|4450-294|Matosinhos||||al
+Quinta do Gestal Turismo Rural Lda|mh|||Rua Rua Dom Frei Manuel Almeida Vasconcelos 426|4465-680|Leça do Balio||||al
+VYBE Matosinhos Centro|mh|||Rua Rua Silva Pinheiro 100|4450-284|Matosinhos||||al
+NOCANTINHO DA SOFIA|mh|||Rua Rua Moalde 128|4465-205|São Mamede de Infesta||||al
+CARUMA HOSTEL & SUITES|ah|||Rua Rua Brito e Cunha 413|4450-087|Matosinhos||||al
+OPORTO CO-LIVING|mh|||Estrada Circunvalação 13228|4460-286|Senhora da Hora||||al
+Casa Velha|mh|||Rua de Almeiriga Norte 2516|4455-418|Perafita||||al
+OCEAN BOUTIQUE GUESTHOUSE|mh|||Avenida da República 492|4450-237|Matosinhos||||al
+Angeiras Beach Hostel|ah|||Avenida Praia de Angeiras 60 1º|4455-188|Lavra||||al
+Guesthouse Porto Prime|mh|||Travessa do Doutor Barros 5|4465-038|São Mamede de Infesta||||al
+JE T'AIME MATOSINHOS|mh|||Avenida da República 451|4450-241|Matosinhos||||al
+SOL E MAR APARTAMENTO|ap|||Rua Rua Doutor Manuel Rodrigues de Sousa 59 3 ESQ|4450-181|Matosinhos|1cm|1mt|m|al

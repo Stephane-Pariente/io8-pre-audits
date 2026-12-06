@@ -1,4 +1,5 @@
 @pfigueiradafoz|40.0|-9.0|pt|Figueira da Foz
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Eurostars Oásis Plaza|h|4|160|Avenida do Brasil nº 2, Lugar de Ponte Galante|3080-323|Buarcos|17b|110
 Hotel Atlântida Sol|h|3|135|Av. D. João II, Nº 132|3080-378|Buarcos|1cr|ta
 Hotel Vila Galé Collection Figueira da Foz|h|4|102|Av.ª 25 de Abril, n.º 22|3080-086|São Julião Da Figueira Da Foz|160|116
@@ -9,7 +10,7 @@ Costa de Prata Hotel|h|3|69|Largo Coronel Galhardo 1|3080-150|São Julião Da Fi
 Sweet Atlantic Hotel & Spa - Hotel & Apartments|ha|4|67|Avenida 25 de Abril, nº. 21|3080-086|São Julião Da Figueira Da Foz|15u|114
 The Foz Beach Hotel|h|2|66|Avenida D. João II|3080-229|Buarcos|1ab|wi
 Wellington|h|4|59|Rua Dr. Calado, nº 23, 27|3080-153|São Julião Da Figueira Da Foz|15q|11q
-B&B HOTEL Figueira da Foz|h|3|47|Rua da Liberdade n.º 20|3080-168|São Julião Da Figueira Da Foz|15k|11n
+B&B HOTEL Figueira da Foz|h|3|47|Rua da Liberdade n.º 20|3080-168|São Julião Da Figueira Da Foz|15k|11n|
 Universal Boutique Hotel|h|4|25|Rua. Miguel Bombarda, 50|3080-995|São Julião Da Figueira Da Foz|15w|11f
 ComVida Quiaios|h|3|22|Rua Fonte dos Marecos, nº11 - Praia de Quiaios|3080-515|Quiaios|1ow|vb
 Hotel Aliança|h|1|22|Rua Miguel Bombarda, nº 12|3080-159|São Julião Da Figueira Da Foz|15n|11e
@@ -27,16 +28,16 @@ Aparthotel Sottomayor|h||||||18d|11m|o
 Areia da Foz|mh||||||15q|13d|o
 Casa Pinha|mh||||||1h1|wu|o
 Chet Odete|ah|||Rua Doutor Santos Rocha 60|||15t|13p|o
-Greenwave Hostel|ah||||||170|111|o
+Greenwave Hostel|mh||||||170|111|o
 Hostel 402|ah|||Rua Engenheiro Silva 40|3080-150||159|12a|o
 Hotel Mercure|h||||||160|114|o
 Hotel Tamargueira|h||||||1ad|wj|o
 La Casa de Lylou|h|||Estrada da Boavista|||qs|1ad|o
 Paintshop Hostel|ah|||9|||160|140|o
-Pensão al Bela Figueira|ah||||||15o|11b|o
+Pensão al Bela Figueira|mh||||||15o|11b|o
 Puzzle Suites|mh||||||161|11n|o
 QH Hotels|h|||Urbanização Torricentro|3080-515||1p4|um|o
-Quinta das Rolas|h||||||1ps|19l|o
+Quinta das Rolas|mh||||||1ps|19l|o
 Residencial Funchal|mh||||||193|zq|o
 UAU Hostel|ah|||2ª Tv. da Rua D. Afonso IV 12|3080-328||193|10l|o
 Vila Branca|mh|||Rua Vasco da Gama 53|||15n|15b|o
@@ -46,3 +47,116 @@ Parque de Campismo Municipal|cp|3||Rotunda Eng. Coelho Jordão, Tavarede|3080-85
 Parque de Campismo da Foz do Mondego|cp|||Rua do Cabedelo, 37 - Cabedelo|3090-661|São Pedro|13d|11u|m
 Parque de Campismo de Quiaios|cp|||Rua do Parque de Campismo de Quiaios s/n|3080-515|Quiaios|1p8|w7|m
 Parque de Campismo e Caravanismo Orbitur Gala|cp|3||EN 109, Km 4 - Gala|3080-458|São Pedro|wr|139|m
+Hospedaria Bien.Être|mh|||Rua Brasileiro 19|3080-215|Buarcos||||al
+Alojamento Dominó|mh|||Travessa travessa Major Soares Correia 2|3080-315|Buarcos|19u|y7||al
+Chezodete|mh|||Rua Dr. Santos Rocha 58|3080-124|São Julião da Figueira da Foz|15t|13o||al
+Meeting Hostel|ah|||Rua Rua Fonte 39|3080-177|São Julião da Figueira da Foz|15u|129||al
+Identidade Notável, Lda|mh|||Estrada Nacional Estrada Nacional 109  1.º Norte|3080-511|Quiaios||||al
+HOSPEDARIA SÃOZINHA|mh|||Ladeira Ladeira Monte 43|3080-097|São Julião da Figueira da Foz|15k|143||al
+COCO LOCO|mh|||Rua Rua Goltz de Carvalho 3|3080-295|Buarcos|19r|xy||al
+MANUEL DA PARREIRA|mh|||Rua Rua Cotovelo 4|3080-065|São Julião da Figueira da Foz|15g|13s||al
+RESIDENCIAL MODERNA|mh|||Praça Praça 8 de Maio 61|3080-054|São Julião da Figueira da Foz||||al
+Stella Di Mare|mh|||Rua Rua Alto do Viso 45|3080-164|São Julião da Figueira da Foz|173|110||al
+ALOJAMENTO PARTICULAR|mh|||Rua Rua Luís Gonçalves Santiago 36|3090-730|São Pedro|11b|13w||al
+CASA DOS SUECOS|mh|||Rua Rua Joaquim Sotto Mayor 73-A|3080-209|São Julião da Figueira da Foz|17x|11w||al
+Hospedaria S. Julião|mh|||Rua Rua Manuel Fernandes Thomaz 133|3080-051|São Julião da Figueira da Foz|157|14j||al
+Paintshop Hostel & Bar|ah|||Rua Rua Clemência 7/11|3080-117|São Julião da Figueira da Foz||||al
+Funchal|mh|||Rua Rua Pescadores 47|3080-325|Buarcos||||al
+Pensão Central|mh|||Rua Rua Bernardo Lopes 36|3080-395|São Julião da Figueira da Foz|15k|11u||al
+Casa das Âncoras|mh|||Rua Rua Doutor Francisco José Jordão 34|3080-294|Quiaios||||al
+Janga Surf Camp|mh|||Rua Rua Envolvente do Monte Alto 60  B|3080-214|Buarcos||||al
+Fonte da Foz|mh|||Rua da Fonte 54|3080-177|São Julião da Figueira da Foz|162|123||al
+JORGE ALBERTO UEIRÓS, UNIPESSOAL, LDA.|mh|||Estrada ESTRADA NACIONAL 109|3080-511|Quiaios|1rw|1jc||al
+Marina Charming House|mh|||Rua Rua Engenheiro Silva 82|3080-150|São Julião da Figueira da Foz|157|11q||al
+Stella Maris de Buarcos|mh|||Rua de S. Pedro 26 3º|3080-281|Buarcos|1a0|xl||al
+David Ferreira Bóia|mh|||Rua Rua 5 de Outubro 194|3080-271|Buarcos|1a7|x3||al
+JANGA SURF CAMP|mh|||Rua Rua Envolvente do Monte Alto 60  A|3080-214|Buarcos|1df|yp||al
+Casa da Avó Bela|mh|||Rua Rua Brasileiro 26|3080-215|Buarcos|1cb|vj||al
+NVidas Place|ah|||Travessa Travessa Cardosos 14|3080-312|Buarcos|1ad|z7||al
+Bike Suite & Lounge|mh|||Rua Rua Fonte 20|3080-177|São Julião da Figueira da Foz|15v|12b||al
+Caçarola Dois|mh|||Rua Bernardo Lopes 85-89|3080-395|São Julião da Figueira da Foz|15q|11s||al
+Espaço Equilíbrio|mh|||Beco Beco Rua da Escola 3|3080-754|Bom Sucesso|1zr|1qv||al
+Xiringuita Guest House|mh|||Rua Rua Cunhas 16|3080-628|Tavarede|1ci|18j||al
+Casa Margarida|mh|||Rua Monte Alto 53|3080-214|Buarcos|1bs|xl||al
+Mini Hostel FigueiraMar|ah|||Rua Rua dos Ferreiros 9 1º Tardoz|3090-118|Maiorca||||al
+Pierre Dareuder|mh|||Rua do Viso 7|3080-562|Quiaios||||al
+Moradia da Amizade|mh|||Rua Rua Amizade 4|3080-246|Buarcos||||al
+Villa Mar|mh|||Rua Rua Alto do Viso 13-14|3080-164|São Julião da Figueira da Foz||||al
+Buarcos Luxury Guest House, Ldª|mh|||Rua Rua Envolvente do Monte Alto 27|3080-214|Buarcos||||al
+Bacharéis - Charming House|mh|||Rua Rua São Julião 10|3080-077|São Julião da Figueira da Foz||||al
+QuimPecável|mh|||Rua Rua Fonte 43|3080-177|São Julião da Figueira da Foz||||al
+Cantinho dos Quartos|mh|||Rua Rua Fonte 32|3080-177|São Julião da Figueira da Foz||||al
+Dude Beach Hostel|ah|||Rua Doutor Manuel de Arriaga 172|3080-331|Buarcos||||al
+SURFinn|mh|||Rua Violetas 23|3080-378|Buarcos||||al
+Guest House 10 de Agosto|mh|||Rua 10 de Agosto 45|3080-053|São Julião da Figueira da Foz||||al
+Colina do Elétrico|mh|||Rua Alentejo 22 R/C|3080-008|Buarcos||||al
+Lady Laura|mh|||Rua das Cabreiras 7|3080-513|Quiaios||||al
+Casa da Serra|mh|||Rua Vale de Frades 20|3080-884|Buarcos||||al
+L`arche de Jo|mh|||Rua Dom José Inácio de Castelo Branco 1|3090-803|Santana||||al
+Vestígios de Charme-Figueira Suits|mh|||Rua Cândido dos Reis 6|3080-155|São Julião da Figueira da Foz||||al
+Bairro Novo Alojamento Local|mh|||Rua Doutor Francisco António Diniz 54|3080-157|São Julião da Figueira da Foz||||al
+Foz Apartments|mh|||Praça 8 de Maio 18|3080-054|São Julião da Figueira da Foz||||al
+Alojamento Cova da Serpe|mh|||Estrada Nacional 109 1|3080-512|Quiaios||||al
+Isabel Fernandes|ap|||Avenida 25 de Abril 36 3º Dtº|3080-086|São Julião da Figueira da Foz|16n|114|m|al
+Casa de Férias da Figueira|ap|||Rua Rio de Baixo A 1º Dtº|3080-288|Buarcos|1ae|x0|m|al
+Apartamento T2 Oasis Praia Figueira da Foz|ap|||Rua Alto do Viso 50 7 Centro|3080-164|São Julião da Figueira da Foz|175|10z|m|al
+Blanche Apartamento|ap|||Praça Dom Afonso III 2 1º Esqº|3080-449|Buarcos|1c9|to|m|al
+Casa do Bairro Novo|ap|||Rua Doutor Luiz Carrisso 11 1º|3080-189|São Julião da Figueira da Foz|16d|11t|m|al
+CASAL DAS POMBAS - PRAIA - LAR|ap|||Rua Casal das Pombas 18 1º Centro-Dtº|3080-378|Buarcos|1ee|sh|m|al
+Carla Sofia da Silva Bento|ap|||Rua Bombeiros Voluntários 17 3º Dtº|3080-133|São Julião da Figueira da Foz|15t|13c|m|al
+Varanda do Mar|ap|||Largo Lapa 2 1º|3080-343|Buarcos|18h|106|m|al
+Figueira Duplex Praia Buarcos|ap|||Rua Doutor Manuel de Arriaga 19 2 D|3080-331|Buarcos|18e|108|m|al
+Maria Eugénia de Oliveira Nunes Bilhau|mr|||Rua José Francisco Silva 22|3090-484|Marinha das Ondas|g1|ul|m|al
+Terraço - Figueira|ap|||Rua Rua Alexandre Herculano 8 3.º|3080-095|São Julião da Figueira da Foz|179|11h|m|al
+Casa das Dunas|mr|||Rua Rua dos Marecos do Sul 45|3080-514|Quiaios|1lb|sd|m|al
+Maria Isabel Silva Garcia Dias Gaspar|ap|||Avenida Avenida Brasil 150 2º|3080-323|Buarcos|18a|108|m|al
+ISURF HOSTEL|mr|||Rua DA FONTE 32,34|3080-177|São Julião da Figueira da Foz|15x|129|m|al
+JOÃO MANUEL FERREIRA ROLA|mr|||Rua DA LIBERDADE 152,154|3080-168|São Julião da Figueira da Foz|16a|11n|m|al
+RESIDENCIAL ESPLANDA|mr|||Rua ENGENHEIRO SILVA 86|3080-150|São Julião da Figueira da Foz|15b|11i|m|al
+Casa da Muralha|mr|||Rua Rua Doutor Francisco José Jordão 15 r/c|3080-294|Buarcos|1a1|x9|m|al
+Galante Beach Apartment|ap|||Rotunda Rotunda Ponte do Galante 2 r/c H|3080-894|São Julião da Figueira da Foz|17i|118|m|al
+Atlantic Ocean Pool by LovelyStay|ap|||Rua Rua Quinta das Rosas 13 1º AE|3080-227|Buarcos|1ct|u6|m|al
+Marginal Oceanica Apartment|ap|||Rua Rua José Manuel Carrilho 15 3º Esqº|3080-457|Buarcos|1ch|tl|m|al
+Apartamento Buarcos|ap|||Rua Rua Soares Nogueira 1 r/c Esqº|3080-296|Buarcos|19v|yh|m|al
+Celso da Silva Gonçalves|ap|||Rua Rua Fernão de Magalhães 22 3º Esqº|3080-319|Buarcos|18c|10q|m|al
+Apartamento Figueira|ap|||Avenida Avenida Doutor Joaquim de Carvalho 1 9º RD|3080-197|São Julião da Figueira da Foz|16s|13h|m|al
+House Bay|ap|||Arruamento Buarcos  18 2º Nascente|3080-271|Buarcos|19q|yy|m|al
+Charming Apartment in Santana|ap|||Rua Rua Dom José Inácio de Castelo Branco 100 1º|3090-803|Santana|1o0|1z0|m|al
+Charming Villa in Santana|mr|||Rua das Cavadas 18|3090-797|Santana|1p8|1xv|m|al
+Villa da Melis|mr|||Rua Capitão Guerra 41|3080-273|Buarcos|1a1|yr|m|al
+Maré Viva|qt|||Avenida do Mar 24|3090-484|Marinha das Ondas|g2|uj|m|al
+Abadias Flat|ap|||Travessa 1ª Travessa da Rua Dr. João José Bugalho 6 2º Esqº Frent|3080-193|São Julião da Figueira da Foz|16q|133|m|al
+Casa de Praia da Lu|ap|||Praceta Comendador Augusto Silva 41 4º CC|3080-089|São Julião da Figueira da Foz|16q|111|m|al
+Alojamentos de Mar É|ap|||Rua Casal das Pombas 16 2º C|3080-378|Buarcos|1eh|sh|m|al
+Apartamento 502|ap|||Rua da Liberdade 4 5º 502|3080-168|São Julião da Figueira da Foz|15c|11m|m|al
+Apartamento 3º Dtº|ap|||Rua Dr. José Jardim 56 3º Dtº|3080-066|São Julião da Figueira da Foz|15j|13j|m|al
+Casa da Serra|mr|||Rua das Piteiras 33|3080-008|Buarcos|1fw|v1|m|al
+Apartamento Figueira da Foz|ap|||Rua Diogo Cão 5 r/c Esqº|3080-318|Buarcos|184|10w|m|al
+Casa S. José|mr|||Rua da Escola 6|3080-843|Tavarede|17y|1co|m|al
+Marina River Apartment|ap|||Largo Largo Carvão 9 a 13 2 esquerdo|3080-070|São Julião da Figueira da Foz|15f|13b|m|al
+Casa Figueira|ap|||Rua Cidade da Praia 4 3º C|3080-318|Buarcos|18g|11f|m|al
+Praia da Claridade Apartamento|ap|||Avenida 25 de Abril 26 2º Dtº|3080-086|São Julião da Figueira da Foz|16a|115|m|al
+Apartamento|ap|||Rua Rua Doutor Calado 72 1º Dtº|3080-153|São Julião da Figueira da Foz|15t|11i|m|al
+Serra Mar|mr|||Rua Rua Santo Amaro 13|3080-391|Buarcos|1gl|vt|m|al
+Apartamento com vista sobre o Mar|ap|||Rua Rua Dom José I 5 8º B|3080-202|São Julião da Figueira da Foz|17r|125|m|al
+Casa AL|mr|||Rua Rua Doutor Elísio dos Santos Silva 21|3090-484|Marinha das Ondas|fr|um|m|al
+Casino  Beach Apartment|ap|||Avenida 25 de Abril 26 B 9º Dtº|3080-086|São Julião da Figueira da Foz|16a|116|m|al
+Casa LeoCharles|ap|||Travessa da Rua das Tamargueiras lote 3 2º Dtº|3080-288|Buarcos|1aj|wz|m|al
+Beach House|ap|||Rua Rua Restauração 21|3080-126|São Julião da Figueira da Foz|15x|147|m|al
+Figueira Best Residence 2|ap|||Rua Rua Dr. Calado 76 2º|3080-153|São Julião da Figueira da Foz|15u|11h|m|al
+Apartamento do Atlântico|ap|||Rua Luís Gonçalves Santiago 23 2º  B||São Pedro|11i|13n|m|al
+Casa Confortável no centro da cidade|ap|||Rua Rua Combatentes da Grande Guerra|3080-123|São Julião da Figueira da Foz|167|13u|m|al
+Logra Sol|mr|||Rua da Laurinda 116|3080-378|Buarcos|1gf|u8|m|al
+Apartamento Casino Praia II|ap|||Rua Rua Miguel Bombarda 57 R/C|3080-159|São Julião da Figueira da Foz|164|11b|m|al
+Apartamento Abadias|ap|||2ª Travessa 2ª Travessa Rua Doutor João José Bugalho 1 8º CG|3080-186|São Julião da Figueira da Foz|16o|13d|m|al
+DVFF|ap|||Rua António da Silva Biscaia 3 1º Esqº|3080-082|São Julião da Figueira da Foz|161|12y|m|al
+Tonay Sol Beach Apartment|ap|||Avenida do Brasil 244 1º D|3080-323|Buarcos|19f|zb|m|al
+Buarcos Beach House|ap|||Avenida do Brasil 212 2º Dtº|3080-323|Buarcos|18y|zo|m|al
+Apartamento T0 Quiaios|ap|||Urbanização Urbanização Torricentro 101|3080-515|Quiaios|1op|uf|m|al
+Apartamento Férias|ap|||Avenida Avenida Brasil 234 13º A|3080-323|Buarcos|199|ze|m|al
+Quinta do Vale Vendeiro|mr|||Rua Rua Porto da Pedra 5|3090-498|Paião|hs|1pb|m|al
+Casa Murtinheira|mr|||Rua Rua Fonte da Riala 14|3080-514|Quiaios|1le|so|m|al
+Apartamento para Férias|ap|||Rua Rua Grota 8 r/c F|3080-335|Buarcos|18t|10p|m|al
+The Beach House|ap|||Rua Rua Engenheiro António Gravato 48 A|3090-746|São Pedro|ya|127|m|al
+Apartamento Praia|ap|||Rua António Sousa Freitas 1 1º  D Fr|3080-272|Buarcos|1ar|wo|m|al
+Casa da Fé|mr|||Rua da Fé 2|3090-464|Maiorca|19y|1wj|m|al

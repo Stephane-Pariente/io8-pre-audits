@@ -1,4 +1,5 @@
 @pparedesdecoura|41.7|-8.8|pt|Paredes de Coura
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Quinta Da Casa Do Paço|cc||10|PAÇO - FERREIRA - PAREDES DE COURA|4940-262|União Das Freguesias De Formariz E Ferreira|1t1|1mq
 Casa da Capela|cc||9|PECENE|4940-132|União Das Freguesias De Cossourado E Linhares|1r0|1c2
 Quinta de Casais|cc||8|Rua da Cidade|4940-655|Romarigães|1ah|1aj
@@ -20,7 +21,7 @@ Casa Quinta do Crasto|cc||3|Caminho do Crasto, 289|4940-687|Rubiães|1jv|1bt
 Casa da Cal|cc||3|Lugar de Arestim|4940-371|União Das Freguesias De Cossourado E Linhares|1p4|1ff
 Casa da Oliveirinha|cc||3|Quinta da Breia - Trulhe|4940-041|Agualonga|1gk|1fb
 Casa Santa Marinha|cc||2|77 Rua de Santa Marinha|4940-373|União Das Freguesias De Cossourado E Linhares|1t4|1gh
-Casinha de Mozelos|cc||2|Caminho do Rito n.º 124, Lugar de Escadabouça|4940-383|Mozelos|1ro|1wp
+Casinha de Mozelos|cc||2|Caminho do Rito n.º 124, Lugar de Escadabouça|4940-383|Mozelos|1ro|1wp|
 Albergue Peregrinos de Rubiães|ah|||Estrada de São Pedro de Rubiães 949|4940-686||1jf|1cr|o
 Casa DAs Lavra|ah||||||1hh|1cp|o
 Casa San Sebastião|ah|||EN201 346|||1jm|1cx|o
@@ -29,4 +30,10 @@ King's Cottage|mh||||||1k4|1lq|o
 Mfs|mh||||||1ks|1li|o
 Ninho Alojamento Rubiães|ah|||Estrada de São Pedro de Rubiães 695|4940-686||1jx|1d9|o
 Residencial Albergaria|mh||||||1mh|1uz|o
-Residencial O Repouso do Peregrino|h|2||Estrada de São Pedro de Rubiães 6192|||1ge|1c8|o
+Residencial O Repouso do Peregrino|mh|2||Estrada de São Pedro de Rubiães 6192|||1ge|1c8|o
+Latitudes & Magias Albergaria, Lda|ah|||Rua Dr:Narciso Alves da Cunha|4940-538|União das freguesias de Paredes de Coura e Resende||||al
+Estabelecimento de Hospedagem - António José Gama de Sousa|mh|||Calçada do Sopegal 216|4940-324|Infesta||||al
+Casa de Hospedes Rio Coura|mh|||Rua Rua Conselheiro Miguel Dantas 40 1º|4940-529|União das freguesias de Paredes de Coura e Resende||||al
+Villa Vieira Azevedo|mh|||Caminho da Costa|4940-686|União das freguesias de Paredes de Coura e Resende||||al
+Casas Viriatus II|mh|||Caminho de Quingustes 315|4940-259|União das freguesias de Formariz e Ferreira||||al
+Casa da Lapa|mr|||1ª Rua Rua da Lapa 42|4940-109|Castanheira|1h8|1x0|m|al

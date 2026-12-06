@@ -1,4 +1,5 @@
 @ppenamacor|40.0|-7.3|pt|Penamacor
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Palace Hotel & SPA Termas de São Tiago|h|4|99|Quinta do Cafalado|6090-543|Penamacor|18s|z5
 Clube de Campo Herdade do Campo Frio|ag||14|Herdade do Campo Frio , Caminho do Campo Frio Nº3100, Penamacor|6090-485|Penamacor|qy|1t7
 Zona Balnear do Meimão|cc||10|Margem Direita da Ribeira da Meimoa|6320-192|Meimão|22s|17d
@@ -7,3 +8,6 @@ Agroturismo Quinta da Mina|ag||6|Rua da Estrada Nova S/N - Quinta da Mina|6090-6
 Meimoa Guesthouse|mh|||EN 233 21|6090-392||1qu|w6|o
 Maison d'hôtes (nom non renseigné)|mh|||EN233 28|6090-723||24v|re|mo
 Parque de Campismo do Freixial|cp|3||Ribeira da Baságueda - Sitio do Freixial|6090-565|Penamacor|105|1r2|m
+casa do castelo|mh|||Largo do Relógio 12|6090-517|Penamacor||||al
+Villa Maneio|mh|||Avenida Ribeira da Bazágueda|6090-507|Penamacor||||al
+Casa da Bemposta|mr|||Largo Largo Castelo 11|6090-272|União das freguesias de Pedrógão de São Pedro e Bemposta|iq|og|m|al

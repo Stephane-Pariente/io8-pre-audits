@@ -1,4 +1,5 @@
 @pseverdovouga|40.6|-8.5|pt|Sever do Vouga
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel O Cortiço|h|2|22|Av. Comendador Augusto Martins Pereira - Rua do Matadouro|3740-255|Sever Do Vouga|10k|10r
 Casa da Aldeia|th||5|Calçada da Aldeia, 16|3740-235|Sever Do Vouga|10p|100
 Quinta da Gândara|th||5|Silva Escura|3740-237|Silva Escura|17u|u4
@@ -23,10 +24,12 @@ Quinta da Olga - Alojamento Local|mh||||||15r|1j8|o
 Quinta do Cabeço Trigal|h|||Rua do Galteiro|||x9|11m|o
 Quinta do Engenho - Ecoparque|h||||||1bp|xz|o
 Santiago Family House|h|||Avenida Comendador Augusto Martins Pereira / EN328 1126|3740-263||117|10l|o
-Vouga hostel & suites|h|||Avenida Comendador Augusto Martins Pereira / EN328 87|3740-261||117|10i|o
+Vouga hostel & suites|ah|||Avenida Comendador Augusto Martins Pereira / EN328 87|3740-261||117|10i|o
 Cantinho dos Avós - Country House|ap||||||u2|13k|mo
 Casa Santo Hilário|ap||||||17n|1hm|mo
 Casinha da Avó Ana|ap||||||113|zu|mo
 Chalet (nom non renseigné)|ch||||||11t|vd|mo
 Quinta Chão Fundeiro|ch||||||17v|1n5|mo
 Quinta do Cabeço|ap||||||17w|1i0|mo
+QUINTA DA COSTEIRA|mr|||Rua VILA FRIA|3740-343|Silva Escura|167|vv|m|al
+Casa do Ribeiro|mr|||Rua  Felgueira - Roda - Quinta da Costeira|3740-343|Silva Escura|163|vu|m|al

@@ -1,4 +1,5 @@
 @plousa|40.0|-8.4|pt|Lousã
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Palácio Da Lousã - Boutique Hotel|h|4|46|Largo Viscondessa do Espinhal|3200-257|Lousã|u8|16j
 Hotel Bem Estar|h|1|15|Av. Coelho da Gama, 11|3200-200|Lousã|uq|16z
 Casa das Condessinhas|th||13|Rua Viscondessa do Espinhal, 7|3200-257|Lousã|ui|16j
@@ -18,3 +19,17 @@ HI Lousã - Pousada de Juventude|ah|||Rua Professor António Baptista de Almeida
 Magnolias Cottage|mh||||||197|zn|o
 Serpins Estação AL|mh||||||17d|1gz|o
 Serpins Camping|cp|||Largo Nossa Senhora da Graça|3200-358|Serpins|17q|1jx|m
+Casa Arvora|mh|||Rua da Ribeira do Conde|3200-341|Serpins||||al
+Casa Lausus|mh|||Zona Talasnal|3200-120|Lousã||||al
+Casa do Forno|mh|||Zona Cerdeira|3200-509|Lousã||||al
+Alojamento Local Martinho|ah|||Rua Rua Carlos Reis 3|3200-510|Vilarinho||||al
+"CASA DA BOGUEIRA"|mh|||Largo Largo Doutor Pires de Carvalho 1|3200-010|União das freguesias de Foz de Arouce e Casal de Ermio||||al
+Adore Portugal Lousã|mh|||Rua José Perdigão 36|3200-010|União das freguesias de Foz de Arouce e Casal de Ermio||||al
+Casa do Caminheiro|ah|||Zona  Talasnal|3200-120|Lousã||||al
+Arouce Hostel|ah|||Rua Rua Principal 47|3200-029|União das freguesias de Foz de Arouce e Casal de Ermio||||al
+Condominio Espaço Chiado|mh|||Rua Ribeira|3200-117|Gândaras||||al
+casa ribeira do bandeira|mh|||Rua Ribeira|3200-117|Gândaras||||al
+francisco guimaraes lda|mh|||Rua Ribeira|3200-117|Gândaras||||al
+Fernando Pereira|mh|||Rua Virgílio Bizarro nao tem 0 esq|3200-001|Lousã||||al
+Quintalina de Serpins|mh|||Rua da Corujeira 1|3200-315|Serpins||||al
+António Joaquim Alves Pereira|mh|||Rua José Pedroso Henriques 21|3200-037|União das freguesias de Foz de Arouce e Casal de Ermio||||al

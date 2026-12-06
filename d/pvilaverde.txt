@@ -1,4 +1,5 @@
 @pvilaverde|41.4|-8.6|pt|Vila Verde
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Amoure|h|5|26|Avenida da Câmara, nº 22|4730-300|Moure|1u8|yd
 Hotel Bom Sucesso|h|2|23|Largo Antunes Lima nº 5|4730-450|Vila De Prado|1iw|11f
 Hotel Vila Luena|h|3|14|Praça da Republica, Nº67|4730-732|Vila Verde E Barbudo|1xn|19k
@@ -37,3 +38,10 @@ Quinta de Pais|mh||||||23o|1nt|o
 Solar de Gondomil (under Construction)|h|5|||||1uv|zy|o
 Maison d'hôtes (nom non renseigné)|mh||||||26y|1dc|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1iv|zn|mo
+Quinta da Praia Verde|mh|||Rua Rua Malheira 11|4730-430|Sabariz||||al
+Casa na Ramalha|mh|||Rua Rua 1 28/30|4730-475|Lage||||al
+Quinta do Gestal|mh|||Avenida Avenida Casal 50|4730-575|Gême||||al
+Aldeia dos Moinhos Country House|mh|||Rua de Portuzelo 1|4730-082|Cabanelas||||al
+Recanto Nature|mr|||Rua Rua Leiras 370|4730-153|União das freguesias da Ribeira do Neiva|2it|nf|m|al
+Alojamento Sardão|qt|||Avenida Avenida Professor Machado Vilela 283|4730-062|Vila Verde e Barbudo|1xp|18f|m|al
+Casa do Faial|mr|||Rua  Faial Rua 2 6|4730-460|Vila de Prado|1kc|11u|m|al

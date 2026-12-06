@@ -1,4 +1,5 @@
 @psantarem|39.1|-8.8|pt|Santarém
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Verdi Santarém|h|4|105|Av. Madre Andaluz|2000-210|União De Freguesias Da Cidade De Santarém|y4|u1
 Hotel UMU|h|3|67|Av. Bernardo Santareno, 38|2005-177|União De Freguesias Da Cidade De Santarém|13c|ti
 Flag Hotel Santarém|h|3|30|A1 km 84 Área de Serviço BP Santarém|2000-460|União Das Freguesias De Casével E Vaqueiros|29v|186
@@ -21,10 +22,49 @@ Albergue de Peregrinos|ah||||||1ja|pt|o
 Casa da Misericórdia|ah||||||112|vd|o
 Casa da Ribeira|mh||||||129|yr|o
 Cooperativa Terra Chã|ah|||Largo do Centro Cultural 1|2040-018||2g6|-xc|o
-N1 Hostel|mh|||Avenida dos Combatentes 80|2005-150||10z|uj|o
+N1 Hostel|ah|||Avenida dos Combatentes 80|2005-150||10z|uj|o
 Pensão Coimbra|mh||||||12k|w5|o
 Santarem Hostel|ah|||Rua Engenheiro Agronomo António Antunes Júnior 26|||11n|vw|o
 Tagushost.pt|mh||||||102|va|o
 Alojamento Local - Casa do Arco|ap|||Rua de São Martinho 30|||11n|x9|mo
 Casa das Flores|ap|||Rua Pedro Canavarro 9|2000-030||11r|vy|mo
 Challet Santa Iria|ap||||||11m|yz|mo
+Quinta do Mocho|mh|||Quinta Mocho|2005-465|União das freguesias de Romeira e Várzea|17w|mf||al
+MEIO|mh|||Rua Ponte Romana 2 a 6|2025-036|Alcanede|2fq|-5g||al
+Residencial Beirante|mh|||Rua Rua Alexandre Herculano 5|2005-181|União de freguesias da cidade de Santarém|12i|vc||al
+Portela Residence|mh|||Estrada Nacional Estrada Nacional 3 124|2005-357|União de freguesias da cidade de Santarém|1a9|sw||al
+Casa de Marvila|mh|||Rua Rua São Martinho 5 1º andar|2000-115|União de freguesias da cidade de Santarém|11p|x0||al
+Tagus Host|mh|||Avenida D. Afonso Henriques 79A 3º|2000-179|União de freguesias da cidade de Santarém|103|va||al
+Vivenda Tília|mh|||Travessa do Palácio Pina Manique 8|2000-493|Pernes|27f|12k||al
+António Cândido Gaspar Guedes|ah|||Rua Rua Albertino Henriques Barata 69 r/c e 1|2000-433|Arneiro das Milhariças|2bi|qh||al
+Alojamento Local Central|mh|||Rua Rua Guilherme de Azevedo 38 2.º|2000-245|União de freguesias da cidade de Santarém||||al
+Chalet Santa Iria|mh|||Estrada Estrada Ponte 12|2000-572|União de freguesias da cidade de Santarém||||al
+Quinta de Vale Flores - Farm House|mh|||Rua De Vale Flores S/N|2000-346|União das freguesias de Achete, Azoia de Baixo e Póvoa de Santarém||||al
+O Torneiro|ah|||Rua Rua Misericórdia|2000-493|Pernes||||al
+Shambhala|mh|||Casal Casal do Vidigão|2005-127|Abitureiras||||al
+Villa Graça - Hostels & Apartments|ah|||Rua Rua 1º de Dezembro 7|2000-096|União de freguesias da cidade de Santarém||||al
+Quinta Monteiro de Matos|mh|||Rua  S. Vicente|2000-699|São Vicente do Paul||||al
+PRAD'ARTE|mh|||Rua Carrinhos 5|2025-163|Alcanede||||al
+Casa das Laranjeiras|ah|||Rua do Lameirão 8|2000-737|Vale de Figueira||||al
+House of Collective|mh|||Praça Visconde Serra do Pilar 5|2000-093|União de freguesias da cidade de Santarém||||al
+Casa Xantarim|mh|||Rua Doutor Francisco Meira 5 1º|2005-170|União de freguesias da cidade de Santarém||||al
+Casa do Canto|mh|||Rua Cidade de Santarém 41|2000-719|Vale de Figueira||||al
+A Residência de Estudantes|mh|||Rua Engenheiro Agrónomo António Antunes Júnior 15|2000-040|União de freguesias da cidade de Santarém||||al
+Casa de Cardal|mh|||Estrada dos Filipes|2000-466|União de freguesias da cidade de Santarém||||al
+Casa Scalabis|mh|||Rua Alexandre Herculano 147|2005-181|União de freguesias da cidade de Santarém||||al
+Time To Be You|mh|||Rua Principal|2005-105|Abitureiras||||al
+Quinta dos Pinheiros|mh|||Rua Associação Cruz de Cristo Futebol Clube|2005-454|União de freguesias da cidade de Santarém||||al
+A Casa do Primo Basílio|qt|||Rua Doutor João de Matos Henriques 17|2000-433|Arneiro das Milhariças|2bd|qi|m|al
+Casa do Lagar|mr|||Quinta da Mata|2000-700|São Vicente do Paul|208|1iy|m|al
+Casa Cunha|ap|||Praceta Professor Doutor Francisco Luz Rebelo Gonçalves 9 3.º Esq.|2005-173|União de freguesias da cidade de Santarém|13f|u3|m|al
+Casal do Inglês|mr|||Casal do Inglês|2025-511|União das freguesias de Azoia de Cima e Tremês|1qp|cc|m|al
+Casa da Latada|mr|||Rua Capitão Salgueiro Maia 56|2005-400|Vale de Santarém|p8|ci|m|al
+Daniel Venter|mr|||1ª Rua do Poço do Visconde s/n|2000-346|União das freguesias de Achete, Azoia de Baixo e Póvoa de Santarém|1u3|nx|m|al
+António Bastos 57|ap|||Rua António Bastos 57|2005-193|União de freguesias da cidade de Santarém|134|wm|m|al
+Casa dos Pedro´s|mr|||Rua Rua Emigrante|2000-464|União das freguesias de Casével e Vaqueiros|2ci|1n2|m|al
+Quinta do Cacho|mr|||Rua Rua Laranjinhos 71|2005-076|União das freguesias de Romeira e Várzea|1nc|ez|m|al
+Vila Pinto|mr|||Rua Rua Vale de Moinhos|2005-539|Póvoa da Isenta|wp|5b|m|al
+ALTREA - INVESTIMENTOS IMOBILIÁRIOS, LDA|mr|||Casal  Casal das Martanas s/n r/c s/n|2000-321|União das freguesias de Achete, Azoia de Baixo e Póvoa de Santarém|1ru|u9|m|al
+O Nosso Cantinho|mr|||1ª Rua Rua da Pisca  52|2005-523|União das freguesias de Romeira e Várzea|1f7|ca|m|al
+Vale Travesso|mr|||Zona Quinta de Vale Travesso|2005-097|União das freguesias de Achete, Azoia de Baixo e Póvoa de Santarém|1hh|nw|m|al
+Encosta da Peneira|mr|||Rua Rua do Grilo 15|2025-455|União das freguesias de Azoia de Cima e Tremês|1rj|gy|m|al

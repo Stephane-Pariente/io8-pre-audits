@@ -1,11 +1,12 @@
 @pmontijo|38.5|-9.1|pt|Montijo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Lisboa Montijo|h|3|112|Avenida D. Afonso Henriques nº 34|2870-154|União Das Freguesias De Montijo E Afonsoeiro|1m2|yo
 Tryp Montijo Parque Hotel|h|4|84|Av Joao XXIII Nº 193|2870-159|União Das Freguesias De Montijo E Afonsoeiro|1mg|yi
 Mood|h|3|53|Av. Rainha Santa Isabel, n.º 1070|2870-285|União Das Freguesias De Montijo E Afonsoeiro|1m4|16l
 IC Montijo Motel|h|2|52|Rua da Boa Esperança, Bairro do Charqueirão|2870-890|União Das Freguesias De Montijo E Afonsoeiro|1i3|191
 2M Hotel|h|2|16|AVENIDA JOAO XXIII, 58|2870-159|União Das Freguesias De Montijo E Afonsoeiro|1m5|yo
 Hotel Ferreira D´aire|h|1|16|Rua Manuel Neves Nunes de Almeida, nº7|2870-352|União Das Freguesias De Montijo E Afonsoeiro|1kx|yq
-Pensão "O Catraio"|h||16|Rua do Tavares 12|2870-364||1kt|yk|o
+Pensão "O Catraio"|ah||16|Rua do Tavares 12|2870-364||1kt|yk|o
 Herdade do Moinho Novo|ag||8|Herdade do Moinho Novo|2985-048|Canha|26n|3jw
 Monte da Charca|cc||8|Olho de Bode de Cima|2985-000|Canha|1r1|3uh
 Monte Girassol|cc||7|Rua da agricultura, 147, CCI 4802, Faias|2985-104|União Das Freguesias De Pegões|1ji|2tr
@@ -15,3 +16,16 @@ Havanesa|h|3||Rua Manuel Neves Nunes de Almeida 7|2870-352||1kx|yq|o
 casa mana|mh||||||18g|vh|o
 Hôtel (nom non renseigné)|h||||||1ez|3ro|mo
 Sirius Park|cp|3||Rua Luís de Camões CCI 4413|2985-101|União Das Freguesias De Pegões|1f5|2ox|m
+ALBERGARIA MALA POSTA|mh|||Largo CAPITÃO JOÃO DUARTE|2985-217|União das freguesias de Pegões|1f0|3rn||al
+MABOBO INN|mh|||Rua Rua Cruz 9|2870-273|União das freguesias de Montijo e Afonsoeiro||||al
+RESIDÊNCIA DIAS & DIAS|mh|||Rua Rua Forças Armadas 16 1.º  DRT|2870-712|União das freguesias de Atalaia e Alto Estanqueiro-Jardia||||al
+ELEON|mh|||Rua Rua Miguel Torga 252 2º ESQ|2870-404|União das freguesias de Montijo e Afonsoeiro||||al
+H_ZOON|mh|||Rua Rua Serpa Pinto 100 R/C|2870-363|União das freguesias de Montijo e Afonsoeiro||||al
+Vara Longa|mh|||Rua Bela Colónia|2870-270|União das freguesias de Montijo e Afonsoeiro||||al
+Home Dream Atalaia|mh|||Estrada Figueira da Vergonha|2870-740|União das freguesias de Atalaia e Alto Estanqueiro-Jardia||||al
+CONEXAO MONTIJO|mh|||Rua da Aldeia Velha 44|2870-267|União das freguesias de Montijo e Afonsoeiro||||al
+QUINTA DAS MALHADAS|mr|||Estrada RAMAL DAS FLORES|2870-667|União das freguesias de Atalaia e Alto Estanqueiro-Jardia|1g5|1cv|m|al
+CASA EUROPA|ap|||Rua Rua Beatriz Cássus 124 1 ESQ C|2870-010|União das freguesias de Montijo e Afonsoeiro|1mp|119|m|al
+ALEXANDRA LOUISE NEASHAM|ap|||Rua Rua Serpa Pinto, N.º 112 10 R/C DT.º|2870-363|União das freguesias de Montijo e Afonsoeiro|1mi|z9|m|al
+Monte Senhora da Atalaia|mr|||Caminho Municipal Vale Pousadas|2985-001|Canha|1xm|3kk|m|al
+The Camp|mr|||Rua Rua Francisco Lucrécio|2985-204|União das freguesias de Pegões|1ir|3of|m|al

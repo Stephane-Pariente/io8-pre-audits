@@ -1,4 +1,5 @@
 @plagoa|36.9|-8.7|pt|Lagoa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Palmeiras Village|h|4|504|Urbanização Qt das Palmeiras-Zona "H" Senhora da Rocha|8400-450|Porches|1js|2fe
 Rocha Brava Village Resort|at|4|410|Urb Rocha Brava, Alfanzina, Carvoeiro|8400-568|União Das Freguesias De Lagoa E Carvoeiro|1h5|1yo
 Hotel Tivoli Carvoeiro|h|5|248|Praia do Vale Covo|8400-526|União Das Freguesias De Lagoa E Carvoeiro|1hx|1ul
@@ -22,7 +23,7 @@ Pestana Porches Praia|at|4|31|Praia da Senhora da Rocha, Alporchinhos|8400-450|P
 Primelife|at|4|31|Rua dos Moinhos, Carvoeiro|8400-504|União Das Freguesias De Lagoa E Carvoeiro|1j1|1ul
 Algar Seco Parque|at|3|30|Rua das Flores, Apt 1040|8400-500|União Das Freguesias De Lagoa E Carvoeiro|1hz|1t8
 Placid Village|at|4|28|Rua Guiné Bissau - Sitio dos Moinhos|8400-504|União Das Freguesias De Lagoa E Carvoeiro|1jz|1ud
-Vale d'Oliveiras Quinta Resort & Spa|ha|5|24|Barranco Fundo|8400-562|União Das Freguesias De Estômbar E Parchal|1pa|1lw
+Vale d'Oliveiras Quinta Resort & Spa|ha|5|24|Barranco Fundo|8400-562|União Das Freguesias De Estômbar E Parchal|1pa|1lw|
 Apartamentos Turísticos Praia Grande ***|at|3|20|Rua da Hortinha, Lote 12|8400-250|Ferragudo|1q3|1f1
 Pestana Gramacho Residences|ha|4|20|Sítio Serro dos Negros ou Boa Vista - Estômbar|8400-080|União Das Freguesias De Estômbar E Parchal|1qt|1kf
 Ponta Grande Carvoeiro|at|3|17|Rua de Ferragudo|8400-561|União Das Freguesias De Estômbar E Parchal|1n4|1mw
@@ -195,3 +196,204 @@ Graviana|ap|||Rua Do Vigario 12|9560-091||6i1|-3m74|mo
 Hôtel (nom non renseigné)|h||||||1qv|1ko|mo
 Motel (nom non renseigné)|mo||||||1uk|1r4|mo
 Vivenda Brito|ch||||||1id|1s2|mo
+Porches Vila|mh|||Rua Rua Professor Reis 2|8400-477|Porches||||al
+Vivenda Albandeira|mh|||Zona Caramujeira/Albandeira - Vivenda albandeira|8400-403|União das freguesias de Lagoa e Carvoeiro||||al
+casa Eclipse|mh|||Zona  Sitio dos Lombos|8400-411|União das freguesias de Lagoa e Carvoeiro||||al
+The Grand|mh|||Rua Rua Pescadores 64 R/C e 1º Fração "A"|8400-512|União das freguesias de Lagoa e Carvoeiro||||al
+Casa do Milho|mh|||Zona  Vale de Milho|8400-564|União das freguesias de Lagoa e Carvoeiro||||al
+Portarade|mh|||Praça Praça Rainha Dona Leonor 18|8400-234|Ferragudo||||al
+Residencial A Paleta|mh|||Entrada Estrada 124-Alagoas-Residencial A Paleta|8400-430|União das freguesias de Lagoa e Carvoeiro||||al
+Casa das Barras Azuis|mh|||Rua Rua Guerra Junqueiro  Lt.128|8400-133|União das freguesias de Estômbar e Parchal||||al
+Casa da Palmeira|mh|||Quinta Quinta das Romanzeiras - Morgado das Cavalarias|8400-557|União das freguesias de Lagoa e Carvoeiro||||al
+BO House - Hairshop|mh|||Rua Rua Dom João II 33|8400-092|União das freguesias de Lagoa e Carvoeiro||||al
+Casa Barão|mh|||Zona Casa Barao - Mato Serrão|8400-550|União das freguesias de Lagoa e Carvoeiro||||al
+Casa Brito|mh|||Aldeamento  de Porches, Rua Francisco Sá Carneiro 18  A|8400-450|Porches||||al
+The Four Winds - Harmatão|mh|||Zona Sítio dos Vales|8400-031|União das freguesias de Lagoa e Carvoeiro||||al
+The Four Winds - Suão|mh|||Zona Sítio dos Vales|8400-031|União das freguesias de Lagoa e Carvoeiro||||al
+The Four Winds - Levante|mh|||Zona Sítio dos Vales|8400-031|União das freguesias de Lagoa e Carvoeiro||||al
+The Four Winds - Repiquete|mh|||Zona Sítio dos Vales|8400-031|União das freguesias de Lagoa e Carvoeiro||||al
+Dipti`s|mh|||Urbanização da Belavista, Zona II Lote M 9|8400-656|União das freguesias de Estômbar e Parchal||||al
+Casa Margarida|mh|||Zona  Caramujeira|8400-403|União das freguesias de Lagoa e Carvoeiro||||al
+Alcarosa|mh|||Urbanização Urbanização Vilamar Lt.14|8400-276|Ferragudo||||al
+Vivenda das Palmeiras|mh|||Urbanização Urbanização Areias de Porches Lote 1|8400-488|Porches||||al
+Quinta dos Oitavos|mh|||Quinta dos Oitavos|8400-403|União das freguesias de Lagoa e Carvoeiro||||al
+O Castelo|mh|||Rua Rua do Casino 59/63|8400-515|União das freguesias de Lagoa e Carvoeiro||||al
+Casa da Praia|mh|||Rua Rua Paraíso Nº 40 R/c|8400-518|União das freguesias de Lagoa e Carvoeiro||||al
+Benagil Boutique Guesthouse|ah|||Estrada Estrada Benagil|8400-427|União das freguesias de Lagoa e Carvoeiro||||al
+Alma de Ferragudo|mh|||Rua Rua 25 de Abril 25/27|8400-202|Ferragudo||||al
+CASA CARIOCA|mh|||Urbanização Monte Servo, Lote 20, Casa Carioca|8400-571|União das freguesias de Lagoa e Carvoeiro||||al
+Casa do Vale|mh|||Zona  Porches Velho, Casa do Vale|8400-490|Porches||||al
+Guesthouse Virginia|mh|||Rua Doutor João Meneses 9 e 9A|8400-330|União das freguesias de Lagoa e Carvoeiro||||al
+Vilamar16|mh|||Urbanização Vila Mar 16|8400-488|Ferragudo||||al
+Casa 4 You|mh|||Travessa Tia Ilda 5|8400-514|União das freguesias de Lagoa e Carvoeiro||||al
+NAUTILUS|mh|||Zona Vale de Olival Bloco A R/C|8400-450|Porches||||al
+VICTORIA|mh|||Zona Vale de Olival Bloco A R/C Fração AO|8400-450|Porches||||al
+Casa no Verde|mh|||Estrada Quinta dos Salicos|8400-422|União das freguesias de Lagoa e Carvoeiro||||al
+Vale Gramezins|mh|||Estrada Vale de Gramezins|8400-550|União das freguesias de Lagoa e Carvoeiro||||al
+Quinta do Ourives|mh|||Rua António Aleixo|8400-557|União das freguesias de Estômbar e Parchal||||al
+Caramujeira Guest House|mh|||Estrada Municipal 1154 SN 1º|8400-403|União das freguesias de Lagoa e Carvoeiro|1iy|25w||al
+Vila Ambrazul|mr|||Vila Ambrazul|8400-000|União das freguesias de Lagoa e Carvoeiro|1km|1ri|m|al
+Casa O Grilo|ap|||Zona Vale de Centianes 29/30|8400-550|União das freguesias de Lagoa e Carvoeiro|1hg|1xa|m|al
+Casa Dragão|mr|||Urbanização Solférias 27|8400-527|União das freguesias de Lagoa e Carvoeiro|1kk|1sn|m|al
+Vilas do Mar 3|ap|||Rua Cerro dos Pios Lote 3 1º|8400-528|União das freguesias de Lagoa e Carvoeiro|1ia|1s5|m|al
+Villas do Mar 4 - 1A|ap|||Rua Cerro dos Pios 4 1 A|8400-550|União das freguesias de Lagoa e Carvoeiro|1ib|1s4|m|al
+Casa Papagaio|ap|||Urbanização Vila Nova Lote 2D R/C|8400-556|União das freguesias de Lagoa e Carvoeiro|1lm|1r2|m|al
+Gray|ap|||Urbanização Vila Nova Lote 3A 1º Esq.|8400-556|União das freguesias de Lagoa e Carvoeiro|1lj|1qx|m|al
+Casa Trevo|mr|||Rua Vale Covo - Casa Trevo|8400-000|União das freguesias de Lagoa e Carvoeiro|1i9|1ub|m|al
+Casa Luna|mr|||Urbanização Vale de Milho 123|8400-564|União das freguesias de Lagoa e Carvoeiro|1i1|1xs|m|al
+Casa Teodora|mr|||Zona Mato Serrão|8400-521|União das freguesias de Lagoa e Carvoeiro|1kf|1qr|m|al
+Vila Concorde|mr|||Rampa Aldeamento Alto Carvoeiro Lote 11|8400-521|União das freguesias de Lagoa e Carvoeiro|1lp|1qv|m|al
+Casa Kornelius|ap|||Zona Vale Centeanes A-3-4|8400-505|União das freguesias de Lagoa e Carvoeiro|1gy|1wr|m|al
+Casa Lisson Grove|mr|||Urbanização Vila Nova - Mato Serrão Lote 11|8400-556|União das freguesias de Lagoa e Carvoeiro|1lg|1rf|m|al
+Carvoeiro Beach|ap|||Rua da Escola, Cerro dos Pios  Apt G|8400-507|União das freguesias de Lagoa e Carvoeiro|1ij|1rq|m|al
+Urb. Vale da Lapa Lote 70 Mato Serrão|mr|||Urbanização Vale de Lapa 70|8400-535|União das freguesias de Lagoa e Carvoeiro|1kf|1m9|m|al
+Villa Welwitshia Mirabilis|mr|||Rua Rua Cerro, Villa Welwitshia Mirabilis|8400-500|União das freguesias de Lagoa e Carvoeiro|1j0|1t0|m|al
+Casa Major|ap|||Urbanização Urbanização Vila Nova Lote 1E 1.ºB|8400-556|União das freguesias de Lagoa e Carvoeiro|1lj|1r9|m|al
+Casa Horta|mr|||Zona Vale D`El Rei|8400-301|União das freguesias de Lagoa e Carvoeiro|1kv|24l|m|al
+Casa Lima|ap|||Urbanização Urbanização Vila Nova Lote 1F R/C A|8400-556|União das freguesias de Lagoa e Carvoeiro|1li|1r9|m|al
+Bela Vista|ap|||Urbanização Urbanização Vila Nova Lote 2E 1 B|8400-556|União das freguesias de Lagoa e Carvoeiro|1lm|1r3|m|al
+Cavalo Marinho|ap|||Urbanização Urbanização Vila Nova Lote 2E R/C A|8400-556|União das freguesias de Lagoa e Carvoeiro|1ll|1r3|m|al
+Casa Vida|ap|||Urbanização Urbanização Vila Nova Lote 2F R/C|8400-556|União das freguesias de Lagoa e Carvoeiro|1ll|1r4|m|al
+Maria do Rosário|ap|||Urbanização Urbanização Vila Nova Lote 3A R/C Esquerdo|8400-556|União das freguesias de Lagoa e Carvoeiro|1li|1qx|m|al
+Casa Sol|ap|||Urbanização Urbanização Vila Nova Lote 1A 1.º B|8400-556|União das freguesias de Lagoa e Carvoeiro|1ll|1r5|m|al
+Casa Lua|ap|||Urbanização Urbanização Vila Nova Lote 1A R/C A|8400-556|União das freguesias de Lagoa e Carvoeiro|1lk|1r5|m|al
+Casa Roques|ap|||Urbanização Vila Nova- Mato Serrão Lote 3B 1ºE|8400-556|União das freguesias de Lagoa e Carvoeiro|1lk|1qx|m|al
+Casa Oliva|ap|||Urbanização Vila Nova Lote 1 D 1º B|8400-556|União das freguesias de Lagoa e Carvoeiro|1lk|1r8|m|al
+Casa Golfinho|ap|||Urbanização Vila Nova Lote 3B R/C|8400-556|União das freguesias de Lagoa e Carvoeiro|1lk|1qy|m|al
+Casa Rola|ap|||Urbanização Urbanização Vila Nova Lote 1B  R/C Fração "A"|8400-556|União das freguesias de Lagoa e Carvoeiro|1lk|1r6|m|al
+Casa Gaio|ap|||Urbanização Urbanização Vila Nova Lote 1B 1º Fração "B"|8400-556|União das freguesias de Lagoa e Carvoeiro|1ll|1r6|m|al
+Apartamento 2D|ap|||Urbanização Vila Nova Lote 2D 1.º andar B|8400-556|União das freguesias de Lagoa e Carvoeiro|1ln|1r2|m|al
+Villa Marias|mr|||Zona  Sitio da Escolas Villa Marias|8400-217|Ferragudo|1pi|1f2|m|al
+MM|ap|||Estrada Estrada Farol e Rua da Escola - Cerro dos Pios  1.º D|8400-505|União das freguesias de Lagoa e Carvoeiro|1ip|1ru|m|al
+Cerro dos Pios|mr|||Zona CERRO DOS PIOS|8400-550|União das freguesias de Lagoa e Carvoeiro|1ig|1rp|m|al
+Casa Ferragudo|ap|||Rua Rua Paraiso Lote 1 1º I|8400-240|União das freguesias de Lagoa e Carvoeiro|1ip|1rh|m|al
+Pôr do Sol|mr|||Zona  Vale de Milho Lt 90|8400-564|União das freguesias de Lagoa e Carvoeiro|1hx|1y1|m|al
+Apartamentos By - r/c B|ap|||Beco Beco Vigia  r/c - 1º B|8400-519|União das freguesias de Lagoa e Carvoeiro|1im|1qx|m|al
+Casa Eurico|mr|||Urbanização Urbanização Algarve Sol|8400-536|União das freguesias de Lagoa e Carvoeiro|1ha|1xk|m|al
+Casa Brigitta|mr|||Zona  Cerro dos Pios|8400-528|União das freguesias de Lagoa e Carvoeiro|1ib|1s0|m|al
+Casa Sentosa|mr|||Urbanização Urbanização Solférias -Casa Sentosa 28|8400-527|União das freguesias de Lagoa e Carvoeiro|1kk|1sm|m|al
+Solferias 35|mr|||Rampa Rampa do Solferias 35|8400-515|União das freguesias de Lagoa e Carvoeiro|1ki|1sk|m|al
+Casa Algarve Vacations|ap|||Urbanização Urbanização Aldeia das Chaminés, Bloco A 3  Fração C|8400-566|União das freguesias de Lagoa e Carvoeiro|1ig|1uh|m|al
+Casa Monte|ap|||Rampa Rampa Nossa Sr.ª da Encaração 27 r/c|8400-513|União das freguesias de Lagoa e Carvoeiro|1id|1rj|m|al
+Nest 25|ap|||Urbanização Urbanização Aldeia das Chaminés 25 R/C Fração AA|8400-566|União das freguesias de Lagoa e Carvoeiro|1ie|1ur|m|al
+Casa Kardemomme|mr|||Urbanização Vila Mar, Vale Areia Lote 7|8400-275|Ferragudo|1ms|1g3|m|al
+Villa Rio - Ferragudo|mr|||Urbanização Vila Rio Lote 23|8400-282|Ferragudo|1sc|1f3|m|al
+Edifício Farol, Estrada do Farol, Apartamento 2|ap|||Estrada Estrada Farol edificio Farol Frac AE|8400-505|União das freguesias de Lagoa e Carvoeiro|1im|1sb|m|al
+Casa Pirilampo|mr|||Urbanização Vilamar, Vale de Areia Lote 9|8400-275|Ferragudo|1mw|1g1|m|al
+Apartamento Martin|ap|||Rua Rua do Farol, Estrada do Farol, Edifício Cerro dos Pios Apart. 13 2º Fração BB|8400-505|União das freguesias de Lagoa e Carvoeiro|1io|1s8|m|al
+CASA CINQUENTA E SETE|mr|||1ª Rua VALE DE MILHO  57|8400-564|União das freguesias de Lagoa e Carvoeiro|1iq|1xg|m|al
+Casa Paulo|mr|||Urbanização  dos Crastos Lote 1|8400-454|Porches|1kt|2dv|m|al
+Casa Pedro|mr|||Urbanização dos Crastros Lote 2|8400-454|Porches|1kt|2dw|m|al
+Casa Jemb|mr|||Rua Rua Miguel Torga, Alfanzina, Vale de Milho|8400-550|União das freguesias de Lagoa e Carvoeiro|1j7|1z8|m|al
+Casa Carvoeiro|ap|||Urbanização Urbanização Aldeia das Chaminés, bloco D 7 r/c fração G|8400-566|União das freguesias de Lagoa e Carvoeiro|1ij|1u6|m|al
+Casa 501|ap|||Quinta das Palmeiras, E-5-I R/C-A Fração AO|8400-499|Porches|1jj|2f0|m|al
+Casa 502|ap|||Quinta das Palmeiras, E-5-I R/C-B Fração AP|8400-499|Porches|1jj|2f1|m|al
+Casa 503|ap|||Urbanização  Quinta das Palmeiras,  E-5-I R/C-C Fração AQ|8400-499|Porches|1jn|2f1|m|al
+Casa 504|ap|||Urbanização Quinta das Palmeiras, E-5-I R/C - D AR|8400-499|Porches|1jk|2ez|m|al
+Casa 511|ap|||Urbanização Quinta das Palmeiras, E-5-I 1ºA Fração AS|8400-499|Porches|1jn|2ez|m|al
+Casa 512|ap|||Urbanização das Palmeiras, E-5-I 1º B Fração AT|8400-499|Porches|1jn|2f1|m|al
+Casa 513|ap|||Urbanização Quinta das Palmeiras, E-5-I 1º C Fração AU|8400-499|Porches|1jn|2f0|m|al
+Casa 514|ap|||Urbanização Quinta das Palmeiras, E-5-I 1º D Fração AV|8400-499|Porches|1jn|2ez|m|al
+Casa 521|ap|||Urbanização Quinta das Palmeiras, E-5-I 2º A Fração AX|8400-499|Porches|1jn|2f0|m|al
+Casa 522|ap|||Urbanização Quinta das Palmeiras, E-5-I 2ºB Fração AZ|8400-499|Porches|1jj|2f1|m|al
+Casa 524|ap|||Urbanização Quinta das Palmeiras, E-5-I 2º D Fração BB|8400-499|Porches|1jj|2ez|m|al
+Casa 531|ap|||Urbanização Quinta das Palmeiras, E-5-I 3ºA Fração BC|8400-499|Porches|1jn|2ez|m|al
+Apartamento Ulli|ap|||Urbanização Urbanização Aldeia das Chaminés, bloco D apart.11 1º fraçao L|8400-566|União das freguesias de Lagoa e Carvoeiro|1if|1u5|m|al
+Little piece of sunny beach|ap|||Urbanização Urbanização Aldeia das Chaminés 40 1|8400-566|União das freguesias de Lagoa e Carvoeiro|1if|1uv|m|al
+Casa Brigitte|ap|||Zona Rampa da Nossa Senhora da Encarnação, Edificio Cerro dos Pios Apt.4, 27 R/C Fração D|8400-528|União das freguesias de Lagoa e Carvoeiro|1ib|1rj|m|al
+Casa Bela Vista|mr|||Urbanização Urbanização Encosta do Arade, Bela Vista Lote A81|8400-657|União das freguesias de Estômbar e Parchal|1so|1eh|m|al
+Casa Cedra|mr|||Rua Areia dos Moínhos Lote 3|8400-504|União das freguesias de Lagoa e Carvoeiro|1j0|1v9|m|al
+Casa 601|ap|||Quinta  das Palmeiras E-5-II R/C A Fração BG|8400-499|Porches|1jm|2f1|m|al
+Casa 602|ap|||Quinta  das Palmeiras E-5-II R/C B Fração BH|8400-499|Porches|1jl|2f1|m|al
+Casa 603|ap|||Quinta  das Palmeiras E-5-II R/C C Fração BI|8400-499|Porches|1jn|2f0|m|al
+Casa 604|ap|||Quinta  das Palmeiras E-5-II R/C D Fração BJ|8400-499|Porches|1jn|2f0|m|al
+Casa 611|ap|||Quinta  das Palmeiras E-5-II 1ºA Fração BL|8400-499|Porches|1jm|2ez|m|al
+Casa 612|ap|||Quinta  das Palmeiras E-5-II 1ºB Fração BM|8400-499|Porches|1jn|2f0|m|al
+Casa 613|ap|||Quinta  das Palmeiras E-5-II 1ºC Fração BN|8400-499|Porches|1jj|2f1|m|al
+Jacks Beach house|mr|||Rua Rua do Paraíso 6|8400-515|União das freguesias de Lagoa e Carvoeiro|1iq|1ri|m|al
+Casa 701|ap|||Quinta das Palmeiras E-5-III R/C- A Fração BZ|8400-499|Porches|1jk|2f1|m|al
+Casa 702|ap|||Quinta das Palmeiras E-5-III R/C- B Fração CA|8400-499|Porches|1jk|2ez|m|al
+Casa 703|ap|||Quinta das Palmeiras E-5-III R/C - C Fração CB|8400-499|Porches|1jm|2ez|m|al
+Casa 704|ap|||Quinta das Palmeiras E-5-III R/C - D Fração CC|8400-499|Porches|1jl|2f1|m|al
+Casa 711|ap|||Quinta das Palmeiras E-5-III 1.º A Fração CD|8400-499|Porches|1jl|2ez|m|al
+Casa 712|ap|||Quinta das Palmeiras E-5-III 1.º B Fração CE|8400-499|Porches|1jl|2f1|m|al
+Casa 713|ap|||Quinta das Palmeiras E-5-III 1. C Fração CF|8400-499|Porches|1jm|2f0|m|al
+Casa 714|ap|||Quinta das Palmeiras E-5-III 1.º D Fração CG|8400-499|Porches|1jm|2ez|m|al
+Casa 721|ap|||Quinta das Palmeiras E-5-III 2.ºA Fração CH|8400-499|Porches|1jm|2f1|m|al
+Casa 722|ap|||Quinta das Palmeiras E-5-III 2º B Fração CI|8400-499|Porches|1jl|2ez|m|al
+Casa 723|ap|||Quinta das Palmeiras E-5-III 2.º C Fração CJ|8400-499|Porches|1jn|2ez|m|al
+Casa 724|ap|||Quinta das Palmeiras E-5-III 2.º D Fração CL|8400-499|Porches|1jm|2f0|m|al
+Casa 731|ap|||Quinta das Palmeiras E-5-III 3.ºA Fração CM|8400-499|Porches|1jl|2f0|m|al
+Casa 732|ap|||Quinta das Palmeiras E-5-III 3.º B Fração CN|8400-499|Porches|1jl|2f1|m|al
+Villa Barros|mr|||Zona  Cerro dos Pios 4|8400-528|União das freguesias de Lagoa e Carvoeiro|1ic|1s0|m|al
+Casa 534|ap|||Quinta das Palmeiras E-5-I 3.º D Fração BF|8400-499|Porches|1jj|2f0|m|al
+Casa 733|ap|||Quinta das Palmeiras E-5-III 3.º C Fração CO|8400-499|Porches|1jj|2f1|m|al
+Casa 734|ap|||Quinta das Palmeiras E-5-III 3.º D Fração CP|8400-499|Porches|1jk|2f0|m|al
+Casa 533|ap|||Quinta das Palmeiras E-5-I 3.º C Fração BE|8400-499|Porches|1jj|2f0|m|al
+Casa 532|ap|||Quinta das Palmeiras E-5-I 3.º B Fração BD|8400-499|Porches|1jn|2f0|m|al
+Casa 523|ap|||Quinta das Palmeiras E-5-I 2.º C Fração BA|8400-499|Porches|1jk|2f1|m|al
+Casa 801|ap|||Quinta das Palmeiras E-5-IV R/C- A Fração CQ|8400-499|Porches|1jk|2f1|m|al
+Casa 802|ap|||Quinta das Palmeiras E-5-IV R/C B Fração CR|8400-499|Porches|1ji|2ez|m|al
+Casa 803|ap|||Quinta das Palmeiras E-5-IV R/C-C Fração CS|8400-499|Porches|1jk|2f0|m|al
+Casa 804|ap|||Quinta das Palmeiras E-5-IV R/C-D Fração CT|8400-499|Porches|1jk|2f0|m|al
+Casa 811|ap|||Quinta das Palmeiras E-5-IV 1.º A Fração CU|8400-499|Porches|1jj|2f0|m|al
+Casa 813|ap|||Quinta das Palmeiras E-5-IV 1.º C Fração CX|8400-499|Porches|1jk|2f0|m|al
+Casa 814|ap|||Quinta das Palmeiras E-5-IV 1.º D CZ|8400-499|Porches|1ji|2f1|m|al
+Casa 821|ap|||Quinta das Palmeiras E-5-IV 2.ºA Fração DA|8400-499|Porches|1jk|2ez|m|al
+Casa 822|ap|||Quinta das Palmeiras E-5-IV 2.º B Fração DB|8400-499|Porches|1jn|2ez|m|al
+Casa 823|ap|||Quinta das Palmeiras E-5-IV 2.º C Fração DC|8400-499|Porches|1jn|2f0|m|al
+Casa 824|ap|||Quinta das Palmeiras E-5-IV 2.º D Fração DD|8400-499|Porches|1jj|2ez|m|al
+Casa 831|ap|||Quinta das Palmeiras E-5-IV 3.ºA Fração DE|8400-499|Porches|1jl|2f0|m|al
+Casa 832|ap|||Quinta das Palmeiras E-5-IV 3.ºB Fração DF|8400-499|Porches|1jl|2f0|m|al
+Apartment Chaminés witch Sea View|ap|||Urbanização Urbanização Aldeia das Chaminés Bl A 1º A-39|8400-566|União das freguesias de Lagoa e Carvoeiro|1ig|1ut|m|al
+Casa 833|ap|||Quinta das Palmeiras E-5-IV 3.º C Fração DG|8400-499|Porches|1jl|2f0|m|al
+Casa 834|ap|||Quinta das Palmeiras E-5-IV 3.º D Fração DH|8400-499|Porches|1ji|2f0|m|al
+Casa 614|ap|||Quinta das Palmeiras E-5-II 1.º D Fração BO|8400-499|Porches|1jj|2f0|m|al
+Casa 621|ap|||Quinta das Palmeiras E-5-II 2.ºA Fração BP|8400-499|Porches|1ji|2f0|m|al
+Casa 622|ap|||Quinta das Palmeiras E-5-II 2.ºB Fração BQ|8400-499|Porches|1jk|2f1|m|al
+Casa 623|ap|||Quinta das Palmeiras E-5-II 2.º C Fração BR|8400-499|Porches|1jm|2f0|m|al
+Casa Jasmine|mr|||Urbanização Solferias  Lote 10|8400-527|União das freguesias de Lagoa e Carvoeiro|1kd|1sw|m|al
+Casa 624|ap|||Quinta das Palmeiras E-5-II 2.º D Fração BS|8400-499|Porches|1jm|2ez|m|al
+Casa 631|ap|||Quinta das Palmeiras E-5-II 3.ºA Fração BT|8400-499|Porches|1jm|2f0|m|al
+Casa 632|ap|||Quinta das Palmeiras E-5-II 3.º B Fração BU|8400-499|Porches|1jl|2ez|m|al
+Casa 633|ap|||Quinta das Palmeiras E-5-II 3.º C Fração BV|8400-499|Porches|1jk|2f1|m|al
+Casa 634|ap|||Quinta das Palmeiras E-5-II 3.ºD Fração BX|8400-499|Porches|1jm|2ez|m|al
+Casa 2M|ap|||Estrada Estrada Farol, Bloco A , Fração H Nº 17 2º Esquerdo|8400-505|União das freguesias de Lagoa e Carvoeiro|1io|1s9|m|al
+CASA BRANCO|ap|||Estrada Estrada Farol - EDIFICIO CERRO DOS PIOS NR. 33 33 5º DTº|8400-505|União das freguesias de Lagoa e Carvoeiro|1im|1se|m|al
+Nest23|ap|||Urbanização Urbanização Aldeia das Chaminés 23 - Bl A c/v Fra. X|8400-566|União das freguesias de Lagoa e Carvoeiro|1ie|1uq|m|al
+Apartamento Vida da Praia|ap|||Estrada Estrada Farol, Rua do Farol , Cerro dos Pios, Apartamento  n.º 15  2.º Frç. BD|8400-505|União das freguesias de Lagoa e Carvoeiro|1ij|1s5|m|al
+Ocean View Terrace|ap|||1ª Rua  Cerro dos Pios F 1º/2º|8400-528|União das freguesias de Lagoa e Carvoeiro|1id|1rj|m|al
+Amoreiras|ap|||Rua Rua Amoreiras 2 R/C|8400-503|União das freguesias de Lagoa e Carvoeiro|1id|1ss|m|al
+Casa Mouraria|mr|||Zona  Sítio do Faria - Vale Centeanes|8400-529|União das freguesias de Lagoa e Carvoeiro|1ia|1wc|m|al
+CASA DOS TERRAÇOS|mr|||Estrada Nacional Estrada Nacional 124|8400-524|União das freguesias de Lagoa e Carvoeiro|1lf|1ul|m|al
+Vila Belo Horizonte|mr|||Estrada Municipal  530-1 119H|8400-464|Porches|1pm|2b5|m|al
+Apt1Carvoeiro|ap|||Rampa Rampa Paraíso 8 R/C Dtº|8400-522|União das freguesias de Lagoa e Carvoeiro|1iq|1ri|m|al
+Casa Ocean|ap|||Rua Rua Paraíso 8 R/C Esquerdo|8400-518|União das freguesias de Lagoa e Carvoeiro|1iq|1ri|m|al
+APARTAMENT LA PLAGE A LA VILLE|ap|||Estrada Estrada Farol 47 RC FRAC F|8400-505|União das freguesias de Lagoa e Carvoeiro|1il|1si|m|al
+Apartamento Carvoeiro|ap|||Rua Rua Amália Rodrigues 6 R/C|8400-500|União das freguesias de Lagoa e Carvoeiro|1ii|1sf|m|al
+CASA DA VINHA|mr|||Zona Sítio dos Lombos, Casa da Vinha|8400-411|União das freguesias de Lagoa e Carvoeiro|1kz|27w|m|al
+Casa Arco Iris|mr|||Urbanização Sesmarias  Lote 12|8400-565|União das freguesias de Lagoa e Carvoeiro|1nl|1o7|m|al
+Lado do Mar|ap|||Zona  Vale de Olival, Empreendimento Club Nautilus Apart. 55 Blo. A, 2º|8400-496|Porches|1kh|2j9|m|al
+Casa Luisa|mr|||Urbanização  Urbanização Cabeço de Pias lote 41|8400-565|União das freguesias de Estômbar e Parchal|1md|1mv|m|al
+Casa do Cerro|ap|||Rua Rua do Cerro,  Casa do Cerro  1º Fração C|8400-500|União das freguesias de Lagoa e Carvoeiro|1j6|1tm|m|al
+CASA FAZENDA|mr|||Urbanização  SOLFÉRIAS CASA FAZENDA 57|8400-527|União das freguesias de Lagoa e Carvoeiro|1kz|1s0|m|al
+Casa Amira|mr|||Urbanização Colina branca - Casa Amira  LT 14|8400-523|União das freguesias de Lagoa e Carvoeiro|1jv|1s3|m|al
+Casa das Flores|mr|||Urbanização Vale Milho Lt 81|8400-564|União das freguesias de Lagoa e Carvoeiro|1j2|1yc|m|al
+CASA TRINDADE|mr|||Rua da Horta|8400-221|Ferragudo|1pz|1eq|m|al
+YOBA HORSE FARM|mr|||Zona Moinho Velho Salicos I s/n|8400-422|União das freguesias de Lagoa e Carvoeiro|1ni|1ze|m|al
+The Palms 10|ap|||Zona Vale da Areia, Ed. The Palms  1º B Fracção C|8400-272|Ferragudo|1pc|1eo|m|al
+Casa 12|ap|||Urbanização Vila Castelo Casa 12  Lote 10||Ferragudo|1pc|1e2|m|al
+T2 Nautilus by amcf|ap|||Rua Paul Schelfhout Clube Naut  51|8400-496|Porches|1ki|2j9|m|al
+Vale do Olival - Bloco A|ap|||Rua Paul Schelfhout|8400-496|Porches|1ki|2j9|m|al
+Vila Rio D'Ouro|mr|||Urbanização Vitors Village 46|8400-219|Ferragudo|1r4|1dr|m|al
+Villa Marie Rose|mr|||Zona Areias das almas|8400-452|Porches|1of|2az|m|al
+Vista Dourada|mr|||Rampa do Solférias Lt. 9|8400-527|União das freguesias de Lagoa e Carvoeiro|1k7|1sr|m|al
+CASA DO MAR|mr|||Estrada Municipal 1154 0|8400-403|União das freguesias de Lagoa e Carvoeiro|1j1|29d|m|al
+Bayview Bliss|mr|||Urbanização Vitors Village Lote 53|8400-219|Ferragudo|1qx|1dn|m|al
+DeCaNa Prestige Apartment|ap|||Rua Patrick Swift Bloco A BA R/C A|8400-467|Porches|1q8|2bg|m|al
+Beira Mar|ap|||Urbanização Aldeia das Chaminés Bl.A, Nº30 R/c Fração AF|8400-566|União das freguesias de Lagoa e Carvoeiro|1ii|1uo|m|al
+SOL E PRAIA - FERRAGUDO|ap|||Rua Doutor Coelho Carvalho 5 1º|8400-258|Ferragudo|1pm|1dn|m|al
+Retiro das Cigarras|mr|||Estrada Bemparece / Vale Pinta - - -|8400-429|União das freguesias de Lagoa e Carvoeiro|1qd|1rh|m|al
+CASA JOSHOLLIE|mr|||Urbanização Sesmarias Lote 179|8400-565|União das freguesias de Estômbar e Parchal|1mv|1n5|m|al
+BELLA VITA APARTMENT|ap|||Zona Vale de Olival, Clube Nautilus Bloco C 1.º N.º 27|8400-496|Porches|1k9|2j6|m|al
+Casa Lise|mr|||Urbanização Vale Talegas, Lote 57|8400-135|União das freguesias de Estômbar e Parchal|1vz|1m6|m|al

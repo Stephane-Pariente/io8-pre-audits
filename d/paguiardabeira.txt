@@ -1,4 +1,5 @@
 @paguiardabeira|40.6|-7.8|pt|Aguiar da Beira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel do Vale|h|4|31|Cruzamento Estrada Nacional 226/229, Ponte do Abade|3570-191|União Das Freguesias De Sequeiros E Gradiz|1zf|29l
 Terma's Park Hotel e Restaurante|h|3|20|Cruzamento da Quinta dos Matos - EN 229|3570-180|Pinheiro|1co|1ir
 Hotel Rural Quinta de Santo Estêvão|hr|4|14|Quinta de Santo Estêvão|3570-192|União Das Freguesias De Sequeiros E Gradiz|1yp|27w
@@ -12,3 +13,15 @@ Casas de Sequeiros - Casa Amarela|cc||2|Rua do Cano nº 8|3570-192|União Das Fr
 Casas de Sequeiros - Casa do Resineiro|cc||1|Rua do Cano nº8|3570-192|União Das Freguesias De Sequeiros E Gradiz|1ud|28v
 Relax Container|ag||1|Sítio Penascais, Estrada EM587 Entre Dornelas e Forninhos|3570-130|Dornelas|y3|1vf
 O Padeiro|h|||Avenida dos combatentes do ultramar 25|3570-214||1p9|214|o
+Panifex|mh|||Avenida Combatentes do Ultramar 25|3570-214|União das freguesias de Aguiar da Beira e Coruche|1p9|216||al
+Santo Estevão|mh|||Avenida  Estrada Nacional|3570-191|União das freguesias de Sequeiros e Gradiz|1xz|28j||al
+Serrinha das Caldas|mh|||Avenida Avenida Pincipal 50|3570-180|Pinheiro|1f6|1kp||al
+Caldeirinha|mh|||Rua Rua Santo António|3570-024|União das freguesias de Aguiar da Beira e Coruche|1q1|21t||al
+Pinheirinhos - Quinta São Caetano|mh|||Rua Rua das Bouças 16|3570-100|Carapito|1ad|2k9||al
+Royal Court Accommodations|mr|||Travessa Travessa Paice 11|3570-110|Cortiçada|1ab|21c|m|al
+Casa de Ferias Santos|mr|||Avenida Avenida Lameira 4|3570-110|Cortiçada|17y|1zi|m|al
+Casa da Juventude|mr|||Rua Rua Santo António 3|3570-150|Forninhos|t7|1wa|m|al
+"Casa do Eirô"|mr|||Travessa Travessa Eiró 1|3570-180|Pinheiro|1l9|1iz|m|al
+Casa do Cruzeiro|mr|||Largo Largo Chafariz 1 1º|3570-032|União das freguesias de Aguiar da Beira e Coruche|1oa|1z6|m|al
+Casa da Pizzaria|ap|||Rua Confraria 9|3570-100|Carapito|179|2ks|m|al
+CASA DAS PINHAS|mr|||Travessa dos Farinhas|3570-001|União das freguesias de Aguiar da Beira e Coruche|1vg|21s|m|al

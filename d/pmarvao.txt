@@ -1,4 +1,5 @@
 @pmarvao|39.2|-7.5|pt|Marvão
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pousada de Marvão|po||31|Rua 24 de Janeiro, n.º 7|7330-122|Santa Maria De Marvão|1ht|yf
 Hotel El-Rei Dom Manuel|h|3|15|Largo de Olivença|7330-104|Santa Maria De Marvão|1i0|yg
 Sever Rio Hotel|h|3|14|Estrada do Rio Sever, Portagem|7330-347|São Salvador Da Aramenha|1ei|wg
@@ -30,7 +31,7 @@ Casa das Amoras|cc||3|Fonte do Souto|7330-213|Santo António Das Areias|1ic|14n
 A Sociedade Rural - Casa Esteva|ag||2|Quinta da Azeitona Verde, Pasmal|7330-069|Santo António Das Areias|1gf|14a
 A Sociedade Rural - Casa do Coronel|ag||2|Quinta da Azeitona Verde, Pasmal|7330-069|Santo António Das Areias|1gd|149
 Casa da Fontanheira|cc||2|Fontanheira, Reveladas, Marvão|7330-336|São Salvador Da Aramenha|104|103
-Eco-villa Quinta do Marvão|ag||2|Vale de Rodão - Marvão|7330-151|Santa Maria De Marvão|1lw|un
+Eco-villa Quinta do Marvão|ag||2|Vale de Rodão - Marvão|7330-151|Santa Maria De Marvão|1lw|un|
 Monte de São Sebastião - Casa do Sino|cc||2|Lugar do Jardim, São Salvador da Aramenha|7330-315|São Salvador Da Aramenha|1gz|ul
 Monte do Cavalo|ag||2|Cavalo - Santo Antônio das Areias|7330-215|Santo António Das Areias|1n9|15i
 Monte do Cavalo|ag||2|Lugar do Cavalo|7330-201|Santo António Das Areias|1hs|z4
@@ -49,3 +50,15 @@ Maison d'hôtes (nom non renseigné)|mh||||||1bs|ta|mo
 Maison d'hôtes (nom non renseigné)|mh||||7330-151||1lt|qy|mo
 Parque de Campismo Camping Beirã Marvão|cp|||Monte de Bica - Estrada de Castelo de Vide|7330-013|Beirã|1r9|vr|m
 Quinta do Maral - Espaço de Férias Naturista|cp|||Quinta do Maral, Caixa Postal Nº 57 - Cabeçudos|7330-205|Santo António Das Areias|1n5|ys|m
+Quinta do Barrieiro|mh|||Estrada Estrada Reveladas 10|7330-336|Santo António das Areias||||al
+Casa  Rosado|mh|||1ª Rua Portas da Vila 14|7330-109|Santa Maria de Marvão||||al
+Casa Raposo|mh|||Rua Nova 58|7330-328|São Salvador da Aramenha||||al
+Quinta das Lameirinhas|mh|||Estrada Estrada Reveladas|7330-336|Santo António das Areias||||al
+Casa Aurora|mh|||Praça Praça Doutor Leandro Pinto Fraústo 4|7330-313|São Salvador da Aramenha||||al
+CASA DA AVÓ|mh|||Beco Beco Fontinha 3|7330-012|Beirã||||al
+Casa dos Avós|mh|||Avenida Avenida Doutor António Mattos Magalhães 36|7330-012|Beirã||||al
+Casa do Ginjal|mh|||Rua Direita 46|7330-329|São Salvador da Aramenha||||al
+Casa O Arco|mr|||Rua do Terreiro 3B|7320-120|Santa Maria de Marvão|1hv|yn|m|al
+Horta da Fontinha|mr|||Rua Rua Vale Milho 4|7330-019|Beirã|1th|114|m|al
+Casa das Pedras|mr|||Zona Penha da Gaia|7330-070|Santa Maria de Marvão|1a8|1bp|m|al
+Quinta da Cântara - Marvão|mr|||Calçada da Maceira|7330-151|Santa Maria de Marvão|1o1|vt|m|al

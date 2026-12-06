@@ -1,4 +1,5 @@
 @ppontedabarca|41.6|-8.6|pt|Ponte da Barca
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 O Guerreiro|h|3|36|Rua Dr. Francisco Sá Carneiro, nº 4|4980-633|União Das Freguesias De Ponte Da Barca, Vila Nova De Muía E Paço Vedro De Magalhães|1lj|1fr
 Tempus Hotel & Spa|h|4|26|Rua de Oleiros, 1190 - QUINTÃO- Oleiros|4980-521|Oleiros|1i4|1a0
 Casa Nobre do Correio-Mor|th||10|R. Trás do Forno, 1|4980-623|União Das Freguesias De Ponte Da Barca, Vila Nova De Muía E Paço Vedro De Magalhães|1lq|1e8
@@ -65,8 +66,11 @@ Casa das Estrelas|mh||||||1lj|1fr|o
 Hospedaria Adorável Fortuna|h||||||1mn|1xa|o
 Magalhães Hostel|ah||||||1la|1f2|o
 Péd'Rios|mh|||Rua Principal 116|||1fc|2km|o
-Residencial San Fernando|ah||||||1ka|1fg|o
+Residencial San Fernando|mh||||||1ka|1fg|o
 Casa do Charco|ap||||||20n|2xu|mo
 Moinho das Cavadas|ch||||||1ix|1f2|mo
 Na-Be|cp|||Rua de Souto 150|4980-258|União Das Freguesias De Crasto, Ruivos E Grovelas|1c2|189|m
 Parque de Campismo de Entre Ambos-os-Rios|cp|||Lugar da Igreja|4980-312|União Das Freguesias De Entre Ambos-Os-Rios, Ermida E Germil|1qe|26c|m
+Casa do Destro 1|mh|||1ª Rua Lugar do Castelo|4980-451|Lindoso||||al
+Abrigo da Bondade, Unipessoal Lda|mh|||Rua Rua Graduim 133|4980-685|União das freguesias de Touvedo (São Lourenço e Salvador)||||al
+Cantinho Redondo|mr|||Caminho Caminho Fabião 46||União das freguesias de Entre Ambos-os-Rios, Ermida e Germil|1p6|2av|m|al

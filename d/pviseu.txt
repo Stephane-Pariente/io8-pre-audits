@@ -1,4 +1,5 @@
 @pviseu|40.5|-8.1|pt|Viseu
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Montebelo Viseu Congress Hotel|h|5|171|Urbanização Quinta do Bosque|3510-020|Viseu|177|1cb
 Hotel Grão Vasco|h|4|111|Rua Gaspar Barreiros|3510-032|Viseu|17a|1fs
 Pousada de Viseu|po||84|Rua do Hospital|3500-161|Viseu|16w|1g6
@@ -40,14 +41,14 @@ Be My Guest|h||||||17j|1g7|o
 BeMyGuest by Besolution|mh||||||17z|1fv|o
 Casa da Rua da Paz|mh||||||17n|1g1|o
 Garden Place Alojamento|mh|||Avenida da Bélgica|||1b3|1er|o
-Hotel Charme e Alegria|h|||Rua da Vitória 25|||17i|1fx|o
+Hotel Charme e Alegria|mh|||Rua da Vitória 25|||17i|1fx|o
 Hotel Solar dos Pais|h||||||191|1gr|o
 Pensão Residêncial Dom Duarte|mh||||||16u|1fj|o
 Pensão do Rossio|mh||||||17v|1fv|o
 Pousada de Juventude|ah|||Rua Cônsul Aristides Sousa Mendes|3500-021||18l|1ia|o
-Ryokan|h||||||186|1gn|o
+Ryokan|mh||||||186|1gn|o
 Victoria|mh||||||17s|1g6|o
-Welcome inn Viseu|h||||||17v|1fw|o
+Welcome inn Viseu|ap||||||17v|1fw|o
 Casa da Avó|ap||||||193|1lf|mo
 House Near Fontelo|ap||||||16z|1ji|mo
 Hôtel (nom non renseigné)|h||||||1ob|22l|mo
@@ -57,3 +58,45 @@ Torre Medieval|ap||||||182|1g8|mo
 Vigia'S Guest House|ap||||||18o|1gt|mo
 Viseu Guest Inn|ap||||||176|1j0|mo
 Vishostel|ap||||||185|1g7|mo
+Hospedaria D. Fernando|mh|||1ª Rua Rua Principal|3500-886|São João de Lourosa|za|1p9||al
+Residencial D. Duarte|mh|||Rua Rua Alexandre Herculano nº 214 214|3510-033|Viseu|16u|1fi||al
+PAUSA|mh|||Estrada Nacional  229, KM 80.6|3505-106|Cavernães||||al
+CHURRASQUEIRA JORGE ALOJAMENTO|mh|||Largo Largo Arrabalde 90 1º e 2º|3500-083|Viseu||||al
+Pavão Real|mh|||Rua Rua Manuel da Lage|3510-587|Coutos de Viseu|16k|nj||al
+LXXXIC|mh|||Avenida 25 de Abril 81C 1º Esqº|3510-118|Viseu||||al
+Vítor Coito|mh|||Rua Horta da Fonte|3500-886|São João de Lourosa||||al
+Casa dos Azulejos by Bemyguest|mh|||Praça Tenente Miguel Ponces 5 1º|3510-091|Viseu||||al
+Casa da Fonte|mr|||Rua Vargo|3510-291|União das freguesias de Boa Aldeia, Farminhão e Torredeita|117|b9|m|al
+Alojamento Local|ap|||Rua Rua Engenheiro Lino Moreira Rodrigues  Lote 10  1 Esq/Frente|3500-083|Viseu|16g|1e2|m|al
+Bemyguest - Loft Guest House Jardim das Mães|ap|||Rua Soar de Cima 41 232|3500-211|Viseu|17z|1fv|m|al
+Quinta dos Arcos|mr|||Rua S. Bernardo 43|3500-059|Viseu|1be|1io|m|al
+ENJOY VISEU|ap|||1ª Rua Silva Gaio 26|3500-203|Viseu|18h|1g2|m|al
+Casa de S. Amaro|mr|||Largo Largo de S. Amaro 1|3500-531|Silgueiros|di|17k|m|al
+Casa de Pedra|mr|||Rua Travessa das Escadinhas nº 2 - Nogueira de Côta 2|3505-234|Cota|27h|2ch|m|al
+Casas da Bica - ST Guest House - 13|mr|||Rua Rua Bica 13|3500-048|Viseu|1bu|1iy|m|al
+TAPADAFLATS|ap|||Quinta Quinta Tapada S/N|3510-115|Viseu|19n|1du|m|al
+SOLAR QUINTA SÃO CARLOS|mr|||Rua Rua São Miguel 7|3515-148|Abraveses|1cy|1dh|m|al
+Dão.Village|mr|||Rua Rua Doutora Sancha Gonçalves 1|3500-546|Silgueiros|dl|17h|m|al
+TERRAÇO FLORIDO|mr|||1ª Rua RUA NOVA DO PINHÔ 7||Viseu|18m|1lr|m|al
+Joel Filipe Silva|ap|||Rua Rua Soar de Cima, n.º 41, 1 andar, fracção D 41 1 D|3510-278|Viseu|17z|1fv|m|al
+Quinta de Vila Nova do Rego|mr|||1ª Rua Quinta de Vila Nova do Rego 17|3505-247|Povolide|18x|28o|m|al
+Quinta da Ribeira|mr|||Quinta Quinta Ribeira|3505-247|Povolide|177|2dx|m|al
+Element 24|ap|||Largo Largo António José Pereira 24|3500-080|Viseu|18i|1go|m|al
+Le Marroc|ap|||Rua Augusta Cruz 34|3500-088|Viseu|187|1g3|m|al
+Viseu Espaço|mr|||Avenida Avenida Nossa Senhora Conceição 61|3505-568|Rio de Loba|1at|1pc|m|al
+Apartamento Quinta de Fora|ap|||Quinta Quinta de Fora Lote 35 1º Dt.|3505-500|Rio de Loba|182|1q7|m|al
+Escadinhas da Sé 2|ap|||Rua Rua Doutor Maximiano de Aragão 9B|3500-155|Viseu|18f|1fy|m|al
+APARTAMENTO BALSA|ap|||Rua Rua Nova da Balsa D 3º|3510-008|Viseu|18d|1dk|m|al
+Cynda's home|qt|||Estrada Nacional Estrada Nacional 16 123|3515-828|Abraveses|1gl|1bw|m|al
+Casa da Sé - Vintage House|mr|||Rua Rua Silva Gaio 30|3500-203|Viseu|18i|1g3|m|al
+Viriato Central House|ap|||Avenida Avenida Doutor António José de Almeida 216 4.º A DTO|3510-043|Viseu|18m|1f9|m|al
+Vitoria Guest House|ap|||Rua Rua Doutor Luís Ferreira 32 1º Posterior|3500-110|Viseu|17r|1g6|m|al
+Alojamento Rocha|qt|||Rua Rua Mendonça 65 5 Esq|3500-156|Viseu|16n|1fw|m|al
+Apartameto Balsa 2|ap|||Rua Rua Nova da Balsa C 3|3510-008|Viseu|18i|1da|m|al
+Casa da Torre|mr|||Rua Rua Doutor José Coelho|3500-847|Viseu|16u|1hx|m|al
+Casa da Aldeia "Póvoa Dão"|mr|||Quinta  do Loureiro 23|3500-546|Silgueiros|dj|17a|m|al
+quinta nova das moitas|qt|||Avenida Avenida Professor Doutor Júlio Moreira Fragata sn sn sn|3510-224|Viseu|1b9|1dj|m|al
+Casinha na Sé em Viseu|mr|||Rua Rua Escura 10 e 12 1 e 2|3500-130|Viseu|18d|1gq|m|al
+Vissaium Rooms|qt|||Rua Rua São Lázaro 5 2|3500-190|Viseu|18m|1h4|m|al
+Catavejo Country House|mr|||Rua Rua Catavejo de Cima 43|3505-582|Mundão|1hg|1od|m|al
+Alojamento Almirante|ap|||Avenida Avenida Almirante Afonso Cerqueira 30 2 letra C|3510-022|Viseu|18a|1dk|m|al

@@ -1,4 +1,5 @@
 @ptabua|40.2|-8.2|pt|Tábua
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Luna Hotel de Tábua|h|4|74|Rua Dr. Prof. Caeiro da Matta|3420-335|Tábua|18l|1br
 Palace Hotel de Midões|hr|4|14|Estrada de São Miguel, nº4|3420-136|Midões|1fl|1xj
 Casa Grande de Loureiro|ag||12|Largo da Casa Grande-Loureiro-Covas|3420-054|União Das Freguesias De Covas E Vila Nova De Oliveirinha|15v|2a5
@@ -27,3 +28,10 @@ Quinta do Retiro|cp|||Lugar Quinta do Retiro|3420-053|União Das Freguesias De C
 Quinta do Tapadinho Parque de Campismo|cp|||Rua dos Brandões s/n|3420-457|União Das Freguesias De Covas E Vila Nova De Oliveirinha|19u|25k|m
 Quinta dos Sobreiros|ch||||||1dr|1ws|mo
 Wibbel Wobbel|ch||||||1dj|1ws|mo
+Alojamento Central|mh|||Rua Rua Doutor Francisco Beirão 15|3420-325|Tábua||||al
+American Motel|mh|||Rua  Serra da Moita|3420-035|São João da Boa Vista||||al
+JOÃO BRANDÃO|mh|||Rua Doutor Fortunato Vieira das Neves 1|3420-324|Tábua||||al
+CASA DA ALICE|mh|||Rua Quinta do Barreiro 631|3420-228|União das freguesias de Espariz e Sinde||||al
+Quinta dos Lagares|mh|||Rua da Fonte Antiga|3420-012|Tábua||||al
+Ollas Guest House|mh|||Rua das Olas de Cima S/N|3420-224|Tábua||||al
+Shalu d'Alva - Quinta de Luz e Alegria|mh|||Estrada dos Castelos 12|3420-032|Carapinha||||al

@@ -1,4 +1,5 @@
 @pguimaraes|41.2|-8.5|pt|Guimarães
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel de Guimarães|h|4|160|Rua Eduardo MAnuel de Almeida|4810-440|Urgezes|1tm|1kd
 Eurostars Santa Luzia|h|4|99|Rua Francisco Agra, 100|4800-157|Azurém|1wh|1ki
 B&B Hotel Guimarães|h|3|95|Rua do Rómulo de Carvalho nº 2281|4800-019|Azurém|1y3|1ku
@@ -40,12 +41,12 @@ The Grove Houses|cc||5|Rua da Penha  Nº3795|4810-038|Costa|1sj|1t7
 Casa da Ribeira de São João|ag||4|Rua Monte da Insua|4805-286|Ponte|23v|18d
 Casal de S. Romão do Meio|ag||4|Rua de S. Romão, 2171|4805 609|União Das Freguesias De Leitões, Oleiros E Figueiredo|21z|oj
 Quinta dos Encados|ag||4|Rua das Alminhas 9003|4810-622|Infantas|1q0|1vx
-A.L.M Santa Luzia|ah||||||1w3|1kq|o
+A.L.M Santa Luzia|mh||||||1w3|1kq|o
 Aldeia da Graça|mh||||||1zm|1eb|o
-GuimaraesLiving|h|||Travessa do Picoto 19|4810-151||1wg|1kv|o
+GuimaraesLiving|ah|||Travessa do Picoto 19|4810-151||1wg|1kv|o
 Hostel Prime|ah||||||1ur|1k3|o
 Ilha do Sabão|h||||||1us|1l5|o
-My hostel|ah||||||1w8|1km|o
+My hostel|mh||||||1w8|1km|o
 Pousada da Juventude de Guimarães|ah||||||1um|1lh|o
 Pousada de Santa Marinha|h||||||1vl|1q3|o
 Quinta Solar da Bordoa|mh|1|||||28m|1k5|o
@@ -57,3 +58,29 @@ Vila Florence|mh||||4770||1p6|n8|o
 Appartement touristique (nom non renseigné)|ap|||Rua da Arcela 25|||1xp|1n9|mo
 Parque Campismo da Penha|cp|3||Rua Monsenhor Araujo Costa|4800-000|Costa|1rd|1s7|m
 Plaza Apartments|ap|||Largo República do Brasil 39|||1v5|1lx|mo
+Oficinas de S. José|mh|||Rua Dom Domingos Silva Gonçalves|4810-439|Costa||||al
+Hostel Prime Guimarães|mh|||Rua Liberdade 42/44|4810-441|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+TMHostel 1|ah|||Rua Valdonas 3 a 11|4810-292|Costa||||al
+Quinta da Cancela|mh|||Rua Liberdade|4805-496|Sande (São Martinho)||||al
+Alojamento Local F&B|mh|||Rua Doutor Avelino Germano 98|4800-150|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+Quinta Eira do Sol|mh|||Viela Bacelo|4800-435|Gonça||||al
+Guimarães Studios Lounge|mh|||Largo Misericórdia 4|4800-413|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+DOM JOSÉ ALOJAMENTOS|mh|||Rua Rua Gil Vicente 84|4800-151|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+BERGUI GUESTHOUSE|mh|||Travessa Travessa Pousada 21|4810-559|Aldão||||al
+BELAVISTA 138 11 E - ALOJAMENTO LOCAL|mh|||Rua Rua Alexandre Herculano 138 11 E|4800-026|Azurém||||al
+SEMINÁRIO REDENTORISTA DE CRISTO REI|ah|||Rua Rua Francisco Agra 163|4800-157|Azurém||||al
+Heart of the historical center|mh|||Avenida Dom João IV|4810-531|Urgezes||||al
+HOSTEL SANTIAGO 3|ah|||Praça Praça São Tiago 31|4800-445|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+PR SUITES|mh|||Rua Rua Caldeirôa 16|4810-522|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+CASA DE CARDIDO|mh|||Rua Rua Cardido 585|4835-269|Selho (São Cristóvão)||||al
+RESIDENCIAL DAS TRINAS|mh|||Rua Rua Camões 24/28|4810-442|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+Hospedagem - Cidade Berço|mh|||Avenida Avenida Conde Margaride 613|4810-535|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+Guimarães Downtown 2|mh|||Avenida São Gonçalo 1244 5 Drt|4810-525|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+Casa da Costeira|mh|||Rua Cónego Arlindo Cunha 333|4800-869|São Torcato||||al
+Monteiro Ana|mh|||Rua Egas Moniz 87|4800-411|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+DOMI Suites & Studios|mh|||Rua Doutor Bento Cardoso 41 e 43|4810-433|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+O LARANJAL|mh|||Largo dos Laranjais 14|4800-420|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+ma-la - studios|mh|||Rua Ferreira de Castro 175|4800-040|Azurém||||al
+Opus House|mh|||Rua da Caldeirôa|4810-520|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+HAGAH ALOJAMENTOS|mh|||Rua de Val de Donas 20,22 E 24 1º, 2º E 3|4800-476|União das freguesias de Oliveira, São Paio e São Sebastião||||al
+QUINTA DE CARVALHAL|mr|||Rua do Carvalhal 125|4835-372|Candoso (São Martinho)|1r3|18a|m|al

@@ -1,11 +1,12 @@
 @pcastelobranco|39.7|-7.7|pt|Castelo Branco
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Melia Castelo Branco|h|4|103|Rua da Piscina, s/n|6000-776|Castelo Branco|za|1jt
 Hotel Rainha D. Amélia|h|4|64|Rua Santiago, Nº 15|6000-179|Castelo Branco|xi|1kh
 Hotel Terminal|h|2|36|Rua do Terminal, nº4|6000-198|Castelo Branco|tx|1gl
 Hotel Império do Rei|h|2|18|Rua dos Prazeres, n.º 20|6000-209|Castelo Branco|yy|1m8
 Casa 3 - Lugares de Castraleuca|ha|2|12|Avenida General Humberto Delgado, nº 3|6000-081|Castelo Branco|yq|1nh
 Hotel Campo do Rosmaninho|h|4|9|Estrada Nacional 240, Km 7 - Escalos de Baixo|6005-150|Escalos De Baixo|1d5|2i3
-Guest House Esplanada|h||11|Rua Doutor Antonio dos Santos Amaral 11|||wn|1k8|o
+Guest House Esplanada|mh||11|Rua Doutor Antonio dos Santos Amaral 11|||wn|1k8|o
 Belo Campo|mh||7|Rua do Jogo 65|9900-330||-937|-4i58|o
 Solar de Alcains - Hotelaria e Turismo Rural, L.da|cc||7|Quinta de S. Pedro - Alcains Gare|6005-063|Alcains|1p5|20r
 Couto dos Pardinhos|ag||6|Couto dos Pardinhos|6000-580|Monforte Da Beira|g9|3nc
@@ -22,9 +23,25 @@ Hostel O Morro|ah|||Lugar do Rosto Alto 308|9900-323||-8x0|-4ieb|o
 Pousada da Juventude|ah|||Rua Doutor Francisco José Palmeiro|6000-230||xp|1iw|o
 Quinta da Meia Eira|mh|||Rua dos Inocentes 1|9900-323||-92s|-4i9l|o
 Quinta das Bunganvílias|mh||||9900-330||-937|-4i4a|o
-Residencial Horta d' Alva|h|||Rua Engenheiro Frederico Ulrich 40|6000-223||xs|1nu|o
+Residencial Horta d' Alva|mh|||Rua Engenheiro Frederico Ulrich 40|6000-223||xs|1nu|o
 Quinta do Araçal|ap||3|Rua da Carreira 96|9900-323||-938|-4i6y|mo
 Cantinho da Ribeira|ch||2|Rua da Ribeira Grande 47|9900-331||-931|-4i42|mo
 Casa Vista do Morro|ch||1|Calço da Cruz 240|9900-323||-8zd|-4id3|mo
 Casa 92|ap|||Avenida General Humberto Delgado 92|6000-081||ye|1m8|mo
 Parque de Campismo de Castelo Branco|cp|3||Estrada Nacional 18|6000-113|Castelo Branco|17v|1l1|m
+Edifício Viajantes|mh|||Rua Rua João Carlos Abrunhosa 32 1º|6000-239|Castelo Branco||||al
+Casa da Retorta|mh|||Rua Rua Cidade Castelo Branco 9 1º||Alcains||||al
+Alojamento Girassol - Guest House|mh|||Rua Rua Saibreiro 2 - A|6000-197|Castelo Branco||||al
+CASA DA LARDOSA|mh|||Avenida Avenida Santo António 54|6005-193|Lardosa||||al
+Monte Barata - Wild Life Tourism|mh|||Estrada Municipal 554|6000-560|Malpica do Tejo||||al
+Paula Isabel Roque de Almeida Louro|mh|||Rua Vale da Raposa 79 R/C|6000-378|Castelo Branco||||al
+DosReis|mh|||Avenida Nuno Álvares Pereira 36 1|6005-193|Lardosa||||al
+Neves, Martins, Barata - Apoio Social, Lda|mh|||Rua Presidente Clemente Mouro 65|6000-451|Castelo Branco||||al
+Casa das Oliveiras|mr|||Rua Bugios|6000-642|Santo André das Tojeiras|de|-10|m|al
+Casa da Rosa|mr|||Rua Rua Vale 27|6000-610|União das freguesias de Póvoa de Rio de Moinhos e Cafede|1v1|1ip|m|al
+Casa da Nora|ap|||Rua Rua do Forno  r/c|6000-631|Salgueiro do Campo|1h9|xe|m|al
+Sandra Cristina Cerdeira Soares Mateus Muralha|ap|||Rua Rua Orquestra Típica Albicastrense-Urb.Qta Carapalha Lote-56 1º Dto|6000-339|Castelo Branco|wn|1nt|m|al
+Casa do Campo|mr|||Tapada Quinta Dança|6000-133|União das freguesias de Póvoa de Rio de Moinhos e Cafede|22w|1p2|m|al
+Thistle Cottage|mr|||Rua Rua dos Moleiros s/n|6000-688|Sarzedas|1dh|-1d|m|al
+Quinta das Sesmarias|mr|||Estrada Nacional Estrada Nacional 18, km 95|6005-118|Alcains|1lq|1s0|m|al
+3 MARIAS - T1|mr|||Rua Rua Fonte Borrega n.º 20|6005-232|Lousa|1tp|2gq|m|al

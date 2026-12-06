@@ -1,5 +1,6 @@
 @pvilanovadegaia|40.9|-8.8|pt|Vila Nova de Gaia
-B&B HOTEL Porto Gaia|h|3|210|Avenida da República, 1351, 4430-204, Vila Nova de Gaia, Porto|4430-204|Mafamude|1qx|1i4
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
+B&B HOTEL Porto Gaia|h|3|210|Avenida da República, 1351, 4430-204, Vila Nova de Gaia, Porto|4430-204|Mafamude|1qx|1i4|
 Hotel Hilton Porto Gaia|h|5|194|Rua Serpa Pinto 124|4400-307|Santa Marinha|1tf|1ed
 Hotel Solverde SPA & Wellness Center|h|5|174|Avenida da Liberdade, 212|4410-154|São Félix Da Marinha|zr|17n
 Holiday Inn Porto Gaia|h|4|162|Rua Diogo Macedo, 220|4400-107|Mafamude|1q8|1fh
@@ -37,8 +38,8 @@ Quinta do Pedregal Hotel & Spa|hr|4|10|Rua Cavada de Meias, nº 109|4415-637|Lev
 Quinta de Mourães - Casa do Xisto|cc||5|Quinta de Mourães, Lever|4415-660|Lever|17f|2eb
 Porto Gaia Guest House|ah||3|Rua Fonte Velha 169|4430-102||1o9|1i8|o
 Alberge de Peregrinos|ah|||Rua de Cardoso Pinto 274|4415-434||z2|1ow|o
-Bridge It - Suites & Views|ah|||Rua de Cabo Simão 181|4430-033||1ui|1hh|o
-Casa da Granja|ah||||||14o|15k|o
+Bridge It - Suites & Views|mh|||Rua de Cabo Simão 181|4430-033||1ui|1hh|o
+Casa da Granja|mh||||||14o|15k|o
 Davilina|h|||Avenida da República 1571|4430-205||1qf|1i0|o
 Hostel Gaia Porto|ah|||Rua Cândido dos Reis 374-376|4400-070||1sz|1ga|o
 Motel Emoções|mo|||Avenida de São Cristóvão 3100|4500-706||vf|1r5|o
@@ -56,3 +57,67 @@ Parque de Campismo de Salgueiros|cp|||RUA DO CAMPISMO, 263|4400-397|Canidelo|1p9
 Parque de Campismo Marisol|cp|3||Rua Alto das Chaquedas n.º 82|4400-356|Canidelo|1md|12o|m
 Parque de Campismo e Caravanismo Orbitur Canidelo|cp|||Av. Beira Mar, 441 - Canidelo|4400-382|Canidelo|1qe|11f|m
 Porto Moments Apartments|ap|||Rua Cândido dos Reis 311|4400-074||1t6|1gb|mo
+Hostel Cruz Vermelha|ah|||Rua General Torres 572 2|4430-107|Santa Marinha||||al
+Casa Mais Douro|mh|||Calçada Calçada da Serra 118|4430-236|Santa Marinha||||al
+Outra Casa|mh|||Rua Afonso de Albuquerque 146 1 FRT AP 3|4430-003|Mafamude||||al
+CHARM GUEST HOUSE DOURO|mh|||Rua CÂNDIDO DOS REIS 40, 42, 44|4400-069|Santa Marinha||||al
+Paulo Oliveira|mh|||Rua Rua Pescaria 13 1|4400-247|Santa Marinha||||al
+CENTRO DE MOBILIDADE JOVEM - MOB +|mh|||Escada ESCADA DO MONTE 8,10|4430-107|Santa Marinha||||al
+Douro Riverside|mh|||Rua Rua General Torres 28|4430-106|Santa Marinha||||al
+Last Floor Condo|mh|||Rua Rua 14 de Outubro 369 3|4430-051|Mafamude||||al
+GORANS GUESTHOUSE|mh|||Escada PEDROSA 15|4430-173|Santa Marinha||||al
+Feel at Home Historical center|mh|||Travessa Travessa Conselheiro Veloso da Cruz 82 1º 3|4400-097|Santa Marinha||||al
+Sea You Espinho|mh|||Rua Rua Principal 34 2º Esqº|4410-102|São Félix da Marinha||||al
+DOMVS GAIA GHouse B&B|mh|||Rua Rua Cândido dos Reis 767|4400-075|Santa Marinha||||al
+Alfazema Sunset House|mh|||Rua Rua Montemar 370|4430-147|Mafamude||||al
+PORTO ORIGAMI RESIDÊNCIA|mh|||Avenida REPUBLICA 1125 2 ESQ|4430-202|Mafamude||||al
+"PANORÂMICO"|mh|||Rua Rua General Torres 462|4430-106|Santa Marinha||||al
+296 HERITAGE APARTMENTS|mh|||Avenida Avenida Diogo Leite 296 3 HAB.13|4400-111|Santa Marinha||||al
+República 395|mh|||Avenida Avenida República 395|4430-199|Santa Marinha||||al
+UAU! Porto|mh|||Rua Rua Agro 199 3 Dir Tras|4400-003|Santa Marinha||||al
+Celanus - Quinta das Pedras Francelos|mh|||Rua Rua Pedras 307|4405-685|Gulpilhares||||al
+The House of Sandeman Hostel & Suites|ah|||Largo Largo Miguel Bombarda 3|4400-222|Santa Marinha||||al
+Casa Ernesto|mh|||Rua Rua Ernesto da Silva 91 2|4430-092|Santa Marinha||||al
+DOURO PRIME DOWN TOWN|mh|||Rua D. PEDRO V 440|4400-117|Mafamude||||al
+MAR NOBRE IV|mh|||Avenida DA REPUBLICA 2475 8º 82|4430-208|Mafamude||||al
+Between Cities Porto Apartments|mh|||Rua do Agueiro 314 6º direito|4400-004|Mafamude||||al
+MEET IN PORTO|mh|||Rua general torres, 401 401|4430-018|Santa Marinha||||al
+Quinta de Sá|mh|||Travessa Travessa Sá 37|4430-516|Oliveira do Douro||||al
+Miraporto.|mh|||Rua Rua Rocha Leão 258 1º|4430-210|Santa Marinha||||al
+DOURO PATEO HOUSE|mh|||Rua Rua Particular dos Regadas 71|4400-240|Santa Marinha||||al
+Sundial Gardens Suites|mh|||Rua Rua Calvário 562|4415-913|Sandim||||al
+Silva Guest House|mh|||Avenida Avenida República 472 sala101|4430-189|Santa Marinha||||al
+Oporto Heritage View Apartment|mh|||Rua Rua General Torres 494 rc|4430-106|Santa Marinha||||al
+HILL ' N CHILL|ah|||Rua Rua Pilar 80 a 84|4430-173|Santa Marinha||||al
+BELLA GAIA|mh|||Rua Rua Marquês Sá da Bandeira 513 1º|4400-217|Mafamude||||al
+CASA 563|mh|||Rua Rua José Rocha 563|4430-124|Mafamude||||al
+CASA DOS MEUS AVÓS|mh|||Rua Rua Além 109|4405-694|Gulpilhares||||al
+Casa 404|mh|||Rua Rua Tenente Valadim 404|4400-322|Canidelo||||al
+FONTE SANTA MANOR HOUSE|mh|||Rua Rua Choupelo 868|4400-088|Santa Marinha||||al
+ANGEL BY PRADA CITY HOUSE|mh|||Rua Rua Dom Dinis 71|4430-080|Mafamude||||al
+Avenida Guesthouse|mh|||Rua Rua 1º de Maio 48 2|4430-175|Santa Marinha||||al
+BOHO TRIP HOUSE|mh|||Praceta Praceta Dina Teresa 43|4430-378|Oliveira do Douro||||al
+Villa Matchecos|mh|||Avenida Avenida Marechal Gomes da Costa 118 1º andar|4410-146|São Félix da Marinha||||al
+Prédio Gaia rua da fervença 56|mh|||Rua Fervença 56 N/A N/A|4430-097|Santa Marinha||||al
+SERRA DO PILAR SUITES|mh|||Rua Polacos 189|4430-174|Santa Marinha||||al
+SUMMER HOUSE BY PRADA|mh|||Rua Chavinha 495/507|4405-851|Vilar do Paraíso||||al
+Cabo Borges Guesthouse|mh|||Rua Cabo Borges 186 3|4430-646|Santa Marinha||||al
+SANTA RITA GuestHouse|mh|||Rua Santa Rita 58|4430-219|Mafamude||||al
+FERVENÇA 64 SUITES|mh|||Rua Fervença 64/72|4430-097|Santa Marinha||||al
+The Lost Garden|mh|||Rua Vieira Pinto 181|4430-254|Oliveira do Douro||||al
+Jardim do Morro Place|mh|||Avenida República 386 1º|4430-188|Santa Marinha||||al
+Solemar|mh|||Rua das Galés 30|4400-473|Canidelo||||al
+Atelier Beach Village|mh|||Rua de Estamparia de Lavadores 568|4400-452|Canidelo||||al
+DOURO MARINA VIEW|mh|||Rua Alves Correia 80|4400-360|São Pedro da Afurada||||al
+REFÚGIO DO PARQUE|ah|||Rua da Cunha|4430-812|Avintes||||al
+DOURO D'OR|mh|||Rua Valente Perfeito 212|4400-330|Santa Marinha||||al
+Cabo Borges Flat|mh|||Rua Cabo Borges 82 1|4430-646|Santa Marinha||||al
+Solar Maria Domingues|mh|||Rua Costa de Cima 530|4415-201|Pedroso||||al
+Gaia River View|mh|||Rua Fonte Nova 23|4400-001|Santa Marinha||||al
+Casa Mamosteira|mh|||Rua Senhor Aflitos 961|4415-887|Sandim||||al
+PEACEFUL SPA|ap|||Rua DACIANO BAPTISTA MARQUES 59 2º B3 ESQ|4400-617|São Pedro da Afurada|1v7|18i|m|al
+SHELTER, 532 JOÃO FÉLIX|mr|||Rua Rua Particular João Félix 532|4430-170|Santa Marinha|1ti|1gt|m|al
+T3 - LUXO AFURADA|ap|||Rua Rua Daciano Baptista Marques 59 9º E|4400-617|São Pedro da Afurada|1v6|18k|m|al
+ENJOY GAIA & PORTO I|ap|||Rua GENERAL TORRES EDIFICIO C 1162 16 ESQº POST|4400-164|Santa Marinha|1rp|1gz|m|al
+Marta Rodrigues lake apartment|ap|||Rua Rua Daciano Baptista Marques 59 8 Dto|4400-617|São Pedro da Afurada|1v6|18j|m|al
+Apartamentos Jardim do Morro|ap|||Avenida Avenida República n.º 313, 317, 331, 333 e 337|4430-198|Santa Marinha|1ti|1hd|m|al

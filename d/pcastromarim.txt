@@ -1,4 +1,5 @@
 @pcastromarim|37.0|-7.7|pt|Castro Marim
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Ozadi Altura Beach Resort|h|4|135|Avenida 24 de Junho|8950-414|Altura|1c2|1kf
 Apartamentos Turisticos Turcongel|at|3|34|Rua Dom Dinis Lote 2|8950-411|Altura|1cg|1j9
 Octant Praia Verde|ha|4|30|Praia Verde|8950-434|Castro Marim|1dy|1oi
@@ -25,3 +26,14 @@ Sobral de Baixo|mh||||8950-256||1j4|1s5|o
 Vale do Boto|mh||||||1ip|1mn|o
 Appartement touristique (nom non renseigné)|ap|||R. das Langinhas|||1sv|1wd|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1dn|1ls|mo
+ALTURA PRIME|mh|||Urbanização Bela Praia lote 11|8950-411|Altura||||al
+Alojamento Local Lagoinha|mh|||Rua Rua António Aleixo 23|8950-414|Altura||||al
+Guest House Sabores da Beira|mh|||Encosta Moinho Velho ou Montinho Velho|8950-202|Castro Marim||||al
+casa da praia|mh|||Rua Rua Praia|8950-417|Altura||||al
+Açoteia Algarvia perto do Mar|mh|||Rua Rua Jacinto Celorico Palma 22|8950-270|Castro Marim||||al
+Duna Villa|mh|||Rua Professor Luís Amaro 6|8950-447|Castro Marim||||al
+Casa da vinha|mr|||Estrada Estrada N 125/6|8900-000|Castro Marim|1gf|1o0|m|al
+Casa D'Avó|mr|||Rua Rua Raposinho 7|8950-424|Altura|1eg|1j0|m|al
+Holmes|ap|||Rua Rua Duque Terceira 78 1º B|8950-447|Altura|1cc|1hf|m|al
+POIROT|ap|||Rua Rua Duque Terceira 37 R/C F|8950-447|Altura|1c4|1i1|m|al
+lt76|mr|||Rua Rua Desembarque das Tropas Liberais 6|8950-447|Altura|1bc|1if|m|al

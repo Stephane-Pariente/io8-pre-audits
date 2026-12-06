@@ -1,4 +1,5 @@
 @pcuba|38.1|-8.1|pt|Cuba
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Turismo Rural Pedremoura|cc||7|Monte do Carrascal, Estrada N-258|7940-452|Vila Ruiva|129|16j
 Casa do Alto da Eira|cc||4|Rua do Alto da Eira, nº 4|7940-411|Vila Ruiva|1f9|1a8
 Monte do Mato dos Homens|cc||3|Monte do Mato dos|7940-351|Vila Alva|10d|1rg
@@ -6,3 +7,7 @@ Enzo Loft|cc||1|Rua do Ulmo Nr 30|7940-468|Vila Ruiva|14w|198
 Casa D'Alva|mh||||||15n|1ji|o
 Hôtel (nom non renseigné)|h||||||x0|1id|mo
 Hôtel (nom non renseigné)|h||||||v8|1j3|mo
+En.cante Cuba Hostel|ah|||Rua Rua República 1|7940-139|Cuba||||al
+Travia Alojamento|ah|||Rua Rua República 1|7940-139|Cuba||||al
+Cuba Real|mh|||Rua Rua Luís de Camões 24|7940-161|Cuba||||al
+Albergaria da Esperança|mr|||Estrada  Quinta da Esperança s/n.º|7940-256|Cuba|h2|1q5|m|al

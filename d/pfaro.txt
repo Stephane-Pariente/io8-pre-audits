@@ -1,4 +1,5 @@
 @pfaro|36.9|-8.1|pt|Faro
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Ap Eva Senses|h|4|134|Av. da República, n.º 1|8000-078|União Das Freguesias De Faro (Sé E São Pedro)|wg|196
 3HB Faro|h|5|104|Rua Vasco da Gama nº 33|8000-442|União Das Freguesias De Faro (Sé E São Pedro)|wf|1af
 Occidental Faro|h|4|90|Praça D. Francisco Gomes nº 2|8000-168|União Das Freguesias De Faro (Sé E São Pedro)|wd|19y
@@ -26,7 +27,7 @@ Mercedes Country House|cc||7|Lugar do Medronhal, 475~Z|8005-502|Santa Bárbara D
 Alma Do Campo|cc||5|Vale da Mo, Calicos, Conceicao, FARO -  Caixa Postal 145X, 8700-181 Olhão|8000-180|Conceição|188|1ml
 Casa do Belé|cc||4|Caminho do campo da bola n2|8005-423|Santa Bárbara De Nexe|1q4|1ce
 Monte da Alfarrobeira|ag||4|Monte da Alfarrobeira, Azinhal e Amendoeira, 79X|8005-414|Estoi|1pr|1mq
-Sunlight House|h||4|Rua Doutor Francisco Lázaro Cortes 11|8000-142||vf|1aq|o
+Sunlight House|mh||4|Rua Doutor Francisco Lázaro Cortes 11|8000-142||vf|1aq|o
 Casa de Campo dos Ariolos|cc||3|Sitio dos Areolos CM 1314 Cx.424-A|8005-413|Estoi|1h2|1pa
 Casa de Campo dos Avós|cc||3|Sitio dos Areolos CM 1314 Cx.424-A|8005-413|Estoi|1h4|1pb
 Casa da Aldeia|cc||2|Sitio da Aldeia 990 Z|8005-406|Santa Bárbara De Nexe|1n3|12c
@@ -34,13 +35,13 @@ Casa da Madalena Backpackers Hostel|ah||2|Travessa da Madalena 10|800-461||wn|19
 Monte Verde|cc||1|Gorjões, Santa Bárbara de de Nexe|8005-488|Santa Bárbara De Nexe|1rs|14f
 Vagar do Sul|ag||1|Quinta do Galego Cx.Po. 232|8005-412|União Das Freguesias De Faro (Sé E São Pedro)|19g|12n
 Alameda Exclusive House|ah|||Rua da Polícia de Segurança Pública 12|8000-408||w6|1bm|o
-Alto House|h||||||xf|1ds|o
+Alto House|mh||||||xf|1ds|o
 Casa Analucia|h||||||ww|19n|o
 Casa Kamari|ah||||||1ma|1fj|o
 Casa Maitreya|mh||||||1jz|17u|o
 Casa da Vera|mh|||Rua Conselheiro Bívar 50|8000-255||wk|19m|o
 City Rooms|mh|||Rua João de Deus 30|8000-333||x3|1b4|o
-Faro Coast Guest House|mh|||Rua de São Pedro 32|||ww|19t|o
+Faro Coast Guest House|ah|||Rua de São Pedro 32|||ww|19t|o
 Faro Station Eleven|mh|||Rua António Cabreira 11|8000-394||xa|18n|o
 Faro Sun Life Hostel|ah|||Rua Fernando Pessoa 120|8005||zc|yx|o
 Faroway Hostel|ah|||Rua Dr. Francisco Gomes 18|||w8|1a4|o
@@ -57,16 +58,16 @@ Pousada da Juventude|ah|||Rua da Polícia de Segurança Pública|8000-408||vr|1c
 Quinta do Sonho|mh||||||1pz|yr|o
 Residencial A Doca|mh|||Travessa Ívens 21, 1º|||wh|1a0|o
 Residencial Avenida|mh|||Avenida da Republica 150|8000-079||wo|194|o
-Ria terrace|h|||R. conselheiro bivar 105. fari 105|||wq|19f|o
-Rialgarve|h||||||11l|13w|o
+Ria terrace|mh|||R. conselheiro bivar 105. fari 105|||wq|19f|o
+Rialgarve|ah||||||11l|13w|o
 Saudade Guesthouse|mh||||||wm|19k|o
 Sleep & Go Faro Airport Guest House|mh|||Rua Soldado Ferrer 47|||yh|12m|o
 Story guesthouse|mh||||||wn|1a5|o
-São Filipe|h|||Rua Infante Dom Henrique 55|8000-363||x4|195|o
+São Filipe|mh|||Rua Infante Dom Henrique 55|8000-363||x4|195|o
 Sítio das Duas Amêndoas|mh|||Largo Lopes Rosa Sitio Da Igreja 4|8005-531||1kk|127|o
 Ti' Maria Guest House|mh|||Alexander Herculano 6|||vy|1ap|o
 Tilia Hostel|ah|||Rua Serpa Pinto 29|8000-431||x2|19m|o
-Walk in Hostel Faro Airport|h||||||yd|zh|o
+Walk in Hostel Faro Airport|ah||||||yd|zh|o
 Wax Hostel|ah||||||tt|tn|o
 À da Avó|mh||||||y7|18x|o
 Âmago - Casa Lenta|mh||||||1hi|179|o
@@ -76,3 +77,370 @@ Appartement touristique (nom non renseigné)|ap|||Rua Ascensão Guimarães 24|||
 Dear Faro|ap|||Rua Teofilo Braga 15|||x3|19d|mo
 Kitaya Room|ap||||||10d|13k|mo
 Parque de Campismo da Praia de Faro|cp|||Avenida Nascente - Praia de Faro|8005-520|Montenegro|td|uf|m
+Casa a Orta|mh|||Rua Ataíde de Oliveira 49|8000-222|União das freguesias de Faro (Sé e São Pedro)|wm|1cl||al
+Baixa Terrace Hostel|ah|||Rua Portugal|8004-010|União das freguesias de Faro (Sé e São Pedro)|wo|1ar||al
+Hostel Casa D´Alagoa|ah|||Praça Alexandre Herculano|8000-159|União das freguesias de Faro (Sé e São Pedro)|w1|1at||al
+Hostel 33|ah|||Rua Miguel Bombarda 33|8000-394|União das freguesias de Faro (Sé e São Pedro)||||al
+Sleeping Faro|mh|||Largo Estação|8000-133|União das freguesias de Faro (Sé e São Pedro)||||al
+Pedro Girão|mh|||Rua Miguel Torga 18|8005-227|Montenegro|zd|zg||al
+Hospedagem Carminho|mh|||Rua Alportel 169-A|8000-290|União das freguesias de Faro (Sé e São Pedro)|yl|1an||al
+Faro Stadium Flat|mh|||Praceta Salgueiro Maia 2 4º. dtº. frt.|8000-189|União das freguesias de Faro (Sé e São Pedro)|y8|1ay||al
+BELLAVITA|mh|||Rua Rua Patrão Joaquim Lopes 1 4 DT/FRT|8000-403|União das freguesias de Faro (Sé e São Pedro)|xu|1ab||al
+Frangaria|mh|||Estrada Nacional Estrada Nacional 125-10|8005-146|Montenegro|11b|125||al
+The Tiles House|mh|||Rua Rua Teófilo Braga 20|8000-438|União das freguesias de Faro (Sé e São Pedro)|x3|19e||al
+The Sunny Cottage|mh|||Rua Rua Alexandre Herculano 18|8000-204|União das freguesias de Faro (Sé e São Pedro)|vw|1ak||al
+Happy House|mh|||Rua Rua Baptista Lopes 44|8000-225|União das freguesias de Faro (Sé e São Pedro)|ws|1aa||al
+Hostel Wax|mh|||Avenida Avenida Nascente 11 rch|8005-520|Montenegro||||al
+Villa Monte do Casal|mh|||Campo  Cerro do Lobo|8005-436|Estoi||||al
+Main Street Apartments|mh|||Rua Rua Santo António 42|8000-283|União das freguesias de Faro (Sé e São Pedro)|wb|1am||al
+Estudio/Gambelas|mh|||1ª Rua Rua Túlipas 34|8005-199|Montenegro|135|105||al
+Faro Town House|mh|||Rua Rua São Pedro 16-18|8000-286|União das freguesias de Faro (Sé e São Pedro)|wt|19m||al
+Guest House Monta Da Ria|mh|||Rua Rua Gaspar Martins 74|8005-232|Montenegro|119|13c||al
+Opus One|mh|||Rua Rua Serpa Pinto 39|8000-431|União das freguesias de Faro (Sé e São Pedro)|x4|19l||al
+Lemon Treee Stay|mh|||Rua Rua Pé da Cruz 31|8000-404|União das freguesias de Faro (Sé e São Pedro)|w8|1b3||al
+Residencial Condado Hostel|ah|||Rua Rua Gonçalo Barreto 14|8000-360|União das freguesias de Faro (Sé e São Pedro)|xe|1al||al
+Guest House do Largo|mh|||Largo Largo Manuel Teixeira Gomes 1, 2 e 3|8000-153|União das freguesias de Faro (Sé e São Pedro)|vo|1ag||al
+Faro Cosy Guest House|mh|||Rua Rua Boavista 8|8000-231|União das freguesias de Faro (Sé e São Pedro)|xb|19h||al
+Martina|mh|||Praceta Praceta Boavista 7|8005-188|Montenegro|131|11f||al
+Alojamento Fantasia|mh|||Rua Rua Francisco Barreto 26 1º dtº|8000-344|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Avó Bia|mh|||1ª Rua Teresa Ramalho Ortigão 48|8000-022|União das freguesias de Faro (Sé e São Pedro)|vp|1az||al
+Ricardya|mh|||Rua Rua Monsenhor Henrique Ferreira da Silva 8 2º Esquerdo|8005-329|União das freguesias de Faro (Sé e São Pedro)|yv|1ct||al
+Carmo Boheme Studio & Twenties Apartment|mh|||Rua Rua Aboim Ascensão 73 1|8000-199|União das freguesias de Faro (Sé e São Pedro)|xq|19t||al
+David'House|mh|||Rua Rua Boavista 38 R/c|8000-231|União das freguesias de Faro (Sé e São Pedro)|xg|19n||al
+Verana|mh|||Rua Rua Infante Dom Henrique 87 2º.|8000-363|União das freguesias de Faro (Sé e São Pedro)|xc|18y||al
+Monte Bougainvillea|mh|||Estrada  Estrada Municipal  Cx.P. 531|8005-437|Estoi||||al
+Nina and Paul's Place|mh|||1ª Rua Rua da Santa Barbara 569Z|8005-483|Santa Bárbara de Nexe||||al
+1977|mh|||Travessa Travessa São Pedro 11 1º.|8000-467|União das freguesias de Faro (Sé e São Pedro)|wu|19o||al
+Casa dos Alentejanos|mh|||Rua Rua Dom Jerónimo Osório 37 1º. C|8000-307|União das freguesias de Faro (Sé e São Pedro)|xo|1cg||al
+O Quarto Lilás|mh|||Rua Rua Doutor João Lúcio 6 3º|8000-329|União das freguesias de Faro (Sé e São Pedro)||||al
+Alameda Garden|mh|||Rua Rua Polícia Segurança Pública 24 4º  dtº|8000-408|União das freguesias de Faro (Sé e São Pedro)|w4|1bp||al
+Casa Sossego|mh|||Rua Dom Jerónimo Osório 37B 3|8000-307|União das freguesias de Faro (Sé e São Pedro)|xr|1c6||al
+VILLA MONACO|mh|||Rua Rua João Baptista Severino|8005-237|Montenegro|11g|13m||al
+A Casa da  Árvore|mh|||Rua Rua Pedro Nunes 14 R/c|8000-405|União das freguesias de Faro (Sé e São Pedro)|wo|1cy||al
+GAYA|mh|||Rua Rua Filipe Alistão 41 1º. dtº.|8000-343|União das freguesias de Faro (Sé e São Pedro)|ws|19x||al
+Barqueta Studios|mh|||Rua Rua Barqueta 30|8000-227|União das freguesias de Faro (Sé e São Pedro)|wr|193||al
+Casa Clementina|mh|||Rua Rua Serpa Pinto 22 4º dtº.|8000-431|União das freguesias de Faro (Sé e São Pedro)|x1|19r||al
+Casa da Vinha|mh|||Estrada Estrada Medronhal|8005-502|Santa Bárbara de Nexe||||al
+Casa do Galo|mh|||Caminho Caminho Alecrim 49 R/c|8005-487|Santa Bárbara de Nexe||||al
+City Center Cosy Room|mh|||Rua Rua Patrão Joaquim Lopes 1 2º esqº|8000-403|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Igreja|mh|||Estrada Municipal Estrada Municipal 520-2 Cx.P.210 A|8005-491|Santa Bárbara de Nexe||||al
+Algarve Hostel|ah|||Avenida Avenida República 72|8000-078|União das freguesias de Faro (Sé e São Pedro)||||al
+ALICYA|mh|||Rua Rua Filipe Alistão 57 R/c|8000-343|União das freguesias de Faro (Sé e São Pedro)|wu|19v||al
+Casa da Sardinha|mh|||Rua Rua Luís de Camões 28|8000-388|União das freguesias de Faro (Sé e São Pedro)|y8|182||al
+Casa aorta2|mh|||Rua Rua Ataíde de Oliveira 47|8000-218|União das freguesias de Faro (Sé e São Pedro)|wl|1cl||al
+Pedro André Pereira Ferreira|mh|||Caminho Municipal  CM1316, Caixa Postal 942-Z|8005-428|Conceição||||al
+Casa da Baixa de Faro|mh|||Rua Rua Mota 17|8000-271|União das freguesias de Faro (Sé e São Pedro)|wr|1an||al
+AL Ataíde|mh|||Rua Rua Ataíde de Oliveira 54/56|8000-223|União das freguesias de Faro (Sé e São Pedro)|wd|1cp||al
+Faro City Life House|mh|||Rua Rua Misericórdia 11|8000-269|União das freguesias de Faro (Sé e São Pedro)|vx|1a3||al
+Ossónoba Apartment|mh|||Praceta Praceta Salgueiro Maia Lote 2 5º dtº|8000-189|União das freguesias de Faro (Sé e São Pedro)||||al
+Senhor Gigi|mh|||Rua Rua Rebelo da Silva 28 1º|8000-418|União das freguesias de Faro (Sé e São Pedro)|w6|1ak||al
+Brothers  Apartment|mh|||Avenida Avenida Cidade Hayward 2 5dtº|8000-073|União das freguesias de Faro (Sé e São Pedro)|yl|1ch||al
+Casinha|mh|||Rua Rua Sotto Mayor 2|8000-433|União das freguesias de Faro (Sé e São Pedro)|x7|1an||al
+Gast  House|mh|||Rua Rua Compromisso 36 rch|8000-252|União das freguesias de Faro (Sé e São Pedro)|wo|19v||al
+Candya|mh|||Rua Rua João Baptista Severino 14 B 1 DTO|8005-237|Montenegro|11d|12y||al
+New Vintage|mh|||Rua Rua João de Deus 32 1º.|8000-368|União das freguesias de Faro (Sé e São Pedro)|x3|1b2||al
+Casa D' Amelie|mh|||Rua Rua Dom Francisco Gomes 36 1º|8000-306|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa dos Pinheiros|mh|||Rua Rua Fernando Pessoa lote 74|8005-227|Montenegro|zr|yv||al
+Casa Vermelha|mh|||Rua Rua Sacadura Cabral 12-14|8000-427|União das freguesias de Faro (Sé e São Pedro)||||al
+Faro Downtown Apartment|mh|||Rua Rua Brites de Almeida 29 1º Esqº|8000-234|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa Francesa em Faro|mh|||Rua Rua Alferes Arnaldo Luzia da Silva 11|8000-205|União das freguesias de Faro (Sé e São Pedro)||||al
+Residência Universitária Albacor|ah|||Rua Rua Brites de Almeida 25|8000-234|União das freguesias de Faro (Sé e São Pedro)|wm|19k||al
+Anya|mh|||Praceta Praceta Henrique Bernardo Ramos 1B 2ºAndar  Esquerdo|8000-183|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Palmeira|mh|||Rua Rua Reitor Teixeira Guedes 157 1º|8000-424|União das freguesias de Faro (Sé e São Pedro)||||al
+Home Sweet Home|mh|||Rua Doutor Coelho de Carvalho 33-Bl 1A 1º. D|8000-322|União das freguesias de Faro (Sé e São Pedro)||||al
+Vila Milreu - Guest House|mh|||Rua Rua Faro|8005-463|Estoi||||al
+The Old Town House|mh|||Rua Rua Brites de Almeida 37|8000-234|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa Saudade|mh|||Rua Rua Conselheiro Bívar 56 1º|8000-255|União das freguesias de Faro (Sé e São Pedro)||||al
+AL Barbinha|mh|||Rua Rua Eça de Queirós 13 1º|8000-337|União das freguesias de Faro (Sé e São Pedro)||||al
+Dreams House|mh|||Rua Rua São Pedro 4|8000-286|União das freguesias de Faro (Sé e São Pedro)||||al
+Groundfloor|mh|||Rua Rua Ascensão Guimarães 57|8000-216|União das freguesias de Faro (Sé e São Pedro)||||al
+Well'Come! to The Boulevard Nook|mh|||Avenida Avenida 5 de Outubro 69 RC|8000-077|União das freguesias de Faro (Sé e São Pedro)|wx|1cv||al
+Casa São Sebastião|mh|||Largo Largo São Sebastião 17|8000-155|União das freguesias de Faro (Sé e São Pedro)||||al
+Faro Guest House|mh|||Rua Rua José Estêvão 39 a 41 B|8000-378|União das freguesias de Faro (Sé e São Pedro)||||al
+A Casa do Tenente|ah|||Rua Rua Conselheiro Bívar 79|8000-255|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Zelita|mh|||Avenida Avenida Heróis da Pátria Lote J 1º. dtº.|8005-103|União das freguesias de Faro (Sé e São Pedro)||||al
+Vitorya|mh|||Rua Rua Doutor José de Matos 100 3 A|8000-502|União das freguesias de Faro (Sé e São Pedro)||||al
+Happen!ng|mh|||Rua Rua São Francisco 9|8000-428|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Judite|mh|||Rua Rua Sacadura Cabral 8/10|8000-427|União das freguesias de Faro (Sé e São Pedro)||||al
+Golden Beach Guesthouse|mh|||Avenida Avenida Nascente 2|8005-520|Montenegro||||al
+Casa Apollo Guesthouse|mh|||Rua Rua Infante Dom Henrique 20 a 26|8000-363|União das freguesias de Faro (Sé e São Pedro)||||al
+Rya|mh|||Rua Rua Doutor Guerreiro Ascensão Nº8  2Fr Esq.|8005-175|Montenegro||||al
+Blife FaroBeach Hostel|ah|||Avenida Avenida Poente nº 5  R/C|8005-520|Montenegro||||al
+The Portuguese Element|mh|||Rua Rua São Francisco 2|8000-428|União das freguesias de Faro (Sé e São Pedro)||||al
+Allya|mh|||Rua Rua Malmequeres Lote M|8005-214|Montenegro||||al
+Frankya|mh|||Rua Rua Doutor Pereira de Sousa|8000-335|União das freguesias de Faro (Sé e São Pedro)||||al
+CERYA|mh|||Avenida Avenida Nascente|8005-520|Montenegro||||al
+INN-FARO - Casa Amarela - Guest House|mh|||Rua Rua João de Deus 55 - 57|8000-368|União das freguesias de Faro (Sé e São Pedro)||||al
+Le Jardin Secret de Faro|mh|||Rua Rua Portugal 35|8000-281|União das freguesias de Faro (Sé e São Pedro)||||al
+Farensya|mh|||Praceta Praceta Pintor Lyster Franco  4 1º B|8000-072|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Musa|mh|||Rua Rua Dorilia Carmona 4 2 dto|8000-316|União das freguesias de Faro (Sé e São Pedro)||||al
+Moustachya|mh|||Estrada Nacional Estrada Nacional 2 519  B|8005-435|Conceição||||al
+Alagoa Guest House|mh|||Rua Rua Rebelo da Silva 61|8000-417|União das freguesias de Faro (Sé e São Pedro)||||al
+Plan Bee|mh|||Rua Rua Ascensão Guimarães 7 1 Esq|8000-216|União das freguesias de Faro (Sé e São Pedro)||||al
+Quinta Os Agostos|mh|||Quinta  Os Agostos SN|8005-401|Santa Bárbara de Nexe||||al
+Casa Algarbe|mh|||Rua Rua João de Deus 44|8000-368|União das freguesias de Faro (Sé e São Pedro)||||al
+Âmago|mh|||Caminho Caminho Medronhal|8005-502|Santa Bárbara de Nexe||||al
+Hospedaria Gago|mh|||Rua Rua Santa Bárbara 26|8005-511|União das freguesias de Faro (Sé e São Pedro)||||al
+BLIFE SUN HOSTEL|ah|||Rua Rua Fernando Pessoa 120|8005-227|Montenegro||||al
+JOANYA|mh|||Rua Rua Comandante Sebastião José da Costa lote 04|8005-185|Montenegro||||al
+MARIANGYA|mh|||Avenida Avenida Poente 13|8005-520|Montenegro||||al
+GALYA|mh|||Rua Rua Doutor Pereira de Sousa 12|8000-335|União das freguesias de Faro (Sé e São Pedro)||||al
+LUCELYA|mh|||Avenida Avenida Poente 7 R/C|8005-520|Montenegro||||al
+4 Cantos|mh|||Rua Rua General Humberto Delgado 52|8000-355|União das freguesias de Faro (Sé e São Pedro)||||al
+Monte do Roupinha - Casa Velha|mh|||Estrada Municipal 520 517|8005-509|Santa Bárbara de Nexe||||al
+Monte do Roupinha - Casa Nova|mh|||Estrada Municipal 520 517|8005-509|Santa Bárbara de Nexe||||al
+Faro Central Holiday Apartments|mh|||Rua Rua Castilho 77|8000-244|União das freguesias de Faro (Sé e São Pedro)||||al
+The Central Guesthouse|mh|||Largo Largo Terreiro do Bispo 12|8000-156|União das freguesias de Faro (Sé e São Pedro)||||al
+Calçada 17|mh|||Rua Rua Baptista Lopes 17|8000-225|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa do Poço|mh|||Zona  Sitio da Aldeia|8005-406|Santa Bárbara de Nexe||||al
+Casa Lusitania|mh|||Estrada Sítio dos Valados Lt19 19|8005-534|Santa Bárbara de Nexe||||al
+7 Styles Apartaments|mh|||Rua Rua 1º de Dezembro 18|8000-410|União das freguesias de Faro (Sé e São Pedro)||||al
+GrowIN Digital Nomads|ah|||Rua Rua Baptista Lopes 40 1|8000-225|União das freguesias de Faro (Sé e São Pedro)||||al
+Apartamento Cais-Marítimo|mh|||Praça Praça Ferreira de Almeida 7 2º Q|8000-172|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa aOrta - Studios|mh|||Rua Rua Pedro Nunes 20/22|8000-405|União das freguesias de Faro (Sé e São Pedro)||||al
+Caravela|mh|||Rua Rua Portugal 18 4 Frente|8000-281|União das freguesias de Faro (Sé e São Pedro)||||al
+À dos Reis|mh|||Rua Rua Alportel 28 4º dto|8000-290|União das freguesias de Faro (Sé e São Pedro)||||al
+Myplace Faro|mh|||Rua Rua Frei Lourenço de Santa Maria 2 6º dto|8000-352|União das freguesias de Faro (Sé e São Pedro)||||al
+Vila Lobo|mh|||Estrada  SITIO DOS AGOSTOS CXP 150|8005-401|Santa Bárbara de Nexe||||al
+Avenue 41|ah|||Avenida Avenida 5 de Outubro 41|8000-077|União das freguesias de Faro (Sé e São Pedro)||||al
+Ria Surf & Stay|mh|||Rua Rua Santo António 49 1º esq|8000-284|União das freguesias de Faro (Sé e São Pedro)||||al
+JULYA|mh|||Praceta Praceta Henrique Bernardo Ramos 1-B 1º-E Esq|8000-183|União das freguesias de Faro (Sé e São Pedro)||||al
+CHELSYA|mh|||Urbanização Urbanização Montinho Lote I/J  5º A|8004-050|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa do Chafariz|mh|||Largo Largo Praça Nova 6|8000-137|União das freguesias de Faro (Sé e São Pedro)||||al
+Baixa Exclusive House II|mh|||Rua Rua Pinheiro Chagas 20 2º Esq.|8000-406|União das freguesias de Faro (Sé e São Pedro)||||al
+Baixa Exclusive House I|mh|||Rua Rua Pinheiro Chagas 20 2º FD|8000-406|União das freguesias de Faro (Sé e São Pedro)||||al
+Female Hostel|mh|||Rua Rua Baptista Lopes 10|8000-225|União das freguesias de Faro (Sé e São Pedro)||||al
+Largo Camões 9|mh|||Largo Camões 9|8000-140|União das freguesias de Faro (Sé e São Pedro)||||al
+Four Season|mh|||Rua Ascensão Guimarães 22/24|8000-216|União das freguesias de Faro (Sé e São Pedro)||||al
+Leevin Portugal Lda|ah|||Rua Miguel Bombarda 33|8000-394|União das freguesias de Faro (Sé e São Pedro)||||al
+FSC House|mh|||Largo Doutor Francisco Sá Carneiro 22 1º|8000-151|União das freguesias de Faro (Sé e São Pedro)||||al
+Penthouse da Amendoeira|mh|||Rua Amendoeira 6 5|8005-545|União das freguesias de Faro (Sé e São Pedro)||||al
+The Singular|mh|||Travessa Trindade 128|8000-466|União das freguesias de Faro (Sé e São Pedro)||||al
+Solar do Bisavô|mh|||Rua José Sousa Gago Pai 141 A|8005-423|Santa Bárbara de Nexe||||al
+Happening 2|mh|||Rua São Francisco 9A|8000-428|União das freguesias de Faro (Sé e São Pedro)||||al
+White and Blue Houses|mh|||Avenida Nascente 31|8005-520|Montenegro||||al
+MARAVIDA|mh|||Rua Estanco Louro 7|8005-294|Montenegro||||al
+Carmo Suites|mh|||Largo Carmo 3|8000-148|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa 1923 - first floor|mh|||Rua Almeida Garrett 53|8000-206|União das freguesias de Faro (Sé e São Pedro)||||al
+CASA 1923 - STUDIO|mh|||Rua Almeida Garrett 53|8000-206|União das freguesias de Faro (Sé e São Pedro)||||al
+Suites Faro|mh|||Rua Conselheiro Bívar 63 1|8000-255|União das freguesias de Faro (Sé e São Pedro)||||al
+Madalena Village|mh|||Travessa Madalena 7/9|8000-461|União das freguesias de Faro (Sé e São Pedro)||||al
+Albergaria Formosa|ah|||Rua Conselheiro Bívar 91|8000-255|União das freguesias de Faro (Sé e São Pedro)||||al
+Ria Formosa Guest House|mh|||Rua Manuel Dias Lima Lote 12|8005-260|Montenegro||||al
+Ria View|mh|||Largo São Francisco 40 e 41|8000-142|União das freguesias de Faro (Sé e São Pedro)||||al
+Guest House Jacarandá|mh|||Largo Terreiro do Bispo 5|8000-156|União das freguesias de Faro (Sé e São Pedro)||||al
+MACAYA|mh|||Urbanização Borboleta Branca Lote 16  Bloco B|8005-310|Montenegro||||al
+Casa di Campara Faro|mh|||Rua Fernando Pessoa Lote  77 .|8005-227|Montenegro||||al
+Melaya Private Rooms|mh|||Rua Doutor Arnaldo Cardoso Vilhena 27 rc esq|8005-216|União das freguesias de Faro (Sé e São Pedro)||||al
+FAYA|mh|||Avenida Nascente 25|8005-520|Montenegro||||al
+AERYA|mh|||Rua Professor Doutor Egas Moniz 179|8005-275|Montenegro||||al
+FELICYA|mh|||Praceta Vivaldo Beldade 1 5º direito|8000-536|União das freguesias de Faro (Sé e São Pedro)||||al
+Primavera|mh|||Rua Doutor Pereira de Sousa 12/15|8000-335|União das freguesias de Faro (Sé e São Pedro)||||al
+DONA SIMONE BOUTIQUE SUITES & STUDIOS - (N.7)|mh|||Rua Miguel Bombarda 7,11 r/chao|8000-394|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa da Alfarrobeira|mh|||Caminho Municipal 1316 Cxp 720|8005-418|Conceição||||al
+Apartamento Actor Nascimento|mh|||Rua Actor Nascimento Fernandes 49 2º esq|8000-201|União das freguesias de Faro (Sé e São Pedro)||||al
+MARYA|mh|||Rua Maria Veleda 14|8005-262|Montenegro||||al
+DAZ|ah|||Rua Dona Teresa Ramalho Ortigão 12|8000-313|União das freguesias de Faro (Sé e São Pedro)||||al
+O Limoeiro|mh|||Bairro da Câmara 7|8005-446|Conceição||||al
+Paris Rooms|mh|||Rua João de Deus 30 1|8000-368|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa São Francisco|mh|||Rua Francisco Lázaro Cortes 17 RC|8000-142|União das freguesias de Faro (Sé e São Pedro)||||al
+Madalena Hostel|ah|||Rua Conselheiro Bívar 109|8000-255|União das freguesias de Faro (Sé e São Pedro)||||al
+Baron Faro - Guest House|mh|||Rua de São Luís 2|8000-285|União das freguesias de Faro (Sé e São Pedro)||||al
+MONTYA|mh|||Rua Poeta António Aleixo 33|8005-173|Montenegro||||al
+ANTONYA A|mh|||Rua Rebelo da Silva 51 e 57 3º ANDAR ESQUERDO|8000-417|União das freguesias de Faro (Sé e São Pedro)||||al
+ANTONYA B|mh|||Rua Rebelo da Silva 51 e 57 3º ANDAR DTO|8000-417|União das freguesias de Faro (Sé e São Pedro)||||al
+Salicórnia House|mh|||Rua de Santo António 29|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+LUYA|mh|||Rua João de Deus  18 1º ESQUERDO|8000-022|União das freguesias de Faro (Sé e São Pedro)||||al
+Yellow Guesthouse|mh|||Rua do Alportel 26 1|8000-293|União das freguesias de Faro (Sé e São Pedro)||||al
+BATALYA|mh|||Rua João de Deus  18 1º DIREITO|8000-022|União das freguesias de Faro (Sé e São Pedro)||||al
+Brito Cabreira|mh|||Rua Brito Cabreira 38/40|8000-235|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa das Amendoeiras|mh|||Estrada Municipal 522|8005-418|Conceição||||al
+Cantinho da Paz|mh|||Rua José Estêvão 18A|8000-378|União das freguesias de Faro (Sé e São Pedro)||||al
+OSONYA|mh|||Rua de Santo António 68 4º ESQUERDO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+EUROPYA|mh|||Rua de Santo António 68 3º ESQUERDO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+BRASILYA|mh|||Rua de Santo António 68 2º  ESQUERDO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+TONYA|mh|||Rua de Santo António 68 1º ESQUERDO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+PORTUGALYA|mh|||Rua de Santo António 68 2º DIREITO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+LUSITANYA|mh|||Rua de Santo António 68 1º DIREITO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+SPANYA|mh|||Rua de Santo António 68 3º DIREITO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+EDUARDYA|mh|||Rua de Santo António 68 5º DIREITO|8000-282|União das freguesias de Faro (Sé e São Pedro)||||al
+A- Fase 3|mh|||Rua Pedro Nunes 38 r/c|8000-405|União das freguesias de Faro (Sé e São Pedro)||||al
+Dona Maria II|mh|||Rua Teixeira Gomes 3-B 2|8000-324|União das freguesias de Faro (Sé e São Pedro)||||al
+S- FASE 1|mh|||Rua Pedro Nunes 38 1|8000-405|União das freguesias de Faro (Sé e São Pedro)||||al
+C- FASE 2|mh|||Rua Pedro Nunes 38 1|8000-405|União das freguesias de Faro (Sé e São Pedro)||||al
+Castilho|mh|||Travessa Castilho 33|8000-457|União das freguesias de Faro (Sé e São Pedro)||||al
+CRT|mh|||Rua Roque de Figueiredo Simões 4A r/c|8005-281|União das freguesias de Faro (Sé e São Pedro)||||al
+Fly House|mh|||Rua Aristides Sousa Mendes 67|8005-178|Montenegro||||al
+Skynest 59 Faro Airport Guest House|mh|||Rua Professor Doutor Egas Moniz 59|8005-272|Montenegro||||al
+Skynest 61 Faro Airport Guest House|mh|||Rua Professor Doutor Egas Moniz 61|8005-272|Montenegro||||al
+Cidade Velha Guesthouse|mh|||Rua Domingos Guieiro 17 1º|8000-311|União das freguesias de Faro (Sé e São Pedro)||||al
+Dolce Faro Niente|mh|||Rua Serpa Pinto 54 e 54a|8000-431|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa Rosa Sé|mh|||Largo São Sebastião 21|8000-155|União das freguesias de Faro (Sé e São Pedro)||||al
+OLINDYA|mh|||Travessa Alexandre Herculano 4 1º C|8000-446|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa das Oliveiras|mh|||Rua da Trindade 12 1 ESQ|8000-273|União das freguesias de Faro (Sé e São Pedro)||||al
+Yard 11|mh|||Rua da Madalena 11|8000-267|União das freguesias de Faro (Sé e São Pedro)||||al
+Yard 13|mh|||Rua da Madalena 13|8000-267|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa pereira|mh|||Praceta Azedo Gneco 7 7 ES|8000-163|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa do Camig|mh|||Praceta Azedo Gneco 7 6 Direito|8000-163|União das freguesias de Faro (Sé e São Pedro)||||al
+Paradise Lounge Terrace|mh|||Rua Frei Lourenço de Santa Maria 16 e 18|8000-352|União das freguesias de Faro (Sé e São Pedro)||||al
+Picadilly|mh|||Rua 1º de Maio 27|8000-411|União das freguesias de Faro (Sé e São Pedro)||||al
+Chill Spot Atividades Turisticas LDA|ah|||Rua Mouzinho de Albuquerque 9|8000-397|União das freguesias de Faro (Sé e São Pedro)||||al
+Quinta do Eucalipto 25|mh|||Rua Almada Negreiros Lote 25 .|8005-170|Montenegro||||al
+Âncora Guesthouse|mh|||Praceta Coronel Pires Viegas 7|8000-258|União das freguesias de Faro (Sé e São Pedro)||||al
+Alameda Guesthouse|mh|||Praceta Coronel Pires Viegas 7 R/C|8000-258|União das freguesias de Faro (Sé e São Pedro)||||al
+Pináculo Guesthouse|mh|||Praceta Coronel Pires Viegas 7 1|8000-258|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa Brisa - Guest House|mh|||Rua Ataíde de Oliveira 12/14|8000-223|União das freguesias de Faro (Sé e São Pedro)||||al
+The Royal Guesthouse|mh|||Rua General Humberto Delgado  34|8000-022|União das freguesias de Faro (Sé e São Pedro)||||al
+OLIVIA BOUTIQUE SUITE & STUDIOS N.28|mh|||Rua Teófilo Braga 28|8000-438|União das freguesias de Faro (Sé e São Pedro)||||al
+Casa Sabatico|mh|||Rua Abegoaria 3|8000-196|União das freguesias de Faro (Sé e São Pedro)||||al
+Latitude37 Avenida Faro|mh|||Avenida 5 de Outubro 25 11 Esquerdo|8000-077|União das freguesias de Faro (Sé e São Pedro)||||al
+Residência Universitária Ferragial Lote 17|ah|||Rua Dona Teresa Ramalho Ortigão 81|8000-544|União das freguesias de Faro (Sé e São Pedro)||||al
+Residência Universitária Lote O|ah|||Rua das Violetas O|8005-201|Montenegro||||al
+Residência Universitária Lote 36|ah|||Rua das Túlipas 36|8005-199|Montenegro||||al
+Walk in Hostel Faro II|ah|||Praceta José Alves de Sousa 1|8005-335|Montenegro||||al
+Dona Irene|mh|||Rua Reis Dâmaso 2|8000-421|União das freguesias de Faro (Sé e São Pedro)||||al
+Surf House|mh|||Rua Júlio Diniz 70|8005-255|Montenegro||||al
+ARCO DO REPOUSO GUEST HOUSE|mh|||Rua São Francisco continuação da Rua Manuel Belmarço 48|8000-428|União das freguesias de Faro (Sé e São Pedro)||||al
+Le Penguin Hostel|mr|||Rua Doutor Cândido Guerreiro 33|8000-320|União das freguesias de Faro (Sé e São Pedro)|x3|1bl|m|al
+Faroeay Hostel|mr|||Rua Dom Francisco Gomes 18  dtº|8000-306|União das freguesias de Faro (Sé e São Pedro)|w9|1a4|m|al
+Casa Alcaria Branca|mr|||Caminho Alcaria Branca -Estoi|8005-403|Estoi|1kq|1p4|m|al
+Arnaldo da Graça Lopes|mr|||1ª Rua Rua Clemente V.Sarre 36 r/c  e 1º  Esdº.|8005-231|Montenegro|11u|145|m|al
+Maria do Carmo Alpestana de Santana|ap|||Rua Ventura Coelho 24 4º esq|8000-443|União das freguesias de Faro (Sé e São Pedro)|x6|192|m|al
+Ria Formosa Pineview|mr|||Praceta Brás Brasil|8005-335|Montenegro|ye|z3|m|al
+Casa Limoeiro|ap|||Rua Rasquinho 25 r/c|8000-416|União das freguesias de Faro (Sé e São Pedro)|vp|1a7|m|al
+Casa Boa Vista|mr|||Caminho caminho|8005-404|União das freguesias de Faro (Sé e São Pedro)|xc|19i|m|al
+Quinta da Raposeira, Lote 18|mr|||Caminho Quinta das Raposeiras|8005-423|Santa Bárbara de Nexe|1t0|18q|m|al
+Casa Bemposta|mr|||Caminho sitio Bemposta|8005-414|Estoi|1mi|1io|m|al
+Residencial Emilia|mr|||Rua Reitor Teixeira Guedes 21|8000-422|União das freguesias de Faro (Sé e São Pedro)|wn|1bi|m|al
+Casa da Ana|ap|||Rua Conselheiro Bívar 67 4 esq|8000-255|União das freguesias de Faro (Sé e São Pedro)|wl|19j|m|al
+Casas Adentro|ap|||Rua Rasquinho 19|8000-416|União das freguesias de Faro (Sé e São Pedro)|vr|1a3|m|al
+Casa da Praia|mr|||Avenida Poente 24|8005-520|Montenegro|uj|sl|m|al
+Laurentino das Dores Inacio|ap|||Rua Poeta António Aleixo 26 1º D|8005-174|Montenegro|10k|12s|m|al
+Enjoy The Ria Formosa Estuary|ap|||Rua Doutor Joaquim da Rocha Peixoto Magalhães loten 41 4º. esqº.|8000-536|União das freguesias de Faro (Sé e São Pedro)|wa|1el|m|al
+Ana Rita Neves Inácio Barros|mr|||Rua José Estêvão 32|8000-378|União das freguesias de Faro (Sé e São Pedro)|wu|1a0|m|al
+Home By The Sea|mr|||Avenida Nascente   Lote 3|8005-520|Montenegro|rg|x1|m|al
+Apartamento Faro Penha-Dr.Arnaldo Vilhena|ap|||Rua Doutor Arnaldo Cardoso Vilhena 75 4 DT|8005-216|União das freguesias de Faro (Sé e São Pedro)|yy|1bv|m|al
+Apartamento Faro S.Luís-D.Jerónimo Osório|ap|||Rua Dom Jerónimo Osório 6 1 DT|8000-307|União das freguesias de Faro (Sé e São Pedro)|xv|1c4|m|al
+Apartamento Faro Penha-Dr.José Filipe Alvares|ap|||Rua Doutor José Filipe Álvares 33 7 ESQ|8005-220|União das freguesias de Faro (Sé e São Pedro)|zo|1bo|m|al
+Casa de Faro|mr|||Rua Rua Gil Eanes 15|8000-358|União das freguesias de Faro (Sé e São Pedro)|wu|192|m|al
+Catarina Morais|mr|||Largo Largo Estação 3|8000-133|União das freguesias de Faro (Sé e São Pedro)|wy|18n|m|al
+Apartamento Horta|ap|||Rua Rua Arnaldo Luzia da Silva 3 3º|8000-205|União das freguesias de Faro (Sé e São Pedro)|yj|1ak|m|al
+Casas da Viola|mr|||Rua Rua Viola 24|8000-274|União das freguesias de Faro (Sé e São Pedro)|x0|19c|m|al
+Casa da Avó|mr|||Rua Rua Boavista 32|8000-231|União das freguesias de Faro (Sé e São Pedro)|xf|19m|m|al
+Straight From The Heart|mr|||Travessa Travessa Castilho 9|8000-457|União das freguesias de Faro (Sé e São Pedro)|vy|1ah|m|al
+Kwadalayo Art Quarters|ap|||Rua Rua Filipe Ferrer 3 2º frt|8005-334|União das freguesias de Faro (Sé e São Pedro)|zp|1az|m|al
+Dreamers Duplex|ap|||Rua Rua Francisco Barreto 30 3º esq|8000-344|União das freguesias de Faro (Sé e São Pedro)|x0|190|m|al
+Al Faro 1|ap|||Rua Rua Bívar 39 1º  dto|8000-255|União das freguesias de Faro (Sé e São Pedro)|wi|19n|m|al
+João Armando Passos Afonso|mr|||Rua Rua Egas Moniz 139|8005-275|Montenegro|yq|122|m|al
+Spot Rooms|qt|||Rua Rua Manuel Penteado 20 rch|8000-391|União das freguesias de Faro (Sé e São Pedro)|vv|1b7|m|al
+Backpackers|qt|||Rua Rua Aboim Ascensão 47|8000-199|União das freguesias de Faro (Sé e São Pedro)|xq|19n|m|al
+Maria House|mr|||Rua Rua Castilho 70|8000-247|União das freguesias de Faro (Sé e São Pedro)|w3|1b4|m|al
+Typical House|mr|||Rua Rua Castilho 60 rch|8000-247|União das freguesias de Faro (Sé e São Pedro)|w3|1b1|m|al
+3/4 APARTAMENTO|ap|||Rua Rua Reitor Teixeira Guedes 3 1º|8000-422|União das freguesias de Faro (Sé e São Pedro)|wi|1bc|m|al
+Casa da Andorinha Gesthouse|ap|||Rua Rua Brites de Almeida 29 4º  esqº|8000-234|União das freguesias de Faro (Sé e São Pedro)|w1|1b4|m|al
+Cosy Typical House City Center|mr|||Rua Rua Argel 11|8000-215|União das freguesias de Faro (Sé e São Pedro)|vq|1ak|m|al
+Casa Limoeiro|mr|||Rua Rua Frederico Lécor 32|8000-346|União das freguesias de Faro (Sé e São Pedro)|y3|19r|m|al
+Amêndoa Alojamento Local|mr|||Rua Rua Calvário s/n|8005-491|Santa Bárbara de Nexe|1kj|126|m|al
+Wood's houz & Studio|ap|||Rua Rua Jardim do Cardeal 10 bloco esq. 3ºdtº|8000-365|União das freguesias de Faro (Sé e São Pedro)|xa|1a6|m|al
+Tiago's|ap|||Passeio Passeio Campo de Flores 4 R/C dtº|8000-224|União das freguesias de Faro (Sé e São Pedro)|w9|1e0|m|al
+COSY APARTMENT|ap|||Rua Rua Jornal o Algarve n.º51 1º Esq|8005-243|União das freguesias de Faro (Sé e São Pedro)|zd|1cf|m|al
+AL Faro 2|ap|||Rua Rua Conselheiro Bívar 39 1º.  Esqdº.|8000-255|União das freguesias de Faro (Sé e São Pedro)|wi|19n|m|al
+Casa da Ilha|mr|||Avenida Avenida Nascente 13|8005-520|Montenegro|tr|tp|m|al
+Apartamento Algarve Holidays|ap|||Rua Rua João Brandeiro lote 2 3º esqº|8005-310|Montenegro|10e|134|m|al
+An Teach Beag|mr|||Rua Rua Albergue 23|8000-202|União das freguesias de Faro (Sé e São Pedro)|vs|1ab|m|al
+Reis Turismo|ap|||Rua Rua Pinheiro Chagas 38 1º|8000-406|União das freguesias de Faro (Sé e São Pedro)|w8|1as|m|al
+Apartamento Berlim|ap|||Rua Rua Berlim 87 CV D|8000-278|União das freguesias de Faro (Sé e São Pedro)|wv|1e0|m|al
+Lima Apartment|ap|||Praceta Praceta Doutor Aleixo da Cunha 23 3º. esqº.|8005-160|União das freguesias de Faro (Sé e São Pedro)|zb|1bq|m|al
+Magic Theatre Faro Center|ap|||Rua Rua Dom João de Castro 1 3 3ºdtº|8000-309|União das freguesias de Faro (Sé e São Pedro)|wl|1at|m|al
+Luis de Camões|ap|||Rua Luis de Camões 15A 1 Dto|8005-259|União das freguesias de Faro (Sé e São Pedro)|wz|18y|m|al
+The Townhouse Faro|mr|||Rua Rua Nova 22|8000-400|União das freguesias de Faro (Sé e São Pedro)|w9|1bd|m|al
+Quinta das Rochas|mr|||Caminho Caminho Alecrim cxp-369Z|8005-487|Montenegro|yj|120|m|al
+Apartamento Sooty|ap|||Rua Rua João de Deus 42 2º esqº|8000-368|União das freguesias de Faro (Sé e São Pedro)|x6|1b0|m|al
+Casa da Zélita|qt|||1ª Rua Rua Sotto Mayor 3 1º. Dtº.|8000-433|União das freguesias de Faro (Sé e São Pedro)|xd|1ap|m|al
+Casa da Noélia|ap|||Rua Rua Mouzinho de Albuquerque 33 2º. dtº.|8000-397|União das freguesias de Faro (Sé e São Pedro)|x2|1bi|m|al
+Patacão & Violeta|ap|||Rua Rua Doutor Coelho de Carvalho 14 r\c Esquerdo|8000-322|União das freguesias de Faro (Sé e São Pedro)|wy|1bk|m|al
+A Casa Algarvia|mr|||Rua Rua Cruz das Mestras 49|8000-260|União das freguesias de Faro (Sé e São Pedro)|x6|1al|m|al
+Sea View Fairy Tale|ap|||Rua Rua Francisco Barreto 8 4º  esqº|8000-344|União das freguesias de Faro (Sé e São Pedro)|wv|18r|m|al
+Porta Doze Guesthouse|mr|||Rua Rua Miguel Bombarda 12 1º|8000-394|União das freguesias de Faro (Sé e São Pedro)|x3|18q|m|al
+Casa da Saudade de Faro|ap|||Rua Rua Frederico Lécor 51 B R/c|8000-347|União das freguesias de Faro (Sé e São Pedro)|y1|19s|m|al
+À da Ilda|mr|||Rua Rua Loulé 67|8005-491|Santa Bárbara de Nexe|1kr|10q|m|al
+Apartamento 1ºC / Blue Isle|ap|||Urbanização Urbanização Monte Branco, Rua das Violetas lote P 1º C|8005-200|Montenegro|13i|10g|m|al
+Reis Dâmaso|ap|||Rua Rua Reis Dâmaso 14 3 Dto|8000-421|União das freguesias de Faro (Sé e São Pedro)|vt|1b3|m|al
+My Place|ap|||Rua Rua Dona Teresa Ramalho Ortigão 62 4º|8000-312|União das freguesias de Faro (Sé e São Pedro)|vp|1b2|m|al
+Moradia Irene e Manuel|mr|||Rua Rua Tomaz Ribeiro 9|8000-440|União das freguesias de Faro (Sé e São Pedro)|x3|18o|m|al
+Casa da Zélia|ap|||Avenida Avenida Heróis da Pátria Lote E 5º. dtº.|8005-103|União das freguesias de Faro (Sé e São Pedro)|z6|19l|m|al
+Colourfull Room|qt|||Rua Rua Almirante António Ramalho Ortigão 61D 1|8000-536|União das freguesias de Faro (Sé e São Pedro)|wk|1ez|m|al
+Sweet Dream House|ap|||Rua Rua Joaquim Rita da Palma 3 5º frente|8005-334|União das freguesias de Faro (Sé e São Pedro)|zz|1bi|m|al
+Faro Esmeralda Apartamentos|ap|||Praceta Praceta Henrique Bernardo Ramos 15 8º. A|8000-183|União das freguesias de Faro (Sé e São Pedro)|yb|19t|m|al
+Bacyard House|mr|||Travessa Travessa Antero de Quental 9 A-nº.6|8000-451|União das freguesias de Faro (Sé e São Pedro)|wd|1cf|m|al
+Casa do Zuca|mr|||Rua Rua Salazar Moscoso|8005-328|União das freguesias de Faro (Sé e São Pedro)|z0|17q|m|al
+28|mr|||Rua Rua Doutor Coelho de Melo 5|8000-323|União das freguesias de Faro (Sé e São Pedro)|xd|1ae|m|al
+Casa Dardenne|mr|||Rua Rua João Baptista Severino Lote 31|8005-237|Montenegro|11h|130|m|al
+A Casa da Esquina|ap|||Travessa Travessa Castilho 18 1º.  Frente|8000-457|União das freguesias de Faro (Sé e São Pedro)|w2|1ai|m|al
+Two Brothers  Home|ap|||Rua Rua Alportel 176 6º Q|8000-291|União das freguesias de Faro (Sé e São Pedro)|yp|1ap|m|al
+Infant Apartment|ap|||Rua Rua Infante Dom Henrique 125 2º -|8000-363|União das freguesias de Faro (Sé e São Pedro)|xj|18q|m|al
+Casa do Largo|ap|||Rua Brites de Almeida 12 2º Direito|8000-234|União das freguesias de Faro (Sé e São Pedro)|vy|1ay|m|al
+Casa Marum|ap|||Rua Rua Baptista Lopes 64 1º|8000-225|União das freguesias de Faro (Sé e São Pedro)|wu|1a5|m|al
+casa do centro|ap|||Rua Rua Brites de Almeida 12 3º direito|8000-234|União das freguesias de Faro (Sé e São Pedro)|vy|1ay|m|al
+casa da baixa|ap|||Praça Praça Alexandre Herculano 29 2º|8000-160|União das freguesias de Faro (Sé e São Pedro)|vx|1at|m|al
+Casa das Andorinhas|mr|||Rua Rua Bocage 90|8000-297|União das freguesias de Faro (Sé e São Pedro)|vy|1b6|m|al
+Rooftop Maria Rita|ap|||Rua Rua Gonçalo Barreto 7 4º dto|8000-360|União das freguesias de Faro (Sé e São Pedro)|xe|1al|m|al
+Casa do Planalto|mr|||Zona  Peral|8005-506|Estoi|1sg|1sj|m|al
+Formosa|ap|||Rua Caçadores 4 14 1º frente|8000-236|União das freguesias de Faro (Sé e São Pedro)|vl|1au|m|al
+Montinho|mr|||Travessa Travessa Henrique Bernardo Ramos 6|8000-183|União das freguesias de Faro (Sé e São Pedro)|y7|1ad|m|al
+Las Viegas Faro|ap|||Avenida Avenida Calouste Gulbenkian|8000-072|União das freguesias de Faro (Sé e São Pedro)|z1|1ai|m|al
+My Place @ Faro City Views|ap|||Largo Largo Carmo 77 9º.|8000-148|União das freguesias de Faro (Sé e São Pedro)|x5|1a1|m|al
+Musa 2BR Apartments|ap|||Rua Rua Alportel 227|8000-290|União das freguesias de Faro (Sé e São Pedro)|z4|1am|m|al
+Apartment-Faro-Algarve-Holidays|ap|||Estrada Estrada São Luís  5º. C lote H|8000-123|União das freguesias de Faro (Sé e São Pedro)|y0|1c0|m|al
+Ria Terrace Apartamento II|ap|||Largo Largo Camões 7 12 dtº|8000-140|União das freguesias de Faro (Sé e São Pedro)|xp|18n|m|al
+Casa Joma|mr|||Rua Rua Alcaçarias 27|8000-203|União das freguesias de Faro (Sé e São Pedro)|wl|1b6|m|al
+Casa Zambrota|ap|||Rua Rua Alportel 89 1º. esqº. A|8000-292|União das freguesias de Faro (Sé e São Pedro)|xr|1ac|m|al
+FARO COM VISTA-ALGARVE|ap|||Rua Rua Jornal o Algarve|8005-244|União das freguesias de Faro (Sé e São Pedro)|zs|1cg|m|al
+VILLA LYDIA|mr|||Avenida Avenida Poente 8|8005-520|Montenegro|ub|sv|m|al
+Cosy Home In Downtown Faro|mr|||Rua Dom Diogo de Mendonça Corte-Real 22 A|8000-305|União das freguesias de Faro (Sé e São Pedro)|y3|19q|m|al
+Apartamento Melly|ap|||Rua Rua Conselheiro Sebastião Teles 60 1º. esqº.|8000-256|União das freguesias de Faro (Sé e São Pedro)|xe|18o|m|al
+Eduarda Cristina Martins dos Reis Figueiredo|ap|||Rua Rua Dr. José Filipe Alvares 17 3 Drt|8000-022|União das freguesias de Faro (Sé e São Pedro)|zk|1bv|m|al
+Rg'SDowntown Duplex|ap|||Travessa Travessa Mota 14|8000-463|União das freguesias de Faro (Sé e São Pedro)|wi|1an|m|al
+Andorinhas do Mar|mr|||Caminho Caminho Vale Grande, Benatrite ou Telheiro|8005-532|Santa Bárbara de Nexe|1ox|1ak|m|al
+Joana|ap|||Rua Rua Dr. José Filipe Alvares 12 2º Drt|8000-022|União das freguesias de Faro (Sé e São Pedro)|zj|1c3|m|al
+Casa Marimar|ap|||Avenida Avenida República 48-56|8000-079|União das freguesias de Faro (Sé e São Pedro)|wr|18i|m|al
+Boho Chic Home|qt|||Rua Rua Moinho 256 - A|8005-424|União das freguesias de Faro (Sé e São Pedro)|174|165|m|al
+Casa da Ema|mr|||Rua Rua Capitão-Mor 6 rch|8000-240|União das freguesias de Faro (Sé e São Pedro)|wl|19u|m|al
+Casa Dona Amélia|mr|||Largo Largo Pé da Cruz 11/12|8000-154|União das freguesias de Faro (Sé e São Pedro)|w7|1ba|m|al
+CASA DA PONTE|ap|||Travessa Travessa Espírito Santo 9-A|8005-481|Estoi|1i8|1l0|m|al
+Casa Rosmaninho|ap|||Praceta Praceta Doutor Lázaro Doglioni 9|8005-160|União das freguesias de Faro (Sé e São Pedro)|zc|1bj|m|al
+Family Meeting Point Faro Algarve|mr|||Rua Rua João Franco Pereira Matos|8005-328|União das freguesias de Faro (Sé e São Pedro)|zb|17v|m|al
+Bordeira Bookings|mr|||Rua Rua José Ferreiro Pai 90|8005-423|Santa Bárbara de Nexe|1qg|1ck|m|al
+Casa Portada|ap|||Travessa Travessa Bom João 4 r/c|8000-232|União das freguesias de Faro (Sé e São Pedro)|wh|1d9|m|al
+My Place Faro|qt|||1ª Rua Francisco Xavier Guedelha 4 3 Esq|8005-231|Montenegro|121|14e|m|al
+Saca Rolhas|ap|||Rua Rebelo da Silva 3 1|8000-022|União das freguesias de Faro (Sé e São Pedro)|w6|1ac|m|al
+Ria Bech House|ap|||Avenida Avenida Poente 9|8005-520|Montenegro|ub|su|m|al
+Número Dez|ap|||Rua Rua José Joaquim de Moura 10|8000-381|União das freguesias de Faro (Sé e São Pedro)|xk|1c8|m|al
+Faro Sunrise|ap|||Rua Rua Amália Rodrigues 13 3º. O|8005-294|Montenegro|12o|13e|m|al
+Casa Faro|qt|||Praça Praça Alfarrobeira 5 1 Esquerdo|8000-502|União das freguesias de Faro (Sé e São Pedro)|vw|1dx|m|al
+Apartamento Gulbenkian|ap|||Rua Rua Doutor Arnaldo Cardoso Vilhena 27 4 Esq|8005-216|União das freguesias de Faro (Sé e São Pedro)|yt|1by|m|al
+Ria Center|ap|||Rua Rua José Pedro de Almeida 8 3 dto|8000-505|União das freguesias de Faro (Sé e São Pedro)|vv|1dk|m|al
+Marine Freestyler|ap|||Rua Rua Conselheiro Bívar 71 4º.|8000-255|União das freguesias de Faro (Sé e São Pedro)|wm|19i|m|al
+Downtown Lux Apartment|ap|||Travessa Travessa Mota 8 1º. Esqdº.|8000-463|União das freguesias de Faro (Sé e São Pedro)|wh|1am|m|al
+Professor Alberto Uva|qt|||Rua Rua Professor Alberto Uva 6 rch dtº|8000-176|União das freguesias de Faro (Sé e São Pedro)|y3|1b3|m|al
+Wonderful view in the city center|ap|||Avenida 5 de Outubro 68 10 D|8000-076|União das freguesias de Faro (Sé e São Pedro)|wq|1cm|m|al
+Mignon de La Ria|ap|||Rua Rua Engenheiro Adelino Amaro da Costa 3 3º dtº|8000-339|União das freguesias de Faro (Sé e São Pedro)|vs|1da|m|al
+A Casa da Cidade|ap|||Rua Rua Doutor José Filipe Álvares 16 3º dtº|8005-220|União das freguesias de Faro (Sé e São Pedro)|zl|1c0|m|al
+Casa Pequena|mr|||Urbanização Urbanização Quinta das Raposeiras 56  A|8005-527|Santa Bárbara de Nexe|1s9|18j|m|al
+Palmas Place|ap|||Rua Rua Doutor Coelho de Melo 15 1º. esqº.147|8000-323|União das freguesias de Faro (Sé e São Pedro)|xi|1af|m|al
+Charlya|ap|||Avenida Avenida Poente 10 2|8005-520|Montenegro|uc|su|m|al
+Andrea Jacinto|mr|||1ª Rua Rua Brito Cabreira nº 30 30|8000-235|União das freguesias de Faro (Sé e São Pedro)|xb|1ar|m|al
+Peacock's Casa|ap|||Rua Rua Pintor Carlos Porfírio 3 3 N/A|8000-241|União das freguesias de Faro (Sé e São Pedro)|vs|1cm|m|al
+Downtown|ap|||Rua Rua Sport Faro e Benfica 6 4.º Esq.º|8000-544|União das freguesias de Faro (Sé e São Pedro)|vt|1bj|m|al
+Alcaçarias 29 - Casa Twin|mr|||Rua Alcaçarias 29|8000-203|União das freguesias de Faro (Sé e São Pedro)|wl|1b6|m|al
+Casa Cozy|mr|||Rua Alcaçarias 31|8000-203|União das freguesias de Faro (Sé e São Pedro)|wm|1b7|m|al
+Montenegro Dreams|ap|||Rua Rua Tomé da Costa 16A R/C DTO|8005-303|Montenegro|11q|13j|m|al
+Martin House|ap|||Rua Rua Luís de Camões 15|8005-259|Montenegro|zi|11x|m|al
+Casa do Largo|ap|||Rua Rua General Humberto Delgado 55 1º dtº|8000-355|União das freguesias de Faro (Sé e São Pedro)|x9|1cu|m|al
+Casa do Miguel|qt|||Rua Rua Alferes Arnaldo Luzia da Silva 9 4º Dtº e Esqº|8000-205|União das freguesias de Faro (Sé e São Pedro)|yw|1ac|m|al
+CB|ap|||Rua Rua Conselheiro Bívar|8000-255|União das freguesias de Faro (Sé e São Pedro)|wl|19j|m|al
+Ria Faro House|ap|||Largo Largo Camões|8000-140|União das freguesias de Faro (Sé e São Pedro)|xk|18h|m|al
+DuBocage|mr|||Rua Rua Bocage 45 r/c|8000-294|União das freguesias de Faro (Sé e São Pedro)|vt|1aq|m|al
+Du Bocage|mr|||Rua Rua Bocage 43|8000-294|União das freguesias de Faro (Sé e São Pedro)|vt|1aq|m|al
+Belmarço|ap|||Rua Rua Manuel Belmarço 21|8000-390|União das freguesias de Faro (Sé e São Pedro)|w0|1ad|m|al
+Faro Downtown Studios|mr|||Rua Rua Filipe Alistão, n.º 32|8000-343|União das freguesias de Faro (Sé e São Pedro)|wn|1a1|m|al

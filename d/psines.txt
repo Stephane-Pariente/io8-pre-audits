@@ -1,13 +1,14 @@
 @psines|37.7|-9.0|pt|Sines
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Sines Sea View Business & Leisure Hotel|h|4|120|Rua Nau São Jerónimo nº 5 e 5 A|7520-315|Sines|1yb|13a
-Pestana Porto Covo Village II|at|4|110|Rua Maria Antónia, n.º 6 - Porto Covo|7520-400|Porto Covo|173|1n1
+Pestana Porto Covo Village II|at|4|110|Rua Maria Antónia, n.º 6 - Porto Covo|7520-400|Porto Covo|173|1n1|
 Hotel Sinerama|ha|3|105|Rua Marquês de Pombal, nº 110|7520-227|Sines|1z4|109
 Porto Covo Praia Hotel & Spa|h|4|95|Rua Joaquim Augusto nº 21|7520-415|Porto Covo|173|1lk
 Pestana Porto Covo Village I|at|4|64|Rua Maria Antónia, n.º 5 - Porto Covo|7520-400|Porto Covo|16w|1ms
 Búzio|h|3|36|Avª 25 de Abril 14|7520-107|Sines|1za|z6
 Hotel Dom Vasco|h|4|27|Rua do Parque, 13|7520-202|Sines|1zn|ym
 Hotel Veleiro|h|3|19|Rua Sacadura Cabral, nº 19|7520-239|Sines|1ys|10j
-Hotel Apartamento Porto Côvo|ha|3|6|Rua Vitalina da Silva Lote 1 e 2|7520-437|Porto Covo|15t|1n5
+Hotel Apartamento Porto Côvo|ha|3|6|Rua Vitalina da Silva Lote 1 e 2|7520-437|Porto Covo|15t|1n5|
 Casa do Médico de São Rafael|h||20|Quinta de S. Rafael 36|7520-266||1yh|11v|o
 Monte da Bemposta|cc||15|Bemposta - Porto Covo|7520-421|Porto Covo|z0|1nv
 Casa Calmar|cc||6|Varzeas de Cima, S/N|7520-437|Porto Covo|1dg|1sc
@@ -23,7 +24,7 @@ Allmar Hostel|ah||||||1yt|10q|o
 Alojamento Zé Inácio|mh||||||15x|1lc|o
 Apartamentos Abelha|mh||||||16u|1nz|o
 Apartamentos Capitão|mh||||||16t|1nv|o
-Calmaria Guest House|mh||||||16k|1ms|o
+Calmaria Guest House|mr||||||16k|1ms|o
 MUTE Porto Covo|mh||||||167|1kz|o
 Origens Hostel|ah|||Rua Serpa Pinto 29|7520-241||1z1|10u|o
 Pensão Abelha|mh||||||15w|1lb|o
@@ -37,3 +38,19 @@ Parque de Campismo São Torpes|cp|3||Estrada Nacional 120, Herdade de Morgavel|7
 Parque de Campismo de Porto Côvo|cp|3||Estrada Municipal 554|7520-437|Porto Covo|16c|1n5|m
 Pé na Areia|ap||||||15x|1lm|mo
 Vale Seco Casinhas da Aldeia|ap||||||1os|2dr|mo
+HABIMAR|mh|||Avenida Domingos Rodrigues Pablo 2|7520-102|Sines||||al
+Flora & Paulo - Restaurante e Alojamento Local, LDA|mh|||Rua Vasco da Gama 38|7520-437|Porto Covo||||al
+Casa do Médico|mh|||Urbanização São Rafael lote 36|7520-266|Sines||||al
+Pensão Residencial Carvalho, Lda|mh|||Rua Gago Coutinho 13|7520-213|Sines||||al
+O LUGAR|mh|||Rua Rua 25 de Abril 7-C 1º|7520-437|Porto Covo||||al
+MUTE|ah|||Rua Rua Farmácia 38|7520-437|Porto Covo||||al
+Manas Slowliving - Sines|mh|||Rua Vasco da Gama 46|7520-243|Sines||||al
+CABRA - Porto Covo|mr|||Campo Monte da Cascalheira|7520-409|Porto Covo|zb|20y|m|al
+Monte dos Binos|mr|||Campo rural|7520-409|Porto Covo|10i|21g|m|al
+Vendinha Palminha|mr|||Estrada Nacional 120|7520-000|Porto Covo|1ab|25d|m|al
+Monte do Altinho|mr|||Caminho  Monte do Altinho|7520-409|Porto Covo|149|21g|m|al
+CASA PARRINHA|mr|||Rua Rua Évora 28|7520-165|Sines|1z2|133|m|al
+Cosy Room|qt|||Rua Rua Álvaro Velho 3|7520-099|Sines|1xy|123|m|al
+HERDADE DO PESSEGUEIRO|mr|||Campo  Ilha do Pessegueiro|7520-421|Porto Covo|109|1ou|m|al
+Casa Amorosa 2|mr|||Caminho  Monte da Amorosa|7520-301|Sines|1ao|249|m|al
+Monte Costa Luz|mr|||Campo Monte Mal Julgado da Colmeia|7520-418|Porto Covo|128|1uo|m|al

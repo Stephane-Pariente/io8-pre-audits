@@ -1,8 +1,9 @@
 @pmontemoronovo|38.4|-8.6|pt|Montemor-o-Novo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Britic|h|3|12|Rua Curvo Semedo, n.os 32, 36 e 36-A, em Montemor-o-Novo|7050-165|Nossa Senhora Do Bispo|1wx|2xb
 Palacete da Real Companhia do Cacau|th||9|Largo Alexandre Herculano, 1.|7050-110|Nossa Senhora Do Bispo|1wp|2y4
 Casa do Lavre|th||5|Rua Machado dos Santos, n.º 1|7050-467|Lavre|2wc|1sp
-Casa do Rossio|th||5|Casa do Rossio|7050-406|Cabrela|1ja|12e
+Casa do Rossio|th||5|Casa do Rossio|7050-406|Cabrela|1ja|12e|
 L'and Vineyards|al|5|75|Est. Nac. 4 - Herdade das Valadas, Apt. 122|7050-031|Nossa Senhora Do Bispo|1w5|2p8
 Hotel Rural Da Ameira|hr|3|60|HERDADE DA AMEIRA APT.163|7050-322|Nossa Senhora Da Vila|1ux|38p
 Sleep & Nature|hr|4|32|Monte do Vagar|7050-463|Lavre|2q3|1tz
@@ -29,3 +30,20 @@ Chalet (nom non renseigné)|ch||||||26z|2j6|mo
 Courela do Moinho|cp|||Azinhaga do Cortiço - Courela do Moinho|7050-616|Ciborro|32c|2vp|m
 EcoVillas do Lavre|cp|||Herdade da Pitamariça de Baixo|7050-636|Cortiçadas De Lavre|2rm|1ep|m
 Monte de Santa Margarida|ap||||||1u9|341|mo
+O SANTOS|mh|||Largo 25 DE ABRIL 10|7050-600|São Cristóvão||||al
+Maria Gertrudes Abrantes Unipessoal, Lda|mh|||1ª Rua Rua do Poço do Paço  34|7050-219|Nossa Senhora do Bispo||||al
+Herdade Mata Ladrões|mh|||Quinta Herdade de Mata Ladrões|7050-401|Silveiras||||al
+MONTE AZUL|mh|||Quinta MONTE DO CORTIÇO|7050-011|Nossa Senhora do Bispo||||al
+Herdade de Rogeus|mh|||Quinta dos Rogeus|7050-340|Nossa Senhora do Bispo||||al
+Mafalda Trindade Soares|mh|||Caminho Municipal Caminho Municipal 1073|7050-006|Nossa Senhora da Vila||||al
+CASA DA AUGUSTA|mh|||Caminho  HERDADE DO FREIXO DO MEIO|7050-705|Foros de Vale de Figueira||||al
+SÃO JOÃO DE DEUS I|mh|||Rua Rua Aviz 94-A 2.º|7050-091|Nossa Senhora da Vila||||al
+SÃO JOÃO DE DEUS III|mh|||Travessa Travessa Machado dos Santos 6 e 6 A 1.º e 2.º|7050-125|Nossa Senhora do Bispo||||al
+SÃO JOÃO DE DEUS II|mh|||Travessa Travessa Machado dos Santos 1 1.º Frente|7050-125|Nossa Senhora do Bispo||||al
+Chaparral Montemor|ah|||Estrada Nacional Estrada Nacional 4|7050-677|Silveiras||||al
+Casa das Letras|mh|||Praça  da República|7050-401|Cabrela|1j8|12e||al
+GIRASOL|mh|||Bairro Bairro Mouzinhos|7050-548|Santiago do Escoural||||al
+MONTE DE STª MARGARIDA II|mh|||Zona OUTEIRO DE SANTA MARGARIDA  RC|7050-001|Nossa Senhora da Vila||||al
+Courela da Azinheira - Country Guesthouse|mh|||Caminho Courela de Santa Comba|7050-461|Nossa Senhora da Vila||||al
+Casa da Malta|mh|||Estrada Nacional Herdade do Freixo do Meio s/n|7050-704|Foros de Vale de Figueira||||al
+Moinho|mh|||Azinhaga do Cortiço s/n|7050-611|Ciborro||||al

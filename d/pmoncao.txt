@@ -1,4 +1,5 @@
 @pmoncao|41.9|-8.6|pt|Monção
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 The Vinea Collection Hotel|h|5|67|Quinta da Porteleira, Estrada de Senrela|4950-030|União Das Freguesias De Ceivães E Badim|19b|1tm
 Hotel Bienestar Termas de Monção|h|4|60|Avnda. das Caldas, s/n|4950-442|União Das Freguesias De Monção E Troviscoso|1di|yq
 Hotel Dom Afonso|h|2|35|Quinta da Caldeira, Lugar da Lavadeira|4950-421|União Das Freguesias De Monção E Troviscoso|1dd|zc
@@ -25,8 +26,16 @@ Quinta da Teimosa|ag||3|Rua João Pereira Caldas,905|4950-104|Cambeses|13g|zn
 Refúgio dos Cregos|cc||3|Caminho dos Cregos|4950-718|Riba De Mouro|11e|246
 Casa Da Corga|cc||2|Lugar da Portela|4950-717|Riba De Mouro|11a|22j
 Casa da Tapada|cc||2|Caminho de Santo António n/668|4950-700|Riba De Mouro|136|20s
-cardenha bessada|cc||2|Branda  santo antonio vale  de  poldros|4950-721|Riba De Mouro|s9|2cb
+cardenha bessada|cc||2|Branda  santo antonio vale  de  poldros|4950-721|Riba De Mouro|s9|2cb|
 Casa Caminho da Ponte|mh||||||12e|244|o
 Casa dos Avós - Vilar Rural Houses|mh|||Rua de Vilar 111|||ws|1y4|o
 Pousada do Sossego|h||||||q6|rk|o
 Solar do Hospital|mh||||||1bk|1qa|o
+Guesthouse 2396|mh|||Estrada Nacional Lugar da Estrada 2396|4950-288|União das freguesias de Mazedo e Cortes||||al
+Hospedaria Muralhas do Miño de: Paula Cristina Alváres da Cunha|mh|||Largo Largo Rosal 45|4950-508|União das freguesias de Monção e Troviscoso||||al
+GUEST HOUSE RAIANO|mh|||Praça Praça Deu-Lá-Deu 34 2º|4950-452|União das freguesias de Monção e Troviscoso||||al
+Anselmo Mendes - Quinta da Torre|mh|||Avenida Avenida Central de Moreira|4950-600|Moreira||||al
+Quim&Zina|mh|||Rua de São Miguel 4|4950-358|União das freguesias de Messegães, Valadares e Sá||||al
+Cruzeiro's Guest House|mh|||Estrada do Rio Mouro 1292|4950-777|União das freguesias de Monção e Troviscoso||||al
+Casa do Barbosa|mh|||Estrada da Igreja 111|4950-045|Barbeita||||al
+Casa do Negrinho|mr|||Rua da Igreja|4950-670|Podame|137|1s1|m|al

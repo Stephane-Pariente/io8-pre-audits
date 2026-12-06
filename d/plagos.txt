@@ -1,4 +1,5 @@
 @plagos|36.9|-8.9|pt|Lagos
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel NH Lagos|h|4|296|Rua Antonio Crisogono Santos|8600-678|São Gonçalo De Lagos|1l6|1q3
 The Ocean Club|at|3|257|Rua Direita n.º 44|8600-160|Luz|1ga|1bf
 Hotel Vila Galé Lagos|h|4|247|Meia Praia|8600-315|São Gonçalo De Lagos|1mz|1tx
@@ -42,13 +43,13 @@ Marina Club I|at|3|18|Marina de Lagos|8600-315|São Gonçalo De Lagos|1mr|1r0
 Hotel Cidade Velha|h|2|17|Rua Dr. Joaquim Tello nº 7|8600-583|São Gonçalo De Lagos|1jv|1r9
 Apartamentos Turisticos Atalaia Sol|at|4|16|Estrada da Atalaia, 1|8600-281|São Gonçalo De Lagos|1ij|1kg
 Apartamentos Turisticos Buganvilia|at|3|15|Albardeira Meia Praia|8600-315|São Gonçalo De Lagos|1oy|1wk
-Solar de Mós Hotel|h|3|15|Rua Santa Casa da Misericórdia de Lagos, Lote 1|8600-621|São Gonçalo De Lagos|1h2|1or
+Solar de Mós Hotel|h|3|15|Rua Santa Casa da Misericórdia de Lagos, Lote 1|8600-621|São Gonçalo De Lagos|1h2|1or|
 Casa Margô|at|3|14|Pç. Luis de Camoes, 16|8600 696|São Gonçalo De Lagos|1ka|1qr
 Quinta Paraíso da Mia|at|3|14|Rua José da Conceição Conde|8600-169|Luz|1gd|1cc
 Boutique Hotel Vivenda Miranda|h|4|13|Rua das Violetas|8600-513|São Gonçalo De Lagos|1fd|1ok
 Hotel Mar Azul|h|2|13|Rua 25 de Abril, 13|8600-763|São Gonçalo De Lagos|1k5|1rb
 Lovely CityScape|h|3|13|Rua Mendonça Pessanha, n.º 39|8600-624|São Gonçalo De Lagos|1jl|1ra
-Via D' Ana - Apartamentos Turísticos|at|3|13|Rua da santa Casa da Misericórdia, Edificio Via Don'Ana R/C, Lagos|8600-621|São Gonçalo De Lagos|1hn|1py
+Via D' Ana - Apartamentos Turísticos|at|3|13|Rua da santa Casa da Misericórdia, Edificio Via Don'Ana R/C, Lagos|8600-621|São Gonçalo De Lagos|1hn|1py|
 Apartamentos Boutique Resort Sol Atlantico|at|3|12|Sitio da Falfeira|8600-308|São Gonçalo De Lagos|1nm|1l9
 Lagos Appartement Resort|at|4|12|Sitio da falfeira|8600-308|São Gonçalo De Lagos|1ni|1lc
 Apartamentos Turisticos Vila Marazul|at|3|10|Estrada do Monte Carapeto|8600-515|São Gonçalo De Lagos|1gc|1ne
@@ -76,7 +77,7 @@ Monte da Casteleja|ag||4|Monte da Casteleja Cx. postal 3002-I Paul Sargaçal|860
 3 Marias|mh|||Rua do Jogo da Bola 8|||1k7|1qe|o
 9ninelives|ah|||Rua Gil Vicente 32|||1jg|1qy|o
 Baia da Luz|h|||Rua Alfredo Nascimento Batista Lt 35|8600-160||1gt|1ch|o
-Bora Dormir|ah|||Rua Conselheiro Joaquin Machado 18|8600-682||1kd|1qu|o
+Bora Dormir|mh|||Rua Conselheiro Joaquin Machado 18|8600-682||1kd|1qu|o
 Boutique Taghostel|ah|||Rua Doutor Faria e Silva 32|8600-998||1km|1r1|o
 Buddha Bee|ah|||Travessa Gil Vicente 12|||1j9|1qv|o
 Bura Surfhouse|ah|||Rua da pedra alcada 15|8600-546||1jp|1n1|o
@@ -90,16 +91,16 @@ Casa Paula Apartments|h|||Rua Miguel Bombarda 23|||1j5|1rs|o
 Casa Zefiro|mh||||||1je|1ra|o
 Casa de Moura|ah|||Rua Cardeal Neto 10|8600-537||1ja|1qo|o
 Casa de São Gonçalo|h|5|||||1jv|1r2|o
-Casinha D’Avó Guesthouse|ah||||||1j6|1qx|o
+Casinha D’Avó Guesthouse|mh||||||1j6|1qx|o
 Cassa D'Ouro Veggie Landhaus|mh||||||1is|15a|o
 Central Hostel Lagos|ah|||Beco do Paiol 8A|||1k6|1qj|o
-City Center Lagos Guest House|h||||||1j8|1r2|o
+City Center Lagos Guest House|ah||||||1j8|1r2|o
 Cloud 9|ah|||Rua Soeiro da Costa 9|||1js|1re|o
-Costa d'Oiro Ambiance Village|h|||Rua da Costa D'Oiro|8600-544||1gk|1r0|o
+Costa d'Oiro Ambiance Village|mh|||Rua da Costa D'Oiro|8600-544||1gk|1r0|o
 Dom Pedro|h||||||1n9|1uq|o
 Estrela da Luz|mh|||Rua Manuel Augusto Alves Catarino|8600-136||1g4|1a5|o
 Good Vibes Holidays|mh|||Estrada do Porto de Mós 29|||1hg|1qd|o
-Guest House Vasco Da Gama|ah||||||1kz|1qt|o
+Guest House Vasco Da Gama|mh||||||1kz|1qt|o
 Home in Portugal|mh||||||1nq|1rq|o
 Iberlagos|h|||Rua Professor Correia Abreu|||1hn|1rv|o
 Inn Seventies|ah||||||1nv|1tm|o
@@ -111,9 +112,9 @@ Lagos Guests B&B|mh|||Estrada do Porto de Mós 42|8600-593||1hn|1qr|o
 Lagos Marina Guest House|mh||||||1nd|1s4|o
 Luz Serviços|h|||Rua Direita 106|8600-160||1h0|1c0|o
 Luz Surfvillage|ah||||||1fh|170|o
-Monte da Bravura Green Resort|h|||Cortifo|8600-077||273|1jk|o
-Ocean'7|ah||||||1l9|1ns|o
-Old Town Hostel|ah|||Rua da Oliveira 70|8600-700||1jp|1qv|o
+Monte da Bravura Green Resort|mh|||Cortifo|8600-077||273|1jk|o
+Ocean'7|mh||||||1l9|1ns|o
+Old Town Hostel|mh|||Rua da Oliveira 70|8600-700||1jp|1qv|o
 Orange3|ah|||Rua Doutor Faria e Silva 55|||1kl|1qy|o
 Palm Villa Estudios|mh||||||1gz|1py|o
 Patrick en hetty|mh||||||1ot|1d8|o
@@ -133,7 +134,7 @@ Vila Mós|h||||||1gk|1n8|o
 Villa Doris Suites|mh|4|||||1h9|1ri|o
 Villa Mar Azul|h||||||1gb|1nb|o
 Villa Monte D'Oiro|mh||||||1o4|1ji|o
-Villas D. Dinis|h||||||1gq|1rd|o
+Villas D. Dinis|mh||||||1gq|1rd|o
 Vivenda Os Santas|mh||||||1vp|1w8|o
 White Butterfly Hostel|ah|||Rua Candido Dos Reis 73|||1jv|1r1|o
 White Sun Hostel|ah||||||1kb|1pg|o
@@ -161,3 +162,245 @@ Parque de Campismo e Caravanismo Orbitur Valverde|cp|4||Estrada da Praia da Luz 
 Quinta do Sol|ap||||||1qq|1um|mo
 Turiscampo|cp|4||E.N. 125,  Km 17, Espiche|8600-147|Luz|1kb|1a3|m
 Vivenda Sol Nascente|ch|||Rua Andorinha-do-Mar 6|8600-315||1pv|1yf|mo
+Marc Mennigmann e Uta Minzberg|mh|||Rua Amendoeira 9A|8600-685|São Gonçalo de Lagos||||al
+Blue Door Lagos|mh|||Rua Rua Ilha de São Miguel 21|8600-694|São Gonçalo de Lagos||||al
+Lucília e Cançado|mh|||Rua Cemitério 34|8600-713|São Gonçalo de Lagos||||al
+Vinyl Flat|mh|||Rua Rua Francisco Moreira Pacheco lt. 128 5º Dt frç. S|8600-592|São Gonçalo de Lagos||||al
+JJ'S Yard|mh|||Rua 5 de Outubro 9|8600-539|São Gonçalo de Lagos||||al
+Quinta do Barco Cheio|mh|||Quinta Barco Cheio Apartado 308|8600-325|São Gonçalo de Lagos||||al
+Casa das Laranjeiras|mh|||Rua Marquês de Pombal 34|8600-753|São Gonçalo de Lagos||||al
+Blue Moon|mh|||Rua Rua 25 de Abril n.º 34 1.º|8600-184|Luz||||al
+João Paulo Oliveira Correia|ah|||Travessa Forno 13 1º|8600-632|São Gonçalo de Lagos||||al
+Carma Maria|mh|||Rua Rua Jogo da Bola n.º 17|8600-717|São Gonçalo de Lagos||||al
+Casa do Pátio|mh|||Rua Rua Soeiro da Costa nº10/12/14|8600-624|São Gonçalo de Lagos||||al
+Casa D. Benta|mh|||Rua Rua Dr. Mendonça n.º 42A 1.º|8600-632|São Gonçalo de Lagos||||al
+Dina Maria dos Santos Pinela|mh|||Travessa Travessa Mineiro n.º 1|8600-634|São Gonçalo de Lagos||||al
+Deluxe Surfhouse Algarve|mh|||Quinta Cama da Vaca, Montinhos da Luz|8600-104|Luz||||al
+Villa Boho|mh|||Urbanização Cerro das Mós Lt. 55|8600-361|São Gonçalo de Lagos||||al
+Casa do João|mh|||Rua Parreiras 13|8600-013|Bensafrim||||al
+Apartamentos Vila Graciosa|mh|||Rua Rua Torre Pequena Lote 18|8600-610|São Gonçalo de Lagos||||al
+Casas Novas Guesthouse|mh|||Rua Rua Dom Manuel I lt 9|8600-556|São Gonçalo de Lagos||||al
+Canavial II Apartments|mh|||Urbanização Canavial Lote A11|8600-513|São Gonçalo de Lagos||||al
+Quinta Panorâmica|mh|||Quinta Panorâmica, Sítio do Pardieiro|8600-000|São Gonçalo de Lagos||||al
+Casa dos Sonhos|mh|||Zona Malhadal|8600-013|Barão de São João||||al
+Dina Guesthouse|mh|||Travessa do Mineiro N.º 1|8600-634|São Gonçalo de Lagos||||al
+Caravela House|mh|||Rua 25 de Abril 8|8600-763|Bensafrim||||al
+Bluewave Guest House|mh|||Rua Rua Moínho do Azeite Lote 35|8600-719|São Gonçalo de Lagos||||al
+Carlos Duarte da Silva Nascimento|mh|||Rua Rua Doutor Alberto Iria lt 38|8600-580|São Gonçalo de Lagos||||al
+Casa Pedrinho|mh|||Rua Ramalhete|8600-163|Luz||||al
+Maria da Graça Café Estrela Rebelo|mh|||Rua Cândido dos Reis 104 A|8600-607|São Gonçalo de Lagos||||al
+sunny house 2|mh|||Rua Doutor António Guerreiro Tello 48 1.º Fr.D|8600-732|São Gonçalo de Lagos||||al
+sunny house 1|mh|||Rua Doutor António Guerreiro Tello 48 Rc Fr.C|8600-732|São Gonçalo de Lagos||||al
+sunny house 3|mh|||Rua Doutor António Guerreiro Tello 48 2.º  E|8600-732|São Gonçalo de Lagos||||al
+Quartos Olinda Teresa|mh|||Rua Rua Lançarote de Freitas 37 1º A|8600-605|São Gonçalo de Lagos||||al
+Casa Fortuna|mh|||Zona Funchal Casa Fortuna|8600-310|São Gonçalo de Lagos||||al
+Jho La|mh|||Beco Leste A 55|8600-140|Luz||||al
+Giuseppe Maria Lucio Schillaci|mh|||Rua Gafaria bl. 2 2º  D|8600-545|São Gonçalo de Lagos||||al
+In seventies|ah|||Rua Marquês Pombal 1 2.º  Fração C|8600-753|São Gonçalo de Lagos||||al
+Ana Paula Estevão João|mh|||Rua Compromisso Marítimo lote B23|8600-564|São Gonçalo de Lagos||||al
+Casa Beachcomber|mh|||Zona Casa Beachcomber, Albardeira|8600-302|São Gonçalo de Lagos||||al
+João Alves|mh|||Beco Frei António da Purificação Lote 8A R/C C|8600-737|São Gonçalo de Lagos||||al
+Ocean View|mh|||Rua Rua Armações de Pesca lt 21|8600-549|São Gonçalo de Lagos||||al
+Zuhair Yousif Hassan|mh|||Travessa da Fábrica 115|8600-175|Luz||||al
+Casa Afonso - Alojamento Local|mh|||Praceta Hernani Correia lt 6|8600-707|São Gonçalo de Lagos||||al
+Vila Azul Azul|mh|||Rua Rua Calheta|8600-154|Luz||||al
+Quinta do Mar da Luz|mh|||Zona Sítio da Cama da Vaca lt 2|8600-104|Luz||||al
+Guest House D. Manuel II|mh|||Rua Rua Dr. Alberto Iria lt 33|8600-580|São Gonçalo de Lagos||||al
+Residências D. Manuel I|mh|||Rua Rua Gago Coutinho lt 35|8600-593|São Gonçalo de Lagos||||al
+Happy Silva House|mh|||Rua Rua Dom Manuel I Lote 10|8600-556|São Gonçalo de Lagos||||al
+Villa Francesa|mh|||Rua Rua Professor Luís de Albuquerque lt 23 r/c|8600-615|São Gonçalo de Lagos||||al
+Vivenda Silva|mh|||Zona  Caixa Postal 667 Q|8600-252|São Gonçalo de Lagos||||al
+Guerreiros Guest House|mh|||Beco Beco José da Glória lt. V25|8600-510|São Gonçalo de Lagos||||al
+Villa Esmeralda|mh|||Estrada Estrada do Porto de Mós, Villa Esmeralda|8600-282|São Gonçalo de Lagos||||al
+Be My Guest|mh|||Rua Rua João Xavier Bloco B-4 3.º Dt.º|8600-574|São Gonçalo de Lagos||||al
+Chez Imaginários|mh|||Rua Rua Alfarrobeiras lt. 42|8600-256|Odiáxere||||al
+Pousada Santa Cruz|mh|||Rua Rua Luís de Azevedo 42|8600-617|São Gonçalo de Lagos||||al
+Casa Münz|mh|||Rua Rua Hermano Seromenho 27|8600-167|Luz||||al
+Salty Life|mh|||Rua Rua Silva Lopes 24 3º A|8600-623|São Gonçalo de Lagos||||al
+Eco-Natura Falcoeira|mh|||Urbanização Urbanização Falcoeira|8600-168|São Gonçalo de Lagos||||al
+Casa Rodrigues|mh|||Rua Vivenda Rodrigues - Caixa Postal 2101 Y|8600-319|São Gonçalo de Lagos||||al
+Casa Sereia|mh|||Rua Rua Dr. Alberto Iria Lote 40 40|8600-281|São Gonçalo de Lagos||||al
+Vista da Marina|mh|||Avenida Avenida Descobrimentos, Edf. Panalgarve 12/13 1º A|8600-645|São Gonçalo de Lagos||||al
+Villa Rego|mh|||Urbanização Urbanização Alto dos Montinhos lt. 5|8600-123|São Gonçalo de Lagos||||al
+Casa Estibordo|mh|||Rua Rua Camilo Castelo Branco 2|8600-535|São Gonçalo de Lagos||||al
+Golf and Beach - Bed and Breackfast|mh|||Rua Porto de Mós - Rua Pêro Escobar Lote 101 1º C|8600-282|São Gonçalo de Lagos||||al
+Terraço do Solar|mh|||Rua Rua Figueira 2|8600-515|São Gonçalo de Lagos||||al
+The Ocean Spirits|mh|||Zona  Alagoas|8600-101|São Gonçalo de Lagos||||al
+Iguana GuestHouse|mh|||Rua Rua Gil Vicente 26|8600-596|São Gonçalo de Lagos||||al
+Casa Timothy|mh|||Rua Rua Doutor Francisco Sá Carneiro Lote 1 2.º frt B|8600-581|São Gonçalo de Lagos||||al
+Casa Da Falfeira BNB Guesthouse|mh|||Zona Falfeira|8600-308|São Gonçalo de Lagos||||al
+Casa Habiba|mh|||Rua Rua Regimento de Infantaria 33 Lt 73|8600-569|São Gonçalo de Lagos||||al
+Saraiva's Guest House|mh|||Rua Rua Coronel Raul Frederico Rato Lote 13|8600-542|São Gonçalo de Lagos||||al
+Casa Sousa|mh|||Rua Rua Dona Maria Júdice Biker de Canhete lote 11|8600-376|São Gonçalo de Lagos||||al
+Quinta das AVES|mh|||Quinta Quinta das AVES, Sítio ad Torre|8600-256|Odiáxere||||al
+Pacheco's Guesthouse|mh|||1ª Rua Rua dos Açores  lt 9 r/c, esq.º fração E|8600-723|São Gonçalo de Lagos||||al
+Porto de Mós Residence|mh|||Urbanização Urbanização Canavial A27|8600-513|São Gonçalo de Lagos||||al
+Casa Bárbara|mh|||Praceta Praceta Hernani Correia Lote 10|8600-707|São Gonçalo de Lagos||||al
+Casa Vera Cruz|mh|||Rua Rua Diamantino José Furtado Franco lt. 26|8600-376|São Gonçalo de Lagos||||al
+Muralha House|mh|||Rua Rua Jogo da Bola 37|8600-717|São Gonçalo de Lagos||||al
+Villa Salama|mh|||Rua Rua Alecrim 10|8600-127|Luz||||al
+Casa Moinho de Vento|mh|||Rua Rua Abel Figueiredo Luís Lote 240|8600-359|São Gonçalo de Lagos||||al
+Casa do Paulo|mh|||Largo Largo Quartéis 6 1.º e 2.º|8600-662|São Gonçalo de Lagos||||al
+Vivenda os Silvas|mh|||Zona  Sítio os Cascalhos|8600-252|São Gonçalo de Lagos||||al
+Casa  Dona Augusta|mh|||Rua Rua Doutor Faria e Silva 53 R/C Fr C|8600-734|São Gonçalo de Lagos||||al
+Villa Algarve|mh|||Urbanização Recantos de Burgau 8|8600-120|São Gonçalo de Lagos||||al
+Casa do Paço|mh|||Rua Rua Professor Luís de Azevedo 43|8600-617|São Gonçalo de Lagos||||al
+Casa Antiga|mh|||Rua Rua João Bonança N.º 32|8600-598|São Gonçalo de Lagos||||al
+Quinta Bonita, Lda.|mh|||Zona  Matos Morenos, Quatro Estradas, Quinta Bonita|8600-115|Luz||||al
+9NINELIVES HOSTEL|ah|||Rua Rua Gil Vicente 32 1º|8600-596|São Gonçalo de Lagos||||al
+Casa Mariazinha|mh|||Rua Rua Dona Filipa de Lencastre lote 9|8600-111|Luz||||al
+Apartamento Sousa|mh|||Rua Rua Jogo da Bola 48 a 52 1º dt|8600-717|São Gonçalo de Lagos||||al
+Vila Apartamento Estrela|mh|||Rua Rua Coronel Lázaro de Almeida Corte Real Lote 43|8600-541|São Gonçalo de Lagos||||al
+Casa Cristina|mh|||Beco Beco José da Glória Lote V-24|8600-510|São Gonçalo de Lagos||||al
+Casa Guerreiro|mh|||Urbanização Urbanização Alto dos Montinhos Lote 7|8600-123|São Gonçalo de Lagos||||al
+Chez Viegas 2|mh|||Rua Rua Peixeiros 40|8600-728|São Gonçalo de Lagos||||al
+Top Cliff Villa|mh|||Rua Moinho da Encarnação S/N|8600-120|Luz||||al
+Casa das Palmeiras|mh|||Rua Rua Regimento de Infantaria 33 Lote 64|8600-569|São Gonçalo de Lagos||||al
+Good Vibes - Lagos Guest House|mh|||Rua Rua Doutor Mendonça 29 1º|8600-586|São Gonçalo de Lagos||||al
+The Ocean Apartment|mh|||Urbanização Urbanização Aromas de Burgau Lt 2 Nuc 2 1º  Frç P|8600-191|São Gonçalo de Lagos||||al
+Belo Horizonte|mh|||Urbanização Belo Horizonte Lt.1|8600-302|São Gonçalo de Lagos||||al
+Casa Mira|mh|||Zona  Sítio do Malhadal  Vivenda|8600-013|Barão de São João||||al
+Domus Solis|mh|||Rua Rua José D'Abreu Pimenta 66 Vivenda|8600-361|São Gonçalo de Lagos||||al
+Olive Hostel|ah|||Rua Rua Oliveira 67 1º esquerdo|8600-700|São Gonçalo de Lagos||||al
+Casa Vistabaía|mh|||Rua Rua José Filipe Fialho lt. 14|8600-603|São Gonçalo de Lagos||||al
+Barreira 2|mh|||Rua Rua Barreira 30 32|8600-687|São Gonçalo de Lagos||||al
+Top City|ah|||Rua Rua Mendonça Pessanha 27/29|8600-607|São Gonçalo de Lagos||||al
+St James 402|mh|||Urbanização St James, Apartamento 402 4 R/C||Luz||||al
+Carole Privado Room|mh|||Rua Rua Hospital São João de Deus Bl.A,Lt.B9 r/c direito|8600-716|São Gonçalo de Lagos||||al
+Casa Shaz|mh|||Rua Rua Gil Vicente 40 rc; 1º|8600-596|São Gonçalo de Lagos||||al
+Casa Shaz II|mh|||Rua Rua Gil Vicente 40 2º|8600-596|São Gonçalo de Lagos||||al
+Casa Lua|mh|||Urbanização  Urbanização Encosta do Sol Lote 8 r/c e 1º|8600-120|Luz||||al
+Belch1952|mh|||Urbanização Urb. Monte do Funchal - Casa Álamo - Apartado 711 Lote 4|8600-310|São Gonçalo de Lagos||||al
+Andorinha Guesthouse|mh|||Praceta Praceta Doutor António Henrique Balte 28 r/c esquerdo|8600-527|São Gonçalo de Lagos||||al
+Casa "SOL"|mh|||Rua Rua Almirante Pinheiro de Azevedo Lt 26|8600-531|São Gonçalo de Lagos||||al
+Monte dos Sabores|mh|||Zona Sitío da Benafanina|8600-250|Odiáxere||||al
+Casinha Sousa|mh|||Rua Rua Jogo da Bola 19|8600-717|São Gonçalo de Lagos||||al
+Casa Sãozinha|mh|||Praça Praça Poder Local Lt.3 R/c Esq.|8600-524|São Gonçalo de Lagos||||al
+Água de Sonho|ah|||Rua Rua Parreiras 2-4 1º|8600-069|Bensafrim||||al
+Giotto 1|mh|||Rua Rua José António Ferreira Brak Lamy Lt 3 4.º E|8600-773|São Gonçalo de Lagos||||al
+Safari Beach Guest House|mh|||Rua Rua Torraltinha V47|8600-549|São Gonçalo de Lagos||||al
+Quinta da Liberdade Casa Grande|mh|||Quinta Quinta da Liberdade|8600-119|Luz||||al
+Casa Amado|mh|||Rua Rua Abrótea 3 1º|8600-684|São Gonçalo de Lagos||||al
+Flo House|mh|||Rua Rua Hospital São João de Deus 20 3º Esquerdo|8600-716|São Gonçalo de Lagos||||al
+Cantinho Dourado|mh|||Beco Beco Gigante Lt. 36 R/c E|8600-508|São Gonçalo de Lagos|1gk|1r9||al
+AP Garden|mh|||Travessa Travessa 1º de Maio 4 2º|8600-772|São Gonçalo de Lagos||||al
+Guest House Lovely Swan|mh|||Rua Rua Jogo da Bola 21|8600-717|São Gonçalo de Lagos||||al
+Lemon Tree Guest house|mh|||Rua Rua Pintor Falcão Trigoso 17|8600-610|São Gonçalo de Lagos||||al
+Rossio Solmar|mh|||Largo Largo Rossio de São João Batista - Est. Nacional 120 19 1º Fr B|8600-664|Bensafrim||||al
+Casa Alegria|mh|||Rua Rua Cemitério 13-15|8600-713|São Gonçalo de Lagos||||al
+Villa Fonte Coberta|mh|||Avenida  Fonte Coberta|8600-309|São Gonçalo de Lagos||||al
+Residência Lita|mh|||Rua Rua Jogo da Bola 61|8600-717|São Gonçalo de Lagos||||al
+BOWEN Luxury Suites|mh|||Rua Rua Amendoeira 47|8600-685|São Gonçalo de Lagos||||al
+Microcosmo Art House|mh|||Travessa Travessa do Cotovelo n.º 3|8600-631|São Gonçalo de Lagos||||al
+BELA VISTA 98|mh|||Urbanização Urbanização Bela Vista 98|8600-184|Luz||||al
+Casa da Ladeira Branca Guest House|mh|||Estrada Estrada Ladeira Branca - Casa da Ladeira Branca|8600-313|São Gonçalo de Lagos||||al
+Cozy Family Studio|mh|||Estrada Estrada Porto de Mós lt 2|8600-513|São Gonçalo de Lagos||||al
+Ponta da Piedade Boarwalk Endpoint|mh|||Rua Rua Vinha Lt. 32|8600-544|São Gonçalo de Lagos||||al
+Casa Celeste|mh|||Rua Rua Frei António da Purificação Lt. 8A R/c B|8600-737|São Gonçalo de Lagos||||al
+Sol e Praia|mh|||Rua Rua Jogo da Bola 18 r/c|8600-717|São Gonçalo de Lagos||||al
+Casa Creativa|mh|||Rua Rua Laranjeira 10A|8600-697|São Gonçalo de Lagos||||al
+Guesthouse New Village|mh|||Rua Rua António Crisógno dos Santos 13|8600-678|São Gonçalo de Lagos||||al
+Vi Mar|mh|||Rua Rua da Oliveira 11|8600-700|São Gonçalo de Lagos||||al
+Mer e Luz|mh|||Rua Rua Escola Primária, Edif. Pedras Brancas Apart.505 4º FR.BE|8600-155|Luz||||al
+Nature Guesthouse|mh|||Rua Rua José Filipe Fialho Lote 15|8600-603|São Gonçalo de Lagos||||al
+Alojamento Bicas|mh|||Rua Rua Ilha Terceira 17 1.º dto|8600-696|São Gonçalo de Lagos||||al
+Casa Malaquias|mh|||Travessa Travessa das Almas 5 r/c C Fração S|8600-630|São Gonçalo de Lagos||||al
+Estrela Stays|mh|||Rua Rua Joaquim Victor Correia Valarinho 4|8600-599|São Gonçalo de Lagos||||al
+Casa Duarte|mh|||Travessa Travessa do Paço 8|8600-635|São Gonçalo de Lagos||||al
+Dona Ana Guest House|mh|||Rua Rua Doutor Alberto Iria Lt.19|8600-580|São Gonçalo de Lagos||||al
+Casa do Mar|mh|||Rua Rua Oliveira 71|8600-700|São Gonçalo de Lagos||||al
+Casa Jardim da Cidade|mh|||Rua Rua Compromisso Marítimo N. V 50|8600-564|São Gonçalo de Lagos||||al
+Best Guest Residence|ah|||Rua Rua Dom Manuel I 21|8600-556|São Gonçalo de Lagos||||al
+Lalitana Town House|mh|||Rua Rua Doutor Joaquim Tello 13 1º|8600-583|São Gonçalo de Lagos||||al
+Casa da Tichica|mh|||Rua Rua Professor Luís de Azevedo 24|8600-617|São Gonçalo de Lagos||||al
+New Dawn's Guesthouse|mh|||Rua Rua Taxistas 33/34|8600-579|São Gonçalo de Lagos||||al
+Banana Beach House|ah|||Estrada Estrada Ponta da Piedade 23 R/C Frç. A|8600-512|São Gonçalo de Lagos||||al
+Iberlagos 226|mh|||Rua Rua Professor Correia Abreu  Bloco J 51 a 62 2º apt 226|8600-613|São Gonçalo de Lagos||||al
+Aquazul J|mh|||Travessa Travessa Aquazul Bloco A 1 3º Esquerdo|8600-619|São Gonçalo de Lagos||||al
+Little Break Guest House|mh|||Rua Rua Marreiros Netto 9  1º  9|8600-754|São Gonçalo de Lagos||||al
+Palm View Guesthouse|ah|||Urbanização  Monte de Lemos Lote 8|8600-117|Luz||||al
+SolemCabana Social Club|mh|||Rua Rua Costa D'Oiro Lote 28|8600-544|São Gonçalo de Lagos||||al
+Abeirasol 35B|mh|||Rua Costa D'Oiro|8600-544|São Gonçalo de Lagos||||al
+Quinta da Madrugada|mh|||Rua Montinhos da Luz 673 D|8600-120|Luz||||al
+Casa Oliver|mh|||Estrada Biker 15 1º C|8600-514|São Gonçalo de Lagos||||al
+Vila Glória|mh|||Zona Sítio da Quinta da Queimada, Vila Glória CXPost214A|8600-256|Odiáxere||||al
+Mar-Guest House|mh|||Travessa Mar 11|8600-633|São Gonçalo de Lagos||||al
+Rockscholl - AL|mh|||Rua Mercado de Levante|8600-718|São Gonçalo de Lagos||||al
+Room-4-You|mh|||Rua Miguel Bombarda 56|8600-608|São Gonçalo de Lagos||||al
+Casa dos Passarinhos|mh|||Rua Conselheiro Joaquim Machado 13 1º|8600-682|São Gonçalo de Lagos||||al
+Casa das Praias|mh|||Rua José Filipe Fialho Lote 3|8600-603|São Gonçalo de Lagos||||al
+Casa Terrace|mh|||Praceta João Costa Reis Lote 4 A 3º S|8600-774|São Gonçalo de Lagos||||al
+Casa Lillet|mh|||Rua Cândido dos Reis 50 1º|8600-681|São Gonçalo de Lagos||||al
+Chilling|mh|||Rua Alexandre Herculano Lote V36|8600-530|São Gonçalo de Lagos||||al
+Made-4-you|mh|||Rua Miguel Bombarda 33|8600-608|São Gonçalo de Lagos||||al
+Lote 50|mh|||Urbanização Quinta da Boavista 50|8600-281|São Gonçalo de Lagos||||al
+Casa Romana|mh|||Rua Nossa Senhora Luz, Urb. Mata Porcas Lote 6|8600-113|Luz||||al
+Bella & Gordinho|mh|||Rua Francisco Velhinho Correia, Urb. Porto de Mós Lote 9|8600-365|São Gonçalo de Lagos||||al
+CASA DAS BANANAS|mh|||Rua Doutor Alberto Iria Lt.16|8600-580|São Gonçalo de Lagos||||al
+DRIGO CENTER HOUSE|mh|||Travessa do Mineiro 4|8600-634|São Gonçalo de Lagos||||al
+THE17HOSTEL|ah|||Rua Lançarote de Freitas 32|8600-605|São Gonçalo de Lagos||||al
+Aurora Sol|mh|||Estrada Municipal 537 Lt.16|8600-148|Luz||||al
+Casa 42|mh|||Rua Capitão Francisco da Silva Rijo / Rua da Praça 7 / 42|8600-013|Barão de São João||||al
+DBV Solar & Guesthouse|ah|||Rua António Crisógno dos Santos 60|8600-678|São Gonçalo de Lagos||||al
+Lagos Suite|mh|||Rua da Pedra Alçada 6|8600-546|São Gonçalo de Lagos||||al
+Herdade do Castanheiro|mh|||Zona Vale das Canas, Castanheiros R/c B|8600-069|Bensafrim||||al
+VILLA 46 - HOSTEL DA MIA|ah|||Rua Almirante Pinheiro de Azevedo 46|8600-531|São Gonçalo de Lagos||||al
+Casa Mazulis|mh|||Rua das Rolas|8600-212|Luz||||al
+Casinha Antiga|mh|||Rua Miguel Bombarda Lt.4, n.º7|8600-608|São Gonçalo de Lagos||||al
+Casa Luz|mh|||Urbanização Monte de São Pedro Lote 31|8600-116|Luz||||al
+Aura coliving|mh|||Travessa das Almas 5 R/C A|8600-630|São Gonçalo de Lagos||||al
+Casa Bwiti|mh|||Rua Hermano do Nascimento Batista 71|8600-358|São Gonçalo de Lagos||||al
+Home4U Meia Praia|mh|||Rua Fernando Namora, Urbanização do Pinhal da Meia Praia, Bloco C 1|8600-315|São Gonçalo de Lagos||||al
+Casa da Azenha|mh|||Rua da Azenha 20|8600-250|Odiáxere||||al
+Zawaia Studios|mh|||Rua Doutor António Guerreiro Tello 28|8600-732|São Gonçalo de Lagos||||al
+Lagos - Town nest|mh|||Rua dos Alegretes 14|8600-724|São Gonçalo de Lagos||||al
+Casa do Pintor|mh|||Rua Professor Luís de Azevedo 45 e 47 R/C,1º, 2º|8600-617|São Gonçalo de Lagos||||al
+Topfloor 48|mh|||Rua 5 de Outubro 48|8600-539|São Gonçalo de Lagos||||al
+Casa Arimia|mh|||Rua Cândido Guerreiro 14|8600-536|São Gonçalo de Lagos||||al
+Sunny Walls Lagos|mh|||Rua Cândido dos Reis 121 1.º|8600-681|São Gonçalo de Lagos||||al
+Villa Tina|mh|||Rua do Regimento de Infantaria 33 69|8600-569|São Gonçalo de Lagos||||al
+MDL.1|mh|||Estrada Municipal 537, Montinhos da Luz  Lt. 1|8600-123|Luz||||al
+Casa das Ondas|mh|||Rua Marechal Furtado 21|8600-752|São Gonçalo de Lagos||||al
+A cabana|mh|||Zona Ranzina - Casa Luba Cx. Postal 2062-B|8600-117|Luz||||al
+Cerro das Mós 235|mh|||Rua Abel Figueiredo Luís Lote 235|8600-359|São Gonçalo de Lagos||||al
+Quinta das Nespereiras|mh|||Zona Achadas|8600-250|Odiáxere||||al
+Casa dos Arcos Beach Villa|mh|||Alameda Doutor Armando Soares Ribeiro, Casa dos Arcos  1º|8600-500|São Gonçalo de Lagos||||al
+Villa Gaspar Lagos|mr|||Rua Aristides de Sousa Mendes 44|8600-302|São Gonçalo de Lagos|1p0|1to|m|al
+Quinta Sophia|mr|||Zona Casa Almanchar - Meia Praia|8600-315|São Gonçalo de Lagos|1pq|1xu|m|al
+ROBERT BORGSTROM|mr|||Rua Aristides Sousa Mendes 9|8600-302|São Gonçalo de Lagos|1oj|1t9|m|al
+Boas Férias Bl 5, 1.º O|ap|||Rua Rua Joaquim Francisco Rijo Cardeira da Silva Lote 2 Bloco 5 1.º O|8600-299|São Gonçalo de Lagos|1mn|1sg|m|al
+Casa Oliveira|mr|||Quinta monte da charneca|8600-018|Barão de São João|1rk|10j|m|al
+Casa Ameixeira|mr|||Quinta monte da charneca|8600-018|Barão de São João|1rn|10m|m|al
+Casa Sarah|mr|||Rua Rua Aristides de Sousa Mendes Lt.12|8600-302|São Gonçalo de Lagos|1oj|1tg|m|al
+Casa da Laranjeira|mr|||1ª Rua Monte da Charneca, Barão de São João|8600-018|Barão de São João|1rm|10m|m|al
+Apartamento na Praia da Luz T2|ap|||Rua Rua Luz Bay Club 40G|8600-192|Luz|1h1|1cs|m|al
+Kalais|ap|||Rua Rua Caravelas - Encosta da Marina Lote 1 1º Esqº|8600-298|São Gonçalo de Lagos|1n1|1ri|m|al
+Casa Laranja|ap|||Urbanização Urbanização Aromas de Burgau Lote 1 r/c F|8600-191|Luz|1d6|yt|m|al
+Casa da Amendoeira|mr|||1ª Rua Casa da Amendoeira, Monte da Charneca, Barao de S.Joao|8600-018|Barão de São João|1rl|10k|m|al
+APartamento meia praia|ap|||1ª Rua gomes vinagre 5a 1º frt|8600-315|São Gonçalo de Lagos|1m9|1se|m|al
+São José|ap|||Rua  Urb. Caliças  Lt. 1 1º C|8600-304|São Gonçalo de Lagos|1p4|1tk|m|al
+Casa Barbara|ap|||Rua Rua Gil Leonel Bl C Lote 16 2º Fr X|8600-315|São Gonçalo de Lagos|1me|1s6|m|al
+Albardeira 71|ap|||Estrada Estrada Albardeira 7 1º|8600-302|São Gonçalo de Lagos|1n8|1qq|m|al
+Apartment in the Marine of Lagos|ap|||Urbanização Urbanização Marina de Lagos lt 14 piso 1 fração AD|8600-315|São Gonçalo de Lagos|1mx|1r1|m|al
+Sonho 223|ap|||Rua Rua Quinta do Landeiro Lote 2 2º Apart.223|8600-302|São Gonçalo de Lagos|1oe|1ri|m|al
+Sonho 204|ap|||Rua Rua Quinta do Landeiro Lote 2 r/c Apart. 204|8600-302|São Gonçalo de Lagos|1oe|1rj|m|al
+Casa dos Sonhos - Dream House|mr|||Travessa Travessa Grão Mestre Lote 23|8600-120|Luz|1cp|105|m|al
+Lucas House 4 Palmeiras Apartment|qt|||Rua Rua Senhora Loreto 9 1.º C|8600-683|São Gonçalo de Lagos|1ld|1pl|m|al
+Encosta da Marina|ap|||Rua Rua Naus Lote 9 2º Frente Fração H|8600-298|São Gonçalo de Lagos|1mt|1rh|m|al
+Convento Apartment|ap|||Rua Rua Convento S. Francisco, nº 2, Bloco B, 1º C B 1 C|8600-683|São Gonçalo de Lagos|1l8|1pn|m|al
+Casa Florence|ap|||Rua Rua Naus lt. 9 Rc. Esq|8600-298|São Gonçalo de Lagos|1mt|1ri|m|al
+Rua das Naus - Lote 15|ap|||Rua Rua Naus lote 15||São Gonçalo de Lagos|1mt|1rq|m|al
+Luz Bay - Beach and Pool - by LovelyStay|ap|||Rua  Luz Bay Club Lote 40F|8600-101|Luz|1h2|1ct|m|al
+Casa Dias|ap|||Rua Rua Cooperativa de Habitação Chesgal Lt.4 Rc A|8600-781|São Gonçalo de Lagos|1kd|1o9|m|al
+VASCO DA GAMA I|ap|||Urbanização  Marina de Lagos - Edif. Vasco da Gama, Lote 1 Bloco A 1/2 1 Esq|8600-780|São Gonçalo de Lagos|1mw|1q7|m|al
+Vila da Luz|qt|||Rua Rua Rolas  Lt.67 A|8600-212|Luz|1gn|16n|m|al
+Paraiso da Luz 10|mr|||Rua Rua Inês da Conceição Conde lote 10|8600-214|Luz|1fo|199|m|al
+Apartamento Lagos|ap|||Rua Rua Maria Helena Vieira da Silva Lote 3 Piso 1 Apt. F|8600-780|São Gonçalo de Lagos|1nu|1rb|m|al
+FIG TREE|ap|||Rua Rua Doutor Francisco Vito de Mendonça Corte Real 2 R/C B|8600-642|São Gonçalo de Lagos|1ip|1qz|m|al
+Condominio do Mar Apartment|ap|||Rua Rua Cel. Cardeira da Silva, Vila Anica, Qta Cardeira, Lt 2, A, 1º Cave C A Cave C|8600-315|São Gonçalo de Lagos|1mm|1s4|m|al
+Naus House|ap|||Rua Rua Naus 10 1 FRT|8600-298|São Gonçalo de Lagos|1ms|1ri|m|al
+Casa da Luz 18 C|ap|||Rua Rua Cotovias Lt.18 Rc  C|8600-212|Luz|1g7|15x|m|al
+Apartamento Moraru|ap|||Rua Rua Caravelas Lt.3  R/c Frt.|8600-298|São Gonçalo de Lagos|1n0|1rn|m|al
+Casa Alma|mr|||Urbanização Vila do Infante, Rua Ramalho Ortigão Lote 8|8600-250|Odiáxere|1qg|1vg|m|al
+3 MARIAS|ap|||Travessa da Trindade 2 4 frente|8600-629|São Gonçalo de Lagos|1ij|1r2|m|al
+Casa Vista Mar|ap|||Rua Al Berto Lote 1B 1º Fracção B|8600-302|São Gonçalo de Lagos|1p5|1th|m|al

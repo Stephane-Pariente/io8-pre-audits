@@ -1,4 +1,5 @@
 @pceloricodebasto|41.2|-8.2|pt|Celorico de Basto
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lam Hotel Celorico de Basto|h|4|42|Rua dos Combatentes do Ultramar, nº100|4890-293|União Das Freguesias De Britelo, Gémeos E Ourilhe|1hj|1ig
 Casa Do Campo - Emp. Turisticos Lda.|th||10|Molares|4890-140|União Das Freguesias De Veade, Gagos E Molares|1n5|1mi
 Casa de Canedo|th||10|Casa de Canedo - Rua do Abelheiro de Baixo, 110|4890-148|União Das Freguesias De Canedo De Basto E Corgo|1vy|1u1
@@ -10,15 +11,34 @@ Quinta das Escomoeiras|cc||9|Lourido - Arnóia|4890-055|Arnóia|144|1jn
 Camélias de Basto - Casa do Tanque|cc||8|Rua de Nossa Senhora de Oliveira|4890-165|Codeçoso|12u|1d8
 Camélias de Basto - Turismo Rural (Casa da Boavista)|cc||7|Rua da Boavista, n.º 86|4890-284|União Das Freguesias De Britelo, Gémeos E Ourilhe|1id|1jz
 Camélias de Basto - Casa da Caneleira|cc||6|Rua de Nossa Senhora de Oliveira|4890-165|Codeçoso|12d|1d8
-SEIXOMIL Casa de Campo Boutique Design|cc||6|Rua de seixomil 51|4890-291|União Das Freguesias De Britelo, Gémeos E Ourilhe|1g2|1lj
+SEIXOMIL Casa de Campo Boutique Design|cc||6|Rua de seixomil 51|4890-291|União Das Freguesias De Britelo, Gémeos E Ourilhe|1g2|1lj|
 Casa do Pojalho|ag||5|Casa do Pojalho - Caçarilhe|4890-126|União Das Freguesias De Caçarilhe E Infesta|1sf|15g
 Quinta dos Mouras|cc||5|Rua de Carcavelos, 608 Celorico de Basto|4890-394|União Das Freguesias De Caçarilhe E Infesta|1hx|16m
 Casa do Rio, 4890|cc||4|Rua do Rio, 1184|4890-529|União Das Freguesias De Carvalho E Basto (Santa Tecla)|1dw|14o
 A Casa dos Avós|cc||3|Calçada do Fojo|4890-027|Arnóia|1bd|1dd
 Casa Além Do Rio|cc||3|Rua Além do Rio, nº 400|4890-363|União Das Freguesias De Britelo, Gémeos E Ourilhe|1g1|1gb
-Casa de Mosqueiros|mh||||||1el|1n2|o
+Casa de Mosqueiros|mr||||||1el|1n2|o
 Pousada da Juventude de Celorico de Basto|ah||||||1f5|1jk|o
 Quinta da Chouza|h||||||1ot|1nj|o
-Quinta do Alto|mh||||||1bf|1eg|o
+Quinta do Alto|mr||||||1bf|1eg|o
 Casa do Sol - A Exclusive peaceful place in Nature|ap||3|Rua Cerrado do Barreiro 127|4890-397||1ji|150|mo
 Solar do Marau|ch||||||1uk|1hc|mo
+Casas do Eido|mh|||Rua Rua Fonte Coberta 472|4890-417|União das freguesias de Veade, Gagos e Molares|1p4|1hp||al
+Quinta da Fontina Restauração Ldª|mh|||Rua Rua Fontinha 412|4890-104|Borba de Montanha||||al
+Residencial Martins|mh|||Rua Rua Rodrigues de Freitas 264|4890-235|União das freguesias de Britelo, Gémeos e Ourilhe||||al
+Casa da Corredoura|mh|||Rua do Paço|4890-234|Arnóia||||al
+Casas das Vinhas|mr|||Rua Nossa Senhora Oliveira|4890-177|Codeçoso|12g|1d9|m|al
+Casa de Chão Ferreira|mr|||Rua Silvares 434|4890-158|União das freguesias de Carvalho e Basto (Santa Tecla)|1fo|128|m|al
+Casa das Abegoarias|mr|||Largo Largo Mosteiro 6|4890-036|Arnóia|1ce|1fi|m|al
+Quinta da Bouça|mr|||Rua Rua Sampaio 170|4890-182|União das freguesias de Canedo de Basto e Corgo|1vn|1li|m|al
+Casa Flor do Campo|mr|||Travessa Travessa Eido 41|4890-141|União das freguesias de Canedo de Basto e Corgo|1vq|1ta|m|al
+Quinta da Chousa|mr|||Rua Rua da Aldeia 145|4890-416|União das freguesias de Veade, Gagos e Molares|1op|1nh|m|al
+Quinta da Quelha|mr|||Rua da Quelha 451|4890-344|União das freguesias de Veade, Gagos e Molares|1qy|1j0|m|al
+Casa da Viúva|mr|||Rua Rua Fonte Coberta 652 B|4890-417|União das freguesias de Veade, Gagos e Molares|1p3|1hr|m|al
+Casa de Barreiros|mr|||Rua Rua Barreiros|4890-506|Ribas|1xa|19i|m|al
+Casa do Pioledo|mr|||Rua Rua Soutelo 1514|4890-506|Ribas|1vr|15z|m|al
+Casa do Outeirinho|mr|||Rua Rua Agilde 372|4615-813|Agilde|18r|o5|m|al
+Casa da Lage|mr|||Rua Rua Laje 37|4890-371|União das freguesias de Britelo, Gémeos e Ourilhe|1gk|1fe|m|al
+Casa da Anta Grande|mr|||Rua Rua Anta Grande 68|4890-548|Basto (São Clemente)|23c|16o|m|al
+Burra Velha|mr|||Largo Largo Escola 14|4890-548|Basto (São Clemente)|23f|176|m|al
+VILLA SEARA|mr|||Caminho Souto|4890-548|Basto (São Clemente)|22x|16y|m|al

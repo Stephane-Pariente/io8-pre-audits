@@ -1,4 +1,5 @@
 @pcantanhede|40.2|-8.9|pt|Cantanhede
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Cantanhede Coimbra|h|3|66|Av. Comandante Xavier Gomes da Gama, nº 1|3060-209|Cantanhede|14m|2fp
 Arcada Hotel|h|2|64|AVENIDA DOM JOÃO GARCIA BACELAR Nº 1012|3060-704|Tocha|th|13x
 Casa Fonte Nova|cc||4|Rua Fonte Nova n 82|3060-284|União Das Freguesias De Covões E Camarneira|1rg|28s
@@ -7,3 +8,6 @@ Casa da Eira da Avó Lucinda|mh||||||1my|2m4|o
 Marialvas Park Hotel|h||||||14n|2fr|o
 Moradia Alegre|mh|||Rua de Arazede 412|3060-712||vo|157|o
 Parque de Campismo Municipal da Praia da Tocha|cp|3||Parque de Campismo Municipal da Praia da Tocha|3060-691|Tocha|z2|go|m
+Porta 86|mh|||Rua Marquês Pombal 86|3060-185|Cantanhede||||al
+Lugar do Ourives|mh|||Rua Farmácia 16|3060-318|Febres||||al
+LATITUDE GUEST HOUSE|mh|||Rua Padre Américo 5  fração A|3060-186|Cantanhede||||al

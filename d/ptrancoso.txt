@@ -1,4 +1,5 @@
 @ptrancoso|40.6|-7.5|pt|Trancoso
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Turismo de Trancoso|h|4|53|Rua Professora Irene Avilez|6420-227|União Das Freguesias De Trancoso (São Pedro E Santa Maria) E Souto Maior|1cj|14c
 Solar Sampaio e Melo|th||10|Largo Doutor Eduardo Cabral n.º3|6420-053|União Das Freguesias De Trancoso (São Pedro E Santa Maria) E Souto Maior|1du|15s
 Figuras Mágicas|h||16|Rua Aquilino Ribeiro 7|||1bh|14s|o
@@ -11,4 +12,10 @@ Casa Dos Palhais|cc||3|AVENIDA DO POCINHO-BENVENDE/PALHAIS|6420-521|Palhais|1lr|
 Trancoso Ecohouse|ag||3|Lugar de Chães, Courelas|6420-586|União Das Freguesias De Trancoso (São Pedro E Santa Maria) E Souto Maior|197|16p
 Casa do Padre|cc||2|Vilares|6420-793|União Das Freguesias De Vilares E Carnicães|xj|1lr
 Residencial Dom Dinis|h||||||1e4|158|o
-Residencial São Bartolomeu|h||||||1bl|14h|o
+Residencial São Bartolomeu|mh||||||1bl|14h|o
+Alojamento Local D. Dinis|mh|||Avenida Av. da República 10|6420-140|União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior|1e4|159||al
+Quinta da Tapadinha|mh|||Estrada Nacional Estrada Nacional 229-1|6420-641|União das freguesias de Torre do Terrenho, Sebadelhe da Serra e Terrenho||||al
+A Quinta|mh|||Estrada Municipal Estrada Municipal 581-2 49|6420-321|União das freguesias de Vilares e Carnicães||||al
+D. Lina|mh|||Estrada Nacional 226 31|6420-523|União das freguesias de Vila Franca das Naves e Feital||||al
+Casa Vermelha|mr|||Largo Largo São Luís|6420-642|União das freguesias de Torre do Terrenho, Sebadelhe da Serra e Terrenho|28s|138|m|al
+Casa de Malhões|mr|||Quinta  Vale da Silva|6420-792|União das freguesias de Vilares e Carnicães|u6|1le|m|al

@@ -1,4 +1,5 @@
 @pportalegre|39.1|-7.6|pt|Portalegre
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel José Régio|h|4|35|Largo António José Lourinho N 1-5|7300-088|União Das Freguesias Da Sé E São Lourenço|1i9|1b3
 Rossio Hotel|h|4|18|Rua 31 de Janeiro, 6|7300-211|União Das Freguesias Da Sé E São Lourenço|1i8|1b9
 Dona Maria|h|2|15|Rua 31 de Janeiro, 26 a 30|7300-211|União Das Freguesias Da Sé E São Lourenço|1i0|1bc
@@ -26,3 +27,29 @@ Casa do Pátio|mh|||Rua do Comércio 20|7300-160||1hc|1al|o
 Casadaloga|mh|||Rua Garrett 49|||1gz|1b9|o
 Hotel Dom João III (Encerrado)|h||||||1j5|1bq|o
 Mansão Alto Alentejo|mh||||||1h0|1am|o
+Hostel Portalegre|ah|||Rua Benvindo Ceia 2|7300-128|União das freguesias da Sé e São Lourenço|1he|1an||al
+Estalagem da Liberdade|mh|||Avenida da Liberdade 1|7300-065|União das freguesias da Sé e São Lourenço|1ja|1ba||al
+A Petisqueira|mh|||Rua do Baldio 23-A|7300-669|Fortios|1p9|u4||al
+INÊS MARIA REALINHO ALEMIDA|mh|||Rua SÃO TIAGO 28|7300-570|Urra|11v|1md||al
+Pensão São Pedro|mh|||Rua da Mouraria 14|7300-142|União das freguesias da Sé e São Lourenço|1i1|1b6||al
+Quinta de São Jorge|mh|||Quinta de São Jorge|7300-435|União das freguesias de Ribeira de Nisa e Carreiras|1nb|1g6||al
+Quinta do Paraíso|mh|||Estrada Nacional 18 - Quinta do Paraíso  Sn|7300-301|Alagoa|216|dc||al
+Casa Dom Manoel|mh|||Avenida da Liberdade 2 R/C|7300-065|União das freguesias da Sé e São Lourenço||||al
+Casa da Fratela|mh|||Azinhaga de Nossa Senhora de Belém s/n|7300-050|União das freguesias da Sé e São Lourenço||||al
+RM newhost 2015 / CasaDoChico|mh|||Avenida Avenida Francisco Fino, nº 64A e Rua do Operário, nº 27|7300-053|União das freguesias da Sé e São Lourenço||||al
+Herdade do Montinho|mh|||Estrada  Nacional 18|7300-498|Fortios||||al
+Ammaia|mh|||Rua Rua 31 de Janeiro 10|7300-211|União das freguesias da Sé e São Lourenço||||al
+Casa Dom Manoel1|mh|||Avenida Liberdade 2 1|7300-065|União das freguesias da Sé e São Lourenço||||al
+Quinta de São Bartolomeu|mh|||Largo de São Bartolomeu 10|7300-101|União das freguesias da Sé e São Lourenço||||al
+Quinta do Carril|mh|||Rua da Carreira 16|7300-404|União das freguesias de Ribeira de Nisa e Carreiras||||al
+Casa da Vigia|mr|||Zona Casa da Vigia|7300-355|União das freguesias de Ribeira de Nisa e Carreiras|221|1d2|m|al
+Casa da Loja|mr|||Rua Rua Garrett 49|7300-183|União das freguesias da Sé e São Lourenço|1gz|1b9|m|al
+Casa do Reguengo - Portalegre|mr|||Estrada Sitio Bernardo Jerónimo, Touroas|7300-401|União das freguesias de Reguengo e São Julião|1hl|1ko|m|al
+Monte da Tojeira|ap|||Caminho Municipal Monte da Tojeira|7300-301|Alagoa|1xz|mg|m|al
+Ana Maria Vasconcelos Ruano Ciruelos Guimarães|mr|||Estrada  Azenha do Caminho|7300-423|União das freguesias de Ribeira de Nisa e Carreiras|1ve|19x|m|al
+Alojamentos Casa Facha|ap|||Rua D. Nuno Álvares Pereira 3 1º  Dtº|7300-200|União das freguesias da Sé e São Lourenço|1ie|1b1|m|al
+CASA DA PALETA|mr|||Largo ROSSIO 22|7300-355|União das freguesias de Ribeira de Nisa e Carreiras|23r|1ak|m|al
+Souto Verde|mr|||Quinta Souto Queimado, painel da cruzinha, cx. nº 7|7300-324|Alegrete|1aq|240|m|al
+Herdade das Coutadas|ap|||Caminho Herdade das Coutadas s/n|7300-569|Urra|11r|12j|m|al
+casa do castelo|mr|||Rua Rua Boas Razões 11|7300-311|Alegrete|128|24u|m|al
+casa medieval|mr|||Rua Rua Direita da Vila 7|7300-311|Alegrete|12a|24q|m|al

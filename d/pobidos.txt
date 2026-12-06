@@ -1,4 +1,5 @@
 @pobidos|39.2|-9.4|pt|Óbidos
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Praia D'El Rey Marriott Golf & Beach Resort|h|5|177|Avenida D. Inês de Castro, 1|2510-451|Amoreira|1gy|v8
 Royal Obidos Spa & Golf Resort|h|5|39|Cabeço da Serra, Vau|2510-665|Vau|1kw|188
 Josefa D'Óbidos Hotel|h|4|30|Rua D João Ornelas|2510-074|Santa Maria, São Pedro E Sobral Da Lagoa|18f|1vi
@@ -7,7 +8,7 @@ Hotel Louro|h|3|23|Rua da Antiga Estrada Real, Nº2|2510-042|Santa Maria, São P
 Hotel Rainha Santa Isabel|h|3|20|Rua Direita 61 a 67|2510-001|Santa Maria, São Pedro E Sobral Da Lagoa|18s|1vc
 Hotel Real D'Óbidos|h|4|20|Rua D. João D'Ornelas|2510-074|Santa Maria, São Pedro E Sobral Da Lagoa|18o|1vw
 Pousada da Vila|po||17|Largo Dr. João Lourenço|2510-070|Santa Maria, São Pedro E Sobral Da Lagoa|18v|1vl
-Casa d'Obidos|th||15|Quinta de São José|2510-135|Santa Maria, São Pedro E Sobral Da Lagoa|1ai|1wj
+Casa d'Obidos|th||15|Quinta de São José|2510-135|Santa Maria, São Pedro E Sobral Da Lagoa|1ai|1wj|
 19 Tile Óbidos Hotel|h|2|13|Estrada Nacional 8, n.º 9|2510-083|Santa Maria, São Pedro E Sobral Da Lagoa|191|1w9
 Quinta da Azenha|th||12|Rua da Azenha s/n|2510-508|Olho Marinho|10s|1c9
 Pousada do Castelo de Óbidos|po||11|Paço Real|2510-999|Santa Maria, São Pedro E Sobral Da Lagoa|19f|1vi
@@ -20,7 +21,7 @@ Torre de Maneys|th||4|Rua Padre Antonio Almeida 8|2510-039|Santa Maria, São Ped
 Aldeamento Turístico Bom Sucesso Lagoa Golf|al|5|373|Empreendimento Bom Sucesso|2510-662|Vau|1eb|17h
 Aldeamento Turístico Royal Óbidos Spa & Golf Resort|al|4|131|Cabeço da Serra|2510-665|Vau|1lg|16r
 West Cliffs Ocean and Golf Resort|al|5|101|Estrada do Rio Cortiço, 4|2510-665|Vau|1nq|187
-Hotel Vila D'Óbidos|hr|4|40|Estrada Nossa Senhora da Luz|2510-192|Santa Maria, São Pedro E Sobral Da Lagoa|1c6|1vk
+Hotel Vila D'Óbidos|hr|4|40|Estrada Nossa Senhora da Luz|2510-192|Santa Maria, São Pedro E Sobral Da Lagoa|1c6|1vk|
 Aldeamento Turístico The Beach Front|al|5|29|Av. D. Pedro I, nº30, Praia D’El Rey|2510-453|Amoreira|1jf|yw
 Rio do Prado|ag||27|Rua das Poças S/N Arelho|2510-191|Santa Maria, São Pedro E Sobral Da Lagoa|1fo|1ky
 Casa de São Rafael|cc||10|Casal do Zambujeiro|2510-216|Santa Maria, São Pedro E Sobral Da Lagoa|1cc|1zs
@@ -36,7 +37,7 @@ Eira das Maçãs - Óbidos|ag||5|Rua da quinta nova 5|2510-772|Usseira|x8|1wu
 Cavalo de Madeira|cc||4|Rua dos eucaliptos 2|2510-191|Santa Maria, São Pedro E Sobral Da Lagoa|1f0|1me
 Villa's Pomar do Moinho|cc||4|Rua da Junceira S/N|2510-772|Usseira|11u|1ua
 Quinta dos Pernobes|cc||3|Rua dos Pernobes 1|2510-191|Santa Maria, São Pedro E Sobral Da Lagoa|1f5|1mz
-Monte da Várzea da Rainha|ag||2|Monte da Várzea da Rainha|2510-193|Santa Maria, São Pedro E Sobral Da Lagoa|1c2|1rf
+Monte da Várzea da Rainha|ag||2|Monte da Várzea da Rainha|2510-193|Santa Maria, São Pedro E Sobral Da Lagoa|1c2|1rf|
 Pérola D'Óbidos|h||2|72|||1ce|23f|o
 Argonauta|ah|||Travessa Dona Maria Adelaide Ribeirete 14|2510-046||18x|1vu|o
 Casa Antonio Moreira|mh|||Rua Direita 35|||18m|1vb|o
@@ -49,3 +50,177 @@ Huttopia Lagoa de Óbidos|cp|||Bairro de Poça Pequena 26,  Vau Óbidos|2510-662
 Hôtel (nom non renseigné)|h||||||1nx|17b|mo
 Villa Lisa|ap||||||1dy|wt|mo
 Villarey Golf & Beach|ap|||Avenida Dom Pedro Primeiro 25|2510-453||1g3|xl|mo
+Happy Days|mh|||Rua da Estação 8|2510-001|Santa Maria, São Pedro e Sobral da Lagoa|1a4|1v7||al
+Casa Fá-Fá|mh|||Rua Rua Doutor Amílcar Campos 3 2º|2510-402|Amoreira|13w|1in||al
+Casa da Picva|mh|||Rua Rua Porta da Senhora da Graça, Casa da Picva 10/12|2510-053|Santa Maria, São Pedro e Sobral da Lagoa|18w|1vr||al
+Stone Óbidos Hostel|ah|||Rua Rua Odete de Saint Maurice 7|2510-135|Santa Maria, São Pedro e Sobral da Lagoa|19x|1xo||al
+TOREL CLIFF ÓBIDOS AL|mh|||Loteamento  lote 5|2510-472|Amoreira|1ia|zj||al
+Alcaidaria-Mor|mh|||Praça Praça Doutor Azeredo Perdigão 6 e 8|2510-408|Amoreira|13u|1io||al
+Foral Guest House|mh|||Travessa Travessa Nossa Senhora Rosário 5|2510-095|Santa Maria, São Pedro e Sobral da Lagoa|18j|1ve||al
+Infusion|mh|||Largo Largo Nazaré Fortunato 16|2510-171|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Pátio das Margaridas|mh|||Estrada Nacional Estrada Nacional 8|2510-082|Santa Maria, São Pedro e Sobral da Lagoa|19q|1xq||al
+Pátio da Muralha|mh|||Rua Rua Coronel Pacheco 6|2510-057|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Bed & Bike|mh|||Travessa Travessa Eucaliptos 1|2510-191|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Óbidos Priest Room|mh|||Rua Rua Dom João de Ornelas 20|2510-074|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Tânia Sofia de Oliveira Silva|mh|||Largo Largo Santuário 21 J|2510-102|Santa Maria, São Pedro e Sobral da Lagoa||||al
+CASASUPERTUBOS® OBIDOS|mh|||Travessa Ordem Terceira 3|2510-113|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Óbidos Patio House|mh|||Rua Padre Nunes Tavares 7|2510-070|Santa Maria, São Pedro e Sobral da Lagoa||||al
+Casa das Hortênsias|mr|||Rua 5 de Outubro 6|2510-665|Vau|19a|1ge|m|al
+Vila Henrique|mr|||1ª Rua Diogo Cão 11|2510-451|Amoreira|1em|we|m|al
+Vila dos Príncipes C7|mr|||1ª Rua Dona Catarina de Bragança 1 C 7|2510-451|Amoreira|1f7|x2|m|al
+Gordon Brian Wylie|mr|||Rua Praia D'El Rey A 19|2510-451|Amoreira|1f8|x2|m|al
+Apartamento Lindo|ap|||Avenida Dona Inês de Castro 9|2510-451|Amoreira|1fb|w6|m|al
+Villa Rosie|mr|||1ª Rua D. Catarina de Austria 5|2510-451|Amoreira|1dv|wy|m|al
+Aldeia Portucale 6|ap|||Avenida D. Pedro I 6|2510-451|Amoreira|1iz|yz|m|al
+Villa da Duna|mr|||Avenida D. Pedro I 19|2510-451|Amoreira|1gg|xc|m|al
+Villa Palmeira|mr|||1ª Rua D. Leonor Telles de Menezes 3 Lote 221|2510-451|Amoreira|1f6|wi|m|al
+Casa Anne|mr|||Quinta Marquesa 23|2510-744|Gaeiras|1dn|253|m|al
+Lusitana 32|ap|||Avenida D. Inês de Castro, 7 32|2510-451|Amoreira|1fr|vr|m|al
+Graham James Dibble|mr|||Avenida Dª Inês de Castro 7 Lote 75|2510-451|Amoreira|1fr|vs|m|al
+Empreendimento da Praia D'El Rey, Lote 336|mr|||1ª Rua Dª Leonor de Austria  5|2510-451|Amoreira|1e7|wm|m|al
+Vila dos Principes B22|ap|||1ª Rua Dª Catarina de Bragança B 22 Lt 395||Amoreira|1im|z3|m|al
+Pipo People House|mr|||Rua Heróis do Campo 13 Fr. B|2510-664|Vau|1ag|1dg|m|al
+Outeiro de Santo Antão|mr|||Estrada Nossa Sra. da Luz 9|2510-192|Santa Maria, São Pedro e Sobral da Lagoa|1b8|1vb|m|al
+Fuinha dos Juncos|mr|||Rua da nau 11|2651-661|Vau|1lg|1d8|m|al
+Casa Maria Óbidos|mr|||Rua Padre António de  Almeida 1, 3|2510-039|Santa Maria, São Pedro e Sobral da Lagoa|18r|1vf|m|al
+Casa da Travessa|mr|||Travessa Padre António de Almeida 4|2510-039|Santa Maria, São Pedro e Sobral da Lagoa|18t|1vh|m|al
+Apartamento D'el Rei|ap|||Rua D. Luisa de Gusmão 37 1º Esq.|2510-451|Amoreira|1dt|x8|m|al
+Villa Lagoa|mr|||Rua Mastro 1 r/c|2510-662|Vau|1lb|1d8|m|al
+D. Maria de Portugal|mr|||Rua Dona Maria de Portugal 9|2510-453|Amoreira|1e1|wh|m|al
+Casa das Palmeiras|mr|||Rua Arigueiras 5 Lote 2|2510-772|Usseira|10d|1v2|m|al
+Casa Orion|mr|||Rua Campo Futebol 5|2510-011|Santa Maria, São Pedro e Sobral da Lagoa|14x|1rg|m|al
+Jason Smith|ap|||Rua D. Catarina de Bragança 2 Casa A4 Lote 395|2510-451|Amoreira|1f6|x3|m|al
+Casa Azul|mr|||Rua Rua Direita 7|2510-193|Santa Maria, São Pedro e Sobral da Lagoa|18g|1v8|m|al
+Casa das Laranjeiras|mr|||Rua Rua Poças 6|2510-191|Santa Maria, São Pedro e Sobral da Lagoa|1fm|1lw|m|al
+Casa da Amoreira|mr|||Rua Pedro Alvares Cabral 5|2510-451|Amoreira|1fy|uy|m|al
+5 Aldeia Viriato|ap|||Rua Dona Isabel de Castela 19 Apar.t 5|2510-453|Amoreira|1do|wm|m|al
+Casa da Pinha|mr|||Rua D. Catarina de Bragança C 27|2510-451|Amoreira|1f7|x4|m|al
+Ana's House|ap|||Rua Direita 79 2º|2510-001|Santa Maria, São Pedro e Sobral da Lagoa|18v|1vc|m|al
+Manuel Golfe 16|mr|||Rua Leonor de Aragão 3 16|2510-451|Amoreira|1e4|xi|m|al
+Vila da Praia C3|mr|||Rua Josefa de Óbidos 6 C3|2510-451|Amoreira|1iz|yz|m|al
+Casa da Lagoa de Óbidos|mr|||Rua Rua Principal 48|2510-191|Santa Maria, São Pedro e Sobral da Lagoa|1fq|1lw|m|al
+Casa Cosantes|mr|||Avenida Dª Isabel de Aragão 2|2510-451|Amoreira|1hf|vs|m|al
+HOUSEXQUISITE|mr|||Rua Rua Fernão Lopes 11|2510-453|Amoreira|1g6|wg|m|al
+Casa das Glicinias|mr|||Rua Rua Coronel Pacheco 2||Santa Maria, São Pedro e Sobral da Lagoa|198|1vh|m|al
+Villa|mr|||Avenida Dona Inês de Castro 8|2510-453|Amoreira|1gk|v1|m|al
+Casa das Artes|mr|||Travessa de Santa Maria 10||Santa Maria, São Pedro e Sobral da Lagoa|191|1vq|m|al
+Quinta do Bom Sucesso|mr|||Bairro 5 32|2510-662|Vau|1q4|1ap|m|al
+Casa do Candeeiro|mr|||Rua Rua Nova - Casa do Candeeiro 4|2510-083|Santa Maria, São Pedro e Sobral da Lagoa|194|1vp|m|al
+Villa Casa Dina|mr|||Avenida Dª Isabel de Aragão 13|2510-451|Amoreira|1gy|w5|m|al
+VILLA LIMAO|mr|||Rua D. Mafalda de Saboia 21|2510-451|Amoreira|1gz|vw|m|al
+Casa de Família Praia d'El Rey|ap|||Avenida Mafalda de Saboia, Apt 12 48|2510-451|Amoreira|1fe|w9|m|al
+Casa da Família em Óbidos|mr|||2ª Rua Rua da Calçada - Urbanização Jardins do Convento 11|2510-018|Santa Maria, São Pedro e Sobral da Lagoa|18j|1vx|m|al
+Vila Rosa Branca|mr|||Rua D. Leonor de Aragão 6|2510-451|Amoreira|1dx|xq|m|al
+Villa Berlenga|ap|||3ª Rua Rua Josefa de Obidos 8 Ap E1|2510-451|Amoreira|1is|yx|m|al
+Casa Sem Tempo|mr|||Rua Rua 8 de Dezembro 6|2510-194|Santa Maria, São Pedro e Sobral da Lagoa|1ee|1ry|m|al
+Burgo D. Afonso V|mr|||Avenida Avenida D. Pedro I 2|2510-451|Amoreira|1g0|xn|m|al
+14A D. Sebastião|ap|||Rua Dª Leonor de Aragão, Lote 393 14 R/C A|2510-451|Amoreira|1e9|y0|m|al
+Player Villa|mr|||Rua Rua Dona Leonor de Aragão 10|2510-453|Amoreira|1dz|xv|m|al
+SUNSET APARTMENT|ap|||Rua Rua Josefa D' Óbidos 10|2510-451|Amoreira|1im|z3|m|al
+Moradia 21|mr|||Avenida Dona Ines de Castro Burgo D Sancho I 21|2510-451|Amoreira|1fq|vv|m|al
+Casa Azzurra|mr|||1ª Rua  das Cumeiras 10|2510-194|Santa Maria, São Pedro e Sobral da Lagoa|1gt|1sb|m|al
+The Beach Village A10|ap|||Rua Josefa de Óbidos, 6 Ap A10|2510-451|Amoreira|1iz|yy|m|al
+Casa Jessibelle|mr|||Rua D. Filipa de Lencastre 6|2510-453|Amoreira|1e9|wo|m|al
+Óbidos Village Guest House|mr|||Rua Rua Principal 55|2510-552|Olho Marinho|zu|1ai|m|al
+Casa Boa Vida|mr|||Estrada Estrada Nova - Fracção B 7|2510-193|Santa Maria, São Pedro e Sobral da Lagoa|1f3|1of|m|al
+Villa Boa Vista|mr|||Rua Rua Lagar 20 B|2510-651|Santa Maria, São Pedro e Sobral da Lagoa|178|1o5|m|al
+Casa Joy|mr|||Rua D. Filipa de Lencastre, Aldeia D. Fernando I 18|2510-451|Amoreira|1dw|wn|m|al
+Pérola da Lagoa 36|mr|||Rua Rua Mastro 36|2510-662|Vau|1lk|1cu|m|al
+Casa 16|mr|||Rua Dª Leonor de Aragão - Burgo D. Duarte, Fracção Q 1 r/chão|2510-451|Amoreira|1e5|x4|m|al
+Villa Ocean Greens|mr|||Rua Isabel de Castela 4|2510-453|Amoreira|1dq|wy|m|al
+BC Touristic|mr|||Avenida D. Inês de Castro, 7 17|2510-451|Amoreira|1fq|vu|m|al
+Thomas House|mr|||Rua Rua Lagar 20 Fração E|2510-651|Santa Maria, São Pedro e Sobral da Lagoa|17b|1o8|m|al
+Maria Alice de Jesus Gomes Schwarzkopf|ap|||Estrada Nacional 115 19|2510-342|A dos Negros|13o|2h1|m|al
+Lote 91|mr|||Travessa Travessa Leme|2510-662|Vau|1lk|1dz|m|al
+Lote 92|mr|||Travessa Travessa Leme|2510-662|Vau|1lj|1dy|m|al
+Afonso V 142-19|ap|||Avenida D. Pedro I, Apartamento 19 25|2510-451|Amoreira|1g0|xn|m|al
+Aldeia das Caravelas 408-39|ap|||Rua D. Luisa de Gusmão 2 Apt. 39|2510-451|Amoreira|1ds|x8|m|al
+Penedo da Moura - Óbidos|mr|||Rua Rua Principal 3|2510-772|Usseira|13w|1u5|m|al
+Pernobis|mr|||Travessa Travessa Talefe 4|2510-191|Santa Maria, São Pedro e Sobral da Lagoa|1ff|1mp|m|al
+Brasamonte|mr|||Estrada Estrada Real, Lote 6|2510-191|Santa Maria, São Pedro e Sobral da Lagoa|1fq|1nj|m|al
+Lage de Vieira|ap|||Rua Rua D. Isabel de Castela, Lote 363, Bloco D 17 Apt. 21|2510-451|Amoreira|1di|wt|m|al
+Pinewood Villa|mr|||Bairro Bairro 25 Lote 102|2510-662|Vau|1mj|1bk|m|al
+Rui Dias Ferreira|mr|||Avenida Avenida Dona Mafalda de Sabóia 12|2510-453|Amoreira|1h1|vr|m|al
+Casa da Portela|mr|||Bairro Bairro Portela, EN 114 Lote 2|2510-437|Amoreira|13v|1fu|m|al
+Top View|ap|||Rua Rua Dona Isabel de Castela, Apartamento 17 15 2º Dto.|2510-453|Amoreira|1dj|x1|m|al
+Charming House|mr|||Largo Largo Senhora Graça 1|2510-068|Santa Maria, São Pedro e Sobral da Lagoa|18x|1vq|m|al
+19 Viriato|ap|||Rua D. Isabel de Castela 19|2510-453|Amoreira|1do|wl|m|al
+White Bougainvillea House|mr|||Travessa Travessa Remo, Lote 9 6|2510-662|Vau|1lt|1dn|m|al
+Casa da Bica d'Água|qt|||Rua Rua Direita (Largo da Igreja S/N) 1 - -|2510-191|Santa Maria, São Pedro e Sobral da Lagoa|1eg|1mk|m|al
+Villa D' Amico|mr|||Rua Rua Dona Isabel de Castela 7|2510-453|Amoreira|1dr|x2|m|al
+393-5A|mr|||Rua Rua Dona Leonor de Aragão 5  Casa 5 A|2510-453|Amoreira|1ea|y0|m|al
+Casa das Palmeiras|mr|||Travessa Travessa Âncora 11|2510-662|Vau|1mc|1dc|m|al
+Casa de Campo Óbidos|mr|||Rua Rua Jardim 11|2510-540|Olho Marinho|11c|19t|m|al
+7528|mr|||Avenida Avenida Dona Inês de Castro 7  Casa 28|2510-453|Amoreira|1fq|vv|m|al
+395 B2|mr|||Rua Rua Dona Catarina de Bragança 1  Apt. B2|2510-453|Amoreira|1f6|x4|m|al
+Vila Andorinha|mr|||Rua Rua Mastro 42|2510-662|Vau|1l8|1d1|m|al
+Inside Castle Medieval Obidos House|ap|||1ª Rua Direita 123|2510-001|Santa Maria, São Pedro e Sobral da Lagoa|195|1vd|m|al
+Garde|mr|||Urbanização Urbanização Fonte dos Corações 15 B|2510-749|Gaeiras|1fb|22y|m|al
+Quinta do Bom Vento|mr|||Rua da Caniceira 99|2510-772|Usseira|yv|20w|m|al
+Matopos|ap|||Rua Rua D. Luísa de Gusmão - Bloco B - Apartamento 32 2|2510-451|Amoreira|1dt|x7|m|al
+Casa Lança|ap|||Rua Rua Isabel de Castela - Aldeia do Viriato - Bloco B 6||Amoreira|1do|wm|m|al
+Aldeia dos Navegadores  J 139|mr|||Rua Rua Gil Eanes 5|2510-451|Amoreira|1fi|va|m|al
+Praia D'el Rey Golf &Beach Apartment|ap|||Rua Rua D. Isabel de castela 17 1º  9|2510-451|Amoreira|1di|ws|m|al
+Miller's Villa|mr|||Rua Rua Caravela 13|2510-662|Vau|1lo|1dh|m|al
+Sebastião 10A|ap|||Rua D. Leonor de Aragão 5 Ap. 10A|2510-453|Amoreira|1e9|xz|m|al
+Lugares com História - Casa Laranjeira|ap|||Rua Rua Facho - Casa Laranjeira 19|2510-065|Santa Maria, São Pedro e Sobral da Lagoa|18e|1v4|m|al
+Casa Little One|ap|||Rua Rua Facho - Casa Little One 19|2510-065|Santa Maria, São Pedro e Sobral da Lagoa|18d|1v4|m|al
+466 - C 04|ap|||Rua Rua Josefa D' Óbidos 7 Fracção U C 04|2510-451|Amoreira|1fv|xc|m|al
+Burgo D. Manuel Pinhal 391-03|ap|||Rua Rua D. Leonor de Aragão 2 Apt. 3|2510-451|Amoreira|1dz|xe|m|al
+Lov´in Book Guesthouse|ap|||Rua Rua Direita 12|2510-001|Santa Maria, São Pedro e Sobral da Lagoa|18g|1va|m|al
+Astromélia|ap|||Rua Josefa de Obidos 8 Ap 6A|2510-451|Amoreira|1ir|yw|m|al
+Refugio da Sancheira Grande|mr|||Rua Rua Oitão 7|2510-342|A dos Negros|144|2g3|m|al
+Casas Lentas|mr|||Rua Rua Biquita 2|2510-651|Santa Maria, São Pedro e Sobral da Lagoa|166|1n4|m|al
+Casa da Cerca|mr|||Estrada da Cerca 5/7|2510-084|Santa Maria, São Pedro e Sobral da Lagoa|192|1vv|m|al
+B 5|ap|||Rua Rua Josefa D' Óbidos 7  Apt. B 5|2510-451|Amoreira|1ja|z8|m|al
+Kerr|ap|||Rua D. Pedro I - Apartamento 16 25|2510-451|Amoreira|1g1|xn|m|al
+Little Brook|ap|||Avenida Avenida Dona Inês de Castro 9  Apt.31|2510-453|Amoreira|1fb|w6|m|al
+Lanna|ap|||Rua Rua Dona Leonor de Aragão 3  Apt. 14|2510-453|Amoreira|1e4|xg|m|al
+Vau Rentals A|mr|||Rua dos Fundadores da Freguesia 17  A|2510-665|Vau|19u|1gf|m|al
+Manuel Golf nº18|ap|||Rua D. Leonor de Aragão 3 Ap 18|2510-453|Amoreira|1e4|xh|m|al
+Lusitana 13|ap|||Avenida Avenida Dona Mafalda de Sabóia 48 2º Apt. 13|2510-453|Amoreira|1fe|w9|m|al
+Praia Del Rey- Beachfront Apartment|ap|||Rua Rua Josefa D' Óbidos A8|2510-451|Amoreira|1is|yw|m|al
+Praia d'El Rey, Burgo D. Afonso II 76-11|ap|||Avenida Avenida Dona Inês de Castro 5  Casa 11|2510-453|Amoreira|1g1|vi|m|al
+D. Duarte Townhouse|mr|||Rua Rua Dona Leonor de Aragão, Burgo D. Duarte 1  Casa 3|2510-453|Amoreira|1e5|x4|m|al
+House With Lake View|mr|||Rua Rua Dona Leonor de Aragão, Burgo D. Duarte 1|2510-451|Amoreira|1e6|x3|m|al
+Villa d' Óbidos|mr|||Rua Rua Oliveiras|2510-668|Amoreira|1f6|x5|m|al
+Príncipes Townhouse|mr|||Rua Rua Dona Catarina de Bragança 1  Casa B 31|2510-453|Amoreira|1f6|x5|m|al
+Casa Isabella|mr|||Rua D. Filipa de Lencastre 21|2510-453|Amoreira|1du|wq|m|al
+Villa D.Inês de Castro|mr|||Rua Rua Praia D'El Rey J501|2510-451|Amoreira|1fw|vd|m|al
+Villa Branca|mr|||Rua D. Dulce de Aragão 21|2510-453|Amoreira|1e1|y1|m|al
+Sunny House|mr|||Rua Rua Dona Filipa de Lencastre 18|2510-453|Amoreira|1dw|wn|m|al
+Barrocas Village|mr|||Rua Rua Arqueólogo Nery Delgado 4|2510-527|Olho Marinho|102|19e|m|al
+Vou sempre Recordar|mr|||Rua Rua Estevao 10|2510-651|Santa Maria, São Pedro e Sobral da Lagoa|16f|1n8|m|al
+A Casa na Colina|mr|||Estrada Estrada Principal 6|2510-331|A dos Negros|12o|2c0|m|al
+Vau 1|mr|||Rua Rua Nau 1|2510-662|Vau|1lb|1dk|m|al
+Casa Velha|mr|||Rua Rua Direita 5||Santa Maria, São Pedro e Sobral da Lagoa|1eb|1ot|m|al
+Casa Amarela|mr|||Rua Rua Direita 4|2510-193|Santa Maria, São Pedro e Sobral da Lagoa|1ea|1or|m|al
+D. João I nº 7|mr|||Rua Rua Fernão Lopes 2  Casa 7|2510-453|Amoreira|1gb|wp|m|al
+BS 25 B|mr|||Rua Rua Dona Leonor de Aragão 20 Apt. 25 B|2510-453|Amoreira|1eg|y6|m|al
+Casa A-dos-Coelhos|mr|||Rua Avenida Dona Inês de Castro 42|2510-451|Amoreira|1f1|w7|m|al
+Gaiser|mr|||Rua Rua José Augusto Cordeiro - Bairro de São José 10|2510-418|Amoreira|13r|1gl|m|al
+Vila Descobertas|mr|||Rua Rua D. Matilde Bolonha 3|2510-453|Amoreira|1dx|xw|m|al
+Lusitana 29|ap|||Avenida D. Inês de Castro 9 Ap 33|2510-453|Amoreira|1fa|w6|m|al
+Casa Marcelo|mr|||Bairro Bairro 25 Lote 40|2510-665|Vau|1n9|1bm|m|al
+Villa Golf 3|mr|||Rua Rua Josefa D' Óbidos 3 Lote 404|2510-451|Amoreira|1iz|yz|m|al
+Casa da Praia|mr|||Bairro Bairro 9 1||Vau|1qc|19x|m|al
+Casa da Lagoa|mr|||1ª Rua Rua Aldeia dos Pescadores  6|2510-661|Vau|1pt|1bb|m|al
+Casa da Talhada|mr|||Travessa Travessa Porta Talhada Casa|2510-225|Santa Maria, São Pedro e Sobral da Lagoa|19a|1vc|m|al
+Catharina T. House|mr|||Rua D. Catarina de Bragança - Fracção autónoma "CR" B23 R/ch|2510-451|Amoreira|1f6|x5|m|al
+Casa Amarela|mr|||Rua Rua Porta da Vila 13|2510-089|Santa Maria, São Pedro e Sobral da Lagoa|186|1v7|m|al
+PL 40|mr|||Rua Rua Mastro 40|2510-662|Vau|1l9|1cy|m|al
+Xue Demin|mr|||Rua Rua Dona Leonor de Aragão 22B|2510-453|Amoreira|1eg|y7|m|al
+BELTICO|ap|||Rua Pedro Alvares Cabral 5|2510-451|Amoreira|1fy|ux|m|al
+VILA DE GOLFE 5|mr|||Rua Rua Dom Dinis 16 5|2510-451|Amoreira|1hy|xd|m|al
+Lagoon View Villa|mr|||Bairro Bairro 8 - Lote 18|2510-662|Vau|1q8|19c|m|al
+Tree House|mr|||Rua Travessa Casal da Canastra 9|2510-042|Santa Maria, São Pedro e Sobral da Lagoa|172|1ug|m|al
+Refúgio do Pinhal|mr|||Estrada Estrada Pinhal 6|2510-663|Vau|1ij|11q|m|al
+Casa dos Sonhos|mr|||Rua Rua da Calçada 12|2510-018|Santa Maria, São Pedro e Sobral da Lagoa|18k|1vx|m|al
+393-11A|ap|||Rua Rua Dona Leonor de Aragão 5 Apt 11A|2510-453|Amoreira|1ea|xz|m|al
+Confortável T2|ap|||Rua Rua Josefa D' Óbidos B7|2510-451|Amoreira|1ja|z8|m|al
+Villa Lantana|mr|||Rua Rua Mastro 27|2510-662|Vau|1lb|1d2|m|al
+PL 4|mr|||Rua Rua Mastro 4|2510-662|Vau|1lb|1de|m|al
+Ald. Descobertas - RD Dulce Aragão|mr|||Aldeamento Ald. Descobertas - R. D. Dulce Aragão 4|2510-451|Amoreira|1dp|xk|m|al
+Deslumbrante V6|mr|||Rua Rua Vasco da Gama 3|2510-453|Amoreira|1gj|uw|m|al
+Trefechan|mr|||Avenida D. Pedro I,  21|2510-451|Amoreira|1ge|xd|m|al
+Valentine's House|mr|||Rua Rua Casal da Canastra 19|2510-042|Santa Maria, São Pedro e Sobral da Lagoa|16x|1ug|m|al

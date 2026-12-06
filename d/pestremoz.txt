@@ -1,4 +1,5 @@
 @pestremoz|38.7|-7.8|pt|Estremoz
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Estremoz Hotel|h|3|68|Fonte do Imperador EN 4|7100-052|União Das Freguesias De Estremoz (Santa Maria E Santo André)|141|1ft
 Páteo dos Solares|h|4|41|Rua Brito Capelo Hotel Páteo dos Solares|7100-562|União Das Freguesias De Estremoz (Santa Maria E Santo André)|12q|1mn
 Pousada Rainha Santa Isabel|po||33|Largo de D. Dinis|7100-509|União Das Freguesias De Estremoz (Santa Maria E Santo André)|13e|1lq
@@ -16,7 +17,7 @@ Reflexos D Alma|cc||8|Estrada Nacional 372, S/N Km 40,295|7100 712|Veiros|1xn|26
 Herdade da Maridona|ag||7|Herdade da Maridona|7100-042|Glória|wr|20n
 Monte da Barroca|ag||7|Herdade da Barroca|7100-213|União Das Freguesias De São Lourenço De Mamporcão E São Bento De Ana Loura|1gb|1vt
 Monte dos Santos|cc||7|Estrada da Folgada CP1517|7100-574|União Das Freguesias De Estremoz (Santa Maria E Santo André)|z6|1ea
-Quinta do Caçador|cc||7|Unnamed Road Quinta do Caçador, sn|7100-069|União Das Freguesias De Estremoz (Santa Maria E Santo André)|18p|1or
+Quinta do Caçador|cc||7|Unnamed Road Quinta do Caçador, sn|7100-069|União Das Freguesias De Estremoz (Santa Maria E Santo André)|18p|1or|
 Herdade dos Vales e Vinhas|cc||6|Herdade dos Vales e Vinhas|7100-640|São Domingos De Ana Loura|183|25t
 Quinta das Cestas|ag||6|Quinta das Cestas|7100-012|Arcos|10s|2d3
 Quinta de Evoramonte|cc||6|Quinta do Serafim|7100-315|Évora Monte (Santa Maria)|l0|lv
@@ -35,3 +36,9 @@ The Roots House|cc||3|São Domingos de Ana Loura - Monte Papa Toucinho|7100-640|
 Casa de Veiros|mh||||||1ya|2a1|o
 Residencial Miguel José|ah||||||13r|1mo|o
 Glamping Skies|cp|||Estrada Nacional 372, KM 39|7100-000|Veiros|1yn|24g|m
+The place at Évoramonte|mh|||Rua Rua Santa Maria 26|7100-314|Évora Monte (Santa Maria)||||al
+Monte dos Dois Tanques|mh|||Estrada Municipal Estrada Municipal 504|7100-059|União das freguesias de Estremoz (Santa Maria e Santo André)||||al
+Residencial Carvalho|mh|||Largo Largo República 27|7100-505|União das freguesias de Estremoz (Santa Maria e Santo André)||||al
+Casas Velhinhas|mh|||Largo de São José 14|7100-507|União das freguesias de São Bento do Cortiço e Santo Estêvão||||al
+Casa das Maltezas|mh|||Estrada Municipal 504 CX Nº 63|7100-580|União das freguesias de Estremoz (Santa Maria e Santo André)||||al
+Monte dos Freixos|mr|||Rua 5 de Outubro 15|7100-656|União das freguesias de São Lourenço de Mamporcão e São Bento de Ana Loura|1gg|1yd|m|al

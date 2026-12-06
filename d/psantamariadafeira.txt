@@ -1,4 +1,5 @@
 @psantamariadafeira|40.8|-8.7|pt|Santa Maria da Feira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Nova Cruz Hotel|h|4|64|Rua de São Paulo da Cruz|4520-249|União Das Freguesias De Santa Maria Da Feira, Travanca, Sanfins E Espargo|yt|12p
 Hotel Ibis Porto Sul Europarque|h|2|63|Europarque|4520-107|União Das Freguesias De Santa Maria Da Feira, Travanca, Sanfins E Espargo|zw|zb
 Hotel Feira Pedra Bela|h|4|62|Rua da Malaposta,510|4505-691|Caldas De São Jorge|15u|1fw
@@ -11,8 +12,8 @@ Bombeiros Voluntários de Lourosa|ah|||Avenida Principal 4030|4535-013||1dn|197|
 Casa do Campo|mh||||||1b5|1jv|o
 Casa do Viriato|mh|||Rua Egas Moniz 22|||zf|16a|o
 Encosta do Uíma Guest House|mh|||Rua Nova 159|4505-683||1ab|1j6|o
-Estação do Parque|ah|||Rua Dona Graciete Santos|||1ax|1jf|o
-Hostel da Praça|ah|||Praça da República|||yt|17w|o
+Estação do Parque|mh|||Rua Dona Graciete Santos|||1ax|1jf|o
+Hostel da Praça|mh|||Praça da República|||yt|17w|o
 Inatel Santa Maria da Feira|h||||4520-306||xr|18r|o
 Os Vinte|ah|||Rua Doutor Elísio de Castro 20|||z2|17r|o
 Pensão São Jorge|mh|||Rua do Rio Uima|||1ah|1jc|o
@@ -23,3 +24,25 @@ Orchidee apartment|ap||3|Rua Principal 1504|4525-189||1mi|1uh|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rua Ribeiras do Caster 104|||ww|11k|mo
 Quinta do Seixal - Villa Near Porto|ap||||||x0|1ow|mo
 Uíma River House|ap||||||1dy|1hr|mo
+Rendez-Vous|mh|||Rua Manguela 24 1º|4525-363|Louredo||||al
+Bela Vista|mh|||1ª Rua Colina 299|4505-686|Caldas de São Jorge||||al
+Guest House Villa 1|mh|||Rua Rua Principal 1061 1º Direito|4525-189|Canedo||||al
+Quinta Fontelas|mh|||1ª Rua das Fontelas 111, 155|4525-358|Canedo||||al
+Feira Hostel & Suites|ah|||1ª Rua Rua Dr. Elisio de Castro,nº 22 22|4520-213|União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo||||al
+Casa do Sá|mh|||Rua Rua Fundo de Vila 659|3700-822|Romariz||||al
+River House|mh|||Travessa Travessa Boco I 174|4535-002|Lourosa||||al
+MOTEL EMOÇÕES|mh|||Avenida Avenida São Cristóvão 3100|4500-704|Nogueira da Regedoura||||al
+Sogalvi - Empreendimentos Imobiliários, S.A.|mh|||Rua Rua Rapigo 643|4535-205|Mozelos||||al
+Casa Topa|mh|||Rua Rua Comércio 924|4505-473|Lobão||||al
+Madriga House II|mh|||Travessa Madriga 65|4535-135|Lourosa||||al
+Madriga House I|mh|||Travessa Madriga 57|4535-135|Lourosa||||al
+Country House near the Castle with exterior Sauna and Hot Tub|mh|||Rua Igreja 32|4520-529|União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo||||al
+Living I|mh|||Rua 6|4520-475|São João de Ver||||al
+Living II|mh|||Rua 6|4520-475|São João de Ver||||al
+Living III|mh|||Rua 6|4520-475|São João de Ver||||al
+Living IV|mh|||Rua 6|4520-475|São João de Ver||||al
+Insignia I|mh|||Rua Comércio  1º Esquerdo|4535-066|Mozelos||||al
+Insignia II|mh|||Rua Comércio  1º Direito|4535-066|Mozelos||||al
+Santi|mh|||Travessa São João|4505-387|Fiães||||al
+CASA DA LAVANDEIRA|mh|||Rua das Fogaceiras 2|4520-200|União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo||||al
+Da Praça|ah|||Praça República 6|4520-174|União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo||||al

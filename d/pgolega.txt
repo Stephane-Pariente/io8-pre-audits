@@ -1,4 +1,5 @@
 @pgolega|39.2|-8.7|pt|Golegã
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Lusitano|h|4|24|RUA GIL VICENTE Nº 4|2150-193|Golegã|1kf|1my
 Casa do Largo|th||11|Largo 5 de Outubro, Nº 15|2150-124|Golegã|1lf|1nj
 Casa Da Azinhaga|th||7|Rua da Misericórdia,nº26|2150-021|Azinhaga|152|1bp
@@ -8,5 +9,13 @@ Quinta dos Álamos Agro-Turismo|ag||10|Quinta dos Álamos - Apartado 10|2150-264
 Casa do Adro da Golegã|cc||4|Largo da Imaculada Conceição 58 60|2150-125|Golegã|1jy|1n4
 casa de são caetano|cc||2|Largo são  caetano, 30|2150-265|Golegã|1uo|1wh
 Albergue das Ademas|mh||||||1l8|1n4|o
-Inn Golegã|ah|||17|||1k4|1pa|o
+Inn Golegã|mh|||17|||1k4|1pa|o
 Casa de Azzancha|ap||4||||16e|19r|mo
+Quartos do Lagar|mh|||Rua Rua Dom João IV 138|2150-172|Golegã||||al
+Lusitanus|mh|||Largo Largo Marquês Pombal 5|2150-130|Golegã||||al
+Casa das Portas|mh|||Estrada Nacional Estrada Nacional 365 9|2150-049|Golegã||||al
+O Té|mh|||Rua Rua José Relvas 119|2150-200|Golegã||||al
+Natur - Qt. N.ª Sra. da Conceição|mh|||Caminho Municipal Caminho Municipal 1186|2150-263|Golegã||||al
+Galagana Charm House|mh|||Rua José Pedro de Campos Marreca 29|2150-199|Golegã||||al
+Casa do Juiz AL|mh|||Rua José Relvas 61/63|2150-200|Golegã||||al
+PÁTIO DAS VENDAS|mh|||Largo Marquês Pombal 47|2150-130|Golegã||||al

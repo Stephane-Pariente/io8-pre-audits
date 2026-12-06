@@ -1,9 +1,10 @@
 @ptorresvedras|38.9|-9.5|pt|Torres Vedras
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Golf Mar|h|3|274|Praia de Porto Novo|2560-100|Maceira|25q|149
 Dolce by Wyndham CampoReal Lisboa|h|5|151|Rua do Campo|2565-779|Turcifal|11b|1ze
 Stay Hotel Torres Vedras Centro|h|4|47|Praça 25 de Abril, n.º 17|2560-285|Santa Maria, São Pedro E Matacães|1h3|1uw
-Hotel Santa Cruz|h|3|45|Rua José Pedro Lopes|2560-498|Silveira|1sn|ws
-Hotel Apartamento Praia Azul|ha|3|38|Rua da Varandinha|2560-411|Silveira|1n1|ts
+Hotel Santa Cruz|h|3|45|Rua José Pedro Lopes|2560-498|Silveira|1sn|ws|
+Hotel Apartamento Praia Azul|ha|3|38|Rua da Varandinha|2560-411|Silveira|1n1|ts|
 Hotel Promar|h|3|34|Rua Duque de Wellington, Praia de Porto Novo|2560-100|Maceira|251|141
 Quinta D'Além|th||3|Quinta d'Além - Ribaldeira|2565-197|Dois Portos|13x|2bq
 Aldeamento Turistico Dolce CampoReal|al|5|314|Estrada Nacional 619, Km 36|2565-779|Turcifal|110|206
@@ -19,10 +20,38 @@ Albergue Cliff Surfcamp|ah|||Rua Sol e Atlântico 10|2560-046||1wg|zy|o
 Apartamento "O Sol"|mh||||||1l8|23m|o
 Braga|h||||||25h|1ed|o
 Noah Surf House|h||||||1tq|xr|o
-Porto Monte|ah||||||27g|1b3|o
+Porto Monte|mh||||||27g|1b3|o
 Well Hotel & Spa|h|2||Rua Duque de Wellington 3|2560-100||252|147|o
 Casa Perestrello|ch||||||19n|2mk|mo
 Dii Beach House|ch|||Rua dos Marinheiros 18|2560-430||1jy|17t|mo
 Motel (nom non renseigné)|mo||||||x6|2ow|mo
 Quinta de Cascavelos|ap||||||17a|2ab|mo
 Quinta dos Pucarinhos|ap||||||1jm|2zr|mo
+Santa Beach House|ah|||Rua Rua Pedro Álvares Cabral lote 11|2560-503|Silveira||||al
+Suite "Have a Nice Stay"|mh|||Rua Dr. Egas Moniz 34|2560-232|Santa Maria, São Pedro e Matacães||||al
+Rustic|ah|||Rua Rua Dias Neiva 26  D|2560-319|Santa Maria, São Pedro e Matacães||||al
+Quinta da Estima|mh|||Rua Milagres 12|2565-171|União das freguesias de Carvoeira e Carmões||||al
+Palmeiras Beach house|mh|||Rua Vasco da Gama 13|2560-508|Silveira||||al
+Casa da Abrunheira|mh|||Rua Liberdade 4|2565-643|Ramalhal||||al
+Residencial Rainha Santa|mh|||Rua Quinta 5|2560-096|Maceira||||al
+HEIWA HOUSE|ah|||Estrada Nacional 247, Casal Vagem do Porto s/n|2560-043|A dos Cunhados||||al
+Beachfront Surf Villa|mh|||Avenida do Atlântico 56|2560-061|A dos Cunhados||||al
+Casa dos Avós|mh|||Rua Joaquim Belchior 6|2560-086|Maceira||||al
+Guest House Solar do Mar|mh|||Rua Principal 1  F|2560-441|Silveira||||al
+Casa das Praias|mh|||Rua das Portelinhas 1|2560-046|A dos Cunhados||||al
+The Cork - Quinta da Boa Esperança|mh|||Rua da Moita|2565-134|União das freguesias de Carvoeira e Carmões||||al
+Quadrant Coliving|mh|||Rua das Peças 5  F|2560-191|São Pedro da Cadeira||||al
+SantaC Oliveirinha|mh|||Urbanização da Oliveirinha 126 1|2560-046|A dos Cunhados||||al
+Sea and Sun|ah|||Rua Rua João Paulo II 47|2560-046|Silveira||||al
+Elements|mh|||Rua Rua António Franco 1|2560-046|A dos Cunhados||||al
+Cliff Surf House|mh|||Rua Barbosa Du Bocage 14|2560-051|A dos Cunhados||||al
+PALMABY|mh|||Rua Monfalins 13|2560-449|Silveira||||al
+Quinta do Forno|mh|||Rua Rua Caniçal 9|2560-095|Maceira||||al
+Vila Louro|mh|||Rua Rua Silvas 1|2560-417|Silveira||||al
+AL Quinta da Carlota|mh|||Rua Vale da Azenha 81||Silveira||||al
+Casa da Cerca|mh|||Rua dos Freixos 7|2565-750|Runa||||al
+Villa Galega|mh|||Rua Rua Angola 14|2560-476|Silveira||||al
+Residencial Moderna|mh|||Avenida Avenida Tenente Valadim 18|2560-274|Santa Maria, São Pedro e Matacães||||al
+Hospedaria Recomeçar|mh|||Rua da Colectividade 2|2560-194|São Pedro da Cadeira||||al
+Casa do Quebra Costas|mh|||Travessa Quebra-Costas 3  A|2560-703|Santa Maria, São Pedro e Matacães||||al
+Graça Garden|mh|||Rua António Batalha Reis 4|2560-308|A dos Cunhados||||al

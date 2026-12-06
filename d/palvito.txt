@@ -1,4 +1,5 @@
 @palvito|38.1|-8.2|pt|Alvito
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pousada do Castelo de Alvito|po||20|Pousada Castelo do Alvito|7920-999|Alvito|17t|1ls
 O Azinhal|th||5|Monte do Azinhal|7920-301|Vila Nova Da Baronia|1fd|12y
 The Green House Alentejo|hr|3|10|Rua 5 de Outurbo Nº 26 & 28|7920-382|Vila Nova Da Baronia|1gr|19c
@@ -6,16 +7,30 @@ A Varanda|mh||9|Praça da República 9|||17o|1lp|o
 Horta da Vila|ag||8|Horta da Vila|7920-000|Alvito|16b|1nt
 Monte da Moirana|ag||7|Monte da Moirana-Herdade do Barão-Vila Nova da Baronia|7920-360|Vila Nova Da Baronia|1c1|11y
 Hospedaria Dália|mh||5|Rua dos Lobos 6|7920-053||17a|1lj|o
-Casa do Vale da Terra Negra|mh||4||7920-301||1hv|1dy|o
+Casa do Vale da Terra Negra|mr||4||7920-301||1hv|1dy|o
 Horta da Lameira|mh||4||7920-301||198|167|o
 Monte da Serra|mh||4||||1gq|1fk|o
 Mte do Trancoso - Agroturismo|ag||4|Mte do Trancoso|7920-201|Alvito|14e|1me
 Casa de Campo J Costa Vargas|cc||3|HERDADE DO CHOURIÇO DE BAIXO|7920-201|Alvito|pt|1po
-Casas da Baronia|mh||3|Rua Mestre de Aviz 33|7920-392||1g3|18h|o
-Monte de Nossa Senhora do Carmo|mh||2||7290-301||1hx|18x|o
-Horta da Rosa|cc||1|Horta da Rosa Apartado 5|7920-201|Alvito|13q|1h0
+Casas da Baronia|mr||3|Rua Mestre de Aviz 33|7920-392||1g3|18h|o
+Monte de Nossa Senhora do Carmo|ap||2||7290-301||1hx|18x|o
+Horta da Rosa|cc||1|Horta da Rosa Apartado 5|7920-201|Alvito|13q|1h0|
 Horta de São Romão|mh||1|Estrada de São Romão|||17s|1ni|o
 Monte dos Alfanges|mh||||||1ko|1f9|o
 Quinta da Esperança|mh||||7921-909||17n|1on|o
 Ramiro Álvares|mh|||Largo Doutor João Fernandes da Silveira 7|7920-062||180|1lq|o
 Markadia|cp|3||Apartado 17|7920-999|Alvito|na|qr|m
+Casa do Páteo|mh|||Rua Rua Doutor Ernesto Góis 4|7920-375|Vila Nova da Baronia|1gi|198||al
+Casa da Palmeira|mh|||Rua do Penedo 23|7920-050|Alvito||||al
+Markádia - Apartamento D|ap|||Caminho Barragem Odivelas|7920-201|Alvito|np|qs|m|al
+Markadia - Apartamento B|ap|||Caminho Barragem Odivelas|7920-201|Alvito|nh|qv|m|al
+Horta do Padre|mr|||Caminho Caminho Santa Luzia|7920-201|Alvito|17m|1on|m|al
+Markadia - Apartamento C|ap|||Caminho Barragem Odivelas|7920-201|Alvito|np|qu|m|al
+Markádia - Apartamento M|ap|||Caminho Barragem Odivelas|7920-201|Alvito|o2|qm|m|al
+Markádia - Apartamento L|ap|||Caminho Barragem Odivelas|7920-201|Alvito|nq|qs|m|al
+Compadres|mr|||Rua Rua 5 de Outubro 20|7920-368|Vila Nova da Baronia|1gr|19c|m|al
+New Village|ap|||Rua  Monte do Rosmaninhal|7920-301|Vila Nova da Baronia|1kg|1c7|m|al
+Horta de Vale Marianas|ap|||Estrada Municipal  Sem Nome|7920-301|Vila Nova da Baronia|1eg|17k|m|al
+Casa da Palmeira|mr|||Rua Penedo 23|7920-050|Alvito|176|1lv|m|al
+Quinta do Céu|mr|||Estrada Adro B R/C Poente|7920-021|Alvito|1bu|1pd|m|al
+Monte da Palmeira|mr|||Caminho Municipal Herdade do Barão|7920-301|Vila Nova da Baronia|1b9|12g|m|al

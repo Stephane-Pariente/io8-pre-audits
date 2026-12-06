@@ -1,4 +1,5 @@
 @pcoruche|38.8|-8.7|pt|Coruche
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa do Rio Sorraia - Turismo de Habitação|th||15|Rua Salvaterra de Magos, n.º 46|2100-198|Coruche|17b|1au
 Casa de Coruche|th||5|Praça da Liberdade, 7|2100-121|Coruche|181|1c7
 Sorraia Hotel Rural|hr|4|44|Herdade do Monte Novo, Estrada Municipal Santa Justa-Montargil,|2100-305|Couço|1j7|374
@@ -8,7 +9,7 @@ Coudelaria Vale Pau - Turismo Rural|ag||6|Coudelaria Vale Pau,Santana do Mato,Co
 Monte do Areeiro|cc||6|EN 114, Km 100,7 S. José da Lamarosa|2100-407|São José Da Lamarosa|229|112
 Herdade da Torrinha - Agroturismo|ag||5|Herdade da Torrinha - Biscainho|2100-653|Biscainho|13h|7t
 Herdade das Onzenas|mh||||||xy|2r0|o
-Quinta do Lago Verde|h||||||19i|1c9|o
+Quinta do Lago Verde|ah||||||19i|1c9|o
 Casa Da Aldeia|ch||||||18q|q6|mo
 Chalet (nom non renseigné)|ch||||||1a0|oo|mo
 Chalet (nom non renseigné)|ch||||||1a1|ot|mo
@@ -17,3 +18,13 @@ Hôtel (nom non renseigné)|h||||||19d|1du|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1f1|13|mo
 Monte da Agolada de Baixo|ch||||||1b9|10y|mo
 Monte das Gamas|ch||||||13t|qm|mo
+MYSTERY|mh|||Estrada Nacional E.N. 114-3, Km 7,342 23|2100-502|Fajarda||||al
+A Casa dos Ingleses|mh|||Avenida Avenida Luís de Camões|2100-102|Coruche||||al
+Vila Sorraia|mh|||Rua Rua Joaquim Inácio de Almeida Rosado 44|2100-190|Coruche||||al
+Patio da Villa - Coruche Guest House|mh|||Rua Rua Borralho 1|2100-168|Coruche||||al
+Nerinha Residence|mh|||Rua Rua Misericórdia 53|2100-134|Coruche||||al
+Residencial Pôr do Sol|mh|||Rua do Comércio 81 1º|2100-330|Couço||||al
+Quinta de Santa Maria|mh|||Rua Vale de Vidro S/n|2100-624|Coruche||||al
+Nerinha Rio|mh|||Rua da Ponte da Coroa 5|2100-106|Santana do Mato||||al
+Monte Garcia Nunes|mh|||Rua do Formigo 36|2100-039|Coruche||||al
+Monte do Giba|mh|||Estrada Nacional Peral|2100-300|Coruche||||al

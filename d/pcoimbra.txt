@@ -1,4 +1,5 @@
 @pcoimbra|40.0|-8.7|pt|Coimbra
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Coimbra|h|4|229|Rua Abel Dias Urbano, 20|3000-001|União Das Freguesias De Coimbra (Sé Nova, Santa Cruz, Almedina E São Bartolomeu)|1ne|21b
 Hotel Coimbra Aeminium|h|4|133|Avenida Armando Gonsalves Lote 20|3000-059|Santo António Dos Olivais|1nz|27h
 NH Coimbra Dona Inês|h|4|122|Rua Abel Dias Urbano, 12|3000-001|União Das Freguesias De Coimbra (Sé Nova, Santa Cruz, Almedina E São Bartolomeu)|1nl|217
@@ -32,15 +33,15 @@ Alojamento Local Duarte's|mh|||Rua Castro Matoso 4|3000-104||1ll|25n|o
 Alto Canto|mh|||Couraça de Lisboa 10|3000-434||1lc|241|o
 Casa Morais|mh|||Rua de Capela|3025-198||21u|1z1|o
 Casa Pombal|mh|||Rua das Flores 18|3000-442||1me|242|o
-Casa São Bento|mh|||Rua de Tomar 7|3000-401||1lp|266|o
+Casa São Bento|ah|||Rua de Tomar 7|3000-401||1lp|266|o
 Casa da Alta|h|||Rua António José de Almeida 110|||1n5|25e|o
 Change the World Hostel|ah|||Rua Fernandes Tomás 1-11|3000-168||1ly|23f|o
 Coimbra Green Hostel|ah|||Rua do Alto do Areeiro|3030-168||1ha|2cw|o
 Coimbra INN|mh|||Rua da Guiné 4|3030-054||1iz|29o|o
 Coimbra Monumentais B&B|h|||Bairro Sousa Pinto 7 A|3000-393||1lo|25a|o
 Coimbra Portagem Hostel|ah|||Couraça da Estrela 11|3000-433||1lj|23a|o
-CoimbraAmeias|h|||Rua Carlos Alberto Pinto de Abreu 112|3040-245||1j6|21d|o
-Entre Linhas|h|||Beco das Cruzes 4|3000-133||1ls|23f|o
+CoimbraAmeias|mh|||Rua Carlos Alberto Pinto de Abreu 112|3040-245||1j6|21d|o
+Entre Linhas|mh|||Beco das Cruzes 4|3000-133||1ls|23f|o
 Guest House Santa Clara|mh||||||1kh|21z|o
 Hostel Sé Velha|ah|||Rua do Norte 11-13|||1lz|240|o
 Hotel Avenida|h|||Avenida Emídio Navarro 37|3000-150||1le|23e|o
@@ -58,10 +59,10 @@ Residencial Gouveia|h|||Rua João de Ruão 21|3000-229||1n5|22m|o
 Residencial Moeda|mh|||Rua da Moeda 81|||1mi|22t|o
 Residência Ideal|mh|||Largo das Olarias 2|3000-243||1mh|22s|o
 Residência International|h|||Avenida Emídio Navarro 4|3000-066||1ly|22k|o
-Residência Lusa Atenas|h|||Avenida Fernão de Magalhães 68|3000-171||1mc|22k|o
+Residência Lusa Atenas|mh|||Avenida Fernão de Magalhães 68|3000-171||1mc|22k|o
 Residência Paris|mh|||Rua da Sota 41|||1lv|22s|o
 River House|mh|||Couraça da Estrela 4|3000-433||1lh|23a|o
-RiverSuites|h|||Avenida João das Regras 82|3040-266||1km|222|o
+RiverSuites|mh|||Avenida João das Regras 82|3040-266||1km|222|o
 Serenata Hostel & Suites|ah|||Largo da Sé Velha 21|3000-383||1m2|23y|o
 Solar Antigo|mh|||Couraça dos Apóstolos 66|||1mh|244|o
 Top|h||||||1mg|25l|o
@@ -70,3 +71,93 @@ Zero Box Lodge|h|||Avenida Emídio Navarro 45|3000-150||1lb|23j|o
 Casa de Almedina|ap|||Rua Fernandes Tomás 28|||1lx|23e|mo
 Coimbra City Charm|ap|||Rua das Padeiras 34|||1mb|22y|mo
 Parque de Campismo Municipal de Coimbra|cp|4||Rua da Escola, Alto do Areeiro|3030-011|Santo António Dos Olivais|1g6|2bo|m
+Casa de Héstia|mh|||Rua Quebra-Costas 18 3º|3000-340|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Adore Portugal Coimbra Guest House|mh|||Ladeira Ladeira Alpenduradas 13A 1º|3030-167|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Moderna|mh|||Rua Rua Adelino Veiga 49 2.º|3000-003|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residencial Internacional de Coimbra|mh|||Avenida Emídio Navarro 4|3000-150|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Coimbra City 1|mh|||Avenida Avenida Fernão de Magalhães 191  2º. e 3.º|3000-176|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residência Aviz|mh|||Avenida Avenida Fernão de Magalhães 64|3000-171|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residencial Gouveia Alojamento Local|mh|||Rua Rua João de Ruão 21 1.º|3000-229|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residencial Infante D. Henrique|mh|||Rua Rua Doutor Manuel Rodrigues 43|3000-258|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Albano Gomes Ventura|mh|||Rua Rua Matemática 10|3000-276|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+be Old Square Hostel|ah|||Praça Praça Comércio 53|3000-116|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residencial Ideal|mh|||Largo Largo Olarias 2|3000-301|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Pensão Residencial Madeira|mh|||Avenida Avenida Fernão de Magalhães 26|3000-171|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Coimbra Vintage Lofts|mh|||Rua Rua Simão de Évora 7-11|3000-386|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Be Coimbra Hostel Rivoli|mh|||Praça Praça Comércio 27 1.º|3000-116|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Coimbra Downtown Accomodation|mh|||Rua Rua Adelino Veiga 30 2.º|3000-002|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+LET'S GO COIMBRA - Infanta|mh|||Rua Rua Infanta Dona Tereza 29A 4|3000-218|Santo António dos Olivais||||al
+ArchiSuites|mh|||Avenida Avenida João das Regras 74 1|3040-256|União das freguesias de Santa Clara e Castelo Viegas||||al
+DESPERTAR SAUDADE|mh|||Praça Praça República 8|3000-343|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Tricana 2|mh|||Rua Rua Alexandre Herculano 42|3000-019|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+AH33 ESTÚDIOS|mh|||1ª Rua Alexandre Herculano 33|3000-019|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+QUARTOEPASTA guest house|mh|||Rua Rua António Augusto Gonçalves 11 1.º|3040-241|União das freguesias de Santa Clara e Castelo Viegas||||al
+Celas Dream Studio|mh|||Rua Rua Parreiras 34 3 Esq|3000-326|Santo António dos Olivais||||al
+Casa de Hóspedes Tucha|mh|||Rua António Granjo 6|3000-034|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa da Praça|mh|||Praça da República 24 1º|3000-343|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa da Sé Cathedral Suites|mh|||Rua do Cabido 12/18|3000-087|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa Coimbra - Guesthouse & Garden|mh|||Rua Rua Bernardo de Albuquerque 96 1.º Direito|3000-071|Santo António dos Olivais||||al
+WW Hostel & Suites|ah|||Rua Rua Lourenço de Almeida Azevedo 3 e 4|3000-250|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa da Travessa da Trindade|mh|||Travessa Travessa Trindade 11|3000-402|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Farol da Vida|mh|||Travessa Travessa Moura e Sá 25 1.º|3000-291|Santo António dos Olivais||||al
+FeelCoimbra Castelo Boutique Apartments|mh|||Rua Rua Antero de Quental 167|3000-032|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Penedo da Saudade - Suites & Hostel|ah|||Avenida Avenida Dr. Marnoco e Sousa 18  B|3000-271|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+AQ 188  Guest house|mh|||Rua Rua Antero de Quental 188|3000-031|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa das Tílias|mh|||Praça Praça Ceuta 4|3030-047|Santo António dos Olivais||||al
+Oryza Guest House & Suites|mh|||Rua Rua Principal da Bencanta - Quinta de Magarrufe s/n|3045-382|União das freguesias de São Martinho do Bispo e Ribeira de Frades||||al
+Cozy Rooms|mh|||Avenida Afonso Henriques 65 Bloco 1 4 A|3000-011|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Coimbra City Dois|mh|||Avenida Avenida Fernão de Magalhães 191 1.º|3000-176|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residência Coimbra 1|mh|||Rua Rua Azeiteiras 55 1.º|3000-066|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Residência Coimbra 2|mh|||Rua Rua Azeiteiras 55 2.º|3000-066|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+JR Studios & Suites|mh|||Avenida Avenida João das Regras 30 1.º e 2.º|3040-256|União das freguesias de Santa Clara e Castelo Viegas||||al
+SÍLVIA CALDAS, UNIPESSOAL LDA|mh|||Travessa Travessa São Salvador 5|3000-374|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Almoxarife 29 Studios & Suites|mh|||Rua Rua Almoxarife 29 1.º|3000-022|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+ALOJAMENTO DA PRAÇA|mh|||Praça Praça República 38 1|3000-343|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Otium Coimbra|mh|||Avenida Avenida Elísio de Moura 377 4º A|3030-183|Santo António dos Olivais||||al
+NN Guesthouse|mh|||Rua Rua Corpo de Deus 140 2|3000-121|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa dos Carvalhos Premium|mh|||Travessa Travessa Nova da Rua António José de Almeida 3 1.º|3000-046|Santo António dos Olivais||||al
+Loureiro 59|mh|||Rua Rua Loureiro 59|3000-247|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa da Baixa - Downtown House|ah|||Rua Rua Ferreira Borges 145 1, 2, 3, 4|3000-180|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+COIMBRA ERASMUS HOUSE - GUEST HOUSE|mh|||Rua Rua Combatentes da Grande Guerra 139|3030-181|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+COIMBRAMONUMENTAIS (University Studios)|mh|||Bairro Bairro Sousa Pinto 7 (Frac.B) 1º|3000-393|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+COIMBRAMONUMENTAIS (Residence)|mh|||Bairro Bairro Sousa Pinto 7 (Frac.A) R/C|3000-393|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Rentastudio Golden|mh|||Avenida Avenida Sá da Bandeira 115 8.º|3000-350|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+ZERO Coimbra|ah|||Avenida Avenida Emídio Navarro 45|3000-150|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Granja da Cabrita|mh|||Rua Rua Inês de Castro|3040-054|União das freguesias de Santa Clara e Castelo Viegas||||al
+Charme 19A|mh|||Rua Rua Louça 19 2º.|3000-243|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Charme 19B|mh|||Rua Rua Louça 19 3º.|3000-243|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Charme 19C|mh|||Rua Rua Louça 19 4º.|3000-243|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casas do Pátio|mh|||Rua Rua Fernandes Tomás 55 F 1º|3000-168|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Sophia Studios|mh|||Rua Rua Sofia 37|3000-389|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Sweet Love Family Budget|mh|||Rua Rua Ferreira Borges 70 -80|3000-180|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Ilha Suítes|mh|||Rua Rua Ilha 12|3000-214|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+LAA Studios|mh|||Rua Lourenço de Almeida Azevedo 5|3000-250|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Vila Julieta Guesthouse|mh|||Alameda Conchada 20|3000-117|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa Coelho Guest House|mh|||Rua Corvo 18 - 22|3000-124|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Silvas House|mh|||Rua Doutor António José de Almeida 33 Rés-chão  Direito|3000-043|Santo António dos Olivais||||al
+Quinta do Calvário|mh|||Rua Frei Francisco de Macedo 119|3020-521|União das freguesias de Souselas e Botão||||al
+Avenue Garden|mh|||Avenida Sá da Bandeira 102 RC e 1º|3000-350|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa da Portagem - Toll House|mh|||Rua Ferreira Borges 162 1.º A 3º|3000-179|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+AVENIDA 116|mh|||Avenida Sá da Bandeira 116 R/C|3004-515|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+ARCHISUITES2|mh|||Avenida João das Regras 74 2|3040-256|União das freguesias de Santa Clara e Castelo Viegas||||al
+Casas de Coimbra|mh|||Rua Joaquim António de Aguiar 37|3000-230|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa dos Monges - Monks´ house|mh|||Rua do Cabido 10|3000-087|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Plaza Vicente|mh|||Rua Gil Vicente 103|3000-202|Santo António dos Olivais||||al
+Casa do Museu|mh|||Rua da Matemática 19|3000-276|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Five Senses|mh|||Rua da Figueira da Foz 51||União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Welcome Home|mh|||Rua Álvaro Anes 31|3040-757|Cernache||||al
+ZaZa|mh|||Rua António Vasconcelos 7 a 9|3000-054|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa Amazónia Portugal|mh|||Rua da Ribeira 42|3040-756|Cernache||||al
+VCHouse|mh|||Rua dos Esteireiros 13 a 17|3000-159|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+A&S Suites Coimbra 2º|mh|||Avenida Sá da Bandeira 121 a 131 2º|3000-007|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Krypteia Albergue|ah|||Rua Álvaro Anes 60 1º|3040-757|Cernache||||al
+Alojamento do Padrão|mh|||Rua do Padrão 132 2º|3000-312|União das freguesias de Eiras e São Paulo de Frades||||al
+Varanda Mondego|mh|||Rua Rua Cónego Urbano Duarte 259 2 dto|3000-005|Santo António dos Olivais||||al
+SWEET STUDIOS|mh|||Rua Combatentes da Grande Guerra 160|3030-181|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Jardim da Guarda Inglesa|mh|||Avenida da Guarda Inglesa 79 R/C C|3040-193|União das freguesias de Santa Clara e Castelo Viegas||||al
+Jardim da Trindade|mh|||Travessa da Trindade 13-15|3000-402|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Casa do Arco|mh|||Rua Afonso de Albuquerque 45|2520-270|Santo António dos Olivais||||al
+Casa de Santa Margarida|mh|||Rua Ferreira Borges 155|3000-180|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Louça 54 Downtown|mh|||Rua da Louça 54 1º,2º,3º|3000-243|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)||||al
+Gabriel Martins Soares|mh|||Rua Jantesta 35|3040-569|União das freguesias de Assafarge e Antanhol||||al
+Casa da Universidade|ap|||Bairro Bairro Sousa Pinto 11 1.º Esq|3000-393|União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)|1lo|25c|m|al

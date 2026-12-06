@@ -1,4 +1,5 @@
 @psabrosa|41.0|-7.8|pt|Sabrosa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Magellan|h|3|50|Avenida dos Combatentes da Grande Guerra|5060-302|Sabrosa|223|1qh
 Casa do Visconde de Chanceleiros|th||10|Largo da fonte|5085-201|Covas Do Douro|1c2|1pp
 Quinta da Veiga|th||8|Quinta da Veiga|5085-207|Covas Do Douro|19v|1gk
@@ -25,8 +26,18 @@ Casa de Ceis|ag||3|Casal de Baixo, Gouvães do Douro|5085-242|Covas Do Douro|1et
 Casa de Gouvães|cc||3|Rua Central|5085-242|União Das Freguesias De Provesende, Gouvães Do Douro E São Cristóvão Do Douro|1hz|1r2
 Casa de Pena d'Águia|cc||3|Rua do Vale, 36|5060-262|União Das Freguesias De Provesende, Gouvães Do Douro E São Cristóvão Do Douro|1o2|1u3
 Casa Dona Eufémia|mh|||Rua da Romaseira 3|5130-053||1ba|20h|o
-Casa do Riacho|mh|||Carrasco|5085-251||1im|1yc|o
+Casa do Riacho|mr|||Carrasco|5085-251||1im|1yc|o
 Dois Lagares House|mh|||EM 323|5085-243||1ik|1y3|o
 Hotel Solar dos Canavarros|h||||||222|1qc|o
 Quinta da Jusã|h||||||1kz|146|o
 Quinta da Sabica|mh|||Rua dos Quintães 0|5060-424||21t|1hg|o
+Mesão Provesende|mh|||Rua do Vale 13|5060-262|União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro|1of|1t2||al
+Morphosis Boutique Home|mh|||Rua Rua Aborrida (Rua António Inácio Ramos) 108|5060-018|Sabrosa||||al
+Casa do Arco by Douro Exclusive|mh|||Estrada Nacional  Estrada Nacional n.º 323, Km 25.8|5085-252|Sabrosa||||al
+Quinta Soutelinho|mh|||Rua São Miguel 3|5060-324|Sabrosa||||al
+Casa Real|mr|||Avenida Avenida Nossa Senhora Azinheira 3|5060-427|União das freguesias de São Martinho de Antas e Paradela de Guiães|224|1e4|m|al
+CASA DOS VILARES|mr|||Travessa S. ROQUE 16||Celeirós|1va|1ux|m|al
+O Zé já dormiu aqui|mr|||Rua da aborrida 114|5060-014|Celeirós|1vn|1v4|m|al
+Quinta dos Espinheiros - Casa de Turismo|mr|||Estrada  N323|5060-290|União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro|1ql|1uw|m|al
+Casa Deus|mr|||Avenida Avenida Fernão de Magalhães 1|5060-321|Paços|212|1n2|m|al
+Aurora Papas|ap|||Rua Rua Cabo Vila 16 Piso 1 Fraccao A|5060-252|União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro|1oj|1se|m|al

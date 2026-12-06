@@ -1,4 +1,5 @@
 @psantotirso|41.2|-8.7|pt|Santo Tirso
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Santo Tirso|h|3|74|Rua do Picoto, nº 267, Travessa do Casal Velho, nº 95|4780-521|União Das Freguesias De Santo Tirso, Couto (Santa Cristina E São Miguel) E Burgães|11w|1qr
 Hotel Cidnay|h|4|67|Rua Dr. João Gonçalves|4780-398|União Das Freguesias De Santo Tirso, Couto (Santa Cristina E São Miguel) E Burgães|132|1rc
 Motel Bora Bora|h|1|45|Zona Industrial de Fontiscos, Ap. 340|4780-583|União Das Freguesias De Santo Tirso, Couto (Santa Cristina E São Miguel) E Burgães|12i|1i9
@@ -11,7 +12,10 @@ Quinta da Picaria|th||4|Guimarei|4825-195|União Das Freguesias De Lamelas E Gui
 Aldeia Da Quinta Do Paço|cc||42|Rua do Paço, 343 A|4795-522|Vila Nova Do Campo|17u|2nw
 Casa do Sobrado de Vilela|cc||6|Travessa de Vilela, nº 37|4795-755|Negrelos (São Tomé)|151|28r
 Quinta das Leiras|cc||3|Rua Nossa Senhora da Assunção, nr 264|4780-700|União Das Freguesias De Santo Tirso, Couto (Santa Cristina E São Miguel) E Burgães|yw|1wr
-A Cêpa|h|2|||||12o|1cn|o
+A Cêpa|mh|2|||||12o|1cn|o
 CliHotel|mh|||Rua Almeida Garrett 30|4780-391||154|1q0|o
 Hotel Rural da Azenha|mo||||||1a9|22p|o
 Hotel das Aves|h||||||192|2b8|o
+AGRELA GUEST HOUSE|mh|||Rua Rua Poço da Moira 1050|4825-039|Agrela||||al
+KOCH FERREIRA - apartment|mh|||Rua do Giestal 248|4795-631|Negrelos (São Tomé)||||al
+Antonio Manuel Teixeira da Silva|mr|||Rua Rua Rego 25|4825-410|Reguenga|km|1vz|m|al

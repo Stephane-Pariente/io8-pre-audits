@@ -1,4 +1,5 @@
 @ptorredemoncorvo|41.0|-7.2|pt|Torre de Moncorvo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa de Santa Cruz|th||10|Rua Cimo do Lugar, 1|5160-072|União Das Freguesias De Felgar E Souto Da Velha|1mg|1va
 Casa da Avó - Turismo de Habitação|th||6|Rua Manuel Seixas, nº 12|5160-290|Torre De Moncorvo|1cg|15a
 Serra do Reboredo|ag||11|Quinta Branca|5160-111|Larinho|1g1|1gs
@@ -22,5 +23,18 @@ Casa dos Coelhos|cc||2|Quinta do Carcavao da Teixeira  Sequeiros Acoreira|5160-0
 Quinta do Carvalhal - Agroturismo|ag||2|Quinta do Carvalhal|5160-101|Horta Da Vilariça|1oo|qz
 Quinta dos Baldo|cc||2|Martim Tirado|5160-063|Carviçais|16e|2t0
 Artur|mo||||||1fj|2hw|o
-Residencial "O Popular"|h||||||1cx|14v|o
+Residencial "O Popular"|mh||||||1cx|14v|o
 Residencial Caçula|mh|||Travessa das Amoreiras 4|5160-299||1ch|14s|o
+Solar da Rosa|mh|||Estrada Municipal 623 1|5160-101|Horta da Vilariça||||al
+Casas da Cortinha|mh|||Rua da Igreja|5160-171|União das freguesias de Felgar e Souto da Velha||||al
+Casa dos Avós no Vale|mh|||Rua Rua Igreja 24|5160-101|Horta da Vilariça||||al
+Caçula -Alojamento Local|mh|||Travessa Travessa Amoreiras 4|5160-299|Torre de Moncorvo||||al
+Coração D'ouro House|mh|||Rua Rua Nossa Senhora Guia 308|5160-035|Cabeça Boa||||al
+Casa Don Diogo|mh|||Carreira Carreira Fonte 24|5160-069|Carviçais||||al
+O canto do Gato|mh|||Avenida Avenida Amendoeiras 42 3 centro|5160-304|Torre de Moncorvo||||al
+Casa Dona Maria Madalena|mh|||Rua Rua Padre Adriano Guerra 4|5160-293|Torre de Moncorvo||||al
+Sotão da Avó|mh|||Rua Armando Martins Janeira 7 3|5160-279|Torre de Moncorvo||||al
+PH in Alto Douro Vinhateiro|mh|||Rua das Tulhas 7|5160-401|União das freguesias de Urros e Peredo dos Castelhanos||||al
+Quinta de Canelas- Refugio Terroir|mh|||1ª Rua Santa Marinha 1 0 0|5160-011|Açoreira||||al
+Casa da Bila Moncorvo|mr|||Rua Rua Boavista 97|5160-251|Torre de Moncorvo|1d6|157|m|al
+Marca d´Água|mr|||Caminho Caminho Farfão|5160-131|Lousa|11q|-1d|m|al

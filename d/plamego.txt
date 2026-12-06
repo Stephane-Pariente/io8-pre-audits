@@ -1,4 +1,5 @@
 @plamego|40.9|-8.0|pt|Lamego
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lamego Hotel & Life|h|4|98|Quinta da Vista Alegre|5100-183|Lamego (Almacave E Sé)|1jz|1jv
 Six Senses Douro Valley|h|5|60|Quinta do Vale de Abraão, Samodães|5100-758|Samodães|1vu|1g5
 Delfim Douro Hotel|h|4|42|Quinta do Loureiro|5100-758|Samodães|1w6|1dl
@@ -49,3 +50,9 @@ Residencial Polo Norte|mh||||||19e|1ls|o
 Camping Lamego|cp|||Lugar da Raposeira|5100-057|Lamego (Almacave E Sé)|1gv|1dh|m
 Hôtel (nom non renseigné)|h||||||1au|1rq|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1z3|1kg|mo
+KOLPING HOUSE|ah|||Rua Engenheiro Manuel da Silva Almeida|5100-129|Vila Nova de Souto d'El-Rei||||al
+Golden Mirror|mh|||Rua Rua Pombalina 3633|5100-383|Cambres||||al
+CASA DA OLARIA|ah|||Rua Rua Olaria 44|5100-155|Lamego (Almacave e Sé)||||al
+Casa Jerónimo B & B|ap|||Travessa Travessa Carvalheiros|5100-819|União das freguesias de Parada do Bispo e Valdigem|1rh|1u9|m|al
+Paraiso Douro|qt|||Estrada Estrada Serra das Meadas|5100-043|Avões|1m2|1bs|m|al
+QUINTA BRANCA|mr|||Travessa QUINTA BRANCA|5100-813|União das freguesias de Parada do Bispo e Valdigem|1wu|1so|m|al

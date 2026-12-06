@@ -1,4 +1,5 @@
 @pportimao|37.0|-8.8|pt|Portimão
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Tivoli Alvor|h|5|491|Avenida José Saramago, Amoreira - Alvor|8500-032|Alvor|yr|1q6
 Alvor Baia Resort Hotel Apartamento|ha|4|402|Estrada de Alvor, Galo Loiro|8500-001|Alvor|102|1oy
 Pestana Blue Alvor Beach|h|5|323|Praia dos Três Irmãos, Alvor|8500-000|Alvor|y7|1oy
@@ -15,17 +16,17 @@ The Navigator - Palm Oasis Alvor|h|4|152|Sitio da Dourada, Pedregais ou Penas Al
 Jupiter Marina Hotel|h|4|150|Estrada da Rocha, nº 2|8500-804|Portimão|zr|21x
 Wyndham Residences Alvor Beach|at|3|149|Torre J, Rua do Barinel, Praia do Alvor, Alvor - Portimão|8500-088|Alvor|yl|1mi
 Luar|h|3|142|Av. V3, Três Castelos - Praia da Rocha|8500-801|Portimão|wy|1ya
-Flor da Rocha, Apartamentos Turísticos|at|4|134|Rua das Conchas, Sítio dos Castelos|8500-801|Portimão|xm|1yw
+Flor da Rocha, Apartamentos Turísticos|at|4|134|Rua das Conchas, Sítio dos Castelos|8500-801|Portimão|xm|1yw|
 Apartamentos Turísticos Jardim do Vau|at|4|132|Jardim do Vau, Praia do Vau|8500-820|Portimão|xn|1us
 Clube Brisamar|at|3|128|Sítio da Dourada|8500-052|Alvor|11y|1ne
 Apartamentos Turísticos Vista Marina|at|4|121|Rua do Oceano Indico, 4|8500-823|Portimão|yz|21i
 Hotel da Rocha|h|4|115|AVENIDA TOMAS CABREIRA S/N - praia da rocha|8500-802|Portimão|x5|21d
 Apartamentos Turisticos Club Amarilis|at|3|100|Edificio Amarilis, Av. V-3 Praia da Rocha|8500-801|Portimão|xd|1yw
 Mirachoro Praia da Rocha|ha|2|95|Rua dos Poetas Populares, Lote 64/65|8500-293|Portimão|zf|1yl
-Pestana Alvor South Beach|h|4|79|Praia de Alvor, Alvor|8500-000|Alvor|y9|1md
+Pestana Alvor South Beach|h|4|79|Praia de Alvor, Alvor|8500-000|Alvor|y9|1md|
 Alvor Atlântico|at|3|77|Urbanização da Torralta, Praia de Alvor|8500-008|Alvor|y0|1nz
 Algarve Race Hotel & Resort|h|5|75|Sítio do Escampadinho - Mexilhoeira Grande|8500-148|Mexilhoeira Grande|1vf|1cq
-Interpass Vau Hotel Apartamentos|ha|4|74|Encosta do Vau|8500-326|Portimão|ye|1v9
+Interpass Vau Hotel Apartamentos|ha|4|74|Encosta do Vau|8500-326|Portimão|ye|1v9|
 Vitor's Plaza|at|4|74|AV. HENRY COTTON, QUATRO ESTRADAS DE ALVOR|8500-308|Portimão|10a|1su
 Hotel Santa Catarina Algarve|h|3|70|AV. Tomas Cabreira|8500-802|Portimão|wx|21y
 Hotel-Apartamento Alvor Village|ha|4|70|Quinta Nova, Sítio da Dourada, Alvor, Portimão|8500-032|Alvor|11o|1n9
@@ -74,7 +75,7 @@ Quinta das Achadas|mh||||||18d|10f|o
 Quinta das Barradas|h||||||17u|11j|o
 Rocha Towers|mh||||||xb|1zf|o
 Tide Guest House|mh||||||y6|1q3|o
-Turim Estrela Do Vau|h||||||yx|1tf|o
+Turim Estrela Do Vau|ap||||||yx|1tf|o
 Villa Celestine|mh||||||1kl|1ks|o
 Villa Facho|h||||||xx|1rs|o
 Blue Beach Apartments|ap||1|Avenida das Comunidades Lusíadas G-350|8500-801||xy|20y|mo
@@ -107,3 +108,180 @@ Poupa d'Alvor|ap|||Rua de São João 24|8500-009||zv|1kx|mo
 Residencial Sol|ap||||||x3|20l|mo
 Torre Verde Três Castelos|ap|||Rua Três Castelos|8500-801||xd|1xw|mo
 Vila Arade|ap|||Travessa Sidonio Pais|||zo|21q|mo
+Pensão Sol|mh|||Avenida Tomás Cabreira|8500-802|Portimão||||al
+Residencial São Roque|mh|||Rua Oliveiras|8500-601|Portimão||||al
+Easy4Stay|mh|||Rua Pedro Caiado 19|8500-718|Portimão||||al
+Alameda Hostel|ah|||Rua Comércio 9 1º|8500-633|Portimão||||al
+Rua Padre Mendes, Nº 6 - Alvor|mh|||Rua Padre Mendes|8500-022|Alvor||||al
+Villa Sol e Mar|mh|||Urbanização Serra e Mar Lote 59|8500-169|Mexilhoeira Grande||||al
+VILLA MOMENTS|mh|||Rua Vila Rosa|8500-782|Portimão||||al
+Vila Lido|mh|||Avenida Tomás Cabreira|8500-802|Portimão||||al
+Casa da Tocha|ah|||Travessa Senhora Tocha 16|8500-757|Portimão||||al
+Residencial Arabi|mh|||Praça Manuel Teixeira Gomes 13|8500-542|Portimão||||al
+CASA O PALMEIRAL|ah|||Zona  MONTES DE CIMA-CASA O PALMEIRAL-CCI 14|8500-142|Mexilhoeira Grande||||al
+Mc Health Resort|mh|||Zona Estação de Serviço (Ed Malo clinic-sitio do Areeiro) Traseira 1º|8500-088|Alvor||||al
+Hostel Down Town ptm|ah|||Rua Rua João de Deus 4|8500-699|Portimão||||al
+ALVOR HOUSE|mh|||Rua Rua Pescadores 21|8500-015|Alvor||||al
+RIA GUEST HOUSE|mh|||Rua Rua Infante Dom Henrique 15|8500-020|Alvor||||al
+ARADE ROOFTOP SUITES|mh|||Rua Rua Santa Isabel 77/79|8500-612|Portimão||||al
+LA MAISON DOS PRAZERES|mh|||Rua Rua Heróis da Restauração 11 1º|8500-651|Mexilhoeira Grande||||al
+Ria Suítes Alvor|mh|||Rua Rua Infante D. Henrique nº 7 nº 7 2º|8500-770|Mexilhoeira Grande||||al
+VILA PRAINHA|mh|||Rua Sítio dos Barrancos - Alto do Facho|8500-072|Alvor||||al
+NEXT INN|mh|||Rua Rua Vicente Vaz das Vacas Nº 33|8500-746|Portimão||||al
+MY HOUSE|mh|||Rua Rua das naçoes unidas-ALTO DO PACHECO LT 33|8500-780|Portimão||||al
+Ya Holidays|mh|||Rua Rua Nova 1||Portimão||||al
+VILLA RIO GUEST HOUSE SUITES|mh|||Largo Largo 1º de Dezembro 6 1|8500-538|Portimão||||al
+RESIDENCIAL CAMPO-MAR|mh|||Avenida Avenida João Paulo II-RESIDENCIAL CAMPO-MAR VALE FRANÇA|8500-780|Portimão||||al
+PENTHOUSE|mh|||Avenida Avenida 25 de Abril 121 13º D|8500-511|Portimão||||al
+GILLIAN SIMONE FISCHER|mh|||Zona QUINTA MIMOSA ALCALAR 23 23|8500-120|Mexilhoeira Grande||||al
+Los Hermanos|mh|||Rua Rua do Oceano Atlântico, Lote N.º 1, 3.º D Lote N.º 1 3.º D|8500-823|Portimão||||al
+Quinta da Norinha|mh|||Campo  Lugar|8500-145|Mexilhoeira Grande||||al
+Quinta da Paz Bed & Breakfast|ah|||Travessa Travessa da Paz, Urbanização Alto Paheco Lote 2|8500-309|Portimão||||al
+Botique Hostel - Quinta da Francesinha|ah|||Avenida Avenida João Paulo II|8500-780|Portimão||||al
+GUEST HOUSE - SILMAR|mh|||Rua  MARQUÊS DE POMBAL 2 1º|8500-052|Alvor||||al
+HOSTEL AMOREIRA|mh|||Rua  SITIO DA AMOREIRA-QUINTA DA RODESIA|8500-045|Alvor|z5|1p9||al
+CASA LANZ|mh|||Rua Rua Infante Dom Henrique 38 1|8500-690|Portimão||||al
+HOSTEL DUNAS DE ALVOR|ah|||Estrada Estrada Barca-DUNAS DE ALVOR BLOCO C LOJA 33|8500-002|Alvor||||al
+MY RESIDENCE ALVOR|mh|||Rua Rua Dom Sancho I 27|8500-013|Alvor||||al
+ALVOR SUITES & ROOMS|mh|||Rua ESTRADA DE ALVOR 4 ESTRADAS|8500-056|Portimão||||al
+TEMPLE SUITES|mh|||Rua Rua Direita 1 1º/2º|8500-624|Portimão||||al
+MORADIA MENDES|mh|||Rua Rua Alexandre Herculano 140/142|8500-555|Portimão||||al
+TUGA LOFT 34|mh|||Rua Rua Alexandre Herculano, nº 34 34|8500-554|Portimão||||al
+CASA OLIVEIRA|mh|||Aldeamento  Aldeia da Biscainhas LOTE 10|8500-124|Mexilhoeira Grande||||al
+Hostel da Estação|ah|||Largo Largo Engenheiro Sárrea Prado 1 1|8500-534|Portimão||||al
+Villa Alcaide|mh|||Avenida Avenida João Paulo II|8500-780|Portimão||||al
+Alvorkitecenter Guesthouse|mh|||Rua Rua Marquês Pombal 2|8500-021|Alvor||||al
+SunsetRiver Guesthouse|mh|||Rua Rua Capote 11|8500-630|Portimão||||al
+Villa Mariazinha Charming Hotel|mh|||Rua Rua António Feu|8500-805|Portimão||||al
+CASA SIL|mh|||Rua bemposta-quatro estradas- 14 1.º|8500-540|Portimão||||al
+River__Inn|mh|||Rua Rua Santa Isabel 118 1º|8500-612|Portimão||||al
+Blue Sardine Hostel|ah|||Rua Rua Olivença 2A|8500-611|Portimão||||al
+Arbutus Hostel|ah|||Rua Rua Diogo Gonçalves 2|8500-622|Portimão||||al
+Casa Maia|mh|||Rua Oceano Atlântico 4 6 A|8500-823|Portimão||||al
+Casa do avô Próspero|mh|||Avenida João Paulo II 16|8500-780|Portimão||||al
+SolRia Alvor|mh|||Largo Ribeira 2/3|8500-023|Alvor||||al
+Hostel CC Portimão|ah|||Rua Frei Luís das Chagas 7|8500-679|Portimão||||al
+Casa Vermelha Alvor|mh|||Rua Doutor Afonso Costa 1/3|8500-016|Alvor||||al
+Alfa Lodge|ah|||Rua Doutor Ernesto Cabrita 11|8500-655|Portimão||||al
+Hostel Sky & Sand|ah|||Rua Engenheiro José de Bívar, Vilarade 4|8500-810|Portimão||||al
+THE VAULT HOSTEL|ah|||Rua 5 de Outubro 6|8500-581|Portimão||||al
+Edificio Principal / Main Building|mh|||Rua da Estação 1|8500-132|Mexilhoeira Grande||||al
+Encanto dos Montes|mh|||Estrada do Poço Novo 6|8500-059|Alvor||||al
+Rocha Apartment|mh|||Avenida das Comunidades Lusíadas 1203 12|8500-801|Portimão||||al
+BY THE SEA GUESTHOUSE|mh|||Avenida Tomás Cabreira 4 r/c centro|8500-802|Portimão||||al
+Tokyo Garden|mh|||Caminho Municipal 1054 S/N|8500-148|Mexilhoeira Grande||||al
+Portimão Guest House|mh|||Rua António do Carmo Provisório 18 1|8500-454|Portimão||||al
+urb. Vila Marachique - lote 9 apart. 106|ap|||Urbanização Vila Marachique|8500-044|Alvor|zr|1qt|m|al
+Apartamento com Um Quarto|ap|||Rua Sol|8500-411|Portimão|xc|1zg|m|al
+Urb. Vila Marachique - lote 5 , apart. 010|ap|||Urbanização Vilas Marachique|8500-044|Alvor|zy|1q9|m|al
+Castelos da Rocha - Lote 1 - 305|ap|||Beco Vista Mar 305|8500-363|Portimão|xl|1z9|m|al
+Faia - Lote 10 - 605|ap|||Rua João Simões Tavares Lote 10 605|8500-293|Portimão|10h|1zc|m|al
+ANDELE BOOMSMA|ap|||Urbanização URBANIZAÇÃO QUINTA DA AMOREIRA LOTE 34 3.º C|8500-045|Alvor|zk|1q4|m|al
+Riviera - 7H|ap|||Rua Pereira de Sousa, lote 11 2 7º H|8500-833|Portimão|10d|1zg|m|al
+MARISOL|ap|||Rua Búzios Lote 6 3º C|8500-367|Portimão|y7|1y5|m|al
+Edifício Amoreira Mar - 4.º O|ap|||Urbanização Quinta da Amoreira  4.º O|8500-032|Alvor|zd|1q3|m|al
+RUI ARMANDO MARQUES MATIAS|ap|||Beco Vista Mar LOTE 1  AP 004|8500-363|Portimão|xl|1z9|m|al
+QUINTA DA AMOREIRA|ap|||Quinta QUINTA DA AMOREIRA-MARACHIQUE LOTE 34 2º|8500-045|Alvor|zo|1pm|m|al
+MARACHIQUE44D|ap|||Estrada Estrada de Alvor - Vila Marachique 4 4º D|8500-044|Alvor|102|1qb|m|al
+APARTAMENTO RIVIERA FLAT|ap|||Rua Rua Pereira de Sousa 2 11º D|8500-833|Portimão|10d|1zg|m|al
+Casa Mcelligott|ap|||Praceta Praceta Amoreira Mar, Urbanização Quinta da Amoreira 34- B 2º D D|8500-045|Alvor|zk|1q4|m|al
+CASTELOS DA ROCHA,UNIPESSOAL LDA|ap|||Beco Beco Vista Mar LOTE 1 1º APART.105|8500-363|Portimão|xl|1z9|m|al
+Edif. Oceano Atlântico - Apart. 117|ap|||Avenida Rocha Vau (V6)|8500-510|Portimão|yw|1y4|m|al
+Casa da Amoreira|ap|||Praceta Amoreira Mar, Urbanização Quinta da Amoreira Lote 34  Bloco A 1º A|8500-045|Alvor|zk|1q4|m|al
+ALS Portimão - 10D|ap|||Rua Rua Pereira de Sousa 2 10.º D|8500-833|Portimão|10d|1zg|m|al
+Algarve Studio|ap|||Rua Rua Pereira de Sousa 2 5 E|8500-833|Portimão|10d|1zg|m|al
+Nuno Lourenço|ap|||Rua Rua Pereira de Sousa, Urbanização do Pacheco  11 5 F|8501-853|Portimão|10d|1zg|m|al
+RIVIERA SUITE|ap|||Rua Rua Pereira de Sousa  10.º B|8500-833|Portimão|10d|1zg|m|al
+Chen2|ap|||1ª Rua João Simões Tavares 10 7 705|8500-309|Portimão|10h|1zc|m|al
+Chen3|ap|||1ª Rua João Simões Tavares, Urbanização Alto do Quintão 10 5 504|8500-309|Portimão|10h|1zc|m|al
+Atlantichoise - Studio 17|ap|||Rua Rua João Simões Tavares 17 9º B|8500-293|Portimão|103|1z7|m|al
+APARTAMENTO SITIO DOS CASTELOS|ap|||Rotunda Rotunda 3 Castelos-BECO VISTA MAR LOTE 1 APART.007|8500-310|Portimão|xl|1z9|m|al
+Apartamento 1.ºB, Lote 11, R. Pereira de Sousa, n.º2|ap|||Rua Rua Pereira de Sousa, n.º2 Lote 11 1.º B|8501-853|Portimão|10d|1zg|m|al
+CASA AMBRE|ap|||Rua Rua Serpa Pinto - Rossio da Igreja  2.º D APT F|8500-012|Alvor|10r|1ll|m|al
+CASA AURELIE|ap|||Rua Rua Dom João II  R/C. DT.º APT B|8500-012|Alvor|10o|1ll|m|al
+APARTAMENTO DOS 3 CASTELOS|ap|||Rotunda RUA DOS BUZIOS 3 Castelos LT3 4 A|8500-310|Portimão|y3|1yb|m|al
+Holidays Relax|ap|||Rua Rua João Simões Tavares, Lote 15 3 R/C|8500-293|Portimão|108|1z8|m|al
+SWEET HOME IX|ap|||Rua Rua Três Castelos BLOCO 1 14.º APT 1510|8500-802|Portimão|xg|1xw|m|al
+MS Apartments Vau|ap|||Rua Edificio Estrela do Vau, Alto do Vau, Praia do Vau  4 Apt.423|8550-820|Portimão|yz|1tb|m|al
+BELEZA|ap|||Rua Rua João Simões Tavares LOTE 15 11.º APT 117|8500-293|Portimão|108|1z8|m|al
+APARTAMENTO FERREINHO|ap|||Rua Rua João Simões Tavares LT15 3.º 37|8500-293|Portimão|108|1z8|m|al
+GOLDEN STORK APARTMENT|ap|||Rua Rua Pereira de Sousa Nº2- LOTE  10º F|8500-833|Portimão|10d|1zg|m|al
+Rocha Prime D - 204|ap|||Rotunda Rua Eng.º Francisco Bivar, Edif.Rocha Prime  Bl.D 2.º Apt. 204|8500-410|Portimão|xe|207|m|al
+APARTAMENTO 310|ap|||Quinta Quinta Troia- EDIFICIO PRESIDENTE 310 3º|8500-550|Portimão|yg|1y1|m|al
+STEVE KOCH|ap|||Urbanização Urbanização Quinta de Marachique 32 APT.307|8500-037|Alvor|zp|1po|m|al
+CASA VALERIA|ap|||Rotunda Rotunda 3 Castelos-EDIF.SOLMONTE 28 5º 9|8500-310|Portimão|xl|1zn|m|al
+APARTAMENTO ILEANA E ILARIA|ap|||Urbanização Urbanização Quinta Nova LOTE H15 R/C APAT 102|8500-051|Alvor|12b|1o7|m|al
+APARTAMENTO MIRALVOR|ap|||Rua  RUA AMOREIRA EDIF.MIRALVOR BLOCO SUL A/B 1º 8H|8500-045|Alvor|zc|1ow|m|al
+VAUMAR|ap|||Avenida Avenida São Lourenço da Barrosa, Edificio Vaumar Lote C 5 apt.502 Esq|8500-346|Portimão|yb|1xm|m|al
+CASA OCEANO|ap|||Quinta Quinta Horta LOTE 5 2º|8500-549|Portimão|11l|1zr|m|al
+APARTAMENTO MAR E SERRA|ap|||Urbanização Urbanização Mar e Serra LOTE 4 6 603-C|8500-783|Alvor|10p|1pk|m|al
+T3 Alvor Garden|ap|||Urbanização Galo Louro lote 10 A|8500-322|Alvor|10b|1od|m|al
+V5 Alvor|mr|||Urbanização Urbanização Santo António 15|8500-084|Alvor|141|1np|m|al
+CASA LUCINHA|ap|||Urbanização VILA MARACHIQUE LOTE 3 3º E|8500-600|Alvor|104|1qg|m|al
+Apartamento SolMonte|ap|||Avenida Avenida V3, Edificio SOLMONTE, Três Castelos B2 6 Apt.601|8500-310|Portimão|xl|1zn|m|al
+PRESTIGE 1|ap|||Rua RUA D.AFONSO,ROTUNDA DO VAU-EDIFICIO PRESIDENTE  3º APART.305|8500-550|Portimão|yg|1y1|m|al
+Apartamento Dois Quartos Vista Mar|ap|||Rua Rua do Sol LOTE 5 13.º B|8500-310|Portimão|xb|1zh|m|al
+Marachique Férias|ap|||Rua Rua Cesário Verde, Urbanização Vila Marachique Lt5 3.º Apart.305|8500-828|Alvor|zy|1q9|m|al
+ROMÃZEIRA|mr|||Praceta Praceta David Mourão Ferreira-CHÃO DAS DONAS 24|8500-469|Portimão|182|1uz|m|al
+CID - FERIAS|ap|||Avenida Av. Comunidade dos Lusiadas, V3 Edificio Amarilis  4.º 15|8500-803|Portimão|xi|1yx|m|al
+CARLOS ILLAN HERNANDEZ|ap|||Rotunda Rotunda 3 Castelos LOTE 1 2º D|8500-310|Portimão|xb|1xa|m|al
+VAU COSTA|ap|||Urbanização URB. VAU DA ROCHA, LOTE F, EDIFICIO VAUCOSTA LOTE F 2º|8500-308|Portimão|y1|1tg|m|al
+LUXURY ALVOR PENTHOUSE|ap|||Urbanização QUINTA DO MARACHIQUE LOTE 30 7º 1000|8500-801|Alvor|zu|1pl|m|al
+MANOEL SIMÃO DE ANDRADE|ap|||Rua Rua Búzios LOTE 4 R/C D|8500-367|Portimão|y3|1y6|m|al
+FLH Alvor Estudio H|ap|||Urbanização QUINTA DA AMOREIRA, LOTE 32, 5H, ALVOR|8500-045|Alvor|zd|1q3|m|al
+APARTAMENTO COM DOIS QUARTOS|ap|||Rua RUA DRUMMOND DE ANDRADE-URBANIZAÇÃO JARDINS DO AMPARO LOTE 22 2º C|8500-504|Portimão|zm|1zl|m|al
+PRESIDENTE T1|ap|||Quinta Quinta Troia-EDIFICIO PRESIDENTE  203 2|8500-550|Portimão|yg|1y1|m|al
+RUA DOS BÚZIOS|ap|||Rua RUA DOS BÚZIOS 3 3º A|8500-310|Portimão|y3|1yb|m|al
+Apartamento Estrela|ap|||Praceta Praceta Amoreira Mar, Urbanização Quinta da Amoreira Lote 34C 2.º E|8500-045|Alvor|zk|1q4|m|al
+Algarve Prime Stays Buzio|ap|||Urbanização Urbanização Vila Marachique Lote 5 1.º Apt.108||Alvor|zy|1q9|m|al
+Apartamento Estrela do Mar|ap|||Urbanização Urbanização Vila Marachique Lote 5 2.º Apt.205|8500-828|Alvor|zy|1q9|m|al
+Apartamento Sol & Mar Marachique|ap|||Rua Rua Cesário Verde, Urbanização Marachique Lote 5 3.º Apt.309|8500-828|Alvor|zy|1q9|m|al
+Mountain View Club Faia|ap|||Rua Rua João Simões Tavares Lote 10 901|8500-293|Portimão|10h|1zc|m|al
+BEACH HOUSE "TURIMAR"|ap|||Avenida Avenida São Lourenço da Barrosa, Edificio Turimar  5.º A|8500-346|Portimão|yh|1xp|m|al
+STUDIO 17-606|ap|||Rua Rua João Simões Tavares 17 6º F-606|8500-293|Portimão|103|1z7|m|al
+STUDIO 17-607|ap|||Rua Rua João Simões Tavares 17 6º G-607|8500-293|Portimão|103|1z7|m|al
+APARTAMENTOS CLUBE DA BEMPOSTA|ap|||Rua Rua Tânger-URBANIZAÇÃO DA BEMPOSTA 79 A 1º|8500-451|Alvor|12p|1sh|m|al
+VITAMIN SEA|ap|||Avenida Avenida São Lourenço da Barrosa-EDIF.TURIMAR 124 4º B|8500-346|Portimão|yh|1xp|m|al
+CABEÇA PERDIDA LOTE MB 9|mr|||Urbanização  Vila Penina lote MB 9 Norinha MB 9|8500-145|Mexilhoeira Grande|196|1lf|m|al
+Apartamento Torralta (Vista Mar)|ap|||Praceta Praceta do Barinel (Torralta Torre H) H 6º|8500-057|Alvor|yf|1m0|m|al
+Casa A 7|mr|||Rua Areal  6|8500-057|Alvor|11f|1qm|m|al
+APARTAMENTO / T2|ap|||Avenida Avenida São Lourenço da Barrosa - Edificio Rocha Vau  3.º G|8500-510|Portimão|xw|1xh|m|al
+CASA MILU|ap|||Rua sitio DA Amoreira-EDIFICIO AMOREIRA  2 AP17|8500-032|Alvor|ze|1o4|m|al
+BeHappy Portimão Apartment|ap|||Rua Rua João Simões Tavares 10 5 503|8500-294|Portimão|10h|1z8|m|al
+HOMES|ap|||Rua Rua Engenheiro Francisco Bívar  5|8500-809|Portimão|xf|20d|m|al
+ALS- TORRALTA 403|ap|||Urbanização Urbanização Torralta TORRE I 4º 403|8500-088|Alvor|yc|1n4|m|al
+COLOUR HOUSE|mr|||Urbanização Urbanização Quinta da Bemposta- RUA DIOGO CÃO  LOTE 11-B R/C  DTO|8500-449|Portimão|11u|1tx|m|al
+ALVOR STUDIO|ap|||Zona  PRAIA DOS TRÊS IRMÃOS- TORRE I 2º|8500-001|Alvor|yk|1m8|m|al
+AL Rodrigues|ap|||Aldeamento  Urbanização da Bemposta 37 RC|8500-001|Alvor|13s|1qx|m|al
+ISABEL DE WAELE PEREIRA|ap|||Urbanização Urbanização Quinta da Praia LOTE 3 1.º G|8500-013|Alvor|zr|1ll|m|al
+VILA ROSA|ap|||Rua Rua Vila Rosa 22 1º E|8500-782|Portimão|yu|20h|m|al
+CASA VARANDAS D'ÁGUA|ap|||Rua RUA D.AFONSO V EDIFICIO A-VARANDAS D'ÁGUA A 3º B|8500-310|Portimão|ye|1yn|m|al
+Casa dos Buzios|ap|||Rotunda Rotunda 3 Castelos Urbanização Castelos da Rocha  lote 6 RC A|8500-310|Portimão|xp|1xe|m|al
+APARTAMENTO T1 COM PISCINA|ap|||Rua DOM AFONSO V EDIFICIO O PRESIDENTE - ROTUNDA DO VAU  3º 303|8500-550|Portimão|yg|1y1|m|al
+ARMENIO NUNES PIRES|ap|||Avenida AV. V3 - SÍTIO TRÊS CASTELOS - EDIF. SOLMONTE  1.º APT 108|8500-310|Portimão|xl|1zn|m|al
+Apartamento T1 Praia Rocha|ap|||Rua Rua Dom Afonso V, Edif. Presidente, Rotunda do Vau  3 313|8500-550|Portimão|yg|1y1|m|al
+OÁSIS C|mr|||Urbanização OASIS PARQUE-SITIO DO BEMPARECE LOTE 98|8500-585|Portimão|176|1vk|m|al
+MARACHIQUE 312|ap|||Urbanização Urbanização Quinta de Marachique Lote 5 Apartamento 312 5 3º APA 312|8500-037|Alvor|zy|1q9|m|al
+MINDAGAUS DACYS|ap|||Avenida Engº Francisco Bivar  BL A APt 902|8500-410|Portimão|xa|20s|m|al
+White House Vau|ap|||Rua Rua João Pinto Delgado 18 6º 606|8500-326|Portimão|yg|1v0|m|al
+EDIFICIO PRIMAVERA 2º|ap|||Rotunda Rotunda 3 Castelos-EDIFICIO PRIMAVERA   2º 104|8500-310|Portimão|xv|1xv|m|al
+TERENCE JOHN COFFEY|ap|||Avenida Avenida Henry Cotton - Edificio Vaucosta - Praia do vau LOTE F 3.º APT 78|8500-308|Portimão|y1|1tg|m|al
+CASTELOS DA ROCHA, UNIPESSOAL, LDA|ap|||Rotunda Rotunda 3 Castelos LOTE 1 1º 110|8500-310|Portimão|xb|1xa|m|al
+CASA JÚLIA|ap|||Urbanização Urbanização Quinta dos Arcos-EDIIFICIO MIRALVOR 4 405|8500-033|Alvor|zc|1ow|m|al
+Casa da Lena|ap|||Rua Rua Búzios Lote 3 R/C D|8500-367|Portimão|y3|1yb|m|al
+Between Golf and Beach|ap|||Rua Rua Marcos Algarve - Urbanização Clube do Vau Lt 2 RC C|8500-308|Portimão|yr|1to|m|al
+CORAÇÃO DE ALVOR|ap|||Rua  SITIO DO POÇO-EDIF.SITIO DO POÇO 10 1º C|8500-045|Alvor|104|1lw|m|al
+SAILOR|ap|||Rotunda Rotunda 3 Castelos edificio solmonte b2  10 F|8500-310|Portimão|xl|1zn|m|al
+SUMMER CASCADE APPARTMENTS|ap|||Rua Rua António Feu, Edificio Rio à Vista   3.º B|8501-857|Portimão|x7|210|m|al
+CLUBE PRAIA DO VAU|ap|||Rua Rua João Pinto Delgado LOTE 17 1.º APART 108|8500-326|Portimão|yi|1v5|m|al
+"AU DEUX TERRASSES"|ap|||Rua Rua João Pinto Delgado LOTE 17 7.º  1B|8500-326|Portimão|yi|1v5|m|al
+HOMESWORTH|ap|||Urbanização Urbanização Quinta dos Arcos, Edif. Clube AlvorFerias, Apart.422  2 B|8500-033|Alvor|100|1o4|m|al
+Vila Ave do Paraíso|mr|||Rua Rua Bom Samaritano, Urbanização Mar e Serra, Lote 21|8500-783|Alvor|10j|1pw|m|al
+Casa da Pausa|mr|||Rua Rua António Feio M3|8500-811|Portimão|14t|1u6|m|al
+Villa Liza|mr|||Urbanização Urbanização Quinta de Marachique 7|8500-037|Alvor|zz|1py|m|al
+Igor House|ap|||Rua Rua Nova da Amendoeira - Urb. Pontalgar - Lote B-5 B|8500-139|Mexilhoeira Grande|17h|1bt|m|al
+Pedra Mourinha A|ap|||Rua Rua Pedra, Cabeço do mocho, urbanização Algarvesol 3 3 Esquerdo|8500-815|Portimão|14v|1uo|m|al
+ALVOR BEACH|ap|||Praceta Praceta Amoreira Mar, Edif. AmoreiraMar 32/33 r/c J|8500-045|Alvor|zf|1q6|m|al
+Cegonha Branca Beach Flat|ap|||Avenida São Lourenço da Barrosa D 1º|8500-510|Portimão|yi|1xq|m|al
+JÓIA DA ROCHA|ap|||Rua Cabo da Boa Esperança - Urb. Estrumal, Lote 10  R/C  Esq|8500-327|Portimão|ya|20x|m|al
+T2 Oásis Parque|ap|||Rua das Palmeiras Reais 1 2 Esquerdo|8500-286|Portimão|17a|1uv|m|al

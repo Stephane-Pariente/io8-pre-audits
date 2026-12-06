@@ -1,4 +1,5 @@
 @pnazare|39.4|-9.2|pt|Nazaré
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Praia|h|4|76|Av. Vieira Guimarães, 39|2450-110|Nazaré|1jb|zw
 Hotel Miramar Sul|h|4|62|Rua Caminho Real|2450-060|Nazaré|1ff|10k
 Hotel da Nazaré|h|3|52|Largo Afonso Zuquete nº7|2450-139|Nazaré|1k0|zv
@@ -24,17 +25,17 @@ By the Sea|mh||||||1k4|z3|o
 Casa Romão|h||||||1il|10l|o
 Casa do Miradouro|mh||||||1l4|zi|o
 Casa do Quico|mh|||Avenida de Olivença 19|2450-109||1k1|10h|o
-Casal do Varatojo|mh|||Rua da Granja 44|2460-453||1ho|1r2|o
+Casal do Varatojo|mr|||Rua da Granja 44|2460-453||1ho|1r2|o
 Central|ah|||Rua Mouzinho de Albuquerque 85|2450||1k2|zr|o
 Dimarhouse Apartments|mh||||||1l2|zb|o
 Hospedaria Ideal|mh||||||1jw|zl|o
 Lab Hostel - Bed & Waves|ah|||Rua de Rio Maior|2450-263||1jz|zg|o
 Moradia Borda D'Água|h|||Rua B 2|||1ja|10b|o
-Pátio Abílio|ah|||Rua dos Barrancos 5|2450-106||1je|108|o
+Pátio Abílio|mh|||Rua dos Barrancos 5|2450-106||1je|108|o
 Quinta Cabeço da Moita|h||||||1ag|14y|o
 Quinta da Falca|mh||||||1wl|10e|o
 Residencial Promontório|ah|||Rua Mouzinho de Albuquerque 35|2450-256||1k2|zk|o
-Residência Praia Norte|h||||||1m1|z6|o
+Residência Praia Norte|mh||||||1m1|z6|o
 Solar dos Carvalhos|mh||||||1k3|zd|o
 Tiago & Jorge Guesthouse|mh|||Beco dos Barrancos 5|2450-110||1jg|10e|o
 Vila Turistica|mh|||Avenida da Independência Nacional 21a|||1k8|107|o
@@ -72,3 +73,25 @@ Ohai Nazaré|cp|||Estrada Nacional nº 242 -Nazaré|2450-138|Nazaré|1p8|13v|m
 Orlanda Verissimo|ap||||||1j7|10n|mo
 Parque de Campismo e Caravanismo Orbitur Nazaré|cp|3||Rua dos Combatentes do Ultramar, 2, EN 8 - 5, km 9 - Valado dos Frades|2450-148|Nazaré|1j1|13y|m
 Seven Skirts Prestige Apartments|ap||||||1k1|zf|mo
+VIVENDA SILVA|mh|||Rua B 4|2450-115|Nazaré||||al
+Northspot|mh|||Rua Casa do Guarda|2450-065|Nazaré||||al
+RESIDENCIA SALVA VIDAS|mh|||Rua Rua Branco Martins 33|2450-172|Nazaré||||al
+VILLAMAR - STYLE MAISON|mh|||Estrada Nacional Estrada Nacional 242 3|2450-050|Valado dos Frades||||al
+GAIVOTA HOLIDAYS|mh|||Largo Largo Comandante Cândido dos Reis  BL- B LOTE 3|2450-149|Nazaré||||al
+ZULLA NAZARÉ ´S SURF VILLAGE|mh|||Rua Rua Padre Acrisio|2450-503|Nazaré||||al
+Quarto Crescente|mh|||1ª Rua Rua Oceano Atlântico 8|2450-022|Famalicão||||al
+apartamentos 7 saias|mh|||Largo Largo Comandante Cândido dos Reis 4 1|2450-149|Nazaré||||al
+Guilhim Guest House|mh|||Rua Rua Álvaro Laborinho 37 1º lote-32|2450-284|Nazaré||||al
+Olddream|mh|||Rua Rua Fé 26 2º|2450-213|Nazaré||||al
+Villa Beach - Apartamento Onda|mh|||Rua Doutor Rui Rosa 29 R/C|2450-211|Nazaré|1k6|zy||al
+Sal da Terra|mh|||Avenida Avenida Vieira Guimarães 53-55|2450-110|Nazaré||||al
+Casa do Mar Nazaré|mh|||Rua Rua Frei Lourenço 5 r/chão|2450-065|Nazaré||||al
+Nazaré Sweet  Dreams|mh|||Rua Rua Sub Vila 28|2450-267|Nazaré||||al
+Paraíso do Sítio|mh|||Rua Rua Horizonte 6|2450-065|Nazaré||||al
+Júlia House Holidays|mh|||Rua Rua Adrião Batalha 15|2450-161|Nazaré||||al
+PEPPER GUEST HOUSE|mh|||Rua Rua Lagoa Henriques, Lote 83 1|2450-076|Nazaré||||al
+Alluz - Chalet by the sea|mh|||Avenida Avenida da República - Chalet Miramar 9|2450-104|Nazaré||||al
+Atlantic Nest Nazaré|ap|||Rua Rua Moinho de Vento 13 1º N|2450-135|Nazaré|1kg|11v|m|al
+Ana Paula|qt|||Rua Rua Timor Lorosae   lote-38|2450-285|Nazaré|1mf|11c|m|al
+AURORA ALEXANDRA|qt|||Praça Praça Maria do Mar 112 1º DT|2450-505|Nazaré|1n0|11g|m|al
+Moradia com piscina na Nazaré|mr|||Rua Rua Leamington 13|2450-505|Nazaré|1mn|117|m|al

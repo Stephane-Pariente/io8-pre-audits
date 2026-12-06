@@ -1,4 +1,5 @@
 @pvianadocastelo|41.5|-9.0|pt|Viana do Castelo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel do Parque|h|3|120|Praça da Galiza S/N|4900-476|União Das Freguesias De Viana Do Castelo (Santa Maria Maior E Monserrate) E Meadela|1im|1e2
 B&B Hotel Viana do Castelo|h|3|116|Rua Tenente Coronel Afonso do Paço, nº 45|4900-479|União Das Freguesias De Viana Do Castelo (Santa Maria Maior E Monserrate) E Meadela|1im|1dn
 Axis Viana Business & Spa Hotel|h|4|87|Av. Capitão Gaspar de Castro Nº 866|4900-462|União Das Freguesias De Viana Do Castelo (Santa Maria Maior E Monserrate) E Meadela|1ka|1e6
@@ -79,7 +80,7 @@ Hotel Rural São Sebastião|h|||Largo de São Sebastião|4905-475||155|2bi|o
 Quinta Boa Viagem|h||||||1q0|140|o
 Residencial Maryjoe Darque|mh||||||1ec|1os|o
 Residencial Santos|h||||||1gt|1a2|o
-Villa Margarida|ah|||Rua José Espregueira 71|4900-459||1j0|1ck|o
+Villa Margarida|mh|||Rua José Espregueira 71|4900-459||1j0|1ck|o
 A Botoeira da Praça Guest House|ap|||Rua dos Fornos 2|4900-524||1hr|1bs|mo
 Albergue Casa da Carolina|ch||||||1ac|1ju|mo
 Auberge de jeunesse (nom non renseigné)|ah||||||w5|1gx|mo
@@ -88,3 +89,39 @@ FEELVIANA NATURE Parque de Campismo e Caravanismo|cp|3||Rua Diogo Álvares - Cab
 Maison d'hôtes (nom non renseigné)|mh|||Caminho da Sobreira 134|4900-012||24v|14b|mo
 Quinta do Bravio|ap|||Rua da Pedreira 844|4905-491||16b|2de|mo
 Quinta do Piroleiro|ch|3|||||267|14h|mo
+AFRODITE MTL|mh|||Rua B 81|4935-250|São Romão de Neiva||||al
+VERDE MINHO|mh|||Rua Anjinho 34/36|4900-320|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+DOLCE VIANNA|mh|||Rua Poço 44|4900-519|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Quarto de Charme|mh|||Travessa Travessa Loureiro 141|4900-012|Afife||||al
+Amaro House|mh|||Caminho Caminho Cotelo 186|4900-012|Afife||||al
+Cabedelo Seaside House|mh|||Rua Rua Pero Galego 201|4935-056|Darque||||al
+Maria de Fatima Moreira de Oliveira|mh|||Rua Rua Vedoria 24 2 dt|4900-335|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+3 MARIAS RESIDENCE|mh|||Rua Rua Caminha 124|4900-468|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Pensão O Laranjeira|mh|||Rua Rua Manuel Espregueira 24 1º e 2º|4900-318|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+VILLA VALE FLORES - B & B|mh|||Rua Rua Vale Flores 12|4925-127|Santa Marta de Portuzelo||||al
+Maria Rita Moreira Passos da Silva|mh|||Rua Rua Diogo Cão 100|4935-162|Darque||||al
+Largo do Porto|mh|||Largo Largo Porto 174|4925-347|Cardielos||||al
+Casa Golfinho|mh|||Rua Rua Depósito|4900-681|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+JORGE PEREZ MALDONADO PEREZ MALDONADO|mh|||Rua Rua Pêro Galego 226|4935-056|Darque||||al
+Solar Laginha|mh|||Largo Largo 25 de Abril 58|4900-027|Afife||||al
+QUINTA DA PONTE|mh|||Rua Rua do Pontes 65|4900-785|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Pátio 29|mh|||Largo Largo Infante Dom Henrique 29|4900-369|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+BEACH LOFT|mh|||Avenida Avenida Cabedelo 1771 r/c Apart. 39|4935-160|Darque||||al
+Albergue  Hostel de Santa Luzia|ah|||Estrada Santa Luzia 3380|4904-858|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Avenida Viana Boutique Suites|mh|||Avenida Avenida dos Combatentes da Grande Guerra 160 1º/2º|4900-544|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Casa do Corgo|mh|||Rua Mirante 697|4905-393|Barroselas||||al
+Moradia Jokkmokk|mh|||Rua Jokkmokk 3|4925-178|Santa Marta de Portuzelo||||al
+CASA DA VARANDA|mh|||Avenida Nossa Senhora Graça 160|4900-278|Carreço||||al
+Don Augusto|ah|||Travessa dos Antúrios 54-76|4935-133|Darque||||al
+CASA DO ADRO|ah|||Avenida Nossa Senhora Graça 446|4900-278|Carreço||||al
+Santos Alojamento|mh|||Largo Infante Dom Henrique 16|4900-369|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Gigantones GuestHouse|mh|||Alameda 5 de Outubro 155|4900-049|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Casas Fonte da Ermida|mh|||Rua Fonte da Ermida 503  Fração B|4935-564|Castelo do Neiva||||al
+Onnea Cowork|mh|||Largo Largo da Matriz 77|4935-300|Anha||||al
+Filipe & Maia|mh|||Rua do Gontim 140 1  ESQ|4900-474|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Alex Point - B&B|mh|||Praça Frei Gonçalo Velho 18 3º Esq|4900-511|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Coração de Viana AL|mh|||Travessa do Extremo 22 R/C|4935-309|Anha||||al
+Republica Vintage House|mh|||Rua Manuel Espregueira 6|4900-318|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela||||al
+Casa de Fornelos - Montedor/Carreço|mr|||1ª Rua de Fornelos 64|4900-279|Carreço|1ww|yr|m|al
+RR Residence|ap|||Quelha Quelha Papanata 16 1|4900-471|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela|1j3|1dv|m|al
+Casa Meadela|ap|||Rua Rua Armando Almeida Fernandes 562 1º Fr|4900-001|União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela|1ky|1gu|m|al

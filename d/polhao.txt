@@ -1,4 +1,5 @@
 @polhao|36.9|-8.0|pt|Olhão
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Real Marina Hotel & Spa|h|5|144|Avenida 5 de Outubro|8700-307|Olhão|yi|16g
 B&B Hotel Olhão Algarve|h|3|89|Avenida D. João VI, nº 100 - Quelfes, Olhão|8700-222|Quelfes|11h|18c
 Pure Formosa Concept Hotel|h|3|67|Avenida da República, 34|8700-310|Olhão|zc|18l
@@ -14,20 +15,20 @@ Alfarrobeiras Nature|ag||7|Caminhos das Areias, 191 - Peares-Olhão|8700-208|Que
 Casa Mama Mia|mh||6|Sitio de Murtais 110Z|||1cf|1n1|o
 Quinta Peixe Rei|ag||6|CP 284-C, Quatrim, Quelfes, Olhão|8700-217|Quelfes|17a|1en
 Seeds of Silence|cc||6|Sitio da Alecrineira caixa postal 470 Z|8700-149|Quelfes|1b3|14s
-Moinho das Marés|h||5|Rua da Liberdade 164|8700-019||182|1xw|o
+Moinho das Marés|mh||5|Rua da Liberdade 164|8700-019||182|1xw|o
 Casa Flor de Sal|cc||4|Bias do Sul C.P. 307-Z|8700-067|Moncarapacho|147|1pj
 Guesthouse-Moncarapacho|cc||3|Sítio da Cabeça 373-T|8700-068|Moncarapacho|1gt|1s0
 Casa de Sonho|cc||1|Sitio dos Caliços, Cx.P. 512-Y|8700-069|Moncarapacho|1j3|1kq
 Ah Villas|mh||||||1ca|18r|o
 Anne B&B|mh||||||1gw|1rp|o
-Bela Vista|h||||||yo|17r|o
+Bela Vista|mh||||||yo|17r|o
 Casa Flor do Mar, Ferienhaus mit Meerblick|mh||||||1al|22n|o
 Centre Algarve|mh|||Sitio da Fornalha|8700-072||1do|1ke|o
 Condomínio Ondas do Mar - Coastal Comfort|h||||||z6|18z|o
 Convento Olhão|mh|||Travessa António Bento 10|8700-526||yi|17s|o
 Faro Lighthouse|mh||||||l2|118|o
 Fuseta Ria Resort|mo||||||161|1wa|o
-Hostel Roaz de Bandeira|ah|||Avenida Doutor Francisco Sá Carneiro LT 2|8700-313||10j|18l|o
+Hostel Roaz de Bandeira|mh|||Avenida Doutor Francisco Sá Carneiro LT 2|8700-313||10j|18l|o
 Jj|mh||||||1b1|1y8|o
 Monte Belo Romão|mh||||||18t|1pi|o
 Monte da Lua|mh||||||1at|155|o
@@ -50,3 +51,60 @@ Mar i Terra|ap||||||zt|16z|mo
 Parque de Campismo e Caravanismo Olhão|cp|3||Apartado 300 - Pinheiros de Marim|8700-225|Quelfes|11r|1eg|m
 Parque de Campismo e Caravanismo da Fuseta|cp|||Rua da Liberdade, nº 2 - Fuseta|8700-019|Fuseta|16m|1yy|m
 Villas Marim|ap|||EN 125 332|8700-201||13v|1ii|mo
+Bicuar|mh|||Rua Vasco da Gama 5|8700-522|Olhão||||al
+Boémia|mh|||Rua Cerca 20|8700-387|Olhão||||al
+Casa Rosa|mh|||Zona Fornalha|8700-072|Moncarapacho||||al
+Ria Apartamentos|mh|||Rua Vitoriano Rosa 1 R/C A|8700-233|Moncarapacho||||al
+Salina Nova da Murteira, Lda|mh|||Quinta Quinta da Murteira-E.N. 125|8700-000|Moncarapacho||||al
+Quinta da São João|mh|||Zona Sitio Poço Longo 663A|8700-226|Quelfes||||al
+Casa da Osga|mh|||Estrada Nacional 125 Cx.P.286 H|8700-221|Quelfes||||al
+Quinta da Cabrita|mh|||Zona  Sitio da Cabeça Cx. Postal 732-F|8700-068|Moncarapacho||||al
+LOFT 11|mh|||Rua  Rua da Marquita 11 r/c|8700-132|Olhão||||al
+Andreia Carina Francisco Joaquim|mh|||Rua Rua Cândido do ó Ventura 5/7/9 e 11|8700-373|Olhão||||al
+Lovely new house|mh|||Urbanização Urbanização Encosta do Brejo lote 75|8700-274|Moncarapacho||||al
+Guestmar|mh|||Largo Largo São João de Deus 4 a 8|8700-347|Olhão||||al
+The Salt House|mh|||Rua Rua Francisco Mendes 10|8700-471|Olhão||||al
+Casa Fuzetta|mh|||Rua Rua Doutor Carlos Fuzeta 27|8700-448|Olhão||||al
+Oceanoásis Hostel|ah|||Rua Rua Alexandre Braga 1|8700-360|Olhão||||al
+Quinta da Figueira do Egipto|mh|||Zona  Sítio da Arretorta Cx Postal  471-A|8700-181|Pechão||||al
+InnOlhão4U|mh|||Bairro Bairro Lopes 4|8700-204|Quelfes||||al
+Por do Sol|mh|||Urbanização Urbanização Topa|8700-259|Moncarapacho||||al
+Fisherman's Palace|mh|||Travessa Travessa Caldeira do Moínho 16|8700-527|Olhão||||al
+Romãs|mh|||Estrada Nacional Estrada Nacional 125|8700-121|Moncarapacho||||al
+The Tipsy Fig|mh|||Travessa Travessa João da Carma 12-14|8700-559|Olhão||||al
+Casa Grande|mh|||Rua Rua 18 de Junho 31 1.º|8700-421|Olhão||||al
+Alfazema Lovers|mh|||Caminho Caminho Reis da Silva, Cx Postal 104-A|8700-215|Quelfes||||al
+Casarão AL|mh|||Rua Rua Comércio N.º76|8700-427|Olhão||||al
+Monte das Perdizes|mh|||Zona  Monte Velho - Quatrim 403 F|8700-217|Quelfes||||al
+Monte do Nuno|mh|||Estrada Nacional Estrada Nacional 125 Cx. P 284H|8700-221|Quelfes||||al
+Centre Trust Unipessoal, Lda.|mh|||Estrada Nacional  Estrada Nacional 398 - Fornalha|8700-072|Moncarapacho||||al
+JB- Monte João Moleiro|mh|||Campo  Sítio da Charneca  cx.p.502-Z|8700-176|Pechão||||al
+Hostel Residencial Armona|ah|||Avenida Avenida Dom João VI|8700-145|Quelfes||||al
+Olaya|mh|||Rua Rua Santana nº 13, 15  1º Esq.|8700-416|Olhão||||al
+Santya|mh|||Rua Rua Santana Nº 13, 15  1º dtº|8700-416|Olhão||||al
+Villa Laguna|mh|||Rua Rua Garbedomus|8700-061|Moncarapacho||||al
+VILLA OLIVA|mh|||Zona  Pés do Cerro|8700-124|Quelfes||||al
+Residencial J.J.|mh|||Estrada Nacional Estrada Nacional 125|8700-122|Moncarapacho||||al
+Villa Bella Ciao|mh|||Rua Rua Manuel António Pina 10|8700-220|Quelfes||||al
+QUINTA DA ALECRINEIRA, LDA|mh|||Avenida Avenida Acácias 13|8700-581|Quelfes||||al
+Casa dos Mercados|mh|||Rua Rua O Correio Olhanense 5|8700-411|Olhão||||al
+Ria Formosa - AL|mh|||Rua Rua Carlos Silva e Sousa 13|8700-582|Moncarapacho||||al
+Caravela 4|mh|||Avenida Bernardino da Silva 15 7º Direito|8700-301|Olhão||||al
+CPVILAS|mh|||Estrada Nacional 125 - 5 FRAÇÃO_B 1.º .|8700-061|Moncarapacho||||al
+Casa Amarela|mh|||Rua Teófilo Braga 24 a 30|8700-520|Olhão||||al
+Farm Lodges Olive|mh|||Estrada Nacional 398 CX-P 192A|8700-124|Quelfes||||al
+Bela Alexandra Guest House|mh|||Estrada Nacional 125 Cx P.666-H|8700-067|Moncarapacho||||al
+Suites Sunny Hill|mh|||Caminho Municipal 1330 cx.p.722-M|8700-120|Moncarapacho||||al
+Quinta Pereiro Tropic Garden|mh|||Estrada Municipal 514 327  X|8700-123|Moncarapacho||||al
+Casa Pádua|mh|||Rua Doutor Pádua 17-19|8700-465|Olhão||||al
+BELA RIA|mh|||Avenida Dom João VI 177|8700-134|Olhão||||al
+SALINYA|mh|||Rua BELMONTE 118-A|8700-132|Olhão||||al
+CASA FUSETA MAR|mh|||Rua Magalhães Lima 24|8700-036|Fuseta||||al
+Quinta Saleiro|mh|||Estrada Nacional 125 CxP 748-Z|8700-127|Quelfes||||al
+FUSETA 2STUDIOS|mh|||Rua Doutor Virgílio Inglês 118|8700-032|Fuseta||||al
+Casa Cerro Azul|mr|||Avenida Avenida Jacarandá Lote 130|8700-581|Quelfes|1bw|19q|m|al
+Casa do Cerro|qt|||Zona  Barranco de São Miguel|8700-109|Moncarapacho|1kn|198|m|al
+Casa do Carmo|mr|||Campo  Sítio das Vizinhanças Cx.P. 80 M|8700-131|Moncarapacho|1ew|1lb|m|al
+Casa Margarida|mr|||Rua das Amendoeiras 9|8700-046|Moncarapacho|16m|1w8|m|al
+Amendoeiras - Bias do Sul|mr|||Rua das Amendoeiras nº 1|8700-046|Moncarapacho|16o|1wb|m|al
+Vila Mariana|mr|||Rua Infante Dom Henrique 3|8700-578|Quelfes|187|1e6|m|al

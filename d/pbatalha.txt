@@ -1,4 +1,5 @@
 @pbatalha|39.5|-9.0|pt|Batalha
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Villa Batalha|h|4|93|Rua D. Duarte I, nº 248|2440-415|Batalha|199|1d7
 Hotel São Jorge|h|2|47|ESTRADA  NAC.1 KM 110,2 ( IC2 )   AMIEIRA|2440-487|Batalha|14s|17w
 Hotel Lis Batalha Mestre Afonso Domingues|h|4|40|Largo Mestre Afonso Domingues nº6|2440-102|Batalha|17r|1c9
@@ -7,4 +8,25 @@ Haven Nature Hotel & Villas|h|4|23|Rua dos Bastos, Nº 2|2440-020|Batalha|189|19
 The Olive Hill Guesthouse / Summit-Life Lda|cc||7|Rua de Cima, No.10, no lugar de Brancas, freguesia e concelho da Batalha|2440-501|Batalha|14d|1fq
 Casa Jardim das Oliveiras|ag||6|Estrada das Pexias, nº 292 - Fração B - Casal das Carvalhas|2440-025|Batalha|16e|1im
 Hotel Residencial Batalha|h||||||17t|1cr|o
-Pensão Gladius|h|||Praça Mouzinho de Albuquerque|||17x|1cl|o
+Pensão Gladius|mh|||Praça Mouzinho de Albuquerque|||17x|1cl|o
+Residencial D. Nuno|mh|||Rua Rua Emigrantes|2440-465|Batalha|14e|186||al
+Hospedaria 1 2 3|mh|||Estrada Estrada Nacional 1 9|2440-011|Batalha|13n|172||al
+Casa Serra Larga B&B|mh|||Rua Rua do Malta 3||Batalha||||al
+VILLA MOSTEIRO|mh|||Praceta Praceta Infante Dom Pedro 8|2440-069|Batalha||||al
+Casa das Cores|mh|||Rua Rua Principal 21|2495-011|São Mamede||||al
+Casa Grande|mh|||Rua Arraial 550|2440-236|Golpilheira||||al
+Mosteiro Dreams|mh|||Rua Dona Filipa de Lencastre Lote 6 1º2º Dtº|2440-116|Batalha||||al
+EMILIA GUEST HOUSE|mh|||Rua da Pia do Urso 29|2495-031|São Mamede||||al
+Monte do Mosteiro Country House|mh|||Rua dos Emigrantes 43|2440-465|Batalha||||al
+REFÚGIO DA TI MARIA|mr|||Entrada ESTRADA PRINCIPAL 54|2440-172|Batalha|141|1cg|m|al
+That Little Place in Batalha|mr|||Rua Rua Rosas do Lena 17|2440-070|Batalha|1a9|1fi|m|al
+Ana Alojamentos|mr|||Rua Rua Rosas do Lena 33|2440-070|Batalha|1a2|1f0|m|al
+Lagar da Aldeia|mr|||Rua Rua Nossa Senhora Assunção 3|2495-035|São Mamede|gw|2br|m|al
+Típica Casa Portuguesa|mr|||Rua Rua Golfeiros 18|2440-038|Batalha|15n|1hv|m|al
+Casa do Colipo|mr|||Estrada Estrada Mata 24|2440-130|Batalha|1c3|1h1|m|al
+Casa da Zira e do Mike|mr|||Rua Rua Centro 20|2440-322|Batalha|18y|12y|m|al
+Casa da Carvalha|mr|||Rua Rua Chã 276|2495-020|São Mamede|12v|242|m|al
+Casa 4 Estações|mr|||Rua Rua Casal de Santa Joana 17|2440-028|Batalha|17r|1ih|m|al
+Casa dos Avós|mr|||Estrada Estrada Santa Iria 5|2440-201|Reguengo do Fetal|18q|1q6|m|al
+Alojamento Tromba Rija|qt|||Avenida Avenida Dom Nuno Álvares Pereira 3|2440-197|Batalha|17y|1bt|m|al
+Mosteiro View|ap|||Praça Praça Mouzinho de Albuquerque 5 1 Dtrº|2440-109|Batalha|17x|1cn|m|al

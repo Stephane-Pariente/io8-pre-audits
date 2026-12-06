@@ -1,4 +1,5 @@
 @pnelas|40.3|-8.0|pt|Nelas
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Urgeiriça|h|4|85|Quinta da Urgeiriça|3525-301|Canas De Senhorim|1n8|tx
 Hotel Nelas Parq|h|3|75|Avenida Dr. Professor Fortunato de Almeida|3520-056|Nelas|1ub|166
 Grande Hotel das Caldas da Felgueira|h|4|61|Av. Antonio Marques|3525-201|Nelas|1ge|12c
@@ -15,7 +16,19 @@ Quinta da Fata|ag||6|Rua da Fata - Quinta da Fata|3520-225|Vilar Seco|1zy|z1
 Moinhos do Pisão|cc||5|Largo da Associação|3520-228|União Das Freguesias De Santar E Moreira|1un|jh
 Moinhos do Pisão|cc||4|Calçada de S. Pedro|3520-227|União Das Freguesias De Santar E Moreira|1um|ji
 Quinta da Pedra Mija|ag||3|Lugar da Soma, Santar|3520-147|União Das Freguesias De Santar E Moreira|200|sk
-Casa dos Serpas|h||||||1gj|11r|o
-Pensão Moderna|h||||||1gg|11q|o
+Casa dos Serpas|mh||||||1gj|11r|o
+Pensão Moderna|mh||||||1gg|11q|o
 Residencial Rossio|mh||||||1jz|ri|o
 Appartement touristique (nom non renseigné)|ap||||||1ge|12j|mo
+Casa Castenda|mh|||Rua Abade Dourado|3525-205|Nelas|1gl|11x||al
+Pensão Mondego|mh|||Avenida António Marques 9|3525-201|Nelas|1gi|12u||al
+As Casas do Visconde|mh|||Rua Rua Arquitecto Keil Amaral 82|3525-013|Canas de Senhorim|1kg|r3||al
+Outrora a Casa da Malvina|mh|||Largo Largo General José Tavares|3520-084|Nelas||||al
+O francês|mh|||Rua Rua Doutor Eurico Amaral 61|3520-050|Nelas||||al
+Casa da Madrugada|mh|||Rua Direita 23|3525-046|Canas de Senhorim||||al
+Cantinho Dos Avós|mh|||Rua do Freixieiro 46|3525-308|Canas de Senhorim||||al
+Casa Neide Pires|mh|||Avenida Doutor Aurélio Gonçalves 82|3520-039|Nelas||||al
+Casa Luís de Camões|mr|||Rua Rua Gago Coutinho 16|3520-142|União das freguesias de Santar e Moreira|238|tq|m|al
+ENCOSTA DO SOL|ap|||Avenida Avenida Bela Vista 63|3525-203|Canas de Senhorim|1gi|10u|m|al
+Quintinha|mr|||Rua Rua Leiras S/N|3520-111|União das freguesias de Santar e Moreira|25a|wt|m|al
+Maria Teresa Dias Faial|mr|||Rua Rua Capela|2635-550|Canas de Senhorim|1fy|ur|m|al

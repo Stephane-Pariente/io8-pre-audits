@@ -1,4 +1,5 @@
 @preguengosdemonsaraz|38.3|-7.6|pt|Reguengos de Monsaraz
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 São Lourenço do Barrocal|h|5|24|São Lourenço do Barrocal|7200-177|Monsaraz|13t|1el
 Vila Planície|ha|4|10|Rua da Barrada, 13, Telheiro|7200-181|Monsaraz|16z|1o9
 Dom Nuno - Turismo de Habitação|th||7|Rua José Fernandes Caeiro n.º6|7200-175|Monsaraz|13p|1os
@@ -17,7 +18,7 @@ Quinta Mireya|cc||11|Ferregial da Eira, Quinta S. Jorge, Carrapatelo|7200-081|Co
 Casa Nossa by Jose Avillez|mh||10||||jk|1bz|o
 Casa Saramago de Monsaraz|cc||10|Rua de Reguengos, nº 9-A|7200-181|Monsaraz|16p|1og
 Casa de Campo Carapetal|cc||10|Estrada de Évora n.º 256|7200-385|Reguengos De Monsaraz|100|ad
-Casa Dona Antónia|cc||7|Rua Direita, 15|7200-175|Monsaraz|13y|1p1
+Casa Dona Antónia|cc||7|Rua Direita, 15|7200-175|Monsaraz|13y|1p1|
 Monte de Santa Catarina|cc||7|Monte de Santa Catarina|7200-175|Monsaraz|14q|1su
 Calma do Campo|cc||6|Ferregial do Caminho do Campinho|7200-072|União Das Freguesias De Campo E Campinho|ba|pd
 Vila Planicie - Country House|cc||6|Rua da Barrada,8|7200-181|Monsaraz|16z|1oh
@@ -38,9 +39,9 @@ Casa Daterra|mh||||||13u|1os|o
 Casa Monsaraz|ah|||Rua Doutor Francisco de Salles Fernandes Gião|||yp|iy|o
 Casa Pinto|mh||||||13t|1ow|o
 Casa Rico Frade|mh|4||R. dos Casarões de Maio 4|||15b|xc|o
-Hospedaria Os Condes|ah||||||yw|hn|o
+Hospedaria Os Condes|mh||||||yw|hn|o
 Monte Saraz|h|||Horta dos Revoredos|7200-172||17e|1jz|o
-Monte da Pega|ah||||||17f|1np|o
+Monte da Pega|mh||||||17f|1np|o
 Monte do Laranjal|h||||||11t|1ly|o
 O Gato|mh|||Praça da Liberdade 12|7200-370||yi|i0|o
 Pensão Fialho|mh|||Praça da Liberdade 15|7200-370||yj|hz|o
@@ -54,3 +55,34 @@ Eco Villas Escudeira|cp|||Estrada Municipal 514, Escudeira|7200-138|Corval|14k|t
 Monte das Matas|ch||||||zx|1m6|mo
 Raíz Alentejana|ap|||Rua do Conde de Monsaraz 4|7200-281||yl|ib|mo
 Sorte Verde Alentejo Tourism|cp|||Lugar Paláios|7200-517|União Das Freguesias De Campo E Campinho|g8|11m|m
+Outeiro do Barro -Alojamento Local|mh|||Estrada da Caridade|7200-325|Reguengos de Monsaraz||||al
+Solarde Alqueva, Alojamento Local, Lda|mh|||Rua S. Marcos do Campo 22-A|7200-377|Reguengos de Monsaraz||||al
+Recanto da Horta|mh|||Travessa do Beco 3|7200-473|Reguengos de Monsaraz||||al
+Casa Condestável|mh|||Rua Direita 4|7200-000|Monsaraz||||al
+Horta do Lago Renting|mh|||Travessa D. Dinis 3|7200-000|Monsaraz||||al
+Casa  Monreal|mh|||Rua Rua de Moçambique 28 1º andar|7200-351|Reguengos de Monsaraz||||al
+Pátio do Regador|mh|||Rua Rua do Forno 9|7200-072|União das freguesias de Campo e Campinho||||al
+Casa D. Joaquina|mh|||Rua Mourão 46|7200-291|Reguengos de Monsaraz||||al
+Aqui Jardim|mh|||Avenida Avenida Doutor Joaquim Rojão 15|7200-396|Reguengos de Monsaraz||||al
+Casa da Tia Bina|mh|||Travessa das Violetas 2|7200-179|Monsaraz||||al
+Casa Santiago|mh|||Rua Rua Santiago 10|7200-175|Monsaraz||||al
+Cantinho do Frade|mh|||Rua Casarões de Maio 21 r/c|7200-117|Corval||||al
+Monte Branco|mh|||Quinta Monte Branco|7200-178|Reguengos de Monsaraz||||al
+MONTE DO CORVAL|mh|||Estrada Nacional Estrada Nacional 256|7200-084|Corval||||al
+Casa Refúgio do Campo|mh|||Rua Rua Nova 72|7200-072|União das freguesias de Campo e Campinho||||al
+Luis Miguel|mh|||Rua Rua Larga 18|7200-072|União das freguesias de Campo e Campinho||||al
+Casinhas Alegria|mh|||Rua Rua José Mestre Batista 11|7200-072|União das freguesias de Campo e Campinho||||al
+Estrela do Corval|mh|||Rua Rua São Pedro 59|7200-132|Corval||||al
+Luís Duarte Batista Leitão Leitão|mh|||Rua Rua Mendes 88|7200-302|Reguengos de Monsaraz||||al
+Quinta do Grande Lago|mh|||Via Via Grande Lago 11|7200-232|Reguengos de Monsaraz||||al
+Monte Novo dos Mendes|mh|||Rua Rua Mendes S/N|7200-302|Reguengos de Monsaraz||||al
+Viva! Farmhouse|mh|||Rua Rua Flores 20|7200-181|Monsaraz||||al
+Aladin Comfort Country House|mh|||Rua 25 de Abril 23|7200-531|União das freguesias de Campo e Campinho||||al
+Monsaraz on the way|mh|||Rua Pereira 4|7200-177|Monsaraz||||al
+CASA PASSA TEMPO|mh|||Rua Doutor Zeca Afonso 18|7200-141|Corval||||al
+Recanto do Alqueva|mh|||Travessa das Flores 1|7200-179|Monsaraz||||al
+Recanto da Aldeia|mh|||Travessa do Pimpão 4|7200-177|Monsaraz||||al
+Recanto na Planície|mh|||Travessa do Pimpão 2|7200-177|Monsaraz||||al
+Musa beccari do frade|mh|||Estrada Nacional 256 64|7200-084|Reguengos de Monsaraz||||al
+Casa do Campinho|mh|||Rua de Santa Maria 8|7200-524|União das freguesias de Campo e Campinho||||al
+Monte dos Velhos|mr|||Estrada Municipal Estrada Municipal que liga a N256 a Perolivas      -|7200-000|Reguengos de Monsaraz|112|5o|m|al

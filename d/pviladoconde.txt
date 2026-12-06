@@ -1,10 +1,11 @@
 @pviladoconde|41.2|-8.9|pt|Vila do Conde
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Vila do Conde|h|3|99|Rua Doutor Teófilo Bernardes, 231|4480-666|Vila Do Conde|18r|175
 The Lince Santa Clara Historic Hotel|h|5|87|Largo Dom Afonso Sanches, º 8|4480-803|Vila Do Conde|16d|18s
 Santana Hotel & Spa|h|4|75|Monte Santana - Azurara|4480-188|Azurara|15u|19p
 Villa C Boutique Hotel|h|4|43|Av. Mouzinho de Albuquerque, s/n - Estrada Nacional 13|4480-151|Azurara|14r|18u
 Hotel Brazão|h|3|30|Avenida Dr. João Canavarro|4480-668|Vila Do Conde|16j|17i
-quinta são miguel de arcos|th||5|Rua da Igreja,209|4480-018|Arcos|1if|1sv
+quinta são miguel de arcos|th||5|Rua da Igreja,209|4480-018|Arcos|1if|1sv|
 Aromáticas de Malta|ag||12|Rua do Rio da Costa 129|4485-452|Malta|sj|1v1
 Quinta das Alfaias|cc||9|Rua António Azevedo dos Santos Benemérito, 515|4485-089|Fajozes|wv|1kv
 Azurara Guest House|mh||5|Rua Padre Américo 194|4480-173||12l|18s|o
@@ -16,20 +17,123 @@ A Rendilheira Boutique Hotel|h||||||160|180|o
 Albergue de peregrinos Santa Clara|ah||||||16s|183|o
 Albergue do Mosteiro de Vairão|ah|||Rua do Convento 21|4485-662||10x|1s3|o
 B&B Hotels|h||||||18r|178|o
-Bellamar|ah|||Praça da República 84|||168|189|o
+Bellamar|mh|||Praça da República 84|||168|189|o
 Casa Anabela|mh|||Rua do Padrão da Vila 9|4570-473||1q8|1sg|o
 Casa Família Vidal Vilarinho|ah|||Rua do Salteiro 87|4485-399||11p|1ot|o
 Casa Matos|mh||||||1qb|1s4|o
 Casa Mindela|mh||||||w2|1ov|o
 Eça Agora|mh||||||177|17l|o
-Forte São João|h||||||13e|157|o
+Forte São João|mh||||||13e|157|o
 Host Wise Arvore|ah|||Avenida Coronel Aires Martins 530|||10e|19a|o
-My secret beach|mh|||Rua Alto dos Varais 40|||q0|19x|o
-Naval Guest House|ah||||||15y|17s|o
-Pensão Patarata|ah||||||15y|17w|o
+My secret beach|mr|||Rua Alto dos Varais 40|||q0|19x|o
+Naval Guest House|mh||||||15y|17s|o
+Pensão Patarata|mh||||||15y|17w|o
 Residencial A Princesa Do Ave|h|||R. Dr. António José Sousa Pereira 261|||171|162|o
 Sandra|mh|||Rua do Facho 34|4485-717||q1|1a3|o
 Apartamento Soares|ap||2|Travessa Estêvão Soares 18|4480-865||16b|155|mo
 Albergue Casa da Laura|ch|||Rua de General Lemos 21|||17k|17m|mo
 Parque de Campismo de Vila Chã|cp|3||Rua do Sol, 150 Vila Chã - Vila do Conde|4485-722|Vila Chã|re|1ar|m
 Parque de Campismo de Vila do Conde|cp|||Rua do Cabreiro|4480-116|Azurara|11w|194|m
+Marcília Pereira Marques|mh|||Rua Rua do Cordoeiro 76 - -|4480-942|Vila do Conde|18z|13f||al
+Carolina Pereira Nunes Gaiteiro|mh|||Avenida Dr. Carlos Pinto Ferreira 251 - -|4480-665|Vila do Conde|18t|13n||al
+Vila Dom Bosco|mh|||Rua Rua D. Ildefonso 376|4485-401|Macieira da Maia|12p|1q0||al
+CASA DO CALDAS|mh|||Avenida AVENIDA MANUEL DIAS 61|4480-369|Retorta|17f|1ek||al
+Casa Venceslau|mh|||Rua Rua das Mós 13 e 15 r/c, 1º, 2 -|4480-771|Vila do Conde|17t|17t||al
+Pontes|mh|||Avenida Dr. Carlos Pinto Ferreira 410|4480-665|Vila do Conde|19h|13b||al
+Portfólio Guest House|mh|||Via Via José Régio 1330 1º -|4485-860|Vilar de Pinheiro|ii|1t2||al
+LAPA VINTAGE GUEST HOUSE|mh|||Rua Rua Lapa 51 1º|4480-757|Vila do Conde|17u|184||al
+Hostel Two Double One|ah|||Rua Rua Comendador António Fernandes da Costa 211|4480-740|Vila do Conde|17i|179||al
+DIFERENTE HARMONIA - LDA|ah|||Rua Rua 5 de Outubro 1658|4480-647|Vila do Conde|1a7|15w||al
+Casa dos Chaves|mh|||Rua Rua Quintã 289|4480-077|Árvore|122|1dl||al
+Casa do Rio|mh|||Praça Praça República 9|4480-715|Vila do Conde|161|180||al
+"Sea view" Loft|mh|||Avenida Brasil 388 5|4480-659|Vila do Conde|14f|158||al
+Autor Guest House|mh|||Rua Rua Lidador 225|4480-791|Vila do Conde||||al
+Casa do Pinhal|mh|||Travessa Travessa Pinhal 25|4485-875|Vila Chã||||al
+Metro Vilar Suites|mh|||Rua Rua Manuel Francisco Silva 1042|4485-850|Vilar de Pinheiro||||al
+QUINTA O RIACHO|mh|||Rua Rua Beira Rio 700|4480-557|União das freguesias de Touguinha e Touguinhó||||al
+Mostarda Boutique|mh|||Avenida BRASIL  472 3|4480-659|Vila do Conde||||al
+SÃO BENTO|mh|||Rua Rua São Bento 123|4480-781|Vila do Conde||||al
+Quintinha|mh|||Rua Rua Minas SN|4485-836|Vilar de Pinheiro||||al
+Ralph Friedrich Kaiser|mh|||Rua Rua Martinhães 581|4485-188|Gião||||al
+BEACH PARK GUESTHOUSE|mh|||Avenida Avenida Júlio Graça 417|4480-672|Vila do Conde||||al
+SEA YOU DUNAS|mh|||Avenida Avenida Marginal 214|4485-471|Vila Chã||||al
+PORTA 391|mh|||Rua Rua Cimo de Vila 391|4485-713|Mindelo||||al
+NATUR DOMUS|mh|||Travessa Travessa Figueiras 225|4485-710|União das freguesias de Vilar e Mosteiró||||al
+AL Fredo's|mh|||Rua Rua Fernando Pessoa 132 Rc  Tras|4485-533|Mindelo||||al
+Smiling Places - Guest House in Labruge|mh|||Avenida Avenida Liberdade 467|4485-301|Labruge||||al
+ON THE WAY - Mindelo Beach Guest House|mh|||Rua Infante Dom Henrique 252|4485-540|Mindelo||||al
+Cachinnans Hostel|ah|||Rua António Lopes Pereira Cadeco 6|4480-729|Vila do Conde||||al
+Trilhos do Diabo|mh|||Rua da Lapa 88|4480-757|Vila do Conde||||al
+A RENDILHEIRA CHARM SUITES|mh|||Praça da República 3|4480-715|Vila do Conde||||al
+Villa 5|mh|||Largo Doutor Acácio Barbosa 96|4480-952|Vila do Conde||||al
+Vilarinho- Ponte D Zameiro AL|ah|||Rua da Piposa 104|4485-381|Macieira da Maia||||al
+DOM HENRIQUE|mh|||Avenida Infante Dom Henrique 1600 Rés/Chão Direito|4480-670|Vila do Conde||||al
+Casa Pacata|mh|||Avenida da Liberdade 440|4485-301|Labruge||||al
+AL PANDO|mh|||Rua da Agra Nova 321|4485-040|Guilhabreu||||al
+AL PANDO 2|mh|||Rua da Agra Nova 323|4485-040|Guilhabreu||||al
+Alma Atlantic Rooms|mh|||Avenida Baltazar do Couto 501 1|4480-655|Vila do Conde||||al
+Vila Condessa House|mh|||Rua Fernão Magalhães 138|4480-815|Vila do Conde||||al
+Vitor Manuel Coutinho Teixeira|ap|||Avenida Julio Saúl Dias 138 1º Dt.|4480-673|Vila do Conde|18e|16o|m|al
+Ema Maria Ferreira da Costa Silva|mr|||Rua Mestre Baptista 33|4480-258|Junqueira|1c9|1rq|m|al
+Casa da Serena|mr|||Rua Rua do Mar 96|4485-719|Vila Chã|pp|1a7|m|al
+EDIFICIO MINDELO|ap|||Rua RUA DE MINDELO 530 R/C B|4485-504|Mindelo|uj|1ax|m|al
+rosa patricia teixeira salgado|ap|||Avenida avenida infante d. henrique 1600 3º direito|4480-670|Vila do Conde|1bk|12k|m|al
+Maria Luísa Antunes Coimbra de Moura|ap|||Rua Rua Particular do Facho 85 2º esquerdo|4485-726|Vila Chã|qo|1a2|m|al
+luísa paula|mr|||Rua rua da afonseca lapa 109 - -|4480-909|Vila do Conde|13z|16d|m|al
+QUINTA DA REGADA|mr|||Rua Rua Francisco Costa Reis 51|4480-029|Arcos|1in|1ww|m|al
+Lúcia Cristina Fernandes da Costa Araújo Amaro|ap|||Rua Rua das Cavadas 10 entrada 1 -|4485-385|Macieira da Maia|156|1pg|m|al
+Maria Isabel Rodrigues Fogageiro|mr|||3ª Rua Rua Dom Dinis  182 - -|4480-750|Vila do Conde|18m|141|m|al
+Azenha das Três Rodas|mr|||Rua José Silva Meira 131|4480-032|Arcos|1j7|1w4|m|al
+CASAS D ZAMEIRO|ap|||Rua Rua das Cavadas 10 Entrada 4 fração "E"|4485-385|Macieira da Maia|157|1pf|m|al
+SERGIO E AMARO - CONSTRUÇÕES E IMOBILIARIO, LDA|ap|||Rua Rua das Cavadas 10 fração "B" entrada 1|4485-385|Macieira da Maia|158|1pf|m|al
+Villa D'Arcos|mr|||Rua Rua da Alegria 38|4480-014|Arcos|1jb|1th|m|al
+Sunny Terrace|ap|||1ª Rua Manuel Gaio Carneiro 84 1º Frt.|4480-914|Vila do Conde|14l|15c|m|al
+Maria Adelaide Ramos Pereira|ap|||Rua António Ferreira Vila Cova 215|4480-728|Vila do Conde|194|13v|m|al
+FATIMA MARIA DOS SANTOS LEITES MAIA REIS|mr|||Rua FACHO 411|4485-717|Vila Chã|qy|1a3|m|al
+CASA JARDIM (GARDEN HOUSE)|mr|||Avenida SACADURA CABRAL 68|4480-675|Vila do Conde|161|15r|m|al
+MARIA EDUARDA TEIXEIRA BARBOZA ALMEIDA CUNHA|mr|||2ª Travessa DA RUA 30 19|4480-608|Árvore|100|1c8|m|al
+CASA DO SOL|mr|||Rua Escolas 979|4480-213|União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada|19r|1to|m|al
+Casa da Mineira|mr|||Largo Largo Vilarinho 75|4485-373|Macieira da Maia|12k|1oc|m|al
+Casa Alegre|ap|||Avenida Avenida Comandante Coutinho Lanhoso 817 3 A|4480-662|Vila do Conde|181|14f|m|al
+O Ninho do Carriço|mr|||Rua Rua Facho 436|4485-717|Vila Chã|qz|1a6|m|al
+CASA SALGADO|ap|||Avenida Avenida Carlos Pinto Ferreira 30 1.º|4480-665|Vila do Conde|186|146|m|al
+CASA DO MAR|ap|||Avenida Avenida Brasil 342 2.º DT. FR.|4480-659|Vila do Conde|14d|159|m|al
+VILA DO CONDE FLAT|ap|||Rua Rua Cima 336 2.º ESQ.|4480-113|Árvore|113|1cw|m|al
+CASA DO MINDELO|ap|||Rua Rua Vasco da Gama 84 RC + 1º|4485-549|Mindelo|uc|18r|m|al
+APARGAIVOTA|ap|||Rua Rua Gaiato 220 3.º DT. FRENTE|4480-164|Azurara|12f|18j|m|al
+Joaquim da Costa e Silva|ap|||Avenida Avenida Brasil 448 RC TRAS|4480-659|Vila do Conde|14m|157|m|al
+VILLA AMOR|mr|||Travessa Travessa Vila Amor 87|4480-597|União das freguesias de Touguinha e Touguinhó|1em|1j8|m|al
+Center Flat - between river and sea|ap|||Avenida Avenida Doutor Artur da Cunha Araújo 291 3.º Esq.º|4480-667|Vila do Conde|16k|16b|m|al
+O CANTINHO DA VILA|ap|||Rua Rua Dom João Ribeiro Gaio 104 4º. DTº.|4480-811|Vila do Conde|14k|15b|m|al
+APARTAMENTO PRAIA DE AREIA|ap|||Rua Rua Estrada Velha 939 2 DT.|4480-107|Árvore|116|1ak|m|al
+DUNAS-MAR|ap|||Rua Rua Professor Doutor Santos Júnior 70 1º. DTº.|4480-086|Árvore|10c|19n|m|al
+APARTAMENTO MINDELO|ap|||Rua Rua Fernando Pessoa 10 2 ESQ|4485-533|Mindelo|ts|19f|m|al
+CASA DO OÁSIS|mr|||Rua Rua Oásis 9|4485-522|Mindelo|u3|1be|m|al
+CASA MIZA|mr|||Via Via José Régio 2328|4485-860|Vilar de Pinheiro|ke|1qx|m|al
+Maria da Guia Ribeiro Maia Pereira|ap|||Praça Praça Doutor José Maria de Sousa Pereira 20 r/chão|4480-720|Vila do Conde|18y|14d|m|al
+Casa de Praia|mr|||Rua Rua São Pedro (Sul) 5|4485-513|Mindelo|tj|1ai|m|al
+Casa de Santo Amaro|mr|||1ª Rua Rua de Santo Amaro 145|4480-780|Vila do Conde|16y|185|m|al
+APARTAMENTO DO MOSTEIRO|ap|||Rua Rua Santo Amaro 147 A|4480-780|Vila do Conde|16z|185|m|al
+CASA DA VISA|mr|||Rua Rua Manuel Francisco Silva 123|4485-850|Vilar de Pinheiro|ik|1s9|m|al
+JB|mr|||Rua Rua Particular Alberto Mesquita 96|4485-546|Mindelo|tn|1ag|m|al
+PC Ocean's View|ap|||Avenida Avenida Brasil 978 e 980 1º Frente|4480-659|Vila do Conde|15v|14s|m|al
+OPORTO GUEST VILA DO CONDE RIVER & SEA|ap|||Rua Rua Afonso Costa 335 1º DT||Vila do Conde|17b|1az|m|al
+casa do mercado|ap|||Rua Rua 5 de Outubro 432 1º|4480-649|Vila do Conde|17d|180|m|al
+CASA DO COMENDADOR|ap|||Avenida Avenida Comendador Manuel Ferreira da Costa 167|4480-510|União das freguesias de Touguinha e Touguinhó|1cc|1eh|m|al
+OPTIMIST|ap|||Travessa Travessa Gaiato 32 3º. AL|4480-185|Azurara|12f|18r|m|al
+João Plácido Ferreira|ap|||Rua Rua Salinas, 64 - Fracção BL 64  BL|4480-460|Azurara|12n|18b|m|al
+Manuel Joaquim Moreira Moutinho|ap|||Rua Rua Gafa 304  Fração B|4485-491|Mindelo|ul|18j|m|al
+SEA SIGHT APARTMENT|ap|||Rua Rua Facho 465 1 DRT|4485-717|Vila Chã|r2|1a1|m|al
+Casa do Mindelo|mr|||1ª Rua Infante D. Henrique 70|4485-013|Mindelo|vp|18u|m|al
+Oporto Nature|mr|||Rua Rua dos Lentidos 350|4485-065|Canidelo|tv|1zw|m|al
+marginal luminous beach aparttment|ap|||Avenida Avenida Infante Dom Henrique 220 1º. nascen|4480-670|Vila do Conde|18k|13r|m|al
+VILA ATLANTICO I|ap|||Rua Rua Praia 302 3º. DTº.|4485-354|Labruge|k8|1cx|m|al
+SAND, SEA & SUN|ap|||Avenida Avenida Banhos 67 1º TRAS|4485-691|Vila Chã|p8|1aj|m|al
+Apartamento T1 com piscina - Labruge|ap|||Rua Rua Praia 139 R/C esq.|4485-354|Labruge|k9|1ci|m|al
+Apartamento Praia Azul|ap|||Rua João Ribeiro Gaio 9B 1º Esquerdo|4480-811|Vila do Conde|14o|15l|m|al
+Mindelo Beach House|mr|||Rua Rua Atenas 73|4485-499|Mindelo|tk|19v|m|al
+Azurara Beach Apartment|ap|||Rua Rua das Salinas 64 1º esquerdo|4480-161|Azurara|12p|18c|m|al
+Your OWM Mar|ap|||Rua Rua Calafates e Carpinteiros Navais 25 R/C Dto|4480-194|Vila do Conde|14s|16o|m|al
+SUN_BEACH_RIVER|ap|||1ª Rua das Salinas 32 1º AF DTO|4480-460|Azurara|12n|18g|m|al
+SEA, SURF AND SUN|ap|||Rua Rua Salinas 32 1º AE|4480-460|Azurara|12n|18g|m|al
+Casa da Árvore|mr|||Urbanização Urbanização Fiéis de Deus 45|4480-138|Árvore|12q|1fa|m|al

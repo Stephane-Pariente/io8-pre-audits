@@ -1,4 +1,5 @@
 @pmertola|37.5|-7.8|pt|Mértola
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Alentejo Star Hotel|h|5|31|Rua Dr. Vargas, S/N - Mina de São Domingos|7750-171|Corte Do Pinto|1bc|2aj
 Hotel Beira Rio|h|1|25|Rua Dr. Afonso Costa Nº 108|7750-352|Mértola|12n|12j
 Hotel Museu|h|3|24|Rua Dr. Afonso Costa nº 112|7750-352|Mértola|12l|12h
@@ -21,19 +22,32 @@ Espiga Do Monte|cc||4|Horta da Bufenha, São João dos Caldeireiros, Mértola|77
 Monte de Santo António - Casa de Campo|cc||4|Monte de Santo António|7750-322|Mértola|16j|116
 Ecoland|cc||3|Caixa Postal 8481, Corte Gafo de Cima, Mértola|7750-308|Mértola|1pk|p9
 Horta da Quintã|cc||3|Quinta Horta Grande cx postal 1075 Mertola|7750-386|Mértola|14i|1fs
-Monte dos Três Moinhos|mh||3|Rua da Cerca do Bardo|7700-252||-fq|-x5|o
+Monte dos Três Moinhos|qt||3|Rua da Cerca do Bardo|7700-252||-fq|-x5|o
 Casas de Mértola - Sra. das Neves|cc||2|Travessa Sra. da Neves, 7|7750-336|Mértola|12w|126
-Monte de Castelejo|cc||2|Monte do Castelejo, CP 4174|7750-705|União Das Freguesias De São Miguel Do Pinheiro, São Pedro De Solis E São Sebastião Dos Carros|-7u|-ra
+Monte de Castelejo|cc||2|Monte do Castelejo, CP 4174|7750-705|União Das Freguesias De São Miguel Do Pinheiro, São Pedro De Solis E São Sebastião Dos Carros|-7u|-ra|
 Monte dos Sapos - Casas de Campo|cc||2|Sapos|7750-387|Mértola|z0|sc
 Casas de Mértola 27|cc||1|Rua Elias Garcia  27|7750-356|Mértola|128|11m
 Casas de Mértola 29|cc||1|Rua Elias Garcia  29|7750-356|Mértola|128|11m
 Casas de Mértola 32|cc||1|Rua Elias Garcia  32|7750-356|Mértola|129|11n
 Casas de Mértola 33|cc||1|Rua Elias Garcia 33|7750-356|Mértola|129|11o
 Campaniço|mh|||Rua José Carlos Ary dos Santos|7750-357||13t|128|o
-Flor do Guadiana|h|||Estrada da Floresta|7750-390||144|12e|o
+Flor do Guadiana|mh|||Estrada da Floresta|7750-390||144|12e|o
 Herdade de Vale Côvo|mh||||||1s6|1db|o
 Monte Costa Raíz|mh||||||oc|1f|o
 Monte dos Bens|mh||||||t3|22d|o
 Paraiso d‘El Rio|mh|||Azinhaga Ti Serafim 1|7750-352||131|136|o
 Pensão São Domingos|mh||||||1bg|2b3|o
 Appartement touristique (nom non renseigné)|ap||||||1by|2at|mo
+Casa da Tia Amália|mh|||Estrada dos Celeiros 16|7750-301|Mértola||||al
+Alojamentos Oásis|mh|||Rua Dr. Afonso Costa 104|7750-352|Mértola||||al
+Pensão S. Domingos|mh|||Rua Dr. Rocha 2|7750-169|Corte do Pinto||||al
+Hospedaria Rita|mh|||Azinhaga Ti Serafim 1|7750-352|Mértola||||al
+Casa Amarela|mh|||Estrada dos Celeiros 23|7750-301|Mértola||||al
+Alojamento Campaniço|mh|||Rua José Carlos Ary dos Santos 1|7750-357|Mértola||||al
+PALACETE DOS ALCAIDES|mh|||Rua Rua Doutor Vargas|7750-171|Corte do Pinto||||al
+Centro de Acolhimento da Amendoeira da Serra|ah|||Rua  Amendoeira da Serra|7750-302|Mértola||||al
+AL Castelejo|mh|||2ª Rua  CASTELEJO|7750-705|Mértola||||al
+4CantosAlentejo|mh|||Rua Doutor Serrão Martins 38|7750-355|Mértola||||al
+Outra Vida|mh|||Azinhaga da Carapinha|7750-506|Mértola||||al
+Sabor a Paz|mh|||Caminho Sem Nome|7750-409|Mértola||||al
+Casa do Acaso|mr|||1ª Rua Principal|7750-295|Mértola|wy|ye|m|al

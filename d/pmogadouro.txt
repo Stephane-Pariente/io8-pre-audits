@@ -1,4 +1,5 @@
 @pmogadouro|41.2|-6.9|pt|Mogadouro
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Turismo Trindade Coelho|h|3|17|Largo Trindade Coelho 20|5200-213|União Das Freguesias De Mogadouro, Valverde, Vale De Porco E Vilar De Rei|136|1ew
 Apolinário|cc||8|Rua da Estrada, nº 7|5350-201|Castro Vicente|1g2|gl
 Casa das Arribas|cc||8|Cardal do Douro - Bemposta|5200-079|Bemposta|te|39k
@@ -11,8 +12,13 @@ Planalto D'Outono|cc||4|Rua Toural do Fundo, nº 2|5200-422|Tó|yk|2ku
 Casas de Xisto|cc||3|Lugar do Salgueiro - Paradela|5200-300|Paradela|11m|qh
 A Casa da Narcisa|mh||||||1er|1n6|o
 Estalagem Soeiro Meireles|h||||||-1m|19k|o
-Pensão Russo|h||||||13h|1fi|o
-Residencial Estrela do Norte|h|||Avenida de Espanha 65|5200 - 203||12k|1ha|o
+Pensão Russo|mh||||||13h|1fi|o
+Residencial Estrela do Norte|mh|||Avenida de Espanha 65|5200 - 203||12k|1ha|o
 Chalet (nom non renseigné)|ch||||||152|3by|mo
 Parque de Campismo Quinta da Agueira|cp|3||Quinta da Aguieira|5200-000|União Das Freguesias De Mogadouro, Valverde, Vale De Porco E Vilar De Rei|11p|1ep|m
 SOLAR dos MARCOS Alojamento Rural de Excelência|ap|||Rua de Santa Cruz 47|5200-055||v0|32k|mo
+Casa da Lontra|mh|||Rua Rua Estádio|5200-544|Vila de Ala||||al
+VIVENDA DAS EIRAS|mh|||Rua Rua Eiras 14|5200-510|União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei||||al
+A LAREIRA|mh|||Avenida Nossa Senhora Caminho 58,60,62|5200-207|União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei||||al
+SÃO PEDRO|mh|||Rua Eiras 46|5200-235|União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei||||al
+Douro Natura|mr|||Rua Cabeço do Cuco|5200-079|Bemposta|sv|391|m|al

@@ -1,4 +1,5 @@
 @parronches|39.0|-7.4|pt|Arronches
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Rural de Santo António|h|3|29|Bairro de Santo António Rua A S/N|7340-041|Assunção|xj|y2
 Monte da Esperança|ag||7|Monte da Esperança|7340-125|Esperança|198|1m5
 Pensão Destino|cc||6|Tapada das Hortas de Cima, cx postal 38|7340-113|Santiago Maior|39f|-ot
@@ -7,3 +8,12 @@ Tapada da Figueira|cc||2|Tapa Assunção Martim Filho, Recanto|7340-140|Esperan�
 Casa do Marco - Turismo Raiano Guest House|mh||||||1e0|1s1|o
 Hôtel (nom non renseigné)|h||||||xk|xx|mo
 Parque de Campismo Rural Lapa dos Gaivões|cp|||Hortas de Baixo, Cx Postal 46, Esperança ARR|7340-111|Esperança|16y|1sh|m
+Casa de Arronches|mh|||Rua Rua Barroso 2|7340-024|Assunção||||al
+Herdade dos Moreiros|mh|||Quinta Herdade dos Moreiros S/N|7340-001|Assunção||||al
+Primarural Turismo|mh|||Estrada de Campo Maior|7340-004|Assunção||||al
+Monte dos Pintos|mr|||Via perna chã n.a.|7340-147|Esperança|1fm|1d8|m|al
+Monte da Nave Redonda|mr|||Zona Nave Redonda - Mosteiros|7340-204|Mosteiros|1g2|12k|m|al
+Monte Varandas|mr|||Campo Monte varandas|7340-114|Esperança|1c5|1ea|m|al
+MOnte do Rei Santo|mr|||Quinta Bairro Novo -- -- --|7340-120|Esperança|1cv|19p|m|al
+Monte da Contenda Turismo|mr|||Zona Monte da Contenda s/n|7340-000|Assunção|af|22r|m|al
+Casas da Faia|ap|||Zona  Monta da Faia|7340-220|Mosteiros|151|j8|m|al

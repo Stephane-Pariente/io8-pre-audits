@@ -1,4 +1,5 @@
 @pourem|39.5|-8.8|pt|Ourém
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Cinquentenário & Conference Center|h|4|202|Rua Francisco Marto 175 / Rua Santa Isabel|2495-448|Fátima|zr|zt
 Steyler Fátima Hotel Congress & Spa|h|4|198|Praça Luís Kondor, 33|2495-409|Fátima|10k|xz
 Consolata Hotel|h|4|179|Rua Francisco Marto, 52|2495-448|Fátima|107|10f
@@ -12,14 +13,14 @@ Flag Hotel Fátima Irmãs Dominicanas|h|3|122|Rua Francisco Marto,n.50|2495-448|
 Lux Fátima Park|ha|4|119|Avª Dom José Alves Correia da Silva nº 184|2495-402|Fátima|zb|z1
 Áurea Fátima Hotel Congress & Spa|h|4|108|Avenida D. José Alves Correia da Silva, n.º 279|2495-402|Fátima|10l|wz
 Domus Pacis Fatima Hotel|h|3|104|Rua de São Vicente de Paulo, 32|2495-438|Fátima|10r|10n
-D. Amélia Hotel|h|3|91|Avenida Beato Nuno 52|2495-401|Fátima|zp|11k
+D. Amélia Hotel|h|3|91|Avenida Beato Nuno 52|2495-401|Fátima|zp|11k|
 Essence inn Marianos|h|4|89|Rua de São Paulo, nº 2|2495-435|Fátima|10f|y1
 L Hotel Fátima, Trademark Collection by Wyndham|h|4|85|Avenida Beato Nuno S/N|2495-401|Fátima|11i|x4
 Hotel Estrela de Fátima|h|4|84|Rua Cónego Formigão, 40|2495-415|Fátima|zv|z6
 Hotel Regina|h|4|84|Rua Padre Manuel Formigão, 12|2495-417|Fátima|zm|yv
 Hotel São José|h|4|76|Av. D. José Alves Correia da Silva, n.º 140|2495-402|Fátima|10e|xm
-Hotel 4 Estações|h|3|74|Rua Jacinta Marto nº24|2495-450|Fátima|10p|xz
-Hotel Coroa de Fátima|h|3|73|Avenida Beato Nuno, n.º 150|2495-401|Fátima|114|10v
+Hotel 4 Estações|h|3|74|Rua Jacinta Marto nº24|2495-450|Fátima|10p|xz|
+Hotel Coroa de Fátima|h|3|73|Avenida Beato Nuno, n.º 150|2495-401|Fátima|114|10v|
 Azinheira Hotel|h|3|72|Av. Beato Nuno, 136|2495-401|Fátima|113|111
 Hotel Mercure Fátima|h|4|72|Rua Conego Manuel Nunes Formigão 4|2495-417|Fátima|zj|yp
 Dom Gonçalo Hotel & Spa|h|4|71|Rua Jacinta Marto, nº 100|2495-450|Fátima|11c|wq
@@ -62,7 +63,7 @@ Residência S. Francisco|h|1|18|Rua Francisco Marto nº 100|2495-448|Fátima|100
 Hotel Lagoa dos Pastorinhos|h|2|17|R. Francisco Marto, 1|2495-400|Fátima|z3|112
 Miradouro Do Vale|at|3|17|Avenida Beato Nuno, n.º 234 - Cova Iria|2495-432|Fátima|11w|zn
 Hotel Solar da Marta|h|2|15|Rua Francisco Marto, 74|2495-448|Fátima|zy|zy
-Quinta da Alcaidaria-Mor|th||6|Quinta de Alcaidaria-Mor, Nossa Srª da Piedade|2490-819|Nossa Senhora Da Piedade|19a|1xj
+Quinta da Alcaidaria-Mor|th||6|Quinta de Alcaidaria-Mor, Nossa Srª da Piedade|2490-819|Nossa Senhora Da Piedade|19a|1xj|
 Anjo de Portugal|h|4|45|Rua Anjo de Portugal 24|2495-415||11c|yb|o
 Luz Houses ou Luz Charming Houses, Boutique|cc||15|Rua Principal nº 78 Moimento|2495-650|Fátima|xo|ya
 Quinta da Casa Velha Agroturismo|ag||9|Quinta da Casa Velha|2490-715|Nossa Senhora Da Piedade|1cy|1uv
@@ -72,30 +73,88 @@ Casa da Pedreira|mh||2||||1m2|1ej|o
 Albergue Farrius Bar|ah|||Rua Principal|2435-504||265|29f|o
 Alojamento Local Manalvo|mh||||||1np|1yq|o
 Alojamento Peregrinos São Bento Labre|ah||||||113|10m|o
-Angelus|h|||Rua Nossa Senhora das Vitórias 25|||zf|116|o
+Angelus|mh|||Rua Nossa Senhora das Vitórias 25|||zf|116|o
 Casa Alta Royal Lodge|mh||||||136|1li|o
 Casa Rossio|mh||||||10r|xv|o
 Casa do Vale Cabo|mh||||||1jg|1ij|o
 Casa dos Pinheiros|mh||||||1bj|2au|o
 Como em Casa|ah|||Rua de São Salvador 25|2490- 040||10v|22b|o
-Fatima Lounge Guest House|ah||||||yj|11e|o
+Fatima Lounge Guest House|mh||||||yj|11e|o
 Hospedaria São João|mo||||||yb|11n|o
 Hostel Pia do Urso|ah|||Rua dos Moinhos|2495-031||ra|oh|o
-Hotel Avenida Fátima|h|||Avenida Dom José Alves Correia da Silva 116|2495-402||zd|zl|o
-Hotel Santa Isabel|h|||Rua de São José 1|2495-434||10p|yb|o
+Hotel Avenida Fátima|mh|||Avenida Dom José Alves Correia da Silva 116|2495-402||zd|zl|o
+Hotel Santa Isabel|mh|||Rua de São José 1|2495-434||10p|yb|o
 Hotel Virgem Maria|h||||||ze|zx|o
-Mocho Guesthouse|ah||||||wc|sh|o
+Mocho Guesthouse|mr||||||wc|sh|o
 Nova Era|mh||||||117|10q|o
 Pensão São Paulo|mh||||||10d|y1|o
 Quartos|mh||||||11b|10e|o
 Quinta d'Oliveira|mh||||||20h|17f|o
 Quinta de Monchite|mh||||||1dc|2dm|o
 Refúgio do Sagrado Coração de Jesus|ah|||Rua das Sorveiras 9|2495-518||u3|120|o
-Residencia Coroa D'Ouro|h|||Avenida Dom José Alves Correia da Silva 82|2495-402||zb|za|o
+Residencia Coroa D'Ouro|mh|||Avenida Dom José Alves Correia da Silva 82|2495-402||zb|za|o
 Residencia Marto|mh||||||yz|11d|o
-Residencia Silva|h|||Rua Santa Isabel 14|2495||103|zv|o
+Residencia Silva|mh|||Rua Santa Isabel 14|2495||103|zv|o
 Residencial Santa Barbara|mh||||||zq|10p|o
-Residência Maria José|h||||||yy|11e|o
+Residência Maria José|mh||||||yy|11e|o
 Santa Noite|mh||||||10u|yp|o
 What else Guesthouse|ah||||||12q|zv|o
 Luz de Fátima|ap|||Rua de Santa Ana 2|2495||104|103|mo
+Manny Place|mh|||Rua 1º de Janeiro|2435-391|Matas||||al
+São Tomás|mh|||Rua Francisco Marto 31|2495-448|Fátima||||al
+Adelino Gomes Pereira|mh|||Rua Arcanjo São Miguel 12|2495-416|Fátima||||al
+Maria Olinda de Jesus Oliveira|mh|||Travessa Santo António 18|2495-457|Fátima||||al
+O Adegas|mh|||Rua Santa Joana Princesa 66|2495-429|Fátima|zi|10c||al
+Quartos Fátima|mh|||Travessa Santo António 8|2495-457|Fátima||||al
+Vicente Matias Reis|mh|||Rua 13 de Maio 13|2495-414|Fátima||||al
+Avé Maria|mh|||Rua Francisco Marto 219-221|2495-448|Fátima||||al
+ARCÁDIA DE FÁTIMA|mh|||Avenida Dom José Alves Correia da Silva 54|2495-402|Fátima|zc|zi||al
+Canadá Alojamentos|mh|||Avenida Dom José Alves Correia da Silva 322|2495-402|Fátima||||al
+Pereira|mh|||Avenida Dom José Alves Correia da Silva 72-74-76|2495-402|Fátima||||al
+AL Rosa|mh|||Avenida Beato Nuno 431-A|2495-401|Fátima||||al
+Casa Manuel das Matas|mh|||Estrada Minde 680|2495-408|Fátima||||al
+A Romana|mh|||Rua Monfortinos 10|2495-446|Fátima||||al
+Santa Clara|mh|||Rua Rainha Santa Isabel 27|2495-424|Fátima||||al
+Buraca|mh|||Rua Ribeirinho 2/6|2490-629|Nossa Senhora das Misericórdias||||al
+GALERIA 1917|mh|||Avenida Dom José Alves Correia da Silva 54|2495-402|Fátima|zc|zj||al
+Residêncial Ouriense|mh|||Avenida Avenida Dom  Nuno Àlvares Pereira 199|2490-486|Nossa Senhora da Piedade||||al
+São Francisco de Assis|mh|||Rua Francisco Marto 106|2495-448|Fátima||||al
+ALOJAMENTO CAMPINHO|mh|||Rua Rua Santa Luzia 7|2495-651|Fátima||||al
+Comunidade Servos de Maria do Coração de Jesus|mh|||Rua São Vicente de Paulo 20|2495-438|Fátima||||al
+Residência Beato Nuno|mh|||Avenida Beato Nuno 282|2495-401|Fátima||||al
+Ti Eurico|mh|||Avenida José Alves Correia da Silva 86 r/ch|2496-908|Fátima|zb|zc||al
+" Fonte Fria "|mh|||Rua Rua Francisco Marto nº 125 11|2495-448|Fátima||||al
+Residência São Luis|mh|||Travessa Travessa Santo António 16|2495-457|Fátima||||al
+Hospedaria São Jorge|mh|||Rua Rua Santa Cruz 4|2495-427|Fátima||||al
+Tia Rosa|mh|||Rua Rua Sagrada Família 13 r/c e 1º|2495-419|Fátima||||al
+Adelino Marto|mh|||Rua Rua Santo António 35 1º direito|2495-430|Fátima|zk|zl||al
+Fátima Guesthouse|mh|||Rua Rua São José 2|2495-434|Fátima||||al
+Micasa Inn Fátima|mh|||Avenida Avenida Dom José Alves Correia da Silva 64 1º Dtº|2495-402|Fátima|zc|zg||al
+Pátio das Flores|mh|||Rua Rua Valinhos 5|2495-301|Fátima||||al
+NAS PALHAS DEITADO|mh|||Avenida Avenida Dom José Alves Correia da Silva 134 3 F|2495-402|Nossa Senhora das Misericórdias||||al
+Quinta da Ramila - AL|mh|||Estrada Estrada Nossa Senhora Ortiga 65|2495-551|Fátima||||al
+Fátima 1|mh|||Avenida Avenida Beato Nuno 146 2º Direito|2495-401|Fátima||||al
+Fátima 2|mh|||Avenida Avenida Beato Nuno 146 2º Esquerdo|2495-401|Fátima||||al
+Casalinho do Outeiro|mh|||Rua Rua Outeiro 31|2495-327|Fátima||||al
+Vivenda Soares|mh|||Rua Rua Açougue 50|2495-651|Fátima||||al
+Café Central|mh|||Rua Rua Principal 51|2435-285|União das freguesias de Freixianda, Ribeira do Fárrio e Formigais||||al
+" Pinoy House Fátima"|mh|||Rua Rua São José 21 R/CH (A) Esquerdo|2495-434|Fátima||||al
+" Clarinha House"|mh|||Avenida Avenida Beato Nuno 115 1.º Dt|2495-401|Fátima||||al
+"Marto INN"|mh|||Rua Rua Doutor Sebastião Antunes Vieira 36|2495-463|Fátima||||al
+Cantar dos Passarinhos|mh|||Rua Rua do Montelo 68|2495-662|Fátima||||al
+A Casa Amarela II|mh|||Avenida Avenida Dom José Alves Correia da Silva 94 3º ANDAR|2495-402|Fátima|zb|z9||al
+Residência Prazeres - A Casa Amarela|mh|||Avenida Avenida Dom José Alves Correia da Silva 94 2º andar|2495-402|Fátima||||al
+Casa dos Capuchinhos|mh|||Avenida Avenida Beato Nuno 405|2495-304|Fátima||||al
+IRMÃS MISSIONÁRIAS SCALABRINIANAS|mh|||Rua Rua São João Batista Scalabrini 12|2495-651|Fátima||||al
+" Linda´s House"|mh|||Largo João Lopes dos Reis 4|2435-581|Seiça||||al
+Casa Talika unipessoal Lda|mh|||Avenida João XXIII 35|2495-403|Fátima||||al
+Pensão Manalvo|mh|||Largo dos Caminhos de Ferro 9|2435-047|Caxarias||||al
+CHALÉS TREZENTOS|mh|||Rua da Barreira 54|2435-814|Matas||||al
+Casa da Lala|mh|||Rua Principal 659|2490-082|Atouguia||||al
+Casa Oliveira|mh|||Rua José Luís 30|2495-350|Fátima||||al
+ALCAIDARIÀVISTA|mh|||Rua 1º de Dezembro 7|2435-582|Seiça||||al
+HEAVEN VILLAGE|mh|||Rua dos Monfortinos 26|2495-446|Fátima||||al
+Fatimae Central Studios|mh|||Avenida Dom José Alves Correia da Silva 123 2 CI|2495-402|Fátima||||al
+Apartamento/Fátima|ap|||Rua Rua Lagoa 2 2 C|2495-421|Fátima|z2|119|m|al
+Quinta da Luz|mr|||Rua rua nossa senhora da luz nº9 Moita da Vide - Alqueidão  9|2490-209|Nossa Senhora da Piedade|1cv|1ia|m|al
+Colina dos Piscos|mr|||Rua Rua Casal Pisco|2435-545|Seiça|1ho|1yj|m|al

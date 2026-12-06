@@ -1,4 +1,5 @@
 @pserpa|37.8|-7.7|pt|Serpa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Beatriz|h|2|12|Largo do Salvador nº 10|7830-330|União Das Freguesias De Serpa (Salvador E Santa Maria)|13g|t4
 Hotel Pulo do Lobo|h|2|8|Estrada de S.Brás, 9|7830-324|União Das Freguesias De Serpa (Salvador E Santa Maria)|121|ry
 Casa da Muralha|th||4|Rua das Portas de Beja, 43|7830-431|União Das Freguesias De Serpa (Salvador E Santa Maria)|13x|rx
@@ -24,3 +25,15 @@ Residencial Serpínia|h||||||14x|sz|o
 Vila Belita|mh||||||150|338|o
 Virgínia|mh||||||133|t0|o
 Maison d'hôtes (nom non renseigné)|mh||||||10j|qb|mo
+Serpa Guest Room|mh|||1ª Rua Rua de Santo António  11|7830-436|União das freguesias de Serpa (Salvador e Santa Maria)||||al
+Cerca de Marquitabela|mh|||1ª Rua Rua da Revolução|7830-515|Vale de Vargo||||al
+Páteo da Cadeia Velha|mh|||Rua Rua Cadeia Velha 5 r/c|7830-403|União das freguesias de Serpa (Salvador e Santa Maria)||||al
+Pias Guesthouse|mh|||Rua Rua Santo António 13|7830-232|Pias||||al
+Casa do Caniço|mr|||Rua Quente 10|7830-369|União das freguesias de Serpa (Salvador e Santa Maria)|13q|sr|m|al
+Monte do Topo|mr|||Acesso Monte do Topo (Vale de Linhares)|7830-440|União das freguesias de Serpa (Salvador e Santa Maria)|fb|16w|m|al
+Antonia Moreira|ap|||Rua Dr Egas Moniz nº 12  12 1º|7830-251|Pias|1pv|1q5|m|al
+RESIDENCIAL BEATRIZ|ap|||Rua Rua São Roque 49 E 49A, Largo do Rossio 54|7830-375|União das freguesias de Serpa (Salvador e Santa Maria)|137|t4|m|al
+RESIDENCIAL BEATRIZ|ap|||Rua Rua Calvário 42A|7830-347|União das freguesias de Serpa (Salvador e Santa Maria)|13h|sw|m|al
+Casa da Palmeira|mr|||Rua Canos 7|7830-389|União das freguesias de Serpa (Salvador e Santa Maria)|13o|sa|m|al
+"Jamba Camp"|mr|||Estrada Nacional Estrada Nacional 255 - Horta das Cerejas|7830-299|União das freguesias de Serpa (Salvador e Santa Maria)|1co|12l|m|al
+Casa dos Moinhos Velhos|mr|||Rua Rua Poço Novo 16|7830-138|Brinches|1tg|qk|m|al

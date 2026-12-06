@@ -1,10 +1,11 @@
 @pcabeceirasdebasto|41.3|-8.1|pt|Cabeceiras de Basto
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Basto Vila|h|1|17|Avenida Cardeal D. António Ribeiro 117|4860-149|Refojos De Basto|1mu|vb
 Casa da Tojeira|th||12|Tojeira - Faia|4860-212|Faia|1ee|yg
 3encostas|th||9|Rua do Carqueijal|4860-409|Refojos De Basto|1jt|15j
 Casa de Carcavelos|th||5|Basto (Santa Senhorinha)|4860-108|Basto|1e8|uu
 Casa de Lamas|th||4|Casa de Lamas - Alvite|4860-333|União Das Freguesias De Alvite E Passos|1kf|t1
-Casa Fontelheira|cc||21|Rua do Fontelheiro 58|4860-453|União Das Freguesias De Arco De Baúlhe E Vila Nune|1at|159
+Casa Fontelheira|cc||21|Rua do Fontelheiro 58|4860-453|União Das Freguesias De Arco De Baúlhe E Vila Nune|1at|159|
 Bosque da Harmonia|cc||10|Rua da Viscondessa do Peso da Régua, nº 97|4860-068|União Das Freguesias De Arco De Baúlhe E Vila Nune|1dt|149
 Mindful World Retreats Lda|cc||10|Rua de Alijó 36|4860-133|Cabeceiras De Basto|1u4|km
 Casa de Cima de Vila|cc||8|Rua de St.ª Bárbara, n.º 11|4860-293|Pedraça|1ij|121
@@ -16,8 +17,58 @@ Casas do Afonso|cc||6|Rua da Terra Nova, nº 30|4860-108|Basto|1f1|ut
 Encosta Do Sossego|cc||6|Cruz do Muro|4860-350|Refojos De Basto|1p7|xq
 Quinta Entre Sebes|cc||5|Quinta Entre Sebes-Lugar de Bouças|4860-131|Cabeceiras De Basto|1sr|n6
 Ternaldo - Agroturismo|ag||4|Rua da Barca nº 794|4860-065|União Das Freguesias De Arco De Baúlhe E Vila Nune|1eb|165
-Casa de josé|cc||3|Touça - Bucos|4860-122|Bucos|235|hm
+Casa de josé|cc||3|Touça - Bucos|4860-122|Bucos|235|hm|
 Quinta do Lamarão|ah||||||1l4|1oz|o
 Residencial S. Miguel|h||||||1no|uc|o
 Casa de Piellas|ap|||R. de Pielas|4860-307||1ot|rq|mo
 Casas do Paço|ch|||Rua da Cerâmica|||1dd|14g|mo
+Vistas da Villa|mh|||Rua Misericórdia 8||Refojos de Basto||||al
+Quinta de Bouças|mh|||Rua Rua Bouças|4860-131|Cabeceiras de Basto|1tj|my||al
+Pensão São Miguel|mh|||Rua General Humberto Delgado 17 RC|4860-351|Refojos de Basto||||al
+Kv Residences|mh|||Rua Central de Cambeses 20|4860-422|Cabeceiras de Basto||||al
+Natascha Helena Leonarda Zurstrassen|mr|||Arruamento Juguelhe|4860-426|Rio Douro|1zf|16b|m|al
+Quinta dos Moínhos|mr|||Rua Moinhos|4860-462|União das freguesias de Arco de Baúlhe e Vila Nune|17k|167|m|al
+Casa da Pedra do Bico|mr|||Rua Rua Torega 3|4860-169|Cavez|1ns|1dt|m|al
+Casa de Piellas|qt|||Rua Doutor Augusto de Carvalho e Almeida|4860-250|Painzela|1p6|r8|m|al
+Casa de Santa Comba|mr|||Arruamento Santa Comba|4860-409|Refojos de Basto|1lh|y0|m|al
+Quinta de Fundevila|mr|||Rua Cerca Nova 570|4860-065|União das freguesias de Arco de Baúlhe e Vila Nune|1f2|13v|m|al
+Casa da Torre|mr|||Arruamento Torre|4860-011|Abadim|1ui|tj|m|al
+Casa da Ponte de Cavez|ap|||Arruamento EStrada Nacional 206|4860-172|Cavez|1nj|1lk|m|al
+Quinta da Várzea|mr|||Caminho Municipal  Arruamento|4860-011|Abadim|1t3|v0|m|al
+Villas da Quintã|mr|||Arruamento  Lugar da Quintã|4860-267|União das freguesias de Alvite e Passos|1ft|g7|m|al
+Quinta do Cascalhal|mr|||Rua Rua Searas|4860-076|União das freguesias de Arco de Baúlhe e Vila Nune|1aq|17l|m|al
+Casa da Fragata|mr|||Rua Rua Fragata|4860-011|Abadim|1vo|vo|m|al
+Casa do Valle - Sociedade Agrícola, Lda|mr|||Estrada Municipal Estrada Municipal 518|4860-167|Cavez|1qd|1ly|m|al
+Casa de Vila Franca|mr|||Rua Rua de Vila Franca 218|4860-179|Cavez|1hb|1il|m|al
+Boavista Country House|mr|||Rua Rua Moinhos 87|4860-462|União das freguesias de Arco de Baúlhe e Vila Nune|17r|163|m|al
+Casa Brandão|mr|||Rua Rua Central de Pedraça 99|4860-284|Pedraça|1i8|11w|m|al
+Casa da Rua Histórica|mr|||Rua Rua Arco de Baúlhe 119|4860-045|União das freguesias de Arco de Baúlhe e Vila Nune|1fu|12j|m|al
+Restaurante " O Botas"|qt|||Estrada Nacional Estrada Nacional 206|4860-152|Cavez|1o7|1ol|m|al
+Casa dos Chãos|mr|||Rua Rua Santa Senhorinha 118|4860-107|Basto|1en|vc|m|al
+Casa Santos|mr|||Rua Rua Vale de Carvão 121|4860-076|União das freguesias de Arco de Baúlhe e Vila Nune|1bv|156|m|al
+Quinta do Tapadinho|mr|||Caminho Municipal Caminho Municipal 1722|4860-173|Cavez|1q3|1pu|m|al
+Casa da Ribeira de Cima / Cabana da Sara|mr|||Alto  Ribeira de Cima|4860-247|Painzela|1sh|lt|m|al
+Casa da Cândida|mr|||Rua Rua Redondinho 6|4860-011|Abadim|1up|tf|m|al
+Quinta dos Áceres|mr|||Rua Lugar do Esqueiro, Outeiro s/n|4860-232|Outeiro|1n5|p8|m|al
+Basto Village House|mr|||Rua Rua Lameirinhas 6|4860-139|Cabeceiras de Basto|1xx|mw|m|al
+Quinta de Terreiros 1|mr|||Rua Rua Tormenta 92|4860-247|Painzela|1rq|km|m|al
+Quinta da Tormenta|mr|||Rua Rua Tormenta 78|4860-247|Painzela|1rh|ko|m|al
+Vale das Oliveiras|mr|||Rua Rua Vale 58|4860-011|Abadim|1v2|ru|m|al
+Casa de Caneiro|mr|||Rua Rua Caneiro 25|4860-172|Cavez|1kx|1jo|m|al
+Casa do Sol|mr|||Rua Rua Fontela 8|4860-024|União das freguesias de Alvite e Passos|1ei|mx|m|al
+Casa d' Além|mr|||Rua Rua José Gonçalves Pereira André|4860-222|União das freguesias de Gondiães e Vilar de Cunhas|20q|23i|m|al
+Casa do Moínho|mr|||Rua Rua Ferrador 85|4860-403|Refojos de Basto|1o7|wi|m|al
+CASA DA FRAGUA|mr|||Rua Rua José António Bastos 38|4860-129|Cabeceiras de Basto|1y2|lv|m|al
+Casa de Campo Matos|mr|||Quelha Quelha Paço 44|4860-011|Abadim|1uz|ts|m|al
+Casal Magister|mr|||Rua Rua Central de Pedraça 149|4860-271|Pedraça|1il|112|m|al
+Quinta da Paixão - Bed & Breakfast|mr|||Rua Rua Paixão 115|4860-273|Pedraça|1j9|13f|m|al
+Quinta Pomar do Pontido|mr|||Caminho Caminho Pontido 51|4860-133|Cabeceiras de Basto|1v1|jy|m|al
+"Dois Irmãos"|qt|||Rua Alambique 74 1º. andar|4860-064|União das freguesias de Arco de Baúlhe e Vila Nune|1fn|10w|m|al
+Casa do Alpendre|mr|||Beco Mua 6|4860-296|Pedraça|1hu|120|m|al
+Quinta da Portela|mr|||Rua Portela de Asnela 52|4860-427|Rio Douro|1rc|194|m|al
+Refugio Nariz do Mundo Casa do Meio|mr|||Rua Principal de Moscoso 11|4860-430|Rio Douro|26h|1cy|m|al
+D`Alijó Yoga|mr|||Rua de Alijó 36|4860-133|Cabeceiras de Basto|1u8|kq|m|al
+CASA DO VALE JC|mr|||Travessa do Vale 3|4860-461|União das freguesias de Arco de Baúlhe e Vila Nune|18q|14h|m|al
+"Casa Glória"|mr|||Rua da Raposeira 1|4860-406|Refojos de Basto|1nf|qr|m|al
+Retiro da Orquidea|mr|||Rua da Granja 15|4860-250|Painzela|1qq|nj|m|al
+Casa Mercedes|mr|||Rua da Raposeira 27|4860-406|Refojos de Basto|1nh|qt|m|al

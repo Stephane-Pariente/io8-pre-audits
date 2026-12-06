@@ -1,9 +1,10 @@
 @pvilareal|41.1|-8.0|pt|Vila Real
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Miracorgo|h|4|166|Av. 1º. de Maio, 76 a 78|5000-651|Vila Real|1i9|1z7
 Hotel Abrigo das Serras|h|3|38|Rua das Fontes Fria 1043|5000-742|Torgueda|1eg|178
 Borralha - Hotel, Restaurante & Spa|h|4|29|Travessa Moreira de Carvalho, nº 2|5000-423|Vila Real|1nd|21l
 Hotel Miraneve|h|2|26|Rua Dom Pedro de Castro|5000-669|Vila Real|1ja|1yb
-Casa Agricola da Levada|th||20|Rua da Capela Nascente, 1|5000-402|Vila Real|1nb|22y
+Casa Agricola da Levada|th||20|Rua da Capela Nascente, 1|5000-402|Vila Real|1nb|22y|
 Casa da Quinta de São Martinho|th||4|Rua Padre Fernando Miranda, nº 8 -  Mateus|5000-270|Mateus|1jm|263
 Casa da Timpeira|th||4|Quinta dos Azevedos - Timpeira|5000-460|Vila Real|1ma|22p
 Beirais do Alvão|th||3|Largo da Capela, nº 36, Arnal|5000-773|União Das Freguesias De Adoufe E Vilarinho De Samardã|1z5|25o
@@ -18,9 +19,9 @@ Quinta Do Codeçal|ag||8|Rua do Codeçal, nº 50|5000-212|Lordelo|1nt|1td
 Activ Mar\Vão|mh||7|Estrada Principal 179|5000-742||1bg|15n|o
 Casa da Campânia|mh||7|Rua do Mineiro 21|5000-071||1ev|13f|o
 Casa da Trigueira|ag||7|Largo Dr Henrique Botelho (Filho) Lote C 3, 3º Esq|5000-665|Santa Eugénia|1wn|4jo
-Douro Village|ah||7|Rua 31 de Janeiro 44|5000-603||1j2|1z2|o
+Douro Village|mh||7|Rua 31 de Janeiro 44|5000-603||1j2|1z2|o
 O Palacete|mh||7|Rua da Misericórdia 43|5000-653||1ie|1yr|o
-Casa da Cruz|cc||6|Cruz - Campeã|5000-071|Campeã|1hw|yf
+Casa da Cruz|cc||6|Cruz - Campeã|5000-071|Campeã|1hw|yf|
 Casa do Prado Guesthouse|mh||6|Estrada Municipal 313 770|5000-063||1ok|208|o
 Quinta da Corujeira|ag||6|Quinta da Corujeira, estrada municipal 313, Nogueira|5000-391|Folhadela|151|25m
 Casa da Guia|mh||5|Rua da Guia 2|5000-627||1io|209|o
@@ -36,7 +37,7 @@ Casa de Campo S. João|cc||3|Largo da Fonte - Lamares - Vila Real|5000-132|Uniã
 Casa da Russa Mountain Experience|mh||2|Rua de São João 59|5000-072||1cy|12m|o
 Casa do Avô Armindo Mountain Experience|mh||2|Rua de São João 17|5000-072||1d4|11x|o
 Casa do Avô Patrício Mountain Experience|mh||2|1|5000-072||1a1|110|o
-Casa do Mineiro|cc||2|Tras-do-Vale|5000-071|Campeã|1ex|13g
+Casa do Mineiro|cc||2|Tras-do-Vale|5000-071|Campeã|1ex|13g|
 LR Vintage 64|mh||2|Rua Estrada Nacional 39A|5000-081||1ej|2c9|o
 Quinta Alegre|ag||2|Sirarelhos|5000-482|Mondrões|1n7|1g7
 A Casa da Sofia|mh||1|Rua do Coval 11|5000-103||1df|21x|o
@@ -53,7 +54,7 @@ Casa do Espadanal|mh|||Rua do Espadanal 19|5000-410||1m3|1yr|o
 Casa do Fundo do Povo|mh|||Rua do Cruzeiro de Andrães 1168|5000-033||19w|2fl|o
 Casa do Hospital Guest House|mh||||||yq|2ct|o
 Panóias Country House|mh|||Rua do Loureiro 2|5000-751||1f7|2fp|o
-Quinta da Telheira|h||||||12z|24t|o
+Quinta da Telheira|mh||||||12z|24t|o
 Residencial Costa|mo||||||1pf|2ct|o
 Residencial Maria do Carmo|ah||||||1kv|25o|o
 Residencial O Vizinho|ah|||Avenida Aureliano Barrigas 36|5000-413||1lt|21e|o
@@ -74,3 +75,11 @@ São Pedro City Flat|ap||2|Rua Isabel de Carvalho 18|5000-608||1j4|1yx|mo
 Avenida Premium|ap|||Rua Dom Pedro de Castro 18|5000-669||1j1|1yk|mo
 Naturwaterpark|cp|4||Quinta do Barroco|5000-037|Andrães|17q|2oi|m
 Refúgio Muas Nature|ap||||||1sw|1oa|mo
+ALOJAMENTO LOCAL ENCONTRO|mh|||Rua Rua António de Azevedo 46|5000-514|Vila Real||||al
+RESIDENCIAL ENCONTRO|mh|||Avenida Avenida Carvalho Araújo 78|5000-657|Vila Real||||al
+Casinha de Lamares|mh|||Rua Calvário 2 e 6|5000-132|Folhadela||||al
+Alto da Bila|mh|||Rua Rua Doutor Henrique Ferreira Botelho (Pai)  6A 1 4|5000-505|Vila Real||||al
+Quarto no Centro da Cidade|mh|||Rua  Marechal Teixeira Rebelo 63|5000-525|Vila Real||||al
+Quinta dos Arroios|mh|||Travessa Travessa Fonte 2|5000-051|Arroios||||al
+Lopes|mh|||Avenida Carvalho Araújo 77 2º|5000-657|Vila Real||||al
+Cantinho do Corgo|mh|||Rua Sargento Pelotas 18|5000-617|Vila Real||||al

@@ -1,4 +1,5 @@
 @pseia|40.1|-8.0|pt|Seia
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Eurosol Seia-Camelo|h|3|79|Avenida 1º de Maio 16|6270-479|Seia|2gi|29x
 Albergaria Senhora do Espinheiro Hotel|h|3|39|Estrada Nacional 339 - Senhora do Espinheiro|6270-371|Seia|2f8|2id
 Quinta do Crestelo|ha|4|33|Estrada Seia S. Romão|6270-425|São Romão|2dk|285
@@ -62,11 +63,84 @@ Casa Tia Rita|cc||1|Travessa da Escola Velha|6270-151|Sabugueiro|2c0|2rx
 Casa da Fonte Sagrada|mh|||Avenida Pedro Vaz Leal 3|6270-080||1ra|2em|o
 Loriga Hostel - Feel Nature|ah|||Rua Professor Egas Moniz|6270-073||1qu|2en|o
 O Vicente|mh|||Avenida Pedro Vaz Leal 4|6270-080||1r9|2ej|o
-Residencial Leitão|h||||||2ey|28l|o
+Residencial Leitão|ap||||||2ey|28l|o
 Residencial Mira Sol|mo||||||2p1|28h|o
-Residencial Serra Nevada|mo||||||2ji|26w|o
+Residencial Serra Nevada|mh||||||2ji|26w|o
 Residencial Silva|h||||||2fu|295|o
 D. Inês|ap|||Rua Direita|6270-192||2fe|1l0|mo
 Logeren bij Belgen - Vakantiewoning 6 pers - Quinta dos Bruzios|ch|||Quinta dos Bruzios s/n|6270-605||2di|1bk|mo
 Retiro do Aguincho|ap||||||1f7|247|mo
 Toca da Raposa|cp|||Quinta do Ameal|6270-605|Travancinha|2cc|1c5|m
+Casa Mira Serra|mh|||Rua Rua Serrinho 1|6270-151|Sabugueiro|2by|2s4||al
+"A Torre"|mh|||Rua Rua Comércio 34|6270-151|Sabugueiro|2cl|2r9||al
+Hospedaria Cabeça da Velha|mh|||Estrada Nacional  Catraia de São Romão|6270-279|São Romão|2bv|1za||al
+Alojamento 4 Bicas|mh|||Rua Rua Cainha  2.º|6270-491|Seia|2gq|2aw||al
+Residencial Sr.ª da Lomba|mh|||Rua Rua Emigrantes 4|6270-141|Pinhanços||||al
+Hospedagem Santa Cruz|mh|||Bairro Avenida Terras de Sena 83|6270-534|Seia|2il|277||al
+Casa da Ribeira do Cirio|mh|||Rua Quinta da Ribeirinha|6270-644|Vila Cova à Coelheira||||al
+Abrigo da Montanha II|mh|||Rua Rua Fundo do Povo|6270-151|Sabugueiro|2bx|2re||al
+Encosta da Serra|mh|||Rua Rua Comércio 52|6270-151|Sabugueiro|2cq|2qb||al
+Casa do Vidoeiro|mh|||Avenida Avenida Doutor Joaquim Guilherme Correia de Carvalho|6270-482|Seia|2gu|2bc||al
+Casa da Ribeirinha|mh|||Rua Rua Ribeirinha 1|6270-151|Sabugueiro|2cd|2r7||al
+Casa do Telheiro|mh|||Rua Rua Cortinhal 6|6270-151|Sabugueiro|2c6|2sc||al
+Casa Bonita|mh|||Rua Rua dos Eucaliptos|6270-588|União das freguesias de Tourais e Lajes||||al
+Loriga Hostel|ah|||Rua Rua Professor Egas Moniz|6270-073|Loriga||||al
+RESIDENCIAL CABEÇA DA VELHA 1|mh|||Caminho CAMINHO DE SÃO CRISTOVÃO|6270-279|São Romão||||al
+Hostel Criativo do Sabugueiro|ah|||Rua Rua Associação 1|6270-151|Sabugueiro|2ci|2rc||al
+Casas do Patrão - A Lareira|mh|||Rua Rua Cortinhal 7|6270-151|Sabugueiro|2c9|2s5||al
+Encosta da Serra 2|mh|||Rua Rua Comércio 50 1|6270-151|Sabugueiro|2bx|2rl||al
+Miradouros da Aldeia|mh|||Rua Rua Barreiro 1 1º e 2º|6270-151|Sabugueiro|2c9|2rk||al
+Alojamento Pedras Lavradas|mh|||Estrada Nacional EN 231, Km 81,80 - Pedras Lavradas351|6285-052|Teixeira||||al
+Mato Branco|mh|||Estrada Nacioonal 339 9|6270-371|Seia|2fk|2e6||al
+Hospedagem D. Rosalina|mh|||Rua Rua Direita 8|6270-212|Sazes da Beira||||al
+Entresocalcos|ah|||Rua Rua Sacadura Cabral 50|6270-108|Loriga||||al
+Lobos Village|mh|||Avenida Avenida Doutor Afonso Costa|6270-481|Seia||||al
+Villa Alzira|mh|||Estrada Estrada Corredoura|6270-174|União das freguesias de Torrozelo e Folhadosa||||al
+Loriga Valley Riverside Villa|mh|||Estrada Nacional EN 231|6270-100|Loriga||||al
+Watts House|ah|||Largo Doutor Simões Pereira|6270-374|Seia||||al
+Flor de Carqueja|mh|||Esplanada dos Combatentes da Grande Guerra 9 1|6270-489|Seia||||al
+Casa da Travessa|mh|||Rua Luís Ferreira Matias 5|6270-511|Seia||||al
+Casa da Corte do Soito|mh|||Rua do Bairro Corte do Soito 5|6270-012|Alvoco da Serra||||al
+EstrelaPeles|ap|||Rua Serrinho|6270-151|Sabugueiro|2cp|2qj|m|al
+"Casa do Repolão"|mr|||Largo Largo Cruzeiro|6270-151|Sabugueiro|2bx|2rz|m|al
+Casa Sabugueiro|ap|||Rua Rua Comércio 36 1.º|6270-151|Sabugueiro|2cn|2r6|m|al
+Casa do Serrinho I|mr|||Rua Rua Serrinho|6270-151|Sabugueiro|2ch|2qg|m|al
+Monte Estrela|mr|||Rua Rua Comércio 39|6270-151|Sabugueiro|2ck|2qw|m|al
+Casa das Fontinhas|mr|||Rua Rua Fontinhas 22|6270-151|Sabugueiro|2c2|2rz|m|al
+Apartamento "Tatiana"|ap|||Avenida Avenida Doutor Afonso Costa 86 3.º DIREITO|6270-481|Seia|2hd|29x|m|al
+Casa Ti Fernando|mr|||Rua Rua Adro S/N|6270-373|Seia|2go|2kw|m|al
+Ti`Zéca|mr|||Travessa Travessa Ribeira 2 e 4|6270-373|Seia|2gh|2kf|m|al
+Casa Tia Ana I|ap|||Rua  Rua do Lameiro  R/C|6270-373|Seia|2gf|2kb|m|al
+Casa Lourenço|mr|||Rua Rua Cerro 15|6270-151|Sabugueiro|2bt|2s7|m|al
+Casa Maria Velha|ap|||Rua Rua Alexandre Herculano 11|6270-428|Seia|2eh|29e|m|al
+Casas do Castelo|mr|||Rua Rua José Dias 1|6270-371|Seia|2fw|2ew|m|al
+Casa do Lagareiro|ap|||Rua Rua Direita 11|6270-212|Santiago|2fn|23p|m|al
+Casa Santa Antonina|mr|||Rua Rua Santa Antonina 17|6270-502|Seia|2hz|28x|m|al
+Coreto 1|ap|||Rua Rua Coreto 13 1|6270-151|Sabugueiro|2c4|2s9|m|al
+Coreto 2|ap|||Rua Rua Coreto 13 2|6270-151|Sabugueiro|2c4|2s9|m|al
+Casa do Outeirinho|mr|||Rua Rua Outeiro 13|6270-151|Sabugueiro|2cg|2sh|m|al
+Apartamentos Serra da Estrela|ap|||Travessa Travessa Cândido dos Reis 2 2 Esq.|6270-473|Seia|2fc|27s|m|al
+Apartamento Vista Seia - Apartamentos Serra da Estrela|ap|||Rua Rua Creche da Misericórdia  3 Esq.|6270-459|Seia|2f3|28j|m|al
+Casa do "Tio João"|mr|||1ª Rua Rua do Outeiro, Casa do "Tio João"|6270-373|Seia|2gg|2kc|m|al
+Casa do Freire|mr|||Rua Rua Maravilhas 14|6270-011|Alvoco da Serra|1fm|25d|m|al
+Casa Miguel|mr|||Rua Rua do Ladoiro 6|6270-151|Sabugueiro|2bw|2s7|m|al
+Casa dos Alcaides|mr|||Rua Rua Serro 4|6270-151|Sabugueiro|2bt|2s4|m|al
+Casa Alcina - Sabugueiro|mr|||Rua Rua Outeiro|6270-151|Sabugueiro|2ci|2se|m|al
+Casas do Patrão - A Lareira 1|ap|||Rua Rua Portela 23 1 e 2|6270-151|Sabugueiro|2cd|2st|m|al
+Apartamento Dany|ap|||Travessa Travessa Cândido dos Reis 3 r/c Esq.|6270-473|Seia|2fb|27t|m|al
+Casa da Queijeira|ap|||Rua Rua Direita 11|6270-212|Santiago|2fl|23l|m|al
+Casa dos Gémeos|ap|||Rua Rua Barreiro 4 2º e 3º|6270-151|Sabugueiro|2c0|2rn|m|al
+Casa Graça|ap|||Rua Rua Comércio 8 1º|6270-151|Sabugueiro|2bq|2rr|m|al
+Casa Aguarela Serra da Estrela|mr|||Rua Rua Santo Cristo 54|6270-308|São Romão|2bh|278|m|al
+Vivenda Dolores|ap|||Rua Rua Fontinhas 12 2|6270-151|Sabugueiro|2by|2rq|m|al
+Casa Frade|mr|||Rua Rua Lavadouro|6270-151|Sabugueiro|2by|2s8|m|al
+Casa do Oeste|mr|||Rua Rua Lavadouro 8|6270-151|Sabugueiro|2bx|2s8|m|al
+Casa do Pátio|ap|||Rua Rua Barreiro 1 R/C|6270-151|Sabugueiro|2c9|2rk|m|al
+Casa do Sabugueiro|mr|||Rua Rua Cana das Eiras 9|6270-151|Sabugueiro|2bs|2ry|m|al
+Quinta da Nogueira|ap|||Rua Rua Leonardo Pessoa Homem 21|6270-408|Seia|2ew|2b6|m|al
+Casa Vista da Montanha|ap|||Rua Rua Dom Pascácio Nunes 70|6270-432|Seia|2ej|27n|m|al
+Castelo I|ap|||Rua Rua Castelo 6 cave eR/C|6270-151|Sabugueiro|2bt|2rz|m|al
+Castelo 1|ap|||Rua Rua Castelo 8 r/c e 1ª|6270-151|Sabugueiro|2bs|2rz|m|al
+Retiro da Estrela|ap|||Travessa Travessa Mariana de Lencastre 3 r/c|6270-411|Seia|2el|29r|m|al
+Casa do Viveiro|ap|||Rua Estrada Aguincho|6270-011|Alvoco da Serra|1f7|247|m|al
+Casa Seia|mr|||Urbanização Urb Habijovem - Raposeira 1|6270-404|Seia|2er|2bb|m|al

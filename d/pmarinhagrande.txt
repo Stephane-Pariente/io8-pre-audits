@@ -1,4 +1,5 @@
 @pmarinhagrande|39.6|-9.2|pt|Marinha Grande
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Cristal Vieira Praia & Spa|h|4|96|Av. Marginal, n.º 63, Praia da Vieira|2430-696|Vieira De Leiria|24p|1rs
 Hotel Cristal Praia Resort|h|4|86|Rua Dr. António Luís Gomes, Praia da Vieira|2430-696|Vieira De Leiria|24y|1s6
 Hoteis Cristal Marinha|h|3|70|Rua de Leiria, nº 112|2430-091|Marinha Grande|152|27d
@@ -9,9 +10,84 @@ Hotel Verde Pinho|h|2|30|Rua das Saudades 15|2430-492|Marinha Grande|16i|1bk
 Hotel Estrela do Mar|h|2|24|Rua José Loureiro Botas, n.º 18|2430-694|Vieira De Leiria|24d|1rk
 Residencial Paris|mh||25|Avenida Vitor Gallo 13|2430-171||14w|22e|o
 Pinhal Litoral|mh||8|Rua da Estação 62|2430-132||124|23z|o
-Albergaria Pedra D'Ouro|h||||||zi|176|o
+Albergaria Pedra D'Ouro|mh||||||zi|176|o
 colónia de férias da caritas diocesana de leiria|mh||||||2iy|1xy|o
 Água de Madeiros|h||||||12x|198|o
 Apto Lourdes|ap|||Rua Luciano Miguéis 18|2430-300||16y|228|mo
 Casa|ap||||||14g|21f|mo
 Parque de Campismo e Caravanismo Orbitur S. Pedro de Moel|cp|3||Rua Volta do Sete - S. Pedro de Moel|2430-532|Marinha Grande|18g|1cm|m
+HOME MOEL|ah|||Rua Adolfo Leitão 6|2430-511|Marinha Grande|17i|1ay||al
+CASA DA PRAIA|mh|||Largo Salva Vidas 1|2430-711|Vieira de Leiria|245|1ra||al
+QUARTOS LISMAR|mh|||Avenida Avenida Marginal 87 1.º|2430-696|Vieira de Leiria|242|1r5||al
+MARINHA GARDEN INN|mh|||Avenida Avenida Vidreiro 13|2430-171|Marinha Grande|14w|22d||al
+CAFÉ RESTAURANTE RESIDENCIAL PARIS|mh|||Rua Rua Pedro de Moel 48/50|2430-163|Marinha Grande|14l|1z8||al
+BUDDHA EDEN|mh|||Rua Rua Eiras 14|2430-017|Marinha Grande|1e0|22d||al
+W.S.G. - WOOD, STEEL AND GLASS|ah|||Rua Rua Machado dos Santos 6 1º|2430-250|Marinha Grande||||al
+CRISTAL PRINCESS|mh|||Rua Rua Doutor Pedro Viana 21 1.º|2430-253|Marinha Grande||||al
+CRISTAL KING|mh|||Rua Rua Doutor Pedro Viana 21 2.º|2430-253|Marinha Grande||||al
+JOY BEACH HOUSE|mh|||Praceta Praceta Pinhal do Rei 1|2430-532|Marinha Grande||||al
+Quintinha da Moita|mh|||Rua Rua 1º de Dezembro 60|2445-580|Moita||||al
+Casas do Portinho|mh|||Largo Largo Alegria 1|2430-266|Marinha Grande||||al
+Casa da Elia|mh|||Travessa Pinheirão|2430-592|Vieira de Leiria||||al
+CASA BLUEMAR|mh|||Rua Pôr do Sol 13|2430-484|Marinha Grande||||al
+MARINHA GRANDE CALM AND QUIET RETREAT|mh|||Rua do Vale 13|2430-440|Marinha Grande||||al
+BY THE SEA - PRAIA DA VIEIRA|mh|||Rua da Lagoa 10|2430-676|Vieira de Leiria||||al
+Vista Oceano Azul|mh|||Rua Doutor António Luís Gomes  2º Dtº|2430-678|Vieira de Leiria||||al
+Hostel Rosa|mh|||Rua Dr. Adolfo Leitão 6|2430-511|Marinha Grande||||al
+CASA PENELA|mr|||Rua Engenheiro Lopes Serra 10 1.º|2430-675|Vieira de Leiria|24c|1si|m|al
+CASA NETO|mr|||Rua Lagoa 17 CV|2430-676|Vieira de Leiria|24l|1s9|m|al
+Casa Lita|mr|||Rua Lagoa 19|2430-676|Vieira de Leiria|24m|1sa|m|al
+CASA ELISABETE|mr|||Rua António Vitorino 10 1  ANEXO|2430-677|Vieira de Leiria|24j|1s3|m|al
+CASA JOAQUIM CORREIA|mr|||Rua Dom Dinis 24  FRAÇÃO B|2430-671|Vieira de Leiria|24d|1tb|m|al
+AREIAS DO LIZ|ap|||Avenida Marginal 7-A 1 FRAÇÃO D|2430-696|Vieira de Leiria|251|1s2|m|al
+CASA RAPOSO|mr|||Rua FOZ 50 1.º|2430-673|Vieira de Leiria|254|1t7|m|al
+CASA DO BAIRRO II|mr|||Rua LAGOA 3 R/C ANEXO|2430-676|Vieira de Leiria|24d|1s3|m|al
+Casa do Barco|ap|||Avenida Pescadores Lote 2 1 Fração J|2430-672|Vieira de Leiria|245|1rw|m|al
+CASA AGUINALDO|mr|||Rua LAGOA 7 R/C|2430-676|Vieira de Leiria|24f|1s5|m|al
+GRACINDA MARQUES CÉSAR|mr|||Rua DE LAGOA 63|2430-676|Vieira de Leiria|255|1sl|m|al
+Casa Cacilda|mr|||Rua Sol 9|2430-763|Vieira de Leiria|24k|1sn|m|al
+CASA AMARILIS|mr|||Rua ANTÓNIO VITORINO 4|2430-677|Vieira de Leiria|24f|1s1|m|al
+GRACINDA MARQUES CÉSAR|ap|||Rua DA LAGOA 26 2º ESQUERDO|2430-676|Vieira de Leiria|24o|1sf|m|al
+SOLAR DA LENA|mr|||Rua 5 DE OUTUBRO 10|2430-684|Vieira de Leiria|23j|1ro|m|al
+ALOJAMENTO PRIMAVERA|mr|||Rua ANTÓNIO VITORINO 17|2430-677|Vieira de Leiria|24p|1s2|m|al
+Casa Guerra|mr|||Rua Lagoa 67|2430-676|Vieira de Leiria|258|1sl|m|al
+Casa Gaspar|mr|||Rua Foz 48-B|2430-673|Vieira de Leiria|253|1t7|m|al
+Casal Rafael|mr|||Largo 1º de Maio 4|2430-687|Vieira de Leiria|23u|1ro|m|al
+Casa Laurinda|mr|||Rua António Vitorino 22 R/C|2430-677|Vieira de Leiria|24q|1s8|m|al
+Casa Lucinda|mr|||Largo 1º de Maio 7|2430-687|Vieira de Leiria|23t|1rp|m|al
+Alojamento Local Isilda Peres|mr|||Rua Serviços Florestais 11|2430-481|Marinha Grande|17v|1b3|m|al
+CASA MARIA EMILIA I|mr|||Rua Rua António Vitorino 29 R/C|2430-677|Vieira de Leiria|24u|1sa|m|al
+Casa da Praia|mr|||Largo Do Moinho 3|2430-480|Marinha Grande|176|1ar|m|al
+CASA MILA|mr|||Rua Rua Lagoa 7 R/C|2430-676|Vieira de Leiria|24f|1s5|m|al
+APARTAMENTO PÔR DO SOL|ap|||Avenida Avenida Marginal 5 LOTE B 1.º  ESQ.º|2430-696|Vieira de Leiria|24w|1rx|m|al
+Casa da Maria|mr|||Rua Rua Boavista 35|2430-688|Vieira de Leiria|23y|1rm|m|al
+Isabel Cubana|mr|||Rua Rua António Vitorino 12|2430-677|Vieira de Leiria|24k|1s4|m|al
+Casa da Gina|mr|||Rua Rua Nossa Senhora Navegantes 2|2430-703|Vieira de Leiria|23q|1r8|m|al
+CASA JULIA BACALHAU|mr|||Largo Largo 1º de Maio 5 R/C|2430-687|Vieira de Leiria|23t|1ro|m|al
+Marco Aurélio|ap|||Rua Rua Boavista, fração "I" 39 2º Frente|2430-688|Vieira de Leiria|23y|1rt|m|al
+Casa Idalina 2|mr|||Largo Largo Mercado 2|2430-691|Vieira de Leiria|241|1rh|m|al
+Casa Idalina 1|mr|||Travessa Travessa Peixeiras 3|2430-692|Vieira de Leiria|240|1rg|m|al
+PATEO DO CABANA|mr|||Rua Rua Náufragados do Salsinha 9|2430-695|Vieira de Leiria|241|1r9|m|al
+Casa da Ana Pato|mr|||Rua Rua Lagoa 23|2430-676|Vieira de Leiria|24o|1sb|m|al
+Casa do Armando|mr|||Rua Rua São Pedro 12|2430-680|Vieira de Leiria|23k|1rv|m|al
+CASA LURDES|mr|||Rua Rua Alves Redol 3 1.º|2430-683|Vieira de Leiria|23i|1s1|m|al
+Casa Penela|mr|||Rua Rua São Pedro 10|2430-680|Vieira de Leiria|23k|1rw|m|al
+Casa Tininha|mr|||Rua Rua Lobos do Mar 15|2430-710|Vieira de Leiria|23t|1rc|m|al
+Familia Pedrosa Filipe|mr|||Rua Rua 25 de Abril 8|2430-839|Vieira de Leiria|23o|1rv|m|al
+CASA DO FRANCISCO|ap|||Rua Rua Aláudio Pereira Lavos 6 1 ESQ|2430-683|Vieira de Leiria|23s|1sa|m|al
+CASA DA LAURINDA|ap|||Avenida Avenida Marginal 11 1 DIREITO|2430-696|Vieira de Leiria|25e|1sg|m|al
+CASA DA CAMÉLIA|mr|||Rua Rua Manuel Pereira Roldão 18|2430-310|Marinha Grande|16h|23f|m|al
+CASA BIONDI|ap|||Avenida Avenida Marginal 10 A|2430-696|Vieira de Leiria|25a|1sc|m|al
+CASA TERESA CASTELA|ap|||Rua Rua Sol 4 R/C|2430-674|Vieira de Leiria|24i|1sl|m|al
+CASA DO SALSINHA|mr|||Rua Rua Náufragados do Salsinha 5|2430-695|Vieira de Leiria|240|1r9|m|al
+SEA VIEW TERRACE HOUSE|mr|||Rua Rua Doutor Nicolau Bettencourt 43|2430-496|Marinha Grande|17m|1b2|m|al
+CASA DA CLARA|ap|||Avenida Avenida Marginal 67 2.º DTO|2430-696|Vieira de Leiria|24m|1ro|m|al
+CASA AMARELA|mr|||Rua Rua Marquês Pombal 36 1.º|2430-244|Marinha Grande|15q|22f|m|al
+CASA GRANDE|mr|||Rua Rua 5 de Outubro 4|2430-684|Vieira de Leiria|23r|1rq|m|al
+CASA JULUCE|mr|||Rua Rua 25 de Abril 12|2430-839|Vieira de Leiria|23n|1ry|m|al
+Half Way Lisboa - Porto|ap|||Rua Rua Gervásio José Birne 136 R/C Frente|2430-331|Marinha Grande|145|24r|m|al
+HOUSE BEACH|ap|||Rua Rua Doutor Nicolau Bettencourt 10 2.º N|2430-496|Marinha Grande|17k|1av|m|al
+Casa das Varandas|ap|||Rua Rua Saudades 3|2430-492|Marinha Grande|16f|1b5|m|al
+O Virar da Página|mr|||Rua Rua Litoral Oeste 17|2430-810|Vieira de Leiria|226|22e|m|al
+Casa dos Pinheiros|ap|||Rua Rua Colónias Balneares 1 R/C A|2430-499|Marinha Grande|172|1by|m|al
+VIVENDA NA PRAIA|mr|||Rua Rua Medronhos 6|2430-507|Marinha Grande|18f|1bf|m|al

@@ -1,4 +1,5 @@
 @pamarante|41.1|-8.2|pt|Amarante
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Navarras|h|3|58|Rua Antonio Carneiro|4600-049|União Das Freguesias De Amarante (São Gonçalo), Madalena, Cepelos E Gatão|1aj|z0
 Hotel Amaranto|h|3|35|Rua Acácio Lino 333|4600-045|União Das Freguesias De Amarante (São Gonçalo), Madalena, Cepelos E Gatão|1ak|zj
 Hotel Casa da Calçada|h|5|35|Largo do Paço, nº 6|4600-017|União Das Freguesias De Amarante (São Gonçalo), Madalena, Cepelos E Gatão|1ak|xw
@@ -12,7 +13,7 @@ Oliveiras Village Agroturismo|ag||9|Rua Joaquim Augusto F. Cardoso, nº 490|4600
 Vila Coura|ag||9|Rua Dona Eduarda Matos, nº 607|4600-789|Vila Caiz|z6|i2
 Agroturismo Quinta de Travancela|ag||7|Rua de Felgueiras, 15|4605-125|Mancelos|19m|8w
 Casa da Pedra|cc||7|Casa da Pedra, Lugar da Pedra|4600-801|Vila Chã Do Marão|1gv|1c9
-Casa do Fontão|mh||6|Rua Fernando Pessoa 149|4600-079||1c3|12s|o
+Casa do Fontão|mr||6|Rua Fernando Pessoa 149|4600-079||1c3|12s|o
 Rosa Mel Casas de Campo|cc||6|Rua da Eira Grande, 86|4600-552|Candemil|14b|1ow
 Alvarinho Villa|ag||5|Rua da Devesa Alta|4615-209|União Das Freguesias De Figueiró (Santiago E Santa Cristina)|1kj|cg
 Quinta dos Pinheirais|ag||5|Rua do Mosteiro nº 142|4605-457|Travanca|1e3|1l
@@ -25,9 +26,9 @@ Casa de Infesta|cc||3|Rua de Fundo de Vila, 61|4600-741|Gouveia (São Simão)|10
 Casal de Aboadela|cc||3|Rua do Casal, 125|4600-500|União Das Freguesias De Aboadela, Sanche E Várzea|1em|1mj
 Quinta do Santinho|ag||1|Rua Divino Salvador nº 2097|4600-723|Salvador Do Monte|13b|uv
 Aldeia do Tâmega|h||||||15b|q0|o
-Casa da Costa Grande|mh|||CM1197 4 562, 4605-454|||1aw|4s|o
+Casa da Costa Grande|mr|||CM1197 4 562, 4605-454|||1aw|4s|o
 Casa da Juventude|ah||||||1ag|xm|o
-Casa do Fontanário Stay|mh||||||1ax|x1|o
+Casa do Fontanário Stay|ap||||||1ax|x1|o
 Casa do Outeiro|mh||||||up|1s5|o
 Des Arts Hostel and Suites|ah||||||1aw|x8|o
 Hospedaria Principe|h||||||1an|yt|o
@@ -39,3 +40,119 @@ Hôtel (nom non renseigné)|h||||||1gf|10|mo
 Hôtel (nom non renseigné)|h||||||1pk|m4|mo
 Parque de Campismo do Penedo da Rainha|cp|3||Rua Pedro Alvéolos, Gatão|4600-099|União Das Freguesias De Amarante (São Gonçalo), Madalena, Cepelos E Gatão|1e8|10d|m
 Quinta Encosta do Marão|ch||||||x2|1ou|mo
+Amarante Hostel|ah|||Largo Conselheiro António Cândido 164|4600-029|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1aq|yu||al
+Periquito Hostel|ah|||Rua Ataúdes 224|4600-237|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bf|128||al
+Hospedaria Estoril|mh|||Rua Rua 31 de Janeiro 150|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1av|y6||al
+Residencial Sena|mh|||Avenida Avenida São Gens|4615-047|União das freguesias de Freixo de Cima e de Baixo|1md|j0||al
+Sampaio - Reastaurante - Residencial|mh|||Rua Rua Nossa Senhora Fátima 16|4600-753|Telões|1gb|tm||al
+Casa de Valverde|mh|||Rua Rua Frei José Amarante 138|4600-080|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ax|xj||al
+Covelo - The Original Rooms and Suites|mh|||Rua Rua 31 de Janeiro 109|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1au|yb||al
+A Casita Clara|mh|||Rua 31 de Janeiro 61|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão||||al
+Quinta Pedra do Rio|mh|||Rua de Tujidos|4600-722|Salvador do Monte||||al
+Passinhos House|mh|||Rua de Passinhos 431|4600-790|Vila Caiz||||al
+Casa da Carreira|mr|||Rua Central de Basseiros 44|4600-530|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|140|1lf|m|al
+Vianas home|mr|||Rua Vianas 190|4600-758|Telões|1mo|qv|m|al
+Casa do Canto|mr|||Rua Arrabalde|4600-741|Gouveia (São Simão)|x1|12m|m|al
+Casa do Engenho|mr|||Rua Rua Central de Canadelo 170|4600-540|União das freguesias de Olo e Canadelo|1q6|1qu|m|al
+Casinha da Eira|mr|||Rua Rua Central de Canadelo|4600-540|União das freguesias de Olo e Canadelo|1q6|1qs|m|al
+Apartamento Amarante|mr|||Rua Rua Antero de Quental 154|4600-048|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bt|12j|m|al
+Casa dos Tinos|mr|||Rua Rua Peso 569|4600-620|Fridão|1jt|17r|m|al
+LORELEI FARM|mr|||Rua Rua São Sebastião 63|4600-500|União das freguesias de Aboadela, Sanche e Várzea|1c9|1kk|m|al
+Casa dos Ingleses|mr|||Rua Rua Fernando Pessoa 187|4600-079|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bv|12r|m|al
+Rosa House|mr|||Rua Rua Tapado 176|4600-202|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|191|vw|m|al
+Aboim House|mr|||Rua Rua Aboím 574|4600-510|União das freguesias de Vila Garcia, Aboim e Chapa|1p0|12n|m|al
+Moradia Teixeira|mr|||Avenida Avenida Lourido 552|4615-038|União das freguesias de Freixo de Cima e de Baixo|1la|fs|m|al
+Casa do Vale do Porco|mr|||Caminho Caminho Vale do Porco 235|4600-703|Padronelo|183|16l|m|al
+A Casa de Amarante|ap|||Rua Rua 31 de Janeiro 83 2|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1au|ye|m|al
+Casa do Avô|mr|||1ª Rua do Outreiro 143|4600-560|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|uk|1sa|m|al
+Casa das Batatas|mr|||1ª Rua Rua do Outeiro 37|4600-560|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|ul|1s9|m|al
+Vista da Serra|mr|||1ª Rua Rua da Estação 888|4600-580|União das freguesias de Vila Garcia, Aboim e Chapa|1ot|15e|m|al
+Casa do Coelho|mr|||Rua Rua Penedo Pinto 625|4600-235|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|16j|xy|m|al
+Moradia Bouça de Togidos|mr|||1ª Rua Bouça Drigues-Togidos|4600-720|Salvador do Monte|146|r3|m|al
+Casa da Chentuada|mr|||Rampa Rampa Hospital|4600-001|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ch|ya|m|al
+Casa de Amarante|mr|||Rua Rua Divino Salvador 1240|4600-723|Salvador do Monte|11i|u2|m|al
+Colinas e Coutadas|mr|||1ª Rua Outeiro de Celas Sem número|4600-593|Fregim|1af|md|m|al
+Casa da Prelada|mr|||Rua Rua Fundo de Vila 263|4600-652|Jazente|114|127|m|al
+Quinta de Ribas|mr|||Rua Rua Ribas|4600-801|Vila Chã do Marão|1ga|19g|m|al
+Pimenta Four House|mr|||Rua Rua Cerca 21|4600-119|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bc|xc|m|al
+Casa da Aldeia|mr|||Rua Rua Prazos 40|4600-661|Lomba|15i|10a|m|al
+Casa da Colina|mr|||Rua Rua Portela 127|4600-710|Rebordelo|1v2|1m2|m|al
+Casa de Pascoaes|mr|||Travessa Travessa Capelinha 122|4600-632|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1fs|zt|m|al
+Casa do Tapado|mr|||Rua Rua Tapado 112|4600-202|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|196|vw|m|al
+Casas de Joia|mr|||Rua Rua Jóia 690|4600-720|Salvador do Monte|zj|qj|m|al
+Anthouse|mr|||Rua Rua Formiga|4600-741|Gouveia (São Simão)|10l|14m|m|al
+Casa da Ponte|mr|||Rua Rua Fridão 12|4600-620|Fridão|1iv|176|m|al
+Havan House|mr|||1ª Rua Outeiro 160|4600-758|Telões|1k9|wh|m|al
+Casa da Geni|ap|||Rua Rua Miguel Pinto Martins|4600-090|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bh|wt|m|al
+Casa das Lapas|ap|||Rua Rua Lapas 279 1 dt|4605-333|Vila Meã|13h|42|m|al
+Quinta do Casarão|mr|||Rua Rua Casarão|4600-257|Fregim|18g|te|m|al
+CASA DO SALVADOR|mr|||1ª Rua Rua do Divino Salvador  1663|4600-720|Travanca|1do|-11|m|al
+Quinta do Pêso|mr|||Rua Rua Peso de Cima||Fridão|1kj|18k|m|al
+Imofojo lda|mr|||Avenida Avenida General Silveira 121|4600-017|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1aj|xq|m|al
+MIMO HOUSE|mr|||Rua Rua São Sebastião|4600-101|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bc|x1|m|al
+OAK-HOUSE|mr|||Rua Rua Jóia 665|4600-720|Salvador do Monte|zu|q0|m|al
+" O Engenho" - Olives House|mr|||Rua da Planta 87|4600-652|Jazente|11n|11j|m|al
+5ª d´Azenha|mr|||Estrada Estrada Frariz|4600-681|Lufrei|1g9|13v|m|al
+Amarante Little House|mr|||1ª Rua  Friande|4600-741|Gouveia (São Simão)|ye|15a|m|al
+Casa de Luzes|mr|||Avenida Avenida 25 de Abril 131|4600-634|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1hk|zr|m|al
+Vila Bela Vista|mr|||Rua Rua Campas 222|4600-701|Padronelo|17o|12j|m|al
+Casa da Leira|mr|||Rua Rua Pousada 229|4615-202|União das freguesias de Figueiró (Santiago e Santa Cristina)|1j9|bm|m|al
+Casa da Felicidade|mr|||Rua Rua Cerca 98|4600-635|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1iu|11s|m|al
+Casa do Nini|qt|||Rua Rua Nossa Senhora Fátima 168|4600-753|Telões|1gn|tk|m|al
+Casa do Moleiro - Rés-do-chão esquerdo|ap|||Rua Rua Manuel Barros 501 r/c esquerdo|4600-085|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b4|wa|m|al
+Casa do Moleiro - 1º andar direito|ap|||Rua Rua Manuel Barros 501|4600-085|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b4|wa|m|al
+Casa de Sanoane|mr|||Rua Rua Sanoane 106|4600-613|União das freguesias de Freixo de Cima e de Baixo|1il|np|m|al
+T4 Amarante|mr|||Rua Rua Carreira 390 N/A N/A|4605-424|Travanca|1e0|40|m|al
+Torrinheira|mr|||Rua Rua Padrão 135|4605-415|Travanca|19p|4m|m|al
+CASA DO LAGO|mr|||Rua Rua Eira 146|4615-030|União das freguesias de Freixo de Cima e de Baixo|1nh|gw|m|al
+Casa do Arco|ap|||Rua Rua Doutor Paulino António Cabral|4600-075|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bv|w9|m|al
+Casa da Fraga|mr|||Rua Rua Manuel Ribeiro Fraga 83|4600-570|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|yb|1ee|m|al
+As Casinhas dos meus Avós by Quinta do Paço|mr|||Rua Rua Agustina Bessa Luís|4605-463|Travanca|1aj|h|m|al
+Amarante Vistas São Gonçalo|mr|||Travessa Travessa Boavista de Baixo 65|4600-239|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bg|zw|m|al
+Casa do Fontanário T1 Rio|ap|||Rua Rua Cândido dos Reis 113 1 E|4600-055|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ax|x1|m|al
+Casa do Fontanário T0 Rua|ap|||Rua Rua Cândido dos Reis 113 1 D|4600-055|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ay|x2|m|al
+CASA DA CORREDOURA|mr|||Rua Rua Corredoura 187|4600-613|União das freguesias de Freixo de Cima e de Baixo|1jl|nv|m|al
+Viela Alojamentos|ap|||Travessa Travessa Olivença 21 2 TR|4600-110|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1as|yw|m|al
+Casa do Solar|ap|||Rua Rua João Pinto Ribeiro 142|4600-084|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bu|wi|m|al
+Amarante Lux|ap|||Avenida Avenida 25 de Abril 101 1º Direito|4600-014|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ar|zk|m|al
+Carvoeiro - Boutique Guest House|ap|||Rua Rua Cândido dos Reis 235|4600-055|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b5|wr|m|al
+Casa da Torre 1|ap|||Rua Rua Manuel Barros 474 r/c|4600-085|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b4|w6|m|al
+Casa da Torre 2|ap|||Rua Rua Manuel Barros 474|4600-085|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b4|w6|m|al
+Casa da Torre 3|ap|||Rua Rua Manuel Barros 474 1º|4600-085|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b5|w5|m|al
+Casa dos Plátanos Amarante|mr|||Travessa Travessa Barreiros 58|4600-670|Louredo|166|l4|m|al
+Portas do Sol|mr|||Caminho Caminho Feira 419|4600-652|Jazente|14i|16c|m|al
+Original Apartment|ap|||Rua Rua Doutor Mário Monterroso 106 1º esq|4600-074|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bn|w7|m|al
+Casa da Gruta|mr|||Rua Rua Curvaceira 226|4600-802|Vila Chã do Marão|1hj|15m|m|al
+Casa Unique|ap|||Largo Largo Conselheiro António Cândido 15 1º andar  Dto|4600-029|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1as|yt|m|al
+Casa do Arquinho|ap|||Largo Largo Conselheiro António Cândido 17 1º centro|4600-029|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1as|ys|m|al
+CASA NELINHA|mr|||Rua Rua Acácio Lino 35|4600-045|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ah|102|m|al
+Quinta de Locaia|mr|||Rua Rua Fojo 609|4600-723|Salvador do Monte|113|vg|m|al
+Quinta do Crasto|mr|||Rua Rua Crasto 66|4600-810|União das freguesias de Vila Garcia, Aboim e Chapa|1no|za|m|al
+CASA DO GOLFE|mr|||Rua Rua Igreja 2567|4600-591|Fregim|18j|o7|m|al
+Casa da Linha|mr|||Rua Rua Benfica|4600-003|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b0|vh|m|al
+Recanto de Passos|mr|||Rua Rua de Cabo|4600-594|Fregim|1d5|kv|m|al
+Amarante Residence|mr|||Rua Mem Gundar 3328|4600-648|Gondar|18t|1er|m|al
+Casa da Olívinha|ap|||Rua Ribeiro 811 1º andar|4600-280|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ao|ut|m|al
+Refugio do Rio|ap|||Rua 31 de Janeiro 132|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1av|y8|m|al
+Casa Dionísio|ap|||Rua Arqueólogo José Pinho 103|4600-051|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ac|10h|m|al
+Casa Gonzaga|mr|||Rua Lugarinho 250|4600-758|Telões|1n1|rl|m|al
+Margaria Carvalho|mr|||Urbanização Loteamento 9|4600-593|Fregim|183|nh|m|al
+Casa da Moura|mr|||Rua de Trás das Tapadas 241|4600-510|União das freguesias de Vila Garcia, Aboim e Chapa|1s1|zk|m|al
+Casa da Corina|mr|||Caminho de Santo António 254|4600-028|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1aw|z2|m|al
+Centro da Cidade|mr|||Rua de Ataúdes 168|4600-237|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1bg|12f|m|al
+Beiral da Marfida|qt|||Rua da Igreja 221|4600-661|Lomba|15a|11c|m|al
+Casa do Corço|mr|||Rua da Portela 103|4600-570|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|yu|1en|m|al
+Casa do Carvalho Velho|mr|||Rua de Jóia 1096|4600-720|Salvador do Monte|zt|q1|m|al
+O SÍTIO DO AVÔ|mr|||Rua da Barreira 44|4600-254|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1ee|w0|m|al
+Casa das Murtas|mr|||Rua Mota Alves 252|4600-092|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1au|103|m|al
+Refúgio do Espigueiro|mr|||Rua Doutor António Fernandes da Fonseca 1287|4600-650|Gondar|12d|1co|m|al
+Vista Rio|ap|||Rua 31 de Janeiro 134-136|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1aw|y7|m|al
+Casa 31|ap|||Rua 31 de Janeiro 134-136|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1av|y7|m|al
+Casa da Boavista|mr|||Rua da Boavista|4600-652|Jazente|11l|12u|m|al
+Abrigos do Castelo|mr|||Rua António Teixeira Mendes 232|4600-570|União das freguesias de Bustelo, Carneiro e Carvalho de Rei|10z|1ba|m|al
+Retiro Maria Idalina|mr|||Caminho de Vila Nova 43A|4600-723|Salvador do Monte|zn|xd|m|al
+Quinta de Carcavelos - Nature home|mr|||Rua de Carcavelos 381|4605-115|Mancelos|1fi|f3|m|al
+Casa das Cerdeirinhas I|ap|||Rua da Frieira 228 cave|4600-232|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|16d|vi|m|al
+CASA KILOWATT|mr|||Rua 31 de Janeiro 99|4600-043|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1au|yj|m|al
+Amadeo Art & Stay - A Chalupa|ap|||Rua Teixeira de Vasconcelos 56 Fração B|4600-104|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1b1|xa|m|al
+Óptica São Gonçalo, Lda.|ap|||Avenida Alexandre Herculano 7 2|4600-015|União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão|1au|yh|m|al

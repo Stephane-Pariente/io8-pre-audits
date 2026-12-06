@@ -1,4 +1,5 @@
 @pporto|41.0|-8.8|pt|Porto
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Porto|h|4|292|Avenida Fernão de Magalhães, 7|4300-190|Bonfim|15w|1jt
 HF Ipanema Park|h|5|280|Rua de Serralves, 124|4150-702|União Das Freguesias De Lordelo Do Ouro E Massarelos|16z|15p
 Sheraton Porto Hotel & Spa|h|5|266|Rua Tenente Valadim, 146|4100-476|União Das Freguesias De Lordelo Do Ouro E Massarelos|18r|18e
@@ -68,7 +69,7 @@ Portus Cale Hotel|h|4|72|Avenida da Boavista, 1060|4100-113|União Das Freguesia
 Hotel Boa-Vista|h|3|71|Esplanada do Castelo, 58|4150-196|União Das Freguesias De Aldoar, Foz Do Douro E Nevogilde|15m|z0
 Timbre Virtudes|h|5|71|Rua de São Pedro de Miragaia nº60|4050-565|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13x|1e3
 Chic and Basic Gravity|h|4|70|Rua das Oliveiras, 48|4050-157|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|15f|1fh
-Wine & Books Porto Hotel|h|5|70|Rua de José Falcão 47|4050-526|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|157|1ff
+Wine & Books Porto Hotel|h|5|70|Rua de José Falcão 47|4050-526|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|157|1ff|
 Porto Royal Bridges|h|4|69|Rua de Sá da Bandeira, 53|4000-433|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14q|1gs
 The Editory Boulevard Aliados Hotel|h|5|68|Avenida dos Aliados, 141/147|4000-065|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|156|1gd
 Vila Foz Hotel & Spa|h|5|68|Av. de Montevideu, 236|4150-516|União Das Freguesias De Aldoar, Foz Do Douro E Nevogilde|18u|w6
@@ -79,15 +80,15 @@ Hotel G.A Palace|h|5|65|Rua Alexandre Herculano, 289|4000-055|União Das Fregues
 Hotel The Clover|h|4|65|Rua Gonçalo Cristovão, 102-110|4000-264|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|16q|1hn
 Abc Hotel Porto - Campanhã|h|4|64|RUA PINTO BESSA 528|4300-428|Bonfim|15v|1lt
 Hotel Exe Almada Porto|h|4|64|Rua do Almada 361|4050-038|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|15q|1g5
-Oporto Eurostars Aparthotel|ha|4|64|Rua do Mestre Guilherme Camarinha, 212|4200-537|Paranhos|1fe|1ip
+Oporto Eurostars Aparthotel|ha|4|64|Rua do Mestre Guilherme Camarinha, 212|4200-537|Paranhos|1fe|1ip|
 Casual Inca Porto|h|4|62|Praça Coronel Pacheco, 52|4050-453|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|160|1fi
 Torel Avantgarde|h|5|60|Rua da Restauração, n.ºs 336, 342 e 344|4050-501|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14e|1db
-Hotel Eurostars Porto Douro|h|4|59|Av. Gustavo Eiffel, 22|4000-279|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13h|1i3
+Hotel Eurostars Porto Douro|h|4|59|Av. Gustavo Eiffel, 22|4000-279|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13h|1i3|
 Bom Sucesso Hotel by Gaiarooms|h|4|58|Rua Julio Dinis, 735|4050-326|União Das Freguesias De Lordelo Do Ouro E Massarelos|173|1by
 Tryp Porto Centro|h|3|58|Rua da Alegria 685-689|4000-046|Bonfim|17o|1iv
 Artcore Hotel|h|4|57|Rua Duque da Terceira 394|4000-537|Bonfim|14z|1jw
 Herculano Stays Porto|h|2|56|Rua Alexandre Herculano, 296|4000-053|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|142|1i5
-Hotel Porto Downtown|h|4|56|Av. Rodrigues de Freitas, 427|4000-423|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14d|1i9
+Hotel Porto Downtown|h|4|56|Av. Rodrigues de Freitas, 427|4000-423|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14d|1i9|
 The Editory House Hotel|h|4|56|Rua Infante D. Henrique, 24/32|4050-296|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13b|1fo
 Hotel Vice-Rei|h|2|55|Rua Júlio Dinis, 779|4050-326|União Das Freguesias De Lordelo Do Ouro E Massarelos|178|1bu
 Icon Duplo Ribeira|h|4|54|Rua São João, nº 104|4050-551|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13j|1fr
@@ -111,12 +112,12 @@ Hotel Aliados|h|3|43|Rua elisio de melo nº 27|4000-196|União Das Freguesias De
 Hotel S. José|h|3|43|Rua da Alegria, 172|4000-034|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|15j|1ig
 One Shot Aliados Goldsmith 12|h|4|43|Rua do Almada 14|4050-030|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14m|1g8
 Room Select Porto|h|4|43|Praça da República 26 e 29|4050-495|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|16k|1g0
-705 Porto Prime Home|ha|4|41|Rua de Faria Guimarães n.º 515|4000-207|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|18y|1hj
+705 Porto Prime Home|ha|4|41|Rua de Faria Guimarães n.º 515|4000-207|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|18y|1hj|
 Casual Raízes Porto|h|3|41|Rua de Santa Catarina, 615|4000-453|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|164|1i2
 Porto AS1829 Hotel|h|4|41|Largo de São Domingos, 45|4050-545|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13q|1fe
 Stay Hotel Porto Centro Antas|h|3|41|Rua Padre Manuel da Nóbrega nº 111|4350-226|Campanhã|19b|1mh
 Casa da Companhia Porto Hotel|h|5|40|Rua das Flores 69|4050-265|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|142|1fo
-Porto City Hotel|h|3|40|Rua de Faria Guimarães, 211/215|4000-206|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|189|1h7
+Porto City Hotel|h|3|40|Rua de Faria Guimarães, 211/215|4000-206|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|189|1h7|
 Hotel Peninsular|h|2|38|Rua Sá da Bandeira, 21|4000-433|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14p|1gp
 Lenscape Coterie|h|5|38|LARGO ACTOR DIAS 71|4050-316|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13i|1hc
 WOT Porto|h|3|38|Rua da Conceição,80|4050-214|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|15o|1fl
@@ -160,7 +161,7 @@ Condes de Azevedo Palace|at|5|19|Rua Saraiva de Carvalho, 61-65|4000-520|União 
 Porta Nobre - exclusive living hotel|at|4|19|Rua de Miragaia 9|4050-385|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|13g|1ec
 Ribeira do Porto Hotel|h|3|19|Praça da Ribeira, 5|4050-513|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|133|1fv
 Século Hotel|h|2|19|Rua Santa Catarina, 1253|4000-447|Bonfim|17p|1ic
-Descobertas Boutique Hotel|h|4|18|Rua Fonte Taurina 14-22|4050-269|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|133|1fu
+Descobertas Boutique Hotel|h|4|18|Rua Fonte Taurina 14-22|4050-269|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|133|1fu|
 Hotel Girassol|h|2|18|Rua Sá da Bandeira, 133|4000-433|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14x|1h3
 Torel Palace Porto apartments|at|5|18|Rua de Entreparedes 1, 3 e 5|4000-198|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14f|1hw
 BFresh Hotel|h|4|17|Rua dos Castelos, 90/96|4250-115|Ramalde|1aj|1bq
@@ -216,12 +217,12 @@ Casa do Conto arts&residence|th||6|Rua da Boavista 703|4050-110|União Das Fregu
 Palace Museum Espaço Palmeiras|th||4|Travessa de São Carlos, n.º 7|4050-544|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|164|1fj
 Alegria Bliss Apartments|ha|1|2|Rua da Alegria, 30, 36, 40 e 44|4000-041|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|14w|1ii
 Hotel Abacatur|ha|2|2|Rua de Cedofeita, 211-213|4050-179|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|15y|1ep
-Hotel Apartamento Porto River|ha|4||Rua dos Canastreiros, 50|4050-149|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|134|1g7
+Hotel Apartamento Porto River|ha|4||Rua dos Canastreiros, 50|4050-149|União Das Freguesias De Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau E Vitória|134|1g7|
 Village by BOA|h||40|Rua do Bonjardim 541|4000-126||169|1h9|o
 Best Guest|ah||15|Rua de Mouzinho da Silveira 257|4050-421||144|1g6|o
 Residencial Henrique VIII|mh||15|Rua do Duque de Loulé 168|4000-324||144|1ia|o
 The Passenger - Hostel|ah||14|Praça Almeida Garrett|4000-069||14i|1gq|o
-Casa Camélia|h||9|Rua da Bandeirinha 26|4050-088||14a|1dl|o
+Casa Camélia|mh||9|Rua da Bandeirinha 26|4050-088||14a|1dl|o
 Uporto House|ah||9|Rua da Azenha 256|4200-62||1ef|1g3|o
 Virtudes City Lofts|mh||8|Rua das Virtudes 24|405-630||13u|1ek|o
 Dukes Corner Guest House|mh||7|Rua do Duque da Terceira 93|4000-535||148|1k4|o
@@ -238,7 +239,7 @@ Al|mh|||Praça da República 208|||16q|1g9|o
 Albergue Noturno|mh||||||15a|1n3|o
 Albergue de Peregrinos do Porto|ah|||Rua do Barão de Forrester 954|4050-272||18e|1dt|o
 Alexandre Herculano Apartments|mh||||||13s|1is|o
-Alma Porto Hostel|ah|||Rua do Bonfim 305B|4300-070||15t|1ky|o
+Alma Porto Hostel|mh|||Rua do Bonfim 305B|4300-070||15t|1ky|o
 Almada 643 Apartments|mh||||||16j|1g6|o
 Almadina Smart Luxury|mh|||Rua do Almada 353|||15p|1g6|o
 Alojamento Local|mh|||Rua Mouzinho da Silveira 290|||145|1gb|o
@@ -274,7 +275,7 @@ Casa Velha Guesthouse|mh|||Rua do Lindo Vale 417|4200-372||19t|1j9|o
 Casa das Laranjas|mh||||||15i|107|o
 Casa das Taipas|ah||||||13n|1ep|o
 Casa do Sol|mh||||||13o|1i2|o
-Casa dos Caldeireiros|ah||||||14a|1fn|o
+Casa dos Caldeireiros|mh||||||14a|1fn|o
 Casa dos Guindais|mh||||||13j|1h9|o
 Casa dos Lóios by Shiadu|mh|||Rua das Flores 245|4050-267||149|1g9|o
 Casas da Travessa|mh||||||13z|1gd|o
@@ -321,9 +322,9 @@ Historical Porto Appartments|mh||||||13t|1g8|o
 Home17|mh|||Travessa do Carregal 17|||15c|1el|o
 Homey|mh||||||130|1fo|o
 Hospedaria Boavista|mh||||||185|1a4|o
-Hospedaria Dom Filipe I|h||||||146|1hv|o
+Hospedaria Dom Filipe I|mh||||||146|1hv|o
 Hospedaria Formosa|mh||||||154|1i9|o
-Hospedaria Londres|h||||||152|1nb|o
+Hospedaria Londres|mh||||||152|1nb|o
 Hospedaria Luar|mh||||||16b|1gi|o
 Hospedaria Monte Sinai|mh||||||13y|1il|o
 Hospedaria Porto|ah|||Rua de Justino Teixeira 47|||15i|1nb|o
@@ -361,7 +362,7 @@ Messe|h||||||145|1hp|o
 Mouzinho Plaza|mh||||||13x|1g3|o
 My Ribeira Guest House|mh|||Rua Clube Fluvial Portuense 8|4050-206||13c|1fw|o
 MyStay|h||||||158|1id|o
-MyStay Batalha|h|||Rua da Madeira 32|||14h|1hd|o
+MyStay Batalha|mh|||Rua da Madeira 32|||14h|1hd|o
 MyStay Porto Centro|mh||||||164|1fi|o
 Métier Boutique Hotel|h|||Rua de Latino Coelho 244|4000-314||18c|1j6|o
 Nations Porto|ah||||||148|1h8|o
@@ -374,7 +375,7 @@ Office Suites|mh|||Rua das Flores 241|4050-267||148|1g8|o
 Old City Design Apartments|mh||||||141|1gc|o
 Olopo Hostel|h|||Rua de Dom Lopo de Almeida 10|||16z|1mf|o
 Onefam Ribeira Hostel Porto|ah|||Rua Chã 89|4000-052||141|1gs|o
-Oporto Cosy|ah|||539|||173|1ir|o
+Oporto Cosy|mh|||539|||173|1ir|o
 Oporto Golden View|mh||||||13i|1fr|o
 Oporto Invictus|ah|||Rua das Oliveiras 73|4050-449||15l|1ff|o
 Oporto Loft|mh||||||155|1d0|o
@@ -383,13 +384,13 @@ Oporto Serviced Apartments|mh||||||175|1ee|o
 Oporto Tourist Apartments|ah||||||13q|1fi|o
 Oporto Trendy Appartments|mh||||||158|1ir|o
 Oportoliving|ah||||||147|1h7|o
-Peach Hostel & Suites|h|||Rua de Justino Teixeira 213|4300-279||15x|1nd|o
-Pedra Iberica|ah|||Rua Dom João IV 960|||174|1iv|o
+Peach Hostel & Suites|mh|||Rua de Justino Teixeira 213|4300-279||15x|1nd|o
+Pedra Iberica|mh|||Rua Dom João IV 960|||174|1iv|o
 Pensão Astória|ah||||||13g|1h8|o
 Pensão Avis|mh||||||14f|1i4|o
 Pensão Douro|mh|||Rua do Loureiro 54|||14b|1gp|o
 Pensão Douro|mh||||||14s|1ez|o
-Pensão Favorita|ah|||Rua de Miguel Bombarda 267|||15l|1dz|o
+Pensão Favorita|mh|||Rua de Miguel Bombarda 267|||15l|1dz|o
 Pensão França|mh||||||14z|1f6|o
 Pensão Mondariz|ah|||Rua de Cimo de Vila 139-147|4000-170||14c|1hc|o
 Pensão Nobreza|mh||||||164|1el|o
@@ -422,8 +423,8 @@ Residencial Monte Carlo|mh|||Avenida de Fernão de Magalhães 45|||15x|1k5|o
 Residencial Paranhos|h||||||1cu|1hc|o
 Residencial Porto Madrid|mh||||||13s|1it|o
 Residencial Portucalense|mh||||||1as|1lw|o
-Residencial Sol da Nave|h|||Rua de Antero de Quental 685|||19n|1gh|o
-Residencial Vale Formoso|h||||||1a3|1g6|o
+Residencial Sol da Nave|mh|||Rua de Antero de Quental 685|||19n|1gh|o
+Residencial Vale Formoso|mh||||||1a3|1g6|o
 Residencial Veneza|ah||||||14v|1me|o
 Residencial do Cativo|mh||||||142|1ha|o
 Ribeira 24|ah||||||133|1g1|o
@@ -436,25 +437,25 @@ Santa Catarina Appartments|mh||||||16d|1ia|o
 Secret Hostel|ah|||Rua 31 de Janeiro 50|||14k|1gt|o
 Selina|h||||||15l|1fl|o
 Send Me 2 Portugal|mh|||Rua do Loureiro 104|||149|1gu|o
-Shining View|ah||||||13m|1eq|o
+Shining View|mh||||||13m|1eq|o
 So Cool|ah|||Rua da Boavista 783|4050-110||17j|1db|o
 Solar Transmontano - Alojamento Local|mh||||||14y|1n8|o
 Sport Hostel Lissabon|ah|||Rua de Santa Catarina 313|||15e|1hu|o
 Stairs - Mercado dos Poetas, Tourist Apartments|ah|||Rua de Fernandes Tomás 763|4000-209||15p|1hh|o
 Stayin Oporto Música Guest Appartment|mh||||||162|1hv|o
 Steps House|ah|||Pátio das Escadas do Monte dos Judeus 5|||140|1dm|o
-Supernova|mh|||Rua de Guedes de Azevedo 217,219|4000-273||16c|1hg|o
-Surfivor - Porto Surf Hostel|ah|||Avenida do Brasil 816|4150-154||186|wf|o
+Supernova|ah|||Rua de Guedes de Azevedo 217,219|4000-273||16c|1hg|o
+Surfivor - Porto Surf Hostel|mh|||Avenida do Brasil 816|4150-154||186|wf|o
 Sweet Swell|ah|||Rua de Santos Pousada 120-122|4000-478||15n|1jh|o
 TMJ BeB|mh||||||14v|1ft|o
 Tattva Design Apartments|mh||||||13t|1hn|o
 The Gate|h|||Rua de Sá da Bandeira 124|4000-427||14v|1h5|o
-The Poets Inn|ah||||||148|1fd|o
+The Poets Inn|mh||||||148|1fd|o
 The PortoBello - Charming Guesthouse|mh|||Rua do Bonjardim 392|4000-166||15l|1gy|o
 The White Box House|mh||||||160|1i2|o
 Thomaz Palace|h|||Rua de Fernandes Tomás 230|||15e|1j6|o
 Three House|mh||||||16u|1ca|o
-Travel & Live Porto Hostel|ah|||Rua de Santa Catarina 486|||15s|1i2|o
+Travel & Live Porto Hostel|mh|||Rua de Santa Catarina 486|||15s|1i2|o
 Urban Garden Porto Central Hostel|ah|||Rua da Alegria 291|4000-044||15y|1id|o
 Vitória Village|h|||Rua da Vitória 29|||149|1fr|o
 Wine|ah|||Campo dos Mártires da Pátria 52|4050-366||14r|1et|o
@@ -528,3 +529,482 @@ Sébastien Pons & Céline Pons, Lda|ap|||Rua de Santa Luzia 914|||1dh|1cx|mo
 The Museum Studio|ap|||Rua de Fernandes Tomás 258|||15g|1j2|mo
 The Twin Apartments|ap|||Rua do Sol 200|||13u|1hj|mo
 Vivacity Porto|ap||||||151|1fe|mo
+inPátio Guest House|mh|||Pátio São Salvador 22|4050-567|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Koolhouse Porto|mh|||Avenida Avenida Boavista 911|4100-128|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Loulé Estudios|mh|||Rua Duque Loulé 135|4000-325|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Batalha Estúdios|mh|||Rua Duque Loulé 153 s/nº s/nº|4000-325|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Pensão Residencial Douro|mh|||Praça Parada Leitão 41|4050-456|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria do Bonfim|mh|||Rua Bonfim 316|4300-066|Bonfim||||al
+Miranda, Ferraz & Companhia Lda|mh|||Rua Costa e Almeida 98|4200-235|Paranhos||||al
+Marfim Guesthouse|mh|||Rua Álvares Cabral 213|4050-041|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Rui Ferreira|mh|||Travessa Travessa Almas 11/15|4000-068|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria Miguel Bombarda|mh|||Rua Miguel Bombarda 76|4050-377|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Pensão Lira Residencial|mh|||Rua Vale Formoso 45|4200-511|Paranhos||||al
+Maria Bernardete Abreu Martins|mh|||Rua Oliveira Monteiro 581|4050-444|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Pensão Cristal|mh|||Rua Galeria de Paris 48|4050-284|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Ribeiro, Ribeiro & Ferreira, L.da|mh|||Rua Dionísio dos Santos Silva|4200-266|Paranhos||||al
+Pilot Hostel|ah|||Rua General Silveira 11|4050-588|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Residencial Portuguesa|mh|||Travessa Coronel Pacheco 11|4050-454|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Suite|mh|||Rua Bonjardim 1109|4000-133|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Rivoli Cinema Hostel|ah|||Rua Doutor Magalhães Lemos 83|4000-332|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa dos Loios|mh|||Largo Lóios 47|4050-338|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Dear Porto Guest House|mh|||Rua Rua Catarina 744|4000-446|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+3 houses 165|mh|||Rua Padre Cruz 165|4050-220|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Historical Porto Studios|mh|||Rua Taipas 75|4050-600|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Residencial Porto Novo|mh|||Rua Alexandre Herculano 185|4000-054|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Ana Maria Ribeiro, Lda.|mh|||Rua Conde Vizela 62|4050-639|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CLERIGOS VIEW|mh|||Rua Rua dos Clérigos 18|4050-204|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+José Faustino Ferreira Rodrigues|mh|||Rua Faria Guimarães 179|4000-206|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+100 Contos|mh|||Rua Miguel Bombarda 96/100|4050-377|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Madureia e Rocha, Lda|mh|||Rua Duque Loulé 168|4000-324|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Residencial D.Duarte I|mh|||Avenida Rodrigues de Freitas 89|4000-420|Bonfim||||al
+Maria Sara Mamede Veloso|mh|||Rua Breiner 6|4050-124|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Cosme Guesthouse|ah|||Rua Barão de São Cosme 67|4000-502|Bonfim||||al
+1872 River House|mh|||Rua Infante Dom Henrique 133|4050-298|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Charm Apartments Porto|mh|||Rua Rua Flores 36|4050-262|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+BEST GUEST HOSTEL|ah|||Rua Rua Mouzinho da Silveira 257|4050-421|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa Ramiro leão|mh|||Rua Rua Boavista 713|4050-110|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto República Hostel & Suites|mh|||Praça Praça República 38|4050-495|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sol Nascente|mh|||Rua Rua Vale Formoso 177|4200-512|Paranhos||||al
+Lea House|mh|||Avenida Avenida Boavista 854 1º.|4100-112|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Taipas Guest House|mh|||Rua Rua Taipas 57 1.º Traseiras|4050-599|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Relógio Guesthouse|mh|||Rua Rua Relógio 383|4200-459|Paranhos||||al
+E-House Asprela|mh|||Rua Rua Avranches 597|4200-011|Paranhos||||al
+Home Sweet Home... Bolhão|mh|||Rua Rua Sá da Bandeira 512 1º|4000-427|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Dowm2Town|mh|||Rua Rua Restauração 424|4050-501|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+M-Maison Particulière|mh|||Largo Largo de São Domingos 66|4050-545|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto de Rio|mh|||Rua Rua Nova Alfândega 22|4050-430|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Álvares Cabral Suites Luxury|mh|||Rua Rua Álvares Cabral 369|4050-041|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Maria Reguila|mh|||Rua Rua Rosário 137|4050-523|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Charm Palace|mh|||Rua Rua Fernandes Tomás 215|4000-215|Bonfim||||al
+Alegria Rooms|mh|||Rua Rua Alegria 4 1º esq.º|4000-044|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+BCharming House|mh|||Rua Rua Brito Capelo 28|4050-128|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Bragas House|ah|||Rua Rua Bragas 119|4050-123|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Manuel' Steps - Porto AL|ah|||Rua Rua Passos Manuel 237 1.º e 2.º|4000-385|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa Albino Baptista|mh|||Largo Largo Priorado 76|4050-487|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Lounge Inn, Ldª.|mh|||Rua Rua Constituição 633|4200-200|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa 617|mh|||Rua Rua Dom João IV 617|4000-303|Bonfim||||al
+Casa Jardim do Yoga|mh|||Rua Rua Dom Lopo de Almeida 35|4300-304|Campanhã||||al
+Rosa ET Al|mh|||Rua Rua Rosário 231/233|4050-524|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Kampublika|mh|||1ª Rua do Campo Lindo 276|4200-144|Paranhos||||al
+Casa Junto a Serralves e Parque da Cidade|mh|||Rua Rua Álvaro Ferreira Alves 30 R/c|4100-038|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Almada Domus|mh|||Rua Rua Almada 495|4050-039|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+DECO GEM ALIADOS|ah|||Rua Rua Rodrigues Sampaio 184 1º|4000-424|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa AV 110|mh|||Rua Rua Doutor Alves da Veiga 110/114|4000-071|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Five Seven Nine Apartments|mh|||Avenida Avenida Boavista 579 1º esq||União das freguesias de Lordelo do Ouro e Massarelos||||al
+Faria House|mh|||Rua Rua Faria Guimarães 168|4000-202|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Seculo Soft|mh|||2ª Rua SANTA CATARINA 1268|4000-432|Bonfim||||al
+Campanha Studios|mh|||Rua Rua Justino Teixeira 113 1º|4300-279|Campanhã||||al
+ai, Porto, family & friends III|mh|||Praça Praça Guilherme Gomes Fernandes 24 3º Drt|4050-294|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Residencial Triunfo|mh|||Rua Rua Cativo 9|4000-162|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Xangô|mh|||Rua Rua Antero de Quental 728|4200-066|Paranhos||||al
+14ª Esquadra - Cais das Pedras Guest House|mh|||Cais Cais Pedras 52|4050-465|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Porto Arts Studios|mh|||Rua Rua Bonfim 177|4300-069|Bonfim||||al
+Mercador Guest House|mh|||Rua Rua Miguel Bombarda 382|4050-378|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+MMC|mh|||1ª Rua Dom João IV 455 2|4000-302|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+POETIKNEPTUNE|mh|||Rua Rua Trás 48|4050-613|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Armazém Luxury Housing|mh|||Largo Largo São Domingos 74 a 76|4050-545|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Quarto no sotão|mh|||1ª Rua Oliveira Monteiro 607|4050-445|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Santo da Casa / Sc Apartments|mh|||Rua Rua São João 56|4050-552|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+R&O - River & Ocean|mh|||Rua Rua Campo Alegre 1636 Hab. 43|4150-176|União das freguesias de Lordelo do Ouro e Massarelos||||al
+oportonow-clérigos|mh|||Rua Rua Trás 112 1,2,3,4|4050-614|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Praça|mh|||Praça Praça República 123|4050-497|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sublima Rooms|mh|||Rua Miguel Bombarda 457|4050-382|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+B-Around Residence|mh|||Rua Rua Formosa 253 2 Direito|4000-247|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Picaria|mh|||Rua Rua Picaria 72|4050-477|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Ville Touring I|mh|||Rua Rua Passos Manuel 222 3º Sala 11|4000-382|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Albertina.Pereira|mh|||Rua Rua Paulo da Gama 550 12 a|4150-589|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Oporto Comfort Charming Cedofeita|mh|||Rua Rua Álvares Cabral 287|4050-041|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Ribeira Vintage Apartments, Lda|mh|||Avenida Avenida Gustavo Eiffel 208|4000-279|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Belas Artes Apartments|mh|||Avenida Avenida Rodrigues de Freitas 294|4000-418|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Street Miragaia|mh|||1ª Rua Miragaia 173 a 176|4050-388|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Muralha|mh|||Rua Rua Arnaldo Gama 70|4000-094|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+P.AUSE|mh|||Rua Rua Bonfim 384|4300-066|Bonfim||||al
+Duas Portas|mh|||Rua das Sobreiras 516|4150-713|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Apartamento|mh|||Avenida Avenida Rodrigues de Freitas 40 3º  Esquerdo|4300-455|Bonfim||||al
+Laurear Guest House|mh|||Rua Rua Fábrica 18/20|4050-245|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Liliana Freitas|mh|||Rua Rua Aliança 306|4250-029|Paranhos||||al
+Bragas Cozy Apartment w/ Parking space|mh|||Rua Rua Bragas 208 3º|4050-122|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Breiner House|mh|||1ª Rua Rua do Breiner 262|4050-124|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+StayInBonfim Suites|mh|||Rua Rua Bonfim 288|4300-066|Bonfim||||al
+9:36  Porto|mh|||Rua Rua Dom João IV 936|4000-300|Bonfim||||al
+Oporto Center Private Room|mh|||Travessa Fontinha 48|4000-244|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Portopleiad|mh|||Rua Rua Egas Moniz 3|4050-236|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto4U|mh|||Rua Rua Álvares Cabral 272|4050-040|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Boavista Eco-Luxury House|mh|||Avenida Avenida da Boavista 868|4100-112|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Guest House M&S Porto|mh|||Rua Gil Vicente 167|4000-256|Bonfim||||al
+Casa do Olival - Suite|mh|||Rua de Trás 227 1|4050-617|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Lulu|mh|||Rua Rua Cassiano Branco 83|4250-084|Paranhos||||al
+Porto Nascente - Alojamento Local|mh|||Rotunda Pinto Bessa 248 1º esq|4300-431|Campanhã||||al
+Almada|mh|||Rua Rua Almada 338|4050-033|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Batalha Residence|mh|||Rua Rua Alexandre Herculano 352 3.º Sala 32|4000-053|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Stone Wall Apartment|mh|||Rua rua dr joaquim pires de lima|4200-350|Paranhos||||al
+ai, Porto, gold & soul!|mh|||Praça Praça Guilherme Gomes Fernandes 24 2º Dto|4050-294|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Belomonte 20 lda|mh|||Rua Rua Belomonte 20|4050-096|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Pachecos|mh|||Rua Rua Padre Pacheco Monte 72|4250-253|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Riverville Apartments|mh|||Rua Rua Tomás Gonzaga 9-11-13|4050-607|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+118 apartments|mh|||Rua Rua 31 de Janeiro 118 2 e 3 piso|4000-542|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporo Sky|ah|||Rua Rua Lapa 33|4050-332|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa do Cativo|mh|||Rua Rua Cativo 32|4000-160|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Antonio Moreira|mh|||Rua Rua Santos Pousada 389 2.º Hab2|4000-486|Bonfim||||al
+Solar da Avenida|mh|||Avenida Avenida Rodrigues de Freitas 192|4000-416|Bonfim||||al
+Constança Nogueira|mh|||Rua Martim Moniz 51|4100-332|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Celso Santos|mh|||Rua Rua São Dinis 75|4250-433|Paranhos||||al
+Carlos Moura|mh|||Rua Rua Sá da Bandeira 806 2º  dtº|4000-432|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Bonjardim Residence|mh|||Rua Rua Bonjardim 503 4 (AC) Esq.|4000-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria Manuel Mendes|mh|||Rua Rua Rosário 67|4050-523|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+O Turista|mh|||Rua de Camões 298|4000-145|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Essence 1|mh|||Rua Rua Bonjardim 507 3º  Eq.º Ft.|4000-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Essence 2|mh|||Rua Rua Bonjardim 507 3º Drt.º Frt.|4000-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+O da Joana|mh|||Rua Rua Conde Ferreira 61|4300-196|Bonfim||||al
+Villa Mouzinho Apartments & Suites|mh|||Rua Rua Mouzinho da Silveira 216|4050-417|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Miragaia House|mh|||Rua Rua Miragaia 118|4050-387|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Glorious Porto for 8|mh|||Rua Rua Boavista 769|4050-109|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Lapa - Lapa 2|mh|||Rua Rua São Brás 12 1º|4000-491|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Inporto|mh|||Rua Rua Constituição 1388 2 esq|4250-161|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Trindade Residence|mh|||Rua Rua Camões 77 7 7.1 e 7.3|4000-144|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Com conforto Lapa|mh|||Rua Rua Antero de Quental 125 3 Dto|4050-056|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa do Teatro|mh|||Rua Rua Pinto Bessa 659|4300-433|Bonfim||||al
+AC House|mh|||Rua Rua António Cândido 349|4200-077|Paranhos||||al
+Porto Ville Touring II|mh|||Rua Rua Passos Manuel 222 4.º Sala 15|4000-382|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CENTRAL LUXURIOUS ROOM|mh|||Rua Rua Vanzeleres 116 r/c|4100-482|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+BF 940|mh|||Rua Rua Barão Forrester 940|4050-272|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+A Flor do Mar|mh|||1ª Rua Rua Monte da Luz 53|4150-507|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Republica 157|mh|||Praça Praça República 157 1.º e 2.º|4050-498|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria do Marquês|mh|||Praça Praça Marquês Pombal|4000-391|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Boavista YourHouse|mh|||Rua Rua Gonçalo Sampaio 164 4 ESQUERDO|4150-365|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Portuense AL|mh|||Rua Rua Comandante Rodolfo de Araújo 80|4000-414|Bonfim||||al
+VANZELERES|ah|||Rua Rua Vanzeleres 285|4100-484|Ramalde||||al
+MyStay Porto Bolhão Pool&Garden|mh|||Rua Formosa 172/174|4000-247|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+in the MOOD|mh|||Rua Rua Picaria 95 3 traseiras|4050-478|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Guest House Douro|mh|||Rua Rua Fonte Taurina 99/101|4050-270|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+GUESTIFY|mh|||Rua Rua Formosa 168|4000-247|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da avó|mh|||Rua Miraflor 58|4300-332|Campanhã||||al
+Marques House|mh|||1ª Rua Rua do Bonjardim 1336|4000-123|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Happy Apartments|mh|||1ª Rua Sá da Bandeira 5 1/2/3/4|4000-433|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The gate 4|mh|||Rua Sá da Bandeira 124 5|4000-427|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The gate 3|mh|||Rua Sá da Bandeira 124 4|4000-427|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The Gate 2|mh|||Rua Sá da Bandeira 124 3|4000-427|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The gate 1|mh|||Rua Sá da Bandeira 124 2|4000-427|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Gil Vicente - Charming Guest House|mh|||Rua Gil Vicente 203|4000-008|Bonfim||||al
+THE SPACE SHUTTLE @ Porto by UpperGround|mh|||Rua Rua Duque Terceira 163 RC|4000-535|Bonfim||||al
+Casa d'Avó|mh|||1ª Rua Rua do Freixo 1222D|4300-211|Campanhã||||al
+1118 Loft|mh|||1ª Rua Santa Catarina 1118|4000-447|Bonfim||||al
+O DUQUE|mh|||Rua Rua Duque Loulé 255|4000-325|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+chic&basic Tokyo Hoose|ah|||Rua Rua Oliveiras 61|4050-449|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Concept Home - University Residence & Guesthouse - Pólo II Paranhos|ah|||Rua Rua Álvaro de Castelões 556|4200-041|Paranhos||||al
+Pimm`s Home Oporto|mh|||Rua Rua Infante Dom Henrique 109|4050-298|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Naya Guesthouse|mh|||Rua Rua Constituição 1205|4250-167|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria Praça da Alegria|mh|||Praça Praça Alegria 40|4000-028|Bonfim||||al
+DOURO SENSES - PORTO HOUSE V3|mh|||Rua Rua Cruzes 827|4100-192|Ramalde||||al
+Veryloving Actividades Turísticas, Lda|mh|||Rua Rua Heroísmo 213 R/C|4300-259|Bonfim||||al
+Residencial Belo Horizonte|mh|||1ª Rua Santo Ildefonso 100|4300-463|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+SP199|mh|||Rua Rua Santos Pousada 199 5 Dto Tras|4000-485|Bonfim||||al
+CN150|mh|||Rua Rua César das Neves 150 1 Sala 9||Paranhos||||al
+CASA SA NORONHA OLDTOWN|mh|||1ª Rua Sá Noronha 123|4050-428|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Antas Place|mh|||Rua Rua Antas 187 1º|4350-040|Campanhã||||al
+alegria120apartamentos|mh|||Rua Rua Ramalho Ortigão 120|4000-033|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+QUARTO COM JARDIM|mh|||Travessa Travessa Regeneração 171 Casa B|4000-412|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+E3B ALMADA2|mh|||Rua Rua Almada 285-287 1 Trás|4050-038|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ai, Porto, roots & books!|mh|||Praça Praça Guilherme Gomes Fernandes 24 1 Dto Fre|4050-294|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Estúdio 312|mh|||Rua Rua Coutinho de Azevedo 312 Rés-Chão|4000-188|Bonfim||||al
+Varanda do Sol|mh|||Rua Rua Barão São Cosme 79 3|4000-502|Bonfim||||al
+Casa da Guitarra|mh|||Rua Rua Ferreira Borges 70 2|4050-252|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+São Bento Apartments|mh|||Rua Rua Chã 117 1º|4000-166|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|142|1gv||al
+Lorikeet|mh|||Rua Rua Bonjardim 235 2|4000-124|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hospedaria Mirante|mh|||Rua Rua Mirante 1A|4050-389|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ZERO|ah|||1ª Rua Rua do Ateneu Comercial do Porto 13|4000-092|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The Porto Way|mh|||Rua Rua Santa Catarina 31 e 33|4000-449|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+oporto chic & cozy|mh|||Rua Rua Santa Catarina 575|4000-453|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Terra da Luz|mh|||Rua Rua Padre António Vieira 179|4300-030|Bonfim||||al
+ML Charming Rooms|mh|||Rua Rua Santa Catarina 574 4 esq|4000-446|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Tile House|mh|||Rua Rua Miragaia 11|4050-385|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Swim City Apartmet|mh|||Rua Rua Constituição 1366 1º Esq|4250-161|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Rua de Trás Apartments|mh|||Travessa Travessa Caldeireiros 7, 9, 11|4050-143|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto & Douro Best Views|mh|||Rua Rua Aldas 1 e 3|4050-026|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Look at Me|mh|||Rua Rua Alferes Malheiro 135|4000-059|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Domus Duorum|mh|||Rua Rua Vanzeleres 294|4100-482|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Jardim de São Lázaro Apartments 2 - Frente|mh|||Rua Passeio São Lázaro 34 2 Frente|4000-508|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Clérigos Prime Suites|mh|||Rua Rua Trás 44 1, 2, 3, 4|4050-613|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The Oporto Marquês Guesthouse|mh|||Rua Rua Damião de Góis 389 e 389A 1|4050-227|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Fatima`s Room|mh|||Rua Rua Boavista 449 2.º|4050-108|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Jun Xi & Fan - Hostal, Lda|mh|||Rua Rua Santa Catarina 147 2º|4000-450|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Linha22 GuestHouse|mh|||Rua Rua dos Clérigos 23|4050-205|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+TMB (Train/Metro & Bus) Oporto Station House|mh|||Rua Rua Freixo 1739|4300-223|Campanhã||||al
+Cruz House|mh|||Rua Rua Cruz 187|4200-248|Paranhos||||al
+BellaPorto|ah|||Rua Rua Comandante Rodolfo de Araújo 64|4000-414|Bonfim||||al
+Guesthouse 29|mh|||Rua Rua Costa Cabral 29|4200-221|Paranhos||||al
+ODAGADA|ah|||Rua Rua Barão São Cosme 28|4000-500|Bonfim||||al
+HOSTEL ONE RIBEIRA|ah|||Rua Rua Chã 89/91|4000-166|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+RAMALHO QUARTOS|mh|||Rua Rua Dom João IV 449 R/C|4000-302|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Bonjardim Patio|mh|||Rua Rua Bonjardim 885 Cave Esq|4000-131|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Plaza - Charming GuestHouse|mh|||Largo Largo Soares dos Reis 44 R/C|4300-486|Bonfim||||al
+Heroísmo - Charming GuestHouse|mh|||Rua Rua Heroísmo 143|4300-258|Bonfim||||al
+T0s Bairro Herculano|mh|||Rua Rua 5 12|4000-284|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Covelo IQ|mh|||Travessa Travessa Nova do Covelo 90 R/Chão Esq|4200-417|Paranhos||||al
+CASA VISTA DOURO|mh|||Escadas Escadas Codeçal 50|4000-173|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+GUESTHOUSE PREMIUM|mh|||Rua Rua Bom Sucesso 372 4|4150-147|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Fontinha Square Apartments|mh|||Rua Largo da Fontinha 118|4000-242|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+AL DOWNTOWN|mh|||Rua Rua Santa Catarina 331 2º - 3º|4000-443|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Change The World Hostels – Porto – Santa Catarina|ah|||Rua Rua Santa Catarina 313|4000-451|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Hostel Oporto das Artes LDA|ah|||Rua Rua Cândido dos Reis 91|4050-152|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Duquesa Guest House|mh|||Rua Rua Duque Saldanha 532|4300-462|Bonfim||||al
+Metric Flats|mh|||Rua Rua Faria Guimarães 333|4000-207|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+YELLOW HOSTEL PORTO|ah|||Rua Rua António José da Costa 31|4150-091|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Oliver`s House Trindade|mh|||Rua Rua Raúl Dória 26 R/C|4000-408|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Travel and Live Bragas|mh|||Rua Rua Bragas 300 1 Esquerdo|4050-122|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Mirandesa Guesthouse|mh|||Rua Rua Duque Saldanha 512|4300-462|Bonfim||||al
+Guest House Arca D'Água|mh|||Rua Rua Particular de Monsanto 106|4250-362|Paranhos||||al
+Cool house|mh|||Praça Praça Alegria 13|4000-027|Bonfim||||al
+Burgos 21|mh|||Rua Rua Monte dos Burgos 19|4250-315|Ramalde||||al
+Porto Automatic|mh|||Rua Rua Bonjardim 144 2|4000-114|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ALEGRIA! Boutique Studios by BnBird|mh|||Rua Rua Alegria 919|4000-047|Bonfim||||al
+Travel and Live Marques|mh|||Rua Rua Doze Casas 317 1 Esq|4000-195|Bonfim||||al
+Salty Swell|mh|||Rua Rua Santos Pousada 110 3|4000-478|Bonfim||||al
+Boavista Music Home 2|mh|||Avenida Avenida Boavista, 726, Casa 4 e 5 726|4100-111|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sao Vitor Suites|mh|||Travessa Travessa São Vítor 13|4000-519|Bonfim||||al
+City Heart Rooms|mh|||Calçada Calçada Póvoa 69 1 esq|4000-394|Bonfim||||al
+Lóios 74|mh|||Largo Largo Lóios 74|4050-338|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Campanha Suite 1|mh|||Praça Praça Corujeira 317 1|4300-145|Campanhã||||al
+Moreira's Porto|mh|||Rua Rua Moreira 284 3 Direito|4000-345|Bonfim||||al
+Moreira´s Guests|mh|||Rua Rua Moreira 284 3 Esquerdo|4000-345|Bonfim||||al
+Moreira's Porto2|mh|||Rua Rua Moreira 284 2 Esquerdo|4000-345|Bonfim||||al
+MAISON CABRAL|mh|||Rua Rua Álvares Cabral 134|4050-040|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The Crown|mh|||Rua Rua Faria Guimarães 502 4|4000-205|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa das Antas|mh|||Rua Rua Lameira de Baixo 359|4300-293|Campanhã||||al
+Todos Amigos|mh|||Rua Rua Nove de Julho 130 1º Esq|4050-433|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+trendy flats fontaínhas|mh|||Rua Rua Fontainhas 179|4000-239|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Rio da Vila|mh|||Rua Rua Mouzinho da Silveira 74/80|4050-414|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+TOREL 1884|mh|||Rua Rua Mouzinho da Silveira 228|4050-421|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Belomont52 guest house|mh|||Rua Rua Belomonte 52|4050-096|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Travel and Live Santa Catarina Apartment|mh|||Rua Rua Santa Catarina 391 3 frente|4000-451|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Cedofeita - Porto Houses and Suites|mh|||Travessa Travessa Cedofeita 48|4050-183|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Jardim das Oliveiras|mh|||Rua Rua Cedofeita 280|4050-174|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Lollas City House|mh|||Rua Rua Júlio Dinis 891 1º Direito|4050-326|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Camões 691 Design Apartments|mh|||Rua Camões 691|4000-148|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+QUEEN´S GARDEN HOSTEL|ah|||Rua Rua Monte dos Burgos 923|4250-319|Ramalde||||al
+Adega Floresta Residence|mh|||Rua Rua Afonso Martins Alho 113|4050-018|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Office Residence|mh|||Rua Rua Flores 241|4050-267|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+COLORSREVOLUTION|mh|||Rua Rua Paraíso 250|4000-376|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Guesthouse Porto Serpa|mh|||Rua Rua Serpa Pinto 640 3 Direito|4250-465|Paranhos||||al
+Ceuta Terrace Suites|ah|||Rua Ceuta 16 4º e 5º|4050-189|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Na Travessa Suítes|mh|||Travessa Travessa São Sebastião 39|4050-569|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Old Street Homes|mh|||Rua Rua Bonjardim 533 1º|4000-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Co-Living Monte Ramalde|mh|||Rua Rua Monte de Ramalde 82|4250-306|Ramalde||||al
+Jose Bras|mh|||Rua Rua Alfageme de Santarém 36|4150-046|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Casa do Ofício - Caldeireiro|mh|||Rua Rua Caldeireiros 198 - 200|4050-139|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oliveira Monteiro|mh|||Rua Oliveira Monteiro 567|4050-445|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Grand House in Santa Catarina|mh|||Rua Rua Santa Catarina 1129 1º|4000-456|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+OPO'Attics|mh|||Rua Rua Miraflor 123|4300-332|Campanhã||||al
+Grande Oceano Guesthouse II|mh|||Rua Rua Fábrica 45 2º|4050-247|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa Duque|mh|||Rua Rua Duque Palmela 5|4000-373|Bonfim||||al
+BF Apartments|mh|||Rua Rua Caldeireiros 259|4050-142|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Guest house Pinheiro|mh|||Rua Rua Pinheiro 47 a 51|4050-484|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CASA SENHORINHA|mh|||Rua Rua Santa Senhorinha 95 RC|4150-668|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+PMA|mh|||Rua Rua Passos Manuel 14 2|4000-381|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Portucale Guest House|mh|||Rua Rua Trás 28/30|4050-613|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Avenue Evergreen Rooms|mh|||Avenida Avenida Boavista 730 1 direito|4100-127|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Flora Apartment|mh|||Rua Rua Flora 19 e 21|4050-261|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Coolguesthouse|mh|||Rua Rua Formosa 247 2|4000-251|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Birds Apartments Porto|mh|||Rua Largo Dr. Tito Fontes 135|4000-059|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+SimpleLink@Ramalde|mh|||Rua Rua Ramalde do Meio 162|4250-388|Ramalde||||al
+Bright Apartment For 4 by Trindade|mh|||Rua Rua Raúl Dória 48 R/C|4000-408|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Turra Residence|mh|||Praça Praça Poveiros 102/104|4000-393|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Charm Apartments|mh|||Rua Rua Cativo 78 RC|4000-160|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ALVARO'S LOFT|mh|||Rua Rua Alegria 27 4 ZN|4000-041|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CHEZ Nuno|mh|||Rua Rua Antero de Quental 138|4050-056|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Sweet Home|mh|||Rua Rua Alferes Malheiro 154|4000-057|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ai, Porto, love & life!|mh|||Praça Praça Guilherme Gomes Fernandes 24 3 ESQ - TRAS|4050-294|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+KAMA & Co.|mh|||Rua Rua Alferes Malheiro 131 - -||União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Formosa Oporto Apartments Group|mh|||Rua Rua Formosa 376|4000-252|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Cats Loureiro Hostel|ah|||Rua Rua Loureiro 162-164|4000-327|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Three Magi Residence|mh|||Rua Rua Santo Ildefonso 33/37|4000-468|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sophia - Oporto Urban Suites|mh|||Rua Rua Calouste Gulbenkian, Lote 8, Fração AY, Loja 35 107 e 115 Piso 1|4050-145|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Guest House Pombeiro|mh|||Rua Rua Capitão Pombeiro 7|4250-373|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Cats Hostel|ah|||Rua Rua Cativo 28|4000-160|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Almada Luxury Boutique Apartments|mh|||Rua Rua Almada 321|4050-037|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Jardins do Porto|mh|||Rua Rua Almada 609-613|4050-039|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa Kala|mh|||Rua Rua Firmeza 138|4000-225|Bonfim||||al
+Santa Catarina Serenity|mh|||Rua Rua Santa Catarina 66 2.º|4000-441|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+D&S - Villa Apartments & Suites|mh|||Rua Rua Cimo de Vila 48; 50|4000-169|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Pérola do Douro|mh|||Rua Rua Cimo de Vila 18 e 20|4000-169|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+HC - HAPPINESS CONCEPT|mh|||Rua Rua Mouzinho da Silveira 309|4050-421|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+TOP PORTO|mh|||Rua Rua Campinho 33 R/C, 1 e 2|4000-151|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+HABITAÇÃO ESSENCIAL|mh|||Rua Rua Covelo 311 2º||Paranhos||||al
+Paulo Salgado|mh|||Rua Rua Maternidade 50|4050-369|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Travel & Live Nature House|mh|||Rua Rua Santa Catarina 310 3 Esq.(Frte)|4000-443|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CASA DO ARQUITETO, TOWNHOUSE|mh|||Rua Rua Restauração 429|4050-501|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Martins Alho 109/111|mh|||Rua Rua Afonso Martins Alho 111 - -|4050-018|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Universo Paradiso|mh|||Rua Rua Almada 269 1,2,3|4050-038|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Elisabete Gonçalves da Silva|mh|||Rua Rua João das Regras 163|4000-293|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Gharb Porto|mh|||Campo Campo Mártires da Pátria 130|4050-367|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Utopian|mh|||Rua Rua Dom Manuel II 146/152|4050-343|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Porto XL|mh|||Avenida Avenida Rodrigues de Freitas 433|4000-423|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sonhos Cosmopolitas|mh|||Rua Rua Almada 353|4050-038|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Dona Maria|mh|||Rua Rua Arcos 10|4250-060|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Concept Home, University Residence & Guesthouse - Pólo III Campo Alegre|mh|||Rua Rua Campo Alegre 555|4150-179|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Apartamento Qian Porto Centro|mh|||Rua Rua Morgado Mateus 163 RC/ 1/ 2|4000-335|Bonfim||||al
+Travel & Live Alegria 248 Apartments|mh|||Rua Rua Alegria 248 1 esq|4000-034|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+BONJARDIM 150|mh|||Rua Rua Bonjardim 146 1/3|4000-114|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oriental Porto Guesthouse|mh|||Rua Rua Azevedo 757|4300-051|Campanhã||||al
+108mm|mh|||Rua Rua Bicalho 108|4150-138|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Sonetos|mh|||Rua Rua Camões 742|4000-142|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Holiday Space|mh|||Rua Rua Almada 269 2 e 3|4050-038|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Breiner 28|mh|||Rua Rua Breiner 28 1 Drt|4050-124|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+MIRAGAIA STONE|mh|||Rua Rua Miragaia 32|4050-385|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+OPORTO PRIME STUDIOS|mh|||Avenida Avenida Rodrigues de Freitas 254 e 411|4000-422|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+6-Suites by Douro @ Porto|mh|||Alameda Alameda Basílio Teles 12B|4150-127|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Holiday Corner Almada|mh|||Rua Rua Almada 269 3'34 4'123 3 4 1 2 3|4050-032|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Bonfim Apartamentos|mh|||Rua Rua Bonfim 359|4300-070|Bonfim||||al
+FineArtApartments|mh|||Avenida Avenida Rodrigues de Freitas 297|4000-418|Bonfim||||al
+Caldeireiros 234|mh|||Rua Rua Caldeireiros 234 236|4050-139|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Stop!|mh|||Rua Rua Heroísmo 376|4300-256|Bonfim||||al
+Sophia - Oporto Urban Flat|mh|||Rua Rua Júlio Dinis, Lote 6, Fração BJ 247 +2|4050-324|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Duque da Terceira|mh|||Rua Rua Joaquim António de Aguiar 140|4000-310|Bonfim||||al
+Alegria Suites|mh|||Rua da Alegria 868|4000-300|Bonfim||||al
+Astoria|mh|||Escadas Escadas Guindais 56|4000-276|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Uma Foyer25 Apartments|mh|||Rua Rua Entreparedes 25 e 27|4000-198|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Cats 3|mh|||Avenida Avenida Rodrigues de Freitas 29 2º Andar|4300-456|Bonfim||||al
+Moreiras Family|mh|||Rua Rua Moreira 284 2 Direito|4000-345|Bonfim||||al
+Cimo de Vila Apartements|mh|||Rua Rua Cimo de Vila 60 / 62|4000-169|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Olivença 105 1º|mh|||Rua Rua Olivença 105|4000-369|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Ribeira Flores 59|mh|||Rua Rua Flores 59 1º e 2º|4050-265|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Carolina @Clerigos|mh|||Rua Rua Trás 139|4050-616|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+O Caldeirao|mh|||Rua Rua Caldeireiros 128|4050-138|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa da Avó II|mh|||Rua Rua Ferreira Cardoso 88|4300-197|Bonfim||||al
+Casa do Silva|mh|||Avenida Avenida Rodrigues de Freitas 171 1.º e 2.º|4000-420|Bonfim||||al
+Casa da Avó I|mh|||Rua Rua Ferreira Cardoso 82|4300-197|Bonfim||||al
+SIZE Flats Porto Batalha|mh|||Rua Rua Santa Catarina 19|4000-449|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Outeiro 13|mh|||Rua Rua Outeiro 13|4050-452|União das freguesias de Lordelo do Ouro e Massarelos||||al
+ORANGE TREE HOUSE|mh|||Passeio Passeio Fontainhas 40-42|4000-236|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Botânica Portuguesa|mh|||Rua Rua Cedofeita 229|4050-179|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Júlio de Matos Guest House|mh|||Rua Doutor Júlio de Matos 325|4200-356|Paranhos||||al
+Amazing Villa|mh|||Rua Fonte do Outeiro 486 e 496|4200-305|Paranhos||||al
+The Portie|mh|||Rua Passeio Alegre 552 554|4150-570|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Porto Foz Beach1|mh|||Rua Doutor Sousa Rosa 149 R/C|4150-719|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+CANTAREIRA|mh|||Rua Passeio Alegre 178|4150-571|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Twins|mh|||Rua Professor Mendes Correia 281 1|4200-399|Paranhos||||al
+Casa da Matilde|mh|||Rua Diamantina 289 8|4350-145|Paranhos||||al
+Escadasedutora, LDA|mh|||Rua Dom Jerónimo de Azevedo 470 9 Frente|4250-238|Ramalde||||al
+PoetikBlue|mh|||Rua Honório de Lima 140|4200-321|Paranhos||||al
+Casa da Marechal|mh|||Rua Marechal Saldanha 422|4150-658|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Serralves Vintage House|mh|||Rua Jorge Reinel 23-29|4150-436|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Serralves 1108|mh|||Rua Serralves 1108|4150-705|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Whiteside ‐ Comércio Serviço e Gestão, Lda|mh|||Rua Breiner 79/85  0 A|4050-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+FRED'S HOUSE ASPRELA|mh|||Rua São Tomé 1107|4200-491|Paranhos||||al
+Leote4you|mh|||Rua Almirante Leote do Rego 212 R/C|4250-259|Paranhos||||al
+Júlio Dinis 803|mh|||Rua Júlio Dinis 803 2º,3º,4º Esq. Nasc.|4050-327|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Prim&Proper|mh|||Rua Santo Ildefonso 238|4000-465|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ALLIANÇA I|mh|||Rua Flores 199|4050-264|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+262 Lda|mh|||Praça General Humberto Delgado 4000 288|4000-288|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa do Godim|mh|||Largo Godim 10/12|4300-233|Bonfim||||al
+Signature Guesthouse I|mh|||Rua Viana Lima 54|4150-746|União das freguesias de Aldoar, Foz do Douro e Nevogilde||||al
+Lapa Stylish Apartments|mh|||Rua Senhora Lapa 26,28,30|4050-574|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Sleep Swell|mh|||Rua Santos Pousada 110 4º|4000-478|Bonfim||||al
+OportoCityView Guest House|mh|||Avenida Rodrigues de Freitas 74 1 1 A|4300-455|Bonfim||||al
+Delicate Magnolia|mh|||Rua Latino Coelho 46|4000-313|Bonfim||||al
+Lindo Vale 412 Hostel|ah|||Rua Lindo Vale 412/420|4200-370|Paranhos||||al
+BREINER 54|mh|||Rua Breiner 54|4050-124|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Oporto Hostel Cúpula|ah|||Rua António Granjo 46|4300-028|Bonfim||||al
+Casas S.Dinis|mh|||Rua de São Dinis 262,268,27|4250-427|Paranhos||||al
+Oporto Cozy Rooms|mh|||Rua Aires de Ornelas 255 3 esquerdo|4000-024|Bonfim||||al
+Quiet Point Rooms 35|mh|||Rua Assis Vaz 35|4200-096|Paranhos||||al
+CASA BONFIM|mh|||Rua de São Vítor 160|4000-512|Bonfim||||al
+Easy Host Porto|mh|||Avenida Camilo 352 1º|4300-095|Bonfim||||al
+Vila Camelia|mh|||Rua de António Cândido 79|4200-076|Paranhos||||al
+Bonfim Serviced Apartments|mh|||Rua do Bonfim 540/546|4300-068|Campanhã||||al
+DOTE INVESTE, LDA|mh|||Largo Lóios 67/71|4050-338|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Owls Hostel|ah|||Rua João Pedro Ribeiro 736|4000-305|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+CASA MAYA|mh|||Rua de Fonseca Cardoso 128/132|4000-231|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casa do Rosário Boutique Hotel|mh|||Rua do Rosário 227|4050-520|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Blue Studios|mh|||Rua Nau São Gabriel 66|4350-240|Campanhã||||al
+Classy Point Rooms|mh|||Rua Cónego Ferreira Pinto 204|4050-256|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Prédio Travessa dos Campos, 190|mh|||Travessa dos Campos 190 R/C e 1º|4000-153|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+FINE ARTS GUESTHOUSE|ah|||Rua Barão São Cosme 53|4000-502|Bonfim||||al
+fil's place|mh|||Rua Doutor Barbosa de Castro 36|4050-090|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+LIMEHOME|mh|||Rua Dom Manuel II 204|4050-343|União das freguesias de Lordelo do Ouro e Massarelos||||al
+SUITES BONJARDIM LS|mh|||Rua do Bonjardim 959|4000-132|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+SANTA CATARINA 632/634|mh|||Rua de Santa Catarina 632/634|4000-446|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Riverview House|mh|||Rua da Granja de Lordelo 6|4150-381|União das freguesias de Lordelo do Ouro e Massarelos||||al
+DEUXMECS PORTO|mh|||Rua dos Caldeireiros 10|4050-137|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Limehome Oliveiras|ah|||Rua Oliveiras 44  Fração AK|4050-448|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Fantasy Hostel|ah|||Rua Heróis e Mártires de Angola 34|4000-285|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+GARDENIA APART HOTEL|mh|||Rua da Firmeza 50|4000-224|Bonfim||||al
+Virtudes Guest House|mh|||Rua Francisco da Rocha Soares 98|4050-280|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Travel and Live Aliados 12|mh|||Rua Sampaio Bruno 25 2º  Direito 12|4000-440|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Trindade Romantic Garden Stay|mh|||Rua de Alferes Malheiro 171|4000-059|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Fontinha House|mh|||Largo da Fontinha 110 - 112|4000-241|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Taipas luxury Acomodation|mh|||Rua das Taipas 91||União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Essência Portuense Studios|mh|||Rua de Cedofeita 164|4050-173|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+OPORTO STATION HOSTEL & ROOMS|ah|||Rua Justino Teixeira 262|4300-275|Campanhã||||al
+Panorama Clerigos Downtown|mh|||Rua Conde Vizela 44|4050-639|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+H2OPorto Bessa|mh|||Rua São João Bosco 156 5 E|4100-450|Ramalde||||al
+Albertina Carlos Alberto By Aspasios|mh|||Praça Carlos Alberto 80|4050-158|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+LIMA JÚNIOR|mh|||Rua Lima Júnior 47|4200-368|Paranhos||||al
+Guesthouse DPV|mh|||Rua Pena 15 Fração Z|4150-605|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Covelo Coliving|mh|||Rua Álvaro de Castelões 434|4200-041|Paranhos||||al
+HBA|mh|||Rua Paulo da Gama 524 4 E|4150-589|União das freguesias de Lordelo do Ouro e Massarelos||||al
+FB_Candido83|ah|||Rua de António Cândido 83/91|4200-076|Paranhos||||al
+dvnest Monte Alegre|mh|||Rua do Monte Alegre 118 RC|4250-296|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Vila Afonso|mh|||Rua de Costa Cabral 947|4200-213|Paranhos||||al
+GABRIELA MARIA KREUSCH|mh|||Rua Ciríaco Cardoso 345 res/chão|4150-214|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Antero de Quental|ah|||Rua Antero de Quental 1032 2º Direito|4200-067|Paranhos||||al
+Casas de Codeçal|mh|||Escadas Codeçal 78 e 80|4000-173|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+The Horizon|mh|||Travessa Pinheiro de Campanhã 2|4300-420|Campanhã||||al
+Luxury Garden Porto|mh|||Rua Pinheiro 85 RC A|4050-484|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+OLIVEIRINHAS BOUTIQUE FLATS|mh|||Rua das Oliveirinhas 23|4000-367|Bonfim||||al
+Cool Suites|mh|||Rua Rua Formosa 223|4000-251|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Surf Lodge|mh|||Rua de Naulila 51|4200-413|Bonfim||||al
+GestHomes Suites|mh|||Rua de Nove de Julho 101|4050-435|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+DBH MARQUÊS|mh|||Praça Praça Marquês Pombal 70|4000-390|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Aparthotel Oporto Sol|mh|||Rua do Sol 123|4000-010|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Downtown Suites|mh|||Rua da Lapa 26-28|4050-332|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Secret Suspended Bed|mh|||Largo Priorado 18 1°/2°|4050-487|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Moderninfluence Unip Lda|mh|||Praça Pedro Nunes 126|4050-466|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Casas da Corujeira|mh|||Rua Central da Corujeira 49|4300-111|Campanhã||||al
+Burnay Porto Suites|mh|||Rua do Conde Burnay 69|4350-085|Campanhã||||al
+Bonjardim Suits|mh|||Rua do Bonjardim 531|4000-126|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Clérigos Cinema Guesthouse|mh|||Rua de Trás 64|4050-613|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+R34|mh|||Rua da Regeneração 30/4 1.º e 2.º|4000-410|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Vitorino Damásio 139|mh|||Rua Vitorino Damásio 139|4200-532|Paranhos||||al
+THE CENTRAL HOUSE|ah|||Rua Rua São João 40|4050-551|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Alexandre Braga 42 Apartments|mh|||Rua de Alexandre Braga 42|4000-049|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Luz do Douro|mh|||Rua Bainharia 88/90|4050-082|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Domingos Nóvoa Barbosa|mh|||Rua do Lindo Vale 464|4200-370|Paranhos||||al
+Passos Collection 263|mh|||Rua de Passos Manuel 263 1|4000-385|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+ALBERTINA  Carregal|mh|||Calçada do Carregal 49|4050-167|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Antas Family Reatreat|mh|||Rua das Antas 329|4350-045|Campanhã||||al
+Ribeiredge House|mh|||Rua Rua O Comércio do Porto 85|4050-210|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Porto Coral|mh|||Rua Tomás Gonzaga 77|4050-607|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Liquidambar Room|mh|||Rua Nossa Senhora Fátima 231 P1/INTE/P2 FRACÇÃO C|4050-428|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+By Oporto|mh|||Rua Pinheiro 82|4050-483|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+HOSTEL BRAZUCA|ah|||Travessa Nova Sintra 292|4300-371|Campanhã||||al
+RealUpTownPorto|mh|||Rua Duque Loulé 71|4000-325|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Elis and Family Rooms|mh|||Rua Rua Costa Cabral 852 3.|4200-213|Paranhos||||al
+LUNA NAVEGANTE|mh|||Rua de Augusto Lessa 704|4200-098|Paranhos||||al
+Garden in Town|ah|||Rua da Alegria 1002|4000-040|Bonfim||||al
+Casa Cedo|mh|||Rua de Cedofeita 334|4050-174|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Premium Pool Apartments|mh|||Rua Rua Doutor Pedro de Sousa 578|4100-389|Ramalde||||al
+Piedade 33|mh|||Rua Piedade 33|4050-479|União das freguesias de Lordelo do Ouro e Massarelos||||al
+Castelões|mh|||Travessa Álvaro de Castelões 113|4200-050|Paranhos||||al
+Mercador Townhouse|mh|||Rua Das Flores 208|4050-263|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Bairro Pão Bô|mh|||Travessa Nova Sintra 275|4300-369|Campanhã||||al
+SwissPorto Guest House|ah|||Rua da Vigorosa 736|4200-523|Bonfim||||al
+Villa Francos|mh|||Rua Central de Francos 174|4250-122|Ramalde||||al
+GuestHouse Porto Station|mh|||Rua Justino Teixeira 47 1|4300-279|Campanhã||||al
+Scented Porto House|mh|||Rua de Santos Pousada 619|4000-484|Bonfim||||al
+ALLIANÇA II|mh|||Rua Caldeireiros 8|4050-140|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+THE LIBRARY|mh|||Rua Doutor Alberto Aires de Gouveia 27, 29|4050-023|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Gonçalo Sampaio Suítes|mh|||Rua Gonçalo Sampaio 271 1º E|4150-367|União das freguesias de Lordelo do Ouro e Massarelos||||al
+INMI OPORTO Soft Lodging|mh|||Rua de Trás 210 e 212|4050-614|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória||||al
+Urban Apartment Casa da Portela|ap|||Travessa São Sebastião 51 1º F|4050-569|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|141|1gd|m|al
+Apartment Miragaia|ap|||Rua Rua Miragaia 168 2|4050-385|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|143|1d2|m|al
+T3-habitação|ap|||Rua Rua do Melo n.º 42 habitação 122|4910-103|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|17m|1en|m|al
+Aparthotel Oporto Batalha|ap|||Rua Rua Entreparedes 70 1º Fração I|4000-198|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|14d|1hx|m|al
+Rua das Flores 150-160|ap|||Rua Rua Flores 150-160 2|4050-263|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|141|1fx|m|al
+Oporto Hideaway 2|ap|||Rua Rua Gonçalo Cristóvão 250 7º Traseiras|4049-016|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|16p|1gx|m|al
+La Maison Aires_2|ap|||Rua Rua Doutor Alberto Aires de Gouveia 35 RC TRAZ|4099-026|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|14q|1dv|m|al
+apartamentosportodouro|ap|||Rua Rua Santa Catarina 789 5D|4000-454|União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória|16j|1i8|m|al
+Oporto Modern Living Residences C314|ap|||Rua Rua Freixo 1461  C314|4300-220|Campanhã|14p|1nu|m|al
+Campanhã C312|ap|||Rua Rua Freixo 1461  C312|4300-220|Campanhã|14p|1nu|m|al
+Freixo Island|mr|||Rua do Freixo 1461 Casa 313|4300-220|Campanhã|14p|1nu|m|al

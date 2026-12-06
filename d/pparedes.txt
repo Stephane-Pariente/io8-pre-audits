@@ -1,4 +1,5 @@
 @pparedes|41.0|-8.6|pt|Paredes
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Paredes Hotel Apartamentos|ha|3|76|Rua Almeida Garret, n.º 73|4580-038|Paredes|1l0|1zr
 Meu Hotel Porto Gandra|h|3|50|Avenida Central de Gandra, 1460|4585-116|Gandra|1fk|161
 Paredes Design Hotel|h|3|46|Rua Central de Mouriz, 1595|4580-597|Cete|1gi|1so
@@ -10,3 +11,8 @@ Casa da Torre|cc||5|Rua da Torre, 208-268|4580-752|Sobrosa|1xo|1vd
 Casa de Louredo|cc||5|Largo da Herda, nº8|4580-581|Louredo|1tk|1yo
 Castelo De Portugraal|cc||4|Rua da Pinta,119|4580-703|Vilela|1xf|1p0
 Hotel Zé do Telhado|h||||||1gh|1sq|o
+QUINTA DO RIO SOUSA|mh|||Rua Rua Rio 112|4585-253|Recarei||||al
+Casa de Lamaçais|mh|||Rua Lamaçais 359|4580-700|Vilela||||al
+MEU STUDIO|mh|||Rua Nova Fontes 43|4585-191|Gandra||||al
+Cerrado House|mh|||Rua dos Moinhos 53|4560-231|Parada de Todeia||||al
+Casa de Campo Santa Comba|mr|||Rua Turgais|4585-664|Sobreira|w1|1jm|m|al

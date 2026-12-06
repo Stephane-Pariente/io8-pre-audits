@@ -1,4 +1,5 @@
 @pvimioso|41.4|-6.7|pt|Vimioso
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 A Vileira|h|2|12|Avenida de Alcanices 1|5230-308|Vimioso|1ez|1ap
 Casa dos Pombais, Caçarelhos|ag||12|Largo da Feira|5230-090|União Das Freguesias De Caçarelhos E Angueira|18h|22b
 Hotel Rural Senhora das Pereiras|hr|3|12|Lugar de Pereiras - Estrada Nacional 219|5230-286|Vimioso|1ax|1ac
@@ -11,5 +12,12 @@ Casa de Santa Teresinha|cc||2|Travessa do Outão, nº6|5230-100|União Das Fregu
 Casa do Planalto Mirandês|cc||2|Rua do Chapaçal|5230-270|Vilar Seco|zm|29w
 Hotel Termas da Terronha|h||||||1bj|1jc|o
 Residencial Centro|mh|||Rua Abade de Baçal 9|5230-304||1fh|1bd|o
-Residêncial D. Afonso V|h|||Avenida do Sabor 23|5230||19l|mb|o
+Residêncial D. Afonso V|mh|||Avenida do Sabor 23|5230||19l|mb|o
 Parque de Campismo e Caravanismo de Vimioso|cp|3||Chafariz das Caleiras - Estrada Municipal Vimioso -Três Marras|5230-000|Vimioso|1i2|1ff|m
+AUTENTISEREIA|mh|||Estrada ESTRADA NACIONAL 219 15|5230-010|União das freguesias de Algoso, Campo de Víboras e Uva||||al
+Casa do Boubelo|mh|||Avenida de Alcanices 21|5230-308|Vimioso||||al
+SERAPICOS HOUSE|mr|||Rua Rua Eira de Cima 7|5230-252|União das freguesias de Vale de Frades e Avelanoso|1rj|1ur|m|al
+Casa do Largo|mr|||Largo Largo Doutor Manuel Teles 14|5230-033|Argozelo|1w0|rj|m|al
+Teresa Alegre|mr|||Rua Rua Fonte Nova|5230-319|Vimioso|1f3|1ci|m|al
+Casa da Pracica|mr|||Rua Rua Igreja 8|5230-252|União das freguesias de Vale de Frades e Avelanoso|1rl|1ue|m|al
+Casa de Pereiras|mr|||Bairro Bairro Pereiras 9|5230-329|Vimioso|1c9|1bo|m|al

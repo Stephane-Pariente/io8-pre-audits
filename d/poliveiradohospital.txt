@@ -1,4 +1,5 @@
 @poliveiradohospital|40.2|-8.1|pt|Oliveira do Hospital
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lam Hotel Convento do Desagravo|h|4|29|Calçada do Convento|3400-758|União Das Freguesias De Santa Ovaia E Vila Pouca Da Beira|tp|1ep
 Alva Valley Hotel|h|4|15|Rua Principal 2|3400-591|União Das Freguesias De Santa Ovaia E Vila Pouca Da Beira|tv|1rj
 Hotel Solar do Rebolo|h|2|12|Rua Alexandre Herculano, n.º 16|3400-078|União Das Freguesias De Oliveira Do Hospital E São Paio De Gramaços|18n|1tj
@@ -48,3 +49,23 @@ Motel (nom non renseigné)|mo||||||146|28a|mo
 Quinta do Vale do Fidalgo|ap||||||p7|1nf|mo
 Quinta do ìnsua|ap||||||vk|1ew|mo
 Quinta dos Barbas|ap||||||122|28o|mo
+Miradouro|mh|||Quinta do Pisão|3400-384|Avô|q6|1hp||al
+O Pinhelense|mh|||Quinta Quinta Sisos 7|3400-693|União das freguesias de Penalva de Alva e São Sebastião da Feira||||al
+Hostel Casa do Pinheiro|ah|||Rua Rua Pinheiro 7|3405-183|Lagares|1k6|1vk||al
+Casa Dona Alzira|ah|||Rua Rua Principal 3|3305-051|Aldeia das Dez||||al
+Casa do Boco|mr|||Rua Boco 5|3405-369|Meruge|1ia|28q|m|al
+Best choice lodging|mr|||Rua Rua Dona Josefina da Fonseca 25|3400-107|União das freguesias de Oliveira do Hospital e São Paio de Gramaços|19u|1u0|m|al
+Casa da Granja|mr|||Rua Urgueiras|3405-627|Vila Franca da Beira|1tb|1s4|m|al
+Casa do Tear|mr|||Rua José João Mendes 3|3400-269|Aldeia das Dez|pk|1t7|m|al
+Quinta Campo Bravo|mr|||Rua Rua dos Olivais 22|3400-769|União das freguesias de Santa Ovaia e Vila Pouca da Beira|td|1ch|m|al
+Maria Teresa Mendes|mr|||Rua Rua Cabeço do Sinde 22|3405-251|União das freguesias de Lagos da Beira e Lajeosa|17n|26p|m|al
+Quinta  da Sarnadela|mr|||Avenida Avenida Principal 68|3405-508|Travanca de Lagos|1ga|1i9|m|al
+Solar do Ervedal|mr|||Rua Rua Doutor Francisco Brandão 12|3405-063|Ervedal|1oq|1mc|m|al
+Alojamento Portugal|ap|||Rua Rua Professor Doutor António Ribeiro Garcia de Vasconcelos 4 5º esq.|3400-132|União das freguesias de Oliveira do Hospital e São Paio de Gramaços|185|1uj|m|al
+Quinta do Castanheiro|mr|||Quinta Quinta do Castanheiro|3400-494|União das freguesias de Penalva de Alva e São Sebastião da Feira|yc|1s5|m|al
+Casa da Quinta|mr|||Estrada Nacional Estrada Nacional 17|3405-281|União das freguesias de Lagos da Beira e Lajeosa|18u|2b3|m|al
+Casa Margaretha|mr|||Rua Rua Corredoura SN|3400-466|Nogueira do Cravo|12o|1m8|m|al
+Encavalada|mr|||Rua Rua Doutor Vasco de Campos|3400-494|União das freguesias de Oliveira do Hospital e São Paio de Gramaços|123|1tr|m|al
+Villa Carrascais-Laje Grande|mr|||Rua RUA DO BAIRRO SOCIAL-CARRASCAIS|3405-386|Seixo da Beira|1ya|21m|m|al
+A Look into the River|ap|||Bairro Bairro Santo António 2|3400-364|Avô|q5|1hu|m|al
+Casa dos Teares|mr|||Rua Rua José João Mendes 1|3400-269|Aldeia das Dez|pl|1t9|m|al

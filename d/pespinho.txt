@@ -1,10 +1,11 @@
 @pespinho|40.9|-8.8|pt|Espinho
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Exe Praia Golfe|h|4|133|Rua Seis Edifício Hotel Praia Golfe|4500-357|Espinho|uf|16z
 Monte Lírio Hotel|h|4|44|Rua dos Limites 550 Anta|4500-069|Anta|vx|19l
 Hotel M|h|2|43|Avenida 8 nº 812 e nº 826|4500-207|Espinho|tg|175
 Hotel Apartamento Solverde|ha|4|1|Rua 21, 77|4500-267|Espinho|u0|172
-Watermark Surf House|ah||5|Rua 29 71|4500-207||ta|171|o
-A&z|mh|||Rua 2 1351|||s7|16r|o
+Watermark Surf House|mh||5|Rua 29 71|4500-207||ta|171|o
+A&z|mr|||Rua 2 1351|||s7|16r|o
 Alameda Guest House|mh|||Avenida 8 1110|||ss|175|o
 Hotel Nova Residencial Espinho|h|||Rua 19 326|||u6|17z|o
 Hotel The Twenty Two|h||||||u9|18s|o
@@ -16,3 +17,44 @@ myHouse - Guest House|mh|||Rua 2 871|||td|16t|o
 Maison d'hôtes (nom non renseigné)|mh||||||ss|16y|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rua 2 635|||tz|16u|mo
 Parque Municipal de Campismo de Espinho|cp|3||Rua Nova da Praia|4500-085|Espinho|vh|19b|m
+Hospedaria Ideal, Alojamento Local|mh|||Rua 62 37|4500-364|Espinho|ud|17g||al
+18th Street Hostel|ah|||1ª Rua 18 505|4500-250|Espinho|ua|189||al
+Forty Four Coast Guesthouse|mh|||Rua Professor Castro 44|4500-643|Silvalde|pv|1c6||al
+Pedregal Apartments|mh|||Rua Rua 19 287|4500-256|Espinho|u6|17r||al
+Estúdio 428|mh|||Rua Rua 18 428|4500-249|Espinho|uh|188||al
+LET'S GO PORTO - Panorama View|mh|||Rua Rua 26 585 6|4500-282|Espinho|u2|19a||al
+Suite S. Martinho|mh|||1ª Rua S. Martinho de Anta 185|4500-054|Anta|tt|1au||al
+Mycasa.pt|mh|||1ª Rua 2 871 0 0|4500-261|Espinho||||al
+Espinho Vintage|mh|||Rua Rua 30 793 r/chão|4500-302|Espinho|tk|19t||al
+Sea, Sand & Sun Spot|mh|||Rua Rua 8 297 R/C|4500-153|Espinho||||al
+BOTICA GUESTHOUSE|mh|||Rua Rua 19 269|4500-256|Espinho||||al
+Nell & And & Jess|mh|||Rua Rua 62 274|4500-365|Espinho||||al
+IHE|mh|||Rua 32 1011|4500-190|Anta||||al
+Viravento Guesthouse & Creative Space|mh|||Rua 3 251|4500-298|Espinho||||al
+Alameda Guest House R/C|mh|||Avenida 8 1104,1108 R/C|4500-207|Espinho||||al
+Alameda Guest House 1|mh|||Avenida 8 1110 1 direito|4500-207|Espinho||||al
+João Lima|ap|||Rua 20 578 5.º Dt.º|4500-265|Espinho|u3|18h|m|al
+The Shelter Guest House|ap|||Rua Santo António 99 Rchão|4500-648|Silvalde|sn|1ad|m|al
+Guesthouse Pool&sea Espinho-oporto|mr|||1ª Rua Escolas 167|4500-130|Anta|rr|1ew|m|al
+Casa d'Avó|mr|||Rua 4 889|4500-345|Anta|ui|1co|m|al
+Casa Colmeia|ap|||Rua 25 175 4º Esquerdo|4500-281|Espinho|tn|17e|m|al
+moradia rua 4|mr|||Rua 4 662|4500-343|Espinho|tz|16y|m|al
+Tiago Lopes|ap|||Rua Rua 16 90 2 E|4500-242|Espinho|vc|180|m|al
+VILA ZINITA|mr|||Rua Rua 25 260|4500-280|Espinho|tm|17o|m|al
+LET'S GO PORTO - Terrace|ap|||Rua Rua 31 833 2 Direito|4500-306|Espinho|t4|19j|m|al
+12Onze|mr|||Rua 12 1211|4500-230|Espinho|sj|17l|m|al
+Casa da Avó|mr|||Rua da Congosta 236|4500-038|Espinho|tc|16y|m|al
+Exclusivo IV|ap|||Rua Rua 15 250|4500-239|Espinho|ue|17j|m|al
+Family Espinho Porto Guesthouse|qt|||1ª Rua 14 394 1|4500-235|Espinho|ul|17t|m|al
+Espinho 23|ap|||Rua Rua 23 91|4500-803|Espinho|tt|174|m|al
+AV 8 APARTMENT|ap|||Avenida Avenida 8 890 1º ESQº|4500-207|Espinho|tc|176|m|al
+The Shore @ BaiaBeach - Waterfront Luxury Accomodation|mr|||Rua Rua 2 675|4500-259|Espinho|tv|16t|m|al
+ESPINHO SEASIDE|ap|||Rua Rua 35 228 3º drt T|4500-323|Espinho|sm|17i|m|al
+Casa Amarela|mr|||Avenida Avenida 8 364|4500-205|Espinho|un|176|m|al
+CASA DO MOINHO|mr|||Rua Rosa do Moinho  61|4500-440|Anta|qc|1hs|m|al
+Espinho Guesthouse|ap|||Rua Rua 4 925 2 H4|4500-345|Espinho|ta|170|m|al
+Casa da Mata|mr|||Rua Rua 41 149|4500-586|Espinho|rw|16z|m|al
+apartamento 829|ap|||Rua Rua 12|4500-229|Espinho|t9|17m|m|al
+Ocean View Residences|mr|||Urbanização Ocean View Residences, Fracção J, Moradia nº 10 - Patroves|8200-373|Espinho|ty|16v|m|al
+The way of Aloha|ap|||Avenida Avenida 24 871 1º Esq.º|4500-201|Espinho|tc|190|m|al
+LUXURY APARTMENT|ap|||Rua Rua 20 608 1º CENTRO|4500-265|Espinho|u1|18h|m|al

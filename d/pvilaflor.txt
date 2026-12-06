@@ -1,4 +1,5 @@
 @pvilaflor|41.2|-7.3|pt|Vila Flor
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Póvoa de Além Sabor|h|3|16|Rua de Timor Leste, nº 45|5360-364|União Das Freguesias De Vila Flor E Nabo|u7|12p
 Hotel Rural Villa Julia|hr|3|21|Rua do Outão nº 1|5360-150|Samões|ts|wp
 Quinta de Santa Luzia do Carrascal|cc||10|Quinta de Santa Luzia do Carrascal|5360-333|União Das Freguesias De Vila Flor E Nabo|cg|1kf
@@ -15,3 +16,6 @@ Casa Dos Ferros|cc||3|Largo Dos Ferros|5360-062|Freixiel|vw|f5
 Casa de Benlhevai|cc||2|Rua do Poço Andrês, 5|5360-021|Benlhevai|1cc|1md
 Palace|h||||||w1|z3|o
 Quinta da Veiguinha|mh||||||13s|101|o
+ALOJAMENTO PALACE|mh|||Avenida Avenida Vasco da Gama|5360-305|União das freguesias de Vila Flor e Nabo||||al
+PETROFLOR|mh|||Loteamento  da Comba s/n|5360-150|Samões||||al
+CASA DO VALE|mh|||Caminho Municipal Caminho Municipal 1148 1|5360-234|União das freguesias de Valtorno e Mourão||||al

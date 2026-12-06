@@ -1,4 +1,5 @@
 @ppombal|39.8|-9.0|pt|Pombal
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Cardal Hotel|h|3|41|Largo do Cardal|3100-440|Pombal|w3|2vd
 Hotel Pombalense|h|3|40|Rua Alexandre Herculano, nº 26|3100-494|Pombal|wb|2uy
 Hotel Lagoa do Linho|h|2|27|Av. Nossa Sra. da Guia nº 225|3105-089|Guia|xw|1h3
@@ -7,9 +8,51 @@ Acquavilla|ag||9|Rua do Lagar, nº 8, Ponte de Assamaça|3100-357|Pombal|ls|30g
 Quinta de São João|cc||4|Rua Nossa Senhora da Estrela|3105-314|Redinha|1gh|3el
 Quinta do Alviar|cc||4|Av. D. Francisco, 8I|3105-198|Mata Mourisca|142|1u3
 CasaSicoVista|cc||3|Largo das Ribas|3105-332|Redinha|1l6|37c
-Pantanal|mo||||||1dh|2wn|o
-Residência Pombalina|mo|||Rua de Leiria 32|3100-437||ve|2uk|o
-Telesico Residencial|mh|||Rua Cartilha Maternal João de Deus 2|||wp|2xw|o
+Pantanal|mh||||||1dh|2wn|o
+Residência Pombalina|mh|||Rua de Leiria 32|3100-437||ve|2uk|o
+Telesico Residencial|mr|||Rua Cartilha Maternal João de Deus 2|||wp|2xw|o
 Triana - Alojamento Local|mh|||Rua Heróis 25 de Abril 51|3130-243||1zg|2te|o
 Campismo O Tamanco|cp|3||Casas Brancas|3105-158|Carriço|1hd|1mk|m
 Motel (nom non renseigné)|mo||||||xx|1gy|mo
+Hospedagem Distrito|mh|||Estrada Nacional IC2|3105-348|Redinha|1rd|3az||al
+Restaurante Cruz de Cristo|mh|||Estrada Nacional 1|3105-459|Redinha|1if|32r||al
+CASA DO AQUEDUTO|mh|||Rua RUA DO CASTELO 27|3105-165|Louriçal|1kp|216||al
+Residencial Terrabela|mh|||Rua 1º de Maio 18 1º Drtº|3100-477|Pombal|wd|2w2||al
+quinta da casinha homestay|mh|||1ª Rua quinta da casinha|3100-545|Pombal|ub|2tx||al
+Coudelaria Residence|mh|||Rua Rua Principal 5A|3105-210|Mata Mourisca|14b|26c||al
+Kasa Del Prince|mh|||Rua Rua Palão 85|3105-258|Meirinhas||||al
+QUINTA DE SANT´ANA|mh|||Rua Rua Sant'Ana 27|3105-342|Redinha||||al
+Casa do Doutor|mh|||Rua Rua Almirante Reis 68 2.º|3100-443|Pombal||||al
+Casa do Engenheiro|mh|||Rua Ferreira Gomes 5|3105-405|Vermoil||||al
+Casas Chris|mh|||Rua Escola|3105-160|Louriçal||||al
+SUITEL POMBAL|mh|||Rua Principal 1|3105-005|Pombal||||al
+Recanto do pinhal e mar|mh|||Rua Fonte do Rei 24|3105-057|Louriçal||||al
+Quinta da Carvalheira|ah|||Rua da Carvalheira 10|3130-600|Louriçal||||al
+T PRIVATE TOUR|mh|||Rua do Cais 28-30-32|3100-452|Pombal||||al
+Estúdios da Professora|mh|||Rua António José Teixeira 32 2.º Esq|3100-469|Pombal||||al
+Casa da Costureira|mh|||Rua Fonte da Clara 36|3105-367|Vermoil||||al
+Casa de Campo|mr|||1ª Rua Rua da Igreja|3100-724|São Simão de Litém|99|2zr|m|al
+Casa Monte Alegre|mr|||1ª Rua RUA DE MONTALEGRE 4|3105-316|Redinha|1kq|395|m|al
+Alojamento local Casa da Rita|ap|||Avenida José Maria Duarte Junior  5 2º|3105-085|Guia|14j|1nw|m|al
+Casa das Oliveiras|mr|||Rua 25 de Abril 91|3100-661|Santiago de Litém|f6|37z|m|al
+Casa Tio Pupula|mr|||Rua Delfim Crispiniano s/nº|3100-341|Pombal|yk|2x7|m|al
+QUINTA DO GUERRA|mr|||Rua DAS BOLDRARIAS S/N|3100-638|Santiago de Litém|bt|2y8|m|al
+Apartamento Dos Governos|ap|||Rua Dos Adoradores do Sol 14 RC Drtº|3100-341|Pombal|xv|2w2|m|al
+Vivenda Davim|mr|||Rua Rua Casal Ferreiro 15|3105-168|Louriçal|1gv|1pu|m|al
+Íris Apartment|ap|||Rua Rua Albergaria dos Doze 59 4 dir||Pombal|un|2v2|m|al
+Vila Colina|mr|||Rua Pomares 2|3100-327|Pombal|vf|2kt|m|al
+Vale Cottage|mr|||Rua Rua de S. João 18|3100-346|Pombal|r4|2qn|m|al
+Quartos Deco|mr|||Rua Rua Mãe de Água 7|3100-340|Pombal|vn|2sj|m|al
+Casa do Vale do Papo|mr|||Rua Rua Canto|3100-309|Pombal|rp|3ar|m|al
+O Nosso Cantinho|ap|||Rua Principal 64 1|3105-153|Louriçal|1og|22h|m|al
+Casa da Mata|mr|||Rua Rua da Mata 2|3100-713|São Simão de Litém|am|2x5|m|al
+Gusto Sidecar Adventures|mr|||Rua Marquês de Pombal 25|3105-433|Vermoil|gj|2i5|m|al
+Casa da Francisca|mr|||Rua Rua FONTE 1|3100-825|Vila Cã|r6|3b8|m|al
+Porta 29 Guesthouse|mr|||Rua Rua Principal 29|3100-344|Pombal|p6|30r|m|al
+TOMÁS DA SILVA GUEST HOUSE|mr|||Rua  DONA INÊS DE CASTRO 150|3105-005|Almagreira|14l|2it|m|al
+Casa Gonçalves|ap|||Rua Rua Santa Luzia 58 3.º Centro|3100-483|Pombal|ww|2vf|m|al
+Moinho Real|mr|||Rua  Principal 4A|3105-345|Redinha|1n8|36k|m|al
+Real Quinta do Barco|mr|||Rua Rua Cavadas 1|3100-506|Pombal|wo|2zw|m|al
+Galeria Jerónimo 90|ap|||Avenida Avenida Heróis do Ultramar 90 3º Torre A BF|3100-462|Pombal|wo|2xi|m|al
+CASA LIMONINA|mr|||Rua Rua Fonte 56|3105-155|Louriçal|1r1|279|m|al
+SUNSHINE HOLIDAYS|ap|||Avenida Avenida Heróis do Ultramar 119 2º B|3100-462|Pombal|wt|2x7|m|al

@@ -1,4 +1,5 @@
 @pmira|40.3|-9.0|pt|Mira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Quinta da Lagoa|h|3|50|Quinta da Lagoa|3070-150|Mira|146|1ux
 Maçarico Beach Hotel|h|4|30|Rua Raul Brandão, 17|3070-815|Praia De Mira|16y|1it
 Hotel Sra Da Conceição|h|2|23|Avenida Cidade de Coimbra 217|3070-761|Praia De Mira|177|1k1
@@ -11,8 +12,24 @@ Casa de Campo Colmeal|cc||15|Rua Principal, n.º 120 - Colmeal|3070-101|Mira|nz|
 Casas da Barra|cc||9|Rua da Colónia nº 21 - Barra|3070-702|Praia De Mira|1gg|1o6
 FORJA - turismo rural|cc||9|Rua da Forja - 9 Lagoa|3070-148|Mira|146|1xo
 Casa da Lagoa|cc||5|Rua das Palmeiras, 74 -  Lagoa|3070-153|Mira|14c|1xq
-Granny's House|ah||||||175|1jw|o
-Greenside of Sea|h||||||oj|22t|o
+Granny's House|mr||||||175|1jw|o
+Greenside of Sea|ah||||||oj|22t|o
 Mira Lodge Park|cp|||Rua da Estrada Florestal|3070-752|Praia De Mira|13u|1kt|m
 Parque de Campismo Vila Caia|cp|||Lagoa|3070-176|Mira|154|1vn|m
 Parque de Campismo e Caravanismo Orbitur Mira|cp|3||Estrada Florestal nº 1 - km 2 - Dunas de Mira|3070-792|Praia De Mira|147|1ji|m
+Residencial Canhota|mh|||Rua Rua António José de Almeida|3070-399|Mira|zz|227||al
+Residencial do Mra|mh|||Rua Rua Morro|3070-806|Praia de Mira|16t|1ir||al
+Quinta da Mafalda|mh|||Rua Rua da Sobreira - Quinta da Mafalda 42|3070-249|Mira|r4|28x||al
+O Cuco|mh|||Rua Rua Caixeiros 4|3070-808|Praia de Mira|17b|1jk||al
+Canadian Star|mh|||Avenida Avenida Barrinha 39|3070-792|Praia de Mira||||al
+Avenida|mh|||Travessa Travessa Arrais Janeiro 2|3070-817|Praia de Mira||||al
+PALHEIROS DE MIRA|mh|||Rua Rua Osso da Baleia|3070-807|Praia de Mira||||al
+COIMBRA MAR|mh|||Avenida Avenida Infante Dom Henrique 18|3070-794|Praia de Mira||||al
+Guest House Casa da Vala|mh|||Travessa Travessa Cucos 12|3070-804|Praia de Mira||||al
+Atlantic Nature|mh|||Rua Rua Principal 292|3070-702|Mira||||al
+Casa Verde|mr|||1ª Rua Rua Chão do Marques 47|3070-127|Mira|oz|21l|m|al
+Moradia T3|mr|||1ª Rua Rua das Buganvilias 76-D|3070-743|Praia de Mira|11b|1n1|m|al
+Café Restaurante e Hospedagem Paris|mr|||Rua Rua Cential 187|3070-559|Mira|wq|214|m|al
+Moradia Familiar|mr|||Rua Aldeamento Mira Villas, Rua das Bungavillias, Lote D52 52|3070-473|Praia de Mira|11z|1mn|m|al
+AL A 53|mr|||Rua Rua Dálias A 53|3070-744|Praia de Mira|12i|1ni|m|al
+Quinta São José|mr|||Rua Rua Principal|3070-702|Praia de Mira|1ba|1oc|m|al

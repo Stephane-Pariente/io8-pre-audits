@@ -1,4 +1,5 @@
 @pavis|38.9|-8.1|pt|Avis
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Herdade da Cortesia Hotel|h|4|30|Herdade da Cortesia|7480-102|Avis|15x|1gs
 Pensão Ordem de Avis|mh||10|Avenida da Liberdade 23|7480-103||16h|1m2|o
 Monte de Bordalos|cc||9|Monte de Bordalos.  Aldeia Velha,  Avis, Portalegre.|7480-057|União Das Freguesias De Alcórrego E Maranhão|11a|13x
@@ -7,8 +8,18 @@ Herdade da Caniceira Agro Turismo|ag||6|Herdade da Caniceira|7480-320|Ervedal|ve
 Monte da Migalha|cc||5|Montinho da migalha|7480-018|União Das Freguesias De Alcórrego E Maranhão|ub|1f1
 Casa Baio|ag||4|Monte Vale de Baio|7480-352|Figueira E Barros|u3|2im
 Oliveira Country House|cc||3|Rua Afonso Costa n.77|7480-351|Figueira E Barros|15x|2l7
-Casa da Moira|h||||||17l|1m9|o
+Casa da Moira|mr||||||17l|1m9|o
 Monte das Mugueiras|ap||4|Caminho Municipal 1067|7480-181||19i|1fo|mo
 Casa Amarela|ap||2|Rua Conselheiro José de Alpoim 5|7480-145||17f|1lz|mo
 Camping Avis|cp|3||Lugar do Clube Náutico|7480-999|Avis|17b|1gn|m
 Hôtel (nom non renseigné)|h|||Estrada Nacional 244 7|7480-115||16s|1kz|mo
+Hospedaria Mestre de Avis|mh|||Estrada Nacional Estrada Nacional 244 7|7480-115|Avis|16s|1kz||al
+Montes de Charme|mh|||Estrada Nacional 370 - Avis/Benavila|7480-000|Avis|19c|1m8||al
+Villa dos R's|mh|||Estrada Nacional 243 13 e 13A|7480-125|Ervedal||||al
+Casa de S. Roque|mh|||Rua de São Roque 8 e 10|7480-132|Avis||||al
+Refúgio do Rossio|mr|||Largo da República 4|7480-287|Ervedal|13s|27x|m|al
+Avis I|mr|||1ª Rua António José de Almeida 47|7480-123|Avis|17a|1lw|m|al
+Casa de Santa Luzia|mr|||Rua Santa Luzia 4|7480-131|Avis|18b|1lo|m|al
+Monte Ara|mr|||Quinta Courela dos Covões|7480-012|União das freguesias de Alcórrego e Maranhão|kj|1k6|m|al
+Casa do Outeiro|mr|||1ª Rua Cabeço da Gorda|7480-351|Figueira e Barros|13q|2l4|m|al
+HERDADE DE SÃO MARTINHO|ap|||Loteamento  MONTE DE SÃO MARTINHO s/n|7480-371|União das freguesias de Alcórrego e Maranhão|yf|m4|m|al

@@ -1,4 +1,5 @@
 @ppontedelima|41.5|-8.8|pt|Ponte de Lima
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Império do Norte|h|3|50|Rua 5 de Outubro nº 97|4990-030|Arca E Ponte De Lima|21s|1nc
 Axis Ponte de Lima Golfe Resort Hotel|h|3|40|Quinta de Pias - Fornelos|4990-620|Fornelos E Queijada|1xi|1qz
 InLima Hotel & SPA|h|4|30|Rua Agostinho José Taveira, Lote 6|4990-072|Arca E Ponte De Lima|21d|1my
@@ -19,7 +20,7 @@ Torre de Refoios|th||3|Rua de Penas, 251|4990-707|Refóios Do Lima|28v|1yo
 Casa de Pomarchão|th||2|Quinta de Pomarchão|4990-068|Arcozelo|26n|1kv
 Casa do Outeiro|th||2|Arcozelo|4990-246|Arcozelo|242|1k4
 Hotel Vila Galé Collection Ponte de Lima Vineyards|hr|4|67|Rua do Curutelo, n.º 876|4990-442|Poiares|16i|1i5
-Hotel Rural Solar das Arcadas|hr|3|18|Largo de Barco, 62 Vitorino das Donas|4990-801|Vitorino Das Donas|1t1|154
+Hotel Rural Solar das Arcadas|hr|3|18|Largo de Barco, 62 Vitorino das Donas|4990-801|Vitorino Das Donas|1t1|154|
 Alminhas da Mindua - Tourism and Health Concept|cc||16|Avenida de Sto André, 2025|4990-822|Navió E Vitorino Dos Piães|1en|1cp
 Carmos Boutique Hotel|hr|5|15|Rua Santiago da Gemieira, 10|4990-645|Gemieira|24a|21x
 Hotel Rural Paço de Vitorino|hr|4|15|Rua do Paço, 270|4990-800|Vitorino Das Donas|1tc|16f
@@ -73,7 +74,7 @@ Quinta de Terrafeita|cc||4|Rua do Barbado nº 47- S. Pedro D´arcos|4990-530|Sã
 Quinta do Fundão|cc||4|Rua da Bouça da Poça, nº143|4990-750|Rebordões (Santa Maria)|1tl|1mn
 A046 Riba Rio|cc||3|Rua de Borralhos 441|4990-236|Arcozelo|2dn|1k2
 A046 Riba Rio 2|cc||3|Rua de Borralhos 441|4990-236|Arcozelo|2dn|1k2
-Arc My House|cc||3|Largo da Alegria, S/N|4990-154|Arcozelo|22x|1ml
+Arc My House|cc||3|Largo da Alegria, S/N|4990-154|Arcozelo|22x|1ml|
 Casa da Cabração|cc||3|Avenida da Cabração 2844|4990-570|Cabração E Moreira Do Lima|2le|15y
 Casa da Chitas|mh||3|Rua da Valada 68|4990-655||2le|1k8|o
 Casa da Cuca|cc||3|Rua de Ribes, nº 469|4990-673|Cabração E Moreira Do Lima|28b|1f4
@@ -117,7 +118,7 @@ Albergue de Peregrinos de Ponte de Lima|ah|||Largo da Alegria 20|4990-172||22z|1
 Cardido|mh||||||2am|1tf|o
 Casa Da Valada|mh||||||2m3|1ja|o
 Casa da Travessa|h|||Rua do Carrezido 2|||228|1o4|o
-Casa de Chandezil|mh|||Rua da Capela do Senhor dos Aflitos 566|4990-740||23f|1hb|o
+Casa de Chandezil|mr|||Rua da Capela do Senhor dos Aflitos 566|4990-740||23f|1hb|o
 Casa do Pinheiro|h||||||21p|1nz|o
 Casinha do Poço|ah||||||27n|1tc|o
 Noah's Ark|ah||||||2df|1k8|o
@@ -128,9 +129,48 @@ Quinta da Portela|mh||||||1k1|1ct|o
 Residencial Eido do Bispo|mo||||||261|1wm|o
 Residencial Marquês|h||||||21y|1jk|o
 Residencial O Garfo|mh||||||23k|1qv|o
-Residencial Pinheiro Manso|h|3|||||1s2|1bd|o
-Residencial Solar do Pessegueiro|h||||||1so|190|o
+Residencial Pinheiro Manso|mh|3|||||1s2|1bd|o
+Residencial Solar do Pessegueiro|mh||||||1so|190|o
 Maison d'hôtes (nom non renseigné)|mh||||||2hu|1kr|mo
 Parque de Campismo e Caravanismo da Quinta de Pentieiros|cp|3||Rua de Pentieiros|4990-530|São Pedro D'Arcos|24g|15q|m
 Quartéis de Santa Justa|ch||||||278|xk|mo
 Quinta da Ribeira|ch||||||271|23u|mo
+Residencial São João|mh|||Largo São João|4990-049|Arca e Ponte de Lima|22r|1o1||al
+TERRAÇO DA VILA|mh|||1ª Rua FORMOSA 40|4990-120|Arca e Ponte de Lima|22i|1o6||al
+Encosta do Monte|mh|||Rua Rua Chãos dos Agueiros 225|4990-256|Cabaços e Fojo Lobal||||al
+Laranjalimão Guest House|mh|||Largo Largo Sr. dos Aflitos 120|4990-434|Ardegão, Freixo e Mato||||al
+Residencial Retiro Sr.ª da Luz|mh|||Rua Rua Vale de Pereiras 5|4990-261|Arcozelo||||al
+SOLAR S. CRISTOVÃO|mh|||Largo Largo Domingos Pereira de Araújo 420 1 E 2|4990-444|Ardegão, Freixo e Mato||||al
+Casa da Castanheira|ah|||Rua Rua Castanheira|4990-585|Sá||||al
+Centro da Vila|mh|||Rua João Rodrigues Morais 22 a 30 R/C - 1º A|4990-121|Arca e Ponte de Lima||||al
+Lima Riverview Suites|mh|||Rua Dom Mendo Afonso 4060|4990-696|Refóios do Lima||||al
+Albergue de Montanha da Vacariça|ah|||Rua da Vacariça 6325|4990-690|Refóios do Lima||||al
+Villa Ranhados|mr|||1ª Rua Lugar de Ranhados|4990-711|Refóios do Lima|2ak|24t|m|al
+Eido da Abelheira|mr|||Rua Abelheira 289|4990-650|Gondufe|203|24r|m|al
+Casa da Seixosa|mr|||1ª Rua Seixosa|4990-413|Ribeira|248|21e|m|al
+Casa de S. João|mr|||Rua Veiga|4990-400|Ribeira|21h|1vg|m|al
+Casa da Torre|mr|||Rua Santiago de Gemieira 2097|4990-645|Gemieira|25y|27w|m|al
+Casa do Picouto|mr|||Rua Moinhos|4990-645|Gemieira|265|249|m|al
+Vila Belmira|mr|||Rua General Norton de Matos 1|4990-118|Arca e Ponte de Lima|21v|1o0|m|al
+Casa da Castanheta|mr|||Rua Chão de Zil|4990-740|Arcozelo|22w|1jf|m|al
+Vivenda Felgueiras|mr|||Rua Paraíso 90|4990-645|Gemieira|23c|25t|m|al
+Casa de Santiago|mr|||Rua Caminho de Santiago 3158|4990-600|Facha|1ko|1cv|m|al
+Casa Barros Narciso|mr|||Rua Outrelo 149|4990-514|Anais|1io|240|m|al
+Casa do Alvelal|mr|||Rua Alveal|4990-545|Beiral do Lima|22q|2ey|m|al
+Alojamento Fonte da Vila|ap|||Rua Fonte da Vila 38 1º|4990-087|Arca e Ponte de Lima|22e|1o8|m|al
+CASA DO JUSTININHO|mr|||Caminho Antepaço de Cima|4990-152|Arcozelo|23j|1lo|m|al
+Casa do Mosteiro de Refoios do Lima|mr|||Largo do Mosteiro 63-65|4990-706|Refóios do Lima|29h|1zm|m|al
+Casa do Esquilo|mr|||Rua Marasca 587|4990-750|Rebordões (Santa Maria)|1rj|1py|m|al
+Casa de Talharezes|mr|||Rua Casa Nova|4990-384|Ribeira|24e|1yp|m|al
+Maria dos Prazeres Barbosa de Aguiar|ap|||Rua Agostinho José Taveira 20 1 frente|4990-072|Arca e Ponte de Lima|21w|1nr|m|al
+Casa do Ribeiro|mr|||1ª Rua Casal de Pedro|4990-725|Labrujó, Rendufe e Vilar do Monte|2qm|1vw|m|al
+Casas da Nazaré|mr|||Rua Crasto|4990-372|Ribeira|23t|1rp|m|al
+Casa da Tapada|mr|||Rua  Rua da Capela de Nossa Senhora das Neves 308 r/c|4990-289|Correlhã|1z7|1it|m|al
+CASA DA LAPA|mr|||Rua Rua Lapa 35/37|4990-088|Arca e Ponte de Lima|21o|1o3|m|al
+BEING- PONTE DE LIMA|mr|||Rua Rua Arrabalde de São João de Fora 68/74 RC/1/2|4990-097|Arca e Ponte de Lima|22z|1oa|m|al
+Quinta da Costeira|mr|||2ª Rua  Rua da Costeira 85|4990-725|Labrujó, Rendufe e Vilar do Monte|2qy|1x5|m|al
+Casinha da Calçada|mr|||Calçada Calçada Senhor Aflitos 16|4990-034|Arca e Ponte de Lima|22r|1o9|m|al
+CASA ISOLDA|mr|||Rua do Tirado 129|4990-685|Fornelos e Queijada|1o5|21s|m|al
+Casa do Alto Sol|mr|||Zona  EM523-3 172|4990-795|Labrujó, Rendufe e Vilar do Monte|2lw|1y1|m|al
+Guest House|ap|||Rua Rua Doutor Francisco de Abreu Maia 82 R/C e 1º|4990-167|Arcozelo|22f|1l4|m|al
+Casa do Foral|mr|||1ª Rua Beco de Trás-Os-Palheiros 16|4990-260|Arcozelo|235|1md|m|al

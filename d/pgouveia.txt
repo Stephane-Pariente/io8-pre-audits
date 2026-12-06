@@ -1,4 +1,5 @@
 @pgouveia|40.3|-7.8|pt|Gouveia
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Eurosol Gouveia|h|3|48|Avenida 1º de Maio|6290-541|Gouveia|1ic|1lp
 Casa Grande|th||5|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18d|15o
 Estrela Serenity|cc||22|Caminho das Regadas nº 1|6290-369|Folgosinho|1oy|2d4
@@ -60,3 +61,6 @@ Residencial Senhora da Lomba|mo||||||1a6|w4|o
 Parque de Campismo do Curral do Negro|cp|3||Parque de Campismo Curral do Negro|6290-528|Gouveia|1gv|1r6|m
 Quinta das Cegonhas|cp|3||Quinta das Cegonhas|6290-122|União Das Freguesias De Melo E Nabais|1pd|1zr|m
 Quinta do Tapadao|ap||||||1y0|29z|mo
+CUNHA'S|mh|||Praceta Praceta Pedra da Paciência|6290-632|Vila Nova de Tazem||||al
+Solar da Vila|mh|||Rua do Marinheiro 1||Vila Franca da Serra||||al
+Quinta do Tinoco|mh|||Avenida Doutor Tavares Ferreira|6290-082|União das freguesias de Figueiró da Serra e Freixo da Serra||||al

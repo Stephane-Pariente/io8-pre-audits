@@ -1,4 +1,5 @@
 @psaobrasdealportel|37.0|-8.1|pt|São Brás de Alportel
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Rural Rocha da Gralheira|hr|3|11|Rocha da Gralheira Cx 10 Rg|8150-039|São Brás De Alportel|17g|1hf
 Quinta dos Tesouros|cc||10|Tesoureiro|8150-061|São Brás De Alportel|1b1|1j0
 Wild View Retreat|cc||10|Wild View Retreat, Rua da Cortiça, Corgas Bravas|8150-014|São Brás De Alportel|1m2|1d8
@@ -10,8 +11,20 @@ Casa das flores|mh||||||1bi|1i8|o
 Casal da Eira|mh||||||19u|1ik|o
 Coração do Algarve|h||||||18w|1kc|o
 Estalagem Sequeira|mh||||||16h|1mi|o
-Hospedaria São Brás|h||||||16d|1md|o
+Hospedaria São Brás|mh||||||16d|1md|o
 Quintados Tesouros|h|||Sitio do Tesoureiro|||1b1|1j5|o
 Sítio da Caclasa|mh||||||15l|1jq|o
 Casa Maringa|ap||||||1cf|1mr|mo
 Casa Yaenos|ch||||||12r|192|mo
+Casa Monte Alegre|mh|||Zona Apartado 124|8150-044|São Brás de Alportel||||al
+Casa Ferrobo|mh|||Zona Sitio do Farrobo - Caixa Postal 184-A|8150-032|São Brás de Alportel||||al
+TRADIÇÃO NO ALGARVE|mh|||Largo Largo Praça 8|8150-129|São Brás de Alportel||||al
+Vila Mariana|mh|||Estrada Regional Estrada Regional 270, Caixa Postal 583-A|8150-047|São Brás de Alportel||||al
+Slow House d'Arco|mh|||Rua Rua Doutor José Dias Sancho 23|8150-144|São Brás de Alportel||||al
+Casa Mimosa Boutique B&B|mh|||Zona  Sítio dos Vilarinhos, Caixa Postal 878-B|8150-063|São Brás de Alportel||||al
+Forever|mh|||Avenida Avenida Liberdade 47|8150-101|São Brás de Alportel||||al
+Casa Santo António|mh|||Zona  Poço dos Ferreiros|8150-054|São Brás de Alportel||||al
+HB|mh|||Rua Rua Bernardo de Passos 9 1|8150-115|São Brás de Alportel||||al
+Casa Bom|mh|||Estrada Nacional Estrada Nacional 2 442-A|8150-044|São Brás de Alportel||||al
+Villa Carrusca|mh|||Caminho Municipal Machados - CP 142 Z|8150-044|São Brás de Alportel||||al
+The Calçadinha Stable|mr|||Rua Rua da Calçadinha 3|8150-126|São Brás de Alportel|15q|1mx|m|al

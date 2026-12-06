@@ -1,4 +1,5 @@
 @priomaior|39.2|-9.1|pt|Rio Maior
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Rio Maior Hotel|h|2|35|Rua Dr. Francisco Barbosa|2040-247|Rio Maior|11t|19j
 Hotel Paulo VI 2**|h|2|24|Avenida Paulo VI, n.º 66|2040-325|Rio Maior|12b|19m
 Moinho do Canto Residence Hotel|h|3|14|Rua dos Carvalhais 15 -Moinho do Canto|2040-340|Rio Maior|114|19a
@@ -14,3 +15,14 @@ Mar de Serra|cc||2|Rua da Boavista nº 10|2040-302|Rio Maior|16s|14i
 Moinho da Senta|cc||1|Barreira Branca, Senta|2040-302|Rio Maior|16u|14d
 Moinho.com|cc||1|Cabeço da Senta, Senta|2040-302|Rio Maior|17b|14r
 Pedra de Sal Hostel & Suites|ah|||Praça da República 10|2040-322||11z|19l|o
+Casa da Borda do Rio|mh|||Rua Lugar da Serra 3B|2040-024|Alcobertas||||al
+Terra Chã|mh|||1º Largo  Largo do Centro Cultural de Chãos 1|2040-018|Alcobertas||||al
+A Casa da Avó Rosa Guesthouse|mh|||Rua Rua Ricardo Jorge Almeida Gonçalves 2|2040-460|União das freguesias de São João da Ribeira e Ribeira de São João||||al
+AL MSanto|mh|||Avenida Avenida Paulo VI 64 3.º Esquerdo|2040-325|Rio Maior||||al
+AL-MSanto II|mh|||Avenida Avenida Paulo VI 62 2.º  Direito|2040-325|Rio Maior||||al
+AL-MSanto 31|mh|||Avenida Avenida Paulo VI 31 2.º Direito|2040-325|Rio Maior||||al
+Al-MSanto 5 Outubro|mh|||Rua Rua 5 de Outubro 40 1.º Esquerdo|2040-235|Rio Maior||||al
+AL-MSanto V|mh|||Avenida Avenida Paulo VI 62 5.º Direito|2040-325|Rio Maior||||al
+Casa do Caminho|mh|||Rua Doutor Silvino Manuel Gomes Sequeira 7|2040-053|União das freguesias de Azambujeira e Malaqueijo||||al
+Almirante 27|mh|||Rua Almirante Cândido dos Reis 27 1º andar|2040-322|Rio Maior||||al
+Vinfarm|mr|||Arruamento  Corujueira em Casais da Serra da Natária|2040-081|Rio Maior|19p|ug|m|al

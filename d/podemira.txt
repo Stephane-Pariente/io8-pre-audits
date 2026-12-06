@@ -1,4 +1,5 @@
 @podemira|37.3|-8.9|pt|Odemira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Apartamentos Turísticos Duna Parque Beach Club|at|3|47|Eira da Pedra|7645-291|Vila Nova De Milfontes|3ab|um
 Craveiral Farmhouse by Belong Staying and Feeling|ha|4|38|Estrada Municipal 501, km 4|7630-658|São Teotónio|1f2|1rt
 Hotel Eira da Pedra|h|2|34|Rua Ruy de Menezes, 1|7645-291|Vila Nova De Milfontes|39w|v0
@@ -34,7 +35,7 @@ Nave Redonda do Cerro|ag||10|Nave Redonda do Cerro CXP 4784|7665-812|Sabóia|sf|
 Herdade Vale de Gaios|cc||9|Herdade Vale de Gaios, Monte de Vale de Gaios - Castelão|7630-436|São Luís|2vv|221
 Quinta do Paraíso|cc||9|Lugar Tranca, Apartado 37|7630-998|São Teotónio|1fy|1en
 Quinta do Sardanito de Trás|cc||9|Quinta do Sardanito de Trás - Apartado 6137|7630-742|São Teotónio|1ug|12i
-Herdade da Maceira|cc||8|Estrada Nacional 120 Herdade Maceira|7630-429|São Luís|2la|20i
+Herdade da Maceira|cc||8|Estrada Nacional 120 Herdade Maceira|7630-429|São Luís|2la|20i|
 Herdade do Azinhal|cc||8|Herdade do Azinhal|7665-862|Santa Clara-A-Velha|1n6|3b9
 Monte Dona Rosa|ag||8|VALE FIGUEIRA DE BAIXO|7630-744|São Teotónio|2ai|1zp
 Monte da Estrada|cc||8|Monte da Estrada|7630-574|São Teotónio|27x|xt
@@ -74,7 +75,7 @@ Casa do Lado|cc||4|Bairro da Lagoinha, Lote 30-A|7645-317|Vila Nova De Milfontes
 Moba|ag||4|Agua do Sobreiro CP 588|7630-431|São Luís|36y|1x2
 Monte Meu|ag||4|Monte Meu, Apartado 4424. Cavaleiro|7630-055|São Teotónio|2ck|p3
 Monte da Fonte|cc||4|Fontelhinha-Alcaria CP 6162|7630-562|São Teotónio|1o0|16g
-Monte do Sol|cc||4|Lugar da Zambujeira|7630-490|São Luís|2uq|1xc
+Monte do Sol|cc||4|Lugar da Zambujeira|7630-490|São Luís|2uq|1xc|
 Monte dos Cachoupos|cc||4|Rua de Milfontes, apt. 6810|7630-474|São Luís|3bc|1f4
 Sernadinha|cc||4|Aldeia do Cano|7555-012|Relíquias|3j5|29a
 Turismo Espaço Rural Portela|cc||4|Sitio da Portela|7630-592|São Teotónio|11p|163
@@ -92,9 +93,9 @@ A Casinha da Tita|h|||Rua Sol Nascente 124|||1qx|vy|o
 Alentejo Surf Camp|ah|||Foros do Freixial|7645-012||3el|10k|o
 Almograve Beach Hostel|ah|||Rua do Brejo Longo 8|7630-017||2q9|t1|o
 Alojamento Local Boavistense|ah||||||257|1sy|o
-Alojamento Sudoeste|h||||||1qm|vr|o
+Alojamento Sudoeste|mh||||||1qm|vr|o
 Aul Alentejo|mh|||Rua Almada Negreiros 30|7645-231||3b2|xm|o
-Azul|ah|||Rua Nossa Senhora do Mar 12|7630-786||1qz|vg|o
+Azul|mh|||Rua Nossa Senhora do Mar 12|7630-786||1qz|vg|o
 Azula|mh||||||3f0|283|o
 Breathe In|mh|||Rua Nossa Senhora do Mar 62|||1r2|wb|o
 Casa Custódia|mh|||Rua de Nossa Senhora do Mar 2|7630-786||1qy|vp|o
@@ -115,7 +116,7 @@ MUTE Hostel Milfontes|ah|||Rua dos Carris 9|7645-242||39w|x7|o
 Mil Reis|mh||||||39t|wu|o
 Moinho da Asneira|h||||||3bo|14j|o
 Monte Papa Léguas|h||||||1rr|12h|o
-Monte do Zeca|mh||||||276|xx|o
+Monte do Zeca|mr||||||276|xx|o
 Monte dos Pinheiros|mh||||7630-578||19y|1ty|o
 Nomad Guest House|mh|||Rua de São Sebastião 24|||3ab|x0|o
 Ondazul|mh||||||1qr|w1|o
@@ -157,3 +158,92 @@ Parque de Campismo São Miguel|cp|4||Parque de Campismo Sao Miguel, Sao Miguel|7
 Parque de Campismo e Caravanismo Orbitur Sitava Milfontes|cp|4||Brejo da Zimbreira - Vila Nova de Milfontes|7645-017|Vila Nova De Milfontes|3ow|uy|m
 Quintal Alentejano|ap||||||26o|1fw|mo
 holiday studio ‘Monte dos Quarteirões’|ch||||||12r|163|mo
+Casa Amarela|mh|||1ª Rua D. Luis Castro e Almeida|7645-317|Vila Nova de Milfontes||||al
+Cova das Bruxas|mh|||Zona Caixa Postal 5311|7630-440|Relíquias||||al
+Casa da Alagoinha|mh|||Rua Bairro da Alagoinha 9|7645-252|Vila Nova de Milfontes||||al
+VILLA EIRA|mh|||Rua EIRA DA PEDRA-B|7645-909|Vila Nova de Milfontes||||al
+Quinta da Boavista|mh|||Zona Foros do Freixial|7645-023|Vila Nova de Milfontes||||al
+SOLDAVILA|mh|||Rua Custódio Brás Pacheco 4|7645-253|Vila Nova de Milfontes||||al
+Alojamento Paulo Campos|mh|||Rua Antónia Pacheco 9|7630-017|Longueira/Almograve||||al
+QUINTA DO MOINHO DE VENTO|mh|||Quinta MOINHO DE VENTO|7645-028|Vila Nova de Milfontes||||al
+MIRA-VILA|mh|||Rua Artur Horta 14 F|7645-224|Vila Nova de Milfontes||||al
+Casa da Baía da Nau|mh|||Quinta Cabeço Queimado S/N|7630-561|Relíquias||||al
+Vicentina Rooms By Casas do Alentejo|mh|||Avenida Praia|7630-017|Longueira/Almograve||||al
+Só-Mar|mh|||Rua Custódio Brás Pacheco 1 RC|7645-252|Vila Nova de Milfontes||||al
+MONTES DE BAIXO|mh|||Campo MONTE DE BAIXO|7630-565|São Teotónio||||al
+CASA MAR AZUL|mh|||Rua Eira da Pedra|7645-258|Vila Nova de Milfontes||||al
+CASA NUNES|mh|||Travessa Eira da Pedra 4|7645-260|Vila Nova de Milfontes||||al
+MÁRIO LUÍS VIANA DA CONCEIÇÃO|mh|||Loteamento LOTEAMENTO MUNICIPAL LOT 19 19|7630-033|Boavista dos Pinheiros||||al
+Golfinho Azul|mh|||Bairro Maria da Graça 34|7645-231|Vila Nova de Milfontes||||al
+QUINTA AS DUAS OLIVEIRAS|mh|||Zona  GARATUJA|7630-445|São Luís||||al
+REFUGIO DO MONTE|mh|||Zona MALHÃO PARDO DA MONCOSINHA26|7630-024|São Salvador e Santa Maria||||al
+PIRATA HOSTEL|ah|||Bairro COOPERATIVA 11 DE MARÇO 56|7645-011|Vila Nova de Milfontes||||al
+CASA DO CANTO|mh|||Bairro Social da Alagoínha 10 1º|7645-317|Vila Nova de Milfontes||||al
+Castilho Flats|mh|||Bairro Bairro Eira da Pedra 1|7645-258|Vila Nova de Milfontes||||al
+Castilho Guest house|mh|||Rua Rua Eira da Pedra|7645-259|Vila Nova de Milfontes||||al
+Rozária Maria Serra Véstia|mh|||Rua Rua Lavadouro 5|7645-274|Vila Nova de Milfontes||||al
+ALOJAMENTO ROSSIO|mh|||Largo Largo Rossio 20  A|7645-310|Vila Nova de Milfontes||||al
+River inn|mh|||1ª Rua Rua D. João II 3|7645-270|Vila Nova de Milfontes||||al
+WOW ALENTEJO|ah|||Travessa Travessa José Maria Mascarenhas Serrão 1|7630-191|São Salvador e Santa Maria||||al
+MONTE DO BARRANQUINHO|mh|||Zona  ÁGUA DO SOBREIRO|7630-431|Relíquias||||al
+ÁGUAS VIVAS|ah|||Zona  Pederneiras Cx Postal 5211|7630-587|São Teotónio||||al
+CASA DOS AVÓS|mh|||Zona  SITIO CORTE ENXÁRIA|7665-801|Santa Clara-a-Velha||||al
+CASA VIVA ODEMIRA GUEST HOUSE|mh|||Largo Largo Brito Pais 7 B 1|7630-133|São Salvador e Santa Maria||||al
+LOST IN MILFONTES HOSTEL|ah|||Rua Rua Brejo da Estrada 14  B|7645-233|Vila Nova de Milfontes||||al
+CASA DOS CACTOS|mh|||Rua Rua Cerca das Árvores 15|7645-246|Vila Nova de Milfontes||||al
+BLUE GUIDE|mh|||Largo Largo Rossio FRACÇÃO C 18 1 ESQ|7645-310|Vila Nova de Milfontes||||al
+AZUL ALENTEJANO|mh|||Beco Beco Cerca do Barreiro 30|7645-231|Vila Nova de Milfontes||||al
+ALVES OLIVE|mh|||Rua Rua Boavista 6/8 1º|7630-458|São Luís||||al
+CASA DA CERCA QUEIXINHA|mh|||Travessa Travessa Norte 15|7630-637|São Teotónio||||al
+CASA TAIPA|mh|||Zona  Monte da Pereirinha Cp 7517|7630-388|Relíquias||||al
+MONTINHO DAS PIPAS|mh|||Zona  MONTINHO DAS PIPAS|7665-891|Luzianes-Gare||||al
+Mooji Sangha Bhavan|mh|||Caminho Caminho do Vale de El Rei|7630-536|São Martinho das Amoreiras||||al
+Ar do Rio -Apartamentos|mh|||1ª Rua eira da pedra nº 28 28|7645-001|Vila Nova de Milfontes||||al
+A'MAR|mh|||Zona  Alagoachos 228|7645-012|Vila Nova de Milfontes||||al
+ALOJAMENTOS VITINHO|mh|||Rua Rua Brejo da Estrada LOT2 2|7645-233|Vila Nova de Milfontes|3bd|y7||al
+MIRA RIVER GUESTHOUSE|mh|||Largo Quinta de Areia 28|7645-303|Vila Nova de Milfontes||||al
+O Patio|mh|||Zona  Foros da Pereirinha - Caixa Postal 742|7645-035|Vila Nova de Milfontes|3hh|15w||al
+VILLA DO MAR SW|mh|||Rua Rua Fonte dos Amores 16|7630-776|São Teotónio||||al
+Casas de Seixe|mh|||Rua Principal 5|7630-565|São Teotónio|11e|12o||al
+ALOJAMENTO TÂNIA FONSECA|mh|||Rua Rua Carlos da Maia 26|7630-307|Colos||||al
+CASA DAS ANDORINHAS|mh|||Travessa Travessa Rua Nova - Loteamento do Cabecinho 11|7630-017|Longueira/Almograve||||al
+ERGOBEACH HOUSE|mh|||Rua Rua Nossa Senhora Navegantes Nº13 13|7630-017|Longueira/Almograve||||al
+SELINA MILFONTES|ah|||Rua Rua do Carris 9|7645-242|Vila Nova de Milfontes||||al
+VALE CORTIÇAS|mh|||Zona  VALE CORTIÇAS|7630-233|São Salvador e Santa Maria||||al
+Vila Costa|mh|||Rua Rua Joaquim Inácio Silva 17|7630-468|São Luís||||al
+Sandra Maria de Oliveira Silva|mh|||Rua Rua Custódio Brás Pacheco - Hotel Mar e Sol 134e136|7645-256|Vila Nova de Milfontes||||al
+PIRATA GUEST HOUSE|mh|||Rua Rua Quinta da Areia 11|7645-303|Vila Nova de Milfontes||||al
+Lazy Days|mh|||Rua Beco Moinho de Vento Lote 6|7645-282|Vila Nova de Milfontes||||al
+SUDWEST ROOMS|mh|||Loteamento Cerca das Cabanas LT 4  C|7645-247|Vila Nova de Milfontes||||al
+WHITE ROSE BOUTIQUE|mh|||Rua Rua Nossa Senhora Mar LOTE D2|7630-786|São Teotónio||||al
+CASA DA COURELA|mh|||Rua Rua Nova do Nascente 7|7630-574|São Teotónio||||al
+Vila Rio|mh|||Rua Carris 4|7645-242|Vila Nova de Milfontes||||al
+ALMOGRAVE FISHERMAN`S HOUSE|mh|||Avenida Praia 31|7630-017|Longueira/Almograve||||al
+Wim Motors Academy, Lda|mh|||Caminho Municipal 1229 4|7630-026|Boavista dos Pinheiros||||al
+Casa das Marias|mh|||Travessa Santa Maria 4|7645-312|Vila Nova de Milfontes||||al
+Casa de Macau|mh|||Rua de Macau  18|7645-223|Vila Nova de Milfontes||||al
+NATURALIS|mh|||Rua do Pinhal 8 R/C|7645-293|Vila Nova de Milfontes||||al
+MONTE DO MATEUS|mh|||Zona Herdade A-de-Mateus s/n|7630-011|São Salvador e Santa Maria||||al
+VILLA HARBOUR ROOMS & APARTMENTS|mh|||Rua do Pinhal|7645-293|Vila Nova de Milfontes||||al
+CASA ISA BY NATASHA GOMES|mh|||Rua 25 de Abril 15 1|7630-017|Vale de Santiago||||al
+Refúgio do Malhão da Corcha|mh|||Zona Malhão da Corcha|7630-580|São Teotónio||||al
+Monte da Silveira|mh|||Itinerário Complemen Sem Nome|7630-585|São Salvador e Santa Maria||||al
+CASA DO REGADIO|mh|||Zona ESTRADA MUNICIPAL M-502|7630-585|São Salvador e Santa Maria||||al
+Breeze House Almograve|mh|||Rua do Brejo Longo 9|7630-017|Longueira/Almograve||||al
+OPA HOSTEL MILFONTES|ah|||Rua António Marques 10  B|7645-222|Vila Nova de Milfontes||||al
+CASA NELSON & ESPERANÇA|mh|||Rua dos Alagoachos 88|7645-012|Vila Nova de Milfontes||||al
+Casa das Marés Milfontes|mh|||Rua da Quinta da Areia 31|7645-303|Vila Nova de Milfontes||||al
+Espaço Merzouga|mh|||Rua do Canal 78|7645-239|Vila Nova de Milfontes||||al
+ALENTEJO CHARM HAUSE|mh|||Rua Custódio Brás Pacheco 39|7645-255|Vila Nova de Milfontes||||al
+CERCA DAS CABANAS BEACH HOUSE|mh|||Rua Cerca das Cabanas 16  B|7645-247|Vila Nova de Milfontes||||al
+MARKET HOUSE|mh|||Rua Liga dos Amigos 18|7630-472|São Luís||||al
+SKY POOL 1|mh|||Rua do Poço Novo 23  A|7645-298|Vila Nova de Milfontes||||al
+sky pool 2|mh|||Rua do Poço Novo 23  B|7645-298|Vila Nova de Milfontes||||al
+VARANDA DO MIRA|mh|||Rua do Rio 12|7645-246|Vila Nova de Milfontes||||al
+Guiomar's|mh|||Rua 5 de Outubro|7630-017|Longueira/Almograve||||al
+Monte da Baia do Tonel|mr|||Estrada Zambujeira - Cavaleiro|7630-746|São Teotónio|213|y4|m|al
+MONTE DAS ALPENDURADAS|ap|||Estrada Municipal Estrada Municipal 502 S/N|7630-732|São Teotónio|1rc|12n|m|al
+Paraiso|mr|||1ª Rua Lote 2 2 B|7630-574|São Teotónio|2aj|pe|m|al
+CASA ABACATE|mr|||Zona  Brejos das Figueiras|7645-021|Vila Nova de Milfontes|3d4|yc|m|al
+BREJO DA COMENDA|mr|||Zona  BREJO DA COMENDA|7645-020|Vila Nova de Milfontes|3ce|yr|m|al
+HERDADE RODRIGO AFONSO-TURISMO DE ACESSIBILIDADE|mr|||Estrada Nacional Estrada Nacional 120-2- Herdade Rodrigo Afonso|7630-596|São Teotónio|1o3|1j6|m|al

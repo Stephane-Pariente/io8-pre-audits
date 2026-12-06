@@ -1,4 +1,5 @@
 @povar|40.7|-8.8|pt|Ovar
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Aqua Hotel|h|4|57|Rua Aquilino Ribeiro, 1|3880-151|Ovar|18g|1cz
 Hotel Meia Lua|h|3|54|Rua Eng. Adelino Amaro da Costa nº50|3880-214|Ovar|18t|1ej
 Motel Dunas D'Ovar Hotel|h|3|42|Rua D'Olho Marinho 2009|3885-100|Arada|1mj|1fx
@@ -25,3 +26,34 @@ Olá Guest House|ap||||||1xz|14k|mo
 Ovar Charm Apartments|ap||||||18d|1d8|mo
 Parque Campismo do Furadouro|cp|3||Rua das Camarinhas, S/N - Ovar|3880-366|Ovar|1dn|10d|m
 Parque de Campismo de Esmoriz|cp|3||Rua Clube de Campismo do Porto|3885-529|Cortegaça|1xm|156|m
+Furadouro Terrace Hostel|ah|||2ª Rua Rua Comércio 49|3880-372|Ovar||||al
+Surfers Camp|mh|||Rua Senhor dos Aflitos 433|3885-624|Esmoriz||||al
+Alojamento Local - Avenida|mh|||Avenida Bombeiros Voluntários de Porto 1|3880-352|Ovar||||al
+S. Thomé apts|mh|||Largo Mouzinho de Albuquerque 6|3880-136|Ovar||||al
+PineTree Beach House|mh|||Rua Rua Pinheiro 34|3885-294|Cortegaça||||al
+Furadouro Surf Camp|mh|||Avenida Avenida República 12|3880-350|Ovar||||al
+Nine Senses Guest House|mh|||Avenida Avenida dos Descobrimentos 17|3880-353|Ovar||||al
+Chalet na Praia|mh|||Rua Rua das Tulipas 19|3885-404|Esmoriz||||al
+Aqua Charm Apartments|mh|||Rua Elias Garcia 41|3880-213|Ovar||||al
+Terrace House|mh|||Rua Padre Joaquim Pereira Resende 197|3885-319|Cortegaça||||al
+Ocean Breeze|ah|||Avenida Infante D. Henrique 40 R/C|3880-355|Ovar||||al
+Oporto Surf Lodge|mh|||Rua Rua do Clube de Campismo Os Nortenhos 69|3885-254|Cortegaça||||al
+Casas da Praia|mh|||Rua Jornal do Comércio do Porto 89|3880-373|Ovar||||al
+Les Transats Du Furadouro|mh|||Rua Rua Padre Aires Amorim 111|3880-921|Ovar||||al
+O Canto do Melro- Guest House|mh|||Rua Rua Biquinha 50|3885-234|Cortegaça||||al
+Casa do Gato Branco|mh|||Rua Rua Carvalho de Araújo 15|3880-363|Ovar||||al
+Casa dos Castanheiros|mh|||Rua Castanheiros 1451|3885-555|Esmoriz||||al
+Tile House|mh|||Rua Rua Pinheiro 30|3885-294|Cortegaça||||al
+Casa dos Avós|mh|||Rua Rua Família Silva Pereira s/n|3880-303|Ovar||||al
+Forest Surf Camp|mh|||Rua Rua Paulo da Gama 9|3885-605|Esmoriz||||al
+Villa Confort|mh|||Rua Rua Manuel Pereira Dias 238|3880-248|Ovar||||al
+ImoWeMo Ovar Studio|mh|||Rua Rua Heliodoro Salgado 14 3º|3880-232|Ovar||||al
+Maceda Surf Camp|mh|||Rua Rua Charneca 647|3885-722|Maceda||||al
+Villa Ria|mh|||Rua Rua Francisco Ramada 440|3880-223|Ovar||||al
+Dicalivre unipessoal, lda|ah|||Rua Rua Alexandre Herculano 6|3880-146|Ovar||||al
+ImoWeMo Ovarinhas Estúdios|mh|||Rua Heliodoro Salgado 14 3º|3880-232|Ovar||||al
+BeSunny Slowness & Outdoors|mh|||Rua das Ruivas 89|3885-494|Esmoriz||||al
+Alojamento Palmeiras|mh|||Avenida Joaquim Oliveira e Silva 378|3885-415|Esmoriz||||al
+Maresia|mh|||Avenida Doutor Fernando Raimundo Rodrigues 1463 R/Chão|3885-412|Esmoriz||||al
+Barrinha|mh|||Rua Gonçalo Zarco 1371 R/Chão  Nascente|3885-583|Esmoriz||||al
+Moradia|mr|||2ª Rua Rua Pedro Homem de Mello 3215|8600-000|Ovar|13w|14d|m|al

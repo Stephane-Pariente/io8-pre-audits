@@ -1,4 +1,5 @@
 @ppenela|39.9|-8.5|pt|Penela
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 HD / Duecitânia Design Hotel|h|4|42|Ponte do Espinhal|3230-292|União Das Freguesias De São Miguel, Santa Eufémia E Rabaçal|ye|yz
 Casa do Zé Sapateiro . Actividades Turisticas Unipessoal, Lda|cc||5|Ferraria S. João|3230-018|Cumeeira|ki|1c6
 Villa Chanca - Casa do Rossio na Chanca|cc||4|Rossio S/n, Chanca|3230-540|União Das Freguesias De São Miguel, Santa Eufémia E Rabaçal|139|7w
@@ -7,10 +8,17 @@ Casas do Vale do Ninho 2|cc||3|Vale do Ninho, Ferraria de São João|3230-018|Cu
 Casas do Favacal|cc||2|Favacal|3230-017|Cumeeira|ka|19m
 Janela do Castelo|mh||2|Rua de São João 130|3230-215||10g|z8|o
 Albergue o Bonito|ah|||Rua da Igreja|3230-544||zu|cm|o
-Casa das Raposas|ah|||Rua de Santiago|3150-339||16p|f1|o
+Casa das Raposas|mr|||Rua de Santiago|3150-339||16p|f1|o
 Goladinha|mh||||||hd|1ox|o
 Pousada do Rabaçal|mh|||Rua da Igreja|3230-544||103|cl|o
 Chalet (nom non renseigné)|ch|||Rua do Vale da Grila|3230-353||zc|wo|mo
 Chalet (nom non renseigné)|ch||||||za|wu|mo
 Chalet (nom non renseigné)|ch||||||z8|wi|mo
 UXA Paraiso|cp|||Podentinhos|3230-290|União Das Freguesias De São Miguel, Santa Eufémia E Rabaçal|139|u3|m
+Casa de Turismo do Rabaçal|mh|||Rua  da Igreja|3230-544|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al
+Hostel Bonito|ah|||2ª Rua  da Igreja|3230-544|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al
+Mário dos Santos Duarte|mh|||Rua Rua Paços do Concelho 2|3230-253|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al
+Casa BelaVista|mh|||Entrada  Estrada|3230-211|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al
+Eira do Vez|mh|||Quinta Cabecinha|3230-225|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al
+Vita Salus|mh|||Estrada Municipal  EM 1192|3230-055|Espinhal||||al
+Penela Manor House|mh|||Rua Antiga|3230-221|União das freguesias de São Miguel, Santa Eufémia e Rabaçal||||al

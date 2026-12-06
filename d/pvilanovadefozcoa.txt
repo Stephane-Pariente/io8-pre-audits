@@ -1,4 +1,5 @@
 @pvilanovadefozcoa|40.9|-7.3|pt|Vila Nova de Foz Côa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vale do Côa|h|2|32|Avenida Cidade Nova, 1 - A|5150-566|Vila Nova De Foz Côa|1e6|17e
 Aguilar - Turismo de Habitação, Lda.|th||7|Avenida Gago Coutinho, n.º 3|5150-610|Vila Nova De Foz Côa|1ei|17p
 Bairro do Casal|cc||10|Bairro do Casal, Murça do Douro|5155-510|Freixo De Numão|1j6|im
@@ -16,3 +17,4 @@ Casa Vermelha|h||||||1ej|17o|o
 Pousada de Juventude|ah|||Caminho Vicinal Currauteles 5|5150||1ho|18c|o
 Casa dos Primos|ap||||||11m|117|mo
 Maison d'hôtes (nom non renseigné)|mh||||||yd|xv|mo
+Marina Alojamento Local|mh|||Avenida Avenida Gago Coutinho e Sacadura Cabral 4|5150-610|Vila Nova de Foz Côa||||al

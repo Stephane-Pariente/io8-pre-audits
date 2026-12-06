@@ -1,6 +1,7 @@
 @palcoutim|37.3|-7.6|pt|Alcoutim
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel D`Alcoutim|h|3|32|Avenida de Espanha|8970-052|União Das Freguesias De Alcoutim E Pereiro|1cy|zv
-River Hotel - Guerreiros do Rio|hr|3|26|Guerreiros do Rio, Alcoutim|8970-025|União Das Freguesias De Alcoutim E Pereiro|qr|168
+River Hotel - Guerreiros do Rio|hr|3|26|Guerreiros do Rio, Alcoutim|8970-025|União Das Freguesias De Alcoutim E Pereiro|qr|168|
 Paisagem do Guadiana|cc||12|Barranco das Pereiras s/n Monte do Alamo|8970-012|União Das Freguesias De Alcoutim E Pereiro|l6|18a
 Casa Grande Alcaria Cova|cc||4|Casa Grande Alcaria Cova Cx Postal 174-A Pereiro|8970-031|União Das Freguesias De Alcoutim E Pereiro|117|-4w
 Moinhos da Pateira|cc||3|Sitio da Pateira, Afonso Vicente|8970-011|União Das Freguesias De Alcoutim E Pereiro|1h5|ip
@@ -9,3 +10,34 @@ Casa do Vale das Hortas|mh|||Estrada Nacional 122|||z6|ps|o
 Finca Rodilhas Caça e Turismo|h||||||vh|-130|o
 Pousada de Juventude|ah||||||1d7|zr|o
 Shamwari Hilltop Retreat|cp|||Estrada Municipal M 1054, Km 2, Monte Vascao|8970-028|União Das Freguesias De Alcoutim E Pereiro|1mq|ku|m
+Brisas do Guadiana|mh|||Rua Rua Maria Eduarda de Freitas 6|8970-051|União das freguesias de Alcoutim e Pereiro|1b3|ze||al
+Casas d'aldeia|mh|||Rua Rua São Pedro|8970-368|Vaqueiros|nk|-zm||al
+Paraíso dos Avós|mh|||Rua Rua Farelos|8970-104|Giões|1cj|-eu||al
+A Estevinha|mr|||Rua Rua da Boa Vista 11|8970-372|Vaqueiros|n9|-zn|m|al
+Casa Andorinha|mr|||1ª Rua Rua das Flores 1|8970-057|União das freguesias de Alcoutim e Pereiro|1bq|zm|m|al
+Casa dos Avós|mr|||1ª Rua Rua Dº. Sancho II 44|8970-069|União das freguesias de Alcoutim e Pereiro|1b2|z7|m|al
+Alojamento Central|mr|||Rua Rua Doutor João Dias 10 A|8970-070|União das freguesias de Alcoutim e Pereiro|1bh|ze|m|al
+ALFAZEMA DO MONTE|mr|||1ª Rua  Santa Marta|8970-080|União das freguesias de Alcoutim e Pereiro|1ht|82|m|al
+N&L HOTÉIS, LDA.|mr|||Rua Rua João Dias 17|8970-070|União das freguesias de Alcoutim e Pereiro|1bj|zi|m|al
+Casa de Monte Poço|mr|||Acesso Cortes Pereiras|8970-021|União das freguesias de Alcoutim e Pereiro|1hz|ob|m|al
+Monte da Eira|mr|||Travessa Travessa Nora 2|8970-104|Giões|1c3|-q1|m|al
+Casas do Tesouro|mr|||Aldeamento  Tesouro|8970-310|União das freguesias de Alcoutim e Pereiro|19h|-8w|m|al
+Casa da Corte da Seda|mr|||Zona  Corte da Seda|8970-018|União das freguesias de Alcoutim e Pereiro|14i|sk|m|al
+Casa das bonecas 2|mr|||Zona  Zambujal|8970-392|Vaqueiros|lw|-j9|m|al
+VILLAS DE ALCOUTIM 6|ap|||Rua Rua Portas de Mértola 6|8970-062|União das freguesias de Alcoutim e Pereiro|1bh|z7|m|al
+Monte das Ferrarias|mr|||Zona  Ferrarias|8970-332|Vaqueiros|rf|-vd|m|al
+A Casa do Álamo|mr|||1ª Rua  Rua do Álamo S/N|8970-012|União das freguesias de Alcoutim e Pereiro|o9|178|m|al
+Casa Cadavais|mr|||Rua Rua Misericórdia 8|8970-059|União das freguesias de Alcoutim e Pereiro|1bj|ze|m|al
+Casas do Avô Velhinho|mr|||Zona  Guerreiros do Rio|8970-025|União das freguesias de Alcoutim e Pereiro|qx|16k|m|al
+Casa dos Jotas|mr|||Zona  Tremelgo de Baixo|8970-220|Martim Longo|zu|-1qe|m|al
+Casa da Arramada|mr|||Rua Rua Serro 9|8970-307|União das freguesias de Alcoutim e Pereiro|14j|p|m|al
+Casa da Rua do Serro|mr|||Rua Rua Cerro 7|8970-307|União das freguesias de Alcoutim e Pereiro|14j|p|m|al
+Casa da Escadaria|mr|||Rua Nossa Senhora Conceição 24|8970-063|União das freguesias de Alcoutim e Pereiro|1bb|z6|m|al
+Casa Tranquila|mr|||Estrada Regional 124|8970-202|Martim Longo|xn|-1hd|m|al
+Blue&Yellow house|mr|||Zona 1|8970-033|Martim Longo|187|-yn|m|al
+Alcoutim the Algarve Countryside|mr|||Rua das Portas de Mértola 12|8970-062|União das freguesias de Alcoutim e Pereiro|1bh|z9|m|al
+Quatro estações|mr|||2ª Rua Santa Marta|8970-308|União das freguesias de Alcoutim e Pereiro|1ia|8d|m|al
+Ti Carla|mr|||Rua Coronel Figueiredo Valente 9|8970-262|Martim Longo|132|-1bd|m|al
+Casa Jardim|mr|||Estrada Municipal Alamo|8970-011|União das freguesias de Alcoutim e Pereiro|o4|177|m|al
+Alcoutim Castel|mr|||Praceta Francisco Madeira do Rosário 2|8970-082|União das freguesias de Alcoutim e Pereiro|1at|zi|m|al
+Casa dos Pais|mr|||Estrada Municipal 507|8970-080|União das freguesias de Alcoutim e Pereiro|1h5|7q|m|al

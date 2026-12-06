@@ -1,10 +1,11 @@
 @pcaminha|41.7|-9.0|pt|Caminha
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Porta do Sol|h|4|100|Av. Dr. Dantas Carneiro, lote 1|4910-104|União Das Freguesias De Caminha (Matriz) E Vilarelho|19z|165
 Hotel Meira|h|4|52|Rua 5 de Outubro, 56|4910-386|Vila Praia De Âncora|vs|120
 CH Design & Wine Hotel|h|4|23|Praça Conselheiro Silva Torres, 8|4910-122|União Das Freguesias De Caminha (Matriz) E Vilarelho|1cv|18l
 Apartamentos Turísticos Vila Praia|at|3|20|Rua Cândido Reis Nº23|4910-460|Vila Praia De Âncora|vi|11y
 Blue Âncora Hotel|h|3|10|RUA 5 DE OUTUBRO N 107|4910-386|Vila Praia De Âncora|w5|11a
-Rinoterra Minho|th||8|Rua da Costa nº15|4910-339|Seixas|1el|1ed
+Rinoterra Minho|th||8|Rua da Costa nº15|4910-339|Seixas|1el|1ed|
 Casa de Leiras|th||6|Casa de Leiras|4910-111|União Das Freguesias De Caminha (Matriz) E Vilarelho|1cc|18p
 Aldeamento Turístico do Camarido|al|3|44|Avenida do Camarido, 200 Lugar da Joaninha|4910-180|União Das Freguesias De Moledo E Cristelo|17y|14p
 Prazer da Natureza Resort & Spa Aldeamento Turistico|al|4|35|Estrada do Funchal, 989|4910-584|Vilar De Mouros|1hs|1ju
@@ -18,18 +19,18 @@ Caminha hostel & suite|ah||3|Praça Conselheiro Silva Torres 27|4910-122||1cs|18
 Casa de Trás o Rio|cc||3|Lugar de Trás o Rio, Riba de Âncora|4910-319|Riba De Âncora|v0|1gu
 Casa da Brétema|cc||2|Largo do Salgueiro|4910-060|União Das Freguesias De Venade E Azevedo|12c|1fe
 Casa de Esteiró|cc||2|Rua do Pombal, Lugar de Esteiró|4910-605|União Das Freguesias De Caminha (Matriz) E Vilarelho|19t|166
-Albergue Bom Caminha|h|||Rua Benemérito Joaquim Rosas 25-29|||1c6|189|o
+Albergue Bom Caminha|ah|||Rua Benemérito Joaquim Rosas 25-29|||1c6|189|o
 Albergue S. Bento|ah|||Avenida de São Bento 43|4910-344||1ih|1eo|o
-Albergue Santiago de Caminha|mh|||Travessa de São João 20|4910-163||1de|18u|o
+Albergue Santiago de Caminha|ah|||Travessa de São João 20|4910-163||1de|18u|o
 Albergue de Peregrinos - Caminha|ah||||||1cz|1a0|o
 Arca Nova|ah||||||1cb|19g|o
 Casa da Légua|mh||||||12q|102|o
 Casa do Clo|mh||||||w6|11d|o
-Hostel d'Avenida|ah||||||vv|116|o
+Hostel d'Avenida|mh||||||vv|116|o
 Hotel Albergueria|h||||||vf|11u|o
-Quinta de quinhas|ah||||||wq|15k|o
-Residencial Galo D'Ouro|h|||Rua da Corredoura 15|4910-133||1co|18z|o
-Residencial São Pedro|h||||||1hj|1e6|o
+Quinta de quinhas|mh||||||wq|15k|o
+Residencial Galo D'Ouro|mh|||Rua da Corredoura 15|4910-133||1co|18z|o
+Residencial São Pedro|mh||||||1hj|1e6|o
 Vivenda Atlântico|ch||3||||si|14t|mo
 Casas da Azenha|ch||||||1hu|1sg|mo
 Casas da Calçada|ap|||Rua Visconde Sousa Rêgo 45|||1ck|18h|mo
@@ -39,3 +40,35 @@ Hôtel (nom non renseigné)|h||||||12j|1t0|mo
 Maison d'hôtes (nom non renseigné)|mh||||||15b|118|mo
 Parque de Campismo Sereia da Gelfa|cp|||Pinhal da Gelfa|4910-012|Âncora|qq|12a|m
 Parque de Campismo e Caravanismo Orbitur Caminha|cp|3||Mata do Camarido - E.N. nº 13 - km 90|4910-180|União Das Freguesias De Caminha (Matriz) E Vilarelho|1a6|12z|m
+VILLA IDALINA|mh|||Estrada Nacional 13|4910-344|Seixas||||al
+MURALHA DE CAMINHA|mh|||Rua BARÃO DE SÃO ROQUE 61|4910-128|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+ALBERGARIA QUIM BARREIROS|mh|||Avenida DR. RAMOS PEREIRA 115|4910-547|Vila Praia de Âncora||||al
+Moradia Martins Pais|mh|||Rua João Alves da Devesa 8|4910-514|Vila Praia de Âncora||||al
+CASA ÁLVARO GARCIA|mh|||Rua Laureano de Brito 30 1|4910-519|Vila Praia de Âncora||||al
+CASA DA VIRA|mh|||Rua Rua Gontinhães 279 1|4910-490|Vila Praia de Âncora||||al
+BELA VISTA|mh|||Rua Rua José Filipe Lindade 31|4910-279|União das freguesias de Moledo e Cristelo||||al
+Quarto Moledo Praia|mh|||Rua Rua Andoreiras 884|4910-211|União das freguesias de Moledo e Cristelo||||al
+FAROL DO PORTINHO|mh|||Rua Rua Laureano de Brito 90 1.|4910-519|Vila Praia de Âncora||||al
+Casa da Lavanda|mh|||Rua Rua Sidónio Pais 246|4910-604|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+POOL HOUSE|mh|||Rua Rua Bela Vista 598|4910-351|União das freguesias de Venade e Azevedo||||al
+CASA DA OLIVEIRA|mh|||Rua Rua Nossa Senhora Assunção 237 1º|4910-525|Vila Praia de Âncora||||al
+LITOS|mh|||Largo Largo Senhora Agonia 13|4910-121|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+BAIXINHO|mh|||Rua Rua Cândido dos Reis 16|4910-460|Vila Praia de Âncora||||al
+HOSTEL CARACÓIS E BORBOLETAS|ah|||Urbanização Urbanização Camarinhas 13|4910-663|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+Quintal Country Houses|mh|||Estrada Estrada Trindade 615|4910-027|Âncora||||al
+OLÁ VIDA Caminha|ah|||Travessa Teatro 7|4910-163|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+"Donna Nega Guest House"|mh|||Avenida Joaquim Maria Portela 203 1º andar|4910-348|Seixas||||al
+WOOD MOOD|mh|||Rua Josefina Augusta de Oliveira Botelho 55|4910-180|União das freguesias de Moledo e Cristelo||||al
+Refúgio do Rio|mh|||Caminho da Chousa 468|4910-582|Vilar de Mouros||||al
+House Mariona|mh|||Avenida de Camões 09 3|4910-101|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+ALOJAMENTO CARBALLIÑO|mh|||Rua 31 de Janeiro 21 2º DTº|4910-455|Vila Praia de Âncora||||al
+Portas de Caminha|mh|||Rua Benemérito Joaquim Rosas 139|4910-130|União das freguesias de Caminha (Matriz) e Vilarelho||||al
+QUINTA DO SOCALCO|mh|||Calçada da Retorta 100|4910-055|Vila Praia de Âncora||||al
+Concha de Moledo|mh|||Urbanização das Camarinhas, lote 14|4910-247|União das freguesias de Moledo e Cristelo||||al
+Propriedade dos Seixos|mh|||Rua da Costa|4910-668|Âncora||||al
+BOMBARDA51|ah|||Rua Miguel Bombarda 49|4910-524|Vila Praia de Âncora||||al
+Abrigo do Portinho|mh|||Rua dos Pescadores 22|4910-502|Vila Praia de Âncora||||al
+Moledo na Onda Guesthouse|mh|||Rua do Felo 109|4910-254|União das freguesias de Moledo e Cristelo||||al
+MORADIA E|ap|||3ª Rua CAMINHO DA OFICINA 187|4900-200|União das freguesias de Caminha (Matriz) e Vilarelho|1cy|18z|m|al
+CASA DA PRAIA|mr|||Rua Rua João Baptista Rodrigues da Silva 597|4910-264|União das freguesias de Moledo e Cristelo|15z|12b|m|al
+CASA MOLEDO MAR|ap|||Rua Rua João Baptista Rodrigues da Silva 650|4910-264|União das freguesias de Moledo e Cristelo|160|12e|m|al

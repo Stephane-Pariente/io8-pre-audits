@@ -1,4 +1,5 @@
 @ppovoadevarzim|41.2|-8.9|pt|Póvoa de Varzim
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Axis Vermar Conference & Beach Hotel|h|4|208|RUA DA IMPRENSA REGIONAL 90|4490-518|Aver-O-Mar|1h2|z7
 The One Grande Hotel da Póvoa de Varzim|h|4|86|Largo do Passeio Alegre, nº 20|4490-428|Póvoa De Varzim|1ds|10z
 Hotel de Santo André|h|4|79|Avenida de Santo André, n 661|4495-012|Aguçadoura|1nx|vq
@@ -13,7 +14,7 @@ Aguçadora Guest House|ah|||Rua dos Guizos 120|4495054||1po|x3|o
 Albergue De Aguçadoura|ah|||Rua da Praia 186|4495-031||1rl|we|o
 Albergue São José de Ribamar|ah|||Avenida Mouzinho de Albuquerque 32|||1e9|115|o
 Avô Velino|mh||||||1ge|116|o
-Casa Fragosa|mh|||Avenida dos Pescadores 640|4490-013||1i9|xz|o
+Casa Fragosa|ah|||Avenida dos Pescadores 640|4490-013||1i9|xz|o
 Sardines and Friends Hostel|ah|||Rua da Ponte 4|4490-523||1dn|127|o
 Siglas & Runas II|mh|||Avenida Mouzinho de Albuquerque 72|4490-409||1eg|11o|o
 Tivoli Estela Golf and Lodges|h||||||20y|zj|o
@@ -21,3 +22,44 @@ Avenida dos banhos apartment|ap||4|Avenida dos Banhos 1040|4490-407||1fh|zn|mo
 Bluesea apartment rent|ap||3|Avenida dos Banhos 1040|||1ff|zo|mo
 Alojamento Local|ap|||76|||1dv|11h|mo
 Parque de Campismo e Caravanismo Rio Alto|cp|4||EN 13, km 13 - Lugar do Rio Alto - Estela|4570-275|Estela|20t|zi|m
+Residência Rêve d'Or|mh|||Praça Marquês Pombal 18|4490-442|Póvoa de Varzim||||al
+M J GUEST HOUSE|mh|||Travessa Anta 65 1º|4495-606|Terroso||||al
+Alojamento Tapa|mh|||Rua Santo André de Baixo 877|4495-039|Aguçadoura||||al
+Casa Lucinda Soares|mh|||Rua Latino Coelho 386|4490-650|Póvoa de Varzim||||al
+Casa António Cruz|mh|||Rua Latino Coelho 912|4490-650|Póvoa de Varzim||||al
+Casa Fátima Russa|mh|||Rua Latino Coelho 752|4490-650|Póvoa de Varzim||||al
+Casa Emília Sérgio|mh|||Rua António Graça 74 2º e 3º|4490-471|Póvoa de Varzim||||al
+Casa Ana Margarida Ramos 1|mh|||Rua Latino Coelho 708 1º e 2º|4490-650|Póvoa de Varzim||||al
+Alojamento Alto Mar|mh|||Praceta Praceta Orfeão Poveiro 107 10º|4490-447|Póvoa de Varzim||||al
+Alojamento Aurora|mh|||Rua Rua Doutor Caetano de Oliveira 165 1º 2º|4490-610|Póvoa de Varzim||||al
+Praia Norte|mh|||Largo Largo Raúl Brandão 103|4490-433|Póvoa de Varzim||||al
+Junqueira 76 GuestHouse|mh|||Rua Rua Junqueira 76 1º|4490-519|Póvoa de Varzim||||al
+BIG HOUSE|mh|||Rua Rua Latino Coelho 104|4490-650|Póvoa de Varzim||||al
+FERNANDO DE SA GOMES DA COSTA|mh|||Rua Rua Praia 372|4495-031|Aguçadoura||||al
+Pé na Areia|mh|||Rua Rua Praia 540|4495-031|Aguçadoura||||al
+Casa Mattos|mh|||Rua Direita 240|4570-458|Rates||||al
+Ó Poboa Guest House|mh|||Rua Rua Almirante Reis 40|4490-463|Póvoa de Varzim||||al
+Stay Inn Ale-Hop Póvoa de Varzim|mh|||Rua Rua Cândido Landolt|4490-535|Póvoa de Varzim||||al
+PÓVOA DO MAR|mh|||Rua Rua Hortas 64 R/CH|4490-530|Póvoa de Varzim||||al
+Casa da Avó Lurdes|mh|||Rua Rua António Graça 150|4490-471|Póvoa de Varzim||||al
+Casa Crucesitas|mh|||Rua Rua Manuel Mascote 66|4490-103|Aver-o-Mar||||al
+Almar Apartments|mh|||Rua Rua Junqueira 80|4490-519|Póvoa de Varzim||||al
+We Are Hostel|ah|||Rua Rua Dom António da Costa 231|4490-590|Póvoa de Varzim||||al
+Estela Surf & Hostel|ah|||Rua Rua Madrugada 89|4570-215|Estela||||al
+Mar à Vista|mh|||Rua Rua Serpa Pinto 58A|4490-680|Póvoa de Varzim||||al
+Movve Hostel|ah|||Avenida Cidade de Montgeron 132|4490-402|Póvoa de Varzim||||al
+Suite Matriz|mh|||Rua Conceição 31 r/c  frente|4490-507|Póvoa de Varzim||||al
+Refúgio do Mar - 1 Andar|mh|||Rua Praia 456 1|4495-031|Aguçadoura||||al
+Casa da Vila|mh|||Rua Senhor Passos 147|4570-491|Rates||||al
+Quinta do Xisto|mh|||Rua António Joaquim Guimarães 128|4570-415|Rates||||al
+casas do maranhão|mh|||Rua do Comão 41 r/c|4495-225|Navais||||al
+House of Silence|mh|||Rua dos Pilotos 37  Casa 3|4490-088|Aver-o-Mar||||al
+Carneiro & Filhos Residence|ah|||Rua de Contriz 2665|4570-229|Estela||||al
+Os da Mata Guesthouse|mh|||Rua Serpa Pinto 110 rc direito|4490-680|Póvoa de Varzim||||al
+PVZ Studios|mh|||Rua Doutor Leonardo Coimbra 213|4490-621|Póvoa de Varzim||||al
+CASA SERAFINA|mh|||Rua da Junqueira 15 1º|4490-519|Póvoa de Varzim||||al
+Casa Tomé de Sousa|mh|||Rua Tomé de Sousa 41|4570-417|Rates||||al
+Villa Caramuja|mh|||Rua das Villas Caramuja 35|4490-058|Póvoa de Varzim||||al
+Casa do Visconde|mh|||Rua do Visconde Azevedo 9A|4490-589|Póvoa de Varzim||||al
+Avenida Charming Apartments|mh|||Avenida Mouzinho de Albuquerque 121- A 6.º  Esquerdo|4490-409|Póvoa de Varzim||||al
+Casa da Aldeia - MGS|mr|||1ª Rua Avenida Nossa Senhora Saúde 134|4570-313|Laundos|1tg|1e1|m|al

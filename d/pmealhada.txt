@@ -1,4 +1,5 @@
 @pmealhada|40.2|-8.6|pt|Mealhada
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Grande Hotel de Luso|h|4|132|Rua Dr. Cid de Oliveira, nº 86|3050-248|Luso|1fb|1pm
 Palace Hotel do Bussaco|h|5|62|Mata do Bussaco|3050-261|Luso|1cw|1t8
 Hotel Eden|h|3|59|Rua Emidio Navarro|3050-224|Luso|1eq|1q5
@@ -29,3 +30,11 @@ star|mh||||||y2|14u|o
 Hôtel (nom non renseigné)|h||||||1bz|x6|mo
 Hôtel (nom non renseigné)|h||||||1gi|1nn|mo
 Parque de Campismo de Luso|cp|3||Q.ta de Vale do Jorge|3050-242|Luso|1ep|1nd|m
+Residencial Choupal|mh|||Largo Manuel Alves 1 r/chão|3050-245|Luso||||al
+Motel Principe Encantado|mh|||Estrada Nacional 1|3050-131|Casal Comba||||al
+Residencial Pinho Verde|mh|||Ponte Ponte Viadores s/n|3050-184|Pampilhosa||||al
+Hospedaria Imperial|mh|||Rua Rua Emídio Navarro 25|3050-224|Luso||||al
+Cantinho|mh|||Rua Rua Estrada de Viseu 66|3050-250|Luso||||al
+Quinta Moinhos da Tapada|mh|||Rua Quinta da Tapada Lote31|3050-263|Luso||||al
+Bussaco House|mh|||Rua Drº Antonio Granjo 101|3050-261|Luso||||al
+NR Suites|mh|||Rua de Santo António 53|3050-322|Mealhada||||al

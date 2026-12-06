@@ -1,4 +1,5 @@
 @pcovilha|40.1|-7.8|pt|Covilhã
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Sport Hotel Gym + Spa|h|3|103|Avenida Frei Heitor PInto, Bloco A|6200-000|União Das Freguesias De Covilhã E Canhoso|1f5|29s
 Puralã - Wool Valley Hotel & Spa|h|4|100|Alameda Pêro da Covilhã|6200-000|União Das Freguesias De Covilhã E Canhoso|1ah|2bs
 Pousada da Serra da Estrela|po||92|Estrada Nacional 339 - Penhas da Saúde|6200-324|União Das Freguesias De Covilhã E Canhoso|1h7|21y
@@ -25,7 +26,7 @@ Quinta de Seves|cc||7|Estrada do Monte Serrano nº 13|6200-570|Ferro|10b|2i4
 Quinta do Favacal - Agroturismo|ag||7|Caminho do Favacal, Nº12|6225-139|Casegas|k6|zu
 Quinta do Limite|ag||7|Caminho Quinta do Limite nº17|6200-590|Peraboa|114|2zu
 Saqa Organic Farm|ag||7|Quinta do Alçada  Rua Quinta do Alçada|6200-590|Peraboa|1a7|300
-Casa de Campo M Serra da Estrela|cc||6|Penhas da Saude, Vila do Carvalho|6200-324|Cortes Do Meio|1m1|1yq
+Casa de Campo M Serra da Estrela|cc||6|Penhas da Saude, Vila do Carvalho|6200-324|Cortes Do Meio|1m1|1yq|
 Villa Regadio|ag||6|Quintas do Azevo|6200-571|Ferro|zz|2v3
 Casa de Campo Casal Ribeira do Caia|cc||5|Rua da Lameira, nº 23|6215-414|Paul|s7|190
 Hortelã da Ribeira / Serra da Estrela|ag||5|Rua Cantar Galo, nº 31, Bouça|6215-121|Cortes Do Meio|1c4|1te
@@ -50,3 +51,21 @@ Hôtel (nom non renseigné)|h||||||1lf|1xh|mo
 Parque de Campismo Tortosendo|cp|3||Estrada Nacional 18|6200-788|Ferro|11w|2eu|m
 Parque de Campismo do Pião|cp|||Estrada Nacional 339 - Acesso Covilhã - Serra da Estrela|6200-000|União Das Freguesias De Covilhã E Canhoso|1g3|23h|m
 University Researchers Residence|ap||||||1c7|299|mo
+Covilhã Hostel|ah|||Rua António Pedroso dos Santos 15|6200-344|União das freguesias de Covilhã e Canhoso||||al
+Casa Grande|mh|||Estrada Nacional 339|6200-324|União das freguesias de Covilhã e Canhoso||||al
+Salto do Lobo|mh|||Estrada Nacional 339 - Salto do Lobo s/n|6200-324|União das freguesias de Covilhã e Canhoso||||al
+Pensão Francês|mh|||Rua Rua Combatentes da Grande Guerra 27|6200-076|União das freguesias de Covilhã e Canhoso||||al
+Residencial Mikotânia|mh|||Ponte dos Costas - EN 18|6200-030|União das freguesias de Teixoso e Sarzedo||||al
+Cafetaria Tómas Guesthause|mh|||Rua das Escolas 1|6200-014|Vila do Carvalho||||al
+Abrigo - Casa Rústica|mh|||Largo do Canto 7|6200-176|Tortosendo||||al
+Paço 100 Pressa|mh|||Travessa Travessa São Tiago 3|6200-031|Tortosendo||||al
+CASA JARDIM DO BAIRRO|mh|||Rua Rua do Pinho Manso|6200-029|União das freguesias de Covilhã e Canhoso||||al
+Château Refúgio de Calheiros, Lda|mh|||Rua Rua Grupo Recreativo Refugiense 2|6200-545|Boidobra||||al
+RESIDENCIAL PANORAMA|mh|||Rua Rua Bombeiros Voluntários 9 e 13|6200-063|União das freguesias de Covilhã e Canhoso||||al
+Casas nas Hortas|mh|||Travessa Travessa Hortas do Rego 8|6215-291|Erada||||al
+Micampus Living Covilhã|mh|||Calçada Calçada Fonte do Lameiro 5|6200-358|União das freguesias de Covilhã e Canhoso||||al
+Guest House Arte Nova|mh|||Rua Rua São Francisco Álvares 9|6200-104|União das freguesias de Covilhã e Canhoso||||al
+Ananda Guesthouse AL|ah|||Estrada Nacional 512 6|6230-901|Ourondo||||al
+Varanda dos Pastores - guest house|mh|||Rua Fonte 25|6215-121|Cortes do Meio||||al
+Casa da Porta Vermelha|mh|||Rua São Francisco Álvares 2 2|6200-104|União das freguesias de Covilhã e Canhoso||||al
+Cota 1500 - Chalé 51|mr|||Rua Rua Aldeia da Neve 51|6215-120|Cortes do Meio|1l4|1xc|m|al

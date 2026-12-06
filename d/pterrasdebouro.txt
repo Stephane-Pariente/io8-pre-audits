@@ -1,4 +1,5 @@
 @pterrasdebouro|41.5|-8.5|pt|Terras de Bouro
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel das Águas do Gerês|h|3|55|Av. Manuel Francisco Costa, n.º 296|4845-067|Vilar Da Veiga|1rm|2m1
 Hotel Universal|h|3|50|Avenida Manuel Francisco da Costa 195|4845-067|Vilar Da Veiga|1rd|2ls
 Adelaide Hotel|h|2|46|Rua de Arnassó n.º 45|4845-063|Vilar Da Veiga|1qq|2l3
@@ -11,7 +12,7 @@ Hotel Carvalho Araújo|h|2|23|Rua da Arnaçó, nº 6, Vila do Gerês|4845-063|Vi
 Beleza Serra Guide Hotel|h|3|15|Lugar do Bairro, nº 25 -  Vilar da Veiga|4845-065|Vilar Da Veiga|1h2|2j5
 Hotel Portas do Gerês|h|2|15|Lugar de Algueirão - Vilar da Veiga|4845-062|Vilar Da Veiga|1dq|2id
 Lagoa Azul do Gerês|h|2|14|Pereiró, 185|4845-076|Vilar Da Veiga|1jv|2k0
-Moderna do Gerês Hotel|h|2|13|Rua de Arnaçó, nº11 Gerês|4845-063|Vilar Da Veiga|1r1|2lc
+Moderna do Gerês Hotel|h|2|13|Rua de Arnaçó, nº11 Gerês|4845-063|Vilar Da Veiga|1r1|2lc|
 Ikigai Gerês|at|3|12|Lugar de Cubos, 210, Vilar da Veiga (Gerês)|4845-076|Vilar Da Veiga|1jt|2j7
 Casa do Bárrio|th||8|Lugar do Bárrio nº 77 Chorense|4840-060|União Das Freguesias De Chorense E Monte|1mr|1hn
 Casinhas do Gerês|at|3|6|Travessa Miguel Torga, nº 68|4845-064|Vilar Da Veiga|1qn|2la
@@ -70,13 +71,13 @@ Lua de Mel|mh||||||1ns|1fi|o
 Olival Póvoa de Varzim|mh||||||1a4|2e8|o
 Pala dos Mouros|mh||||||1ih|28v|o
 Pensão Baltasar|h||||||1rz|2ly|o
-Pensão Residencial Rio Homem|h|||Avenida Doutor Paulo Marcelino|4840-100||1oq|1hi|o
+Pensão Residencial Rio Homem|mh|||Avenida Doutor Paulo Marcelino|4840-100||1oq|1hi|o
 Pensão da Ponte|h||||||1rp|2lq|o
-Pensão do Rio|h||||||1nr|2kf|o
+Pensão do Rio|mr||||||1nr|2kf|o
 Quinta de Avioso|mh||||||1bp|2fq|o
-Residencial Bela Vista|h||||||1o5|2k9|o
+Residencial Bela Vista|mh||||||1o5|2k9|o
 Residencial Flor de Moçambique|h||||||1r4|2lc|o
-Residencial Horizonte do Gerês|h||||||1qw|2l7|o
+Residencial Horizonte do Gerês|mh||||||1qw|2l7|o
 Residencial Príncipe|h||||||1r9|2lh|o
 Residencial Ribeiro|mh||||||1qn|2lc|o
 Residencial Serrana|h||||||1o8|2l1|o
@@ -94,3 +95,38 @@ Parque de Campismo Ponte Saltos|cp|3||Lugar de Pereiró, 255|4845-076|Vilar Da V
 Parque de Campismo Rural de Rio Caldo|cp|||Paredes, Rua 1 nº 34|4845-024|Rio Caldo|1cv|2fk|m
 Parque de Campismo de Cerdeira|cp|3||Campo do Gerês|4840-030|Campo Do Gerês|213|2e1|m
 Pichoses Gerês Camping|cp|||Rua das Escolas , N72|4845-024|Rio Caldo|1ch|2fd|m
+Casa Feijão - AL|mh|||Rua Corga de Loureiro 30|4845-076|Vilar da Veiga||||al
+Bem Sonhar - AL|mh|||Estrada Nacional Outeiro 258|4840-130|Souto||||al
+Restaurante Vessada - Alojamento Local|mh|||Avenida de Valdosende 836|4845-040|Valdosende||||al
+Beira Rio do Gerês - AL|mh|||Entrada Alqueirão 28|4845-062|Vilar da Veiga||||al
+Alojamento Pôr do Sol|mh|||Avenida de Admeus 855|4845-061|Vilar da Veiga||||al
+Residencial Janela|mh|||Arruamento Arruamento 35|4845-070|Vilar da Veiga||||al
+Restaurante Casa Capela|mh|||Avenida Avenida 73|4845-067|Vilar da Veiga||||al
+Verde Pinho - AL|mh|||Estrada Admeus 605|4845-061|Vilar da Veiga||||al
+Casa dos Santos - AL|mh|||Estrada Nacional EN304 182|4845-028|Rio Caldo||||al
+O Pimpão - AL|mh|||Rua Chã da Ermida 190|4845-070|Vilar da Veiga||||al
+Villa do Homem|mh|||Estrada Igreja 161|4840-130|Souto||||al
+Casa de Pichoses - AL|mh|||Estrada Paredes Rua 2 nº7 7||Rio Caldo||||al
+Residencial Freitas|mh|||1ª Rua Arruamento 41|4845-064|Vilar da Veiga||||al
+Quinta da Carvalha|mh|||1ª Rua Arruamento CCI112|4845-023|Rio Caldo||||al
+Residencia Iris|mh|||Calçada do Carreto 40|4845-070|Vilar da Veiga||||al
+Residência Ribeiro|mh|||Travessa Miguel Torga 48|4845-067|Vilar da Veiga||||al
+VALE DE AZEREIROS|mh|||1ª Rua AVª. Manuel Gomes de Almeida 83|4845-067|Vilar da Veiga||||al
+Augusta & Teixeira, Lda|mh|||1ª Rua Arruamento 43|4845-063|Vilar da Veiga||||al
+Aparthotel Gerês|mh|||1ª Rua Arruamento 5|4845-075|Vilar da Veiga||||al
+Hospedaria Eufémia Espada|mh|||1ª Rua Arruamento 29|4845-081|Vilar da Veiga||||al
+Casa do Criado|mh|||1ª Rua  Arruamento 207|4845-072|Vilar da Veiga||||al
+Casa Sao Bernardo de Claraval|mh|||Praça Praça Basilica de São Bento da Porta Aberta 24|4845-028|Rio Caldo||||al
+PEDRA BELA|mh|||Rua Manuel Gomes de Almeida 86|4845-067|Vilar da Veiga||||al
+Selina Gerês|ah|||Zona  Lugar de Cubos ou Pereiró 210|4845-076|Vilar da Veiga||||al
+Serrana Gerês Inn|mh|||Avenida da Assureira 826|4845-064|Vilar da Veiga||||al
+Casa da Piscina / Tea Pool House|mh|||Rua Rua Alminhas do Canhoto 1545|4845-025|Valdosende||||al
+Casa da Rocha / Rock House|mh|||Rua Cachoeira 727|4845-023|Rio Caldo||||al
+Mélita Guesthouse|mh|||Travessa Admeus de Cima 88|4845-061|Vilar da Veiga||||al
+RESIDENCIAL VIDOEIRO|mh|||Rua do Vidoeiro 36|4845-081|Vilar da Veiga||||al
+CASA DA AVÓ CUSTÓDIA|mh|||Rua Geira 351|4840-030|Campo do Gerês||||al
+GERÊS MOUNTAIN VIEW GUESTHOUSE|mh|||Travessa de Arnaçó 44|4845-063|Vilar da Veiga||||al
+Alojamento Local Gerês|ap|||1ª Rua Arruamento 5|4845-075|Vilar da Veiga|1te|2m5|m|al
+The River’s Whisper|ap|||Avenida Avenida Manuel Francisco da Costa 101 G 1º Esq|4845-067|Vilar da Veiga|1qv|2ll|m|al
+Gêres River Apartment|ap|||Largo  da Batoca 3 1º Cent Tras|4845-067|Vilar da Veiga|1tc|2mf|m|al
+Afonso's House|mr|||1ª Rua  Arruamento 205|4845-070|Vilar da Veiga|1oi|2ke|m|al

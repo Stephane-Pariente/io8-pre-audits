@@ -1,4 +1,5 @@
 @pcinfaes|40.9|-8.4|pt|Cinfães
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Douro Hotel Porto Antigo|h|4|20|Rua do Cais, n 675|4690-423|Oliveira Do Douro|1gv|2h5
 Casa de Montemuro|th||10|Quinta do Paço - Travassos|4690-067|Cinfães|19f|2g3
 Casa Altamira|th||8|Lugar da Lavra- Altamira, Espadanedo|4690-106|Espadanedo|1er|1jg
@@ -39,3 +40,6 @@ Casa de Ferreira|ch||||||1b6|23v|mo
 Estradas Do Douro II|cp|||RUA DE TAROUQUELA Nº3380|4690-722|Tarouquela|1d8|1kt|m
 Ecocentro de Cinfães|ap||||||1fn|2ac|mo
 Parque de Campismo de Mourilhe|cp|3||Lugar de Mourilhe|4690-550|São Cristóvão De Nogueira|1fi|25a|m
+Varanda|mh|||1ª Rua Rua General Humberto Delgado 22|4690-030|Cinfães||||al
+Quinta das Regadinhas|mh|||1ª Rua Quinta de Regadinhas|4690-583|Cinfães||||al
+Casa das Pereiras|mr|||1ª Rua Pereiras|4690-600|São Cristóvão de Nogueira|1aq|22p|m|al

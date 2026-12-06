@@ -1,4 +1,5 @@
 @pfundao|39.9|-7.7|pt|Fundão
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Alambique - Hotel Resort & SPA|h|4|195|Rua Cidade da Covilhã, nº 88|6230-463|União Das Freguesias De Fundão, Valverde, Donas, Aldeia De Joanes E Aldeia Nova Do Cabo|220|1l4
 Hotel Príncipe da Beira|h|4|63|EN 18, KM 63.5 - SITIO MARIA NEGRA|6230-172|União Das Freguesias De Fundão, Valverde, Donas, Aldeia De Joanes E Aldeia Nova Do Cabo|1qx|1pm
 Hotel Samasa Fundão|h|3|50|Rua Vasco da Gama|6230-375|União Das Freguesias De Fundão, Valverde, Donas, Aldeia De Joanes E Aldeia Nova Do Cabo|1ui|1jx
@@ -19,7 +20,7 @@ Quinta Ponte da Capinha|ag||7|Estrada Municipal do Salgueiro|6230-145|Capinha|29
 Quinta das Oliveiras|ag||6|Insuas, Estrada da Peroviseu, 77, Valverde|6230-801|União Das Freguesias De Fundão, Valverde, Donas, Aldeia De Joanes E Aldeia Nova Do Cabo|228|1sc
 Solar dos Caldeira e Bourbon|cc||6|Largo da Igreja-Zebras|6230-513|Orca|y8|2cw
 Caia House|mh||5|Rua do Carvalho 7|6230-900||1wt|58|o
-Casa da Avó Amália|mh||5|Ua Nossa Senhora do Livramento|6186-125||1a9|-rk|o
+Casa da Avó Amália|mr||5|Ua Nossa Senhora do Livramento|6186-125||1a9|-rk|o
 Chão do Fundo|ag||5|Rua do Chão do Fundo Foreiro|6230-788|União Das Freguesias De Vale De Prazeres E Mata Da Rainha|1m8|22l
 The Bakery Guesthouse|cc||5|Largo do Cavacal 11|6230-180|Fatela|200|22v
 Casa Cova do Barro|cc||4|Rua do Espirito Santo Nº 33|6185-114|União Das Freguesias De Janeiro De Cima E Bogas De Baixo|1b0|-rj
@@ -38,7 +39,18 @@ Quinta da Filhadeira|mh||||||1sw|q0|o
 Quinta da Filhadeira|mh||||||1r4|pv|o
 Refúgio Dos Mauzinhos|ah|||41|||1wf|4w|o
 Rivoli|mh||||||1u8|1jr|o
-Tarouca|mo||||||1ty|1k3|o
+Tarouca|mh||||||1ty|1k3|o
 Fundatur S.A.|cp|3||Quinta do Convento|6230-204|União Das Freguesias De Fundão, Valverde, Donas, Aldeia De Joanes E Aldeia Nova Do Cabo|1se|1ga|m
 Natura Glamping|cp|||Fórneas - Casa do Guarda|6230-040|Alcongosta|1ly|1o0|m
 Parque de Campismo Rural das Lameiras, Silvares|cp|||Estrada Nacional|6230-636|Silvares|1vg|8z|m
+Casa da Eira|mh|||Bairro Bairro Eira 18|6185-127|União das freguesias de Janeiro de Cima e Bogas de Baixo||||al
+ALMartinho|mh|||Estrada Estrada Principal 27|6230-614|Três Povos||||al
+RUSTIC HOUSE FUNDÃO|mh|||Rua Rua João Franco 29|6230-363|União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo||||al
+AL de Manuel Valente Cabeças|mh|||Rua Rua Francisco Dias 14|6230-083|Alpedrinha||||al
+Casa do Visconde|mh|||Rua Rua Espírito Santo 11|6230-002|Alcaide||||al
+Quinta de São Miguel|mh|||Caminho Caminho S.Pedro/ Vale de Canas|6230-481|União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo||||al
+Garden House Fundão - Unidade independente 1º ED|mh|||Praça do Município 30 1º ED|6230-338|União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo||||al
+Garden House Fundão - Unidade independente RC EE|mh|||Praça do Município 30 RC EE|6230-338|União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo||||al
+As Tílias – Homely 46|mh|||Estrada Municipal 46|6830-801|União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo||||al
+Casa do  Silvério - Barroca|mr|||Travessa Travessa da Santa Agonia 2|6230-137|Barroca|1lz|-4x|m|al
+Lagarto Pintado Country Home|mr|||1ª Rua  de São Braz 20|6230-160|Castelo Novo|1da|1l4|m|al

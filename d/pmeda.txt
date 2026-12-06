@@ -1,4 +1,5 @@
 @pmeda|40.7|-7.5|pt|Mêda
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Novo Dia|h|1|24|Av. Gago Coutinho e Sacadura Cabral 457|6430-183|Mêda, Outeiro De Gatos E Fonte Longa|22x|1uf
 Quinta da Bacelada|th||8|Quinta da Bacelada Casa do Redondo, Rua Dr Eurico A. Inocencio|6430-351|Rabaçal|16s|1vd
 Casa da Fidalga|th||6|Largo da Capela|6430-312|Mêda, Outeiro De Gatos E Fonte Longa|1y9|1io
@@ -20,7 +21,8 @@ Casas do Coro_Casa de São Tiago|cc||2|Largo do Coro|6430-081|Marialva|1ns|22g
 Casas do Coro_Casa Suite do Drama|cc||1|Largo do Côro|6430-081|Marialva|1no|22i
 Casas do Coro_Casa da Torre do Relógio|cc||1|Casas do Coro|6430-081|Marialva|1nn|22j
 Casa das Freiras|mh||||||1ns|228|o
-Pensão Nova Era|h||||||21m|1u7|o
+Pensão Nova Era|mh||||||21m|1u7|o
 Auberge de jeunesse (nom non renseigné)|ah||||||21d|28k|mo
 Hôtel (nom non renseigné)|h||||||179|1uu|mo
 Parque de Campismo Municipal  Mêda|cp|||Avenida Professor Adriano Vasco Rodrigues, Lugar da Quinta da Doneguinha|6430-215|Mêda, Outeiro De Gatos E Fonte Longa|22w|1uv|m
+Suite dos Bogalhais|mh|||Largo  dos Bogalhais|6430-081|Marialva||||al

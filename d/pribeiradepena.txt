@@ -1,4 +1,5 @@
 @pribeiradepena|41.3|-8.0|pt|Ribeira de Pena
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pena Park Hotel|h|4|92|Rua do Complexo Turístico de Lamelas, 1|4870-110|União Das Freguesias De Ribeira De Pena (Salvador) E Santo Aleixo De Além-Tâmega|1kq|1j2
 Hotel de Cerva|h|2|10|Feira da Lomba|4870-045|União Das Freguesias De Cerva E Limões|1bd|13b
 Residencial "O Montanhês"|mo||29|Rua das Botelhas 30|5000-506||-1c|1wc|o
@@ -16,3 +17,9 @@ Vila Real Loft 360º|ap||5|Rua Miguel Torga 21|5000-524||-z|1y0|mo
 Era Uma Vez Apartment|ap||3|Rua Marechal Teixeira Rebelo 61|5000-525||-y|1y5|mo
 Casa da Varanda Verde|ap|||Rua Marechal Teixeira Rebelo 57|5000-525||-y|1y5|mo
 Chalet (nom non renseigné)|ch||||||1ue|1j3|mo
+BAÍA DE GIESTAS|mh|||Rua Rua Penaformosa de Baixo 6|4870-051|União das freguesias de Cerva e Limões||||al
+Casa dos Codessos|mh|||Estrada Estrada Principal 6|4870-218|Santa Marinha||||al
+COLMEIA|ah|||Largo Largo Feira 4|4870-129|União das freguesias de Ribeira de Pena (Salvador) e Santo Aleixo de Além-Tâmega||||al
+Casa Vale do Lourêdo|ah|||Estrada Nacional  206|4870-110|União das freguesias de Ribeira de Pena (Salvador) e Santo Aleixo de Além-Tâmega||||al
+Exclusive Pena Rio|mh|||Beco do Pereiro 10|4870-126|União das freguesias de Ribeira de Pena (Salvador) e Santo Aleixo de Além-Tâmega||||al
+Casas do Caminho Velho|mr|||Cantinho Cantinho do Caminho Velho 14|4879-111|União das freguesias de Ribeira de Pena (Salvador) e Santo Aleixo de Além-Tâmega|1pp|1ly|m|al

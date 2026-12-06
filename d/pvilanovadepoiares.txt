@@ -1,4 +1,5 @@
 @pvilanovadepoiares|40.1|-8.5|pt|Vila Nova de Poiares
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa Da Lomba Velha|ag||6|Rua da Lomba Velha, n.º 36 - Vila Nova de Poiares|3350-116|Poiares (Santo André)|wg|1qf
 Casa de Campo de Soutelo|cc||5|Casa de Campo de Soutelo - Soutelo|3350-025|Arrifana|zt|1hf
 Casa de Coco|cc||3|Rua da Vinha Morta - Santa Maria|3350-011|Arrifana|xj|1rn
@@ -6,3 +7,7 @@ Quinta no Pinhal|cc||2|Pereiro de Baixo|3350-094|Poiares (Santo André)|vb|1pt
 PortuCampo|mh||||||xd|1nm|o
 Casa nas serras|ch||||||xv|1rf|mo
 Magnolia House|ch||||||xk|1ny|mo
+Casa de Hospedes "Dona Elvira"|mh|||Zona Entroncamento|3350-087|Poiares (Santo André)||||al
+9Arches|mh|||Largo Largo da Capela 1|3350-213|São Miguel de Poiares||||al
+Dom Dinis|mh|||Travessa Travessa Areias 5|3350-087|Poiares (Santo André)||||al
+Quinta do Lameiro|mh|||Rua Rua Lameiros 48|3350-206|São Miguel de Poiares||||al

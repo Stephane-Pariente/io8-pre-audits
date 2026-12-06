@@ -1,4 +1,5 @@
 @pbeja|37.7|-8.2|pt|Beja
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Beja Parque Hotel|h|4|103|Rua Francisco Miguel Duarte, 1|7800-510|União Das Freguesias De Beja (Santiago Maior E São João Baptista)|2e8|2ie
 Holiday Inn Beja|h|4|95|Rua de Lisboa, n.º 60|7800-316|União Das Freguesias De Beja (Santiago Maior E São João Baptista)|2gf|2k6
 Hotel Vila Galé Nep Kids|h|4|80|Herdade da Figueirinha, Santa Vitória|7800-730|União Das Freguesias De Santa Vitória E Mombeja|1f8|19b
@@ -21,7 +22,7 @@ Monte da Lapa|ag||7|Herdade da Lapa - Apartado 6022 EC Pax Júlia|7800-631|Cabe�
 Agro-turismo Xistos|ag||6|Herdade Monte da Ponte|7800-760|União Das Freguesias De Albernoa E Trindade|154|2jz
 Casa do Roxo|cc||6|Rua Grande N.º 41|7800-731|União Das Freguesias De Santa Vitória E Mombeja|1lz|16m
 Casa dos Grous|cc||6|Herdade dos Grous - Albernoa|7800-001|União Das Freguesias De Albernoa E Trindade|1ef|1ww
-Rosa do Campo - Casa da Avó|cc||6|Rua do Poço da Aldeia, n.º 3|7800-771|União Das Freguesias De Trigaches E São Brissos|307|1rc
+Rosa do Campo - Casa da Avó|cc||6|Rua do Poço da Aldeia, n.º 3|7800-771|União Das Freguesias De Trigaches E São Brissos|307|1rc|
 Rosa do Campo - Casa do Tio João|cc||5|Rua do Caminho da Fonte,8|7800-771|União Das Freguesias De Trigaches E São Brissos|307|1rb
 Monte Serafim|cc||4|Monte Serafim, Prolongamento da Rua Marquês de Pombal, s/n|7800-631|Cabeça Gorda||
 Monte do Pantaleão|ag||4|Horta do Pantaleão|7800-611|Baleizão|2it|3l9
@@ -40,3 +41,19 @@ Pousada de São Francisco|h|||Largo D. Nuno Álvares Pereira|7800-018||2eu|2mf|o
 Residência Rosa do Campo|h|||Rua da Liberdade 12|7800-462||2f6|2ku|o
 Vale de Camelos|mh||||||v2|2jg|o
 Parque de Campismo de Beja|cp|||AV. VASCO DA GAMA|7800-397|União Das Freguesias De Beja (Santiago Maior E São João Baptista)|2dd|2lu|m
+Hospedaria Dona Maria|mh|||Largo Largo Dom Nuno Álvares Pereira 12|7800-018|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Beja hostel 2|ah|||Rua Rua Sembrano 71|7800-487|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Hospedaria Santa Maria|mh|||Rua Rua Casa Pia|7800-144|União das freguesias de Beja (Salvador e Santa Maria da Feira)||||al
+Mercearia Grande|mh|||Largo Largo Catarina Eufémia 2|7800-601|União das freguesias de Albernoa e Trindade||||al
+Quinta do Castelo|mh|||Quinta  Quinta do Castelo|7800-688|União das freguesias de Salvada e Quintos|1v8|3kr||al
+Casa do Zuca|mh|||Estrada Nacional Estrada Nacional 121 81|7800-859|Beringel||||al
+ALJANA GUEST HOUSE|ah|||Rua Rua Doutor Aresta Branco 1|7800-310|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Casa do Sembrano|mh|||Rua Rua Sembrano 92|7800-487|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+A Estalagem|mh|||Rua Rua General Teófilo da Trindade 140|7800-316|União das freguesias de Beja (Salvador e Santa Maria da Feira)||||al
+CASA DA AVÓ|mh|||Rua Rua Almirante Cândido dos Reis 22|7800-445|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Casa Maria Victória|mh|||Rua Pedro Victor 8|7800-068|União das freguesias de Beja (Salvador e Santa Maria da Feira)||||al
+Guest House Stories|ah|||Rua Doutor Afonso Costa 24|7800-496|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Casa Amarela|mh|||Rua Tenente Valadim 7|7800-073|União das freguesias de Beja (Salvador e Santa Maria da Feira)||||al
+Jardim|mh|||Rua Alexandre Herculano 59|7800-030|União das freguesias de Beja (Salvador e Santa Maria da Feira)||||al
+AL Porta|mh|||Largo de Santo Amaro 3|7800-263|União das freguesias de Beja (Santiago Maior e São João Baptista)||||al
+Herdade da Mingorra|mr|||Quinta Herdade|7800-761|União das freguesias de Albernoa e Trindade|1gy|25f|m|al

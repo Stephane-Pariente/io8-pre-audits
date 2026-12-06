@@ -1,4 +1,5 @@
 @pfigueirodosvinhos|39.8|-8.4|pt|Figueiró dos Vinhos
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Rota Malhoa|h|2|12|Rua Major Neutel de Abreu|3260-427|União Das Freguesias De Figueiró Dos Vinhos E Bairradas|rt|vx
 Hotel Rural Solar das Freiras|hr|3|11|Rua Dr. Manuel Vasconcelos, nº7|3260-423|União Das Freguesias De Figueiró Dos Vinhos E Bairradas|sm|y0
 Quintinha do Casal Ruivo|cc||5|Casal Ruivo - Aguda|3260-032|Aguda|ul|es
@@ -7,6 +8,21 @@ Quinta do Sobral - O Solar|cc||4|Rua Principal - Porto Douro|3260-342|União Das
 Casa Ouro|ag||3|Rua Principal - Porto Douro, Figueiró dos Vinhos|3260-342|União Das Freguesias De Figueiró Dos Vinhos E Bairradas|pl|zl
 Casa Brigitte|cc||2|Rua Principal - Porto Douro|3260-342|União Das Freguesias De Figueiró Dos Vinhos E Bairradas|pz|101
 Vale das Cupulas|ag||1|Douro|3260-323|União Das Freguesias De Figueiró Dos Vinhos E Bairradas|nc|zm
-Paris|h||||||ux|zk|o
-Quinta Batista|mh||||||48|ba|o
+Paris|mh||||||ux|zk|o
+Quinta Batista|mr||||||48|ba|o
 Parque de Campismo da Foz de Alge|cp|3||Foz de Alge|3260-091|Arega|7d|z6|m
+TOWER CC|mh|||Rua Rua Doutor Manuel Simões Barreiros 25 1º|3260-424|União das freguesias de Figueiró dos Vinhos e Bairradas||||al
+Casa da Aldeia|mh|||Rua Barroca 8|3260-302|União das freguesias de Figueiró dos Vinhos e Bairradas||||al
+Palacium|mh|||Rua Teófilo Braga 85|3260-407|União das freguesias de Figueiró dos Vinhos e Bairradas||||al
+Sobrado das Marias|mh|||Rua da Torre 20|3260-430|União das freguesias de Figueiró dos Vinhos e Bairradas||||al
+O CANTO|ah|||Rua Doutor José Martinho Simões 94|3260-421|União das freguesias de Figueiró dos Vinhos e Bairradas||||al
+Solar do Zêzere|mr|||1ª Rua  Rua do Rio|3260-090|Arega|8f|xi|m|al
+Casa Faria|ap|||1ª Rua  Rua Principal|3260-090|Arega|83|xo|m|al
+BRAS CURADO CENTER|mr|||Rua  Principal|3260-052|Aguda|ts|mf|m|al
+Casa da Milhariça|mr|||Rua  Principal|3260-337|União das freguesias de Figueiró dos Vinhos e Bairradas|t9|rf|m|al
+Casa do Moinho Novo|mr|||Rua Principal|3260-000|Campelo|1c7|yr|m|al
+Moinho das Fragas|mr|||Rua Principal|3260-030|Aguda|w5|n1|m|al
+Casa Branca|mr|||Rua  Principal|3260-050|Aguda|zq|mm|m|al
+Casa do Olival|mr|||Zona Olivais|3260-415|União das freguesias de Figueiró dos Vinhos e Bairradas|rq|xh|m|al
+Quinta do Cabeço- alojamento local|mr|||Quinta Quinta do Cabeço|3260-402|União das freguesias de Figueiró dos Vinhos e Bairradas|td|106|m|al
+Vivenda Walters-Diaz|mr|||Rua  Lugar de Almofala de Cima|3260-024|Aguda|tn|fe|m|al

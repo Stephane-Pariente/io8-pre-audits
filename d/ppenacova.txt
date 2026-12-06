@@ -1,4 +1,5 @@
 @ppenacova|40.2|-8.3|pt|Penacova
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Jasmine|th||7|Avenida Dr. Viegas Pimentel, 10|3360-250|União Das Freguesias De São Pedro De Alva E São Paio De Mondego|sc|111
 Hotel Rural Quinta da Conchada|hr|4|10|Quinta da Conchada|3360-316|União Das Freguesias De Oliveira Do Mondego E Travanca Do Mondego|123|n9
 Vale das Maias|cc||9|Rua Vale das Maias, n12, Laborins|3360-250|União Das Freguesias De São Pedro De Alva E São Paio De Mondego|qv|nv
@@ -7,3 +8,8 @@ Casas no Terreiro|cc||5|Largo do Povo n.º 1, Felgar|3360-185|Penacova|cy|ct
 Pensão Avenida|mh|||Avenida Abel Rodrigues da Costa 20|3360-318||jq|4y|o
 Parque de Campismo de Penacova|cp|||ESTRADA DA CARVOEIRA|3360-179|Penacova|ib|5x|m
 Parque de Campismo Municipal de Penacova|cp|3||Rua dos Barqueiros, 2|3360-204|Penacova|m0|8u|m
+Fernando Silva Lopes|mh|||Parque Moinhos da Portela de Oliveira 8|3360-287|Sazes do Lorvão||||al
+Hospedaria Lampião|mh|||Estrada Nacional  nº2 1|3360-172|União das freguesias de São Pedro de Alva e São Paio de Mondego||||al
+Altissima Guesthouse|ah|||Bairro Bairro Cova do Barro 2|3360-173|Penacova||||al
+Moinho do Alecrim|mh|||Rua Nossa Senhora Milagres|3360-078|União das freguesias de Friúmes e Paradela||||al
+Moinho da Alfazema|mh|||Rua Nossa Senhora Milagres|3360-078|União das freguesias de Friúmes e Paradela||||al

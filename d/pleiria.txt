@@ -1,4 +1,5 @@
 @pleiria|39.6|-9.0|pt|Leiria
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B Hotel Leiria Fatima|h|3|120|Rua Quinta do Arco nº 12 - Bairro Ruivo - Leiria|2400-714|União Das Freguesias De Leiria, Pousos, Barreira E Cortes|152|1dt
 Palace Hotel Monte Real|h|4|101|Largo Manuel da Silva Pereira nº 1|2425-041|União Das Freguesias De Monte Real E Carvide|1xw|10t
 Hotel Eurosol Leiria|h|3|97|Rua D. José Alves Correia da Silva|2410-117|União Das Freguesias De Leiria, Pousos, Barreira E Cortes|12s|1gr
@@ -27,14 +28,35 @@ Villas da Fonte - Leisure & Nature|ha|4|6|Rua Central n.º 15 Aroeira|2425-601|M
 Porta 20|ha|2|3|Rua Beatriz Machado, n.º 20|2410-089|União Das Freguesias De Leiria, Pousos, Barreira E Cortes|139|1if
 Hotel Penisular|h|3|60|Rua 28 de Maio 12|||1xg|117|o
 Atlas Hostel|ah||||||147|1h0|o
-Eleven|mo||||||15e|113|o
+Eleven|mh||||||15e|113|o
 Evenia Monte Real|h||||||1xh|11i|o
 Most Art Hostel Leiria|ah||||||131|1iw|o
 Motel Caribe|h||||||uw|17n|o
 Pensão Alergre|h|2||Rua 28 de Maio 27|||1x9|11g|o
 Pransor|h||||||uw|28b|o
 Quinta do Chumbaria|ah||||||1m8|2hx|o
-Residenza Dutzu - Aparthotel Leiria|ap|||Rua Latino Coelho 1|||14g|1hb|o
+Residenza Dutzu - Aparthotel Leiria|mh|||Rua Latino Coelho 1|||14g|1hb|o
 Santa Rita|h|2||Rua de Leiria 35|||1xu|11v|o
 Camping Coimbrão|cp|||Travessa do Gomes 185|2425-452|Coimbrão|||m
 Casa dos Capuchos|ap||||||13s|1ft|mo
+RESTAURANTE ATLÂNTICO DO LIS|mh|||Rua JOSÉ GASPAR 46|2425-458|Coimbrão||||al
+Most Art Boutique Hostel|ah|||Largo Largo Infantaria 7 11A||União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+CABRA VELHA|mh|||Rua Rua Fernão de Magalhães 10|2400-139|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Residencial a Serra|mh|||Rua Rua Central 41 1º|2495-122|União das freguesias de Santa Catarina da Serra e Chainça||||al
+A Room with a View B&B|mh|||Rua Quinta de S. Miguel s/n|2410-170|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Infantaria 7|mh|||Largo da Infantaria 7 22 2º Esq.|2410-111|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Leiria Home & Life|mh|||Rua Rua Oliveiras 24|2415-456|União das freguesias de Marrazes e Barosa||||al
+Monizv|mh|||1ª Rua Rua do regimento de artilharia 4 8.2 2 ESQ|2410-491|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+La Palma Hostel Leiria|ah|||Rua Rua Coronel Artur Paiva 16|2400-102|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Srª da Oliveira - Solar Heritage|mh|||Rua Rua Santíssimo Salvador 1030  S|2410-023|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+CASA DA PALMEIRA|mh|||Rua Rua Francisco Pereira da Silva|2410-105|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Casa do Ti Luís|mh|||Rua Rua Industrias 74|2420-124|Caranguejeira||||al
+Hostel Pia do Urso|ah|||Rua Rua Moinhos|2495-031|União das freguesias de Santa Catarina da Serra e Chainça||||al
+Pedrogão GuestHouse|ah|||Travessa Travessa José Gaspar|2425-458|Coimbrão||||al
+Casa das Andorinhas|mh|||Rua Escola 11|2425-182|Monte Redondo||||al
+LOFT PRESTIGE|mh|||Rua Tenente Valadim 68|2410-190|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+FOREST VILLAS|ah|||Avenida Doutor José Jardim 36|2410-124|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Capuchos Guest House|mh|||Rua Doutor Agostinho Tinoco 23|2400-084|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+Bali Houses|mh|||Rua Maria Graça Lúcio Silva 35 4 D|2400-181|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+GROTA|mh|||Rua das Camarinhas 470|2410-850|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al
+SERVIGUEIRA|mh|||Rua das Regadias 212|2410-850|União das freguesias de Leiria, Pousos, Barreira e Cortes||||al

@@ -1,11 +1,12 @@
 @palcobaca|39.4|-9.3|pt|Alcobaça
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Montebelo Mosteiro de Alcobaça – Historic Hotel|h|5|91|Rua Silvério Raposo, 2|2460-075|União Das Freguesias De Alcobaça E Vestiaria|159|2hh
 Hotel Santa Maria|h|3|74|Rua Dr. Francisco Zagalo n.º 20-22|2460-041|União Das Freguesias De Alcobaça E Vestiaria|14v|2gp
 Your Hotel & Spa Alcobaça|h|4|62|Rua Manuel Rodrigues Serrazina S/N- Fervença|2460-743|União Das Freguesias De Alcobaça E Vestiaria|1b3|2ar
 Real Abadia Congress & Spa Hotel|h|4|32|Rua da Escola, Capuchos|2460-479|Évora De Alcobaça|11p|2m5
 Hotel D. Inês de Castro|h|3|29|Rua Costa Veiga, 44-48|2460-028|União Das Freguesias De Alcobaça E Vestiaria|14s|2i5
 Hotel Concha|h|3|26|Largo Vitorino Frois nº 21/23|2460-684|São Martinho Do Porto|v8|19x
-Hotel Santo António da Baia|h|3|22|Rua dos Bombeiros Voluntários, 7|2460-654|São Martinho Do Porto|vz|1ba
+Hotel Santo António da Baia|h|3|22|Rua dos Bombeiros Voluntários, 7|2460-654|São Martinho Do Porto|vz|1ba|
 Via Marinha|h|2|18|Rua da Cavadinha  1|2445-711|União Das Freguesias De Pataias E Martingança|29o|2mz
 Quinta da Cerca do Colégio|th||12|Rua Dr. Francisco Zagalo, nº 3|2460-041|União Das Freguesias De Alcobaça E Vestiaria|14u|2gv
 Challet Fonte Nova|th||8|Rua da Fonte Nova, nº 8|2460-046|União Das Freguesias De Alcobaça E Vestiaria|14x|2fp
@@ -14,7 +15,7 @@ The Hostel of Alcobaça - B&B|h|3|15|Rua Bernardino Lopes de Oliveira 5|2460-026
 Storytellers Palace|hr|4|11|Rua Capitão Jaime Pinto, nº.6|2460-638|São Martinho Do Porto|v5|19p
 Quinta da Padeira|cc||8|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1aq|2vz
 Casa do Melgaço, Turismo Rural|cc||6|Rua Principal nº19 Ramalhiça|2460-205|Alfeizerão|qq|1qz
-Pátio Do Vale|cc||6|Rua da Escola, N.º 63|2460-358|Cela|qr|1w5
+Pátio Do Vale|cc||6|Rua da Escola, N.º 63|2460-358|Cela|qr|1w5|
 Casa da Piscina|cc||3|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1au|2vz
 Casa da Lenha|cc||2|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1at|2w0
 Casa da Olaria|cc||2|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1at|2vx
@@ -22,8 +23,8 @@ Casa da Avó|cc||1|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1as|2w1
 Casa de Santo António|cc||1|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1ao|2w1
 Casa da Duna|mh||||||rs|15c|o
 Casa de Amor de Thays e Manu dois|h||||||uc|1tx|o
-Hotel Atlântica|h||||||vc|19o|o
-L'Escale au Portugal|mh|||Rua das Covas 38|2460-712||13p|2zb|o
+Hotel Atlântica|mh||||||vc|19o|o
+L'Escale au Portugal|mr|||Rua das Covas 38|2460-712||13p|2zb|o
 Pousada da Juventude de São Martinho do Porto|ah|||E. N. 8|2460||u4|1nc|o
 Quinta do Cidral|ah||||||16t|2ef|o
 Solar da Cerca do Mosteiro|h|||Rua Doutor Francisco Zagalo 3|2460-041||14u|2gv|o
@@ -35,3 +36,457 @@ Paque de Campismo Colina do Sol, Lda|cp|4||Rua Vasco da Gama - Serra dos Mangues
 Parque de Campismo Baía Azul|cp|3||Rua Professor Eliseu, 2|2460-096|São Martinho Do Porto|sx|19u|m
 Silver Coast Glamping|cp|3||Rua Nova - Nº6 - Junqueira|2460-358|Cela|s7|1wv|m
 Vivenda Maria da Naware|ap||||||1re|2vm|mo
+Corações Unidos|mh|||Rua Frei António Brandão 39|2460-047|União das freguesias de Alcobaça e Vestiaria|150|2gi||al
+Hostel Rossio Alcobaça|ah|||Praça 25 de Abril 15|2460-018|União das freguesias de Alcobaça e Vestiaria|155|2gg||al
+Albergaria São Pedro|mh|||Largo Largo Vitorino Fróis 6-7|2460-684|São Martinho do Porto|v8|19u||al
+Guesthouse de Alcobaça|mh|||Avenida Bernardino Lopes de Oliveira 5 - 7 1.º - 2.º|2460-026|União das freguesias de Alcobaça e Vestiaria|14s|2fw||al
+PARQUE DOS MONGES|mh|||Rua Quinta das Freiras 10|2460-089|Évora de Alcobaça|133|2np||al
+O Amável|mh|||Rua São José s/n|2460-642|São Martinho do Porto|sb|1bg||al
+Quinta de S. Vicente|mh|||1º Largo JOSÉ ANTÓNIO 3|2460-721|Aljubarrota|1aq|31x||al
+Pensão Americana|mh|||Rua Rua Dom José Saldanha 2|2460-645|São Martinho do Porto|ur|1a4||al
+COSTA BRAVA - ALOJAMENTO LOCAL|ah|||1ª Rua do Patalum 12|2475-492|Benedita|86|2mw||al
+2603|mh|||Rua Rua José Pereira de Sousa 20|2460-087|Évora de Alcobaça|135|2n3||al
+Albergue da maré|mh|||1ª Rua Principal 17|2460-797|Turquel||||al
+West Bay|mh|||Rua Rua Conde Avelar 75|2460-642|São Martinho do Porto|tv|1ap||al
+Casa São Domingos|mh|||Rua Principal 59|2460-207|Alfeizerão|gn|1hi||al
+ROTA VMF - ALCOBAÇA|mh|||Estrada Nacional 1 101+50  POSTO SUL|2460-713|União das freguesias de Coz, Alpedriz e Montes||||al
+Zira Houses|mh|||Rua 1º de Dezembro 25|2445-022|União das freguesias de Pataias e Martingança||||al
+Cristina Maria Delgado Terêncio|mh|||Rua A 25|2460-612|Aljubarrota||||al
+Casas do Rio Alcobaça|mh|||Rua Manuel Rodrigues Serrazina 6|2460-744|União das freguesias de Alcobaça e Vestiaria||||al
+Casa São Bernardo|mr|||Travessa à Rua de Arouca|2460-080|União das freguesias de Alcobaça e Vestiaria|13k|2he|m|al
+Quinta da Vida Serena|mr|||Rua Principal 115|2460-202|Alfeizerão|pv|1v4|m|al
+Casal Novo do Bom Jesus|mr|||Estrada da Cumeira|2460-699|São Martinho do Porto|12m|1if|m|al
+Casa da Falacha|ap|||Rua Cândido dos Reis 26 2 Direito|2460-637|São Martinho do Porto|v4|18g|m|al
+Casas do Cais|ap|||Rua Cândido dos Reis 26 1 Esquerdo|2460-637|São Martinho do Porto|v4|18f|m|al
+Quinta Antes o Vento|mr|||Rua do Carrasqueiro 140|2460-781|Vimeiro|qs|270|m|al
+Apartamento 78B|ap|||Rua Segrel 78|2445-431|União das freguesias de Pataias e Martingança|2im|1z2|m|al
+Casa Godinho|mr|||Rua Comandante João Ribeiro da Silva 49 1.º|2460-091|São Martinho do Porto|w0|19g|m|al
+Condomínio Costa Prata BL1 2º - 204|ap|||Rua 28 de Maio 204 2º|2460-682|São Martinho do Porto|sv|1ab|m|al
+Casa de Campo|mr|||Rua Cabeça Calva 3|2460-824|União das freguesias de Coz, Alpedriz e Montes|1nl|2q9|m|al
+Alcobaça Hostel / Blue House|mr|||Rua Almirante Cândido dos Reis 11|2460-023|São Martinho do Porto|vf|192|m|al
+Casa Azul|ap|||Rua Comodoro Trindade de Sousa 17 R/C|2460-091|São Martinho do Porto|vs|197|m|al
+Fracção Q|ap|||Rua Manuel Francisco Clérigo  1º Q|2460-666|São Martinho do Porto|w0|1be|m|al
+Casas da Baía|ap|||Rua Mário M.el Félix Martins Pedro 23 2-H|2460-688|São Martinho do Porto|rg|19a|m|al
+PRECOBEL - Projectos e Construções da Benedita, Ld|ap|||Rua Vale de Guisos 28 - D 2º Dir|2460-691|São Martinho do Porto|vn|18b|m|al
+Clérigo 22-AJ|ap|||Rua Rua Manuel Francisco Clérigo|2460-666|São Martinho do Porto|w1|1bd|m|al
+Timothy Arthur Newman|mr|||Rua Dom Afonso Henriques 41|2460-098|São Martinho do Porto|wl|1c5|m|al
+AL - Edifício Clérigo|ap|||Rua Manuel Francisco Clérigo 22 2 A|2460-666|São Martinho do Porto|vz|1be|m|al
+AL Portas da Baía|ap|||Rua Rua Conde Avelar C 3 S|2460-642|São Martinho do Porto|tb|1b2|m|al
+AL - Parque Residence|ap|||Rua Marechal Carmona 3 3º A|2460-667|São Martinho do Porto|v4|1a9|m|al
+AL - Terraço da Baía|ap|||Rua Comandante Alves 15|2460-095|São Martinho do Porto|w6|1b7|m|al
+Casinha d'Alice & Serge|mr|||Azinhaga Pias 8|2460-522|Maiorga|19k|2ly|m|al
+Shell Bay Apartment|ap|||Rua Conde Avelar 1 2 Esq|2460-642|São Martinho do Porto|v3|19y|m|al
+Park Bloco A - 3º C|ap|||Rua Marechal Carmona 3 e 5 3|2460-667|São Martinho do Porto|v2|1a2|m|al
+AL-Terraços da baía 2|ap|||Rua Comandante Alves 16 1 Esquerdo|2460-654|São Martinho do Porto|w4|1b4|m|al
+Andrew Alban Robinson|ap|||Rua 28 de Maio 16 2º Esquerdo|2460-682|São Martinho do Porto|tm|1ah|m|al
+Casa Vitorino's|mr|||Rua Marquês Pombal 12|2460-209|Alfeizerão|ns|1j8|m|al
+Edifício Medros|ap|||Rua Engenheiro Mourão  1 Esquerdo|2460-693|São Martinho do Porto|sn|1ak|m|al
+Casa do Lago|mr|||Rua Barrada 7|2460-352|Cela|12p|20v|m|al
+Casa de Grande|mr|||Beco Comandante Alves 2|2460-095|São Martinho do Porto|wh|1az|m|al
+Philip Michael Chantry|ap|||Travessa 28 de Maio 14 3 Esquerdo|2460-682|São Martinho do Porto|tq|1ah|m|al
+Baía Residence II|ap|||Rua Comandante Alves 18 A R|2460-095|São Martinho do Porto|wa|1b3|m|al
+João Miguel Martins Gomes|mr|||Estrada Nacional 8-5 32|2460-526|Maiorga|1bp|2do|m|al
+Atlântico Golf|ap|||Estrada Nacional 242 ED A2 BL2 3 Frente U|2460-873|São Martinho do Porto|ti|1bj|m|al
+Joaquim Camacho Rebelo|mr|||Estrada Facho Lote 52 r/c|2460-090|São Martinho do Porto|w1|192|m|al
+Bayside|ap|||Travessa 28 de Maio 18 r/c Esquerdo|2460-682|São Martinho do Porto|tk|1ai|m|al
+Casa Boavista|mr|||1ª Rua da Boavista s/n|2460-697|São Martinho do Porto|10e|1cx|m|al
+Paul Alec Evans|mr|||Rua Engenheiro Mourão 38|2460-693|São Martinho do Porto|t5|1aq|m|al
+Falésia do Atlântico, Gestão Imob. e Turística, Lda.|ap|||Rua Vale de Guisos|2460-691|São Martinho do Porto|vk|189|m|al
+Empreendimento Varandas de Santo António|ap|||Rua Vale de Guisos 28 1.º Dt.º -T|2460-691|São Martinho do Porto|vn|18e|m|al
+Casa Grande|mr|||Rua Ginjeiras 14|2460-652|São Martinho do Porto|wc|1ap|m|al
+A casa do avós|mr|||Rua São Martinho 18|2460-197|Alfeizerão|rp|1pd|m|al
+Casas do Bárrio|mr|||Travessa do Norte 20|2460-304|Bárrio|1ah|25l|m|al
+Edifício Marquês de Rio Maior|ap|||Rua Marquês Rio Maior 1 1º F|2460-670|São Martinho do Porto|uu|19v|m|al
+SALLY ANNE CLEMENT|ap|||Rua Comandante Alves 16 1º X|2460-095|São Martinho do Porto|w2|1b5|m|al
+Bayside Resort Fr.A|ap|||Travessa Conde Avelar 4 R/Ch A|2460-682|São Martinho do Porto|ts|1aj|m|al
+Casa Granjamor|mr|||Rua Principal 114|2460-203|Alfeizerão|ki|1nr|m|al
+Quinta Camargue|mr|||Rua Castelo 13|2460-353|Cela|15v|1u5|m|al
+São Martinho 5|ap|||Rua Marquês Rio Maior 2-A 5º Fte. Esq.|2460-670|São Martinho do Porto|uu|19u|m|al
+Casa Amarela|mr|||Rua Frei Fortunato 35 - 37|2460-085|União das freguesias de Alcobaça e Vestiaria|15y|2gu|m|al
+TERRAMINHA-IMOBILIÁRIA, LDA|ap|||Estrada do Facho, Condomínio Gilma Fac Fracção-M 1º M|2460-090|São Martinho do Porto|wx|18j|m|al
+Casas do Cais|mr|||Rua Cândido dos Reis 15/16|2460-637|São Martinho do Porto|ve|190|m|al
+Villa Limão|mr|||Rua Nova 4|2460-358|Maiorga|1ez|2gh|m|al
+Leonor|ap|||Rua Rua António 19 R/Ch Bl.F - E|2460-679|São Martinho do Porto|vo|19b|m|al
+Gary Plested|ap|||Rua Marechal Carmona 3 e 5 R/Ch B|2460-667|São Martinho do Porto|v3|1a5|m|al
+Gary Plested|ap|||Rua 28 de Maio 102 1º A|2460-682|São Martinho do Porto|sz|1ac|m|al
+Caroline Vivien Williams|ap|||Rua Comandante Alves 18|2460-095|São Martinho do Porto|vy|1b6|m|al
+Neville Blair Close|ap|||Travessa Conde Avelar 2 2º drt|2460-642|São Martinho do Porto|tt|1aj|m|al
+Casa Águia|ap|||Rua Rafael Gagliardini Graça 55 1º|2460-648|São Martinho do Porto|vs|1am|m|al
+Adam Lee Taylor|ap|||Rua Comandante Alves 18 2º AA|2460-095|São Martinho do Porto|w0|1b5|m|al
+B&B Vista|mr|||Rua Quinta das Freiras 81|2460-089|Évora de Alcobaça|12p|2mk|m|al
+Felicia Urb. Simão|mr|||Rua Dom João I 34|2460-084|São Martinho do Porto|xg|1d0|m|al
+Patrícia Martin|ap|||Rua Santo António 19 2º-3º Fr. AA|2460-679|São Martinho do Porto|vp|19d|m|al
+Apartamento Relax|ap|||Rua Marechal Carmona 39 2º Frente|2460-667|São Martinho do Porto|vj|1b8|m|al
+Casa da Lagoa de Fora|ap|||Rua Lagoa de Fora 25 1º|2460-099|São Martinho do Porto|t3|1bc|m|al
+Villa San Martin|mr|||Rua Marechal Carmona 24|2460-667|São Martinho do Porto|v7|1an|m|al
+Quinta Vale da Palha|mr|||Quinta Vale da Palha|2460-202|Alfeizerão|rh|1uw|m|al
+Geert Abel N Vermoere|ap|||Rua Conde de Alevar  103 1º Esquerdo|2460-642|São Martinho do Porto|ta|1b1|m|al
+Eric Paul B Verbeken|ap|||Rua Dom José Saldanha  2 4º Esquerdo|2460-645|São Martinho do Porto|ur|1a4|m|al
+Peter Wild|ap|||Rua Dr. Rafael Gagliardini Graça BL G 3.º B|2460-648|São Martinho do Porto|ve|1aj|m|al
+Maria Goréti Mateus de Almeida|ap|||Rua de Santos Antonio  19 r/c F|2460-697|São Martinho do Porto|vp|19c|m|al
+Casa das Conchas|ap|||Rua Conde de Avelar 8 3.º D|2460-642|São Martinho do Porto|ux|1a2|m|al
+Quinta Horta da Rosa|mr|||Rua das Serradas 25|2460-765|Vimeiro|iy|29o|m|al
+Villa Barbosa|mr|||Rua Engº Carlos Augusto Abreu  9|2460-353|Cela|15s|1vf|m|al
+Rute Isabel dos Santos Cação Duarte Coelho|ap|||Rua das Gingeiras  5 1º D|2460-652|São Martinho do Porto|wf|1ar|m|al
+Lisa Karen Abba|ap|||Avenida Marginal - Ed. Infante  26 3.º Direito|2460-096|São Martinho do Porto|u6|1a2|m|al
+Patricia Martin|ap|||Rua Marechal Carmona 5 2º-B|2460-667|São Martinho do Porto|v2|1a3|m|al
+ALAN COLLINS|ap|||Rua 28 de Maio 10 2 ESQ|2460-682|São Martinho do Porto|tu|1ah|m|al
+Maurício dos Santos Neto|mr|||Rua Vasco da Gama 10 r/c|2460-697|São Martinho do Porto|xx|1d3|m|al
+Krisitne Oda Carolina de Wit|mr|||Rua da Castelhana 4|2460-353|Cela|15y|1wn|m|al
+Nigel Charles Gibbon|ap|||Estrada Nacional 242 - Empreendimento Atlantico Golf Edf-B 1º Esq|2460-084|São Martinho do Porto|ti|1bk|m|al
+Quinta das Soizas|mr|||1ª Rua Moinho das Sousas|2460-116|Alfeizerão|sp|1i8|m|al
+Marta Vicente Jorge|ap|||Rua Rua Vale de Guisos 28 r/c - G Esq.º|2460-691|São Martinho do Porto|vn|18c|m|al
+Terrassos da Baía 1|ap|||Rua Comandante Alves 15 1.º X|2460-654|São Martinho do Porto|w4|1b8|m|al
+Apartamento Conde de Rio Maior|ap|||Rua Marechal Carmona 29 Bl. 2. r/c Esq.º|2460-667|São Martinho do Porto|vl|1bb|m|al
+Casa das Uvas|mr|||Rua Vale da Pederneira s/n|2460-687|São Martinho do Porto|s5|1bg|m|al
+Casa de São Martinho|mr|||Rua Engeneiro Mourão Lote 42|2460-873|São Martinho do Porto|t4|1ap|m|al
+Verena Lombardi|mr|||Rua do Lavadouro 1|2460-697|São Martinho do Porto|109|1e4|m|al
+Água Rocha|mr|||Rua da Mãe d'Água  28|2460-697|São Martinho do Porto|zh|1d6|m|al
+Casa Velha Apartamentos|ap|||Rua Miguel Bombarda 34 1|2460-068|União das freguesias de Alcobaça e Vestiaria|14s|2ff|m|al
+Ingmar Hans John Beullens|ap|||Rua Marechal Carmona 48  H|2460-667|São Martinho do Porto|vn|1br|m|al
+Eric Emiel M Monseré|ap|||Rua Marechal Carmona 48  D|2460-667|São Martinho do Porto|vm|1bp|m|al
+Jurgen Etienne Monseré|ap|||Rua Marechal Carmona 50  A|2460-667|São Martinho do Porto|vo|1bu|m|al
+Manfred Meyer|ap|||Avenida Marginal - Edificio Infante I  26 BL 3|2460-096|São Martinho do Porto|u6|1a2|m|al
+Casa dos Mangues|mr|||Estrada da Cumeira|2460-699|São Martinho do Porto|13j|1in|m|al
+ViaMilhazes, Lda.|mr|||Rua Rua SIMÃO 6|2460-715|Aljubarrota|19o|35e|m|al
+T1 - 2B|ap|||Rua Rua República A 2.º  B|2460-097|São Martinho do Porto|ug|1a8|m|al
+T2 - 1.º Dto|ap|||Rua Rua 28 de Maio 18 1.º Dto|2460-682|São Martinho do Porto|tl|1ah|m|al
+T1 - 3.º Dto|ap|||Rua Rua 28 de Maio 10 3.º  Direito|2460-682|São Martinho do Porto|tt|1ah|m|al
+Vintage Mill|mr|||Rua Rua Alcobaça 10|2460-353|Cela|16i|1yn|m|al
+Casa Joana|mr|||Rua Rua Principal 31|2460-487|Évora de Alcobaça|us|2c9|m|al
+Bert Suzanne Frederic Painner|ap|||Rua Rua Carmona 48 r/chão B|2460-667|São Martinho do Porto|vm|1bp|m|al
+My Home for You|mr|||Rua Rua João Ribeiro da Silva 27  A|2460-091|São Martinho do Porto|vt|18x|m|al
+Casa Conceição|mr|||Rua Rua Trás do Forno 1|2460-352|Cela|12m|213|m|al
+Wim Robert Ottvaere|ap|||Rua Manuel Francisco Clerigo  22 3º AH|2460-666|São Martinho do Porto|w1|1bd|m|al
+Carmona G|ap|||Rua Rua Carmona 48 1.º Esq|2460-667|São Martinho do Porto|vn|1bs|m|al
+Casa dos Olivas|mr|||Rua Rua António de Campos 7|2460-031|União das freguesias de Alcobaça e Vestiaria|159|2fu|m|al
+Theresa|ap|||Rua Rua Marechal Carmona 5 - BL F r/ch D|2460-667|São Martinho do Porto|v4|1a8|m|al
+Casa dos Sonhos|mr|||Rua VALINHOS 3|2460-610|Aljubarrota|124|2pe|m|al
+Lídia|ap|||Avenida Avenida Marginal 26 2.º Esq. DH|2460-096|São Martinho do Porto|u5|1a2|m|al
+Casa Olívia|mr|||Rua Quinta da Laranjeira 3|2460-352|Cela|11x|20t|m|al
+Elsa Silva|ap|||Avenida Avenida Marginal 26 2.º Dto|2460-096|São Martinho do Porto|u5|1a2|m|al
+Colina Casa|mr|||Rua Rua Alcobaça|2460-353|Cela|166|1xx|m|al
+Igor|ap|||Avenida Avenida Marginal 26 6.º Dto|2460-096|São Martinho do Porto|u6|1a2|m|al
+São Martinho Beach House|mr|||Rua Marechal Carmona 56|2460-667|São Martinho do Porto|vr|1c1|m|al
+Jacqueline Anne Crawford|ap|||Rua Bombeiros Voluntários 18 3.º AK|2460-654|São Martinho do Porto|vx|1bj|m|al
+Paul Christopher O'donohue|ap|||Rua Santo António 19  C|2460-679|São Martinho do Porto|vp|19b|m|al
+Chalet do Mar|mr|||Rua António Henriques Primo 7|2460-635|São Martinho do Porto|ui|1au|m|al
+Alcobaça Villa|mr|||Largo Largo Freixo 6|2460-391|União das freguesias de Coz, Alpedriz e Montes|1j1|2r5|m|al
+Residence Carmona|ap|||Rua Marechal Carmona 50 1.º D|2460-667|São Martinho do Porto|vo|1bv|m|al
+Canto Azul|mr|||Rua Principal 24|2460-345|Cela|zy|27b|m|al
+Casa da Mina|ap|||Rua da Mina  Cave AM|2445-121|União das freguesias de Pataias e Martingança|29b|1wn|m|al
+Casa da Praia|mr|||Rua Joaquim Martins de Lemos 28|2460-657|São Martinho do Porto|u5|1b4|m|al
+Nélia Romão|ap|||Rua Rafael Gagliardini Graça 31 3.º DA|2460-648|São Martinho do Porto|vg|1ah|m|al
+Casa Ameixa|mr|||Rua Principal 14  B|2460-356|Cela|vm|24c|m|al
+Casa de Férias|ap|||Rua Dr. Rafael Gagliardini Graça B 2.º Dto|2460-648|São Martinho do Porto|vg|1al|m|al
+Luís Rodrigues|ap|||Rua Marechal Carmona 29 1.º Dto - CB|2460-667|São Martinho do Porto|vi|1b6|m|al
+Paradise Valley House|mr|||Rua da Lagoa 25|2460-698|São Martinho do Porto|vt|1hf|m|al
+Apartamento Praia de São Martinho|ap|||Rua Dr. Rafael Gagliardini Graça 31 5.º Esq|2460-648|São Martinho do Porto|vg|1ag|m|al
+Wayne Peter Melia|ap|||Rua Marechal Carmona - Bloco F 5 2.º A|2460-667|São Martinho do Porto|v3|1a4|m|al
+Durval José da Silva Serrão da Veiga|mr|||Rua Professor Eliseu 3|2460-676|São Martinho do Porto|vj|19x|m|al
+Casa Colónia|ap|||Rua Cândido dos Reis 26 1.º F|2460-637|São Martinho do Porto|v3|18c|m|al
+Casa da Praia|mr|||Rua Marechal Carmona 30|2460-667|São Martinho do Porto|v9|1ar|m|al
+Gold and Blues|ap|||Rua Rua Jogral 9-A 1 dto|2445-431|União das freguesias de Pataias e Martingança|2ix|1z1|m|al
+2 Bedroom Apartment|ap|||Rua Marechal Carmona 5 r/chão B|2460-667|São Martinho do Porto|v4|1a7|m|al
+AP 418|ap|||Rua Dr. Rafael Gagliardini Graça 31 4.º|2460-648|São Martinho do Porto|vg|1ag|m|al
+AP 208|ap|||Rua Dr. Rafael Gagliardini Graça 31 2.º|2460-648|São Martinho do Porto|vf|1af|m|al
+Apartamento Palmeiras|ap|||Rua de Santo António 17 - E 1.º Dto|2460-679|São Martinho do Porto|vo|19g|m|al
+Cais|ap|||Rua Cândido dos Reis 1 3.º - 4.º|2460-637|São Martinho do Porto|vg|19i|m|al
+Alto da Maceira|qt|||Alto da Maceira s/n|2460-521|Maiorga|19o|2gm|m|al
+Quinta Nova dos Álinas|mr|||Estrada Estrada do Facho|2460-090|São Martinho do Porto|wi|18q|m|al
+Al S.Martinho|ap|||1ª Rua Lote 2 da Rua Conde Avelar, nº 52 e Travessa Conde Avelar nº 2 2|2460-642|São Martinho do Porto|ty|1al|m|al
+Carrascas 1|mr|||Estrada Nacional Estrada Nacional 14|2460-344|Cela|wg|1vr|m|al
+Stunning 3BR private Villa in historical village|mr|||Estrada Nacional Estrada Nacional 8 42 - -|2460-711|Aljubarrota|1af|2vz|m|al
+Mafalda Sofia Jorge Bernardo|ap|||Travessa Travessa Conde Avelar 2 r/c dto|2460-682|São Martinho do Porto|tt|1aj|m|al
+Costa da Prata|ap|||Rua Rua 28 de Maio 003 r/c Dt|2460-682|São Martinho do Porto|tr|1ah|m|al
+Monte de Santo António|mr|||Estrada Estrada do Facho - Santo António Moínhos|2460-090|São Martinho do Porto|wc|18t|m|al
+Azure|ap|||Estrada do Facho - Gilmafacho III - Fração "M"  1.º|2460-090|São Martinho do Porto|x4|187|m|al
+Apartamento férias|ap|||Rua Marechal Carmona 3 2 B|2460-667|São Martinho do Porto|v3|1a4|m|al
+Andar de São Martinho|ap|||Travessa 28 de Maio 10 3.º Frente|2460-682|São Martinho do Porto|tt|1ah|m|al
+Apartamento Acolhedor|ap|||Avenida Nossa Senhora Vitória Bloco C -1 "AF"|2445-130|União das freguesias de Pataias e Martingança|2bg|1xw|m|al
+Studio Apartment|ap|||Rua Rua Engenheiro Bernardo Vila Nova 39 1|2460-044|União das freguesias de Alcobaça e Vestiaria|15n|2gv|m|al
+CDP -D4|ap|||Rua Marecha Carmona, 14 4|2461-701|São Martinho do Porto|v4|1ae|m|al
+Concha Mar|ap|||Rua Santo António Lote 15 F 2.º Dto - AA|2460-679|São Martinho do Porto|vn|19j|m|al
+Terraços do Atlântico 51|ap|||Rua Santo António 51 1.º Dto - P|2460-679|São Martinho do Porto|w2|18r|m|al
+Casa da Âncora|mr|||Casal José Pequeno 8 D|2460-697|São Martinho do Porto|zk|1e8|m|al
+Casal das Oliveiras|mr|||Rua do Matão 1|2460-479|Évora de Alcobaça|y7|2k2|m|al
+Casa Amarela|ap|||Rua Rua Cândido dos Reis 4 2º Esq.|2460-637|São Martinho do Porto|vh|19a|m|al
+Casa Maria Alegre|mr|||Rua Rua Moçambique 20 1.º|2460-013|União das freguesias de Alcobaça e Vestiaria|146|2ie|m|al
+T2 - Likehome|ap|||Estrada Vale de Guisos 28 - BL C r/chão Esq.|2460-691|São Martinho do Porto|vn|18b|m|al
+Park Residence|ap|||Rua Rua Marechal Carmona 3 - 5 BL F r/chão|2460-667|São Martinho do Porto|v2|1a3|m|al
+Sol, Serra e Mar|mr|||Urbanização Urbanização Quinta Caçapa Lote B|2460-477|Évora de Alcobaça|12i|2gs|m|al
+Casa dos Livros|ap|||Rua Padre Joaquim Pedro 6 2.º Fr "H"|2460-674|São Martinho do Porto|v1|1ad|m|al
+Apartamento Kika|ap|||Rua Rafael Gagliardini Graça 31 3.º Dto|2460-648|São Martinho do Porto|vg|1ag|m|al
+Vivenda Maria de Lourdes|mr|||Rua Professor Adelino Rodrigues da Costa 51|2460-526|Maiorga|1cb|2fk|m|al
+Stunning View Alcobaça/Nazaré Pool|mr|||Rua Nossa Senhora Lourdes 9|2460-070|União das freguesias de Alcobaça e Vestiaria|15p|2fn|m|al
+Casa do Cabeço|mr|||Rua da Azambujeira 162 1 4|2475-012|Benedita|8|2gt|m|al
+Ship|ap|||Estrada Estrada Facho|2460-090|São Martinho do Porto|wr|18h|m|al
+Casa da Serra|mr|||1ª Rua do Moinho|2460-503|Évora de Alcobaça|m0|32i|m|al
+Quinta Nova|mr|||Rua Celeste do Rosário Soares 22 - 23|2460-015|União das freguesias de Alcobaça e Vestiaria|15v|2k8|m|al
+Suite at Andreia's Place|qt|||Rua dos Combatentes No Ultramar Lt 1- BL 1 r/chão esq.|2460-873|São Martinho do Porto|rt|1ad|m|al
+T1 - Mosteiro|ap|||Praça 25 de Abril 79 1.º Dto.|2460-018|União das freguesias de Alcobaça e Vestiaria|15i|2gw|m|al
+Casa Praia da Légua|mr|||Rua Nossa Senhora Vitória 13|2445-112|União das freguesias de Pataias e Martingança|1xl|1t1|m|al
+Studio|ap|||Praça 25 de Abril 79 1.º  Esq.|2460-018|União das freguesias de Alcobaça e Vestiaria|15i|2gx|m|al
+Portugal Apartamento|ap|||Avenida Avenida Marginal 26 O - 1.º Dt.º|2460-096|São Martinho do Porto|u5|1a2|m|al
+Casa São Martinho|mr|||Rua Capitão José Sabino 34|2460-639|São Martinho do Porto|w9|1a1|m|al
+MICHAEL IAN GAUNT|ap|||Travessa 28 de Maio 18 1º Esq|2460-682|São Martinho do Porto|tk|1ai|m|al
+Vivendas da Légua|mr|||Rua Nossa Senhora Vitória 11|2445-112|União das freguesias de Pataias e Martingança|1xm|1t0|m|al
+Pérola do Oeste|ap|||Rua Rua 28 de Maio 10 2 Frente|2460-682|São Martinho do Porto|tw|1ag|m|al
+Vivenda Bombordo|ap|||Rua dos Restauradores 40 r/chão Esq.|2460-677|São Martinho do Porto|w6|19w|m|al
+Vivenda Estibordo|ap|||Rua dos Restauradores 40 r/chão Dto.|2460-677|São Martinho do Porto|w7|19v|m|al
+Faria 1|ap|||Rua António Correia Luz 9 1.º|2445-130|União das freguesias de Pataias e Martingança|2bq|1xq|m|al
+Eugene John Kellet|mr|||Rua João da silva Venceslau - Casal Medros 17 Fr. "B"|2460-873|São Martinho do Porto|s2|1ae|m|al
+Robin Kerry Cecil|ap|||Rua de Santo António 19 -2/-1|2460-697|São Martinho do Porto|vp|19b|m|al
+Casa das Gingeiras|mr|||Rua das Ginjeiras 19|2460-652|São Martinho do Porto|wl|1b1|m|al
+APARTAMENTO S. MARTINHO|ap|||Rua Dom Pedro V 5|2460-646|São Martinho do Porto|vh|19s|m|al
+Vivenda das Rosas|mr|||Rua Comodoro Trindade de Sousa 31|2460-091|São Martinho do Porto|vw|197|m|al
+Conde Avelar|ap|||Rua Conde Avelar 50 2.º D|2460-642|São Martinho do Porto|ty|1am|m|al
+Mark Andrew Elwes Wilson|ap|||Rua Rua Cândido dos Reis 3 G|2460-637|São Martinho do Porto|vh|19b|m|al
+Villa Magnólia|mr|||Casal  da Confeiteira|2460-193|Alfeizerão|k4|1gp|m|al
+Casa do Alecrim|mr|||1ª Rua Sacristão 25|2460-480|Évora de Alcobaça|s0|2p8|m|al
+Quinta da Carrila|mr|||Rua Cabeço do Vento s/n|2460-793|Turquel|lv|2k5|m|al
+Vivenda Marques - Horizontes|mr|||Rua do Moinho 3|2460-196|Alfeizerão|oh|1pq|m|al
+Cais J|mr|||Rua Rua Cândido dos Reis 26 R/C,1,2,3|2460-637|São Martinho do Porto|v4|18f|m|al
+Edificio Infante I|ap|||Avenida Avenida Marginal - Edifício Infante I 26 5 Esq.|2460-096|São Martinho do Porto|u5|1a2|m|al
+MAE HOUSE|mr|||Rua Rua Dom Sancho I 18 B|2460-098|São Martinho do Porto|wp|1bt|m|al
+Terraços da Baía|ap|||Rua Lagoa de Fora 19 2.º C|2460-099|São Martinho do Porto|sx|1bd|m|al
+Casa Verde|mr|||Rua Rua Dom José Saldanha 4|2460-645|São Martinho do Porto|ur|1a3|m|al
+Quinta do Avô Jorge|mr|||Rua da Serradinha 3|2445-715|União das freguesias de Pataias e Martingança|28l|2na|m|al
+Silva's House|mr|||Rua Marechal Carmona 34|2460-667|São Martinho do Porto|ve|1b4|m|al
+Casa Cristina|mr|||Rua de Moçambique 27 1.º A|2460-147|Alfeizerão|rt|1jc|m|al
+Isabella`s World|mr|||Rua Rua Trás do Forno 6|2460-352|Cela|11u|211|m|al
+T3 - Vera Cruz|ap|||Rua Engenheiro Luís Francisco Cavaleiro BL 1 2.º  Esq.|2460-664|São Martinho do Porto|uy|19t|m|al
+T2 Cais|ap|||Rua Cândido dos Reis 30 2.º  Dto.|2460-637|São Martinho do Porto|v0|189|m|al
+Medros I|ap|||Rua Rua Combatentes No Ultramar 1 1 Esq|2460-873|São Martinho do Porto|s5|1b0|m|al
+Beneditas|ap|||Rua Rei Memória 112 2.º  Dto|2475-149|Benedita|7q|2gx|m|al
+Alcôa House|mr|||Rua Casal dos Rosas 2 A|2460-352|Cela|13t|22h|m|al
+Casa Baía|mr|||Rua Cândido dos Reis 24  C|2460-637|São Martinho do Porto|v8|18o|m|al
+Vivenda Hope|mr|||Rua Bartolomeu Dias 48|2460-699|São Martinho do Porto|12r|1h9|m|al
+Casa do Oliveira|mr|||Rua Agostinho de Oliveira 2|2460-197|Alfeizerão|rl|1q3|m|al
+Cister Apartments|mr|||Rua Arouca - Quinta do Telheiro 1 r/chão|2460-080|União das freguesias de Alcobaça e Vestiaria|13i|2i0|m|al
+T2 Duplex Praia Paredes da Vitória|mr|||Rua da Junqueira 6|2445-130|União das freguesias de Pataias e Martingança|2bv|1y1|m|al
+Casa da Praia|ap|||Rua Rua Dr. Rafael Gagliardini Graça, bloco G 10 2 A|2460-648|São Martinho do Porto|v8|1a3|m|al
+A Casinha do Tio|mr|||Rua Joaquim Pereira de Assunção 30|2460-743|União das freguesias de Alcobaça e Vestiaria|171|2dg|m|al
+Du Bois|ap|||Rua Rua João Casimiro Silva 164|2460-310|Bárrio|12v|2ce|m|al
+Facho|mr|||Rua Rua Liberdade 18|2460-663|São Martinho do Porto|w5|1aj|m|al
+antonio levy gomes|ap|||1ª Rua Rua D. José Saldanha 1 1º F|2460-045|São Martinho do Porto|ur|1a5|m|al
+Travessa do Jardim|mr|||Travessa Travessa do Jardim, 5|2445-130|União das freguesias de Pataias e Martingança|2bs|1xu|m|al
+Casa da Avó|mr|||Rua Nossa Senhora da Vitoria 6|2445-130|União das freguesias de Pataias e Martingança|22z|2c6|m|al
+Vivenda Arouca|mr|||Rua Arouca Lote 1  C|2460-080|União das freguesias de Alcobaça e Vestiaria|13j|2hy|m|al
+BAIA AZUL|ap|||2ª Rua Rua do Facho - Alto de Santo António  1º U|2460-679|São Martinho do Porto|vo|18j|m|al
+Apartamento Águas Belas|ap|||Rua das Águas Belas 1  C|2460-632|São Martinho do Porto|uj|1af|m|al
+Cocas House|ap|||Avenida General Humberto Delgado 5 6.º Dto.|2460-052|União das freguesias de Alcobaça e Vestiaria|17b|2hz|m|al
+Toda Chita|ap|||Rua do Castelo 25 r/chão  Dto.|2460-036|União das freguesias de Alcobaça e Vestiaria|15u|2gk|m|al
+Casa Mae|mr|||1ª Rua  Terra Batida 1 R/C|2460-204|Alfeizerão|jo|1fj|m|al
+Casa Branca|mr|||Rua dos Inácios 15|2460-192|Alfeizerão|pr|1o3|m|al
+CASA DE S. MARTINHO|ap|||Rua Rua Marechal Carmona e Rua Dr. Rafael Gagliardini Graça 3 e 5 / 10 2º B|2460-667|São Martinho do Porto|v3|1a6|m|al
+Casa Feliciano|ap|||Rua de Santo António 49 R/Chão Esquerdo|2460-679|São Martinho do Porto|w1|18q|m|al
+Wild Drop|mr|||Rua  Vale Galego 11|2445-121|União das freguesias de Pataias e Martingança|29m|1xk|m|al
+Cantinho da Nocas|mr|||Rua Rua Raínha 30|2460-358|Cela|s6|1yl|m|al
+Casa da Seixeira|mr|||1ª Rua Rua Casal das Hortas 7|2460-713|Aljubarrota|17n|337|m|al
+T3 on Marginal Boulevard SMDP|ap|||Avenida Marginal Lote 26 4.º Esq.||São Martinho do Porto|u6|1a2|m|al
+Casa da Pedra|mr|||Rua  do Mar 3|2460-699|São Martinho do Porto|12b|1ga|m|al
+Moradia 33|mr|||1ª Rua Joaquim Pereira Assunção 33|2460-743|União das freguesias de Alcobaça e Vestiaria|16y|2do|m|al
+Catamaran|ap|||Estrada Estrada Facho|2460-090|São Martinho do Porto|x5|181|m|al
+Beatriz Joaquina Dias Andre|ap|||Rua Rua Marechal Carmona nº 3 2º A|2460-667|São Martinho do Porto|v2|1a2|m|al
+Casa do Freixo|mr|||Largo do Freixo 7|2460-391|União das freguesias de Coz, Alpedriz e Montes|1j1|2r6|m|al
+Apartamento T3|ap|||Rua Marechal Gomes da Costa BL 1 1.º|2460-668|São Martinho do Porto|ui|1aj|m|al
+Beatrice Caroline Francine Guerbois Arditti|mr|||Rua Rua de Simão 8 R/C|2460-711|Aljubarrota|19r|359|m|al
+Vivenda S. Tiago|mr|||Rua Professor Adelino Rodrigues da Costa 27|2460-526|Maiorga|1bl|2f8|m|al
+Casa de Praia|ap|||Rua Conde Avelar 23 2º F|2460-642|São Martinho do Porto|ue|1ae|m|al
+Casa da Ester|mr|||Rua Rua Junqueira 2 A - 16|2445-130|União das freguesias de Pataias e Martingança|2bw|1xz|m|al
+T2 São Martinho Porto|ap|||Calçada Calçada da Glória 5 R/c C|2460-653|São Martinho do Porto|vc|19x|m|al
+Casa de Campo|mr|||1ª Rua Rua de Santa Teresa 24|2460-715|Aljubarrota|19d|353|m|al
+ALAIN ANDRE GEORGES BLOND|ap|||Rua Santo António 19 1 ESQ|2460-679|São Martinho do Porto|vp|19d|m|al
+ALAIN ANDRE GEORGES BLOND|ap|||Rua Dr Rafael Gagliardini Graça 31 6,7 F|2460-648|São Martinho do Porto|vg|1ag|m|al
+APARTAMENTO|ap|||Rua Rua Bombeiros Voluntários 2 3ºDTº  B|2460-654|São Martinho do Porto|vw|1b1|m|al
+Casa Lam An|mr|||Rua  do Mar 1|2460-699|São Martinho do Porto|129|1ga|m|al
+Stone Hall|mr|||Avenida Rainha Santa Isabel 386 1º|2445-207|União das freguesias de Pataias e Martingança|225|2ai|m|al
+BR3-H|ap|||Rua Rua Comandante Alves 14 R/C H|2460-095|São Martinho do Porto|w9|1b3|m|al
+Carvalho Joaquim|mr|||Rua do Campo de Futebol Lote 4|2460-083|São Martinho do Porto|xa|1dh|m|al
+Quintinha do Sol|mr|||Rua Rua Principal|2460-203|Alfeizerão|jq|1nj|m|al
+Bayside 1 r/c Dt.º|ap|||Travessa Conde Avelar 1 r/c Dt.º|2460-642|São Martinho do Porto|ts|1aj|m|al
+Villa Cecile|mr|||Rua Rua Principal 86|2460-195|Alfeizerão|rh|1u3|m|al
+Baia 3 - 3.º AG|ap|||Rua Rua Comandante Alves 14 3.º AG|2460-095|São Martinho do Porto|w9|1b3|m|al
+LEMAIRE|mr|||Rua JOAQUIM PEDRO SOUSA|2460-197|Alfeizerão|s7|1pw|m|al
+Bayside - 12 - 3.º e 4.º Dt.º|ap|||Rua Rua 28 de Maio 12 3 e 4 Dt.º|2460-682|São Martinho do Porto|tq|1ah|m|al
+REFUGIO DA BURINHOSA|mr|||Rua Rua Rainha Santa Isabel 54  A|2445-047|União das freguesias de Pataias e Martingança|2ao|2h2|m|al
+Terraço da Baía|ap|||Rua Luís Francisco Cavaleiro 5 3.º|2460-664|São Martinho do Porto|uz|19t|m|al
+DESMOND EDWARD GRANT|ap|||1ª Rua 28 DE MAIO AF 1.º B|2460-873|São Martinho do Porto|su|1ab|m|al
+Estúdio Concha Azul|ap|||Rua Rua Rafael Gagliardini Graça 31 3º|2460-648|São Martinho do Porto|vg|1af|m|al
+FERREIRA´S OCEAN VIEW|ap|||Rua de santo antonio 55 rch dto|2460-679|São Martinho do Porto|w5|18r|m|al
+BR3-AA|ap|||Rua Rua Comandante Alves 14 2 AA|2460-095|São Martinho do Porto|w7|1b3|m|al
+Casa Boavista|mr|||1ª Rua Rua João Casimiro da Silva 13  EE|2460-308|Bárrio|14a|28z|m|al
+Gralha Mar Fração G|ap|||Rua Rua Marechal Carmona 2 2 A|2460-667|São Martinho do Porto|v1|1a2|m|al
+Gralha Mar Fração DV|ap|||Rua Rua Rafael Gagliardini Graça 31 4º DV Ap 401|2460-648|São Martinho do Porto|vg|1ah|m|al
+Ilona|mr|||Rua Rua Dom João I 30|2460-084|São Martinho do Porto|xh|1cz|m|al
+SOLAR|ap|||Rua 28 de Maio 14 2 Esq|2460-682|São Martinho do Porto|tp|1ah|m|al
+Nuno Filipe Grilo Nobre Marques|mr|||Rua Rua Norte 7|2460-672|São Martinho do Porto|vj|1ag|m|al
+Totalista|ap|||Rua Rua Marechal Carmona 14 2 L1|2460-667|São Martinho do Porto|v4|1ad|m|al
+Lourenco´s Bay|ap|||Rua José EStevão Magalhães  11 2 esq|2460-662|São Martinho do Porto|v8|19q|m|al
+Catarina Estrelinha|ap|||Rua 28 de Maio Bloco 2 2.º|2460-682|São Martinho do Porto|u0|1ag|m|al
+ALOJAMENTO SAMOT I|mr|||Rua Rua Frei Fortunato 27|2460-085|União das freguesias de Alcobaça e Vestiaria|15y|2gu|m|al
+ALOJAMENTO SAMOT II|mr|||Rua Rua Frei Fortunato 24|2460-085|União das freguesias de Alcobaça e Vestiaria|15v|2gw|m|al
+Nice View Apartment|ap|||Avenida Marginal 26 N  7º Dtº|2460-096|São Martinho do Porto|u5|1a2|m|al
+Apartamento|ap|||Rua Rua Comandante Alves 15 2º AL esquerdo|2460-095|São Martinho do Porto|w7|1b7|m|al
+EDIFICIO CONDE|ap|||Rua MARECHAL CARMONA - EDIFICIO CONDE RIO MAIOR 39 3 ESQ|2460-656|São Martinho do Porto|vk|1b9|m|al
+MyHome|ap|||Rua Rua Comandante Alves 18 r/c Fração I|2460-669|São Martinho do Porto|w1|1b5|m|al
+Casa Godinho|ap|||Rua Conde Avelar 8 1.º A|2460-642|São Martinho do Porto|ux|1a2|m|al
+Carmonas 32 Hill|mr|||Rua Rua Outeiro 32|2460-673|São Martinho do Porto|vo|1ai|m|al
+MONTE TEO|mr|||Rua Rua Poço Negro 8-B|2460-359|Cela|w8|27c|m|al
+Apartamento na Praia|ap|||Rua Vale Galego 6 r/chão Dto.|2445-121|União das freguesias de Pataias e Martingança|29n|1xj|m|al
+Casa Grande de Vale Ventos|mr|||Estrada Estrada Casal de Vale de Ventos|2460-820|Turquel|hv|31o|m|al
+Casa das Fontainhas|mr|||1ª Rua das Fontainhas s/n|2460-617|Aljubarrota|ye|2vd|m|al
+Totalista|ap|||Rua Rua Marechal Carmona 29 1º Dtº|2460-667|São Martinho do Porto|vj|1b7|m|al
+Casa O Futuro|mr|||Rua Rua Lagoa 41|2460-484|Évora de Alcobaça|xt|2bg|m|al
+DELPHINE|ap|||Rua Cândido dos Reis 2 RC C|2460-637|São Martinho do Porto|vh|19e|m|al
+Vivenda Mesquita|mr|||Rua Rua Campo de Futebol 14|2460-083|São Martinho do Porto|xw|1d8|m|al
+GAUTHEY|mr|||Beco 11 DE NOVEMBRO 3|2460-743|União das freguesias de Alcobaça e Vestiaria|18d|29e|m|al
+Beach Eco Home|ap|||Rua Rua Dom Diniz, Lote - C  34 3º Esq.|2445-130|União das freguesias de Pataias e Martingança|2b7|1yt|m|al
+Apartamento Mobilado para Turistas|ap|||Rua Comandante Alves 18 3 AN|2460-095|São Martinho do Porto|vz|1b5|m|al
+63|ap|||Praça Praça 25 de Abril 63|2460-999|União das freguesias de Alcobaça e Vestiaria|15g|2gs|m|al
+CASA DA ADEGA|mr|||1ª Travessa TRAVESSA DA QUINTA 10|2460-479|Évora de Alcobaça|10a|2l6|m|al
+Casa da Eira|mr|||Rua dos Restauradores 10  Fr. "J"|2460-677|São Martinho do Porto|vx|1a7|m|al
+AL Vale do Paraíso|mr|||Rua Rua Arieira 4|2460-698|São Martinho do Porto|v7|1hr|m|al
+Alojamento Baía|ap|||Travessa Travessa António Henriques Primo 2 0|2460-635|São Martinho do Porto|ud|1av|m|al
+Casa Valvida|mr|||Rua Rua dos Milagres 3|2460-358|Cela|qq|1wb|m|al
+Casa da Encosta do Sol|qt|||Rua Rua Bela Vista 6|2475-103|Benedita|70|2ez|m|al
+Casa Branca|mr|||Rua  Cabeço do Trigo s/n|2460-764|Vimeiro|m4|219|m|al
+Casa Gemeos|mr|||Rua Rua Principal|2460-719|Aljubarrota|1b9|309|m|al
+Rosa|ap|||Rua Rua do Centro de Saúde 5 1º Esq|2460-685|São Martinho do Porto|u8|1b9|m|al
+Apartamento T4|ap|||Avenida Avenida Professor Engenheiro Joaquim Vieira Natividade 37 RC Dto|2460-071|União das freguesias de Alcobaça e Vestiaria|16f|2hb|m|al
+Casa do Pomar|mr|||Rua Rua do Arneiro|2460-110|Alfeizerão|pp|1jz|m|al
+Duque de Loulé 1 C|ap|||Rua Rua Conde Avelar 2 1 C|2460-642|São Martinho do Porto|v1|19x|m|al
+Casa Duas Artes|mr|||Rua Rua Casal São José 9|2460-827|União das freguesias de Coz, Alpedriz e Montes|1nr|2ow|m|al
+Paraíso|ap|||Rua Rua António Henriques Primo 6  R/C C|2460-635|São Martinho do Porto|ue|1as|m|al
+Quarportugal|ap|||Rua Rua Comandante Alves 18 2 AB|2460-095|São Martinho do Porto|vy|1b6|m|al
+M10 3.Esq|ap|||Rua Rua Conde Avelar 10 3 Esq|2460-642|São Martinho do Porto|uu|1a4|m|al
+Casa da Tia Dulce|mr|||Rua Rua Serradas 2|2445-115|União das freguesias de Pataias e Martingança|21m|2td|m|al
+Sunset|ap|||Rua Rua Comandante Alves 18 2.º AA|2460-095|São Martinho do Porto|w0|1b5|m|al
+PAUL CLEMENS|ap|||Rua Rua Conde Avelar 103|2460-642|São Martinho do Porto|tb|1b1|m|al
+Casal Andorinha I|ap|||Rua Rua Juncal 2|2460-697|São Martinho do Porto|110|1fq|m|al
+Apartamento T1|ap|||Estrada Estrada Vale de Guisos 28 R/C Esq|2460-691|São Martinho do Porto|vn|18d|m|al
+Casa dos Terraços|ap|||Rua Rua Conde Avelar 21 RC Esqº|2460-642|São Martinho do Porto|ul|1aa|m|al
+PHILIP WILDE|ap|||Rua Rua Manuel Francisco Clérigo 22|2460-666|São Martinho do Porto|vy|1be|m|al
+Saraiva`s Vintage Home|mr|||Rua Rua Luís de Camões Lote F|2460-014|União das freguesias de Alcobaça e Vestiaria|172|2hy|m|al
+NODET|ap|||Rua Rua Marechal Carmona 5 1 D|2460-667|São Martinho do Porto|v3|1a7|m|al
+Elena|ap|||Rua Rua Marechal Carmona 5 3.C Bloco F|2460-667|São Martinho do Porto|v4|1a8|m|al
+Casa Artesanato|ap|||Rua Rua Afonso Albuquerque 12|2460-020|União das freguesias de Alcobaça e Vestiaria|15z|2ih|m|al
+Quinta dos Casais|mr|||Estrada Estrada Bom Jesus|2460-699|São Martinho do Porto|12h|1i4|m|al
+Casa Baía|ap|||Rua Rua Conde Avelar 23|2460-642|São Martinho do Porto|uf|1ae|m|al
+HOSTSPOT|ap|||Rua Rua Marechal Carmona LT 33 Bloco 4 3 Dto|2460-667|São Martinho do Porto|vk|1b8|m|al
+Costa de Prata|ap|||Estrada Estrada Medros 004 Rc|2460-873|São Martinho do Porto|rg|1a0|m|al
+Duque de Loulé 2 I|ap|||Rua Rua Conde Avelar 2  I|2460-642|São Martinho do Porto|v1|19y|m|al
+Casa da Ferraria|mr|||Rua Rua André 3 A|2445-087|União das freguesias de Pataias e Martingança|24b|2gs|m|al
+Casa da Praia|ap|||Rua Rua Dom Diniz 16  Esq.|2445-130|União das freguesias de Pataias e Martingança|2bf|1yb|m|al
+Ana Rita|mr|||Praceta Praceta José Mourão 19|2460-693|São Martinho do Porto|t0|1aw|m|al
+Casa da Aldeia|mr|||Estrada Estrada Casal do Rei 1|2460-712|Aljubarrota|13t|2zv|m|al
+Casa Rosa|mr|||Rua Rua Marechal Carmona 22|2460-667|São Martinho do Porto|v7|1am|m|al
+Baías II|ap|||Rua Rua Marquês Pombal 18 R/C|2460-669|São Martinho do Porto|vt|1ad|m|al
+Felicidade|ap|||Rua Rua Rafael Gagliardini Graça 31  FR. EX|2460-648|São Martinho do Porto|vg|1ag|m|al
+Vivenda Ganhão|mr|||Rua Rua Gago Coutinho 37|2460-651|São Martinho do Porto|vo|1a8|m|al
+Graciete|ap|||Rua Travessa 28 de Maio 10 1º F|2460-682|São Martinho do Porto|tv|1ah|m|al
+Apartamento Flor|ap|||Rua Rua Marechal Carmona 5|2460-667|São Martinho do Porto|v4|1a8|m|al
+Moradia muito agradável com piscina|mr|||Rua Rua Cruzeiro 7|2445-324|União das freguesias de Pataias e Martingança|22b|2bo|m|al
+Santos Alojamento|mr|||Avenida Avenida Nossa Senhora Nazaré 74|2445-701|União das freguesias de Pataias e Martingança|26g|2jc|m|al
+ALJDR|ap|||Rua Rua Marechal Carmona 3 e 5|2460-667|São Martinho do Porto|v3|1a5|m|al
+Santo António|ap|||Rua Rua Santo António 45 1º - Esq.º|2460-679|São Martinho do Porto|vy|18o|m|al
+GRALHAMAR|ap|||Rua Rua Rafael Gagliardini Graça 31 1 AS|2460-648|São Martinho do Porto|vg|1ag|m|al
+Quinta do Carmo - Alfazema|mr|||Rua Rua Capela 105|2460-495|Évora de Alcobaça|uz|2bp|m|al
+Ranch Lau et Rie|qt|||Rua  Rua Engenheiro Carlos Augusto Abreu 31|2460-341|Cela|14y|1u2|m|al
+Alojamento das Mós|ap|||Rua Rua Volta das Mós Bloco C R/C|2460-614|Aljubarrota|15x|2qz|m|al
+Quinta do Rosal|mr|||Rua Rua 1º de Maio 39|2460-522|Maiorga|1b6|2n6|m|al
+Alfazema Dourada|ap|||Rua Rua António Henriques Primo 6 1º-A|2460-635|São Martinho do Porto|ue|1as|m|al
+Ross|ap|||Rua Rua Rafael Gagliardini Graça 11 3 B|2460-648|São Martinho do Porto|v9|1a4|m|al
+Ana Luisa Velhinho Costa SPOWART|ap|||Rua Rua Comandante Alves 16 1 T|2460-095|São Martinho do Porto|w3|1b4|m|al
+Casa Da Ana|mr|||Beco Beco Choisa 4|2460-434|União das freguesias de Coz, Alpedriz e Montes|1k7|2ka|m|al
+Castelinho de Santo António|mr|||Rua Rua Santo António 9|2460-679|São Martinho do Porto|vn|19u|m|al
+casa litoral|mr|||Rua Rua Mina do Azeiche 59|2445-354|União das freguesias de Pataias e Martingança|29j|1x3|m|al
+Casa Cardador|mr|||Casal Casal Andrade 97|2460-098|São Martinho do Porto|x5|1bz|m|al
+Golden Bay|ap|||Rua Rua Cândido dos Reis 30 3º esquerdo|2460-637|São Martinho do Porto|v0|188|m|al
+Apartamento para Férias|ap|||Rua Rua Engenheiro Mourão - Edifício Medros Lote 6 2º  Esquerdo|2460-693|São Martinho do Porto|tf|1ar|m|al
+Casa da Pi|mr|||Rua Rua Comandante João Ribeiro da Silva 29 - B|2460-091|São Martinho do Porto|vw|190|m|al
+Casa do Castelo|qt|||Rua Rua Castelo 154|2460-036|União das freguesias de Alcobaça e Vestiaria|15x|2fn|m|al
+EDIFÍCIO GILMAFACHO|ap|||Estrada Estrada Facho F|2460-090|São Martinho do Porto|wr|18i|m|al
+Fundação-AF|ap|||Rua Rua Manuel Francisco Clérigo 22 AF|2460-666|São Martinho do Porto|vy|1be|m|al
+Dacha "As Dunas"|mr|||Rua Rua São José 10|2460-642|São Martinho do Porto|s5|1bg|m|al
+Casa S&S|ap|||Estrada Estrada Facho|2460-090|São Martinho do Porto|wx|18j|m|al
+Nossa Home|ap|||Avenida Avenida Marginal 26 BL2 1º Dto.|2460-096|São Martinho do Porto|u6|1a2|m|al
+Alojamento Local Mirasol|ap|||Rua Rua Bombeiros Voluntários 2 3º DTO B|2460-654|São Martinho do Porto|vw|1b1|m|al
+Moradia Bispo|mr|||Estrada Nacional Estrada Nacional 8 67|2460-614|Aljubarrota|16o|2t3|m|al
+Bay Residence Apartment|ap|||Rua Rua Comandante Alves - Edifício Terraços da Baia 15 1º|2460-654|São Martinho do Porto|w3|1b8|m|al
+CASA PRAIA - PAREDES DE VITÓRIA|ap|||Rua Rua da Capela 31 1º|2445-130|União das freguesias de Pataias e Martingança|27x|2m2|m|al
+Paradise Bay|ap|||Rua Rua Cândido dos Reis 26 E|2460-637|São Martinho do Porto|v3|18c|m|al
+Vila Florida|ap|||Travessa Travessa António Henriques Primo 2 1 DC|2460-635|São Martinho do Porto|ud|1aw|m|al
+Casual House|ap|||Rua Rua Rafael Gagliardini Graça 31 5 GF|2460-648|São Martinho do Porto|vg|1af|m|al
+Casa Martinho|ap|||Estrada Estrada Vale de Guisos 28 1 Direito|2460-691|São Martinho do Porto|vn|18b|m|al
+Bayside Holiday Home|mr|||Rua Rua Engenheiro Mourão 82  Fracção AF|2460-693|São Martinho do Porto|st|1al|m|al
+Casa Grande|mr|||Rua Rua Combatentes 66|2460-830|União das freguesias de Coz, Alpedriz e Montes|1nu|2rj|m|al
+Pé n'areia|ap|||Rua Rua José Estêvão de Magalhães 11 1 DRT|2460-662|São Martinho do Porto|v8|19q|m|al
+Casa Ferreira|ap|||Rua Rua Rafael Gagliardini Graça 31 4 T|2460-648|São Martinho do Porto|vf|1af|m|al
+Quinta Casal da Eva|mr|||Rua Rua Casal da Eva - CCI 1059 1059|2460-608|Aljubarrota|15p|2pa|m|al
+Paraíso do Quim|mr|||Estrada Nacional Estrada Nacional 242 360|2460-630|São Martinho do Porto|zn|1je|m|al
+CASA DO JARDIM|mr|||Estrada Nacional Estrada Nacional 8-6 72|2460-479|Évora de Alcobaça|10k|2lg|m|al
+Casa da Praia|ap|||Estrada Estrada Vale de Guisos 28F r/ch AD|2460-691|São Martinho do Porto|vm|18g|m|al
+Villa Sobreiro|mr|||Rua  Rua da Baroa 11 rc|2460-355|Cela|vu|1zb|m|al
+As Portas da Nazaré|ap|||Estrada Nacional 242 7 fracção E|2460-108|Alfeizerão|rt|1hn|m|al
+Curral e Adega|mr|||1ª Rua  Rua do Ardido 24-A|2460-805|Évora de Alcobaça|r5|2fl|m|al
+Casa do Forno|mr|||Rua Rua do Ardido 24|2460-805|Évora de Alcobaça|r5|2fl|m|al
+PATAIAS|qt|||Rua Rua Fornos de Telha 36|2445-284|União das freguesias de Pataias e Martingança|230|295|m|al
+Bay|ap|||Rua Rua Santo António 19  D|2460-679|São Martinho do Porto|vp|19b|m|al
+Palm Tree|ap|||Rua Rua Santo António 19  B|2460-679|São Martinho do Porto|vp|19d|m|al
+Casa Paredes|mr|||Rua Rua Mina do Azeiche 23 rc viv 3|2445-354|União das freguesias de Pataias e Martingança|29l|1x7|m|al
+Medros|ap|||Rua Engenheiro Mourão 90 1º nº 2 Fracçao L|2460-873|São Martinho do Porto|sh|1ah|m|al
+Alojamento Local|mr|||Rua Rua Principal 22|2460-195|Alfeizerão|lu|1l4|m|al
+Vila Floresta|mr|||Rua Rua Eucaliptos 10 R/C|2460-700|São Martinho do Porto|wt|1dp|m|al
+Casa de Alfeizerão|mr|||Rua Rua 25 de Abril 47|2460-162|Alfeizerão|rt|1i3|m|al
+HC Suite S. Martinho|ap|||Rua Rua Rafael Gagliardini Graça 31 4 423|2460-648|São Martinho do Porto|vh|1ae|m|al
+Casa da Saudade|mr|||Rua Rua Aroeira 20|2445-518|União das freguesias de Pataias e Martingança|26z|1w5|m|al
+O Albuquerque|ap|||Rua Rua Afonso Albuquerque 17 5º Esquerdo|2460-020|União das freguesias de Alcobaça e Vestiaria|15y|2ia|m|al
+Maria de Fátima Rodrigues Marques|mr|||Rua Rua Pinheiro Manso 1|2460-206|Alfeizerão|oc|1t2|m|al
+Monte do Facho|ap|||Rua Rua Cândido dos Reis 26 R/C C|2460-637|São Martinho do Porto|v4|18f|m|al
+Casa Valado de Santa Quitéria|mr|||Rua Rua 5 de Outubro 12  Fracção B|2460-207|Alfeizerão|ib|1l5|m|al
+San Martin GuestHouse|ap|||Rua Rua Sacadura Cabral 12 R/C E/Fração C|2460-678|São Martinho do Porto|vs|1a1|m|al
+Sol & Mar|ap|||Rua Rua Engenheiro Mourão 90 2 Fração S|2460-693|São Martinho do Porto|sh|1aj|m|al
+MAR DE OURO BEACH HOUSE|ap|||Travessa Travessa Verde Pino, Lote 1 Bloco J RCH DTO|2445-431|União das freguesias de Pataias e Martingança|2j7|1ze|m|al
+HOLIDAYS HOUSE|ap|||Rua Rua Combatentes No Ultramar 33 1 B|2460-873|São Martinho do Porto|rs|1ad|m|al
+RICARDO DE DEUS|ap|||Rua Rua Santo António 19 2 F C|2460-679|São Martinho do Porto|vp|19d|m|al
+Sunset House|ap|||Rua Rua Moer Z RC Bloco C|2445-431|União das freguesias de Pataias e Martingança|2j9|1z4|m|al
+The Grandfather House|mr|||1ª Rua Principal 10|2460-393|União das freguesias de Coz, Alpedriz e Montes|1g6|2qb|m|al
+Casa Mourato|mr|||Rua Rua Casais Dom Bráz|2460-235|União das freguesias de Coz, Alpedriz e Montes|1tg|2og|m|al
+Baia 18|ap|||Rua Rua Comandante Alves 18 r/c fração F|2460-095|São Martinho do Porto|vz|1b6|m|al
+AAA|ap|||Rua Rua Santo António 15 F-U 2|2460-679|São Martinho do Porto|vn|19h|m|al
+Sondela Self Catering|mr|||Estrada Estrada Cumeira S/N  FRAÇAO C|2460-699|São Martinho do Porto|12n|1ie|m|al
+Baía do Oeste|ap|||Rua Rua Conde Avelar 8 1º D-fração H|2460-642|São Martinho do Porto|ux|1a3|m|al
+Nativo Natureza|mr|||Rua Rua General Humberto Delgado 252|2460-302|Bárrio|16p|1zu|m|al
+Vila Luz|ap|||Rua Rua Milhariça 37a|2445-293|União das freguesias de Pataias e Martingança|23m|2fc|m|al
+Majestic Property in Alcobaça|mr|||Rua  Cova do Ferreiro 4|2460-484|Évora de Alcobaça|u8|2j0|m|al
+Junto à Praia|ap|||Rua Rua Luís Francisco Cavaleiro 2 2 Dtº fr. Z|2460-664|São Martinho do Porto|uz|19w|m|al
+White  Helmet, Lda|mr|||Rua Rua Alcobaça 55|2460-353|Cela|16y|1yq|m|al
+Sandrina Lopes|ap|||Rua Rua Rafael Gagliardini Graça 31 Ap 102|2460-648|São Martinho do Porto|vi|1af|m|al
+Vila Pataías|mr|||Rua Rua B 7 R/C|2445-382|União das freguesias de Pataias e Martingança|21y|28z|m|al
+Alojamento Local|ap|||Estrada Estrada Vale de Guisos 28 2DTO FRAÇÃO AI|2460-691|São Martinho do Porto|vm|18a|m|al
+Alojamento Local|mr|||Rua Rua Casalinho s/n|2460-712|Aljubarrota|12y|309|m|al
+Casa Bela Vista|ap|||Avenida Avenida Marginal 32 R/C  Direito|2460-096|São Martinho do Porto|ty|1a3|m|al
+Sound Of The Wave|ap|||Rua Rua Mina do Azeiche 52 1º Dto-Frac.L|2445-012|União das freguesias de Pataias e Martingança|29j|1x1|m|al
+Wave of Happiness|ap|||Rua Rua Engenheiro Mourão 90  M|2460-693|São Martinho do Porto|sh|1af|m|al
+Casa da Avó|ap|||Rua Rua Marquês Pombal 5 1Dt Fracção B|2460-669|São Martinho do Porto|vs|1a9|m|al
+Alojamento Local|ap|||Rua Rua Conde Avelar 103 r/c esq Fração E|2460-642|São Martinho do Porto|tc|1b3|m|al
+Eva Katarina Bowallius Tobiasson|qt|||Rua Rua Principal 7|2460-758|Vimeiro|rz|26e|m|al
+CASA SMP|ap|||Rua Rua Engenheiro Mourão 90   AB|2460-873|São Martinho do Porto|si|1af|m|al
+Alojamento Local|ap|||Rua Rafael Gagliardini Graça 31 5ºC FRAÇÃO FL|2460-648|São Martinho do Porto|vh|1af|m|al
+A Concha|ap|||Estrada Estrada do Facho 73 1 Fração AB|2460-090|São Martinho do Porto|w3|19p|m|al
+CASA DA SERRA|mr|||Rua Lavadouro|2460-697|São Martinho do Porto|zz|1ez|m|al
+Alcoapart|ap|||Rua Moçambique 12 1º|2460-013|União das freguesias de Alcobaça e Vestiaria|14a|2ib|m|al
+São Martinho 1BR|ap|||Rua Santo António 15 Fracção AD|2460-679|São Martinho do Porto|vn|19j|m|al
+CASA ALFEIZERÃO|mr|||Rua João de Deus 22|2460-105|Alfeizerão|sl|1j2|m|al
+Violet|ap|||Estrada Facho 75  Fração Q|2460-090|São Martinho do Porto|w6|19h|m|al
+Paredes da Vitória Surf & Sun|ap|||Rua António Correia Luz 19 RC A|2445-130|União das freguesias de Pataias e Martingança|2bo|1xp|m|al
+O Cantinho|ap|||Travessa Verde Pino Lt1 AI R/C Direito|2445-431|União das freguesias de Pataias e Martingança|2jc|1z9|m|al
+Gold Terrace|ap|||Travessa Verde Pino 1 RC  Direito H|2445-431|União das freguesias de Pataias e Martingança|2j8|1zd|m|al
+A Foca Martinha|ap|||Rua Engenheiro Mourão, nº 90 2 R/C C|2460-873|São Martinho do Porto|sh|1ai|m|al
+Villa Loreto|ap|||Rua Santo António 19|2460-679|São Martinho do Porto|vp|19c|m|al
+Casa 33|mr|||Rua Dom João I 16|2460-084|São Martinho do Porto|xe|1d2|m|al
+Casa do Ginjão|mr|||Rua Quinta das Freiras 47|2460-075|Évora de Alcobaça|12u|2nh|m|al
+Casa do Valle|mr|||Rua dos Moinhos 11  A|2445-526|União das freguesias de Pataias e Martingança|270|1vi|m|al
+Brisa do Mar|mr|||Rua Marechal Carmona 30-A|2460-667|São Martinho do Porto|v8|1ar|m|al

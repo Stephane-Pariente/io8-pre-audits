@@ -1,4 +1,5 @@
 @pfreixodeespadaacinta|40.9|-7.0|pt|Freixo de Espada à Cinta
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Freixo Douro Superior|h|4|63|Avenida de Espanha, s/n|5180-106|União Das Freguesias De Freixo De Espada À Cinta E Mazouco|1h6|1g4
 Moradias Do Douro Internacional|cc||10|LUGAR DA CONGIDA|5180-000|União Das Freguesias De Freixo De Espada À Cinta E Mazouco|1d8|1oy
 Quinta do Salgueiro B & B Turismo Rural|ag||8|EN 221, Km 88|5180-104|União Das Freguesias De Freixo De Espada À Cinta E Mazouco|1i7|1c2
@@ -8,5 +9,10 @@ Quinta da Ferradosa|cc||4|Lugar da Ferradosa|5180-160|União Das Freguesias De F
 Alojamento Local Bago d'Ouro|h|||Largo das Faias 29|6440-071||zc|gj|o
 La Quinta da Ponte|h||||||10c|g9|o
 Quinta do Salgueiro|mh||||||1gp|1gy|o
-Residencial Fatibel|h||||||1gr|1h3|o
+Residencial Fatibel|mh||||||1gr|1h3|o
 Terra d'Alva|ch||||6440-071||10z|hz|mo
+Casa da Caroline|mh|||Rua Rua Santo s/n|5180-320|União das freguesias de Freixo de Espada à Cinta e Mazouco||||al
+Soeiro Meireles|mh|||Rua Rua 3 s/n 1.º|5180-201|União das freguesias de Lagoaça e Fornos||||al
+O MOLEIRINHO|mh|||Largo de Santo António 12 2.º|5180-114|União das freguesias de Lagoaça e Fornos||||al
+Casa Museu "Avó Gena"|mh|||Rua Direita 92|5180-320|União das freguesias de Freixo de Espada à Cinta e Mazouco||||al
+Solar de Mazouco|mh|||Rua Direita 76|5180-320|União das freguesias de Freixo de Espada à Cinta e Mazouco||||al

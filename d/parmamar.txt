@@ -1,4 +1,5 @@
 @parmamar|41.0|-7.8|pt|Armamar
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Folgosa Douro|h|3|15|Estrada Nacional 222|5110-204|Folgosa|163|wx
 Casa da Farmácia|th||9|Rua Miguel Bombarda nº 6|5110-139|Armamar|uc|tf
 Vila Galé Douro Vineyards|ag||49|Quinta do Val Moreira|5110-672|União Das Freguesias De Vila Seca E Santo Adrião|16o|178
@@ -7,24 +8,83 @@ Quinta São José do Barrilário - Douro Wine Hotel & Spa|hr|5|31|Rua de São Jo
 Outros Tempos|cc||11|Largo do Marradouro, nº 12|5110-051|União Das Freguesias De Aricera E Goujoim|ra|146
 Quinta do Torgal, Armamar|ag||11|Quinta do Torga, Lugar da Mariz nº2|5110-165|Armamar|u2|so
 Quinta dos Morangueiros|cc||8|Senhora da Guia|5110-012|Aldeias|u4|p4
-Casa de Campo Quinta da Pedra Caldeira|cc||7|Quinta Pedra Caldeira, Sn, Fontelo|5110-355|Fontelo|13v|nm
+Casa de Campo Quinta da Pedra Caldeira|cc||7|Quinta Pedra Caldeira, Sn, Fontelo|5110-355|Fontelo|13v|nm|
 Quinta da Cascalheira|cc||7|Cimbres Armamar|5110-167|Cimbres|bt|r9
 Quinta do Outono|ag||7|Quinta da Raposeira, s/n|5110-022|Aldeias|wv|m2
 Gojim Casa Rural|cc||6|Lugar da Fonte da Eira, Rua das Fontainhas nº1 - Gojim|5110-616|São Martinho Das Chãs|m6|10i
 Quinta da Azenha|ag||6|Quinta da Azenha|5110-204|Folgosa|169|xv
 Quinta BemBoa|ag||5|Lugar da Silveira ou Cascalheira, União de Freguesias de Aricera Goujoim|5110-051|União Das Freguesias De Aricera E Goujoim|qy|11w
 Quinta do Tedo Agroturismo|ag||5|Quinta do Tedo|5110-548|União Das Freguesias De Vila Seca E Santo Adrião|17k|189
-Casa do Lagar|cc||4|Rua do Espírito Santo n.º 1|5110-167|Cimbres|e1|rg
-Casa da Fonte|cc||3|Largo da Fonte, nº 1|5110-069|Armamar|vz|158
+Casa do Lagar|cc||4|Rua do Espírito Santo n.º 1|5110-167|Cimbres|e1|rg|
+Casa da Fonte|cc||3|Largo da Fonte, nº 1|5110-069|Armamar|vz|158|
 Viagem Hospitality Group|ag||3|Folgosa|5110-204|Folgosa|14p|z3
 Quinta de Silvares|cc||2|São Cosmado, Lapinha|5110-587|São Cosmado|g2|19g
-Casa Dona Maria|mh||1||||ij|vh|o
-Casa São Miguel Douro|mh||||||wm|na|o
-Casa da Avó|mh||||||v8|mv|o
+Casa Dona Maria|mr||1||||ij|vh|o
+Casa São Miguel Douro|mr||||||wm|na|o
+Casa da Avó|mr||||||v8|mv|o
 Casa do Cruzeiro - Quinta do Couto|mh||||||vi|m4|o
-Douro Feels Like Home|mh||||||x0|jm|o
+Douro Feels Like Home|mr||||||x0|jm|o
 Fontelo House|mh||||||y8|iu|o
-Melro Cottage House|mh||||||wl|nd|o
-Quinta do Cedro Azul|mh||||||xr|ky|o
+Melro Cottage House|mr||||||wl|nd|o
+Quinta do Cedro Azul|mr||||||xr|ky|o
 Quinta do Gato|mh||||||wx|my|o
-Quinta do Olival|mh||||||u4|kz|o
+Quinta do Olival|mr||||||u4|kz|o
+Casa da Raposeira|mh|||Quinta da Raposeira|5110-023|Aldeias|wv|lu||al
+Casa da Costa|mh|||Rua Rua Barracão|5110-015|Aldeias||||al
+The Pinta Guest House|mh|||Praça Praça República 30|5110-127|Armamar|ui|tz||al
+Quinta Vale de Lobos|mh|||Rua CM1100 - Quinta Vale de Lobos 0|5110-204|União das freguesias de Vila Seca e Santo Adrião|17e|128||al
+Quinta da Carreira Velha|mh|||Quinta da Carreira Velha|5110-069|Armamar||||al
+Casa da Capela de Cima|mr|||1ª Rua Capela 1|5110-012|Aldeias|v2|mp|m|al
+Casa do Alambique|mr|||Rua Outeiro 1|5110-166|Armamar|qj|vr|m|al
+Palácio Nova Seara|mr|||1ª Rua Gaspar e Manuel Cardoso 01  Fração F|5110-138|Armamar|ub|ty|m|al
+DOURO JANJA|mr|||Praça Praça República 9 1|5110-127|Armamar|uc|ts|m|al
+Tomas Barqueiro|mr|||Caminho Municipal Caminho Municipal 1100|5110-202|Folgosa|16f|z5|m|al
+QUINTA DA PEREIRA|mr|||Rua Rua Prazo 15|5110-021|Aldeias|vh|oe|m|al
+Quinta do Gato|mr|||Rua Rua Preguiça|5110-011|Aldeias|x2|nh|m|al
+Casa da Estrugada|mr|||Variante Variante Hernâni Almeida 3|5110-204|Folgosa|15y|wo|m|al
+QUINTA DO VILAR|ap|||Caminho QUINTA DE VILAR ARMAMAR S/N|5110-354|Fontelo|12l|ky|m|al
+Joaquim Tavares de Almeida|mr|||Quinta Quinta da Seara|5110-673|São Cosmado|gu|18b|m|al
+Douro Aqui Tão Perto|mr|||Largo Barreiro 2|5110-549|União das freguesias de Vila Seca e Santo Adrião|yt|193|m|al
+Casa da Padaria|mr|||Rua Azenha 5|5110-204|Folgosa|165|xr|m|al
+Vista Douro|mr|||Rua Rua Outeiro 11|5110-465|Queimadela|ou|g4|m|al
+Maçã D´Ouro|mr|||Rua Rua Além Rio|5110-528|Santa Cruz|li|vz|m|al
+Armamar Village House|mr|||Praceta Praceta Francisco Sá Carneiro 43|5110-128|Armamar|ti|ub|m|al
+Alojamento Armando Monteiro|mr|||Beco Beco Igreja|5110-204|Folgosa|15v|xk|m|al
+casa da Mó|mr|||Rua Rua Nossa Senhora das Neves 173|5110-166|Armamar|qg|uz|m|al
+Quinta da Portela Douro|mr|||Avenida Avenida Santa Ana 123|5110-662|Vacalar|zp|ti|m|al
+Quinta das Ameias - Sociedade Agricola, Lda|mr|||Rua Rua Dom Sancho I 39|5110-204|Folgosa|161|xi|m|al
+ALÉM-VILA|mr|||Rua Rua Cabo 2|5110-401|Queimada|qv|fw|m|al
+Douro JR House|mr|||Rua Rua Loureiro 9|5110-204|Folgosa|167|xh|m|al
+Casa do Cruzeiro / Quinta do Couto|mr|||Largo Largo Cruzeiro 8|5110-012|União das freguesias de Vila Seca e Santo Adrião|yv|196|m|al
+Quinta da Vinha Rochosa|mr|||Estrada Estrada Ramalhão 41|5110-662|Vacalar|10r|vm|m|al
+Florbela Dias Fernandes|mr|||Rua Rua Pureza|5110-204|Folgosa|15w|xk|m|al
+Alojamento José Lourenço|mr|||Bairro Bairro Santa Bárbara|5110-204|Folgosa|16e|yl|m|al
+Alvim Douros|mr|||Estrada Municipal Estrada Municipal 513-1|5110-205|Folgosa|14o|yr|m|al
+Casa do Riacho|mr|||Estrada Nacional Estrada Nacional 222|5110-354|Fontelo|12z|lh|m|al
+Quinta da Pinguinha|mr|||Estrada Nacional Estrada Nacional 222|5110-354|Fontelo|138|mh|m|al
+"Solar do Fernandinho"|mr|||Rua Rua 12 de Março|5110-503|Santa Cruz|ii|vf|m|al
+Fraga´s House|qt|||Rua Fraga das Pombas|5110-069|Armamar|wd|16s|m|al
+Quinta do Cedro Casa Azul|mr|||Rua Ribeiro 8|5110-011|São Cosmado|hp|17c|m|al
+Casa da Quelha|mr|||Estrada Fundo do Povo 9|5110-672|União das freguesias de Vila Seca e Santo Adrião|15i|148|m|al
+Casa da Vovó Luisa|mr|||Travessa São Gonçalo 6|5110-632|União das freguesias de São Romão e Santiago|pt|q1|m|al
+Maximus Douro|mr|||Rua Fundo do Povo 16|5110-672|União das freguesias de Vila Seca e Santo Adrião|15g|14j|m|al
+A casinha da Maria|mr|||Rua Corredora 4|5110-549|União das freguesias de Vila Seca e Santo Adrião|yy|197|m|al
+Douro Valley Terrace Apartments 1|ap|||Praça República 22 3 ESQ|5110-127|Armamar|uf|tl|m|al
+Casa dos Avós|mr|||Rua Costa da Fonte 5|5110-204|Folgosa|166|xr|m|al
+Maison Du Olival|mr|||Rua Carreiro do Moinho|5110-662|Vacalar|10o|um|m|al
+Casa da Avó|mr|||Estrada Nacional 313 10|5110-590|São Cosmado|hi|175|m|al
+Casa Touriga Naciponal|mr|||Caminho Municipal 1101|5110-560|União das freguesias de Vila Seca e Santo Adrião|11r|17q|m|al
+Quinta do Maladão|mr|||Estrada Municipal 520 S/N|5110-503|União das freguesias de São Romão e Santiago|nk|wm|m|al
+Casa Fonte do Meio|mr|||Rua Dom Sancho I 20|5110-204|Folgosa|163|xe|m|al
+Booking Douro|mr|||Beco da Igreja s/n|5110-204|Folgosa|15v|xi|m|al
+Vivenda à Beira Rio|mr|||Rua Dom Sancho I 1|5110-204|Folgosa|16b|x9|m|al
+Casa C'alma Douro|mr|||Rua do Quintal 2|5110-069|Armamar|w3|15c|m|al
+Quinta das Regadas|qt|||Rua das Regadas 25|5110-024|Aldeias|vr|nd|m|al
+Quintinha do Marau|mr|||Variante Hernâni Almeida|5110-204|Folgosa|155|xl|m|al
+Panorama Douro House|qt|||Rua Marquês Pombal 10 1º andar|5110-672|União das freguesias de Vila Seca e Santo Adrião|164|142|m|al
+Casa Simpática|mr|||Rua das Fontainhas 1|5110-616|São Martinho das Chãs|m5|10i|m|al
+Casa Terras Do Douro|mr|||1ª Travessa do Pial do Moreira 7|5110-662|Vacalar|10i|v4|m|al
+Quinta da Castanha|mr|||Rua da Carreirinha|5110-001|Aldeias|u2|kx|m|al
+Cantinho D'Alice|mr|||Rua 12 de Março -|5110-503|Santa Cruz|ih|vc|m|al
+RIVER BREEZE DOURO - Casa Touriga|mr|||Rua da Pedreira 1|5110-672|União das freguesias de Vila Seca e Santo Adrião|15n|13y|m|al
+Alojamento Goreti|mr|||Rua Cândido dos Reis 20|5110-131|Armamar|u2|tt|m|al

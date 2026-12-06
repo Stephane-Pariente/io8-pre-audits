@@ -1,4 +1,5 @@
 @pfafe|41.3|-8.3|pt|Fafe
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Flag Hotel Guimarães Fafe|h|3|60|Avenida do Brasil|4820-121|Fafe|14l|yk
 Hotel Fafense|h|3|32|Largo Ferreira de Melo, 133 A 143|4820-137|Fafe|169|10m
 Solar da Luz|th||12|Lugar da Luz - Santa Comba de Fornelos|4820-417|Fornelos|19u|zo
@@ -27,3 +28,7 @@ Rilhadas - Casas dos Moinhos 2|cc||2|Rua dos Moinhos|4820-020|União De Freguesi
 Hotel Comfort Inn|h|3||Avenida do Brasil|||14k|yk|o
 Residencial Dom Manuel|h||||||16r|zw|o
 Parque de Campismo e Caravanismo da Barragem de Queimadela|cp|3||Rua da Barragem|4820-630|Revelhe|1kk|12h|m
+Rilhadas Bike Hostel|ah|||Rua Cancelo|4820-020|União de freguesias de Cepães e Fareja||||al
+Rilhadas Golfe Hostel|ah|||Rua Moinhos|4820-028|União de freguesias de Cepães e Fareja||||al
+D MANUEL|mh|||Avenida 5 DE OUTUBRO 18|4820-115|Fafe||||al
+Quinta D' Areda|mr|||Rua Rua Dona Maria 249|4820-608|Fafe|15c|wd|m|al

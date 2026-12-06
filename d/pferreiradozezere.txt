@@ -1,9 +1,10 @@
 @pferreiradozezere|39.5|-8.4|pt|Ferreira do Zêzere
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa do Adro Hotel|h|4|44|Rua Dr. António Baião, 13|2240-344|Ferreira Do Zêzere|1ia|us
 Lago Azul Eco Hotel|h|4|20|Estrada Nacional, 348 - Castanheira|2240-332|Ferreira Do Zêzere|1c8|1as
 Aldeamento Turístico Varandas do Lago|al|4|76|Castanheira-Ferreira do Zêzere|2240-332|Ferreira Do Zêzere|1ai|1ak
 Reinado de Dom Dinis|cc||8|Rua Dom Dinis 131|2240-611|Nossa Senhora Do Pranto|22n|zq
-Vila dos castanheiros|cc||8|Rua São Sebastião, nº 84|2240-527|Nossa Senhora Do Pranto|1vt|vd
+Vila dos castanheiros|cc||8|Rua São Sebastião, nº 84|2240-527|Nossa Senhora Do Pranto|1vt|vd|
 Lago Azul Villas|cc||7|Cantinho do Colegio Nossa Senhora do Pranto, nº 155|2240-332|Ferreira Do Zêzere|1by|1a8
 Quinta da Pinheira|cc||6|Avenida Nossa Senhora do Pranto 1266|2240-606|Nossa Senhora Do Pranto|1ye|o1
 casa da inveja|cc||6|Rua Guilherme de Pavia, s/n|2240-611|Nossa Senhora Do Pranto|235|104
@@ -16,7 +17,26 @@ Amigos|ah||||||2b1|44|o
 Casa Hugo e Vera|mh||||||1qn|19e|o
 HeartWay|ah||||||1tf|am|o
 O Marques|mh|||5|||2az|ey|o
-Quinta da Cortiça Albergue|ah||||||25x|55|o
+Quinta da Cortiça Albergue|mh||||||25x|55|o
 Alojamento do Zêzere|ap||||||1i7|r1|mo
 Oak Cottage|ap||||||1fk|18k|mo
 Quinta da Cerejeira|cp|||Quinta da Cerejeira|2240-333|Ferreira Do Zêzere|1jq|xw|m
+Casa de Hóspedes Rio Azul|mh|||Rua Prof. Dr António E M. Ferreira 42 e 44|2240-402|Ferreira do Zêzere|1ic|ye||al
+Flor do Zêzere|mh|||Rua Alfredo Keil 7|2240-346|Ferreira do Zêzere|1h3|uq||al
+Nossa Senhora do Pranto|mh|||Estrada Nacional 238 3426|2240-628|Nossa Senhora do Pranto|23s|165||al
+Quinta da Mata de Baixo|mh|||Rua Rua Alves Carvalho 769|2240-605|Nossa Senhora do Pranto||||al
+Guest House Acácias Rubras|mh|||Rua Alfredo Keil 47 1 frç-D|2240-346|Ferreira do Zêzere||||al
+Três Olivais|mh|||Avenida Nossa Senhora Pranto 984|2240-606|Beco||||al
+Casa Raiz - Guest House|mr|||Rua Moagem||União das freguesias de Areias e Pias|1uy|-3|m|al
+Quinta da Barcoiça|mr|||Rua Barcoiça 3|2240-563|União das freguesias de Areias e Pias|1nq|hd|m|al
+Casa Adega|mr|||Rua Nossa Senhora Encarnação 16|2240-300|Chãos|1m0|-5c|m|al
+Quinta do Cerquito|mr|||Rua Santo Antão 550|2240-523|Nossa Senhora do Pranto|1xu|ug|m|al
+Casa da Avó|mr|||Rua Rua Rainha Santa Isabel 40|2240-611|Nossa Senhora do Pranto|238|108|m|al
+Casa do Barco|mr|||Rua Rua Albufeira 529|2240-372|Ferreira do Zêzere|1jx|19i|m|al
+Casa do Caseiro|mr|||Rua Rua Maria Elvira Cortez Pinto Seixas 76|2240-201|Beco|26a|pm|m|al
+Quinta de Santa Margarida|mr|||Rua Rua Dona Maria Fernanda da Mota Cardoso 593|2240-333|Ferreira do Zêzere|1j3|xk|m|al
+Quinta das Flores|mr|||Rua Rua Vale Carreira 243|2240-513|Nossa Senhora do Pranto|1x6|mt|m|al
+Riverside|mr|||Rua Nossa Senhora do Pranto 28|2240-611|Nossa Senhora do Pranto|23a|10d|m|al
+CHÃO DA LOUSA|mr|||Rua Rua Alecrim 85|2240-624|Nossa Senhora do Pranto|20u|19n|m|al
+Relaxscape|mr|||Estrada Estrada Cardal 747|2300-084|Ferreira do Zêzere|15l|157|m|al
+AL Monte Serrinho - Dornes|mr|||Rua Monte Serrinho|2240-611|Nossa Senhora do Pranto|21w|zr|m|al

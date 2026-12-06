@@ -1,4 +1,5 @@
 @pmacao|39.3|-8.2|pt|Mação
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa da Tejada|cc||7|Rua do Tejo n.º1 - Estação de Ortiga|6120-708|Ortiga|1bq|177
 Casas de Campo de Vale de Junco|cc||6|R. de Santo António, 12, Vale de Junco|6120-032|Envendos|1z5|2ex
 Casas do Lagar|cc||6|Rua da Costa, Nº270 - Rosmaninhal|6120-775|União Das Freguesias De Mação, Penhascoso E Aboboreira|1s0|1jh
@@ -6,3 +7,11 @@ Solar de São Jacinto|cc||6|Rua da Tapada Grande, nº 165|6120-232|Cardigos|3b9|
 Linhal das Meias|mh||4|Rua das Flores 6|6120-069||1rg|2ot|o
 On Route Accommodation TET ACT N2|mh||||||3am|1dz|o
 Residencial Mansinho|h||||||1zf|1jt|o
+VALE DE GARCIA|mr|||1ª Rua VALE DE GARCIA 283|6120-221|Cardigos|381|15s|m|al
+CASA DO RIO|mr|||Alameda Rainha Santa Isabel 29|6120-013|Envendos|1qd|2ss|m|al
+CASITAS DA EIRA - SÍTIO DO COVÃOZINHO|mr|||Rua Centro Recreativo 172|6120-219|Cardigos|39h|1ki|m|al
+Casa da Forja|mr|||Rua Rua Principal 274|6120-613|União das freguesias de Mação, Penhascoso e Aboboreira|1m1|1ca|m|al
+Casa da Forja|mr|||Rua Rua Principal 238|6120-613|União das freguesias de Mação, Penhascoso e Aboboreira|1ld|1iz|m|al
+Palheiros da Ribeira|mr|||1ª Rua do Castelo 98|6120-322|Carvoeiro|2s3|1vx|m|al
+VILA ORTIGA|mr|||Rua Rua Manel Rosa Eusébio 3|6120-708|Ortiga|1c8|185|m|al
+Moinho da Fadagosa|mr|||Caminho Municipal  1294 1|6120-778|União das freguesias de Mação, Penhascoso e Aboboreira|23o|1vv|m|al

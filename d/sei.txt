@@ -1,4 +1,5 @@
 @sei|38.4|-9.3|pt|Seixal
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Upon Harbor Seixal Bay|ha|4|102|Praça 1° de Maio 21,|2840-485|Seixal|1uq|1i5
 Evidencia Belverde Atitude Hotel|h|4|66|Av. de Belverde, 70|2845-483|Amora|1j8|18k
 7Even Motel|h|2|32|Estrada Nacional 10, KM 16, 5|2840-074|Paio Pires|1in|1wv
@@ -9,6 +10,21 @@ Lisbon South Bed Hostel|ah||||||20n|1oa|o
 Lisbon South rooms (correct location)|ah||||||1nd|1cx|o
 O Patio|mh|||Rua da Alegria 2768|2975-011||17m|1o8|o
 Quinta Valenciana|ah||||||1ei|1fu|o
-SkylineVilla|h|||Rua G Lote 94 - Quinta da Lobateira|||1d8|1e9|o
+SkylineVilla|mh|||Rua G Lote 94 - Quinta da Lobateira|||1d8|1e9|o
 SolMar|mh||||||-170r|-1o8h|o
 Casa Palmeiras, Seixal, Madeira|ap|||R. do Porto da Laje 2|9270-122||-170c|-1obx|mo
+LOBATEIRA VILLAS|mh|||Rua Rua G 94|2865-353|Fernão Ferro||||al
+RESIDENCIAL MARIALVA PARQUE|mh|||Rua Rua Adelaide Cabete 36|2855-572|Corroios||||al
+Misturada Glamping|mh|||Rua Rua Columbano Bordalo Pinheiro 12|2855-169|Corroios||||al
+Nature Adventure Hostel|ah|||Rua Rua Parque Natural da Serra de São Mamede 33|2855-630|Corroios||||al
+FAMILY HOUSE|mh|||Rua Rua Adelaide Cabete|2855-572|Corroios||||al
+GuestHouse Marialva Park|mh|||Rua Rua Antero de Quental 4|2855-409|Corroios||||al
+Zenvillage|mh|||Rua Rua Rio Sado 103|2865-551|Fernão Ferro||||al
+Kais do Sol|ah|||Rua Rua 1º de Dezembro 2|2840-500|Seixal||||al
+Moradia de luxo 4 Suites Marisol, Portugal|mh|||Rua Machado de Castro 24|2855-045|Corroios||||al
+Amora|mh|||Rua Dálias 12|2845-061|Amora||||al
+Flamingo's Bay|mh|||Rua das Oliveiras 15 A|2855-200|Corroios||||al
+Sheynaz Sherley Adamo|mh|||Travessa Tomás Abril|2845-482|Amora||||al
+Urban Nest Seixal|mh|||Avenida dos Resistentes Antifascistas 33 3 Esq.|2845-147|Amora||||al
+LOFT|ap|||Rua Rua Sociedade Timbre Seixalense 10|2840-524|Seixal|1va|1hl|m|al
+ESPECIAL HOME|ap|||Rua Rua Professor Doutor Egas Moniz 16 2º esqº|2840-112|Paio Pires|1p0|1om|m|al

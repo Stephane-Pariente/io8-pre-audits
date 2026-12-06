@@ -1,4 +1,5 @@
 @pvouzela|40.5|-8.4|pt|Vouzela
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Paço de Vilharigues|th||10|Rua Cabo da Torres - Vilharigues|3670-152|União Das Freguesias De Vouzela E Paços De Vilharigues|1no|238
 Casa de Fataunços|th||9|EN 228|3670-091|União Das Freguesias De Fataunços E Figueiredo Das Donas|1r6|2gc
 Casa das Ameias|th||8|Rua Teles Loureiro e Rua Mouzinho de Albuquerque|3670-231|União Das Freguesias De Vouzela E Paços De Vilharigues|1q2|28d
@@ -21,3 +22,28 @@ Quinta da Comenda|mh|||336|3660-401||1w5|2s2|o
 Candieira|ch|||Rua Professor João Pinheiro de Almeida|||1bf|1f8|mo
 Parque de Campismo e Caravanismo de Vouzela|cp|4||Monte da Nossa Senhora do Castelo, Vouzela|3670-250|União Das Freguesias De Vouzela E Paços De Vilharigues|1og|2d9|m
 Tiny Escape|cp|||Travessa de São Sebastião, 3|3670-193|São Miguel Do Mato|1pn|29e|m
+Casa Museu|mh|||Rua Rua Ribeiro Cardoso 6|3670-257|União das freguesias de Vouzela e Paços de Vilharigues|1px|27v||al
+Barão Guest House|mh|||Rua Rua Barão Costeira 7 1|3670-241|União das freguesias de Vouzela e Paços de Vilharigues||||al
+CASA DA PIEDADE|mh|||Rua Rua Doutor Guilherme Coutinho LOTE 44|3670-235|União das freguesias de Vouzela e Paços de Vilharigues||||al
+Quinta dos Cortinhais|mh|||Rua Rua Central de Campia|3670-056|Campia||||al
+BIKEINN|mh|||Rua Rua Mouzinho de Albuquerque 37|3670-258|União das freguesias de Vouzela e Paços de Vilharigues|1q4|28i||al
+Vouzela House|mh|||Rua da Ponte 10|3670-275|União das freguesias de Vouzela e Paços de Vilharigues||||al
+Unidade de Alojamento Local - Casa de Natureza|mr|||1ª Rua Rua da Escola Ansara|3670-212|Ventosa|1hw|2b7|m|al
+CASA DA EIRA|mr|||Quinta DE CIMA|3670-271|União das freguesias de Vouzela e Paços de Vilharigues|1q9|2ax|m|al
+BEEWOOD|mr|||Rua Rua Principal|3670-059|Campia|1hd|1cq|m|al
+CASA MIRA SERRAS|mr|||1ª Rua do Alfusqueiro|3670-046|União das freguesias de Cambra e Carvalhal de Vermilhas|1fc|1wx|m|al
+Casa da Madressilva|mr|||Entrada Quinta do Caritel|3670-271|União das freguesias de Vouzela e Paços de Vilharigues|1q8|2au|m|al
+Casa da Estalagem|mr|||Rua Rua Escola|3670-095|União das freguesias de Fataunços e Figueiredo das Donas|1r3|2gy|m|al
+Casa da Praça|mr|||Rua Rua Escola|3670-095|União das freguesias de Fataunços e Figueiredo das Donas|1r6|2gv|m|al
+Memórias da Serra|mr|||1º Largo  Terreiro|3670-130|Fornelo do Monte|1a5|2ad|m|al
+Meia Casa|mr|||Estrada Nacional Estrada Nacional 16|3670-272|União das freguesias de Vouzela e Paços de Vilharigues|1pw|26e|m|al
+Casa das Magnólias|qt|||Rua Rua Direita 9|3670-172|Queirã|1fm|2ru|m|al
+CASA DA TERTÚLIA|mr|||Quinta da Cavada|3670-269|União das freguesias de Vouzela e Paços de Vilharigues|1pm|2a8|m|al
+Refúgio da Vila|ap|||Rua Rua Teles Loureiro 11|3670-253|União das freguesias de Vouzela e Paços de Vilharigues|1px|28f|m|al
+Apartamentos cimo de Vila|ap|||Rua Rua Cima da Vila 8 1º Esq.|3670-239|União das freguesias de Vouzela e Paços de Vilharigues|1q6|28p|m|al
+Casa do Canastro|mr|||Estrada Nacional Estrada Nacional 228|3670-094|União das freguesias de Fataunços e Figueiredo das Donas|1oe|2iv|m|al
+Voupormontes - Alojamento Local, Lda|mr|||Rua Rua José Ribeiro s/n|3670-094|União das freguesias de Fataunços e Figueiredo das Donas|1oi|2iu|m|al
+Casa do Batocal|mr|||Estrada Municipal  Estrada Municipal|3670-097|União das freguesias de Fataunços e Figueiredo das Donas|1qg|2k9|m|al
+Casa Pôr do Sol|qt|||Rua Rua Pôr do Sol 8|3670-040|União das freguesias de Cambra e Carvalhal de Vermilhas|1f5|1s7|m|al
+Casa do Meio|mr|||Rua Rua do Cabo 22|3670-027|Alcofra|wf|1or|m|al
+Vila Carpe Diem|mr|||Rua Rua Cortinhas 6|3670-049|União das freguesias de Cambra e Carvalhal de Vermilhas|1ga|1lv|m|al

@@ -1,8 +1,9 @@
 @pgois|39.9|-8.3|pt|Góis
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Vale do Ceira|cc||13|R. D. Luis da Silveira (Bairro S. Paulo), 2|3330-304|Góis|1yz|1fu
 Quinta Casal de Bordeiro|ag||7|Quinta Casal de Bordeiro|3330-221|Góis|25f|1j3
 Quinta Foz da Lousa|ag||7|Quinta Foz da Lousa, Estrada de Simantorta|3330-140|Alvares|1at|1yk
-Casa Carvalhal|mh||6|Avenida José Girão Vitorino s/n|3330-355||201|1er|o
+Casa Carvalhal|mr||6|Avenida José Girão Vitorino s/n|3330-355||201|1er|o
 Louralvillage|cc||6|Loural|3330-072|União Das Freguesias De Cadafaz E Colmeal|1qn|2cf
 Casa de São Francisco da Chã|cc||5|Rua Dr. António Fernandes Cura|3330-128|Alvares|11c|1sd
 Casas da Sinhel|cc||4|Rua da Relva da Mó, 1|3330-307|Alvares|18r|1mm
@@ -19,3 +20,6 @@ Louralvillage|cc||1|Loural|3330-072|União Das Freguesias De Cadafaz E Colmeal|1
 Cantinho da Saudade|mh|||Rua Venâncio Pereira Marques|3330-408||27e|163|o
 Residencial Casa Santo António|mh||||||1z2|1gg|o
 Góis Camping|cp|3||Parque Municipal de Campismo - Parque do Castelo|3330-309|Góis|1yo|1fp|m
+Casa da Avó Mila|mh|||Rua  Venâncio Moreira Marques s/n|3330-408|Vila Nova do Ceira||||al
+Candosa Village|ah|||Estrada Nacional Estrada das Beiras - Vila Nova do Ceira|3330-424|Góis||||al
+Casa das Videiras|mh|||Estrada do Carapinhal 18|3330-414|Góis||||al

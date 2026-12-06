@@ -1,4 +1,5 @@
 @pmaia|41.0|-8.8|pt|Maia
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Park Hotel Porto Aeroporto|h|3|143|Av. do Aeroporto, 241|4470-558|Moreira|1u1|10u
 Stay Hotel Porto Aeroporto|h|3|102|Rua Vasconcelos Costa, 466|4470-558|Moreira|1tk|11m
 Hotel Premium Porto Maia|h|4|88|Rua Simão Bolívar, 375|4470-214|Cidade Da Maia|1tb|1cf
@@ -22,7 +23,7 @@ Alvarenga House|mh|||Rua Foral Visconde 1|9625-342||-ofm|-3k08|o
 Hotel Residencial Dona Teresa|h|3|||||1s2|1r6|o
 Maia Guest House|mh|||Rua do Rosário 5|||-og8|-3jzs|o
 Maison Azgaw|mh||||||1cf|1oy|o
-Next to the Airport|mh|||Rua dos Verdes 41|4470-658||1uj|11s|o
+Next to the Airport|mr|||Rua dos Verdes 41|4470-658||1uj|11s|o
 OPO Hotel|h|3|||||1t9|114|o
 Pransor Águas Santas|h||||||1jp|1s4|o
 Quinta da Granja|mh|||Rua Manuel Francisco Araújo 444|4425-120||1kg|1tp|o
@@ -33,3 +34,11 @@ Casa|ap|||Rua Dom Afonso Henriques 4325|4425057||1ni|1ua|mo
 Eduardo's House|ap||||||-og0|-3jz3|mo
 Habitação|ap|||Rua Dom Afonso Henriques 2523-4 Esq|4425-057||1k3|1r1|mo
 Mar de Prata|ap||||||-ofp|-3jzf|mo
+Pedrouços AP|mh|||Rua general humberto delgado 241 1 1.8|4425-653|Pedrouços||||al
+SINGULAR|mh|||Avenida do Aeroporto 1|4470-558|Moreira||||al
+AerOPOrto Guest House|ap|||Rua Rua Luís de Camões 104 3 ESQ||Moreira|1y8|15k|m|al
+APARTAMENTO ESPAÇOSO MAIA|ap|||Rua Rua Cooperativa de Habitação Senhora do Porto 61 2 DRT|4470-109|Cidade da Maia|1tk|1dt|m|al
+NEAR THE AIRPORT - SKY ROOM|ap|||Rua Rua José Maria Pedroto 39 4 HAB.46|4470-394|Moreira|1ut|15e|m|al
+APARTAMENTO PORTUS CALE|ap|||Rua Rua Dom Afonso Henriques 4248 4 HAB.4.2B|4425-057|Águas Santas|1jx|1qt|m|al
+QUARTO AEROPORTO|mr|||Rua Rua António Francisco da Cruz 108|4470-733|Vila Nova da Telha|1xs|113|m|al
+RECANTO COM JARDIM|mr|||Rua Rua Oliveiras 70|4470-635|Castêlo da Maia|21v|1f2|m|al

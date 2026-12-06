@@ -1,4 +1,5 @@
 @pelvas|38.7|-7.4|pt|Elvas
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Dom Luis - Elvas|h|3|88|Avenida de Badajoz s/n|7350-325|Assunção, Ajuda, Salvador E Santo Ildefonso|1db|1rd
 Vila Galé Collection Elvas Historic Hotel, Conference & Spa|h|4|79|Avenida 14 de Janeiro, 13|7350-092|Assunção, Ajuda, Salvador E Santo Ildefonso|1e3|1sm
 Hotel São João de Deus|h|4|56|Largo de S. João de Deus, nº 1|7350-200|Assunção, Ajuda, Salvador E Santo Ildefonso|1dj|1t0
@@ -27,9 +28,19 @@ Otelli Elvas|mh|||Avenida de Badajoz 11|7350-093||1d0|1su|o
 Quinta Lagarto Pintado|mh||||||1h1|25p|o
 Quinta Vale de Marmelos|mh||||||16i|1u3|o
 Residencial Carrascal|mh||||7350-000||1ct|1p2|o
-Residencial Luso Espanhola|ah||||||1fd|1sq|o
+Residencial Luso Espanhola|mh||||||1fd|1sq|o
 SL Hotel Santa Luzia|h||||||1cj|1tf|o
 VarcheHotel|h|||Sítio Traço de Gravatos 1|7350-473||1aa|1ex|o
 Camping Piedade|cp|||Parque da Piedade  Estrada Nacional 4|7350-325|Assunção, Ajuda, Salvador E Santo Ildefonso|1c8|1p6|m
 Camping Puro Alentejo|cp|||Estrada Municipal 514, troço Barbacena-Monforte, Km 2,590|7350-431|União Das Freguesias De Barbacena E Vila Fernando|24n|l5|m
 Casa dos Paquetes - Turismo em espaço rural|ap|||Rua da Horta 40B|7350-491||13k|eo|mo
+Residencial António Mocisso|mh|||Rua João de Olivença 23|7350-037|Assunção, Ajuda, Salvador e Santo Ildefonso||||al
+Alcamim Guesthouse|mh|||Avenida Avenida Garcia da orta 3 A|7350-048|Caia, São Pedro e Alcáçova||||al
+Residencial TIF TAF|mh|||Avenida Avenida de badajoz 2|7350-094|Assunção, Ajuda, Salvador e Santo Ildefonso||||al
+Cool Guest House|ah|||Rua Rua João D'Olivença 10|7350-234|Assunção, Ajuda, Salvador e Santo Ildefonso||||al
+"Very Tipical Hostal"|ah|||Rua de São Lourenço 16|7350-042|Assunção, Ajuda, Salvador e Santo Ildefonso||||al
+Casa de Olivença|ah|||Rua Rua Olivença 10 e 10 A|7350-075|Caia, São Pedro e Alcáçova||||al
+ELVAS THE QUEEN RESIDENCE 1|mh|||Rua Rua Alcamim 40 Frac C|7350-074|Caia, São Pedro e Alcáçova||||al
+ELVAS THE QUEEN RESIDENCE 2|mh|||Rua Rua Alcamim 40 Frac D|7350-074|Caia, São Pedro e Alcáçova||||al
+Tabolado Guest House|mh|||Rua Tabolado 28  C|7350-171|Assunção, Ajuda, Salvador e Santo Ildefonso||||al
+Travassos 11|mr|||Largo Largo Travassos 11|7350-016|Caia, São Pedro e Alcáçova|1e9|1ut|m|al

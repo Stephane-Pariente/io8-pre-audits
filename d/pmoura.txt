@@ -1,4 +1,5 @@
 @pmoura|38.0|-7.6|pt|Moura
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel de Moura|h|3|36|Praça Gago Coutinho, nº1|7860-010|União Das Freguesias De Moura (Santo Agostinho E São João Baptista) E Santo Amador|12x|16f
 Hotel Passagem do Sol|h|2|30|Largo José Maria dos Santos, 40|7860-008|União Das Freguesias De Moura (Santo Agostinho E São João Baptista) E Santo Amador|12c|16m
 Hotel Santa Comba|h|2|12|Praça Sacadura Cabral, n.º 34|7860-208|União Das Freguesias De Moura (Santo Agostinho E São João Baptista) E Santo Amador|13l|159
@@ -17,4 +18,9 @@ Casa do Ardila1|cc||1|Rua da Guiné, 26|7875-251|União Das Freguesias De Moura 
 Casas do Ardila 4|cc||1|Travessa da Fontana s/n|7875-264|União Das Freguesias De Moura (Santo Agostinho E São João Baptista) E Santo Amador|11k|28y
 Ermida São Cristovão|mh||||||10u|19l|o
 Herdade Monte da Tapada|mh||||||1oa|ou|o
-Residencial A Italiana|h|||Rua da Vitória 8|7860||123|16k|o
+Residencial A Italiana|mh|||Rua da Vitória 8|7860||123|16k|o
+Herdade da Negrita|mh|||1ª Rua Herdade da Negrita|7875-101|Santo Aleixo da Restauração||||al
+Monte do Carapetal|mh|||Estrada  Estrada Nacional 385|7885-111|União das freguesias de Moura (Santo Agostinho e São João Baptista) e Santo Amador||||al
+Casa Garcia|mh|||Rua de São Domingos 2|7885-051|Amareleja||||al
+Casa da Moura|ah|||Largo Doutor Rodrigues Acabado 47|7860-118|União das freguesias de Moura (Santo Agostinho e São João Baptista) e Santo Amador||||al
+Monte da FIgueira|mr|||Estrada Regional 385 apt. 28|7885-909|Amareleja|1nh|2w6|m|al

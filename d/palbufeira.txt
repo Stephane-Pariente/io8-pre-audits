@@ -1,4 +1,5 @@
 @palbufeira|36.9|-8.5|pt|Albufeira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Apartamentos Turísticos Clube Praia da Oura|at|4|511|Clube Praia da Oura - Apartado 827|8200-619|Albufeira E Olhos De Água|1g2|24t
 Apartamentos Turísticos Albufeira Jardim|at|3|472|Cerro da Piedade , Rua Alfred Wost|8200-147|Albufeira E Olhos De Água|1gj|1ux
 3HB Guaraná|h|4|450|Quinta do Milharó - Olhos D'Água|8200-591|Albufeira E Olhos De Água|1hl|2f5
@@ -60,7 +61,7 @@ Hotel do Cerro|h|4|88|Rua Samora Barros|8200-178|Albufeira E Olhos De Água|1fu|
 Rocamar Exclusive Hotel & SPA|h|4|88|Largo Jacinto DÁyet, 7|8200-071|Albufeira E Olhos De Água|1fv|1w0
 Apartamentos Turísticos Pine Cliffs Gardens|at|5|87|Pinhal do Concelho|8201-877|Albufeira E Olhos De Água|1ib|2he
 Hotel Boa Vista|h|4|83|RUA SAMORA BARROS|8200-178|Albufeira E Olhos De Água|1fi|1v6
-Hotel Apartamento Cerro Mar Garden|ha|4|83|Nuno.monteiro@cerromar.pt|8200-091|Albufeira E Olhos De Água|1gz|1wr
+Hotel Apartamento Cerro Mar Garden|ha|4|83|Nuno.monteiro@cerromar.pt|8200-091|Albufeira E Olhos De Água|1gz|1wr|
 W Residences Algarve|at|5|83|Estrada da Galé, Sesmarias, Caixa Postal 290-H|8200-385|Albufeira E Olhos De Água|1di|1iv
 Castelo Suites Hotel|h|4|81|Estrada do Castelo Sesmarias|8200-381|Albufeira E Olhos De Água|1e7|1ju
 Hotel Indigo Albufeira|h|4|80|Rua Joaquim Pedro Samora, 2|8200-145|Albufeira E Olhos De Água|1ga|1x1
@@ -96,7 +97,7 @@ Hotel Baltum|h|3|51|Avenida 25 de Abril, 26|8200-014|Albufeira E Olhos De Água|
 Apartamentos turisticos Vila Alba|at|3|49|Rua Adriano Correia de Oliveira, Lote 160E|8200-084|Albufeira E Olhos De Água|1k2|231
 Apartamentos Minichoro|at|3|48|Rua José Afonso Lote 123, Edifício Minichoro|8200-291|Albufeira E Olhos De Água|1jy|23u
 Topázio Mar Beach Hotel|h|3|46|Rua Vasco da Gama|8200-294|Albufeira E Olhos De Água|1g2|22s
-Apartamentos Turisticos Cerro Malpique|at|3|45|Cerro Malpique|8200-153|Albufeira E Olhos De Água|1h3|1x7
+Apartamentos Turisticos Cerro Malpique|at|3|45|Cerro Malpique|8200-153|Albufeira E Olhos De Água|1h3|1x7|
 Apartamentos Turisticos do Parque|at|4|44|Rua do Parque, nº5 Olhos de Água|8200-637|Albufeira E Olhos De Água|1gz|2dl
 Almar Hotel Apartamento|ha|3|43|Rua Bartolomeu Dias|8200-995|Albufeira E Olhos De Água|1gg|1yh
 EPIC SANA Algarve|ha|5|43|Pinhal do Concelho - Praia da Falésia|8200-593|Albufeira E Olhos De Água|1gl|2kd
@@ -114,7 +115,7 @@ Westin Salgados Beach Resort|ha|5|31|Herdade dos Salgados - Rua Boca da Alagoa|8
 Apartamentos Turísticos Topázio|at|3|30|Rua Vasco da Gama, Areias S. João|8200-294|Albufeira E Olhos De Água|1g5|22r
 Hotel Colina do Mar|h|3|30|Rua Maria Teresa Semedo de Azevedo, n.º 3|8200-155|Albufeira E Olhos De Água|1ge|1w4
 Apartamentos Turísticos Regina|at|3|29|Rua Padre Semedo de Azevedo, n.º 2|8200-167|Albufeira E Olhos De Água|1gh|1wc
-Apartamentos Turísticos Quinta Pedra dos Bicos|at|3|28|Urb. Quinta Pedra dos Bicos - Santa Eulália|8200-381|Albufeira E Olhos De Água|1g5|257
+Apartamentos Turísticos Quinta Pedra dos Bicos|at|3|28|Urb. Quinta Pedra dos Bicos - Santa Eulália|8200-381|Albufeira E Olhos De Água|1g5|257|
 Hotel Apartamento Aqua-Mar|ha|3|28|Travessa 25 de Abril, Olhos de Àgua|8200-647|Albufeira E Olhos De Água|1hf|2eq
 Hotel Santa Eulália Bay|h|2|27|Estrada de Santa Eulália 215|8200-381|Albufeira E Olhos De Água|1h6|27k
 KR Hotels Albufeira Lounge|h|3|27|Av Infante D Henrique 38|8200-261|Albufeira E Olhos De Água|1ge|21v
@@ -171,7 +172,7 @@ Casa Palhinha|mh||||||1ma|1tx|o
 Clube do Mónaco|h|3|||||1ge|1xv|o
 Dianamar|mh||||||1fe|1vo|o
 Galé Mar|h||||||1dx|1gv|o
-Lost & Found|h||||||1ga|1lg|o
+Lost & Found|ah||||||1ga|1lg|o
 Peneco|mh||||||1g5|1wk|o
 Pousada Moinho do Pedro|h|||37.158333, -8.308333|||1zr|1h9|o
 Quinta do Miradouro|mh||||||1pp|1p1|o
@@ -180,7 +181,7 @@ Residencial Vila Bela|mh||||||1fi|1vb|o
 Salgados Dunas Suites|h|5|||||1g7|1dc|o
 Sereia Ponte|mh||||||1g1|1wn|o
 Valmangude Jardim|h||||||1h9|21w|o
-Vegas Residence|h|3|||||1gb|1x3|o
+Vegas Residence|mh|3|||||1gb|1x3|o
 Vila Catarina|h|||Estrada das Sesmarinas|8200-651 Albufeira||1ec|1pd|o
 Vila Channa|mh||||||1e9|1ob|o
 Vila Joya|mh||||||1e0|1fx|o
@@ -191,7 +192,7 @@ Villa Alice|h||||||1qn|1ix|o
 Villa Estela|mh||||||1e1|1h6|o
 Villa Plus Neptuno Sol|mh||||||1h7|22r|o
 Villa Rafael|mh||||||1eg|1py|o
-Villa bonita|h||||||1g8|1py|o
+Villa bonita|mh||||||1g8|1py|o
 Vista das Ondas|h|||Caminho do Vale da Azinheira|8200-633||1i1|2dl|o
 Algarve apartment falésia|ap||2|Rua infante D.henrique 25|8200-909||1hc|2jw|mo
 Apartment 724 - Casa da calma|ap||2|Balaia Golf Village 724|8200-594||1jc|29b|mo
@@ -227,3 +228,93 @@ Motel (nom non renseigné)|mo||||||1kd|2ko|mo
 Son of a beach|ap||||||1gf|1wf|mo
 Vale de Carros|ap||||||1ji|2ij|mo
 Villa Plus Vila Papi|ch||||||1ha|234|mo
+Vila Branca - Rua do Tenis|mh|||Rua Ténis 4|8200-186|Albufeira e Olhos de Água||||al
+Residêncial Capri|mh|||Avenida da Liberdade 83|8200-002|Albufeira e Olhos de Água||||al
+Frentomar|mh|||Rua Latino Coelho 25|8200-150|Albufeira e Olhos de Água||||al
+Alvaro Romão da Silva|mh|||Zona Sesmarias Lote 2|8200-385|Albufeira e Olhos de Água||||al
+Orange Terrece Hostel|ah|||Rua Rua Padre Semedo Azevedo 24|8200-167|Albufeira e Olhos de Água||||al
+Queens Inn Villa|ah|||Rua  Estrada Nacional 125 lote 1|8200-424|Paderne||||al
+Marea Al-Buhera Hostel|ah|||Rua Rua Violas 13||Albufeira e Olhos de Água||||al
+Sunfield Boutique GuestHouse|mh|||Zona Branqueira|8200-353|Albufeira e Olhos de Água||||al
+Hostel Casa dos Arcos|ah|||Rua Rua 5 de Outubro 61|8200-109|Albufeira e Olhos de Água||||al
+Crisandra|mh|||Rua Rua Vasco da Gama 9|8200-294|Albufeira e Olhos de Água||||al
+Vila S. Vicente|mh|||Largo Largo Jacinto D'Ayet 4|8200-071|Albufeira e Olhos de Água||||al
+Sereia Poente|mh|||Rua Rua 5 de Outubro 2 Fracção C|8200-109|Albufeira e Olhos de Água||||al
+Casa Barreto|mh|||Zona Vale Rabelho|8200-428|Guia||||al
+Solar da Oura|mh|||Rua Rua Oliveira Martins|8200-619|Albufeira e Olhos de Água||||al
+Residência Ribeiro|mh|||Zona  Cortelhas|8200-413|Guia||||al
+Casa Antiquada|mh|||1ª Rua Torre da Medronheira 2 Cave C|8200-210|Albufeira e Olhos de Água||||al
+Travessa André Rebelo nº 18|mh|||Travessa Travessa André Rebelo 18|8200-191|Albufeira e Olhos de Água||||al
+SunLovers Hostel|ah|||1ª Rua Rua do MFA 71|8200-157|Paderne||||al
+HOSPEDARIA MOIRAS ENCANTADAS|mh|||Rua Rua Miguel Bombarda N.º2|8200-495|Paderne||||al
+Mira Parque - Lote 8|mh|||Estrada Estrada Açoteias Lote 8|8200-380|Albufeira e Olhos de Água||||al
+Torre Velha|mh|||Rua Rua Torre Velha|8200-385|Albufeira e Olhos de Água||||al
+Albufeirense|mh|||Rua Rua Liberdade 18|8200-151|Albufeira e Olhos de Água||||al
+Flor do Vale|mh|||Zona Vale Rabelho - Flor do Vale|8200-408|Guia|1hp|1hx||al
+RELAX IN VILA MIMOSA-MARINA & SEA VIEW IN ALBUFEIRA|mh|||Rua Rua Mimosas, Cerro Grande Lote 15|8200-159|Albufeira e Olhos de Água||||al
+Villa los Hibiscus|mh|||Rua Rua Texeira de Pascoaes 66|8200-184|Albufeira e Olhos de Água||||al
+Alojamento Verde Minho|mh|||Zona  Sitio do Vale Paraíso|8200-567|Ferreiras||||al
+Residencial Limas - Pensão Limas|mh|||Rua Rua Liberdade 25-27|8200-151|Albufeira e Olhos de Água||||al
+Rua Candido dos Reis - 40|ah|||Rua Cândido dos Reis 40|8200-103|Albufeira e Olhos de Água||||al
+Vivenda Silva|mh|||Rua Rua Dom Carlos I - Urbanização Herves Lote 6|8200-856|Albufeira e Olhos de Água||||al
+Casa dos Eucaliptos|mh|||Praceta Praceta da Bússola Aldeia Joinal Lote 2|8200-401|Albufeira e Olhos de Água||||al
+Suite da Alice|mh|||Estrada Municipal Estrada Municipal 526|8200-427|Guia||||al
+Casa Amarela|mh|||Rua Rua Doutor Diogo Leote, 49|8200-121|Albufeira e Olhos de Água||||al
+Tropicana|mh|||Estrada Municipal Estrada Municipal 526 Casa A / B R/C|8200-386|Albufeira e Olhos de Água||||al
+Joao Ramos|mh|||Avenida Avenida Sá Carneiro 27/29 1º|8200-340|Albufeira e Olhos de Água||||al
+Musical Hostel|ah|||Travessa Travessa Malpique|8200-206|Albufeira e Olhos de Água||||al
+Diana Beach House|mh|||Beco Beco Vela 3|8200-385|Albufeira e Olhos de Água||||al
+Sweet Dreams|mh|||Rua Rua Liberdade 25/27|8200-151|Albufeira e Olhos de Água||||al
+CoralSuites|mh|||Rua Almeida Garrett 32|8200-272|Albufeira e Olhos de Água||||al
+Atlantic Bliss|ah|||Avenida Ténis 19|8200-011|Albufeira e Olhos de Água||||al
+Pérola dos Salgados|mh|||Zona Salgados ou Vale Rabelho Lote AP 15 APT 3 C 2º -3ºpiso DTO tardoz|8200-410|Guia||||al
+Pátio da Várzea|mh|||Estrada do Alfa-Mar 1915|8200-593|Albufeira e Olhos de Água||||al
+Casa Tapada do Bento II|mh|||Travessa da Igreja Matriz 9 1|8200-204|Albufeira e Olhos de Água||||al
+Vivenda Vilhegas|mh|||Rua Diogo Ortiz de Vilhegas 9159|8200-403|Albufeira e Olhos de Água||||al
+Casa Estrela|mr|||Aldeamento Montes Junto|8200-422|Guia|1lh|1d1|m|al
+Apartamento AO4|ap|||Rua Sangens|4990-540|Albufeira e Olhos de Água|1ft|22c|m|al
+Vila Quintinha do Barco r/c|mr|||Travessa Santana nº 21|1150-306|Albufeira e Olhos de Água|1g1|1jp|m|al
+Vila Regina|mr|||Urbanização Quinta do Paiva, Lote 4|8200-592|Albufeira e Olhos de Água|1hj|2ea|m|al
+Pinheiro Manso|mr|||Zona Pinheiro Manso|8200-904|Albufeira e Olhos de Água|1ed|1k0|m|al
+Quinta Maria|mr|||Zona Sesmarias|8200-401|Albufeira e Olhos de Água|1dj|1mc|m|al
+D. Leonor|ap|||Rua Rua Coronel Águas 27 Apart 8 R/C 11|8200-001|Albufeira e Olhos de Água|1fk|1vj|m|al
+Edificio Sequeira|ap|||Beco Beco Diogo Cão 3 2 O|8200-022|Albufeira e Olhos de Água|1g3|1xi|m|al
+Hernani Gabriel Silva Felizardo|mr|||Rua Rua Coronel Águas A25|8300-051|Albufeira e Olhos de Água|1fm|1vl|m|al
+Casa da Oura|ap|||Zona Jardim da Oura Areias de S João lote 24 Bloco B|8200-225|Albufeira e Olhos de Água|1gc|23t|m|al
+Rua Coronel Aguas|ap|||Rua Rua Coronel Águas, Nº35, Fracção L, 1º Dt, Albufeira e Olhos de Água  1º Direito|8200-111|Albufeira e Olhos de Água|1fh|1vd|m|al
+CASA ROMAN|ap|||Zona Aldeia Turistica lote 109 1 Ap 210|8200-225|Albufeira e Olhos de Água|1hc|230|m|al
+Urbanização Praia dos Aveiros|ap|||Urbanização  Urbanização Praia dos Aveiros lote 5 A 2º Frente letra H|8200-377|Albufeira e Olhos de Água|1fr|22o|m|al
+Apartamentos da Balaia, Bloco B, Apartamento 39|ap|||Estrada Albufeira, Semina ou Balaia, Bloco B 39 1|8200-001|Albufeira e Olhos de Água|1hc|29r|m|al
+Parque da Corcovada|ap|||Urbanização Urbanização Parque da Corcovada, Lote 38 BL 02, R/C Apartamento E|8200-321|Albufeira e Olhos de Água|1iu|251|m|al
+Apartamento Borboleta|ap|||Quinta Quinta do Paiva 102 R/C Direito|8200-001|Albufeira e Olhos de Água|1j0|2ib|m|al
+Valdemar Cabrita Teixeira|ap|||Rua Columbano Bordalo Pinheiro, Edifício Velamar AP 613|8200-325|Albufeira e Olhos de Água|1g1|211|m|al
+Casa da Praia|ap|||Urbanização Urbanização Casa da Vela Rua Vela Latina lote 40  B r/c|8200-612|Albufeira e Olhos de Água|1e5|1q2|m|al
+Edificio Palmeira Galé Fracção HD|ap|||Rua  Rua do Barlavento Edificio Palmeira Galé  lote 32 3º fracção HD|8200-410|Guia|1er|1gi|m|al
+Villa Gabriel by Sunny Deluxe|ap|||Rua Rua Vitória Viv Gabriel  RC Dto|8200-295|Albufeira e Olhos de Água|1gu|23y|m|al
+Vila Baltum|mr|||Rua Bairro dos Pescadores|8200-227|Albufeira e Olhos de Água|1g7|1yc|m|al
+Apartamento Praia dos Salgados|ap|||Urbanização  Urbanização dos Salgados  lot AP34 3º 4º B|8200-424|Guia|1h8|1ei|m|al
+Encosta de São José - Fracção BU|ap|||Zona Condominio Encosta de São José Bloco A  Fracção BU|8200-408|Guia|1iy|1gz|m|al
+Apartamento Ao Rubro|ap|||Avenida Avenida  Fernando Pessoa Edificio Catuna letra E 2º|8200-372|Albufeira e Olhos de Água|1hs|1tw|m|al
+Darmil Surendra Cangi|ap|||Rua Rua Vitorino Nemésio 129 5º Apt 514|8200-157|Albufeira e Olhos de Água|1k6|23a|m|al
+Chaminés Brancas|ap|||Zona Edificio Chaminés Brancas  Apt 103 Páteo 403 4 301||Albufeira e Olhos de Água|1hg|1ts|m|al
+Villa do Cerro da Águia|ap|||Urbanização Urbanização  Cerro da Águia Condominio Vevita Frarc O|8200-319|Albufeira e Olhos de Água|1gx|1qz|m|al
+Condominio Jardins da Marina Fracção AX|ap|||Rua Rua Duarte Pacheco Pereira lote 44 1º fracção AX|8200-394|Albufeira e Olhos de Água|1g5|1se|m|al
+DAG HERMAN LASSON|ap|||Quinta da Palmeira EDIF ONDA VERDE Corpo D 3-C|8200-157|Albufeira e Olhos de Água|1hj|1zf|m|al
+Moradia na Falésia|mr|||Rua Rua Mfa 60B|8200-157|Albufeira e Olhos de Água|1h0|1xm|m|al
+Private Room in Albufeira Old Town|qt|||Rua Rua Mfa 33 fracção B||Albufeira e Olhos de Água|1gm|1xb|m|al
+APARTAMENTOS NADIA|ap|||Rua Rua Mfa 19 2 F|8200-157|Albufeira e Olhos de Água|1gk|1x9|m|al
+José Silvestre Batista Vieira|ap|||Rua Rua Mfa - Fracção C 8 1º Andar A|8200-157|Albufeira e Olhos de Água|1gj|1xa|m|al
+Pine Sun Park - 41 F|ap|||Zona Varzeas de Quarteira Lote 41 Zona A1 Fracção F|8200-600|Albufeira e Olhos de Água|1h3|2l5|m|al
+SEAN PEARSE MOONEY|ap|||Rua Rua Mfa, Edificio Plaza  rc005|8200-157|Albufeira e Olhos de Água|1go|1xd|m|al
+A Casinha Pateo da Aldeia|ap|||Avenida Avenida Sá Carneiro 307 1º|8200-340|Albufeira e Olhos de Água|1gw|23u|m|al
+ALEXEY AVERKIN|ap|||Zona VALE DE SANTA MARIA, FRAÇÃO E|8200-000|Albufeira e Olhos de Água|1ho|1tf|m|al
+Villa Maresia|mr|||Estrada Regional Vale Rabelho|8200-410|Guia|1eq|1fs|m|al
+APARTAMENTOS COSTA OURO - LT 5A 2ºA|ap|||Alameda Do Convento, Apartamentos Costa Ouro  LT 5A 2A|8200-371|Albufeira e Olhos de Água|1ff|1s7|m|al
+Salgados|ap|||Urbanização  Salgados AP 46 2 A|8200-424|Guia|1gc|1es|m|al
+Rua MFA, Fração "R"|ap|||Rua Rua Mfa 111 3º Apt.8|8200-157|Albufeira e Olhos de Água|1h1|1y2|m|al
+Sara Cantarinho|ap|||Rua Rua Mfa 37 1|8200-157|Albufeira e Olhos de Água|1gn|1xc|m|al
+Oura Spot Apartment|ap|||Avenida Avenida Sá Carneiro, Vilanova Resort, Bloco 1, Apartamento 1306  3|8200-340|Albufeira e Olhos de Água|1hn|23o|m|al
+Marina 2B 3E|ap|||Alameda Alameda da Orada, Lote 2, Bloco B, 3º E|8200-001|Albufeira e Olhos de Água|1fg|1sk|m|al
+Quinta do Lagar - Apartamento 1|mr|||Zona Quinta do Lagar- Ilha da Madeira  Apart. 1|8200-418|Guia|1n0|1hw|m|al
+Albufeira Ocean Apartment 3|ap|||Largo de Camões 1 2 3-O|8200-062|Albufeira e Olhos de Água|1fp|1v1|m|al
+Casa Matos|ap|||Travessa Carlos Porfírio 16 rc direito|8200-291|Albufeira e Olhos de Água|1ko|23m|m|al

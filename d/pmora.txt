@@ -1,4 +1,5 @@
 @pmora|38.8|-8.3|pt|Mora
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lilases Boutique House & Garden|th||16|Rua de Santo António, Nº 8|7490-236|Mora|143|10z
 Monte da Bela Raposa|hr|4|10|EN 251 km 85+600|7490-426|Pavia|kx|2my
 Monte dos Seis Irmãos|cc||8|Estrada Nacional 370-Km45 - Courela Vale Migalhas|7490-405|Pavia|ki|24e
@@ -12,3 +13,9 @@ Casas de Romaria - Confraria de Lavre|cc||1|Rua da Igreja n.º 45|7490-017|Brota
 Casas de Romaria - Confraria de Palmela|cc||1|Rua da Igreja n.º 55|7490-017|Brotas|jk|14p
 Base Camp Azenhas da Seda|cp|||Moinho do Arieira, Apartado 34 - Caminho da Gonçala|7490-405|Pavia|12q|24n|m
 Maison d'hôtes (nom non renseigné)|mh||||||1b0|s7|mo
+Alojamento Local Afonso|mh|||Rua de Pavia 3|7490-207|Mora|143|11h||al
+Monte Terrace|mh|||Rua  Monte Novo|7490-321|Mora||||al
+MONTE MATALOTE|mh|||Estrada Nacional Estrada Nacional 251|7490-404|Pavia||||al
+Monte Courela da Fraga|mr|||Caminho Monte da Courela|7490-406|Pavia|11r|2r6|m|al
+Monte Alentejo|mr|||Caminho Monte Marmeleriro-Herd.Adua|7490-448|Pavia|sy|23w|m|al
+Moinho de Vento|mr|||Rua Rua Francisco Pereira Salgado 14|7490-014|Brotas|kd|15v|m|al

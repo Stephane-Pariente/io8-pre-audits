@@ -1,4 +1,5 @@
 @pvilarealdesantoantonio|37.0|-7.7|pt|Vila Real de Santo António
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Yellow Monte Gordo Beach Hotel-Apartamento|ha|4|366|Avenida Infante D. Henrique, 8900- 412 Montegordo, Algarve, Portugal|8900-412|Monte Gordo|1dw|1yr
 Hotel Navegadores|h|4|346|Avenida da Catalunha S/N|8900-458|Monte Gordo|1ei|1x7
 Hotel Robinson Club Quinta da Ria|h|4|285|Quinta da Ria|8900-057|Vila Nova De Cacela|17f|10k
@@ -36,10 +37,39 @@ Hortamar|h||||||1gb|1yv|o
 Hotel Guadiana|h|||Avenida da República 171|8900||1ib|278|o
 Quinta do Mar|h|||Estrada Formosa|8900-030||170|14x|o
 Residencial Baixa Mar|mh|||Rua Dr. Teófilo Braga 1|8900||1i6|279|o
-Residencial Coração da Cidade|mo|||Rua Dr. Sousa Martins 5|8900||1hg|270|o
-Residencial Matos Pereira|mo|||Rua Dr. Sousa Martins 45|8900||1hu|26v|o
-Residencial Villa Marquez|h|||Rua José Barão 61|8900||1ih|26z|o
+Residencial Coração da Cidade|mh|||Rua Dr. Sousa Martins 5|8900||1hg|270|o
+Residencial Matos Pereira|mh|||Rua Dr. Sousa Martins 45|8900||1hu|26v|o
+Residencial Villa Marquez|mh|||Rua José Barão 61|8900||1ih|26z|o
 The Sun Hostel|ah|||Rua José Barão 19|||1ia|271|o
 Marisol|ap|||Avenida Fernando Salgueiro Maia 125|8900-406||1ge|1yw|mo
 Parque Municipal de Campismo de Monte Gordo|cp|3||Estrada Municipal 511|8900-412|Monte Gordo|1eh|1zd|m
 Villa Alfarroba|ch||||||1cu|10e|mo
+Residencial " Vila Formosa "|mh|||Estrada Estrada da Estação da C.P||Vila Real de Santo António||||al
+Monte do Forno|mh|||Zona Sítio das Sesmarias|8900-000|Vila Nova de Cacela||||al
+Manta Guest|ah|||Rua Rua Humberto Conceição Silva|8900-061|Vila Nova de Cacela||||al
+Casa da Praia|mh|||Rua Rua das Areias  1|8900-411|Monte Gordo||||al
+Vila Cacela|mh|||Avenida Avenida Manuel Gomes Rosa Mendes|8900-018|Vila Nova de Cacela||||al
+Alojamento Local " Marisol "|ah|||Avenida Fernando Salgueiro Maia s/nº|8900-406|Vila Real de Santo António||||al
+Flor de Sal|mh|||Avenida Avenida Fernando Salgueiro Maia 136|8900-265|Vila Real de Santo António||||al
+A Casa de Cima|mh|||Rua Rua Sophia de Mello Breyner Andresen|8900-019|Vila Nova de Cacela||||al
+MG House|mh|||Rua Larache 12|8900-434|Monte Gordo||||al
+Palacete do Guadiana - 1E|mh|||Avenida Avenida da República 219 2 fração E|8900-201|Vila Real de Santo António||||al
+Casa Manta Rota 29|mh|||Urbanização Manta Azul 29|8900-038|Vila Nova de Cacela||||al
+Loving Earth|mh|||Estrada de Santa Rita|8900-011|Vila Real de Santo António||||al
+Atelier Al-Gharb|mh|||Praceta do Alcaravão 115 B|8900-111|Monte Gordo||||al
+Villa Ana|mr|||3ª Travessa  Travessa do Monte de Areia|8900-011|Vila Nova de Cacela|1bi|10u|m|al
+Quinta Zacharias|mr|||Zona  Sítio do Ribeiro do Junco|8900-057|Vila Nova de Cacela|17w|13n|m|al
+Beach House|ap|||Avenida Avenida Infante D. Henrique 11 6 C|8900-412|Monte Gordo|1dn|1vh|m|al
+Sol Nascente|ap|||Avenida Infante D. Henrique 11-82 1.º B|8900-111|Monte Gordo|1dn|1vh|m|al
+Apartamento Frente Mar|ap|||Rua Rua Dom Francisco de Almeida n.º 53 RC  Esq.º|8900-443|Monte Gordo|1du|1wq|m|al
+AP PRAIA DA LOTA|ap|||Zona Sítio do Alto, fração I|8900-011|Vila Nova de Cacela|1bf|1g8|m|al
+Puremblem Manta Rota|ap|||Urbanização Urbanização Orlamar, Lote 90 - Fração 102  r/c|8900-065|Vila Nova de Cacela|1al|1eu|m|al
+Beach House Algarve|mr|||Urbanização Urbanização Alto das Romaneiras  Lote 8|8900-068|Vila Nova de Cacela|1b9|1ef|m|al
+Alojamento CRD Audiencia|mr|||Rua Rua Casa da Audiência lote 40x r/c A|8900-404|Vila Real de Santo António|1ho|27h|m|al
+Casa Vieira|mr|||Urbanização Montesol 17|8900-038|Vila Nova de Cacela|1bl|1c0|m|al
+Casa do Cabeço|mr|||Rua Rua Casa da Audiência 38|8900-404|Monte Gordo|1dy|1rl|m|al
+Lota.Conchas|mr|||Rua Rua Conchas 34|8900-090|Vila Nova de Cacela|1b1|1ga|m|al
+CENÁRIO|ap|||Rua Rua Dóris 25 E|8900-078|Vila Nova de Cacela|1bb|1fo|m|al
+Sun & Beach Plaza|ap|||Rua Rua Dom Francisco de Almeida 601 6|8900-443|Monte Gordo|1dw|1x0|m|al
+VILLA ELTAEL|ap|||Estrada Estrada Manta Rota 1 Andar B|8900-038|Vila Nova de Cacela|1bw|1c3|m|al
+Casa 5|ap|||Quinta  Sítio da Nora - Quinta de Cima|8900-053|Vila Nova de Cacela|19b|126|m|al

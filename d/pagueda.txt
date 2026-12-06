@@ -1,4 +1,5 @@
 @pagueda|40.4|-8.7|pt|Águeda
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 In Gold Hotel & Spa|h|4|83|Rua Manuel Sousa Carneiro, 25|3750-160|Águeda|1cg|20q
 WOT Pateira|h|3|57|Rua da Pateira, nº 84|3750-439|Fermentelos|1bp|1fd
 UP HMB Hotels|h|1|41|Rua da Fonte Roque n.º 1|3750-439|Fermentelos|1at|1cc
@@ -6,10 +7,43 @@ Hotel Conde de Águeda|h|4|28|Praça Conde de Agueda|3750-109|Águeda|1c2|1yv
 Quinta Do Louredo Hotel|h|4|21|Rua Direita, n.º 1549 - Paradela|3750-405|União Das Freguesias De Recardães E Espinhel|168|1me
 Quinta do Salgueiro - Casas do Xisto|cc||5|Salgueiro - Préstimo|3750-682|União Das Freguesias Do Préstimo E Macieira De Alcoba|1qj|33d
 Casa da Avó Júlia|cc||4|Rua Vielas da Mata nº91|3750 801|União Das Freguesias Do Préstimo E Macieira De Alcoba|1qd|2fg
-Albergue de Peregrinos Santo António de Águeda/Celeste|ah||3|Rua Misericórdia de Águeda 713|3750-305||1em|1x4|o
-Casa do Tear|mh||3||||1ph|3ae|o
+Albergue de Peregrinos Santo António de Águeda/Celeste|mh||3|Rua Misericórdia de Águeda 713|3750-305||1em|1x4|o
+Casa do Tear|mr||3||||1ph|3ae|o
 Hostel and Friends|ah|||Rua José Maria Veloso 16|||1bu|1yk|o
 Residencial Castro|mh||||||1ip|1uw|o
 Residencial e Restaurante O Trindade|mh||||||1i7|1vk|o
 Alcôba Antiga|ch|||Rua da Escola|3750-561||1oy|39x|mo
 Bamboo Guest House|ap|||Rua da Gandarinha 246|3750-324||1fa|1wh|mo
+XPT ÁGUEDA - ALOJAMENTO LOCAL|mh|||Rua Rua Vasco da Gama 37|3750-167|Águeda|1bq|1yc||al
+CASA MATILDE FAMILY LODGE|mh|||Rua Rua Principal 75|3750-581|Macinhata do Vouga|25n|29j||al
+Hospedagem D. Pedro|mh|||Largo Sebastião Saraiva de Lima 36|3750-779|União das freguesias de Trofa, Segadães e Lamas do Vouga|1mi|1ty||al
+KARIOKAS HOSPEDAGEM E EVENTOS|mh|||Largo da Capela 234/244|3750-062|Aguada de Cima|128|274||al
+Mourisca 1810, Guest House|mh|||Largo Sebastião Saraiva de Lima 36|3750-779|União das freguesias de Trofa, Segadães e Lamas do Vouga|1ml|1u0||al
+THE AGUEDA SMILE - GUESTHOUSE|mh|||Escadinhas da Igreja 7 1|3750-147|Águeda||||al
+CASA DO PATEO|mr|||Rua José Varanda 350|3750-677|União das freguesias do Préstimo e Macieira de Alcoba|1us|2xu|m|al
+CASA SULO|mr|||Rua Cabeço 52|3750-581|Macinhata do Vouga|26b|291|m|al
+QTª STª MARIA DO MONTE DE ALCOBAR|mr|||Rua Escola 5|3750-561|União das freguesias do Préstimo e Macieira de Alcoba|1p0|39y|m|al
+CASA DO VALE DA VINHA|mr|||Rua José Varanda 373|3750-677|União das freguesias do Préstimo e Macieira de Alcoba|1us|2xy|m|al
+QUINTA DO VALE DO CRUZ|mr|||Rua Rua Fonte do Salgueiro 11|3750-351|Barrô|129|1qj|m|al
+Quinta da Mesa|mr|||Rua Rua Capela 609|3750-594|Macinhata do Vouga|1vv|1tv|m|al
+Chalet de Madeira|mr|||Rua da Gandarinha 246|3750-324|Águeda|1f8|1wh|m|al
+Monte d' Alcobaar - Casa das Beiras e Altar|mr|||Rua S. Domingos 16|3750-562|União das freguesias do Préstimo e Macieira de Alcoba|1oz|39y|m|al
+Casa Magnólia|mr|||Rua da Telha 51|3750-603|Macinhata do Vouga|26i|20w|m|al
+CANTINHO DO PRESTIMO|mr|||Rua Rua Almunha 245|3750-679|União das freguesias do Préstimo e Macieira de Alcoba|1r2|2t2|m|al
+Casa da Lagoa Pateira|mr|||Rua Rua da Pereira 144|3750-420|Fermentelos|1b8|1dk|m|al
+O NINHO DO CORVO|mr|||Rua Rua São Domingos 9|3750-562|União das freguesias do Préstimo e Macieira de Alcoba|1nx|3h5|m|al
+QUATRO ANAS - RURAL FARM|mr|||Rua Rua João Baptista Vidal 12|3750-809|Valongo do Vouga|1ns|229|m|al
+Casa Velha|mr|||Rua Rua José Soares Miranda 428|3750-866|Borralha|15f|1wv|m|al
+ISATOUR-NINHO D'ÁGUIA|mr|||Rua Rua Elísios 611|3750-313|Águeda|1ff|1zl|m|al
+Monte Carmelo|mr|||Rua Rua Principal 21|3750-585|Valongo do Vouga|1u4|1xz|m|al
+CASA DO ADRO|mr|||Rua Rua Adro 19 rc|3750-134|Águeda|1c1|1y7|m|al
+CASA VIOLETA|mr|||Rua Rua Ameal 419|3750-303|Águeda|1eh|22x|m|al
+Cube30 VN|ap|||Rua Rua Engenheiro Júlio Portela 30|3750-158|Águeda|1bs|1y6|m|al
+CASA DA SALGADA|mr|||Rua Rua Salgada 3|3750-442|Fermentelos|1b5|1cn|m|al
+Cube 30VN|ap|||Praça Conselheiro Albano de Mello 35 2-3|3750-110|Águeda|1bs|1y6|m|al
+Luis Fernando da Costa Vidal Saraiva|mr|||Travessa Pedrinhas 5|3750-552|União das freguesias de Trofa, Segadães e Lamas do Vouga|1qs|1re|m|al
+Cube30VN|ap|||Rua Engenheiro Júlio Portela 30 RC|3750-158|Águeda|1bs|1y6|m|al
+CIMO DAS QUINTAS|mr|||Rua do Cruzeiro 219|3750-679|União das freguesias do Préstimo e Macieira de Alcoba|1qq|2tf|m|al
+CASA D'ALCAFAZ|mr|||Rua da Portela 35|3750-011|Agadão|1cs|2wo|m|al
+QUINTA DO RIO - ECOTURISMO|mr|||Rua Vale das Vinhas S/Nº|3750-701|União das freguesias do Préstimo e Macieira de Alcoba|1jr|33u|m|al
+Casa de Ois|mr|||Rua Benjamim Soares de Freitas 5|3750-650|União das freguesias de Travassô e Óis da Ribeira|1ez|1il|m|al

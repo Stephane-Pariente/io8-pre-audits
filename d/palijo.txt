@@ -1,4 +1,5 @@
 @palijo|41.0|-7.7|pt|Alijó
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 The Vintage House Douro Hotel|h|5|50|Lugar da Ponte|5085-034|Pinhão|1go|17h
 Forrester Essence Douro|h|4|21|Rua José Rufino|5070-031|Alijó|24j|1ql
 Hotel Quinta da Seixeda|h|2|19|Bairro do Pombal|5070-124|Alijó|262|1qy
@@ -20,7 +21,7 @@ Quinta do Casal Bystol Casas 1 e 2|ag||6|Rua da Calçada, 1010|5085-010|Pinhão|
 Quinta do Reconco|cc||6|Lugar do Reconco|5070-411|Santa Eugénia|2ov|29p
 Casa da Portela|cc||5|Estrada Nacional 212, Nº289|5070-313|União Das Freguesias De Pópulo E Ribalonga|2vx|1ii
 Casa da Seara|ag||5|Rua Nossa Senhora do Couto|5085-120|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1lu|1bo
-Quinta da Galeira|mh||5|EM 585|5085-038||1hr|179|o
+Quinta da Galeira|mr||5|EM 585|5085-038||1hr|179|o
 Agroturismo da Quinta de Merouço|ag||4|Apeadeiro de Merouços|5070-231|União Das Freguesias De Castedo E Cotas|1mg|1uj
 Bonelli House|ag||4|Senhora da Cunha|5070-204|União Das Freguesias De Carlão E Amieiro|25m|286
 Casa d´Arcã|cc||4|Geral@casadarca.pt|5070-032|Alijó|24g|1s0
@@ -28,17 +29,72 @@ Quinta Rainha Santa Mafalda|ag||4|Lugar da Costa, Calçada Real do Pinhão para 
 Quinta da Lua|cc||4|Lugar da Rebentinha|5085-100|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1om|1c8
 Casa de Mendiz|cc||3|Rua da Cabana nº2|5085-100|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1pl|1a2
 D'Origem|ag||2|Rua da Praça 4|5085-010|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1jo|1a5
-Alojamento dos Santos|mh|||Urbanização Quinta Amarela 25|5085-038||1h9|16x|o
-Cantinho dos Reais|mh|||Rua António Manuel Saraiva 46|5085-037||1he|167|o
+Alojamento dos Santos|qt|||Urbanização Quinta Amarela 25|5085-038||1h9|16x|o
+Cantinho dos Reais|ap|||Rua António Manuel Saraiva 46|5085-037||1he|167|o
 Casa Dona Edite|mh|||Av da Fonte 72, Vilarhino de Cotas, Pinhao 72|||1nh|1br|o
-Casa Moinho da Mouta|h||||||2ny|uu|o
-Casa Seixas Batista|mh|||Rua do Bairro 10|5085-043||1h6|16c|o
+Casa Moinho da Mouta|mh||||||2ny|uu|o
+Casa Seixas Batista|mr|||Rua do Bairro 10|5085-043||1h6|16c|o
 Casa da Encosta|mh|||EM 590, Pinhão|5085-243||1i2|15x|o
-Casas Botelho Elias|mh||||||1hb|16b|o
-Helena's family house|mh|||Rua Nossa Senhora do Bom Sucesso 9|5085-038||1hn|16o|o
+Casas Botelho Elias|mr||||||1hb|16b|o
+Helena's family house|mr|||Rua Nossa Senhora do Bom Sucesso 9|5085-038||1hn|16o|o
 Pousada de Alijó - Barão de Forrester|h||||||24i|1qk|o
 Pousada de Juventude de Alijó|ah||||||25d|1q4|o
 Quinta do Noval|mh|||Vale de Mendiz|5085||1n7|192|o
 R. da Praia, 5085-042 Pinhão|h|||Travessa da Rua da Praia|5085-042||1h7|162|o
-Residencial Oásis|h||||||24m|1qd|o
+Residencial Oásis|mh||||||24m|1qd|o
 Residencial Ponto Grande|mh|||Rua António Manuel Saraiva 41|5085-037||1h0|16v|o
+GALERIAS NASCENTE|mh|||Rua GENERAL ALVES PEDROSA 11|5070-051|Alijó|24n|1qh||al
+Quinta so Sol|mh|||Rua Francisco Artur Martins 15|5070-050|Alijó|224|1ql||al
+JOÃO ANTÓNIO SAMPAIO FERREIRA|mh|||Rua VALE DE FORA    S|5070-576|Vilar de Maçada|2jd|138||al
+CASA DA ESMERALDA|mh|||Quinta DA CAVEIRA|5070-472|São Mamede de Ribatua|1yy|204||al
+DOURO BACKPACKERS|ah|||Rua Rua António Manuel Saraiva 93|5085-037|Pinhão|1hi|169||al
+Castas D'ouro|mh|||Rua da Cruz 590|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1j6|193||al
+Casa das Escadinhas|mh|||Rua da Cabana|5085-101|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1pj|1aa||al
+Casa Tawny|mh|||Largo Doutor Duarte da Fonseca Lobo 91|5085-037|Pinhão||||al
+Douro Olive Hills Village|mh|||Rua Rua da Calçada|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas||||al
+CASAS DO QUINTAL|mr|||Rua OLIVEIRA DA PRAÇA S/N|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jc|1ad|m|al
+CASA BARDUS|mr|||Rua MONDEGO S/N|5070-276|Favaios|23z|1fw|m|al
+Casa Castedo do Douro|mr|||1ª Rua do Brasil 2|5070-235|União das freguesias de Castedo e Cotas|1qo|1th|m|al
+CASA DA FAISCA 1|mr|||Largo Largo Cruzeiro S/N|5070-270|Favaios|1we|1ki|m|al
+CASA DA FAISCA 2|mr|||Largo Largo Cruzeiro S/N|5070-270|Favaios|1we|1kj|m|al
+CASA DA BELA VISTA|mr|||Rua CIMO DA RUA - CASA DA BELA VISTA 7|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jc|1ae|m|al
+Quinta da Salgueira|mr|||Quinta da Salgueira|5070-275|Favaios|1x9|1cd|m|al
+CASA DA PEREIRINHA|mr|||Rua Lugar da Pereirinha|5070-202|União das freguesias de Carlão e Amieiro|2j5|20a|m|al
+Casa do Douro|mr|||Rua Cimo da Rua S/N|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jm|1ad|m|al
+Casa Beleza|mr|||Rua Cimo da Rua 4|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jo|1ab|m|al
+Casa Rodrigues|mr|||Urbanização Urbanização Quinta Amarela 7|5085-038|Pinhão|1h6|170|m|al
+ENCOSTAS DA BARONESA|mr|||Rua Rua Bento Queirós|5070-228|União das freguesias de Castedo e Cotas|1ov|1td|m|al
+JOSÉ ILÍDIO|mr|||Rua Rua Direita 46|5070-534|Vila Chã|2i6|1sk|m|al
+Casa de Caseiro|mr|||Estrada Nacional Estrada Nacional 322-3|5085-100|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1oq|1aw|m|al
+Quinta do Chãozinho|mr|||Caminho  Sra. da Cunha|5070-202|União das freguesias de Carlão e Amieiro|2ea|20k|m|al
+CASA DAS HORTÊNSIAS|qt|||Estrada Nacional Rua João Teixeira de Barros|5070-132|Alijó|29h|1p4|m|al
+Casa Soalheira Douro|mr|||Rua Rua Soalheira 10|5085-100|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1ql|1ad|m|al
+QUINTA DA CRUZ|mr|||Quinta  QUINTA DA CRUZ S/N.º|5085-010|Favaios|226|187|m|al
+HUGO MIGUEL MATEUS MARTINS|mr|||Rua Rua São Domingos 41|5070-264|Favaios|23t|1jx|m|al
+Villa D'Uvale - Douro|mr|||Avenida Avenida 25 de Abril 5|5070-011|Alijó|23g|1pr|m|al
+Casa do Jornaleiro|mr|||Rua Rua Cimo da Rua 1 0 0|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jo|1ac|m|al
+Casa dos Casarões|mr|||1ª Rua  Lugar da Rebentinha 63|5085-120|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1nx|1c1|m|al
+CASA DA BURRA|mr|||Rua Rua Direita 40|5070-533|Vila Chã|2i7|1sk|m|al
+CASA BRANCA|mr|||Estrada Municipal Estrada Municipal 1261 10|5070-557|Vila Verde|2on|xy|m|al
+CASA NUNES|mr|||Rua Rua Condessa Tabueira 10|5085-038|Pinhão|1h3|17a|m|al
+CASA DE CIMA|mr|||Rua Rua Cimo da Rua 4|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jp|1ad|m|al
+Douro Relax|mr|||Rua Rua Tenda 7|5070-374|Sanfins do Douro|29a|1eb|m|al
+QUINTA DA COSTINHA|mr|||Rua Rua Costinha 1|5070-036|Alijó|25c|1q0|m|al
+Alijó Douro House|mr|||Rua Rua Torcato Luís de Magalhães 20|5070-060|Alijó|255|1qi|m|al
+Casa das Amigas - Alojamento Local|ap|||Rua Rua António Manuel Saraiva 9 1º direito|5085-037|Pinhão|1gt|17m|m|al
+APARTDOURO|ap|||Rua Padre Manuel Plácido LOTE 4 2.º  ESQUERDO|5070-056|Alijó|24l|1po|m|al
+Casa Dona Selma|mr|||Travessa Cagatea|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jl|19y|m|al
+CASA ROCHA|mr|||Rua António Manuel Saraiva 1|5085-037|Pinhão|1gq|17x|m|al
+ANDRADE COMPANY|mr|||Rua Calçada 533|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1j6|19a|m|al
+QUINTA GARCIA|qt|||Estrada Nacional ESTRADA NACIONAL 212, KM 47.8 KM 47.8|5070-021|São Mamede de Ribatua|1zn|204|m|al
+MARTINHO'S HOUSE|ap|||Rua Torcato Luís de Magalhães 8|5070-060|Alijó|250|1qk|m|al
+CASA MAJOR|mr|||Rua Major Moreira Cardoso 1|5070-303|Pegarinhos|2r0|1z0|m|al
+CASA DA CHÃ|mr|||Rua Direita 46|5070-533|Vila Chã|2i7|1sk|m|al
+SERVINHO SEBASTIÃO MARIA|mr|||Rua dos Anjos 19|5070-387|Sanfins do Douro|299|1ds|m|al
+A CASA DA FÁ|mr|||Rua António Manuel Saraiva|5085-037|Pinhão|1hg|167|m|al
+RIBA LOIVOS VILLAGE|ap|||Rua Cimo da Rua 2|5085-010|União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas|1jn|1ae|m|al
+Cantinho do Bairro Alto|mr|||Largo Bairro Alto 5|5070-533|Vila Chã|2i7|1sq|m|al
+Casa do Cruzeiro|ap|||Largo do Cruzeiro 8|5070-270|Favaios|213|1it|m|al
+QUINTA DAS OLGAS|mr|||Quinta OLGAS S/N.º|5070-000|Favaios|1w3|1h1|m|al
+Douro Delight`s Alojamento Local|mr|||Urbanização Quinta Amarela 18|5085-038|Pinhão|1hd|16w|m|al
+D'ouro Relax Prestige|mr|||Rua dos Anjos 6 R/C|5070-387|Sanfins do Douro|29b|1e2|m|al

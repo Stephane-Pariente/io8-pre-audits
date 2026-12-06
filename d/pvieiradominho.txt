@@ -1,4 +1,5 @@
 @pvieiradominho|41.4|-8.3|pt|Vieira do Minho
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Pousada da Caniçada - Gerês|po||38|Av. da Caniçada nº 1518|4850-054|União Das Freguesias De Caniçada E Soengas|1wn|w1
 Hotel Arijal|h|2|17|Rua Padre José Carlos Alves Vieira, 179|4850-538|Vieira Do Minho|1tf|173
 Hotel Nascente do Ave 2|h|3|13|Rua de Sainhas 173 Guilhofrei|4850-196|Guilhofrei|1c7|1dt
@@ -47,15 +48,38 @@ Alojamento Gerês SH|h||||4850-215||25k|17s|o
 Casa Lopes|mh||||||26e|1lj|o
 Casa da Gaiteira - Turismo Rural|h||||||22g|1vx|o
 Casa dos Cortinhais|h||||4850-128||25f|159|o
-Dobau Village|h||||||26q|1ak|o
-Hostel do Ermal|ah||||||1bx|1bw|o
+Dobau Village|mr||||||26q|1ak|o
+Hostel do Ermal|mr||||||1bx|1bw|o
 Lindo Verde|mh||||||22q|xv|o
 O Mosteiro|h||||||1t1|tb|o
 Quinta do Bento|h|3||Rua de Entre as Quintas 110|4850-382||1wn|v6|o
-Quinta do Rio|h|||EM595 309, 261|EM59||1y4|di|o
+Quinta do Rio|mh|||EM595 309, 261|EM59||1y4|di|o
 São Cristóvão|h|||Rua da Seara Velha 14|5470-504||23w|2pd|o
 Vivenda das Carvalhas|mh|||Rua das Carvalhinhas 6|5470-402||22d|2sa|o
 Casa Tadeu|ch||4|Rua de Nossa Senhora de Fátima 9|||1jo|1p0|mo
 Casa Lopes|ch||||||23j|28w|mo
 Quinta da Resteva-Chale do RIO|ap||||||278|1cw|mo
 Safari Glamping Ventosa|cp|||728 Rua do Penedo|4850-454|União Das Freguesias De Ventosa E Cova|20s|123|m
+Sol do Minho|mh|||Avenida Entroncamento 198|4850-422|Tabuaças||||al
+Casa da Janeira|mh|||Travessa Insuas|4850-127|União das freguesias de Ventosa e Cova|23f|13d||al
+Quinta Paraíso do Ermal|mh|||Rua Rua Tabuadela 1119|4850-248|Mosteiro||||al
+Mosteiro|mh|||Avenida Avenida Entroncamento|4850-422|Tabuaças||||al
+Casa Cima de Vila|mh|||Rua Rua Ginal 152|4850-545|Vieira do Minho||||al
+Casa Araci|mh|||Rua Rua Doutor Hernâni de Magalhães 29|4850-531|Vieira do Minho||||al
+Sobreiro Valley|mh|||Rua Rua Pandozes 509|4850-263|Parada de Bouro||||al
+Casa do Cavalo Garrano|mh|||Rua Rua Cela 307|4850-212|Louredo||||al
+Casa dos Gaios|mr|||Travessa Travessa Lajinha 136|4850-242|Mosteiro|1hg|18j|m|al
+Sorte das Gestaças|mr|||Rua Jugo 223|4850-211|Louredo|276|1bo|m|al
+Casa Pancada|mr|||Rua Rua Salgueiros 202|4850-245|Mosteiro|1on|1a6|m|al
+Casas da Encosta de Louredo/Casa Dois|ap|||Rua Rua Touça 341|4850-211|Louredo|264|1bz|m|al
+Apartamento do Ermal 1|ap|||Rua Rua Penelas 44 1º Esquerdo|4850-194|Guilhofrei|1c1|1ci|m|al
+Apartamento do Ermal 2|ap|||Rua Rua Penelas 44 1º Direito|4850-194|Guilhofrei|1c0|1cg|m|al
+Casa da Cuqueira|mr|||Rua Rua Cuqueira 282|4850-502|Vieira do Minho|1pt|18l|m|al
+Casa Pedacinho do Céu de Louredo|mr|||Rua Rua Touça 99|4850-211|Louredo|263|1cn|m|al
+Casa dos Mirandas|mr|||Rua Rua Padre Mesquita Pimentel 495|4850-366|Salamonde|25b|1ks|m|al
+Casa da Laranjeira|mr|||Rua Rua Curtinhal 52|4850-405|União das freguesias de Anissó e Soutelo|1kz|u2|m|al
+casa do bau|mr|||Rua Rua Eido 118|4850-211|Louredo|26o|1ah|m|al
+Casa do Centro|mr|||Rua Rua Central de Salamonde 1792|4850-369|Salamonde|26i|1m1|m|al
+Sorte do Jugo|mr|||Rua Rua Jugo|4850-211|Louredo|27f|1b8|m|al
+Refugio do Jugo|mr|||Rua Rua Jugo 619|4850-211|Louredo|26y|1b8|m|al
+Casa do Iteiro|mr|||Rua Rua Bracara Augusta 1048|4850-056|União das freguesias de Caniçada e Soengas|1zf|113|m|al

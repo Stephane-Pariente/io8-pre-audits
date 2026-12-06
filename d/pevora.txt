@@ -1,4 +1,5 @@
 @pevora|38.4|-8.1|pt|Évora
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Évora|h|4|185|Avenida Túlio Espanca|7005-840|União Das Freguesias De Malagueira E Horta Das Figueiras|1ab|1f9
 Evora Hotel|h|4|170|Av Tulio Espanca|7000-502|União Das Freguesias De Malagueira E Horta Das Figueiras|19k|1ag
 Hilton Garden Inn Évora|h|4|130|Travesa João Rosa|7005-413|União Das Freguesias De Malagueira E Horta Das Figueiras|19t|1h4
@@ -30,12 +31,12 @@ Casa Soure Suites & Apartments|th||6|Rua da Misericórdia, n.º 7 e 9|7000-654|U
 Casa de São Tiago|th||3|Largo Alexandre Herculano, 2|7000-501|União Das Freguesias De Évora (São Mamede, Sé, São Pedro E Santo Antão)|1br|1gz
 Hotel Rural Quinta dos Bastos|hr|3|11|Estrada Senhor dos Aflitos|7005-874|União Das Freguesias De Bacelo E Senhora Da Saúde|1lf|1a4
 Evora Inn|mh|3|10|Rua da República 11|7000-656||1bc|1h5|o
-Quinta do Louredo - Évora|ag||10|QUINTA DO LOUREDO ESTRADA DA IGREJINHA KM 5|7005-874|União Das Freguesias De Bacelo E Senhora Da Saúde|1o3|1ao
+Quinta do Louredo - Évora|ag||10|QUINTA DO LOUREDO ESTRADA DA IGREJINHA KM 5|7005-874|União Das Freguesias De Bacelo E Senhora Da Saúde|1o3|1ao|
 Quinta Da Aurora|cc||8|Estrada Senhor dos Aflitos|7005-874|União Das Freguesias De Bacelo E Senhora Da Saúde|1k4|1by
 Quinta da Espada|ag||8|Quinta da Espada - Estrada de Arraiolos|7000-999|União Das Freguesias De Malagueira E Horta Das Figueiras|1jl|187
 Quinta do Xarrama|ag||8|Quinta do Xarrama - Bairro Frei Aleixo|7005-276|União Das Freguesias De Bacelo E Senhora Da Saúde|1f8|1ki
-Casa do Governador|cc||7|Quinta Alta da Queimada|7005-839|Canaviais|1l8|1na
-Herdade da Valeira|ag||7|Estrada Nacional 370|7000-010|Nossa Senhora Da Graça Do Divor|213|vr
+Casa do Governador|cc||7|Quinta Alta da Queimada|7005-839|Canaviais|1l8|1na|
+Herdade da Valeira|ag||7|Estrada Nacional 370|7000-010|Nossa Senhora Da Graça Do Divor|213|vr|
 Imani Country House|cc||7|Quinta de Montemuro - Guadalupe|7000-223|União Das Freguesias De Nossa Senhora Da Tourega E Nossa Senhora De Guadalupe|1b1|fh
 Monte da Serralheira|ag||7|Monte da Serralheira|7005-797|União Das Freguesias De Malagueira E Horta Das Figueiras|10c|1k4
 Quinta da Amendoeira - Évora - The FarmHouse|ag||7|Caminho Municipal 1088|7005-279|Canaviais|1hx|1jq
@@ -71,9 +72,9 @@ Casinha Alentejana|mh|||Rua da Carta Velha 54|||1bk|1fn|o
 Good Mood|ah||||||1cn|1gr|o
 Guesthouse Alentejo|mh|||Rua de Mendo Estevens 32A|7000-865||1bk|1ii|o
 Herdade Outeiro da Esquila|mh||||||237|1wr|o
-Hospedaria d'El Rei|h||||||19u|1k3|o
+Hospedaria d'El Rei|mh||||||19u|1k3|o
 Hostel Namasté Évora|ah|||Largo Doutor Alves Branco 12|7000-649||1b1|1hz|o
-O Conventinho|h||||||104|n7|o
+O Conventinho|mh||||||104|n7|o
 Old Évora Hostel|ah|||Rua de Serpa Pinto 68|7000-537||1bf|1fw|o
 Palácio Diana|mh|||Rua de Diogo Cão 2|7000-872||1bk|1hb|o
 Pensão Alentejo|h|||Rua de Serpa Pinto 74|7000-537||1be|1fv|o
@@ -87,3 +88,30 @@ Maison d'hôtes (nom non renseigné)|mh||||7005-099||15h|2lo|mo
 Parque de Campismo e Caravanismo Orbitur Évora|cp|3||Estrada de Alcáçovas|7005-206|União Das Freguesias De Malagueira E Horta Das Figueiras|17r|1c7|m
 Touros 31|ap|||Rua dos Touros 31|||1b0|1gf|mo
 limehome|ap|||Rua de Machede 61|7000-864||1bs|1ik|mo
+Burgos Guest House|mh|||Rua Rua Burgos 2|7000-863|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+BELLA`s HOUSE 2|mh|||Rua Rua Mouraria 52-A 2º FRT|7000-585|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Hostel Namasté|ah|||Largo Largo Doutor Manuel Alves Branco 12|7000-649|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+BELLA`s HOUSE 3|mh|||Travessa Travessa Torta 8|7000-688|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+TeJo House|mh|||Rua Rua do Raimundo 55|7000-661|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+The Aqueduct Guesthouse|mh|||Largo Largo Chão das Covas 27|7000-573|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+PATINHA INN|mh|||Rua Rua Mercadores 85  A|7000-530|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Zoetic|mh|||Avenida Avenida São João de Deus 34|7005-181|União das freguesias de Bacelo e Senhora da Saúde||||al
+Red House|mh|||Rua Rua Luís Stau Monteiro 5 1º Drtº|7005-545|União das freguesias de Malagueira e Horta das Figueiras||||al
+HEAVEN INN SUITES & TERRACE|ah|||Rua Rua Romão Ramalho 34 e 36 R/C|7000-671|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Alma da Praça 65 - Hostel & Guesthouse|ah|||Rua Rua Raimundo 65|7000-661|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+BELLA's HOUSE 4|mh|||Rua Rua Boa Vontade 10|7005-313|União das freguesias de Bacelo e Senhora da Saúde||||al
+Valeriana Exclusive Guesthouse|mh|||Rua Rua João de Deus 50|7000-534|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+LAVRADORES BOUTIQUE GUESTHOUSE|mh|||Travessa Travessa Alegria 2|7000-942|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+AL|mh|||Rua Rua 5 de Outubro 46|7000-854|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+PATEO DOS OLIVEIRA- CASA DOS SENHORES|mh|||Rua Rua Avis 75-A 1º Andar|7000-591|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+LARGO INN SUITES|mh|||Rua Rua Miguel Bombarda 25|7000-919|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Sabir Investimentos - Imobiliária e Participações Lda|mh|||Caminho Municipal 1079|7000-083|União das freguesias de Nossa Senhora da Tourega e Nossa Senhora de Guadalupe||||al
+O Páteo|mh|||Caminho Municipal 1079|7000-083|União das freguesias de Nossa Senhora da Tourega e Nossa Senhora de Guadalupe||||al
+Evora Spot Rooms|mh|||Travessa Ana da Silva 7|7000-674|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Bellas House5|mh|||Travessa Mechas 7|7000-952|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Quinta Casa Seleiras|mh|||Estrada das Pimentas|7005-837|União das freguesias de Bacelo e Senhora da Saúde||||al
+T'Inácia Guest House|mh|||Avenida São João de Deus 34|7005-181|União das freguesias de Bacelo e Senhora da Saúde||||al
+Zoetic - Sustainable Rooms|mh|||Rua do Cano 26|7000-596|União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)||||al
+Quinta do Carrança|mr|||Quinta  Quinta do Carrança|7000-171|União das freguesias de Malagueira e Horta das Figueiras|14m|151|m|al
+Villa T|mr|||Caminho Caminho Tivoli Évora|7000-171|União das freguesias de Malagueira e Horta das Figueiras|16c|10g|m|al
+Caça Sonhos|mr|||Estrada Nacional Estrada Nacional 380|7005-206|União das freguesias de Malagueira e Horta das Figueiras|17v|1ck|m|al

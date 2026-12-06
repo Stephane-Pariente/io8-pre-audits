@@ -1,4 +1,5 @@
 @pcaldasdarainha|39.2|-9.4|pt|Caldas da Rainha
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Cristal Caldas|h|3|113|Rua António Sérgio, 31|2500-130|União Das Freguesias De Caldas Da Rainha - Nossa Senhora Do Pópulo, Coto E São Gregório|1lu|214
 INATEL Foz do Arelho Hotel 3*|h|3|95|Rua Francisco de Almeida Grandela n.º 17|2500-487|Foz Do Arelho|1s1|1da
 SANA Silver Coast|h|4|88|Avenida Dom Manuel Figueira Freire da Câmara|2500-184|União Das Freguesias De Caldas Da Rainha - Nossa Senhora Do Pópulo, Coto E São Gregório|1jv|214
@@ -33,3 +34,23 @@ Auberge de jeunesse (nom non renseigné)|ah||||||1tb|1bz|mo
 Casal do Gaio|ch|||Rua do Pinhal 8|||1wd|1ru|mo
 Mae Home Foz|ap|||Rua Carolina Lopes 5|||1t0|1cr|mo
 Parque de Campismo e Caravanismo Orbitur Foz do Arelho|cp|3||Rua Maldonado Freitas|2500-516|Foz Do Arelho|1rt|1ix|m
+D. Carlos I|mh|||Rua Camões 39  A|2500-174|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+Olhos Pretos|mh|||Rua Rosário 10|2500-103|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+O Facho|mh|||Rua Francisco Almeida Grandela 3|2500-487|Foz do Arelho||||al
+Nova Delpa|mh|||Rua Rua Emídio de Jesus Coelho 20||União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+Casa da Mãe|mh|||Rua Rua Manuel Pinheiro Chagas 1 r/c esqº|2500-233|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+A Quinta Chama|mh|||Rua Rua Principal 156|2500-794|Santa Catarina||||al
+Casa Lagoa|mh|||Rua Rua Francisco Almeida Grandela 57|2500-487|Foz do Arelho||||al
+Villa Manchester|mh|||Rua Rua João Emílio da Silva 18|2500-493|Foz do Arelho||||al
+4 Nomads|ah|||Rua Rua Engenheiro Duarte Pacheco 13 2º esquerdo|2500-198|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+19tile|mh|||Rua Rua General Queiroz 46|2500-211|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+Casa Salir|mh|||Rua Rua Professor Montenegro 15|2500-691|União das freguesias de Tornada e Salir do Porto||||al
+Chez Ellie|mh|||Rua Rua General Amílcar Mota 4 2 esquerdo|2500-209|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+RESIDENCIAL CENTRAL|ah|||Largo Largo Doutor José Barbosa 22|2500-106|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+Casa da Duna|mh|||Rua Rua Dom Fernando 50|2500-685|União das freguesias de Tornada e Salir do Porto||||al
+A Casa d´Avó|mh|||Rua Rua Rainha Sol 7 1|2500-544|Nadadouro||||al
+Choca Arts House|mh|||Rua Vitorino Fróis 14 2 direito|2500-256|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+Villa Paladina|mh|||Rua Torre 12|2500-606|Foz do Arelho||||al
+Monte Horeb|mh|||Rua da Paz 65  A|2500-565|Nadadouro||||al
+Solar das Termas|mh|||Rua da Liberdade 50|2500-162|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al
+The Good Old Days|mh|||Largo Doutor José Barbosa 19 e 20|2500-106|União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório||||al

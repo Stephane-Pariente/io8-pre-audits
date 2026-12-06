@@ -1,6 +1,7 @@
 @ptondela|40.3|-8.3|pt|Tondela
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Severino Jose|h|3|41|Av. Francisco Sá Carneiro, 170|3460-523|União Das Freguesias De Tondela E Nandufe|1mu|1or
-Hotel Beira Dão|h|2|20|Rua de Baixo, 14|3460-160|Lajeosa Do Dão|1qx|2kd
+Hotel Beira Dão|h|2|20|Rua de Baixo, 14|3460-160|Lajeosa Do Dão|1qx|2kd|
 Inn Caramulo Hotel|h|3|12|Estrada Nacional 230|3475-209|Guardão|22d|10g
 Casa do Arcediago - Wine Hotel|h|4|11|Largo do Solar, 35|3460-016|Canas De Santa Maria|20t|1yl
 Beecaramulo-Apiturismo|th||6|Rua das Tílias, nº 104A|3475-031|Guardão|23m|zg
@@ -20,6 +21,16 @@ Quinta da Melroa|mh||3||||1w1|6z|o
 Rustic Retreat - Country House|cc||2|Rua da Estacao, 1238 Couco,|3460-327|União Das Freguesias De Mouraz E Vila Nova Da Rainha|1ev|1vv
 Casa do Cabeço|mh|||Rua da Portela 30|3465-127||1vq|13v|o
 Casa dos Três Rios|mh|||Avenida Padre Francisco de Oliveira 239|3460-391||24o|2e8|o
-Kualquer Koisa|h|||EN 2|||1ee|1lz|o
-Lugar do Pego|mh||||||1jh|1ve|o
+Kualquer Koisa|mh|||EN 2|||1ee|1lz|o
+Lugar do Pego|ap||||||1jh|1ve|o
 Alcôba Antiga|ch|||Urgueira|3750-562||2fl|e4|mo
+Ninho D'Arara|mh|||Avenida Avenida Engenheiro Adelino Amaro da Costa 1599 1/2 A Direito|3460-592|União das freguesias de Tondela e Nandufe||||al
+Abrigo Serrano|mh|||Rua Rua Calçada 41|3465-181|União das freguesias de Caparrosa e Silvares||||al
+Quinta Catrinandes|mh|||Rua Pedra da Vista 51A|3460-234|Molelos||||al
+CARAMULO Á VISTA|mh|||Avenida Doutor Francisco Sá Carneiro 1138||União das freguesias de Tondela e Nandufe||||al
+RESIDENCIAL PANORAMA|mh|||Avenida Doutor Afonso Costa 941|3465-051|Campo de Besteiros||||al
+Matias Guest House|mr|||3ª Rua do Lugar|3465-123|Castelões|1sg|14z|m|al
+Casa da Portela|mr|||Rua Teixo 46|3475-086|União das freguesias de São João do Monte e Mosteirinho|1yv|hm|m|al
+Casa do Calhau|mr|||1ª Rua Da Fonte 11 B|3460-152|Lajeosa do Dão|1lr|2f4|m|al
+CASA DAS EIRAS|mr|||Largo LUGAR DAS EIRAS|3465-121|Castelões|1x8|16j|m|al
+ARTS IN Country House Linha do Dão|mr|||Rua Vale do Caparro 124|3460-011|Canas de Santa Maria|1x4|212|m|al

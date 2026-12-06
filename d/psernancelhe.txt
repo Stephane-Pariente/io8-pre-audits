@@ -1,4 +1,5 @@
 @psernancelhe|40.8|-7.7|pt|Sernancelhe
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Solar dos Araújo Coutinho|th||9|Largo da Praça, 12|3640-307|Vila Da Ponte|wj|1gt
 Hotel Rural Convento Nossa Senhora do Carmo|hr|4|24|Freixinho|3640-120|União Das Freguesias De Penso E Freixinho|128|1bi
 Casas de Campo|cc||12|Lugar de Valbom|3640-180|União Das Freguesias De Sernancelhe E Sarzeda|uz|1wo
@@ -11,3 +12,7 @@ Museu Casa Aleixo|cc||5|Estrada Nacional 226, nº 10|3640-202|União Das Fregues
 Casa Do Rio Távora|cc||3|Quinta do Rio Távora|3640-120|União Das Freguesias De Penso E Freixinho|yz|1d8
 Casinhas D'Avó|cc||2|Quinta do Laurentim|3640-211|União Das Freguesias De Sernancelhe E Sarzeda|q8|1g9
 Casas de Campo - Moinho da Lapa|ap||||||f9|pl|mo
+Casa do Castelo|mh|||Rua Rua Castelo 12|3640-231|União das freguesias de Sernancelhe e Sarzeda||||al
+Solar dos Carvalhos|mh|||Praça Praça República 12|3640-222|União das freguesias de Sernancelhe e Sarzeda||||al
+Purpurina-Alojamento Local|mh|||Bairro das Belizes 7|3640-213|União das freguesias de Sernancelhe e Sarzeda||||al
+Estalagem Flôr do Távora|mh|||Rua Estalagem|3640-301|União das freguesias de Sernancelhe e Sarzeda||||al

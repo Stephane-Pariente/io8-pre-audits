@@ -1,4 +1,5 @@
 @pvilanovadecerveira|41.8|-8.9|pt|Vila Nova de Cerveira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 INATEL Cerveira Hotel 4*|h|4|100|Lovelhe|4920-236|União Das Freguesias De Vila Nova De Cerveira E Lovelhe|174|17n
 Hotel Minho|h|4|65|Lugar da Boavista|4920-140|União Das Freguesias De Campos E Vila Meã|1cq|1nh
 Apartamentos Turísticos Quinta das Mineirinhas|at|4|63|Rua das Mineirinhas - Monte Espírito Santo|4920-217|União Das Freguesias De Vila Nova De Cerveira E Lovelhe|12i|1av
@@ -16,3 +17,6 @@ Pousada de Juventude Vila Nova de Cerveira|ah||||||128|16v|o
 Residencial Costa Verde|h||||||1ao|1h6|o
 Residencial Rainha do Gusmão|ah|||Avenida Heróis Ultramar|4920-275||13t|17g|o
 Glamping de Cerveira|cp|||Rua de Badão, 1|4920-020|União Das Freguesias De Candemil E Gondar|13u|1le|m
+Casa do Brasão|mh|||Rua Queiros Ribeiro|4920-289|União das freguesias de Vila Nova de Cerveira e Lovelhe||||al
+NONNA ELI|mh|||Avenida Nacional 13 15|4920-001|União das freguesias de Campos e Vila Meã||||al
+Recanto Formando Valores|ah|||Rua da Aldeia 7|4920-020|União das freguesias de Candemil e Gondar||||al

@@ -1,15 +1,40 @@
 @palmeida|40.5|-7.1|pt|Almeida
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Lusitano|h|3|34|Rua Dr. José Limão Andrade, 12|6355-286|Vilar Formoso|tu|23h
 Lam Hotel Fortaleza de  Almeida|h|4|21|Rua da Muralha|6350-112|Almeida|1r6|1hy
 Casas de Campo Patio Da Caetana|cc||8|Rua da Lancha S/N|6355-060|Freineda|ng|1me
 Casa Rural do Freixo|cc||4|Rua de cima|6355-072|Forjães|8j9|-cq0
 Casa da Cabrala|cc||4|Rua das Casas Novas, n.º2|6355-060|Freineda|ms|1mh
 Casa da Cidadela|cc||1|Rosamartinhoramos@hotmail.com|6355-051|União Das Freguesias De Castelo Mendo, Ade, Monteperobolso E Mesquitela|pq|15s
-Casas do Corro|cc||1|Rua do Castelo|6355-051|União Das Freguesias De Castelo Mendo, Ade, Monteperobolso E Mesquitela|ps|15s
+Casas do Corro|cc||1|Rua do Castelo|6355-051|União Das Freguesias De Castelo Mendo, Ade, Monteperobolso E Mesquitela|ps|15s|
 Casa do Lagar|mh||||||yr|1b3|o
 Casa do Marechal|mh||||||1qr|1hv|o
 Cubano|ah|3|||||tl|23f|o
 Pousada de Nossa Senhora das Neves|h||||||1r5|1hy|o
-Quinta do Prado Verde|h||||||vt|23r|o
+Quinta do Prado Verde|mr||||||vt|23r|o
 Edifício MIVI|ap|||Rua da Santa 419|4740-451||8ky|-cmv|mo
 Zaza Camping, Area de Serviço para Autocaravanas|cp|||E.N.16 - Avenida das Tílias, 113|6355-339|Vilar Formoso|w4|20n|m
+A MURALHA|mh|||Bairro São Pedro|6350-210|Almeida|1p9|1iy||al
+O Túnel|mh|||Alto Leomil|6350-081|União das freguesias de Amoreira, Parada e Cabreira|q2|u4||al
+MULAGUETA -Restauração e Turismo Rural Unipessoal, Ldª.|mh|||Rua Rua Estrada|6350-361|Vale da Mula|1km|24d||al
+Alojamento Marques|mh|||Rua Rua Doutor José Augusto Limão Andrade|6355-286|Vilar Formoso|u3|23m||al
+Casa Morgado|mh|||Avenida da Fortaleza 23|6350-136|Almeida|1p9|1is||al
+Casa de Pedra|ap|||Praça Liberdade|6350-130|Almeida|1qd|1ht|m|al
+Casa do Chafariz|mr|||Bairro de S. Francisco|6350-236|Almeida|1rv|1kw|m|al
+CASA DO TI MESSIAS|mr|||Rua Rua Afonso Albuquerque 5|6350-104|Almeida|1qh|1i2|m|al
+castelo mendo|mr|||1ª Rua palheiro 4|6355-051|União das freguesias de Castelo Mendo, Ade, Monteperobolso e Mesquitela|q2|15q|m|al
+Associação desportiva, Cultural e Social de Aldeia de São Sebastião|mr|||Largo Largo Igreja 6|6355-041|Castelo Bom|sl|1ni|m|al
+Home Almeida (Casa da Torre e Casa do Terreiro)|mr|||Rua Rua Nova da Igreja 7|6350-137|Almeida|1qo|1hp|m|al
+Casa do Forno|mr|||Rua Rua Fornos 12|6350-121|Almeida|1r1|1i0|m|al
+AL-Formoso|ap|||Rua Rua Sol Nascente 5 1 direito|6355-363|Vilar Formoso|xo|1yg|m|al
+Casa do Vale da Mula|mr|||Rua Rua Estrada SN|6350-361|Vale da Mula|1kb|26o|m|al
+Casa de Sampaio|mr|||1ª Rua  Direita|6355-051|União das freguesias de Castelo Mendo, Ade, Monteperobolso e Mesquitela|pu|15p|m|al
+Casa Monteiro|mr|||Rua Rua Serpa Pinto 47|6350-149|Almeida|1qq|1hz|m|al
+Cantinho D'Aldeia|ap|||Rua  DAS AMIGAS VELHAS 4|6355-110|União das freguesias de Miuzela e Porto de Ovelha|2y|pq|m|al
+Casa D`Ade|mr|||Rua Direita 2|6355-010|União das freguesias de Castelo Mendo, Ade, Monteperobolso e Mesquitela|gd|tp|m|al
+Villa Mendes Oliva|mr|||Largo Igreja|6350-011|União das freguesias de Leomil, Mido, Senouras e Aldeia Nova|1bp|16b|m|al
+Casa Sobreira da Silva|mr|||Rua Afonso Albuquerque 9|6350-104|Almeida|1qi|1i2|m|al
+Saboaria|ap|||Praça Doutor José Casimiro Matias 16 1.º Andar E|6350-129|Almeida|1qu|1i3|m|al
+Abegoeiro|ap|||Praça Doutor José Casimiro Matias 16 R/Chão D|6350-129|Almeida|1qu|1i3|m|al
+Casa do Poço|ap|||Praça Doutor José Casimiro Matias 16|6350-129|Almeida|1qu|1i3|m|al
+Casa Portas da Cruz|mr|||Travessa Reitor 4|6350-147|Almeida|1qu|1hx|m|al

@@ -1,4 +1,5 @@
 @presende|40.9|-8.2|pt|Resende
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Douro Marina Hotel & Spa|h|4|34|Douro Marina Hotel & Spa - Caldas de Aregos - Resende|4660-013|União Das Freguesias De Freigil E Miomães|1jo|1go
 Hotel Comércio|h|2|17|Av. Dr. Correia Pinto nº 97|4660-013|União Das Freguesias De Anreade E São Romão De Aregos|1k1|1gq
 casa da granja de anreade|th||8|Rua da Granja 688, Anreade|4660-011|União Das Freguesias De Anreade E São Romão De Aregos|1jj|1ju
@@ -13,7 +14,19 @@ Quinta do Tojo|ag||6|R. Heróis de Ultramar, 61|4660-343|São João De Fontoura|
 Casa Nova Agro-turismo|ag||5|Estrada Nacional 222, Nº 148 Massôrra - S. João de Fontoura|4660-347|São João De Fontoura|1ln|241
 Vald'arêgos :: Douro - Turismo Rural|cc||4|Lugar da Senhora da Piedade, São Romão de Arêgos|4660-406|União Das Freguesias De Anreade E São Romão De Aregos|1hb|1md
 Casa da Figueira Velha|mh|||Rua da Ermida 651|4660-223||1ol|1w1|o
-Quinta de Sao Bernardo|h|||Caminho de Rio 33|5040-428||1w9|2ff|o
+Quinta de Sao Bernardo|mr|||Caminho de Rio 33|5040-428||1w9|2ff|o
 Casa Vale do Douro|ap||3|Lugar da Adega do Chão 191|5100-381||1wo|333|mo
 Casa Quinta da Adega do Chão|ap||2|Lugar da Adega do Chão 191|5100-381||1wm|330|mo
 Appartement touristique (nom non renseigné)|ap||||||1sq|2dd|mo
+Alojamento das Caldas|mh|||Rua Rua Correia Pinto|4660-013|União das freguesias de Freigil e Miomães||||al
+DOURO BALCONY|mh|||Rua Rua São João Baptista 2291|4660-339|São João de Fontoura||||al
+DESLUMBRE DESPERTA TURISMO LDA|mh|||Rua Rua Mirão 120|4660-206|Resende||||al
+Casal das Palmas|mh|||Calçada Calçada Palmas 65|4660-052|Cárquere||||al
+Quinta de São Cipriano|mh|||Rua Rua São Cipriano|4660-301|São Cipriano||||al
+DOURO B&B PENSÃO AVENIDA|mh|||Avenida Tílias 30 r/cN+1ºand|4660-013|União das freguesias de Freigil e Miomães||||al
+Casa da Portela by Villa Regalenga|mh|||Rua Doutor Jaime Magalhães 3|4660-237|Resende||||al
+Casa do Tapadeirô|mr|||Rua Matadinho|4660-301|São Cipriano|1bl|1jr|m|al
+Casa Cardoso|mr|||Rua do Cravelo 362|4660-370|São Martinho de Mouros|1ky|2c9|m|al
+Douro Nest|mr|||Rua Rua Anreade 1143|4660-023|União das freguesias de Anreade e São Romão de Aregos|1k6|1kc|m|al
+Quinta da Figueira Velha|mr|||Rua Rua Ermida 651|4660-223|Resende|1n0|1sy|m|al
+Douro Mesio Guest House|mr|||Caminho Caminho Mesio 535|4660-223|Resende|1ob|1ws|m|al

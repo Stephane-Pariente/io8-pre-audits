@@ -1,4 +1,5 @@
 @psilves|37.0|-8.6|pt|Silves
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Náutico|h|4|233|Vale do Olival|8365-150|Armação De Pêra|t2|1rp
 Holiday Inn Algarve|h|4|184|Avenida Marginal, Apt 1, Armação de Pêra|8365-101|Armação De Pêra|se|1su
 Hotel Colina dos Mouros|h|3|52|Pocinho Santo|8300-999|Silves|1fz|19z
@@ -20,7 +21,7 @@ Casa Grande Vale|cc||4|Sitio Vilarinha- Casa Grande Vale, CP 540E|8375-030|São 
 Casa Barradinha|ag||2|Barradinha|8365-303|Alcantarilha|1fu|20k
 Casa Marafada|mh||||||1n7|2q5|o
 Guia Guest House|mh|||Rua Heróis de Mucaba 20|||1z6|2er|o
-Marsuites|h||||||sj|1vm|o
+Marsuites|ah||||||sj|1vm|o
 Quinta Teresinha - Alojamento local|mh||||||1en|1hu|o
 Quinta da Liz|mh||||||1o7|1o2|o
 Quinta da Mesquita - Turismo Rural|mh||||||1bk|228|o
@@ -48,3 +49,49 @@ Quinta da Enxerin|ch|||Silves|||1it|1bo|mo
 Quinta de Odelouca Lda|cp|||Vale Grande, Monte das Pitas, 644-S|8375-215|São Marcos Da Serra|2md|1r2|m
 Rancho Belchior|cp|||Sitio dos Aivados 9100|8365-086|Algoz|1ie|24w|m
 Silves Historical House|ap|||Rua da Misericordia 22|8300-137||1gq|18a|mo
+Quinta do Rio|mh|||Zona Santo Estevão|8300-047|Silves||||al
+Terraço de Luz|mh|||Urbanização Vila Nova 5 3ºA|8365-100|Armação de Pêra||||al
+Casa Silmar 2 1.º andar|mh|||Zona Sítio da Torre, Casa Silmar  1.º|8365-184|Armação de Pêra||||al
+MUSSIENE HOUSE - CPSBM|ah|||Rua Rua João de Deus, Cruz Grande|8375-127|São Bartolomeu de Messines||||al
+Pensão Canivete|mh|||Rua Rua Alecrim 12|8300-025|Pêra||||al
+VILA SODRÉ|mh|||Estrada Nacional Estrada Nacional 124, Vila Sodré, Enxerim|8300-025|Silves||||al
+PeraLux - Lux 1|mh|||Largo Largo 1º de Maio 23|8365-204|Pêra||||al
+RESIDENCIAL LADEIRA|mh|||Zona  Ladeira de São Pedro 1|8300-033|Silves||||al
+HOSTEL SUPREMO|ah|||Urbanização Urbanização Quinta dos Arcos Lote C1|8365-186|Armação de Pêra||||al
+VILLA ARMAÇÃO DE PÊRA|mh|||Avenida Avenida Beira Mar, n,º 3, 4º Direito, Porta B 3 4º Direito|8365-101|Armação de Pêra||||al
+CASA ZAIDA LEIRIA|mh|||Rua Rua Ourique 8 1.º|8365-120|Armação de Pêra||||al
+HILL HOUSE E CASA DOS MEDRONHEIROS|mh|||Zona Hill House e Casa dos Medronheiros, Cumeada de Baixo|8375-032|São Bartolomeu de Messines||||al
+Casa Dos Medronheiros|mh|||Campo  Casa dos Medronheiros - Cumeada de Baixo|8300-010|Silves||||al
+Silves History Guesthouse|mh|||Rua Doutor Francisco Vieira 4|8300-152|Silves||||al
+Familia Sequeira|mh|||Ladeira m1080|8375-082|São Bartolomeu de Messines||||al
+Clube de Tiro O Pinhal Hospedaria|ah|||Caminho Municipal 1167 . . .|8365-208|Pêra||||al
+Riad'a praia|ah|||Rua do Terreiro 8|8365-127|Silves||||al
+Casa do Serro|mh|||Ladeira de São Pedo s/n|8300-033|Silves||||al
+Vale da Moura Encantada|mh|||Urbanização Horta da Caixa de Água Lote 5 Esquerdo|8300-012|Silves||||al
+Casa Tartaruga|mr|||Zona Bica|8375-051|São Bartolomeu de Messines|21w|2vp|m|al
+Monte S. Lourenço|mr|||Zona S. Lourenço|8365-000|Pêra|17l|213|m|al
+Casa da Ribeira|mr|||Zona Vale de Lama|8300-000|Silves|1dg|w6|m|al
+St.ª Ana|ap|||Avenida Beira Mar  2 A|8365-101|Armação de Pêra|sk|1sr|m|al
+Alva|ap|||Avenida Beira Mar  6 B|8365-101|Armação de Pêra|sk|1sr|m|al
+Apartamento Gilão|ap|||Urbanização Urbanização Rubafer II|8365-184|Armação de Pêra|t9|1u1|m|al
+POÇA DA NEGRA|mr|||Rua Rua do Mar,Poça da Negra|8365-222|Pêra|w5|220|m|al
+CASA DA EIRA|mr|||Zona Vale de Margem|8365-000|Pêra|15d|1zu|m|al
+CASA AMARELA|mr|||Zona  Rua F, Quinta de São Sebastião, Lote 39|8365-000|Alcantarilha|zp|1xk|m|al
+CASA BARTHOLOMEU|ap|||Rua Rua 25 de Abril 40|8375-000|São Bartolomeu de Messines|1za|2f7|m|al
+Quinta dos Reis|mr|||Estrada Regional Estrada Regional 125|8365-011|Alcantarilha|zg|1yc|m|al
+Apartamento Rainha|ap|||Rua Rua Rainha Santa 26|8365-146|Armação de Pêra|sa|1ui|m|al
+Edifício Belém - Apartamento 402|ap|||Rua Rua Professora Maria José Correia Lt 7 4.º|8365-150|Armação de Pêra|st|1ub|m|al
+Apartamento "REFÚGIO"|ap|||Urbanização Urbanização Quinta da Torre Lote 22 1.º F|8365-160|Armação de Pêra|tq|1w8|m|al
+Shinning View Apartment|ap|||Urbanização Quinta dos Arcos Lote 4 2 A|8365-186|Armação de Pêra|th|1so|m|al
+AP ALGOZ|ap|||Largo Largo Doutor Casimiro Neto 8|8365-057|Algoz|19h|2ap|m|al
+MORADIA "AMENDOEIRA"|mr|||Rua Rua Amendoeiras, Quinta São Sebastião|8365-041|Alcantarilha|1bl|1s3|m|al
+Casa do Algarve|ap|||Urbanização Urbanização Quinta dos Arcos, Edifício Quinas II  3ºC|8365-186|Armação de Pêra|tp|1sx|m|al
+Edif. Perola|ap|||Urbanização Urbanização Quinta da Torre 18 3 M|8365-160|Armação de Pêra|tw|1w7|m|al
+Apartamento "JEAN JACQUES CORVÉE"|ap|||Urbanização Urbanização Quinta do Marquês Lote 10A 2.º L|8365-157|Armação de Pêra|ta|1v2|m|al
+CASA ARCADIA|mr|||Zona  Caixa postal 714 A H 2|8375-053|São Bartolomeu de Messines|1us|2qc|m|al
+Casa Luísa|ap|||Rua Rua Professora Maria José Correia 8 3º c|8365-150|Armação de Pêra|su|1u0|m|al
+CASA VALE VINAGRE|mr|||Zona Sitio Vale Vinagre- CX. Postal 101|8375-029|São Bartolomeu de Messines|1z0|2wh|m|al
+Casa Amada|mr|||Estrada  Estrada  R.C.|8300-023|Silves|1gj|1cs|m|al
+Casa Amorosa 2|mr|||Zona  Pedreiras|8375-059|São Bartolomeu de Messines|1yu|25r|m|al
+Casa Azul|mr|||Rua da Cruz de Portugal|8300-135|Silves|1gi|19g|m|al
+SMARTOCEAN LDA|mr|||Rua da Horta 21|8365-184|Armação de Pêra|wu|1rw|m|al

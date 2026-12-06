@@ -1,6 +1,7 @@
 @pansiao|39.7|-8.6|pt|Ansião
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Albergue Ibon|mh||6|Rua das Casas Brancas|||1j8|15e|o
-Casas da Ladeia|cc||5|Quinta da Maceda,  Rua Adelino Godinho nº93|3240-413|Alvorge|258|12r
+Casas da Ladeia|cc||5|Quinta da Maceda,  Rua Adelino Godinho nº93|3240-413|Alvorge|258|12r|
 Otium Country House|cc||5|Otium Country House - Quinta do Sobral|3240-417|Alvorge|26c|yb
 Casas Alfaiate|cc||4|Rua S. José, nº 776|3240-421|Alvorge|26n|vr
 Complexo Rural "Casas da Pia"|cc||4|Rua Nossa Senhora dos Remédios nº 63 - Pião|3240-561|Ansião|1w3|1i0
@@ -11,7 +12,7 @@ Quinta dos Church|mh||3||||1m3|1f9|o
 Quinta dos Silvas|mh||3||||1mu|1ei|o
 Casa das Pombas|cc||2|Rua Senhora da Orada, S/N|3240-670|Santiago Da Guarda|20f|10b
 Casa do Forno|cc||1|Rua Senhora da Orada|3240-670|Santiago Da Guarda|20f|10c
-Adega Típica|h||||||1n1|19o|o
+Adega Típica|mh||||||1n1|19o|o
 Albergue de Pelegrinos de Alvorge|ah||||3240-402||264|14k|o
 Aldear Turismo Rural|mh||||||yp|1of|o
 Bombeiros Voluntários de Alvaiázere|ah|||Rua Comandante António Gonçalves 44|3250-163||ze|1n4|o
@@ -26,3 +27,68 @@ Villa Vinci / Al Villas|mh||||||vj|1b4|o
 Albergaria Pinheiros|ap|||Rua Doutor Acúrcio Lopes 1|3250-102||yt|1oq|mo
 Albergue do Gérard|ch|||Rua Principal 161|||1rv|176|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1nu|19k|mo
+Ansiturismo|mh|||Rua Jerónimo Soares Barbosa 34|3240-139|Ansião|1m8|19n||al
+Maria Paula Lourenço Ferreira|mh|||Rua Quinta do Sobral|3240-417|Alvorge|26e|xw||al
+M Butterfly|mh|||Rua das Escadeas 71|3240-418|Alvorge|23i|17u||al
+Ay Lin Kho|ah|||Canto da Ribeira de Baixo 25|3240-415|Alvorge|2f1|15l||al
+Versão B|mh|||Praça do Município 46 R/C|3240-143|Ansião||||al
+Versão B - 2º Andar|mh|||Praça do Município 46 2º|3240-143|Ansião||||al
+Best Family Unipessoal Lda|ah|||Rua Principal 161|3240-234|Ansião||||al
+Cantinho do Outeiro|mr|||Rua Cruto|3240-411|Alvorge|22o|y8|m|al
+Casa Vale Florido|mr|||Rua  Rua de Stº António|3240-420|Alvorge|28q|12t|m|al
+Quinta das Eiras|mr|||1ª Rua Rua do Cruto|3240-411|Alvorge|22o|ym|m|al
+casa bedrock|mr|||Travessa da rua do Canto|3240-411|Alvorge|22k|yb|m|al
+Casa de Madeira|mr|||Rua do Pinheiro|3240-229|Ansião|1pr|12y|m|al
+Casa do Forno|mr|||Rua Rua do Cruto|3240-411|Alvorge|22n|yi|m|al
+Casa da Colina|mr|||Rua Rua Tanque|3240-705|Ansião|1wc|1g6|m|al
+Casa do Sol|mr|||Rua Casa do Sol, Rua Camareiro|3240-656|Santiago da Guarda|1yf|13j|m|al
+Casa dos Valentes|mr|||Rua Rua Lagar dos Apóstolos|3240-690|Santiago da Guarda|1t9|118|m|al
+Blue Sky|mr|||Rua Rua Cruto|3240-411|Alvorge|22u|yd|m|al
+Dolittle Holidays|mr|||Rua Rua Feteira 156|3240-682|Santiago da Guarda|1z7|nq|m|al
+Casa de Alojamento Local de Aljazede|mr|||Rua Rua Escola|3240-401|Alvorge|25x|1f0|m|al
+Casa de Alojamento Local de Casais da Ganja|mr|||Rua Rua Pregueiras|3240-668|Santiago da Guarda|1yv|127|m|al
+Sicó Lodge|mr|||Rua Rua Barro|3240-411|Alvorge|22k|yh|m|al
+Blackwoodsuites|mr|||Rua Rua Heróis do Ultramar 130|3240-138|Ansião|1ni|1a4|m|al
+Casa Azul|mr|||Rua Rua Santo Amaro 582|3240-305|Avelar|1nw|1yi|m|al
+Villa Santo Antonio|mr|||1ª Rua Santo Antonio 80|3240-501|Chão de Couce|1i4|1l3|m|al
+Casa Branca|mr|||Rua Rua dos Verdes|3240-553|Ansião|1yf|1jh|m|al
+Casa de|mr|||Rua Rua Santo António 172|3240-501|Chão de Couce|1ht|1l0|m|al
+"Casa do Zelo"|mr|||Rua Rua Pinheiro 423|3240-687|Santiago da Guarda|1qm|12y|m|al
+"Casa do Casalinho"|mr|||Rua Rua Casalinho|3240-352|Avelar|1t4|1ud|m|al
+"Casa da Pedra"|mr|||Rua Rua Pinheiro 491|3240-687|Santiago da Guarda|1qg|131|m|al
+Jardim do Eden|mr|||Rua Rua Escampado de Santa Marta 674|3240-216|Ansião|1l0|14h|m|al
+Casa das Talliscas|mr|||Estrada Estrada Moinhos 2776|3240-594|Pousaflores|1bw|1a4|m|al
+Casa da Bela Vista|mr|||Rua Rua Bela Vista 199|3240-552|Ansião|1tf|1ik|m|al
+O CANTINHO PITORESCO|mr|||Rua Rua Dom Sebastião  Nº 144|3240-651|Santiago da Guarda|1v5|vz|m|al
+Casa da Ponte Branca|mr|||Rua Rua Rainha Santa Isabel 218|3240-202|Ansião|1nv|19j|m|al
+Casa da Relva|mr|||Rua Rua Relva 1297|3240-686|Santiago da Guarda|1uk|n4|m|al
+PausaSTAY|mr|||Rua Rua Adelino Godinho 117|3240-413|Alvorge|258|12q|m|al
+9/4 Nove Quartos Alojamento Local|mr|||Rua Rua Vila 75|3240-332|Avelar|1pq|1vg|m|al
+Casa Da Floresta|mr|||Beco Beco Escola 102|3240-690|Santiago da Guarda|1xc|w1|m|al
+REFUGIO PITORESCO|mr|||Rua Rua Dom Sebastião 151|3240-651|Santiago da Guarda|1v3|vz|m|al
+Alojamento Local Curcial S. Bento|mr|||Rua Rua São Bento 420|3240-705|Ansião|1wc|1eo|m|al
+Casa Hozani|mr|||Rua Rua Eirinhas 261|3240-582|Pousaflores|1hs|15e|m|al
+Casa Ganchinho|mr|||Rua Rua Alto 19|3240-662|Santiago da Guarda|1wd|y7|m|al
+Bela Vista|mr|||Rua Rua Ramalheiros 903|3240-675|Santiago da Guarda|1ri|uu|m|al
+Casa Pregueira|mr|||Largo Largo Padre Doutor António Freire 19|3240-596|Pousaflores|1dh|1md|m|al
+Quinta do Cascalheiro|mr|||Rua Rua Cascalheiro 107|3240-679|Santiago da Guarda|1wa|ko|m|al
+Moinho do Cubo|mr|||Rua Rua Ribeira de Baixo|3240-415|Alvorge|2fe|15e|m|al
+Alojamento Quinta do Carvalho Cerquinho|mr|||Rua Rua Junqueira 417|3240-674|Santiago da Guarda|1p6|vy|m|al
+Hanna Sokolowska-Wisniewska|ap|||Rua Chousa Nova 178|3240-410|Alvorge|22b|ly|m|al
+Maria Fernanda Gomes Ribeiro|mr|||Travessa Serradinhos 24|3240-503|Chão de Couce|1jr|1m7|m|al
+Casa Sophie|mr|||Travessa Escola 31|3240-582|Pousaflores|1if|157|m|al
+Casa do Pião|mr|||Rua Nossa Senhora Remédios 56|3240-561|Ansião|1w2|1i9|m|al
+Apartamento Ribeiro da Vide|ap|||Rua Doutor Domingos Botelho Queirós 1 2 esq|3240-130|Ansião|1lz|193|m|al
+La Casita|mr|||Rua Eirinhas 68 rés chao|3240-582|Pousaflores|1i9|15g|m|al
+Casa das Bonecas|mr|||Rua Rainha Santa Isabel 49|3240-147|Ansião|1o1|19i|m|al
+Refúgio da Mata|mr|||Largo São João 46|3240-410|Alvorge|229|mi|m|al
+"Ribeiro& Gomes"|mr|||Rua da Barroca 184|3240-456|Chão de Couce|1hd|1mm|m|al
+Casa Campores|mr|||Rua Principal Casal de São Brás 12|3240-213|Ansião|1m0|1f5|m|al
+Casa Pastana|mr|||Estrada dos Peregrinos 17|3240-582|Pousaflores|1i6|171|m|al
+alojamento do Ricardo|mr|||Rua do Forninho 28|3240-679|Santiago da Guarda|1x6|lv|m|al
+Villa Torre - Country House|mr|||Rua Principal s/n|3240-702|Ansião|1zj|19q|m|al
+CASALCURA|mr|||Travessa da Lagoa 66|3240-479|Chão de Couce|1kk|1dy|m|al
+Casa da Villa|mr|||Rua da Vila 282|3240-332|Avelar|1po|1ut|m|al
+Casa Angelino|mr|||Rua Senhora Rosário 124|3240-401|Alvorge|25z|1fm|m|al
+BEST FAMILY|mr|||Rua Principal 161|3240-234|Ansião|1rv|177|m|al
+Lugar da Vila - Dream Lodging|ap|||Rua da Vila 70 1 Direito|3240-332|Avelar|1ps|1vh|m|al

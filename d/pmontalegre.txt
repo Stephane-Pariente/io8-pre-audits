@@ -1,4 +1,5 @@
 @pmontalegre|41.6|-8.1|pt|Montalegre
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vista Bela do Gerês|h|3|16|Outeiro|5470-332|Outeiro|1f6|17w
 Casa dos Braganças|th||10|Rua dos Braganças nº 8|5470-490|Tourém|2cu|1k7
 Hotel Do Barroso|h|1|10|ESTRADA NACIONAL 103, n.º 39 - Parafita|5470-525|União Das Freguesias De Viade De Baixo E Fervidelas|17f|1xd
@@ -38,3 +39,12 @@ Alojamento local "O Paço"|ap|||Travessa do Valado 4|||1ye|3mg|mo
 Geresgreenpark|cp|||Parque de Campismo GERESGREENPARK|5470-013|Cabril|u3|g7|m
 Nomad Planet|cp|||Rua do Forno, n° 20|5470-151|União Das Freguesias De Paradela, Contim E Fiães|1cw|1bn|m
 Vivam|cp|||Rua da Estrada Municipal nº 5, Medeiros|5470-067|Chã|1je|2eo|m
+CASA SEBASTIÃO DA BARCA|mh|||1ª Rua BARCA 2|5470-013|Cabril||||al
+Teresa Dias Ferreira Portelada|mh|||Rua Rua Almas 15|5470-092|União das freguesias de Paradela, Contim e Fiães||||al
+Hotel S. Cristovão|mh|||Rua Rua Seara Velha 14|5470-504|União das freguesias de Venda Nova e Pondras||||al
+NINHO DA AVÓ SELVAGEM|mh|||Aldeamento Lugar de Freixedo|5470-543|Vila da Ponte||||al
+QUINTA OUTONO DOURADO|mh|||Rua Rua Cinema 49|5470-526|União das freguesias de Viade de Baixo e Fervidelas||||al
+Casa das Carvalhas|mh|||Rua Rua Carvalhinhas 6|5470-402|Salto||||al
+Monteiro's Countryhouse|mh|||Beco Beco do Santo 5|5470-128|Sarraquinhos||||al
+Restaurante e AL fojo dos Lobos Unipessoal, Lda.|mh|||Rua Muro 2|5470-017|União das freguesias de Vilar de Perdizes e Meixide||||al
+CASA VIADE|mh|||Rua da Lama 13|5470-528|União das freguesias de Viade de Baixo e Fervidelas||||al

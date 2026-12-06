@@ -1,7 +1,8 @@
 @pvilavicosa|38.6|-7.6|pt|Vila Viçosa
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Alentejo Marmoris Hotel & Spa|h|5|45|Largo Gago Coutinho, nº 11|7160-214|Nossa Senhora Da Conceição E São Bartolomeu|1d8|1e1
 Pousada D. João IV|po||39|Convento das Chagas - Terreiro do Paço|7160-251|Nossa Senhora Da Conceição E São Bartolomeu|1ee|1de
-Hotel Solar dos Mascarenhas|h|3|22|Rua Florbela Espanca 125|7160-283|Nossa Senhora Da Conceição E São Bartolomeu|1ea|1dy
+Hotel Solar dos Mascarenhas|h|3|22|Rua Florbela Espanca 125|7160-283|Nossa Senhora Da Conceição E São Bartolomeu|1ea|1dy|
 Casa do Colégio Velho|th||8|Rua Dr Couto Jardim n.º 34|7160-263|Nossa Senhora Da Conceição E São Bartolomeu|1e0|1e4
 Calipo|al|4|26|Rua Afonso de Lucena|7160-285|Nossa Senhora Da Conceição E São Bartolomeu|1bt|1gt
 Monte da Malhada|ag||10|Herdade Ribeira de Borba|7160-101|Ciladas|1ex|1ss
@@ -12,3 +13,8 @@ Monte de Santo António|ag||3|Vinhas Velhas|7160-201|Nossa Senhora Da Conceiçã
 Casa da Amante e Casa do Moinho|ag||2|Herdade Ribeira de Borba|7160-101|Ciladas|1f1|1rh
 Aldeamento Turístico de Peixinhos|mo||||||1bt|1gu|o
 Hospedaria Dom Carlos|mh|||Praça da República 25|||1dn|1ea|o
+CAVALARIÇAS DO SOLAR DAS TARTARUGAS|mh|||Rua Rua António Matos Costa 5|7160-269|Nossa Senhora da Conceição e São Bartolomeu||||al
+APART CASAS BRANCAS|mh|||Largo Gago Coutinho 5-5A|7160-214|Nossa Senhora da Conceição e São Bartolomeu||||al
+Quinta do Arrabalde|mh|||Quinta Quinta do Arrabalde  S/N|7350-109|Ciladas||||al
+Casa Rural Ciladas|mr|||Rua Rua António Matos Costa 151|7160-128|Ciladas|1cl|25r|m|al
+A CASINHA DA VILA|mr|||Rua Rua Combatentes da Grande Guerra 35|7160-250|Nossa Senhora da Conceição e São Bartolomeu|1e3|1ep|m|al

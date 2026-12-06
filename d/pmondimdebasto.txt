@@ -1,4 +1,5 @@
 @pmondimdebasto|41.2|-8.1|pt|Mondim de Basto
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Água Hotels Mondim de Basto|h|4|80|Monte da Paradela|4880-162|São Cristóvão De Mondim De Basto|1id|107
 Quinta do Fundo|ag||7|Vilar de Viando - Mondim de Basto|4880-212|São Cristóvão De Mondim De Basto|1ih|14h
 House River, Lda|cc||6|Rua do Rio 934|4880-015|Atei|1wq|19b
@@ -8,8 +9,24 @@ Casa das Mourôas|cc||4|Praça 9 de Abril|4880-238|São Cristóvão De Mondim De
 Quinta da Baldieira - Agroturismo|ag||4|Rua da Baldieira n.º 254|4880-302|Vilar De Ferreiros|1lr|1go
 Casa da Caínha|cc||2|Rua da Fonte Benta, n. 693|4880-304|Vilar De Ferreiros|1kl|1e4
 Casa de Bormela|cc||2|Rua de Bormela 1468|4880-016|Atei|25e|1gc
-Boutique Mouras|h|||Rua 25 de Abril 107|4880-164||1mr|13t|o
+Boutique Mouras|mh|||Rua 25 de Abril 107|4880-164||1mr|13t|o
 Casas de Vila Pouca|mh||||||1zx|1ct|o
-Estalagem Belavista|h||||||1g1|159|o
+Estalagem Belavista|mh||||||1g1|159|o
 Mondim|h||||||1mc|14x|o
 Parque de Campismo Mondim de Basto|cp|||LUGAR DE MONTÃO|4880-187|São Cristóvão De Mondim De Basto|1jh|156|m
+PALACETE DO CONSELHEIRO - HOTEL e RESTAURANTE|mh|||3ª Rua VIA COVA|4880-236|São Cristóvão de Mondim de Basto|1mj|14p||al
+Hospedaria Bela Vista|mh|||1ª Rua  Lugar do Rolão|4880-212|São Cristóvão de Mondim de Basto|1g1|159||al
+HOSTEL CARVALHO|mh|||Avenida Avenida Doutor Augusto de Brito 225|4880-232|São Cristóvão de Mondim de Basto|1mp|140||al
+CASAL PALACE - HOTEL E EVENTOS|mh|||Rua Rua Via Cova 35|4880-245|São Cristóvão de Mondim de Basto||||al
+Tapada da Bicuda|mh|||Rua Rua Alto da Corda 261|4880-162|São Cristóvão de Mondim de Basto|1ja|12h||al
+MONDIMHOTELSPA|ah|||Avenida Avenida Igreja 19|4880-231|São Cristóvão de Mondim de Basto||||al
+ARCÁDIA|mh|||Avenida Avenida Doutor Augusto de Brito 127|4880-232|São Cristóvão de Mondim de Basto||||al
+Casa das Varzielas|mh|||Rua de Varzielas 100|4880-209|São Cristóvão de Mondim de Basto||||al
+CASA DA AVÓ ANA|mr|||Entrada  MUNICIPAL 304|4880-081|Bilhó|1jx|229|m|al
+QUINTA DAS LINDAS|mr|||Rua  DAS LINDAS 225|4880-166|São Cristóvão de Mondim de Basto|1ns|13k|m|al
+Casa do Bobal|mr|||Estrada  Municipal|4880-081|Bilhó|1k1|21w|m|al
+FISGAS CABANA|mr|||Bairro  CIMA 2|4880-082|Bilhó|1hb|1w6|m|al
+CASA DA OLIVEIRA|mr|||Rua NOVA DO CILINDRO 190|4880-025|Atei|1uk|1by|m|al
+CASA DAS MERUJES|mr|||Rua Rua Casa Nova 149|4880-212|São Cristóvão de Mondim de Basto|1ih|13r|m|al
+CASA DO RIO - ATEI|mr|||Rua RUA DO RIO 934|4880-015|Atei|1wr|19b|m|al
+CASA DO RODRIGO|ap|||Avenida Avenida Doutor Augusto de Brito|4880-232|São Cristóvão de Mondim de Basto|1ma|14k|m|al

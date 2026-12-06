@@ -1,7 +1,23 @@
 @paljustrel|37.7|-8.3|pt|Aljustrel
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Flag Hotel Aljustrel|h|3|33|Rua General Humberto Delgado, nº 5|7600-099|Aljustrel|1do|11z
 Herdade Do Serra - Agroturismo|ag||13|Travessa da Barragem - Barragem do Roxo|7600-201|Ervidel|1t5|1o1
 Monte dos Poços Agroturismo e Eventos|ag||7|Monte dos Poços-Carregueiro|7600-171|Aljustrel|vh|1j7
-Casa da Estalagem|cc||4|Rua de São Pedro, 3|7600-225|Ervidel|218|1nf
+Casa da Estalagem|cc||4|Rua de São Pedro, 3|7600-225|Ervidel|218|1nf|
 Residencial São Pedro|mh||||||1dr|11w|o
 Terra Nua - Parque de campismo e caravanismo naturista|cp|||Estrada Municipal 1082, Foros de Vale de Agua|7600-325|Messejana|14f|4d|m
+Aljustrel Country House|mr|||Rua Doutor Manuel Joaquim Brando 1|7600-092|Aljustrel|1e6|125|m|al
+Casa com Pereira|ap|||Rua Rua da Quadra 34|7600-068|Aljustrel|1d3|129|m|al
+Casa das Romãs|mr|||Rua da Bica 1|7600-319|Messejana|11l|en|m|al
+Casa da Mina|mr|||Bairro Bairro Vale da Oca 898|7600-020|Aljustrel|1ba|10w|m|al
+Casinha do Rôxo|mr|||Rua Rua Eiras de Cima 12|7600-220|Ervidel|223|1mm|m|al
+A Praia da Messejana|mr|||Rua Rua Igreja 1 A|7600-347|Messejana|11i|f7|m|al
+Atelier 20th|mr|||Rua Rua 25 de Abril 20|7600-208|Ervidel|21n|1nt|m|al
+Casa da Fonte Nova|mr|||Arruamento Sem Nome|7600-304|Messejana|128|bc|m|al
+Ervidel Guest House|mr|||Praça da República 6|7600-207|Ervidel|219|1ni|m|al
+Flora Ludovina|mr|||Bairro de Algares de Baixo 518|7600-016|Aljustrel|1bc|120|m|al
+Casa Rosa|mr|||Rua da Conceição 7|7600-321|Messejana|10f|g0|m|al
+Herdade da Boavista|mr|||Avenida 1º de Maio|7600-010|Aljustrel|131|12o|m|al
+Casa Joaninha|mr|||Travessa de São Sebastião 1|7600-036|Aljustrel|1co|10f|m|al
+ERVID'AL|mr|||Rua da Igreja 2|7600-214|Ervidel|217|1no|m|al
+Casa da Ermida N. Sra. do Castelo|mr|||Largo dos Altos 4|7600-041|Aljustrel|1e3|114|m|al

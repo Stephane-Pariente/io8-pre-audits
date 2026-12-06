@@ -1,4 +1,5 @@
 @pmourao|38.2|-7.6|pt|Mourão
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Herdade dos Delgados|hr|4|24|Estrada Municipal, nº 256|7240-227|Mourão|1fo|1v8
 Casa Esquivél|cc||11|Rua da Muralha nº.16|7240-241|Mourão|1ez|1zz
 Casa dos Lacerdas|cc||11|Praça da Republica, 13|7240-233|Mourão|1et|1z4
@@ -8,3 +9,6 @@ Monte do Caneiro|cc||7|Monte do Caneiro|7240-100|Luz|12u|1gk
 Herdade das Rosadas|ag||6|Herdade das Rosadas|7240-000|Mourão|1bb|25x
 Monte Ti Bento|cc||2|Serafinas artigo 174 secção 10|7240-274|Mourão|1cv|259
 L'AND Reserve - Hotel e Aldeamento|h||||||1kx|21h|o
+Monte Falperras - Alojamento Local|mh|||Estrada Municipal Monte das Falperras|7240-100|Luz||||al
+SLOWLY - COM VAGAR|ah|||Rua Rua Joaquim José Vasconcelos Gusmão 7|7240-255|Mourão||||al
+Casa 1958|mh|||Rua da Escola 15|7240-238|Mourão||||al

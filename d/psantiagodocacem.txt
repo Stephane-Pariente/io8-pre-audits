@@ -1,4 +1,5 @@
 @psantiagodocacem|37.9|-8.9|pt|Santiago do Cacém
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Vila Park Nature & Business Hotel|h|4|79|Avenida de Sines - Apartado 146, Vila Nova de Santo André|7501-909|Santo André|16e|vk
 Hotel Dom Nuno|h|3|74|Avenida D.Nuno Alvares Pereira, nº90|7540-103|União Das Freguesias De Santiago Do Cacém, Santa Cruz E São Bartolomeu Da Serra|uv|1lc
 Amarello Hotel Praia Santo Andre, Tapestry Collection by Hilton|h|4|44|Rua do Hotel 6|7500-016|Santo André|1n6|ts
@@ -19,7 +20,7 @@ Monte Xisto Hotel Rural|hr|4|10|Herdade do Juncalinho, CP 3018|7540-610|Vale De 
 Casas da Moagem|cc||9|Rua 1º de Maio 42|7540-415|São Domingos|8d|2sk
 Herdade do Guerreiro|cc||9|Vale Coelho do Pocinho, Lugar de Cercal do Alentejo|7555-011|Cercal|-np|1ma
 Ponte Pedra|cc||9|Turismo Rural Ponte Pedra, Ponte Pedra de Cima caixa1300|7500-018|Santo André|1f8|17f
-Solar do Alentejo|h||9||||-rk|1r8|o
+Solar do Alentejo|mh||9||||-rk|1r8|o
 Cerca Velha Turismo|cc||8|Cercal do Alentejo|7555-259|Cercal|-qx|1pr
 Moinhos do Paneiro|cc||8|Lugar de Vale Seco caixa Postal 3241|7540-068|Cercal|14|1nm
 Monte da Ameira|cc||8|Monte da Ameira, CP 4010, Roncão|7540-515|São Francisco Da Serra|1a8|26f
@@ -79,3 +80,22 @@ Hôtel (nom non renseigné)|h||||||3g|1nt|mo
 Maison d'hôtes (nom non renseigné)|mh||||||-t8|1s0|mo
 Monte Naturista o Barão|cp|||Foros do Barão - ccis 1121|7540-022|Abela|wm|378|m
 Parque de Campismo de Santo André|cp|||Parque de Campismo Lagoa de Santo André SANTO ANDRÉ|7500-024|Santo André|1lv|vd|m
+Retiro dos Caçadores|mh|||Estrada Nacional Cumeadas||União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Covas de Armando J Pereira & Filhos|mh|||Rua Cidade de Setúbal 8 e 10|7540-150|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Residencial Gabriel|mh|||Rua Professor Egas Moniz 24|7540-204|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Casa do Castelo|mh|||Rua Condes de Avilez 6|7540-152|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Casa Deixa o Resto|mh|||Rua  Caixa Postal 1500|7500-018|Santo André||||al
+Alojamento São Paulo - Ermidas Sado|mh|||Rua Rua 8 9 a 11|7565-228|Ermidas-Sado||||al
+Monte dos Carotos|mh|||Estrada Monte dos Carotos apartado n.º 110|7540-061|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Estudio 21|mh|||Avenida Avenida Centenários da Independência 21|7555-101|Cercal||||al
+Sonega Hostel - Encontro com a Natureza e o Mar|ah|||Rua Rua 1 de Maio 12|7555-267|Cercal||||al
+Solar dos Leitões - AL|mh|||Rua Rua da Fábrica, n.º 18|7540-515|São Francisco da Serra||||al
+Herdade de Vale Maceiras - HVM|mh|||Estrada Estrada Cumeadas|7540-109|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Casas da Bica|mh|||Rua  Rua da Bica Santa|7555-219|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Casa do Chafariz|mh|||Largo 1 de Maio 4|7555-111|Cercal||||al
+Lugar do Sonho|mh|||Estrada Odemira|7555-109|Cercal||||al
+Casinha|mh|||Estrada Nacional 120|7540-323|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Monte da Sobreirinha|mh|||Estrada Monte da Sobreirinha|7555-269|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+Monte do Outeirinho|mh|||Rua Monte de Outeirinho|7540-600|União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra||||al
+GLAMPING ALENTEJO PORTUGAL|mr|||1ª Rua Casa Nova das Barreirinhas, Cx postal 653|7580-011|Abela|lv|2bl|m|al
+Monte dos Três POços|mr|||Quinta  Monte dos Três Poços, Caixa Postal 560|7555-030|Cercal|-zw|1w3|m|al

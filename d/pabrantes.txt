@@ -1,8 +1,9 @@
 @pabrantes|39.3|-8.4|pt|Abrantes
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Luna Hotel Turismo|h|4|44|Largo de Santo António|2200-349|União Das Freguesias De Abrantes (São Vicente E São João) E Alferrarede|193|1i8
 Hotel Conforto Latino|h|2|25|Av.25 de Abril,49|2200-299|União Das Freguesias De Abrantes (São Vicente E São João) E Alferrarede|190|1i0
 Hotel Pôr do Sol|h|2|25|Estrada Nacional 118, Nº 1509|2205-322|Pego|189|1vh
-Hotel Segredos de Vale Manso|h|4|24|Rua de vale manso|2200-601|União Das Freguesias De Aldeia Do Mato E Souto|1wb|tu
+Hotel Segredos de Vale Manso|h|4|24|Rua de vale manso|2200-601|União Das Freguesias De Aldeia Do Mato E Souto|1wb|tu|
 Solar de Alvega|th||10|Solar de Alvega|2205-104|União Das Freguesias De Alvega E Concavada|1a6|2p8
 Quinta de Coalhos|th||4|Est Nac 118  -  Coalhos - Pego|2205-306|Pego|179|1sx
 Monte da Várzea - Espaço Casas de Campo|cc||12|Monte da Várzea - Casa Branca - Alvega|2205-103|União Das Freguesias De Alvega E Concavada|1aa|2z9
@@ -17,3 +18,86 @@ HI Abrantes – Pousada de Juventude|h|||Avenida Engenheiro Adelino Amaro da Cos
 Herdade de Cadouços|h||||||-7p|1k7|o
 Hotel Abrantur|h||||||16y|271|o
 Chalet (nom non renseigné)|ch||||||1fh|1mj|mo
+Pensão Duarte|mh|||Rua da Estação 89|2205-451|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|132|1le||al
+Residencial Lirius|mh|||Praça Barão da Batalha 31|2200-365|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18z|1k4||al
+Hospedagem Ares da Serra|mh|||Zona Entre Serras|2200-707|Mouriscas||||al
+Restaurante Vera Cruz|mh|||Avenida Dr. António da Silva Martins 381|2205-001|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|144|1ld||al
+Casa Do Centro|mh|||Rua Rua Arcedíago 2|2200-399|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|196|1kb||al
+Quinta das Sarnadas|mh|||Rua Rua Valongo|2205-570|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|11h|1eo||al
+Solar Quinta do Pouchão|ah|||Quinta do Pouchão|2200-073|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1jy|1vk||al
+Abrant`Inn|mh|||Avenida Avenida 25 de Abril - Lote 2  2.º Esq.|2200-299|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede||||al
+Casa de Santo António|mh|||Bairro Bairro São João Baptista 2|2205-291|União das freguesias de Alvega e Concavada|17s|2na||al
+Casas da Ferraria|ah|||Rua 5 de Outubro de 1910 5, 7 e 9|2200-371|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1a4|1k5||al
+Casa Napperon|mh|||Rua Maria de Lourdes Pintasilgo 7|2200-401|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|19d|1k9||al
+Casas dos Amigos|mh|||Rua da Aldeia 60|2200-462|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede||||al
+Ondas de Harmonia, Lda|mr|||Avenida Conde de Alferrarede 90|2200-037|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1cy|1qu|m|al
+Amadeu Bento Lopes|mr|||Rua da Azinheira|2200-725|Mouriscas|1nr|2bx|m|al
+Quinta do Outeiro|mr|||Avenida do Paiol 423|2200-102|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|166|1jf|m|al
+Quinta A Reforma|mr|||Rua da Senhora do Rosário|2205-063|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|14a|1qg|m|al
+Casinha d'Avó|mr|||Rua da Vinha 233|2205-347|Pego|1a2|1xo|m|al
+Ondas de Harmonia, Lda|mr|||Rua Escola 242|2205-401|União das freguesias de São Facundo e Vale das Mós|vk|2kg|m|al
+Terradágua|mr|||Rua Principal 694|2200-601|União das freguesias de Aldeia do Mato e Souto|1mh|17w|m|al
+Stay Inn - Guest Houses|mr|||Urbanização Conjunto Turístivo Vale Manso BA|2200-601|União das freguesias de Aldeia do Mato e Souto|1wh|tn|m|al
+Real Residence|mr|||Casal  Casal da Pedreira e Vale do Zebro 930|2200-759|Rio de Moinhos|1ew|14s|m|al
+Casa Moinho|mr|||Rua Rua Quinta da Feia 410|2200-751|Rio de Moinhos|1gj|1bf|m|al
+Quinta das Arribas|mr|||Quinta Quinta das Arribas|2200-488|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1bu|1sn|m|al
+Visitar Bioucas|mr|||Rua Rua Nossa Senhora Boa Viagem 159|2230-802|União das freguesias de Aldeia do Mato e Souto|22y|14n|m|al
+Monte das Pedras|mr|||Rua Rua Vale dos Ferreiros 180|2205-366|Pego|19d|1wg|m|al
+Vilas da Matagosa|mr|||1ª Rua Rua do Cabecinho|2230-863|Carvalhal|2ia|1pu|m|al
+4U Alojamento|ap|||Rua Rua Montepio Abrantino 22 3.º Dt.º|2200-429|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18t|1jr|m|al
+Eric Jean Robert Papoin|mr|||Rua Rua Albufeira 110|2200-601|União das freguesias de Aldeia do Mato e Souto|1vs|ya|m|al
+Casa do Rio|mr|||Rua Rua Zêzere 456|2200-601|União das freguesias de Aldeia do Mato e Souto|1zp|14v|m|al
+Quinta do Feonix|mr|||Rua Rua Cabeço 127|2200-628|Martinchel|1pw|p1|m|al
+Pátio dos Caseiros|mr|||Avenida Cruzeiro|2200-601|União das freguesias de Aldeia do Mato e Souto|1vp|zc|m|al
+Casa da Xica|mr|||Caminho Caminho Fonte da Serra|2200-638|Martinchel|1v0|nl|m|al
+Quinta do Chaparrinho|mr|||Rua Rua Zezêre 1218|2230-833|Fontes|2dh|13e|m|al
+Quinta do Chaparinho  2|mr|||Rua Rua Zezêre 1218|2230-833|Fontes|2dh|13e|m|al
+Casa da Barca|mr|||Rua Rua da Barca 27|2200-106|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|190|1ko|m|al
+4U Jardim|ap|||Jardim Jardim República 8 r/ch|2200-343|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18v|1k4|m|al
+Casa do Lago|ap|||Rua Rua Vale Manso JB|2200-601|União das freguesias de Aldeia do Mato e Souto|1wj|tn|m|al
+Casa do Cerrado|mr|||Rua Rua Cordeiros 18|2200-694|Mouriscas|1c0|2g5|m|al
+moradia Albertina|mr|||Estrada Municipal Estrada Municipal 548 19  A|2230-867|Carvalhal|2b3|1r9|m|al
+Turismo da Aldeia|mr|||Rua Rua Escola 242|2205-401|União das freguesias de São Facundo e Vale das Mós|vk|2kg|m|al
+Amendoeiras House|qt|||Rua Rua Amendoeiras 19|2205-028|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|12i|1re|m|al
+HOUSE 4U|ap|||Rua Rua Igreja 243|2200-152|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1es|1jp|m|al
+Três Marias|mr|||Rua Rua Cima 3B|2205-108|União das freguesias de Alvega e Concavada|1am|2q4|m|al
+Monte da Lampreia|mr|||Beco Beco Sossego|2205-101|União das freguesias de Alvega e Concavada|xr|3e5|m|al
+CASA DONA AMÉLIA|mr|||Rotunda do Quartel 30|2200-300|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|19o|1ff|m|al
+Casinha do Vale Manso|ap|||Rua  de Vale Manso GN|2200-601|União das freguesias de Aldeia do Mato e Souto|1wp|tn|m|al
+Janelas do Vale|qt|||Rua Rua Carregal 280|2230-803|União das freguesias de Aldeia do Mato e Souto|209|17l|m|al
+Familia Nunes Correia|mr|||Rua Rua Flores 25|2200-601|União das freguesias de Aldeia do Mato e Souto|20j|110|m|al
+Aldeias do Zêzere - Pátio do Vale da Ladeira|mr|||Estrada Estrada Bairros 781|2200-601|União das freguesias de Aldeia do Mato e Souto|1yq|xs|m|al
+Casa da Paz|qt|||Rua Rua Escola 91|2200-631|Martinchel|1oy|i9|m|al
+Casal do Surdo|mr|||Rua Rua Surdo 470|2200-726|Mouriscas|1g9|2dj|m|al
+Casa Chapéu de Palha|mr|||Rua Rua Nossa Senhora Fátima 13|2200-012|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1c9|1bq|m|al
+THE ORANGE TREE|mr|||Avenida Avenida Conde Alferrarede 27-A|2200-037|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1cq|1pr|m|al
+Casa das Mouriscas|mr|||Rua Rua Machado 1|2200-697|Mouriscas|1e0|2jd|m|al
+LAURE HOUSE|mr|||Largo Largo Pinheirinho 4|2205-553|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|zk|1g3|m|al
+Quina's House|ap|||Rua Rua General Godinho 9 1|2205-050|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|14y|1m9|m|al
+HOME@abrantes|ap|||Rua Rua 17 de Agosto de 1808 55 3 Dto|2200-370|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18q|1k0|m|al
+Monte Machial|mr|||1ª Rua  Maxiais - Monte Machial|2205-131|União das freguesias de Alvega e Concavada|17w|2qr|m|al
+Casa da Balsa|mr|||Rua Rua Estrada da Balsa 627|2200-684|Mouriscas|1ha|2cp|m|al
+Solar do Beco|mr|||Beco Beco Vila Duarte 5|2205-008|União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo|14l|1lz|m|al
+Casinha da Felicidade|mr|||Rua Rua Eiras 24|2200-634|Martinchel|1v6|px|m|al
+Marília Claro Bonacho|qt|||Rua Rua Nova Lisboa 39|2205-141|União das freguesias de Alvega e Concavada|16m|2vv|m|al
+Dreamhouse Pego|mr|||Travessa Lameira 35|2205-374|Pego|18i|1xl|m|al
+Casa do Rio 1|mr|||Rua Nossa Senhora Tojo|2230-839|Fontes|27x|1dl|m|al
+THE ORANGE TREE HOUSES|mr|||Avenida Conde Alferrarede 27|2200-037|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1bn|1mu|m|al
+CASA DAS ARTES|mr|||Rua Actor Taborda 13|2200-372|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|19m|1jw|m|al
+Abrantes Urban Apartments|ap|||Avenida Doutor Solano de Abreu 32 R/C Esq.|2200-302|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|17r|1jd|m|al
+Casa do Moinho|mr|||Rua Santo António|2200-755|Rio de Moinhos|1ki|18l|m|al
+Paradise house|qt|||Largo São José 139|2230-801|União das freguesias de Aldeia do Mato e Souto|25r|1ci|m|al
+Casa da Stephanie|qt|||Rua Pinceiro 116|2200-720|Mouriscas|1jl|28w|m|al
+Casa Bé-Bia|mr|||Rua Serafina sn|2230-862|Carvalhal|23v|1js|m|al
+Rua da Catraia 27 - Alferrarede Velha|mr|||Rua Catraia 27|2200-076|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|1dl|1su|m|al
+Casa Ocre Alojamento Local|ap|||Rua do Chafariz 7|2200-402|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18x|1jl|m|al
+A CASINHA|qt|||Travessa da Igreja 60|2200-601|União das freguesias de Aldeia do Mato e Souto|1yn|14i|m|al
+Miami Inn|qt|||Estrada Nacional 3 226|2200-752|Rio de Moinhos|1fy|10i|m|al
+Casa do Avô Machado|mr|||Rua Pisco 68|2230-807|União das freguesias de Aldeia do Mato e Souto|245|1a8|m|al
+Mouriscas 16|mr|||Rua Diamantino Cruz Valente 16|2200-697|Mouriscas|1eu|2go|m|al
+Barca53 C|ap|||Rua da Barca 53|2200-106|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|18w|1kq|m|al
+Casa da Avó Mina|mr|||Travessa do Surdo 85|2200-726|Mouriscas|1gj|2e0|m|al
+Cantinho da Paz|mr|||Rua Principal 135|2200-630|Martinchel|1mz|me|m|al
+Casa Porta da Ferraria|ap|||Rua 5 de Outubro de 1910 23 1º. Esq.|2200-371|União das freguesias de Abrantes (São Vicente e São João) e Alferrarede|19s|1k7|m|al
+Casa Petisco|qt|||Rua Nova da Lagoa 242|2200-621|Martinchel|1qu|iy|m|al
+Casa do Frade|mr|||Rua das Caldeiras 53|2200-788|Rio de Moinhos|1dv|19o|m|al

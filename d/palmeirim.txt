@@ -1,7 +1,25 @@
 @palmeirim|39.1|-8.8|pt|Almeirim
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel O Novo Príncipe|h|3|60|Rua de Timor, nº 1|2080-103|Almeirim|sz|1bm
 Quinta da Gafaria|ag||12|Quinta da Gafaria|2080-204|Almeirim|y5|147
 CASA DE BESTEIROS, Agro-turismo|ag||11|Qta da Variorum, Est. do Arneiro da Volta|2080-704|Raposa|b4|29p
 Quinta da Varzea Redonda|ag||9|Quinta da Varzea Redonda - Raposa|2080-720|Raposa|4k|1x7
 Hospedaria Abílio|mh|||Travessa do Calvário 2|2080-174||tx|1ar|o
 Hospedaria Dom António|h|||Rua Alfredo Godinho 6|2080-057||t9|1bi|o
+Das Ribeiras|mh|||Largo General Guerra 23|2080-039|Almeirim|ud|1ac||al
+Alvorada Lunar|mh|||Rua de Macau 9 C|2080-095|Almeirim|sw|1c7||al
+Companhia Tropical|mh|||Rua das Palmeiras 6|2080-220|Almeirim||||al
+Herdade da Raposinha|qt|||Estrada Nacional Estrada Nacional 114 Km 95,8 - -|2080-701|Raposa|0|1q0|m|al
+HERDADE DO CONVENTO DA SERRA|mr|||Estrada Nacional Estrada Nacional 114|2080-708|Raposa|9k|1gu|m|al
+Casa das Milheiras|mr|||Rua Rua Milheiras 94|2080-088|Almeirim|vd|1d4|m|al
+APARTAMENTO DA FRANCISCA|ap|||Rua Rua Aliados 62-M 1º ESQ.|2080-116|Almeirim|ul|1d3|m|al
+RIBATEJOVILLA|mr|||Estrada Nacional ESTRADA NACIONAL 118 - OLIVAL DAS MOITAS|2080-402|Benfica do Ribatejo|di|yk|m|al
+MeiaLaranja|ap|||1ª Rua Dionisio Saraiva 4 1.º Esq|2080-104|Almeirim|u8|1bm|m|al
+CASA DE CAMPO|mr|||Rua Rua 25 de Abril 46|2080-527|Fazendas de Almeirim|l2|1k4|m|al
+solar de miragaia|mr|||Rua Rua Moínho de Vento 63|2080-640|Fazendas de Almeirim|g8|203|m|al
+Casa do Paço|ap|||Rua Doutor Joaquim Gonçalves Isabelinha 17 1º Esq|2080-127|Almeirim|um|1bo|m|al
+Eira do Catavento|mr|||Rua Vale da Fonte da Moça 27|2080-407|Benfica do Ribatejo|eg|128|m|al
+Casa dos Foros|mr|||Travessa Pinheira 17|2080-400|Benfica do Ribatejo|5r|17d|m|al
+MAISON M&M|mr|||Rua do Pinhal 29|2080-110|Almeirim|to|1be|m|al
+Casa Botância|mr|||Rua 1º de Maio  - Casa Botânica 134|2080-400|Benfica do Ribatejo|5f|14p|m|al
+Casa Jone - Laranjal|mr|||Rua das Laranjeiras 21|2080-220|Almeirim|101|13g|m|al

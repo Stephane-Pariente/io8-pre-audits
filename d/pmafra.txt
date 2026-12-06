@@ -1,11 +1,12 @@
 @pmafra|38.8|-9.6|pt|Mafra
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Ericeira|h|4|202|Praça dos Navegantes, 1|2655-320|Ericeira|18g|1ep
 Aethos Ericeira|h|5|50|Rua da Estalagem|2640-255|Encarnação|1t6|1ev
 You and The Sea|at|4|35|Rua das Silvas nº 2|2655-230|Ericeira|16p|1g3
 O Sol no Horizonte|at|3|27|Rua Dr. Eduardo Burnay, nº 41|2655-371|Ericeira|18n|1f5
 Hotel Reserva - FLH Hotels|h|2|26|Calçada da Baleia 10|2655-238|Ericeira|193|1ew
 Pedro O Pescador|h|2|25|Rua Dr. Eduardo Burnay, nº 22|2655-370|Ericeira|18y|1f3
-WOT Ericeira|h|2|24|Travessa Espirito Santo S/N|2655-275|Ericeira|19v|1ey
+WOT Ericeira|h|2|24|Travessa Espirito Santo S/N|2655-275|Ericeira|19v|1ey|
 Mafra Hotel|h|2|19|Av. 25 de Abril|2640-456|Mafra|13c|22t
 M'arpuro|ha|3|10|Rua Alto da Cabrita nº1,A|2640-060|Ericeira|1eg|1ne
 Villa Ana Margarida Hotel|h|1|10|Rua 5 de Outubro, 22|2655-255|Ericeira|19s|1er
@@ -29,8 +30,8 @@ Hostel & SurfCamp 55|ah|||Rua Doutor Eduardo Burnay 4|||186|1fh|o
 Lapoint Surf Camp|ah||||||13x|1gb|o
 MagikVanilla Surfcamp|ah||||||199|1g5|o
 Mellowmove Surfcamp|mh|||Rua Principal 4|2640-206||1ny|1du|o
-Moka surfhouse|mh|||Placeta dos sete moios 11|2655-128||118|1ka|o
-Omassim Guesthouse|mh|||Rua Palhais 24|2640-068||1jf|1g1|o
+Moka surfhouse|ah|||Placeta dos sete moios 11|2655-128||118|1ka|o
+Omassim Guesthouse|ah|||Rua Palhais 24|2640-068||1jf|1g1|o
 Ondina Guest House|mh|||Rua Principal 5|2640-206||1o7|1dx|o
 Praia FLH Hotels|h|||Rua Doutor Eduardo Burnay 22|2655-370||18y|1f3|o
 Residencial Fortunato|h||||||18r|1f6|o
@@ -39,7 +40,7 @@ Selina Boavista Ericeira|ah|||Estrada de Mafra 26|||19t|1fh|o
 Surfer's Den|ah||||||1ao|1er|o
 Villa Ana Margarida By Nature|h||||||1ah|1fy|o
 Villa dos Irmãos|mh|||Rua do Cocholongo 4|2640-045||1m7|1fe|o
-WOT Ericeira Surf Hostel|ah|||Rua das Lombas|||179|1ha|o
+WOT Ericeira Surf Hostel|mh|||Rua das Lombas|||179|1ha|o
 Appartement touristique (nom non renseigné)|ap||||||vx|1hz|mo
 Auberge de jeunesse (nom non renseigné)|ah||||||175|1gz|mo
 Auberge de jeunesse (nom non renseigné)|ah||||||174|1h4|mo
@@ -49,3 +50,132 @@ Ericeira Camping|cp|3||Estrada Nacional nº. 247, Quilometro, 49.4|2655-319|Eric
 Hôtel (nom non renseigné)|h||||||190|1es|mo
 Hôtel (nom non renseigné)|h||||||19v|1ej|mo
 Parque de Campismo Estrela|cp|3||EST. NAC. 116, Nº 21|2640-578|Mafra|17y|1wz|m
+A|mh|||Rua Miramar|2655-355|Ericeira||||al
+Casa Bela Vista Rosa|mh|||Urbanização Com. Tur. S. Sebastião B 8º G|2655-364|Ericeira||||al
+Casa da Aldeia da Mata Pequena|mh|||Rua São Francisco de Assis|2640-366|União das freguesias de Igreja Nova e Cheleiros||||al
+Casa do Padeirão|mh|||Rua São Francisco de Assis|2640-366|União das freguesias de Igreja Nova e Cheleiros||||al
+Casa da Ti Jacinta|mh|||Rua São Francisco de Assis|2640-366|União das freguesias de Igreja Nova e Cheleiros||||al
+Casa da Adega|mh|||Quinta de Sant'ana|2665-113|União das freguesias de Enxara do Bispo, Gradil e Vila Franca do Rosário||||al
+Casa do Caseiro|mh|||Quinta de Sant'ana|2665-113|União das freguesias de Enxara do Bispo, Gradil e Vila Franca do Rosário||||al
+Casa do Pedro|mh|||Rua São Francisco de Assis|2640-366|União das freguesias de Igreja Nova e Cheleiros||||al
+CASA AVÓ LUCIA|mh|||Rua do Ericeira 39|2655-271|Ericeira||||al
+CASA Dª MARIA DO CARMO|mh|||Praceta do Matadouro|2655-467|Ericeira||||al
+CASA DO COMANDANTE|mh|||Praceta do Matadouro|2655-467|Ericeira||||al
+CASA DO IMEDIATO|mh|||Praceta do Matadouro|2655-467|Ericeira||||al
+CASA DA PRAIA|mh|||Praceta do Matadouro|2655-467|Ericeira||||al
+CASA TECTO AZULEJO|mh|||Praceta do Matadouro|2655-467|Ericeira||||al
+Casa das Aguarelas|mh|||Rua Alves Crespo 25|2655-228|Ericeira||||al
+Quinta do Alpaio|mh|||Quinta do Alpaio|2655-378|Ericeira||||al
+QUINTA DO BREJO|mh|||Rua MESTRE NUNO OLIVEIRA S/N|2665-402|União das freguesias de Venda do Pinheiro e Santo Estêvão das Galés||||al
+WEST LINE SURF CAMP|mh|||Rua Rua do Lizandro 4||Carvoeira||||al
+CHILL IN ERICEIRA SURFHOUSE|mh|||Rua BAIRRO JOÃO DAVID SOARES 8|2655-293|Ericeira||||al
+ERICEIRA SURF CAMP|ah|||Rua Rua Doutor Eduardo Burnay 36|2655-370|Carvoeira||||al
+SETE MARES|mh|||Rua Dr. Eduardo Burnay 3|2655-369|Ericeira||||al
+THE COMMUNITY HOSTEL|ah|||Estrada Nacional 247|2640-027|Santo Isidoro||||al
+CASA PRAIA DO SUL|mh|||Rua DOS DESCOBRIMENTOS 13|2655-263|Ericeira||||al
+SÍTIO DO CABO REAL|mh|||Rua SARGENTO FRANCISCO PONTES 12|2655-414|Ericeira||||al
+QUINTA DOS LEITÕES|mh|||Estrada Nacional 116|2655-420|Ericeira||||al
+TAPADA NACIONAL DE MAFRA|mh|||Estrada DO CODEÇAL|2640-602|Mafra||||al
+HELIOS|mh|||Rua DO LIZANDRO 2|2655-130|Carvoeira||||al
+VINNUS|mh|||Rua PRUDÊNCIO FRANCO DA TRINDADE 19|2655-344|Ericeira||||al
+CASA BERLISAN|mh|||Rua EDUARDO HENRIQUES PEREIRA BLOCO 2|2655-266|Ericeira||||al
+CASA LUISA 7|mh|||Rua Dr. Eduardo Burnay 10 7º D|2655-369|Ericeira||||al
+BLUE BUDDHA BEACH HOUSE|mh|||Rua Florêncio Granate 19|2655-282|Ericeira||||al
+SURF YOGA ERICEIRA|mh|||Avenida COLINAS DO ATLÂNTICO 77|2655-442|Ericeira||||al
+BEACHOUSE SURF BED E BREAKFAST|mh|||Estrada DE RIBEIRA D'ILHAS LOTE D|2640-051|Santo Isidoro||||al
+VICTOR HOUSE|mh|||Rua Oceano Índico 5 2º DRTº|2655-486|Ericeira||||al
+PACHAMAMA SURF HOUSE|mh|||Rua CAMPO DA BOLA 2|2640-206|Encarnação||||al
+SAL DA COSTA|mh|||Rua Rua Principal 7|2640-206|Encarnação||||al
+QUINTA RAPOSEIROS|mh|||Caminho Caminho Raposeiras --|2640-065|Santo Isidoro||||al
+QUINTA DAS ALFAZEMAS|mh|||Rua DA QUINTA, QUINTA DAS ALFAZEMAS 29|2640-571|Mafra||||al
+POUSADA DA VILA|mh|||Rua ALÍPIO FRANCO LEITÃO 17|2655-225|Ericeira||||al
+GOLDEN HERITAGE ERICEIRA VILLAS - VILLA SUNSET|mh|||1ª Rua MIRAMAR - FRACÇÃO B 22|2655-309|Ericeira||||al
+MARIA WONG|mh|||Estrada DE MAFRA 10|2655-302|Ericeira||||al
+OCEAN HOUSE ERICEIRA|ah|||Estrada Regional 247, VIVENDA DOS CEDROS 6|2640-068|Santo Isidoro||||al
+CAPITÃO|mh|||Praça Praça República 12 1|2655-347|Ericeira||||al
+THE GLOBETROTTER'S INN|mh|||Praceta Praceta Palhais 5|2640-068|Santo Isidoro||||al
+CASA BRANCA|mh|||Rua Rua Quinta da Baleia 1|2655-378|Ericeira||||al
+ECO SOUL|mh|||Rua Rua Bela Vista 22|2655-015|Carvoeira|10g|1gd||al
+ELEMENTAL ERICEIRA|mh|||Rua Rua Lombas 26|2655-431|Ericeira||||al
+CASA DAS CONCHAS|mh|||Rua Rua Arreganha 33|2655-200|Ericeira||||al
+Aktion Beach Lodge rc|mh|||Rua Rua Doutor Eduardo Burnay 65 R/C|2655-368|Ericeira||||al
+Aktion Beach Lodge 1|mh|||Rua Rua Doutor Eduardo Burnay 65 1º|2655-368|Ericeira||||al
+Aktion Beach Lodge 2|mh|||Rua Rua Doutor Eduardo Burnay 65 2º|2655-368|Ericeira||||al
+Ericeira Villa Hostel and Suites|ah|||Rua Rua Casal do Gradil 290|2655-287|Ericeira||||al
+JOS HOME|mh|||Rua Rua Bela Vista 1 APT 26|2655-015|Carvoeira||||al
+Laneez Ericeira Surf House|mh|||Rua Dr. Eduardo Burnay 5|2655-368|Ericeira||||al
+CASA DOS IRMÃOS|mh|||Rua Rua Cocholongo 4|2640-045|Santo Isidoro||||al
+CASA DO ROCHEDO|mh|||Estrada Regional Estrada Regional 247 74 1º|2640-027|Santo Isidoro||||al
+ERICEIRA ATLANTIC|ah|||Rua Rua 1º de Maio 15|2655-009|Ericeira||||al
+108 HOUSE|ah|||Urbanização Urbanização Aldeamento Moinhos do Mar - joinal lote 8|2655-478|Ericeira||||al
+MAPPAMUNDO B&B|mh|||Rua Rua Matinhos 25|2640-024|Santo Isidoro||||al
+OLÁ ONDA|mh|||Rua Rua Encosta da Abadia 4|2655-432|Ericeira||||al
+ERICEIRA SOUL|mh|||Travessa Travessa Santo António 6|2655-361|Ericeira||||al
+QUINTA DO PORTAL COUNTRY HOUSE|mh|||Estrada CASAL DA JUNCEIRA 22|2665-055|União das freguesias de Enxara do Bispo, Gradil e Vila Franca do Rosário||||al
+Casa da Palha|mh|||Rua Rua São Francisco de Assis|2640-366|União das freguesias de Igreja Nova e Cheleiros||||al
+Villa Valbom|mh|||Rua Rua do Vale|2655-133|Carvoeira||||al
+Casa d'Avo guesthouse|mh|||Rua Rua Principal|2655-430|Ericeira||||al
+RIBAMAR GLOCAL HOUSE|mh|||Rua Rua Cabeços - FRAÇÃO A 14|2640-043|Santo Isidoro||||al
+VIVENDA ZABELINHA|mh|||Rua Rua Fonte 20|2655-433|Carvoeira||||al
+VILLA LOBO|mh|||Travessa Travessa Boa Vista 4|2655-243|Ericeira||||al
+Casa das Camélias View - I.B.G. HOME|mh|||Praceta Praceta Doutor Afonso Lucas 7  R/C|2655-221|Ericeira||||al
+GIG HOSTEL|ah|||Largo Largo Cruzeiro 9|2655-259|Ericeira||||al
+OCEAN'S 22|mh|||Rua Rua Dom Manuel II 22|2655-378|Ericeira||||al
+CANTO DA BALEIA|mh|||Estrada Municipal Estrada Municipal 546 3|2655-131|Carvoeira||||al
+CASA GRACE|mh|||Rua Rua Pinheiro|2655-444|Ericeira||||al
+Pensão Residencial Fortunato|mh|||Rua Rua Doutor Eduardo Burnay 45|2655-368|Ericeira||||al
+PEDRA BRANCA|mh|||Rua Rua Arvoredo 40|2655-234|Ericeira||||al
+A CASA DA ALEGRIA|mh|||Rua Rua Matinhos 18|2640-024|Santo Isidoro||||al
+CASA STAR|mh|||Beco Beco Cadoiços, Casa Star S/N|2655-049|Carvoeira||||al
+SURF VILLA GARDEN SUITE|mh|||Rua Rua Figueira 11|2655-431|Ericeira||||al
+Casa Azul - Blue House|mh|||Rua Rua Francisco Lopes Franco 13|2655-287|Ericeira||||al
+APARTAMENTO VISTA MAR|mh|||Rua Rua Moinho Velho 23 B 2º ESQº|2655-242|Ericeira||||al
+LAGOA VILLAGE APARTMENT IN ERICEIRA|mh|||Rua Rua Escola E Rua do Espongeiro n.s 6-A e 6-B 11 E 6|2640-064|Santo Isidoro||||al
+Casal do Moinho|mh|||Rua Rua do moinho 2  S|2665-059|União das freguesias de Azueira e Sobral da Abelheira||||al
+The Surfers Lookout|mh|||Praceta Praceta do Facho 3|2640-017|Santo Isidoro||||al
+Ninho Saloio|mh|||Rua Rua Casal dos Ninhos 12|2665-536|União das freguesias de Venda do Pinheiro e Santo Estêvão das Galés||||al
+Casal da Baleia|mh|||Rua Casal da Baleia|2655-009|Carvoeira||||al
+FAMILY SURF HOME|mh|||Rua Rua Meio 13|2640-068|Mafra||||al
+CASA DA MÓ|mh|||Travessa Travessa Escola 6|2640-059|Santo Isidoro||||al
+STAY SALTY|mh|||Rua Rua Comandante Manuel Freire 15|2655-443|Ericeira|17l|1fr||al
+Terra Lodge|mh|||Calçada Calçada Cravo 18|2640-086|Santo Isidoro||||al
+MERAKI GUESTHOUSE|mh|||Rua Rua Acácias 6|2655-434|Ericeira||||al
+Quinta dos Lobos|mh|||Estrada Estrada Tapada 1360|2665-418|União das freguesias de Enxara do Bispo, Gradil e Vila Franca do Rosário||||al
+Outsite Ericeira|ah|||Estrada Mafra 26||Ericeira||||al
+Oliveira Surf House|mh|||Rua Rua Fontaínhas 10|2640-019|Mafra||||al
+ABADIA GUEST HOUSE|mh|||Estrada Estrada Abadia 3|2655-432|Ericeira||||al
+SANDHI HOUSE|mh|||Largo Largo Santa Marta 14|2655-357|Ericeira||||al
+QUINTA DO XANO|mh|||Rua Rua Pinhal da Lagoa 25|2665-264|União das freguesias de Malveira e São Miguel de Alcainça||||al
+Quinta Lizandro by Lapoint|ah|||Rua Rua Curveiras 2|2655-077|Carvoeira||||al
+SUNAGO - ERICEIRA|mh|||Estrada Estrada Casa Nova - Romeirão 11|2655-420|Ericeira||||al
+QUINTA VITAE|mh|||Estrada Estrada Mato Grande S/N|2665-137|União das freguesias de Enxara do Bispo, Gradil e Vila Franca do Rosário||||al
+Casa Saloia|mh|||Travessa Travessa Fonte 4|2655-129|Carvoeira||||al
+Salty Pelican Ericeira|ah|||Travessa Travessa Moinhos 10|2655-315|Ericeira||||al
+aktion ericeira surf|mh|||Rua Rua Fonte 26|2655-433|Carvoeira||||al
+MAFRA GUESTHOUSE|mh|||Avenida Avenida 1º de Maio 49 1 dtoC|2640-455|Mafra||||al
+KODU LODGE|mh|||Rua Rua Carrascal 7|2640-085|Santo Isidoro||||al
+República Surf House|mh|||Estrada Regional Estrada Regional 247 40|2640-027|Santo Isidoro||||al
+Casa Quintas - Guesthouse Barril|mh|||Rua Rua Quintas 7|2640-259|Encarnação||||al
+CASA DAS FLORES|mh|||Rua Rua Doutor António Bento Franco 1|2655-231|Ericeira||||al
+BAREFOOT GUESTHOUSE ERICEIRA|mh|||Estrada Estrada Ribeira D'Ilhas 67|2640-051|Santo Isidoro||||al
+OLIVA HOME ERICEIRA|mh|||Praceta Abadia 3|2655-432|Ericeira||||al
+Mellowmove|mh|||Rua Principal 4|2640-206|Encarnação||||al
+Maré Guesthouse|mh|||Largo Largo Fonte do Cabo 3|2655-284|Ericeira||||al
+Tawny's Ericeira Beach Apartment|mh|||Rua Eduardo Henriques Pereira 1 2º A|2655-267|Ericeira||||al
+Palácio dos Marqueses|mh|||Rua do Castelo 9|2640-468|Mafra||||al
+Casa Lemon Tree|mh|||Rua dos Marquinhos 13|2655-448|Ericeira||||al
+SURF HOUSE|mh|||Rua Rui Arsénio 19|2655-505|Mafra||||al
+Cangalho Village House Premium|mh|||Estrada da Vermoeira 3|2665-006|União das freguesias de Azueira e Sobral da Abelheira||||al
+CASA NABIA|mh|||Estrada DE RIBEIRA D´ILHAS 88|2640-051|Santo Isidoro||||al
+O House|mh|||Travessa do Desvio 6|2655-457|Ericeira||||al
+Rapturecamps Ericeira - Surf Villa|ah|||Estrada da Praia dos Coxos 21|2640-014|Mafra||||al
+Nana House Ericeira|mh|||Rua Pôr do Sol 4|2640-067|Encarnação||||al
+CASA DOS CUCOS|mh|||Rua Provedor Jorge Fialho 18|2655-298|Ericeira||||al
+DU MAR ERICEIRA|mh|||Travessa do Vale Grande 2|2655-464|Ericeira||||al
+Villa Lapax|mh|||Rua União Cultura e Desporto 3|2655-450|Ericeira||||al
+Aurora Boutique|mh|||Rua Rua da Serra 33|2655-150|Carvoeira||||al
+Board & Breeze House|mh|||Praceta Praceta das Amoras 7|2640-019|Santo Isidoro||||al
+Monte da Reserva Atlântica|mh|||Rua Rua das Bicas 8|2640-265|Encarnação||||al
+COVE Ericeira|mh|||Rua Avenida de São Sebastião N.º 32 (Moinhos do Mar - Rua 1) 1|2655-478|Ericeira||||al
+SAONE GUESTHOUSE|ah|||Rua Rua da Botelha 37|2655-133|Carvoeira||||al
+The Surf Studio - Ericeira|ap|||3ª Rua Mira Parque 2 1 132|2635-320|Ericeira|1ej|1fr|m|al

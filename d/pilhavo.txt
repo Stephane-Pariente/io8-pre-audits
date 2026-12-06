@@ -1,10 +1,11 @@
 @pilhavo|40.4|-8.9|pt|Ílhavo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Montebelo Vista Alegre Ílhavo Hotel|h|5|140|Estrada da Ponte, nº 10|3830-309|Ílhavo (São Salvador)|1gg|1ns
 Hotel Barra|h|3|64|Avenida Fernandes Lavrador, nº18|3830-748|Gafanha Da Nazaré|1vl|16n
 Hotel Ílhavo Plaza|h|4|45|Av. Mário Sacramento, nº 113|3830-052|Ílhavo (São Salvador)|1kg|1r2
 Hotel Farol|h|3|26|Largo do farol-praia da barra|3830-753|Gafanha Da Nazaré|1vj|16j
-Costa Nova Hotel|h|3|16|Rua Arrais Ança, 16|3830-455|Gafanha Da Encarnação|1mq|15m
-MyWay Kite& Surf - Hotel Jardim Oudinot|h|1|10|Forte da Barra|3830-565|Gafanha Da Nazaré|1vy|1an
+Costa Nova Hotel|h|3|16|Rua Arrais Ança, 16|3830-455|Gafanha Da Encarnação|1mq|15m|
+MyWay Kite& Surf - Hotel Jardim Oudinot|h|1|10|Forte da Barra|3830-565|Gafanha Da Nazaré|1vy|1an|
 Almaa da Ria|cc||9|Rua Roberto Ivens,2, Gafanha da Nazaré|3830-356|Gafanha Da Nazaré|1qs|1mm
 Casa da Ria - Turismo Rural|cc||3|Casa da Ria - Rua da Barca|3830-005|Ílhavo (São Salvador)|1g1|1lg
 Hotel Azevedo|h||||||1mq|15n|o
@@ -14,3 +15,25 @@ Tropicalia|mh||||||1uu|16j|o
 Estrela Lake|cp|||Rua Tomé de Barros Queirós nº 103|3830-252|Ílhavo (São Salvador)|1gq|1z1|m
 Parque de Campismo Municipal da Praia da Barra|cp|3||Rua Diogo Cão, 125, Praia da Barra|3830-772|Gafanha Da Nazaré|1uf|17f|m
 Parque de Campismo da Costa Nova|cp|3||Av. José Estevão|3830-453|Gafanha Da Encarnação|1jh|14z|m
+RIVERA|mh|||Rua Professora Maria da Luz Carlos 27|3830-715|Gafanha da Nazaré|1uh|1h6||al
+VARANDAS DA RIA|mh|||Avenida José Estevão 222|3830-453|Ílhavo (São Salvador)|1g2|1lg||al
+Margarita´s Ville|mh|||1ª Rua Avenida José Estevão 256|3830-453|Gafanha da Encarnação|1m9|15w||al
+HOUSE BARRA BEACH|mh|||Beco Beco Patas 2|3830-751|Gafanha da Nazaré|1v5|16c||al
+GALERA|mh|||Avenida Avenida Manuel da Maia 5 2º|3830-051|Ílhavo (São Salvador)||||al
+COSTA NOVA SURF HOUSE|mh|||Rua Rua Fonte 92|3830-472|Gafanha da Encarnação|1qm|1bu||al
+CASA DOS PINGOS DE MEL|mh|||Rua Rua Dom Manuel Trindade Salgueiro 250-252|3830-655|Gafanha da Nazaré||||al
+PÁTIO DOS VASINHOS|mh|||Rua Rua Grande Banco 12|3830-163|Ílhavo (São Salvador)||||al
+RIBEIRO'S HOUSE|mh|||Rua Rua Gago Coutinho 194 R/C|3830-669|Gafanha da Nazaré||||al
+Casa Sampaio e Melo|mh|||Rua Rua Diogo Cão 75|3830-772|Gafanha da Nazaré||||al
+SECRET GARDEN|ah|||Viela Viela Pinta 11|3830-240|Ílhavo (São Salvador)||||al
+HENRIQUETA MAIA SUITS|mh|||Rua Rua Santo António 34|3830-153|Ílhavo (São Salvador)||||al
+DE FRENTE PARA O MAR - ALOJAMENTO LOCAL|mh|||Avenida Avenida José Estêvão 3|3830-453|Gafanha da Encarnação||||al
+Curtido House Suits|mh|||Rua Curtido de Cima 28|3830-162|Ílhavo (São Salvador)||||al
+Alojamento de Ílhavo|mh|||Rua João de Deus 17|3830-201|Ílhavo (São Salvador)||||al
+1.4.5 TOWNHOUSE|mh|||Rua Arcebispo Pereira Bilhano 145|3830-111|Ílhavo (São Salvador)||||al
+KATEKERO|mh|||Avenida da Bela Vista 182 B|3830-451|Gafanha da Encarnação||||al
+PENSÃO MODERNA|ah|||Rua Mestre Mónica 53/55|3830-702|Gafanha da Nazaré||||al
+RIAENCONTROS|mh|||Rua do Moinho 38|3830-416|Gafanha do Carmo||||al
+Casa da Betinha|mh|||Rua Conselheiro Cunha e Sousa 14|3830-124|Ílhavo (São Salvador)||||al
+BookStay Sto António Suites Ílhavo|mh|||Rua de Santo António 58|3830-153|Ílhavo (São Salvador)||||al
+PENSÃO JOSÉ DAS HORTAS|ap|||Avenida José Estevão 288 1 A|3830-453|Gafanha da Encarnação|1mt|15p|m|al

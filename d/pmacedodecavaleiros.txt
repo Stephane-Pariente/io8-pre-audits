@@ -1,4 +1,5 @@
 @pmacedodecavaleiros|41.4|-7.1|pt|Macedo de Cavaleiros
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Alendouro|h|2|24|Avenida Dom Nuno Álvares Pereira 28|5340-202|Macedo De Cavaleiros|11o|13d
 Hotel Muchacho|h|2|21|Rua Pereira Charula, n.º 29|5340-278|Macedo De Cavaleiros|123|121
 Geonature|at|3|10|Rua da Cooperativa, nº1|5340-290|Macedo De Cavaleiros|132|10x
@@ -24,9 +25,72 @@ Casa Mãe|cc||3|Rua do Outeiro, 4|5340-400|Salselas|16c|1r2
 Casa do Pombal - Casas de Campo de Podence|cc||1|Rua de Lamadona nº 9|5340-392|União Das Freguesias De Podence E Santa Combinha|1hc|1c4
 Casa de Retiro Convento de Nossa Senhora de Balsamão|mh||||||ko|1vu|o
 Casa do Doutor Gonçalves|mh||||||166|1rt|o
-Residencial Capitólio|mo||||||16f|14v|o
-Residencial Dona Antónia|mh||||||12b|123|o
-Residencial Marisol|h|||Bairro da Suécia 29|||15h|14s|o
-Residencial Panorama|h||||||1de|16k|o
+Residencial Capitólio|mh||||||16f|14v|o
+Residencial Dona Antónia|ap||||||12b|123|o
+Residencial Marisol|mr|||Bairro da Suécia 29|||15h|14s|o
+Residencial Panorama|mh||||||1de|16k|o
 EcoPark Azibo|ch|||Núcleo de Salselas 5340 - 400 Salselas Macedo de Cavaleiros Portugal|||18g|1ok|mo
 Monte do Azibo|cp|||Lugar de Vale Pereiro|5340-392|União Das Freguesias De Podence E Santa Combinha|1ie|1g6|m
+RESTAURANTE RESIDENCIAL AZIBO LDA|mh|||Estrada Nacional CRUZAMENTO DO AZIBO|5340-392|União das freguesias de Podence e Santa Combinha|1hm|1fe||al
+HOSTEL MONTANHA|ah|||Zona ECOPARK AZIBO|5340-400|Salselas|18d|1on||al
+JOÃO MANUEL SALDANHA|mh|||Rua COMENDADOR COSTA PEREIRA 15|5340-380|Peredo|82|1s2||al
+A QUINTINHA DO RAPOSO|mh|||1ª Rua PRINCIPAL 81|5340-022|Macedo de Cavaleiros|19i|12r||al
+BALSAMÃO AL|mh|||Rua  Chacim 0 0 0|5340-091|Chacim|kl|1vn||al
+Quinta do Recife|mh|||Rua da Corredoura - Quinta do Recife 10|5340-092|Chacim|ii|1ip||al
+BHB - Boutique House|mh|||Praça Agostinho Valente 4|5340-223|Macedo de Cavaleiros|12c|12b||al
+ESCOLHA FELIZ|mh|||Rua da Ribeirinha 26 r/c x|5340-292|Vale de Prados|16e|14s||al
+Casa Amarela|mr|||Rua Rua 13 de Maio 11 - -|5340-500|Vilarinho de Agrochão|24a|b7|m|al
+Casa da Ávo Maria|mr|||1ª Rua Central 53 A|5340-392|União das freguesias de Podence e Santa Combinha|1h8|1bw|m|al
+MOFREITA TURISMO|mr|||1ª Rua RUA DA CEGONHA 10|5340-153|Grijó|w6|z3|m|al
+QUINTA DO AZIBO|mr|||Rua RUA DOS BARREIROS|5340-392|União das freguesias de Podence e Santa Combinha|1h3|1eb|m|al
+casa do pai Tonho|mr|||1ª Travessa Rua de Sta Rita 01|5340-392|União das freguesias de Podence e Santa Combinha|1gz|1bt|m|al
+LUÍS JOSÉ PEREIRA COELHO|mr|||Rua Rua Comendador C. Pereira 58|5340-380|Peredo|7o|1s1|m|al
+MOAGEM JOÃO DO PADRE|ap|||Rua Rua Porto|5340-392|União das freguesias de Podence e Santa Combinha|1g1|1bg|m|al
+SOLAR DAS ARCAS|mr|||Rua RUA S.CAETANO 2|5340-031|Arcas|1w7|i7|m|al
+VIVENDA DA MINA|ap|||Rua SANTO AMARO 4|5340-081|União das freguesias de Castelãos e Vilar do Monte|x7|19u|m|al
+JOSÉ DIAMANTINO RODRIGUES|mr|||Rua RUA DA PENEDA 3-B|5340-410|União das freguesias de Podence e Santa Combinha|1cz|1m2|m|al
+Quinta Bela Vista do Azibo|mr|||Zona Lugar de Vale Pereiro|5340-392|União das freguesias de Podence e Santa Combinha|1hx|1ex|m|al
+Alojamento Local "O Granjo"|ap|||Rua PADRÃO NORTE|5340-308|Macedo de Cavaleiros|11x|143|m|al
+Casa Vale de Azibo|mr|||Rua Rua Caminho de Macedo 10|5340-482|Vale de Prados|157|161|m|al
+CARLOS PIRES|ap|||1ª Rua PADRE MANUEL FARIA 8 2º DTº|5340-125|Macedo de Cavaleiros|12e|12x|m|al
+MARIA ELISABETE ROSA DOS SANTOS LOUZADA|ap|||1ª Rua BOMBEIROS VOLUNTARIOS - EDIFICIO JARDIM DO SOL  1º ESQº|5340-236|Macedo de Cavaleiros|12s|11h|m|al
+MARIA VIRGINIA LOPES SEABRA|mr|||Rua RUA CANDIDO AFONSO 14|5340-250|Macedo de Cavaleiros|12w|132|m|al
+Casa do Terreiro|mr|||Rua Rua Terreiro 3|5340-021|Amendoeira|194|vh|m|al
+Canto do Olival|ap|||Rua Joaquim Oliveira 2 2|5340-202|Macedo de Cavaleiros|115|13o|m|al
+Casa "Ti Correia"|mr|||Rua El Rei D. Dinis  2|5340-482|Vale de Prados|169|18r|m|al
+AL Joaquim do Norte|mr|||1ª Rua Rua do Porto 20|5340-392|União das freguesias de Podence e Santa Combinha|1fm|1ab|m|al
+Casa da Bia|mr|||Rua do Linhar  9|5340-392|União das freguesias de Podence e Santa Combinha|1h6|1c0|m|al
+Casa do Padrão|mr|||Rua Nova do padrão 7|5340-531|Macedo de Cavaleiros|11w|13y|m|al
+Vivenda das Flores|qt|||Avenida Infante Dom Henrique 22|5340-204|Macedo de Cavaleiros|12z|128|m|al
+Casa do Luzio|mr|||Rua Rua Castanheira 48|5340-322|Macedo de Cavaleiros|13p|yp|m|al
+"A Choupana" - Quinta da Carvoiça|mr|||Estrada Nacional Estrada Nacional 216 34|5340-422|Sezulfe|18g|rm|m|al
+O PALHEIRO DO AZIBO|mr|||Rua Rua Tapada 2|5340-410|União das freguesias de Podence e Santa Combinha|1da|1mf|m|al
+Quinta do Adil|mr|||Rua Rua Adil 10|5340-022|Amendoeira|1a9|11q|m|al
+Small Town Studio|ap|||Rua Rua Camilo Pessanha 20 2 direito|5340-254|Macedo de Cavaleiros|11d|10f|m|al
+Redondo 1|ap|||Rua Rua Mercado 2 2|5340-246|Macedo de Cavaleiros|12j|12v|m|al
+Casa do Serradouro|mr|||Rua Rua Serradouro 6|5340-392|União das freguesias de Podence e Santa Combinha|1h1|1bq|m|al
+CASINHA DE NOGUEIRINHA|mr|||Rua Rua Principal 24|5340-290|Macedo de Cavaleiros|17d|13n|m|al
+Casa da Barreira|mr|||Travessa Travessa Jesuitas 4|5340-490|União das freguesias de Castelãos e Vilar do Monte|t2|164|m|al
+Casa da Sofia|mr|||Rua do Bairro 10|5340-422|Sezulfe|17q|r2|m|al
+Alojamento Local Quinta dos Carvalhos|mr|||Estrada Nacional Estrada Nacional 206|5340-500|Vilarinho de Agrochão|275|9m|m|al
+Casa da Aldeia|mr|||Rua Rua Padre Bernardino 8|5340-470|Vale da Porca|142|1jt|m|al
+Casa da Fonte|mr|||Bairro Bairro Cima|5340-180|Lamas|1gy|15n|m|al
+Casa do Canto|mr|||Rua Rua Principal 16|5340-431|União das freguesias de Espadanedo, Edroso, Murçós e Soutelo Mourisco|27v|1fv|m|al
+Eiras House|mr|||Rua Rua Principal 28|5340-410|União das freguesias de Podence e Santa Combinha|1d6|1md|m|al
+casa do Porfírio|mr|||Rua Rua Padre Bernardino 5|5340-470|Vale da Porca|143|1jt|m|al
+Casa da Imperatriz|mr|||Rua Rua Padre Bernardino 7|5340-470|Vale da Porca|143|1jt|m|al
+Casa das Eiras|ap|||Rua Rua Pereira Charula ( Praça das Eiras ) 161 2|5340-278|Macedo de Cavaleiros|11y|11u|m|al
+Passadiço|mr|||Rua Rua São Caetano 2|5340-031|Arcas|1w8|i7|m|al
+Casa da Eirinha - Azibo|mr|||Beco Beco Fundo do Povo 4|5340-022|Amendoeira|1a5|10q|m|al
+CASA DO ENTRUDO|mr|||Rua Porto 3|5340-392|União das freguesias de Podence e Santa Combinha|1g3|1bi|m|al
+Casa do Ferreiro|mr|||Largo Igreja|5340-180|Lamas|1gt|15f|m|al
+Eva e Eduardo|mr|||Avenida Eça de Queirós 20 1|5340-203|Macedo de Cavaleiros|11e|13z|m|al
+CASA VALENTE|mr|||Rua Combatentes da Grande Guerra 30|5340-327|Macedo de Cavaleiros|12r|xk|m|al
+Quinta das Flores|mr|||Estrada Municipal 31|5340-422|Sezulfe|18d|qv|m|al
+Casa da Pedra|mr|||Rua Escola 6|5340-290|Macedo de Cavaleiros|17l|13r|m|al
+Recanto Transmontano|mr|||Rua da Castanheira 79|5340-322|Macedo de Cavaleiros|12r|xz|m|al
+ALOJAMENTO LOCAL AFONSO|ap|||Rua Álvaro de Castro 17 RCH  TRÁS|5340-231|Macedo de Cavaleiros|13a|12p|m|al
+ALOJAMENTOS AZIBEIRO|mr|||Rua São Roque 4|5340-391|União das freguesias de Podence e Santa Combinha|1jw|1hu|m|al
+A&B Apartments - A|ap|||Rua Frei Casimiro 6 1|5340-270|Macedo de Cavaleiros|12f|11m|m|al
+CASA VINHAS|mr|||Rua Dona Ester Leal 3 1º|5340-250|Macedo de Cavaleiros|12t|133|m|al
+A CASA DO VEIGA|mr|||Rua Prado Saldonha 2|5340-380|Amendoeira|1av|11v|m|al

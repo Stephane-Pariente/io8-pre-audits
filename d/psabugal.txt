@@ -1,4 +1,5 @@
 @psabugal|40.2|-7.2|pt|Sabugal
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 RaiHotel|h|3|51|Largo do Cinema, nº9|6320-455|União Das Freguesias Do Sabugal E Aldeia De Santo António|15m|ut
 Cró Hotel Rural|hr|4|30|Estrada Nacional 324, Km 123|6320-261|Rapoula Do Côa|1v9|177
 In Bulla - Country & Wellness|cc||8|Rua do Chafariz n. 8|6320-523|União Das Freguesias De Seixo Do Côa E Vale Longo|20s|1bi
@@ -32,3 +33,13 @@ Hotel Pelicano|h||||||1hi|23g|o
 Sol Rio|h|||Avenida Infante Dom Henrique|||163|sz|o
 Solar Rubina|mh||||||12k|-li|o
 Parque de Lazer e Autocaravanismo - Parque dos Templários de Vila do Touro|cp|||Rua do Campo de Futebol|6320-592|Vila Do Touro|1mu|qa|m
+Casa das Almas|mh|||Travessa Pelourinho 3|6320-536|Sortelha|zr|-49||al
+Casa do Chafariz|mh|||Avenida Avenida Escolas 26|6320-601|União das freguesias de Aldeia da Ribeira, Vilar Maior e Badamalos||||al
+Malcata Naturalmente Alojamento|ah|||1ª Rua Cabeço 42|6320-181|Malcata||||al
+Routecôa, Turismo em Espaço Rural Unipessoal, Lda|qt|||Quinta Vale Furtados|6320-261|Rapoula do Côa|1rz|1bs|m|al
+Casa do Avô|mr|||Calçada Calçada Antão|6320-536|Sortelha|107|-31|m|al
+Mon Château au Sabugal|mr|||Rua Rua Cândido dos Reis 3|6320-358|União das freguesias do Sabugal e Aldeia de Santo António|165|ud|m|al
+Casa da Lomba|mr|||Rua Rua da Fonte de Cima 3|6320-171|União das freguesias de Pousafoles do Bispo, Pena Lobo e Lomba|1kh|a1|m|al
+Casa das Camélias|mr|||2ª Rua de Baixo 15|6320-181|Malcata|rf|106|m|al
+Moinho do Ti Zé Ricardo|mr|||Rua Rua do Moinho 5|6320-052|União das freguesias do Sabugal e Aldeia de Santo António|15r|sq|m|al
+Casa da Azenha|mr|||Rua Rua do Meio 5|6320-531|Sortelha|10x|-86|m|al

@@ -1,4 +1,5 @@
 @pvaledecambra|40.7|-8.5|pt|Vale de Cambra
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Quinta Progresso|h|4|15|MACIEIRA A VELHA|3730-289|Macieira De Cambra|147|xm
 Hotel Solar das Laranjeiras|h|2|12|Solar das Laranjeiras|3730-307|Macieira De Cambra|156|ya
 Trebinatur Lda.|cc||9|Trebilhadouro-Rôge|3730-309|Roge|1ak|184
@@ -16,3 +17,7 @@ Traços d'Outrora - Casa Matilde|cc||1|Lugar de Trebilhadouro|3730-376|Roge|1ai|
 Casa da Giesta|mh|||Rua Ponte do Castelo 101|||15x|14t|o
 VistaFreita|mh|||Rua da Freita|||1hq|1ep|o
 Casa de Coelhosa|ap||||||12j|r8|mo
+PENSÃO SUISSA|mh|||Rua Rua Cruz de São Domingos|3730-302|Macieira de Cambra||||al
+Pensio Bastos|mh|||Rua Rua Comendador Luís Bernardo Almeida|3730-252|Cepelos||||al
+Hospedagem Casa das Regadas|mh|||1ª Rua do Hospital|3730-250|União das freguesias de Vila Chã, Codal e Vila Cova de Perrinho||||al
+Casa do Outeiro|mr|||Rua Rua Crasto 320|3730-176|Junqueira|xi|1fw|m|al

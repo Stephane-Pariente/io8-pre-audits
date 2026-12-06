@@ -1,4 +1,5 @@
 @pviladobispo|36.9|-9.1|pt|Vila do Bispo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Memmo Baleeira Hotel|h|4|123|Vila de Sagres|8650-357|Sagres|ur|1at
 Apartamentos Turísticos The View|at|4|55|Corgos, Salema, Lt. 77|8650-190|Budens|19z|22u
 Navigator|ha|3|55|Rua Infante D.Henrique|8650-381|Sagres|tq|19t
@@ -6,7 +7,7 @@ Pousada do Infante|po||51|Ponta da Atalaia|8650-385|Sagres|tf|1a8
 Hotel Praia do Burgau|h|3|43|Rua da Fortaleza|8650-111|Luz|1c3|2iz
 Sagres Time Apartamentos|at|4|40|RUA DA TAIPA S/N|8650-364|Sagres|v9|19c
 Hotel Martinhal|h|5|37|Quinta do Martinhal, Apartado 54, Sagres|8650-330|Sagres|xq|1cq
-Salema Beach Hotel|h|3|32|Rua 28 de Janeiro|8650-200|Budens|1a3|24e
+Salema Beach Hotel|h|3|32|Rua 28 de Janeiro|8650-200|Budens|1a3|24e|
 Apartamentos Turísticos Bay View Village|at|4|28|Quinta do Martinhal, Lote 98, Sagres, Vila do Bispo|8650-330|Sagres|yu|1d2
 Pontalaia Apartamentos Turísticos|at|4|24|Rua Infante D. Henrique|8650-381|Sagres|ts|1a1
 Sagres Surf Lodge|h|2|23|Rua Patrão António Faustino|8650-385|Sagres|u5|19v
@@ -15,18 +16,18 @@ Apartamentos Turísticos Tonel|at|3|18|Rua do Tonel|8650-376|Sagres|ua|16v
 Salema Beach Village|al|4|114|Cerro da Ermida, Praia da Salema|8650-193|Budens|1ah|234
 Aldeamento Turistico Martinhal Village|al|5|104|Quinta do Martinhal, Lote 99, Sagres|8650-330|Sagres|yd|1cp
 Aldeia da Pedralva|cc||38|Rua de Baixo - Aldeia da Pedralva|8650-401|Vila Do Bispo E Raposeira|1ux|1u0
-Mareta Beach|h|3|18||||tq|17z|o
+Mareta Beach|mh|3|18||||tq|17z|o
 Monte Bagão|ag||11|Monte Bagão - Caminho dos Montes - Vila do Bispo|8650-376|Vila Do Bispo E Raposeira|1a9|17e
 Pure Flor de Esteva B&B|mh||10|Rua São Gonçalo de Lagos 3|8650-417||1ep|1hc|o
 Nook|cc||7|Casinha do Antão e Cerro Gordo|8650-437|Vila Do Bispo E Raposeira|1az|18w
 Monte do Cascalhar|cc||6|Monte Cascalhar|8650-442|Vila Do Bispo E Raposeira|1b1|1g2
-Blacksheep Sagres|mh||5|ESTRADA NAC.268 S/N|8650-366||vo|180|o
+Blacksheep Sagres|ah||5|ESTRADA NAC.268 S/N|8650-366||vo|180|o
 Monte de Santo António - Agro-turismo|ag||5|Monte de Santo António - Charruada - Vila do Bispo|8650-376|Vila Do Bispo E Raposeira|198|18x
 Laurus - Charming House|cc||4|Rossio Eiras|8650-310|Vila Do Bispo E Raposeira|1ek|1mc
 A Maré|h||||||1a9|24g|o
-Aldeia Caiçara Surf House|ah||||||wv|17g|o
+Aldeia Caiçara Surf House|mh||||||wv|17g|o
 Aloha Burgau Guesthouse|ah||||||1cq|2jm|o
-Apartamentos Atalaia|h||||||uf|19r|o
+Apartamentos Atalaia|mh||||||uf|19r|o
 Aparthotel Don Tenório|h||||||vo|189|o
 Casa Grande|mh|||Rua Principal|||1cf|2in|o
 Casa Grilo|mh||||||vc|1a2|o
@@ -41,7 +42,7 @@ Goodfeeling Hostel|ah||||||1et|1lw|o
 Hostel on the Hill|ah||||||1a4|1qq|o
 Mira Fortaleza|mh||||||tw|17g|o
 Pura Vida Divehouse|ah||||||uz|1aj|o
-Pure Fonte Velha B&B|ah|||Rua 25 de Abril 13|8650-428||1ej|1gm|o
+Pure Fonte Velha B&B|mh|||Rua 25 de Abril 13|8650-428||1ej|1gm|o
 Pure Surf Lodge|ah||||||179|1nl|o
 Quartos Maria Clara|mh|||Rua Comandante Matoso 8650-357|||uc|1aa|o
 Residência Quinta do Poço|mh|||N268|8650-375||wt|18k|o
@@ -69,3 +70,153 @@ Quinta da liberdade|ap|||Estrada do Burgau 808d|8600 119||1dy|2mm|mo
 Residencia A Palmeira|ap|||Rua Comandante Matoso|||ua|19o|mo
 Salema Eco Camp  Surf&Nature|cp|3||Praia da Salema|8650-196|Budens|1bu|22x|m
 Vilas Mimosa|ch||||||yp|1br|mo
+Funride|ah|||Zona do Penedo Branco|8650-282|Vila do Bispo e Raposeira||||al
+Casa Sousa|mh|||Avenida do Infante D. Henrique|8650-355|Sagres||||al
+Mareta View Boutique Bed and Breakfast|mh|||Zona Mareta de Beber|8650-000|Vila do Bispo e Raposeira||||al
+Vila Girasol|mh|||Quinta da Fortaleza - Lote 40|8650-210|Vila do Bispo e Raposeira||||al
+Casa Azul Sagres|mh|||Rua Dom Sebastião|8650-341|Sagres||||al
+Outsite Sagres|mh|||Rua Pedra da Bala|8650-386|Sagres||||al
+International Surf Camp|mh|||Rua Cercas Velhas|8650-365|Sagres||||al
+Casa Ingrina Sol|mh|||Estrada Municipal 1257 Lote 8|8650-286|Vila do Bispo e Raposeira||||al
+Surlodge Portugal|mh|||Urbanização Ingrina Sol Lote 6|8650-281|Vila do Bispo e Raposeira||||al
+Casa da Estrela|mh|||Rua Fortaleza 12 1º|8650-111|Budens||||al
+Sol E Mar|mh|||Rua Rua da Bela Vista 9|8650-198|Budens||||al
+Casa Felicidade|mh|||Rua Jaime Conde|8650-382|Sagres||||al
+Vivenda As Duas Filhas|mh|||Rua Alto das Cercas|8650-365|Sagres||||al
+Good Feeling|ah|||Zona Sítio Eiras de Cima|8650-282|Vila do Bispo e Raposeira||||al
+Mar Azul|mh|||Urbanização Lematur|8650-190|Budens||||al
+Casa da Anita|mh|||Bairro Bairro Liberdade 80|8650-350|Sagres||||al
+Casa Boa Vista|mh|||Rua Rua Principal 21 1.º|8650-117|Budens||||al
+Sunshine Guesthouse|mh|||Rua Rua Pedra Negra 12|8650-362|Sagres||||al
+Sagres|mh|||Rua Rua Roça da Veiga Lote 8|8650-387|Sagres||||al
+MC Suites Burgau|mh|||Rua Rua Fortaleza 12|8650-111|Budens||||al
+Casa Mateus|mh|||Travessa Travessa Felizardo Mateus 13|8650-132|Budens||||al
+casa Ribeiro|mh|||Rua Rua Pescadores 83|8650-199|Budens||||al
+Casa Gigi|mh|||Bairro Bairro Liberdade 60 - lote  1º andar|8650-350|Sagres||||al
+Casa Luana|mh|||Urbanização Roça da Veiga Lote 6|8650-387|Sagres||||al
+Vivenda Rio|mh|||Rua Rua Escolas das Cercas Velhas|8650-366|Sagres||||al
+Casa Santa Maria do Cabo|mh|||Rua Rua 25 de Abril 8|8650-428|Vila do Bispo e Raposeira||||al
+Casinhas da Figueira|mh|||Rua Rua Rossio 8|8650-172|Budens||||al
+Casa Repolho|mh|||Rua Rua Pescadores 77|8650-199|Budens||||al
+Alojamento Oceanus|mh|||Rua Rua Comandante Matoso Fracção C 1º Esq.|8650-357|Sagres||||al
+Villa Sundays|mh|||Rua  de Baixo|8650-401|Vila do Bispo e Raposeira||||al
+Casa Bela|mh|||Rua Rua Poço|8650-375|Sagres||||al
+Guesthouse Peixinho - Casa Nana|mh|||Rua Rua Principal 19|8650-117|Budens||||al
+Algarve Surf Hostel Sagres|ah|||Rua Rua Roça da Veiga|8650-387|Sagres||||al
+Sagres Zen House|mh|||Rua Rua Bica|8650-358|Sagres||||al
+Casa Biota|mh|||Rua Rua Taipa r/c|8650-364|Sagres|vq|19o||al
+A Casa Grande|mh|||Rua Rua José Cardoso 18|8650-424|Vila do Bispo e Raposeira||||al
+Casa dos Arcos|mh|||Rua Rua 28 de Janeiro|8650-200|Budens||||al
+Villa Cercado|mh|||Estrada Nacional Estrada Nacional 268|8650-355|Sagres||||al
+Wave Garden Sagres|mh|||Rua Rua Botelha|8650-359|Sagres||||al
+Casa Ziggy|mh|||Zona Charneca|8650-166|Budens||||al
+Romantik Villa|mh|||Urbanização Urbanização Beach Villas M5|8650-191|Budens||||al
+Local Guesthouse|mh|||Rua Rua Roça da Veiga|8650-387|Sagres||||al
+Alegria 6|mh|||Rua Rua da Alegria 6|8650-197|Budens||||al
+Colina dos Sonhos|mh|||Zona Colina dos Sonhos, Montenovo|8650-117|Budens||||al
+Casa Pulpo|mh|||Zona Sargaçal|8650-282|Vila do Bispo e Raposeira||||al
+Al-Gharb|mh|||Rua Rua Pocinho 2|8650-296|Vila do Bispo e Raposeira||||al
+Casa Silva|mh|||Rua Rua Agrícola 12 r/c|8650-108|Budens||||al
+Monte das Eiras|mh|||Zona Zona Industrial de Vila do Bispo 10|8650-405|Vila do Bispo e Raposeira||||al
+Ar de Mar - Fonte|mh|||Rua Rua da Fonte  6|8650-414|Vila do Bispo e Raposeira||||al
+Rua da Fortaleza, 14|mh|||Rua da Fortaleza|8650-111|Budens||||al
+ArdMar - Ribeira|mh|||Rua Rua Ribeira do Poço  19|8650-426|Vila do Bispo e Raposeira||||al
+Burgau 125|mh|||Zona  Almasdaninhas|8650-040|Budens|1gy|2ga||al
+Vila Mareta|mh|||Rua Rua José Luís Lote 3 Fracção B|8650-361|Sagres||||al
+Maria|mh|||Rua Rua Comandante Matoso|8650-357|Sagres||||al
+Casa Oliveirinha|mh|||Rua Rua Poço|8650-375|Sagres||||al
+Villa Marina|mh|||Rua Rua Bela Vista 7|8650-198|Budens||||al
+Boho Bispo|mh|||Rua Rua 1º de Maio 10|8650-425|Vila do Bispo e Raposeira||||al
+Casa d'Amélia|mh|||Rua Rua Carlos Luís Correia Matoso 11 r/c|8650-411|Vila do Bispo e Raposeira||||al
+Aroma di Casa|mh|||Urbanização Urbanização Beach Villas, Fração D3 36 R/C|8650-191|Budens||||al
+Casa Oceano - Mar à Vista|mh|||Zona  Hortas do Tabual  1º|8650-281|Vila do Bispo e Raposeira||||al
+Jellyfish Guesthouse|mh|||Bairro Bairro Liberdade, Lote 17 43|8650-350|Sagres|u7|197||al
+Lemontree Eco Surfhouse|mh|||Rua Rua São Vicente|8650-370|Sagres||||al
+AmarSagres|mh|||Rua Rua Descobrimentos|8650-332|Sagres||||al
+Serenidade|mh|||Urbanização Urbanização Beach Villas Porta 29 3.º|8650-191|Budens||||al
+Amazing View|mh|||Urbanização Urbanização Beach Villas Fração M3 3º 45|8650-191|Budens||||al
+Casa dos Avós|mh|||Rua Rua Nossa Senhora Graça S/N|8650-369|Sagres||||al
+OFF THE HOOK|mh|||Rua Rua Cercas|8650-365|Sagres||||al
+SAGRESNATURA- UNIPESSOAL, LDª|ah|||Rua Mestre António Galhardo|8650-387|Sagres||||al
+Casa Budanis|mh|||Rua Rua Praça 9|8650-068|Budens||||al
+Vilamar|mh|||Largo Liberdade 1|8650-195|Budens||||al
+The Lighthouse|ah|||Rua Botelha|8650-359|Sagres||||al
+Casa Sarguito|mh|||Bairro A Liberdade 10|8650-350|Barão de São Miguel||||al
+Casa de Viegas|mh|||Rua Alto das Cercas|8650-355|Sagres||||al
+Barrancão|mh|||Zona Barrancão|8650-041|Budens||||al
+Moinho Calmo|mh|||Rua dos Moinhos|8650-422|Vila do Bispo e Raposeira||||al
+Orange|mh|||Bairro da Liberdade 32|8650-350|Sagres||||al
+Monte Loureiro|mh|||Estrada Municipal da Parra|8650-003|Barão de São Miguel||||al
+Apartamentos do Sul|mh|||Rua Capitão Viegas 21|8650-410|Vila do Bispo e Raposeira||||al
+Harmonia|mh|||Urbanização Salema, Beach Club 21 3 Bloco 4|8650-191|Vila do Bispo e Raposeira||||al
+Salema View|mh|||Estrada Joaquim Correia Lopes Lote 2|8650-194|Budens||||al
+Casa Maluka|mh|||Avenida Comandante Matoso|8650-357|Sagres||||al
+Casa La Isla|mh|||Rua Roça da Veiga|8650-387|Sagres||||al
+The Windmill|mh|||Largo do Povo|8650-157|Budens||||al
+Villa Bong|mh|||Rua Barranco das Casas 2760|8650-401|Vila do Bispo e Raposeira||||al
+Vila Sereia|mh|||Zona Sítio do Barrudo cp 523|8650-406|Vila do Bispo e Raposeira||||al
+Vila Andorinha 93|mr|||Urbanização das Furnas Lt 93|8650-035|Barão de São Miguel|1ia|2dt|m|al
+Villa Amendoeira 163|mr|||Urbanização Quinta das Furnas 163|8650-035|Barão de São Miguel|1ix|2dm|m|al
+Quinta das Figueiras|mr|||Zona Figueiral|8650-000|Budens|1bb|21l|m|al
+Vila Pinheiro 115|mr|||Urbanização das Furnas - Lt 115|8650-035|Barão de São Miguel|1ik|2dn|m|al
+Vila Mimosa 130|mr|||Urbanização das Furnas - Lt 1130|8650-035|Barão de São Miguel|1ia|2cy|m|al
+LOTE 77|mr|||Quinta do Martinhal - Lote 77|8650-391|Sagres|ya|1d8|m|al
+The Hedges|mr|||Urbanização das Furnas - Lote 169|8650-035|Barão de São Miguel|1j2|2dd|m|al
+Lote 159|mr|||Urbanização Quinta das Furnas 159|8650-035|Barão de São Miguel|1iy|2dj|m|al
+Lote 7|mr|||Quinta do Martinhal - Lote 7|8650-391|Sagres|y6|1bm|m|al
+Villa 3|mr|||Quinta do Martinhal - Lote 3|8650-391|Sagres|yf|1be|m|al
+Vila Carlota|mr|||Quinta do Martinhal - Lote 32|8650-391|Sagres|xz|1bv|m|al
+Villa 1|mr|||Quinta do Martinhal - Lote 1|8650-391|Sagres|yj|1b9|m|al
+Vila 10|mr|||Quinta do Martinhal - Lote 10|8650-343|Sagres|xx|1be|m|al
+Vila Mimosa n.º 13|ap|||Quinta do Martinhal - Lote 95|8650-000|Sagres|yr|1bs|m|al
+Vila 73|mr|||Quinta das Furnas . Lote 73|8650-035|Barão de São Miguel|1ib|2em|m|al
+Vila 146|qt|||Quinta das Furnas . Lote 146|8650-035|Barão de São Miguel|1il|2d9|m|al
+Villa 90|mr|||Quinta do Martinhal - Lote 90|8650-393|Sagres|yc|1c7|m|al
+Villa 8|mr|||Quinta do Martinhal - Lote 8|8650-392|Sagres|y5|1ba|m|al
+LOTE 46|mr|||Quinta do Martinhal - Lote 46|8650-393|Sagres|xx|1cd|m|al
+Parque da Floresta, 186|mr|||Aldeamento Parque da Floresta 186 - -|8650-060|Budens|1h6|210|m|al
+Villa 27|mr|||Urbanização Quinta do Martinhal 27|8650-386|Sagres|yc|1bm|m|al
+Casa da Praia|ap|||Rua Ribeira do Poço 18 1º Dto|8650-426|Vila do Bispo e Raposeira|1ed|1g9|m|al
+Vila Gemini 161|mr|||Urbanização Quinta das Furnas Lote 161|8650-035|Barão de São Miguel|1iz|2dk|m|al
+Vila Verde|mr|||Urbanização Quinta do Martinhal Lote 33|8650-343|Sagres|y0|1c0|m|al
+Vila Casuarina 148|mr|||Urbanização das Furnas - Lote 148|8650-035|Barão de São Miguel|1ik|2d6|m|al
+Casa Cortiça|mr|||Urbanização Quinta das Furnas - lote 133|8650-035|Barão de São Miguel|1if|2cz|m|al
+Vila 80|mr|||Rua Martinhal 80|8650-343|Sagres|y2|1df|m|al
+Casa da Praia|mr|||Urbanização Urbanização Quinta do Martinhal Lote 29|8650-391|Sagres|y8|1bq|m|al
+Vila Vista Azul|mr|||Urbanização Quinta do Martinhal Lote 44|8650-343|Sagres|y1|1c8|m|al
+SeaSagres - Design Villas - Fracção A|ap|||Rua Francisco Casimiro  A|8650-380|Sagres|v5|19x|m|al
+Sea View Villa|mr|||Quinta Quinta do Martinhal Lote 76|8650-343|Sagres|yd|1d8|m|al
+Ocean Blue|mr|||Urbanização Quinta do Martinhal Lote 79|8650-343|Sagres|y5|1dc|m|al
+Casas de Sagres - Casa 1|ap|||Rua Pedra da Bala Fracção A|8650-386|Sagres|x2|1b8|m|al
+Alma Verde Village|mr|||Urbanização Quinta das Furnas Lote 164|8650-035|Barão de São Miguel|1j1|2dj|m|al
+Villa Casuarina|mr|||Urbanização Quinta das Furnas Lote 150|8650-035|Barão de São Miguel|1ik|2d3|m|al
+Vila Rosa dos Ventos 166|mr|||Urbanização Quinta das Furnas Lote 166|8650-035|Barão de São Miguel|1j1|2di|m|al
+Lote 95|mr|||Quinta das Furnas Lote 95|8650-035|Barão de São Miguel|1ic|2dz|m|al
+Lote 38|mr|||Urbanização Quinta do Martinhal Lote 38|8650-392|Sagres|xt|1c0|m|al
+Villa 21|mr|||Urbanização Quinta do Martinhal Lote 21|8650-391|Sagres|yk|1bx|m|al
+Vila 145|mr|||Urbanização Quinta das Furnas Lote 145|8650-035|Barão de São Miguel|1ij|2da|m|al
+Vila Pinheiro 71|mr|||Urbanização Quinta das Furnas Lote 71|8650-035|Barão de São Miguel|1ib|2eg|m|al
+Vila Hollywood|mr|||Urbanização Quinta do Martinhal Lote 92|8650-391|Sagres|yf|1bs|m|al
+Vila Andalucia|mr|||Urbanização Quinta do Martinhal Lote 2|8650-391|Sagres|yh|1bb|m|al
+Villa 26|mr|||Urbanização Urbanização Quinta do Martinhal Lote 26|8650-391|Sagres|ye|1bj|m|al
+Urbanização Quinta das Furnas|mr|||Urbanização Quinta das Furnas Lote 126|8650-035|Barão de São Miguel|1ia|2d3|m|al
+Vila Luz 63|mr|||Urbanização Quinta das Furnas Lote 63|8650-035|Barão de São Miguel|1i2|2dv|m|al
+Vila Vicentina|mr|||Urbanização Quinta do Martinhal Lote 25|8650-343|Sagres|yi|1bg|m|al
+Vila 100|mr|||Urbanização Quinta das Furnas Lote100|8650-035|Barão de São Miguel|1if|2dx|m|al
+Vila Amendoeira 160|mr|||Urbanização Quinta das Furnas  lote 160|8650-035|Barão de São Miguel|1iv|2di|m|al
+Casa Lesellier|mr|||Urbanização Quinta do Martinhal Lote 4|8650-908|Sagres|yd|1bg|m|al
+Villa Mimosa Grande 91|mr|||Urbanização Quinta das Furnas  Lote 91|8650-035|Barão de São Miguel|1i7|2dy|m|al
+Villa Essaoueira 77|mr|||Urbanização  Quinta das Furnas Lote 77|8650-035|Barão de São Miguel|1if|2ex|m|al
+Lote 162|mr|||Urbanização  Quinta das Furnas Lote 162|8650-035|Barão de São Miguel|1iw|2dk|m|al
+Vila Mimosa 70|mr|||Urbanização  Quinta das Furnas Lote 70|8650-035|Barão de São Miguel|1i9|2ee|m|al
+Casa das Furnas|mr|||Caminho Praia das Furnas|8650-301|Vila do Bispo e Raposeira|17f|1vk|m|al
+CASA CLAJON|mr|||Parque Parque da Floresta 128|8650-060|Budens|1g0|1yb|m|al
+Casa dos Páteos|mr|||Rua Rua Bayona La Real Lote 5|8650-392|Sagres|yb|1bj|m|al
+MyVilla6.com|mr|||Parque Parque Florestal Golf de Santo António 6|8650-060|Budens|1gf|1z1|m|al
+Casa Dias|qt|||Bairro Bairro Eira Lote 3|8650-434|Vila do Bispo e Raposeira|1f2|1gd|m|al
+CASA DO TONEL|mr|||Rua Rua Escolas das Cercas Velhas|8650-366|Sagres|ux|16g|m|al
+Casa Kopp|mr|||Parque Parque Florestal Golf de Santo António 111|8650-060|Budens|1fu|211|m|al
+Casa da Alma|mr|||Parque Parque da Floresta - Vale do Poço Lote 86|8650-060|Budens|1g5|1xp|m|al
+Casa Andorinha|mr|||Rua Rua Pedra da Bala|8650-386|Sagres|v8|19m|m|al
+Casa da Ingrina|qt|||Urbanização Ingrina Sol Lote 14|8650-286|Vila do Bispo e Raposeira|17f|1ny|m|al
+Salema Family Home|mr|||Urbanização Urbanização Quinta dos Carriços Lote 22|8650-196|Budens|1cu|225|m|al

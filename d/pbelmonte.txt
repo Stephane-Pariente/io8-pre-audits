@@ -1,11 +1,25 @@
 @pbelmonte|40.2|-7.5|pt|Belmonte
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Belsol|h|3|53|Ginjal|6250-076|Belmonte|1a1|14y
 Belmonte Sinai Hotel|h|4|27|Largo de São Sebastião|6250-023|Belmonte|17p|14t
 Pousada Convento de Belmonte|po||24|Serra da Esperança|6250-064|Belmonte|13z|12p
 TheVagar - Soulful Living Mountain Suites|cc||6|Serra da Esperança, estrada nacional 345, n52,54|6250-092|Belmonte|zm|12h
 Casa dos Caseiros|mh||5|Estrada das Pereiras,|||16c|11m|o
 Casas de Santiago|ag||5|Quinta Chão do Galo|6250-117|Caria|k9|141
-Casa Rafael|mh||3|Rua dos  Bombeiros Voluntários 1|6250-056||18i|15q|o
+Casa Rafael|mr||3|Rua dos  Bombeiros Voluntários 1|6250-056||18i|15q|o
 Município De Belmonte|h|||Rua Pedro Álvares Cabral|6250-031||180|15b|o
 Quinta da Castelhana|cp|||Quinta da Castelhana|6250-118|Caria|181|15a|m
 TheVagar - Abrigos de Montanha|cp|||Estrada Nacional 345, n 52, 54 Thevagar Serra da Esperança|6250-092|Belmonte|zn|12j|m
+Altitude|mh|||1ª Rua Pedro Álvares Cabral 39|6250-085|Belmonte|17d|14s||al
+Quinta da Ribeira A.L.|mh|||Quinta Ribeira|6250-077|Belmonte|14q|1d4||al
+GPS Guarida Para Si|mh|||Caminho  Caminho|6250-082|Belmonte|16c|11n||al
+My Mother's House|mh|||Largo Largo 5 de Outubro 2|6250-025|Belmonte||||al
+Casa do Castelo|mr|||2º Largo São Tiago 17 1|6250-067|Belmonte|18b|15w|m|al
+Cantinho de Santiago|mr|||Largo S. Tiago 9|6250-048|Belmonte|18a|15v|m|al
+Lugar de Gente Feliz, Quinta do Panasco|mr|||Quinta Panasco - E.N. 345 km 15,4|6250-119|Caria|g6|zi|m|al
+Casa da Fonte Grande|ap|||Rua Fonte Grande 8 1º A|6250-011|Belmonte|18d|15j|m|al
+Casa Rosa Milagre|mr|||1º Largo 5º de Outubro|6250-025|Belmonte|17u|158|m|al
+Casa "Miriam"|mr|||2ª Rua Sé|6250-011|Belmonte|17t|15h|m|al
+Casa "Abraão"|mr|||2ª Rua Fonte da Rosa 32|6250-041|Belmonte|17z|165|m|al
+Casa dos Navegantes|mr|||1ª Rua Amendoeira 8|6250-039|Belmonte|17r|15p|m|al
+Casa Marias|mr|||Rua Dr. José Castro 18/20|6250-058|Belmonte|18c|15t|m|al

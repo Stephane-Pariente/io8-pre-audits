@@ -1,4 +1,5 @@
 @pamares|41.5|-8.5|pt|Amares
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Grande Hotel da Bela Vista|h|3|62|Rua da Bela Vista|4720-270|União Das Freguesias De Caldelas, Sequeiros E Paranhos|1ah|10c
 Hotel Troia|h|3|33|RUA 25 DE ABRIL N 27|4720-393|União Das Freguesias De Ferreiros, Prozelo E Besteiros|10f|135
 Pousada Mosteiro de Amares|po||32|Mosteiro Santa Maria do Bouro|4720-633|Bouro (Santa Maria)|189|1ro
@@ -6,7 +7,7 @@ Hotel Caldelas|h|2|25|Avenida Afonso Manuel Pereira de Azevedo 60|4720-249|Uniã
 Hotel  Peninsular|h|1|17|AV.AFONSO MANUEL PEREIRA DE AZEVEDO, 357|4720-249|União Das Freguesias De Caldelas, Sequeiros E Paranhos|1aq|zf
 Eirado Hotel|h|3|10|Avenida Afonso Manuel 626|4720-249|União Das Freguesias De Caldelas, Sequeiros E Paranhos|1ap|yg
 Solar da Salvadoura|th||10|Avenida de Santiago, n.º 478|4720-498|Goães|17l|1ee
-Solar das Bouças|th||6|Rua do Castro, nº 1415|4720-614|União Das Freguesias De Ferreiros, Prozelo E Besteiros|wl|w3
+Solar das Bouças|th||6|Rua do Castro, nº 1415|4720-614|União Das Freguesias De Ferreiros, Prozelo E Besteiros|wl|w3|
 Pensão Continental Machado|mh||30|Rua José António Gonçalves|4720-249||1as|z4|o
 Quinta do Burgo|ag||15|Rua dos Burgos, nº 475|4720-612|União Das Freguesias De Ferreiros, Prozelo E Besteiros|wd|159
 Casa Lata  Agro - Turismo|ag||14|Avenida de Barriomau, nº 158 - Carrazêdo|4720-282|Carrazedo|11v|va
@@ -44,10 +45,103 @@ Hotel Abadia|h||||||1cq|1vg|o
 O Refúgio do MIF|mh|||10|4840-110||1fe|1sp|o
 Pensão Corredoura|mh||||||1ab|xw|o
 Pensão Parque|mh||||||1aw|106|o
-Pensão Residencial Ana Maria|h||||||1ar|zg|o
+Pensão Residencial Ana Maria|mh||||||1ar|zg|o
 Pensão Universal|h||||||1an|yd|o
 Pinheiro manso|mh||||||10h|14g|o
 Santa Casa da Misericórdia|ah||||||zv|11s|o
 Casa dos Peliteiros|ch||3||||1cm|1y8|mo
 Casa Al Campo|ch|||Rua do Beiroco 119|||196|z0|mo
 Casa dos Machados|ch|||Av. Afonso Manuel|4720-249||1av|z5|mo
+Pensão Carmem|mh|||Avenida Afonso Manuel|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1az|zz||al
+Pensão Termal|mh|||Avenida Av. Afonso Manuel Pereira de A 122|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1aw|105||al
+Pensão Passos|mh|||Avenida Afonso Manuel 681|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1af|yf||al
+Pensão Verde Minho|mh|||Rua Rua da Bela Vista 781|4720-270|União das freguesias de Caldelas, Sequeiros e Paranhos|1a8|10b||al
+Alberto Soares|mh|||Avenida Av. Afonso Manuel Pereira de A 94|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1aw|zx||al
+José Antunes-Estabelecimentos Hoteleiros, Ldª|mh|||Avenida Avenida Afonso Manuel|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1ao|ye||al
+Pensão e Restaurante Correia|mh|||Travessa Travessa da Quintã  36|4720-263|União das freguesias de Caldelas, Sequeiros e Paranhos|1a3|106||al
+Casa Padre António|mh|||Rua António Silva 15|4720-256|União das freguesias de Caldelas, Sequeiros e Paranhos|1an|yb||al
+Alojamento Local 2 - Amares|mh|||Rua José Alves Leite 38|4720-022|União das freguesias de Amares e Figueiredo|10k|14k||al
+Pensão Avenida|mh|||Avenida Afonso Manuel 417|4720-998|União das freguesias de Caldelas, Sequeiros e Paranhos|1aq|z7||al
+Pensão Feitosa 1|mh|||Avenida Afonso Manuel 696|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1am|ya||al
+Pensão Feitosa 2|mh|||Avenida Afonso Manuel 696|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1am|yd||al
+Funileiro|mh|||Avenida São Tiago 685|4720-498|Dornelas|152|1do||al
+Casa Azul Bélgica, Fiscal|mh|||Avenida de Santo António 77|4720-463|Fiscal|14q|tj||al
+Lua de Caldelas|mh|||Rua Padre João Martins de Freitas 117|4720-689|União das freguesias de Caldelas, Sequeiros e Paranhos|1aw|yl||al
+Midway To Gerês e Braga Soul Flat|ap|||Rua Padre Custódio P., A4, R/C,DTO|4720-017|União das freguesias de Amares e Figueiredo|zz|15r|m|al
+Casa da Eira|mr|||Rua do Castro 1415|4720-614|Barreiros|wj|v6|m|al
+Casa do Real|mr|||Rua Cabaduços 728|4720-772|União das freguesias de Vilela, Seramil e Paredes Secas|1a0|1fw|m|al
+Casa da Fontaínha|mr|||Rua do Telhado 516|4720-267|União das freguesias de Caldelas, Sequeiros e Paranhos|18p|10l|m|al
+Casa da Rocha|mr|||Rua Padre João Martins de Freitas 118|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1au|yn|m|al
+Casa da Devesa|mr|||Rua do Vinhadouro 29|4720-145|União das freguesias de Ferreiros, Prozelo e Besteiros|12s|10m|m|al
+Rua de Ferrage - Casas com entrada pelo nºs 9 e 11|mr|||Rua Ferrage 9 e 11|4720-126|União das freguesias de Ferreiros, Prozelo e Besteiros|y8|159|m|al
+Apartamento 1|ap|||Avenida Afonso Manuel Pereira Azevedo  Bloco B 4º Esquerdo|4720-159|União das freguesias de Caldelas, Sequeiros e Paranhos|1ar|yk|m|al
+Apartamento 2|ap|||Avenida Afonso Manuel Pereira Azevedo 15|4720-159|União das freguesias de Caldelas, Sequeiros e Paranhos|1ap|yk|m|al
+Casa da Adega|mr|||Rua Pelourinho 4|4720-679|Bouro (Santa Marta)|17x|1n1|m|al
+Casa da Vila|mr|||Rua da Vila 8|4720-141|União das freguesias de Ferreiros, Prozelo e Besteiros|120|10a|m|al
+Casa do Adigueiro|mr|||Rua Adegueiro 197|4720-644|Bouro (Santa Marta)|16k|1py|m|al
+Quinta dos Rios|mr|||Rua de Rios 1|4720-194|Caires|156|16p|m|al
+Alojamento Joselsa|mr|||Travessa Levegadas 2|4720-421|União das freguesias de Amares e Figueiredo|102|187|m|al
+Casa do Tinoco|mr|||Rua Ancede 600|4720-010|União das freguesias de Ferreiros, Prozelo e Besteiros|wn|x6|m|al
+Casa do Adolfo|mr|||Rua Senhora da Guia 8|4720-222|Caires|12s|14z|m|al
+Casa Paredes Secas|mr|||Rua Via Cova n.º 32 - Paredes Secas 32|4720-576|União das freguesias de Vilela, Seramil e Paredes Secas|180|1a1|m|al
+Bárrio Apartments|ap|||Praça do Município|4720-029|União das freguesias de Ferreiros, Prozelo e Besteiros|10g|13h|m|al
+Casa do Notário|mr|||Rua Rua Santa Marta 988|4720-666|Bouro (Santa Marta)|17s|1ml|m|al
+Varandas do Homem|ap|||Beco Beco Vale do Homem 1|4720-170|Bico|13n|s3|m|al
+Quinta Nossa Senhora da Abadia|mr|||Rua Outeiro 121|4720-678|Bouro (Santa Marta)|19t|1lb|m|al
+Roselane Farm|mr|||Rua Chouselas 248|4720-001|União das freguesias de Vilela, Seramil e Paredes Secas|18x|1ci|m|al
+Casa da Cressó|mr|||Rua Rua Nossa Senhora Abadia|4720-643|Bouro (Santa Maria)|1bi|1v5|m|al
+Amares Villa|mr|||Rua Rua Carriça 60|4720-444|Fiscal|14k|w0|m|al
+Casa Santiago da Geira|mr|||Rua Rua São Pedro Fins 111|4720-201|Caires|162|18b|m|al
+CasaNova Guest House|mr|||Rua Rua São Pedro de Fins 12 A|4720-092|União das freguesias de Ferreiros, Prozelo e Besteiros|10k|11p|m|al
+Casa das Caldas|mr|||Rua Rua Caldas|4720-248|União das freguesias de Caldelas, Sequeiros e Paranhos|1bc|115|m|al
+Quinta das Laranjeiras|mr|||Rua Rua Monte de Cima 24|4720-142|União das freguesias de Ferreiros, Prozelo e Besteiros|131|10e|m|al
+Casa da Magnólia|mr|||Rua Rua Barreiro 261|4720-245|União das freguesias de Caldelas, Sequeiros e Paranhos|19g|zp|m|al
+Quinta do rio Homem|mr|||Travessa Travessa Castelhão 0|4720-705|União das freguesias de Caldelas, Sequeiros e Paranhos|1gc|zn|m|al
+Casa de Besteiros|mr|||Rua Rua Igreja 173|4720-135|União das freguesias de Ferreiros, Prozelo e Besteiros|11m|zt|m|al
+Casa do Lago|mr|||Rua Domingos José Antunes Araújo 20|4720-614|União das freguesias de Ferreiros, Prozelo e Besteiros|xk|z4|m|al
+Casa d' Almeidas|mr|||Rua Rua Almeidas 559|4720-617|União das freguesias de Ferreiros, Prozelo e Besteiros|ws|16f|m|al
+Casa de Barreiros|mr|||Rua Rua Nova de Queirões 35|4720-109|Barreiros|wa|qv|m|al
+Quinta da Bornaria|mr|||Rua Rua Cintura 67|4720-342|União das freguesias de Ferreiros, Prozelo e Besteiros|ys|132|m|al
+Casa da Moleira|mr|||Rua Rua Moleira 189|4720-119|Rendufe|11a|nq|m|al
+Casa das Flores|mr|||Rua Rua Flores 84|4720-644|Bouro (Santa Maria)|17c|1pv|m|al
+Mariana's HeartMade House|mr|||Rua Rua Lamoso 181|4720-257|União das freguesias de Caldelas, Sequeiros e Paranhos|1be|x5|m|al
+Casa da Azenha do Rio 2|mr|||Travessa Travessa Repiqueiro 22|4720-103|Barreiros|uz|se|m|al
+Villa Branca|mr|||Avenida Avenida Nossa Senhora Angustias 208|4720-012|Barreiros|wt|u6|m|al
+Casa Torrão|ap|||Rua Rua Souto 30|4720-613|União das freguesias de Ferreiros, Prozelo e Besteiros|y2|107|m|al
+Casa da Lagarteira - Torre|mr|||Rua Rua Lagarteira 3|4720-748|União das freguesias de Torre e Portela|18m|w2|m|al
+"Casinha" da Deveza|mr|||Rua Rua São Vicente 117|4720-168|Bico|12u|oc|m|al
+Quinta Santo António Amares|mr|||Rua Rua Albino Teixeira 343|4720-615|União das freguesias de Ferreiros, Prozelo e Besteiros|wr|117|m|al
+Villa Dias Gomes|mr|||Avenida Avenida Carvalhal 230|4720-103|Barreiros|wj|ss|m|al
+Casa do Forno|mr|||Rua Rua Principal 2  A|4720-315|Dornelas|14i|1bt|m|al
+Casa d'Avó Beatriz|mr|||Rua Rua Monte de Cima 313|4720-136|União das freguesias de Ferreiros, Prozelo e Besteiros|13r|zi|m|al
+Quinta do Lamoso|mr|||Rua Rua Visconde de Semelhe, n.º 825 825|4720-257|União das freguesias de Caldelas, Sequeiros e Paranhos|1bc|wy|m|al
+Casa Divino Salvador|mr|||Rua Rua Divino Salvador 6|4720-792|União das freguesias de Amares e Figueiredo|zc|15v|m|al
+Casa da Portazinha|mr|||Rua Rua Nossa Senhora Livramento 1889|4720-098|Bouro (Santa Maria)|17w|1va|m|al
+Casa Matreiro|mr|||Rua Rua António Augusto A. Araújo 145|4720-614|União das freguesias de Ferreiros, Prozelo e Besteiros|xo|zn|m|al
+CASA SÃO MIGUEL O ANJO|mr|||Rua Rua São Miguel-o-Anjo 195|4720-640|Bouro (Santa Maria)|1bf|1v6|m|al
+Casa da Veiga - Lago|mr|||Rua Rua Veiga 2|4720-530|Lago|v3|mj|m|al
+Quinta das Regadas|mr|||Avenida Mosteiro 471|4720-007|Rendufe|11b|pa|m|al
+Alojamento do Paço entre Braga e Gerês|mr|||Avenida Avenida São Tiago 347|4720-498|Goães|17e|1g6|m|al
+Quinta Devesa do Monte|mr|||Rua Rua Senhor Passos 15|4720-408|União das freguesias de Amares e Figueiredo|11j|19g|m|al
+Casa Ximou|mr|||Avenida Avenida Barriomau|4720-282|Carrazedo|110|vd|m|al
+Andrei House|mr|||Rua Rua Paço 17|4720-423|Dornelas|124|1at|m|al
+Alojamento Local Família Costa|mr|||Avenida Avenida Afonso Manuel Pereira de Azevedo 757|4720-249|União das freguesias de Caldelas, Sequeiros e Paranhos|1ae|y7|m|al
+Casinha do Firinho|mr|||Rua Obra 390|4720-637|Bouro (Santa Maria)|18h|1r2|m|al
+São Veríssimo Cottage|mr|||Rua São Veríssimo 10|4720-427|União das freguesias de Amares e Figueiredo|yi|18h|m|al
+Casa Zé Manel - Turismo Rural|mr|||Caminho Lombada|4720-552|União das freguesias de Caldelas, Sequeiros e Paranhos|1c5|15i|m|al
+Casa Natália|mr|||Rua Rua do Monte 34|4720-167|Bico|140|px|m|al
+Casa do Laranjal|mr|||Rua da Granja 6 B|4720-054|União das freguesias de Amares e Figueiredo|10c|155|m|al
+Casa Belizário|mr|||Rua de Portuzinho 46|4720-149|Bouro (Santa Maria)|18g|1rb|m|al
+AMARES HOUSE|mr|||Rua do Crasto 409|4720-614|União das freguesias de Ferreiros, Prozelo e Besteiros|xp|y9|m|al
+Casa da Tia Rosa|mr|||Rua de Vilouces 15|4720-445|Fiscal|15t|sy|m|al
+Casa da Bela Vista|mr|||Rua da Costa 99|4720-486|Goães|16n|1hh|m|al
+Quinta Rolim do Bouro|mr|||Rua do Roussio 333|4720-684|Bouro (Santa Marta)|18x|1ny|m|al
+Azenha do Trigo|mr|||Rua do Trigo|4720-623|Bico|13f|mv|m|al
+Greice Machado|mr|||Rua de São Pedro Fins 84|4720-201|Caires|14o|14t|m|al
+River Lodge 3 Irmãos|mr|||Rua da Moleira 228|4720-119|Rendufe|11l|m5|m|al
+CASA RAINHA|mr|||Rua Nova do Sameiro 81|4720-110|Barreiros|x4|s8|m|al
+L´Ivandine|mr|||Rua de Santa Marta 1215|4720-666|Bouro (Santa Marta)|17z|1lx|m|al
+Stefano Andre|mr|||Praceta da Bouça da Porta C14|4720-796|União das freguesias de Ferreiros, Prozelo e Besteiros|yv|153|m|al
+CASA DA GALHEIRA|mr|||Travessa da Galheira 40|4720-776|União das freguesias de Vilela, Seramil e Paredes Secas|176|1dm|m|al
+Casa da Luz|mr|||Rua do Pelourinho 2|4720-679|Bouro (Santa Marta)|17x|1my|m|al
+Casa Mirante Canto das Águas|mr|||Rua de Nossa Senhora Saúde 925|4720-148|Bouro (Santa Maria)|18v|1sc|m|al

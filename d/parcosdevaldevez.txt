@@ -1,4 +1,5 @@
 @parcosdevaldevez|41.7|-8.7|pt|Arcos de Valdevez
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Arcos Hotel Nature & Spa|h|4|75|Lugar de Requeijo S/N|4970-769|União Das Freguesias De Arcos De Valdevez (São Paio) E Giela|160|26g
 Ribeira Collection Hotel|h|4|37|Largo dos Milagres|4970-592|União Das Freguesias De Arcos De Valdevez (São Paio) E Giela|13u|26m
 Hotel Costa do Vez|h|3|27|Av. D. Afonso Henriques, nº 686 -Quinta de Silvares|4970-483|União Das Freguesias De Arcos De Valdevez (Salvador), Vila Fonche E Parada|16s|255
@@ -34,7 +35,7 @@ Casa da Aranha|cc||4|Remerelhas - S. Cosme e S. Damião|4970-555|União Das Freg
 Casa da Branda|cc||4|LUGAR DA IGREJA - BRANDA BUSGALINHAS - GAVIEIRA - ARCOS DE VALDEVEZ|4970-150|Gavieira|22d|3bo
 Casa de Avelar|ag||4|Avelar - Cabreiro|4970-000|Cabreiro|1sh|2hw
 Casa de João Fidalgo|cc||4|Lugar da Torre|4970-667|Soajo|1cj|3de
-Casa do Cavaleiro e Eira da Lage|cc||4|Estrada dos Espigueiros - Carreiras|4970-655|Soajo|1cp|3d2
+Casa do Cavaleiro e Eira da Lage|cc||4|Estrada dos Espigueiros - Carreiras|4970-655|Soajo|1cp|3d2|
 Casa do Outeiro|cc||4|Rua do Outeiro, 171|4970-390|Sabadim|1kl|1va
 Casa do Pomar|cc||4|Lugar do Pomar - Vila Fonche|4970-738|União Das Freguesias De Arcos De Valdevez (Salvador), Vila Fonche E Parada|15g|21f
 Casa nos Penedos|cc||4|Geral@casanospenedos.com|4970-680|União Das Freguesias De Souto E Tabaçô|w4|21l
@@ -76,7 +77,7 @@ Casa do Avô|cc||2|Lugar da igreja sistelo|4970-645|Sistelo|249|2in
 Casa do Ramiscal|cc||2|Lugar de Lordelo - Freguesia de Cabreiro|4970-100|Cabreiro|1ve|2k6
 Casa/Moinho Carvalhas|ag||2|Ribeiro - Prozelo - Arcos de valdevez|4970-285|Prozelo|18s|1zu
 Casas da Lola|cc||2|Lugar da Igreja, s/n|4970-140|União Das Freguesias De São Jorge E Ermelo|16j|35t
-Casas das Olas 10|cc||2|Vilarinho de Souto - Ermelo|4970-140|União Das Freguesias De São Jorge E Ermelo|111|2zr
+Casas das Olas 10|cc||2|Vilarinho de Souto - Ermelo|4970-140|União Das Freguesias De São Jorge E Ermelo|111|2zr|
 Casas de Selim - Casa Altiva|cc||2|Caminho Central de Selim|4970-130|Couto|1ew|2eq
 Casas de Selim - Casa do Espigueiro|cc||2|Caminho Central de Selim|4970-130|Couto|1ex|2eq
 Casas de Selim - Casa do Tio Zé|cc||2|Caminho Central de Selim|4970-130|Couto|1eu|2eq
@@ -106,3 +107,39 @@ Chalet (nom non renseigné)|ch||||||10t|2zr|mo
 Chalet (nom non renseigné)|ch|||6|||10x|2zs|mo
 Parque de Campismo de Travanca|cp|||Lugar de Bouças Donas|4970-094|Cabana Maior|1jz|2z2|m
 Quinta do Castelo|ch|||Estrada da Caniça 201A|4970-130||1dc|29i|mo
+Residencial D. António|mh|||Rua Doutor Germano Amorim|4970-601|União das freguesias de Arcos de Valdevez (São Paio) e Giela|13g|25u||al
+Quinta da Pereirinha|mh|||Caminho Caminho Central do Pinheiro de Cima|4970-130|Couto||||al
+CASA DO QUINTEIRO|mh|||Zona Peneda 0 0 0|4970-150|Gavieira||||al
+The Luxury Manor by Portugal Active|mh|||Rua Rua da Igreja|4970-261|União das freguesias de Arcos de Valdevez (Salvador), Vila Fonche e Parada||||al
+Eira|mh|||Rua do Arquinho|4970-254|Paçô||||al
+Casa do Penedo|mh|||Estrada Municipal 530|4970-140|União das freguesias de São Jorge e Ermelo||||al
+Quinta da Vinagra|mr|||Rua Rua Vinagra|4970-740|União das freguesias de Arcos de Valdevez (Salvador), Vila Fonche e Parada|14e|1zs|m|al
+Casa de Sistelo|mr|||Largo Igreja|4970-645|Sistelo|23p|2ie|m|al
+CASA DAS OLAS 5|mr|||Rua Vilarinho do Souto|4970-140|União das freguesias de São Jorge e Ermelo|111|2zr|m|al
+Casa do Prado de Mó|mr|||Rua Tibo|4970-150|Gavieira|1vg|3jo|m|al
+Casa de Ribô|mr|||Caminho Rio Bom|4970-665|Soajo|1cb|3dk|m|al
+Casa do Caminho do Monte|mr|||Rua Monte da Costa 110|4970-126|Cendufe|uw|1li|m|al
+Casa da Carvalha|mr|||Zona Cadorcas Cx. 102|4970-199|União das freguesias de Guilhadeses e Santar|127|20b|m|al
+Casa do Eido|mr|||Largo Bouças 6|4970-112|Cendufe|ta|1mb|m|al
+Apartamentos da Quinta da Cepa|ap|||Estrada Nacional 303 95|4970-446|União das freguesias de Arcos de Valdevez (Salvador), Vila Fonche e Parada|14s|24z|m|al
+Quinta de Santa Marinha|ap|||Rua Santa Marinha|4970-383|Sabadim|1mk|1tj|m|al
+Casa da Calçada|mr|||Rua Prova|4970-242|Paçô|ux|25l|m|al
+CASA DAS OLAS 3|mr|||Rua Vilarinho do Souto|4970-140|União das freguesias de São Jorge e Ermelo|112|2zr|m|al
+CASA DAS OLAS 4|mr|||Rua Vilarinho do Souto|4970-140|União das freguesias de São Jorge e Ermelo|112|2zr|m|al
+Casa Rautau|mr|||Zona  Lugar de Rio Bom|4970-665|Soajo|1cf|3dd|m|al
+Casa da Laranjeira|mr|||Zona Lugar de Laranjeira|4970-200|União das freguesias de Alvora e Loureda|1vn|20u|m|al
+Casa do Rio|mr|||Zona Lugar de Travassos|4970-225|União das freguesias de São Jorge e Ermelo|vu|2eb|m|al
+Casa da Tulha|mr|||Rua Rua Agrelos 70|4970-500|União das freguesias de Padreiro (Salvador e Santa Cristina)|vd|1o9|m|al
+Maria Pires Silva Unipessoal Lda.|ap|||Rua Rua Félix Alves Pereira 162 R/C Esq.|4970-456|União das freguesias de Arcos de Valdevez (Salvador), Vila Fonche e Parada|149|25s|m|al
+Quinta do Cruzeiro|mr|||Arruamento  Quinta do Cruzeiro 206|4970-705|Vale|11z|2jp|m|al
+Casa da Boavista|mr|||1ª Rua  Boavista 406|4970-261|União das freguesias de Arcos de Valdevez (Salvador), Vila Fonche e Parada|16z|24c|m|al
+Casa da Portela|mr|||1ª Rua  Barreiro|4970-561|União das freguesias de São Jorge e Ermelo|w8|2li|m|al
+Casa da Fichua/Suite das Fraguinhas|mr|||Zona  Lugar da Igreja Cx. 514|4970-645|Sistelo|23r|2il|m|al
+Casa do Azevim|mr|||Zona  Bouça dos Homens|4970-150|Gavieira|2b9|3fn|m|al
+Quinta da Imaculada|mr|||Rua  de Requeijo|4970-769|União das freguesias de Arcos de Valdevez (São Paio) e Giela|168|25z|m|al
+Casa das Olas 6|mr|||Zona  Lugar de Vilarinho do Souto|4970-140|União das freguesias de São Jorge e Ermelo|111|2zr|m|al
+Casa das Olas 7|mr|||Zona  Lugar de Vilarinho do Souto|4970-140|União das freguesias de São Jorge e Ermelo|111|2zs|m|al
+Casa das Olas 2|mr|||Estrada Municipal Estrada Municipal 530|4970-140|União das freguesias de São Jorge e Ermelo|112|2zq|m|al
+ANAYN|mr|||Rua  casal|4970-698|Vale|146|2ja|m|al
+Casa das Olas 1|mr|||Estrada Municipal 530|4970-140|União das freguesias de São Jorge e Ermelo|112|2zq|m|al
+CASA DAS OLAS 11|mr|||Estrada Municipal 530|4970-140|União das freguesias de São Jorge e Ermelo|111|2zs|m|al

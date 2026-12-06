@@ -1,4 +1,5 @@
 @pmirandadocorvo|39.9|-8.5|pt|Miranda do Corvo
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Parque Serra da Lousã|h|4|40|Parque Biológico Serra da Lousã, S/N|3220-154|Miranda Do Corvo|1f2|19s
 Hotel Quinta do Viso ***|h|3|20|Quinta do Viso|3220-234|Miranda Do Corvo|1iw|1c1
 Casa do Capitão-Mor|th||6|Rua do Brasão, s/n - Casa do Capitão Mor - Tróia|3220-242|Miranda Do Corvo|1e3|1lf
@@ -11,4 +12,9 @@ Casa de Campo Turismo Rural Quintais do Caneiro|cc||2|Caneiro dos Braços|3220-4
 Mountain Whisper - Casa do Escultor|cc||2|Largo do Leão - Gondramaz|3220-533|Vila Nova|18z|1r6
 Patio do Xisto|cc||2|Rua Buda - Gondramaz|3220-533|Vila Nova|190|1r7
 Sabores da Fraga|cc||2|Souravas - Vila Nova|3220-513|Vila Nova|12t|1fb
-Equitare Rural|h|||Rua Eusebio Tamagnini 267|3220-112||1d6|1a6|o
+Equitare Rural|mh|||Rua Eusebio Tamagnini 267|3220-112||1d6|1a6|o
+Residencial Zé Padeiro|mh|||Rua Rua Arménio Costa Simões|3220-186|Miranda do Corvo||||al
+Casa do Rio|mh|||Estrada Nacional Estrada Nacional 17-1|3220-423|União das freguesias de Semide e Rio Vide||||al
+Quinta Mata da Sé|mh|||Quinta Mata da Sé|3220-017|Lamas||||al
+Casa Baa|mh|||Rua da Boa Paz|3220-058|Miranda do Corvo||||al
+Casa do Forno|mh|||Largo Largo de São Simão|3220-111|Miranda do Corvo||||al

@@ -1,4 +1,5 @@
 @pmirandadodouro|41.2|-6.6|pt|Miranda do Douro
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel O Encontro|h|3|30|Estrada Nacional 221 - Nascente|5225-103|União Das Freguesias De Sendim E Atenor|1hk|1co
 Hotel Mirafresno|h|3|29|Rua 1º de Maio, n.º 2|5210-191|Miranda Do Douro|2b8|2is
 Hotel Turismo Miranda|h|3|29|Rua Primeiro de Maio Nº5|5210-191|Miranda Do Douro|2av|2j4
@@ -38,9 +39,14 @@ Casas de Campo Mirandesas Cimo Da Quinta|cc||2|Largo do Chafariz - Pena Branca|5
 Casa de l Bárrio|cc||2|Rua do Bárrio,9|5225-072|Picote|1jj|1ss
 Casa do Palheiro|cc||2|Rua das Moreiricas, 9|5210-343|Vila Chã De Braciosa|1qz|1z3
 Casas do Abô Fredo|cc||1|Travessa da Rua Nova, nº9 Sendim Miranda do Douro|5225-134|União Das Freguesias De Sendim E Atenor|1fw|1by
-Alojamiento Local O Caçador|ah||||||1r4|1yz|o
+Alojamiento Local O Caçador|mh||||||1r4|1yz|o
 Centro de acolhimento juvenil do barrocal do douro|ah||||||1g0|1wq|o
 Pousadinha|h||||||27l|2i2|o
 Residencial Planalto|mh||||||2az|2iz|o
 Casa de la Floresta|ap||||||3bz|1wn|mo
 Especiosa rua do cruzeiro numero32|ch||||||311|1tq|mo
+FLOR DO DOURO|mh|||1ª Rua RUA  DO MERCADO 7|5210-210|Miranda do Douro||||al
+VISTA BELA|mh|||Rua Rua Mercado 63|5210-210|Miranda do Douro||||al
+SANTA CRUZ (ZIP)|mh|||1ª Rua RUA ABADE BAÇAL 61|5210-201|Miranda do Douro||||al
+CASA BABOU|mh|||Travessa Travessa Vale de Morais|5225-072|Picote||||al
+Restaurante residencial Gabriela|mh|||Largo Largo Igreja|5225-106|União das freguesias de Sendim e Atenor||||al

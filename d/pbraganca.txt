@@ -1,4 +1,5 @@
 @pbraganca|41.5|-6.9|pt|Bragança
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Exe São Lázaro|h|4|212|Avenida do Sabor n.º 2|5300-367|União Das Freguesias De Sé, Santa Maria E Meixedo|2er|187
 Água Hotels Terra Fria|h|4|80|ESTRADA MUNICIPAL 537, CASTELO DE PINELA|5300-751|Pinela|1cc|v4
 Hotel Ibis Bragança|h|3|70|Rotunda do Lavrador Transmontano, 9|5300-063|União Das Freguesias De Sé, Santa Maria E Meixedo|2g0|143
@@ -21,9 +22,9 @@ Pata da Moura|cc||7|N103/7|5300-673|União Das Freguesias De Sé, Santa Maria E 
 A Casa de Salsas|cc||6|Rua de S. Roque, n.º 12|5300-845|Salsas|122|ns
 A Lagosta Perdida - Turismo Rural, Lda|cc||6|Rua da Fonte - Aldeia de Montesinho|5300-542|França|3e3|11n
 Casa Luis Gonzaga|cc||6|Rua da Portela, 23|5300-421|Babe|2i8|217
-Casarao dos Reis|cc||6|R fonte baixo 38|5300-872|União Das Freguesias De São Julião De Palácios E Deilão|2iq|25c
+Casarao dos Reis|cc||6|R fonte baixo 38|5300-872|União Das Freguesias De São Julião De Palácios E Deilão|2iq|25c|
 Quinta da Rica-Fé - Casa das Amoreiras|ag||6|Quinta da Rica-Fé; Caixa Postal 101|5300-245|União Das Freguesias De Sé, Santa Maria E Meixedo|2hu|136
-Alformil|cc||5|Rua da Forja nº40 /44|5300-572|Gostei|2a0|i4
+Alformil|cc||5|Rua da Forja nº40 /44|5300-572|Gostei|2a0|i4|
 Casa Machado|cc||5|Rua Central, nº 22|5300-772|Quintanilha|1xl|2k5
 Casa Moleiro de Baçal|cc||5|Rua Abade de Baçal, Nº 11  - Baçal|5300-432|Baçal|2qn|1ec
 Casa da Aldeia de França|cc||5|Rua da Rua da Cruz, n.º 11|5300-541|França|33c|19f
@@ -41,7 +42,7 @@ Moinho da Ponte Velha|cc||5|Lugar da Ponte Velha, caminho de S. Lazaro|5300-350|
 Quinta da Rica-Fé Agroturismo|mh||5|Quinta da Rica-Fé|5300-245||2hi|12x|o
 Apimonte - Casa Do Pascoal|cc||4|RUA DÁ CRUZ, N.º 6|5300-525|Espinhosela|32t|gg
 Abrigo IV Montesinho|cc||4|Rua da Igreja nº 3|5300-542|França|3dp|11d
-Casa de Campo de Vila Franca|cc||4|Largo do Prado, n.º 5|5300-883|Sendas|ut|cg
+Casa de Campo de Vila Franca|cc||4|Largo do Prado, n.º 5|5300-883|Sendas|ut|cg|
 Casa Ferradal|cc||4|Rua do Tanque nº 2|5300-772|Quintanilha|1xw|2jl
 Casa da Portela|cc||4|Rua da Portela|5300-821|União Das Freguesias De Aveleda E Rio De Onor|3el|273
 Casa de Fontes|cc||4|Rua do Canto - Fontes Transbaceiro|5300-741|Parâmio|33h|2i
@@ -62,7 +63,7 @@ Atliê Moisés|cc||2|Failde|5300-532|União Das Freguesias De Parada E Faílde|1
 Casa da Escola|cc||2|Rua da Canada|5300-553|Gimonde|2br|1js
 Casa da Ribeira|cc||2|Rua Sagrado Coração de Jesus nº 17|5300-235|Serapicos|wn|124
 Casa do Parâmio|cc||2|Rua do Outeiro, 30|5300-744|Parâmio|32k|9k
-Casa do Passal|cc||2|R Augusto Baptista Gonçalves|5300-561|Gondesende|2pi|af
+Casa do Passal|cc||2|R Augusto Baptista Gonçalves|5300-561|Gondesende|2pi|af|
 Casa do Pomar|cc||2|Rua do Pomar n.º 2|5300-561|Gondesende|2ph|ae
 Casa do Rio|cc||2|Rua da Lagoa 7|5300-821|União Das Freguesias De Aveleda E Rio De Onor|3e9|26x
 Casa do Soto|cc||2|Rua de São Sebastião, nº 46|5300-682|União Das Freguesias De Rio Frio E Milhão|249|246
@@ -72,13 +73,13 @@ Ninho do Melro II|cc||2|Rua da Costa N.º 21C|5300-791|Rabal|2u2|14b
 Studio Rural Vilarinho|cc||2|Rua da Veiga nº 3|5300-525|Espinhosela|326|fx
 Apimonte - O Cantinho Da Maria|cc||1|RUA DA VEIGA, N.º 5|5300-525|Espinhosela|326|fx
 Casa das Três Irmãs|cc||1|Rua da Petisqueira, nº 68 Palácios|5300-873|União Das Freguesias De São Julião De Palácios E Deilão|2hb|26a
-Casa do Arado|cc||1|Bairro de Cima nº 21|5300-822|União Das Freguesias De Aveleda E Rio De Onor|375|2jz
+Casa do Arado|cc||1|Bairro de Cima nº 21|5300-822|União Das Freguesias De Aveleda E Rio De Onor|375|2jz|
 O Palheirinho - Turismo rural|cc||1|Rua da Caleja, nº 4|5300-855|São Pedro De Sarracenos|21h|14c
 O Pombal|cc||1|Rua de Santa Comba 74|5300-861|Santa Comba De Rossas|1am|kb
 Albergue Bragança|ah|||Rua Rainha Dona Maria II 232|||2ce|15i|o
 Albergue Quintanilha|ah||||||1xn|2j8|o
 Casa da Barriada|mh|||Rua da Barriada 6|5300-561||2pc|a6|o
-Casa dos Infantes|mh|||Rua Rainha Dona Amélia 146|5300-025||2ca|15l|o
+Casa dos Infantes|mr|||Rua Rainha Dona Amélia 146|5300-025||2ca|15l|o
 Casa dos Marrões|h||||||32v|gm|o
 Casinha Pequenina|mh||||||3e5|26q|o
 HI Bragança - Pousada da Juventude|ah||||||2co|112|o
@@ -86,3 +87,121 @@ Cepo Verde, Campismo, Caravanismo e Bungalows|cp|3||Lugar da Vinha do Santo|5300
 Glamping Hills|cp|3||Rua da Barreira, n.º 14|5300-861|Santa Comba De Rossas|1av|l2|m
 Montesinho Eco-Resort|cp|||Quinta das Covas|5300-552|Gimonde|2ap|1li|m
 Sobre Águas Camping|cp|3||Estrada Nacional n.º 103/7, KM5|5300-671|União Das Freguesias De Sé, Santa Maria E Meixedo|2nf|16i|m
+Albergaria do Zé Tuga|mh|||1ª Rua Rua da Igreja  66|5300-000|União das freguesias de Sé, Santa Maria e Meixedo|2cb|162||al
+RESTAURANTE E ALOJAMENTO QUINTA DA CASTAVELENDOA|ah|||Estrada Nacional N.º 15 18|5300-846|Salsas|12t|gq||al
+Casa de Onor|mh|||Rua Rua Central|5300-821|União das freguesias de Aveleda e Rio de Onor|3ef|26o||al
+Casa da Baixa|mh|||Rua Rua Engenheiro José Beça 8/10|5300-034|União das freguesias de Sé, Santa Maria e Meixedo||||al
+INN DOOR 21|ah|||Rua Rua Moreirinhas 21|5300-091|União das freguesias de Sé, Santa Maria e Meixedo|2cn|14d||al
+APOLO 71|mh|||Rua Guerra Junqueiro 45|5300-170|União das freguesias de Sé, Santa Maria e Meixedo|2dl|139||al
+Hugo|mh|||Rua Doutor António Granjo|5300-129|União das freguesias de Sé, Santa Maria e Meixedo||||al
+Cantinho do Azibo|mh|||Beco do Passal 1|5300-783|Quintela de Lampaças|vy|7e||al
+Lote 03, 6º Esq|ap|||Avenida Sá Carneiro, Lot. Supinorte, Lt 03 6º Esq|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|29u|zx|m|al
+Aquilino 1º|ap|||Rua Aquilino Ribeiro 2 1º|5300-087|União das freguesias de Sé, Santa Maria e Meixedo|2a0|11j|m|al
+208 3º Dir|ap|||Avenida Sá Carneiro 208 3º Dir|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2bt|123|m|al
+Largo 1º Esq|ap|||Largo Dr. Rodrigo Versos, Lt C Bloco 01 1º Esq|5300-041|União das freguesias de Sé, Santa Maria e Meixedo|29x|121|m|al
+Largo 2º Bloco 02|ap|||Largo Dr. Rodrigo Versos, Lt C Bloco 02 2º Dir|5300-041|União das freguesias de Sé, Santa Maria e Meixedo|29w|120|m|al
+123 1ºDir|ap|||Avenida Sá Carneiro 123 1º Dir|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2cf|12u|m|al
+Negrilhos A|ap|||Travessa dos Negrilhos 7 6º Esq|5300-372|União das freguesias de Sé, Santa Maria e Meixedo|2bw|12b|m|al
+160 6ºDir|ap|||Avenida Sá Carneiro 160 6º Dir|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2by|12j|m|al
+T2 Laranja|ap|||Rua Artur Mirandela 18 R/C Dir|5300-087|União das freguesias de Sé, Santa Maria e Meixedo|29o|11b|m|al
+Picadeiro|ap|||Rua Nova do Toural 12 4ºDir Trás|5300-379|União das freguesias de Sé, Santa Maria e Meixedo|2dy|12z|m|al
+CTT 1º Dir|ap|||Rua 5 de Outubro 23 1º Dir|5300-863|União das freguesias de Sé, Santa Maria e Meixedo|2d5|13e|m|al
+CTT 2º Esq|ap|||Rua 5 de Outubro 23 2º Esq|5300-863|União das freguesias de Sé, Santa Maria e Meixedo|2d5|13e|m|al
+D. Manuel II|mr|||Rua Rua Manuel II 150|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2c8|15r|m|al
+CASA DA RANHETA|mr|||Rua RUA DO VALE 3|5300-832|União das freguesias de Rio Frio e Milhão|1nd|295|m|al
+CASA DA BARRIADA|mr|||Rua RUA DA BARRIADA 6|5300-561|Gondesende|2pj|ak|m|al
+REABILITAR CARRAZEDO|mr|||Rua PRINCIPAL 38|5300-462|União das freguesias de Castrelos e Carrazedo|2at|3c|m|al
+CASA DO RIO FERVENÇA|mr|||1ª Rua RUA DAS MOREIRINHAS 47|5300-205|União das freguesias de Sé, Santa Maria e Meixedo|2cm|14i|m|al
+Aquilino 2º|ap|||Rua Rua Aquilino Ribeiro 2 2º|5300-087|União das freguesias de Sé, Santa Maria e Meixedo|29s|11h|m|al
+Soft|ap|||Rua Rua Camilo Castelo Branco 32 1º Direito|5300-106|União das freguesias de Sé, Santa Maria e Meixedo|2ab|11i|m|al
+Supinorte 7º Esq|ap|||Avenida Avenida Doutor Francisco Sá Carneiro 370 7º Esquerdo|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2b9|10n|m|al
+Cidade Nova A|ap|||Avenida Avenida Abade Baçal 45 3º Direito|5300-068|União das freguesias de Sé, Santa Maria e Meixedo|2c4|z6|m|al
+Motomor|ap|||Avenida Avenida Doutor Francisco Sá Carneiro 115 2º Esquerdo|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2ci|12u|m|al
+Supinorte 6º Dir|ap|||Avenida Sá Carneiro 368 6º Direito|5300-282|União das freguesias de Sé, Santa Maria e Meixedo|2b9|10n|m|al
+Cheers|ap|||Rua Rua Camilo Castelo Branco 55 1º Trás|5300-252|União das freguesias de Sé, Santa Maria e Meixedo|2a2|11c|m|al
+Lavandaria A|ap|||Rua Rua Marechal Carmona 6 2º Esquerdo|5300-002|União das freguesias de Sé, Santa Maria e Meixedo|29w|129|m|al
+BRAGANÇA APARTMENTS|ap|||Rua ORÓBIO DE CASTRO 46 2|5300-220|União das freguesias de Sé, Santa Maria e Meixedo|2cr|147|m|al
+CASA DO FORNO|mr|||Rua RUA DA FEIRA 27|5300-721|União das freguesias de Parada e Faílde|1e8|1jg|m|al
+CASA DA CHICA|mr|||Rua D FERNAO BRAVO 13|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2cf|15l|m|al
+CASA DA COSTA|mr|||Rua TRINDADE COELHO 12|5300-061|União das freguesias de Sé, Santa Maria e Meixedo|2cp|150|m|al
+Lupulex Guesthouse|qt|||Rua Rua Lupulex 4 2 esquerdo|5300-399|União das freguesias de Sé, Santa Maria e Meixedo|2gj|14b|m|al
+CASA ANJOS|mr|||Rua DE BAIXO 11|5300-682|União das freguesias de Rio Frio e Milhão|24i|23u|m|al
+CASA DOS PRAÇAS|mr|||Rua Rua Congregação Salesiana S/N|5300-613|União das freguesias de Izeda, Calvelhe e Paradinha Nova|i1|1bx|m|al
+Picadeiro C|ap|||Rua Rua Nova do Cemitério 12 3º Esq Trás|5300-379|União das freguesias de Sé, Santa Maria e Meixedo|2di|13h|m|al
+Dez a seis|ap|||Rua Rua 16|5300-403|União das freguesias de Sé, Santa Maria e Meixedo|2f1|135|m|al
+CASA FREIXEDELO|mr|||Rua DO POMBAL|5300-861|Santa Comba de Rossas|1b7|l0|m|al
+ADEGA DO MARTINHO|mr|||Rua DE BAIXO 18|5300-682|União das freguesias de Rio Frio e Milhão|24n|23s|m|al
+CANTINHO DE RIO DE ONOR|mr|||Rua Rua Costa 6|5300-821|União das freguesias de Aveleda e Rio de Onor|3e7|26m|m|al
+ARCO DA VELHA|mr|||Rua DON FERNAO O BRAVO 6|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2cf|15k|m|al
+CASA ALTA|mr|||Rua PRINCIPAL  25|5300-821|União das freguesias de Aveleda e Rio de Onor|3e7|26q|m|al
+Camões Studios|ap|||Rua Rua Oróbio de Castro nº12 RC|5300-220|União das freguesias de Sé, Santa Maria e Meixedo|2cn|145|m|al
+Alojamento Local- Luis Eduardo|mr|||Rua Rua Nova de São Bento 7 1|5300-586|União das freguesias de Sé, Santa Maria e Meixedo|2da|15t|m|al
+Casa da Porta de St° António|mr|||Rua Rua Dom Fernão "o Bravo" 4|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2cf|15j|m|al
+BÉTULA STUDIOS|mr|||Rua Rua Nossa Senhora Lapa 27|5300-514|Donai|2jh|ki|m|al
+APIMONTE CITY HOUSE|ap|||Rua Rua Índia 3|5300-195|União das freguesias de Sé, Santa Maria e Meixedo|2fz|10n|m|al
+Casa do Javali|mr|||Rua Rua Duque Dom João I 61|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2cb|15r|m|al
+Casa das Nogueirinhas|mr|||Largo Largo Canto 8|5300-482|Castro de Avelãs|2gk|mz|m|al
+CASA DA OLIVEIRA|mr|||Rua Rua São Sebastião 44|5300-682|União das freguesias de Rio Frio e Milhão|24a|244|m|al
+Lugar da Abicada|mr|||Rua Rua Fonte da Abicada 64|5300-673|União das freguesias de Sé, Santa Maria e Meixedo|2pr|104|m|al
+Casa do Seixo|mr|||Estrada Estrada Turismo 3852|5300-855|Samil|27j|13q|m|al
+RV_20|ap|||Rua Rua Vale D'Álvaro 16 3º Fre|5300-274|União das freguesias de Sé, Santa Maria e Meixedo|2es|12s|m|al
+Casa Alta - Montesinho|mr|||Rua Rua Cimo 11|5300-542|França|3e6|11p|m|al
+Quinta Da Vista|mr|||1ª Rua  Carreirão do Souto 4|5300-855|Samil|24e|11w|m|al
+CASA DO LARGO|ap|||Rua Rua Batoques 23 2|5300-091|União das freguesias de Sé, Santa Maria e Meixedo|2cl|13z|m|al
+Casa do Bonifácio|mr|||Largo Largo Rigueiro 2|5300-525|Espinhosela|32z|gd|m|al
+O Pitês|mr|||Largo Largo São Martinho 18 1|5300-401|Alfaião|21d|1cr|m|al
+O Palheiro|mr|||Rua Rua Meio 18|5300-525|Espinhosela|32c|gg|m|al
+Casas da Eira|ap|||2ª Rua  da Fonte|5300-542|França|3du|11i|m|al
+Casa Vista do Castelo|mr|||Rua Rua Moreirinhas 28|5300-205|União das freguesias de Sé, Santa Maria e Meixedo|2cm|14b|m|al
+Briganstudios 1|mr|||Rua Rua Doutor Alípio Albano de Abreu 1 RCH Esq|5300-076|União das freguesias de Sé, Santa Maria e Meixedo|2dr|12i|m|al
+Briganstudios 2|mr|||Rua Rua Doutor Alípio Albano de Abreu 1 RCH Drt|5300-076|União das freguesias de Sé, Santa Maria e Meixedo|2dr|12i|m|al
+Briganstudios 3|mr|||Rua Rua Doutor Alípio Albano de Abreu 1 1|5300-076|União das freguesias de Sé, Santa Maria e Meixedo|2dr|12j|m|al
+Estação Residence|mr|||Rua Rua Doutor Francisco Mós 13 RCH|5300-135|União das freguesias de Sé, Santa Maria e Meixedo|2dy|12b|m|al
+Recantos da Encosta|mr|||Rua Rua Principal 5|5300-461|União das freguesias de Castrelos e Carrazedo|23p|c|m|al
+Toca do Esquilo|mr|||Estrada Municipal 1026 - Rua Fonte de Baixo|5300-542|França|3du|11g|m|al
+bragança holiday home|ap|||Rua Doutor Vilarinho Raposo 2 r/chão direito|5300-849|União das freguesias de Sé, Santa Maria e Meixedo|2gm|13s|m|al
+Canto das Silveiras|mr|||Rua Melões 37|5300-701|Nogueira|23s|n2|m|al
+Refugio Transmontano|ap|||Caminho da Vila 33  B|5300-019|União das freguesias de Sé, Santa Maria e Meixedo|2cn|14x|m|al
+Sweet  Quintanilha|mr|||Rua Central 24|5300-772|Quintanilha|1xl|2k5|m|al
+Casa do Peirão|mr|||Rua Rio de Onor 3|5300-412|União das freguesias de Aveleda e Rio de Onor|2v3|1pb|m|al
+Casa da Ponte|mr|||Rua D'Além do Rio 104|5300-048|União das freguesias de Sé, Santa Maria e Meixedo|2cj|14o|m|al
+Quintelazibo|mr|||Rua 25 de Abril 31|5300-783|Quintela de Lampaças|ut|5r|m|al
+Refugio do Lobo|mr|||Rua Baixa Costa|5300-821|União das freguesias de Aveleda e Rio de Onor|3ea|26k|m|al
+Apartamentos do Parque|qt|||Avenida Brigadeiro Figueiredo Sarmento 22 7 Esquerdo|5300-302|União das freguesias de Sé, Santa Maria e Meixedo|2gs|13e|m|al
+CAL3|ap|||Avenida Cidade de Zamora 3|5300-111|União das freguesias de Sé, Santa Maria e Meixedo|2da|14h|m|al
+Castelo Suites|mr|||Rua Rainha Dona Maria II 197|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2ce|15j|m|al
+Casa das Lagoas|mr|||Rua Lagoas 20|5300-874|São Pedro de Sarracenos|21v|122|m|al
+Casa do Largo da Igreja|mr|||Rua do Outeiro|5300-744|Parâmio|32k|9j|m|al
+Bragança Holiday Home family/hostel|ap|||Avenida das Forças Armadas 25 7 esquerdo|5300-440|União das freguesias de Sé, Santa Maria e Meixedo|2fy|13v|m|al
+Quinta Pedro & Inês|mr|||Rua do Couço 40|5300-492|Coelhoso|16t|1u1|m|al
+Casa da Teresinha|mr|||Largo da Fonte 17|5300-434|Baçal|2id|1gr|m|al
+Casa da Ponte|mr|||Rua Central 2|5300-821|União das freguesias de Aveleda e Rio de Onor|3du|26n|m|al
+Sweet Home Bragança|ap|||Rua Santa Rita de Xisto 8 1 Drt|5300-127|União das freguesias de Sé, Santa Maria e Meixedo|2e7|17f|m|al
+Carlos André Pereira Pires|mr|||Rua da Costa 12|5300-832|União das freguesias de Rio Frio e Milhão|1nq|29i|m|al
+Casa das Flores|mr|||Rua Dom Fernão "o Bravo" 10/12|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2cf|15k|m|al
+Casa Flipe|mr|||Rua Abade Cicouro 27|5300-069|União das freguesias de Sé, Santa Maria e Meixedo|2el|112|m|al
+Terraço Brigância|mr|||Rua Duque Dom Teodósio I 24-A|5300-025|União das freguesias de Sé, Santa Maria e Meixedo|2ce|15o|m|al
+Casa do Tio Zé|mr|||Rua do Cimo 2-A|5300-542|França|3e3|11m|m|al
+CASA DE POMBARES|mr|||Rua da Capela 20|5300-761|União das freguesias de Rebordainhos e Pombares|12y|2x|m|al
+casa quinze|mr|||Rua Castro 15|5300-791|Rabal|2uq|14j|m|al
+CASA DA MOURA|mr|||Bairro do Cruzeiro 22|5300-028|União das freguesias de Sé, Santa Maria e Meixedo|2cs|17f|m|al
+CASA DOS AVÓS|mr|||Rua da Cruz 23|5300-541|França|33e|194|m|al
+Vale D”Mila – Casa do Candeeiro|mr|||Rua da Barrosa 8|5300-721|União das freguesias de Parada e Faílde|1e2|1mm|m|al
+Casa do Henrique|mr|||Rua da Pinela 14|5300-411|União das freguesias de Aveleda e Rio de Onor|310|1kp|m|al
+Casa das Janelas Azuis|mr|||Rua Igreja 1|5300-412|União das freguesias de Aveleda e Rio de Onor|2v3|1ov|m|al
+Apartamento da Braguinha|ap|||Rua Professor Doutor Lucas Pires 37 2 Esq|5300-436|União das freguesias de Sé, Santa Maria e Meixedo|2f7|132|m|al
+Cantinho do Silvano|mr|||Rua da Cabo 5|5300-553|Gimonde|2bw|1kd|m|al
+Casa de Zamora|mr|||Avenida Cidade de Zamora 10|5300-111|União das freguesias de Sé, Santa Maria e Meixedo|2dc|14j|m|al
+Casa da Lúcia|mr|||Rua da Pinela 15|5300-411|União das freguesias de Aveleda e Rio de Onor|30z|1kp|m|al
+Cantinho da Estação|ap|||Rua Doutora Laura Torres 9|5300-141|União das freguesias de Sé, Santa Maria e Meixedo|2e1|12f|m|al
+Casa do Alves|mr|||Rua do Pelourinho 26|5300-883|Sendas|v7|cj|m|al
+Casa Barbosa|mr|||Rua do Açougue 33|5300-721|União das freguesias de Parada e Faílde|1ef|1l8|m|al
+Cantinho do Lello|mr|||Largo da Veiga|5300-791|Rabal|2tz|141|m|al
+Encanto do rio|ap|||Rua do Pontão 4 R/C|5300-042|União das freguesias de Sé, Santa Maria e Meixedo|2co|14w|m|al
+CASA DAS ANDORINHAS|mr|||Rua da Cruz 21|5300-541|França|33e|194|m|al
+CASA DA CARROÇA|mr|||Rua Fonte do Burro 4|5300-682|União das freguesias de Rio Frio e Milhão|24w|23u|m|al
+Paradinha Village Retreat|mr|||Rua de Santo António 27|5300-712|Outeiro|1kv|2hi|m|al
+My cozy AL no centro|ap|||Rua do Toural 12 3EFt|5300-371|União das freguesias de Sé, Santa Maria e Meixedo|2dz|131|m|al
+FIGUERIA RIVER HOUSE|mr|||Rua da Figueira 20|5300-360|União das freguesias de Sé, Santa Maria e Meixedo|2cg|14s|m|al
+Alojamento das Cantarinhas|ap|||Rua Dra Emilia Morgado 3|5300-490|Samil|26q|yr|m|al
+CASA DA AVÓ MARIA|mr|||Travessa da Praça 26|5300-624|União das freguesias de Izeda, Calvelhe e Paradinha Nova|je|1e5|m|al

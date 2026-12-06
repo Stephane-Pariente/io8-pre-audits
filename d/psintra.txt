@@ -1,4 +1,5 @@
 @psintra|38.6|-9.6|pt|Sintra
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Penha Longa Resort|h|5|196|Estrada da Lagoa Azul, Linhó|2714-511|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|18m|1kg
 Hotel Ibis Sintra|h|2|125|Av. Raul Solnado, 23 - 23A|2710-162|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1e4|1wi
 Miramonte Hotel|h|3|91|Avenida do Atlântico, 155|2705-287|Colares|1nq|11m
@@ -11,7 +12,7 @@ Quinta da Maquia Hotel|h|4|45|Avenida Heliodoro Salgado, Quinta da Maquia, nº 8
 Valverde Sintra Palácio de Seteais|h|5|30|Av. Barbosa du Bocage, 8-10 Seteais|2710-517|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1ip|1jo
 Pousada Palácio de Queluz|po||26|Largo Palácio Nacional de Queluz|2745-191|Queluz|15x|2n5
 WOT Sintra Ocean|h|1|26|Avenida Eugene Levy 50-54, Praia das Maçãs|2705-304|Colares|1qt|10j
-Sintra Boutique Hotel|h|4|20|Rua Visconde de Monserrate, n.º 48|2710-591|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1ii|1mg
+Sintra Boutique Hotel|h|4|20|Rua Visconde de Monserrate, n.º 48|2710-591|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1ii|1mg|
 PASSEIO Sintra Collection|ha|3|19|Rua Dr. Alfredo da Costa, 45-49|2710-524|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1jk|1nn
 Hotel Lawrence`s|h|5|17|RUA CONSIGLIERI PEDROSO 38 40|2710-550|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1if|1li
 Sintra Bliss Hotel|h|3|17|Rua Dr. Alfredo da Costa, n.º 15-17|2710-524|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1jc|1n6
@@ -27,25 +28,25 @@ Quinta da Bella Vista|mh||16|Rua Barbosa du Bocage 60|2710-517||1hk|1ia|o
 Quinta Verde Sintra|cc||9|Estrada de Magoito, 84, Casal da Granja|2710-252|União Das Freguesias De Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim)|1sh|1kz
 Casa da Pendoa|mh||8|Rua da Pendôa 17|2710-611||1is|1lv|o
 Quinta Vale da Roca|ag||7|Rua Casal Farripas, 8, Azóia|2705-001|Colares|1b7|wy
-Quinta de São Tadeu|h||7|Rua Carlos Paião Massett|2710-221||1j6|1gr|o
-Casa Holstein|h||5|Rua de São Sebastião 3|2710-592||1jk|1ml|o
+Quinta de São Tadeu|mh||7|Rua Carlos Paião Massett|2710-221||1j6|1gr|o
+Casa Holstein|mh||5|Rua de São Sebastião 3|2710-592||1jk|1ml|o
 São Pedro Guest House|mh||4|Calçada de São Pedro 74|2710-507||1h4|1p1|o
 Quinta Azul|cc||3|Rua das Silveiras 65|2705-093|Terrugem|27h|1vg
 The Five House|mh||3|Avenida Barão Almeida dos Santos 5|2710-525||1k3|1n6|o
 Quinta do Curral Novo - Estabelecimento de Hospedagem|mh||2|Rua dos Ourives 55|2710-333||1a0|1or|o
 Almáa Sintra Hostel|h|||Caminho dos Frades|2710-560||1j1|1jo|o
 Apartamentos Turísticos Quinta da Vigia|h||||||1pf|zm|o
-Azen Cool House|h|||Avenida Nossa Sra. da Esperança 308|||1wd|14t|o
+Azen Cool House|mh|||Avenida Nossa Sra. da Esperança 308|||1wd|14t|o
 Azenhas do Mar Village|ah||||||1un|12l|o
 Cabra Figa|ah|||Da Cabra Figa|2705-804||28b|1wb|o
 Casa Miradouro|mh|||Rua do Sotto Mayor 55|2710-628||1jr|1la|o
 Casa Sintra|mh||||||1hd|1ot|o
-Casa da Estefânea|h|||Avenida Heliodoro Salgado 75|2710-575||1ks|1os|o
+Casa da Estefânea|mh|||Avenida Heliodoro Salgado 75|2710-575||1ks|1os|o
 Casa da Ursa|mh||||||1fv|y8|o
 Casa das campainhas|mh|||Largo Sousa Brandão 7|2710-541||1hx|1o1|o
 Casa do Valle|mh|||Rua da Paderna 2|||1jo|1l8|o
 Casinha Amarela|mh|||Escadinhas Dom Fernando 6|2710-482||1gm|1pg|o
-Chalet Saudade|h||||||1je|1n9|o
+Chalet Saudade|mh||||||1je|1n9|o
 Charm Nature|h|||Rua dos Junqueiros 10|||1cn|yh|o
 Cinco|mh|||Largo da Caracota 5|||1im|1lj|o
 Comfy Sintra|mh||||||1gk|1pu|o
@@ -55,7 +56,7 @@ HappySintra GuestHouse|mh|||Estrada de Chão de Meninos 46|2710||1he|1qu|o
 Lanui|mh||||||1k0|1o0|o
 Lugar Saloio Sintra|mh|||Estrada do Algueirão 141D|2710-728||1ld|213|o
 Moby Dick Lodge Molares|mh||||||1lg|168|o
-Monte da Lua|mo||||||1jg|1nj|o
+Monte da Lua|mh||||||1jg|1nj|o
 Moon Hill|ah|||Rua Guilherme Gomes Fernandes 17|2710-721||1j6|1mq|o
 Nice Way Sintra Hostel|ah||||||1jh|1ll|o
 Oasis Backpackers Hostel Sintra Surf|ah||||||1ov|11m|o
@@ -67,14 +68,14 @@ Pousada Dona Maria I|h||||||15x|2n5|o
 Pousada de Jovens de Sintra|ah||||||1j8|1n9|o
 Quinta das Murtas|mh|||Rua Eduardo Van Zeller 4|2710-593||1i3|1nx|o
 Quinta do Cabo Guesthose|mh|||Rua da Cova Funda 9|2705-001||1bd|vp|o
-Quinta do Scoto|h||||||1ib|278|o
+Quinta do Scoto|mh||||||1ib|278|o
 Rosegarden House|mh||||||1hb|1ov|o
 Sintra Center Guest House|mh|||Caminho das Azenhas|2710-540||1jr|1lu|o
-Sintra Marmòris Palace|h|||Avenida Barão de Almeida Santos 7|2710-525||1jz|1n2|o
+Sintra Marmòris Palace|mh|||Avenida Barão de Almeida Santos 7|2710-525||1jz|1n2|o
 Sintra Small Hostel|ah|||Rua Doutor Leão de Oliveira 16|2710-490||1gu|1pj|o
 The Lodge|mh|||Rua Vale de Rei 2|||1nc|101|o
 Vila Vitorino|h||||||1jh|176|o
-Villa Bela Vista|h||||||1if|1mk|o
+Villa Bela Vista|mh||||||1if|1mk|o
 Villa Mira Longa|mh||||||1ib|1ly|o
 Vivenda André|mh|||Rua da Bajouca 3|2715-018||1xi|227|o
 alvor|h||||||1hc|1xg|o
@@ -92,3 +93,184 @@ Maison d'hôtes (nom non renseigné)|mh||||||140|2jb|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1ra|12z|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1at|1ni|mo
 Quinta da Cerca|ch|||Rua Francisco Bertrand 11|||1pg|2fc|mo
+Apartamentos da Tomadia|mh|||Avenida Dr. Alvaro Vasconcelos 15 0 0|2710-000|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Cinco B & B|mh|||Largo Caracota 5|2710-547|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Casa da Vista (Casa do Valle)|mh|||Rua da Paderna Lt2|2710-604|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DE HOSPEDES D. MARIA PARREIRINHA|mh|||Rua João de Deus 14|2710-580|Algueirão-Mem Martins||||al
+D'Lirius Azuis|mh|||Rua Elias Garcia 181|2635-008|Rio de Mouro||||al
+Chalet Relógio|mh|||Estrada Pena 22|2710-609|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Hospedaria Piela's|mh|||Avenida Doutor Desidério Cambournac 1-3|2710-553|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Espaço Edla|mh|||Rua Doutor Alfredo da Costa Nº 52 2º|2710-523|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Maria da Conceição Soares|mh|||Rua Ourives 55-57|2710-333|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Vinha da Quinta|mh|||Rua Malmequeres 1|2710-268|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+PEOPLE HOSTEL|ah|||Largo Afonso de Albuquerque 1 2º ESQº|2710-519|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Valle de Sintra|mh|||Rua Paderna 5|2710-604|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Isaura Pires da Silva Morgado Oliveira|mh|||Rua Doutor Leão de Oliveira 64/66|2710-490|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Residência Águas Livres|mh|||Casal Pelão Lt 38|2605-071|Belas||||al
+Residencial Fiquebem|mh|||Estrada Terras da Lagoa|2635-595|Rio de Mouro||||al
+Surfiberia|mh|||Avenida António Garcia de Castro 34|2705-297|Colares||||al
+Quinta Beira Mar|mh|||Rua Vigia 12|2705-346|Colares||||al
+Alto da Praia|mh|||Estrada Rodizio 115|2705-000|Colares||||al
+Portuguese Hostel Sintra|ah|||Largo Afonso de Albuquerque 1 2º Esqº|2710-519|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quinta de São Francisco|mh|||Rua São Francisco 4|2710-654|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Elite Motel|mh|||Rua da Colina|2710-730|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA DO CASTANHEIRO - PUMAR|mh|||2ª Travessa Santa Maria 5|2710-000|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Penedo Escape|mh|||Caminho Corvo|2705-032|Colares||||al
+Casa da Pinheira|mh|||Rua Nossa Senhora da Piedade 25|2715-391|Almargem do Bispo||||al
+CASA DE SURF|mh|||Travessa Perdizes 5|2705-333|Colares||||al
+WOT Sintra Sarrazola|mh|||Avenida Doutor Brandão de Vasconcelos|2705-182|Colares|1k3|141||al
+O MEU SONHO|mh|||Avenida Doutor Miguel Bombarda 39|2710-590|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+GUEST HOUSE VC 17|mh|||Rua Veiga da Cunha 17|2710-627|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+RAUL AMARO|mh|||Rua Rua Casal dos Ossos 24 1º ESQº|2715-083|Pêro Pinheiro||||al
+VIVENDA MIRA ROCA|mh|||Estrada Rodízio 64|2705-336|Colares||||al
+SARRAZOLA GARDEN A.L.|mh|||Avenida Doutor Brandão de Vasconcelos N/TEM|2705-182|Colares|1k4|13z||al
+PENSAO SISUDO|mh|||Largo Largo Miguel Bombarda 15|2705-029|Colares||||al
+CASA DAS HORTÊNSIAS|mh|||Rua Rua Capitolina 6|2710-159|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SAINT FRANCIS LODGE|mh|||Rua Rua Moinhos 19|2705-001|Colares||||al
+BOUTIQUE GUEST HOUSE ÁGUAMEL|mh|||Escadinhas Escadinhas Fonte da Pipa 3|2710-557|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quinta da Capela de Nossa senhora da Conceição|mh|||Rua Rua Sociedade Recreativa 9|2715-399|Almargem do Bispo||||al
+O Passaporte|mh|||Largo Largo Igreja|2715-678|Montelavar||||al
+OS MATOS|mh|||Rua Rua Cova Funda 9|2705-001|Colares||||al
+DOOR 12 SINTRA GUESTHOUSE|mh|||Escadinhas Escadinhas Félix Nunes 12 R/C|2710-555|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA VELHA I|mh|||Estrada Estrada Pena 30|2710-609|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA AZUL HOSTEL|ah|||Rua Rua Capitão Mário Alberto Soares Pimentel 5|2710-589|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DA BOAVISTA|mh|||Rua Rua Albino José Baptista 25|2710-182|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DA PADERNA|mh|||Rua Rua Paderna 2 E 4|2710-604|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+A Capela|mh|||Avenida Avenida Barão Almeida Santos 3|2710-525|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+RESIDENCIAL REAL|ah|||Rua Rua Fernão de Magalhães 6|2705-308|Colares||||al
+ROOM SINTRA|mh|||1ª Rua RUA CIDADE DE SILVES  1A 5 D|2725-618|Algueirão-Mem Martins||||al
+VILLA ROMA SINTRA EVENTOS & TURISMO, LDA|mh|||Rua Rua Barbosa Du Bocage 2|2710-517|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+APARTAMENTO DA CAVALEIRA|mh|||Estrada DA CAVALEIRA A R/C H|2710-728|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA VELHA II|mh|||Estrada Estrada Pena 30|2710-609|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+VILLA MAÇÃ HOUSE|mh|||Avenida Avenida António Garcia de Castro 18|2705-297|Colares||||al
+PALÁCIO DE SINTRA - BED & BREAKFAST|mh|||Rua Rua Consiglieri Pedroso 23|2710-550|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SERRA E MAR|mh|||Rua Rua Amarela 13|2705-571|São João das Lampas||||al
+CASA DO ARCO|mh|||Rua Rua Consiglieri Pedroso 36|2710-550|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+THE BIESTER CHARM HOUSE|mh|||Estrada Estrada Pena 24|2710-609|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+DIARIO DE HISTORIAS - LDA|ah|||Largo Largo Afonso de Albuquerque 1 2 ESQ|2710-519|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+AL BUSTAN|mh|||Rua Rua Moinhos 43|2710-652|Colares||||al
+ISA'S HOME|mh|||Rua Rua Campo 15|2710-476|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA DE SANTO ANTONIO|mh|||Rua Rua Regueiras 21|2705-177|Colares||||al
+CAZA DO SINO|mh|||Calçada DOS CLERIGOS 5|2710-541|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CFGF - OPERADORA DE SERVIÇOS HOTELEIROS LDA|mh|||Rua Rua Consiglieri Pedroso 19|2710-550|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASAS DA ÁRVORE DAS VILLAS DE CINTRA|mh|||Rua Rua Conde Ferreira 11 1º A|2710-556|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DOS AVÓS DAS VILLAS DE CINTRA|mh|||Rua Rua Conde Ferreira 13 1º DTO|2710-556|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASAS DO LARGO E DO JARDIM DAS VILLAS DE CINTRA|mh|||Rua Rua Conde Ferreira 12 R/C|2710-556|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+LUXA|mh|||Largo Largo Ferreira de Castro 19|2710-551|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA DA PENALVA|mh|||Calçada Calçada Penalva 20/22/24|2710-494|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CHALET SINTRA 1892|mh|||Rua Rua Gago Coutinho 2|2710-566|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DE SÃO LAZARO|mh|||Rua Rua Serpa Pinto 16/16A|2710-512|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Pinho|mh|||Avenida Avenida Doutor Miguel Bombarda 57 A|2710-590|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+ECOALDEIA DE JANAS|mh|||Rua Rua Luzio 15|2710-267|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+O MEU CANTO|mh|||Avenida Avenida Atlântico 105 A|2705-287|Colares||||al
+SINTRA CHARM & VIEWS|mh|||Rua Rua Gomes de Amorim 17|2710-569|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA AURORA|mh|||Avenida Avenida Atlântico 151 CASA 5|2705-287|Colares||||al
+BLISS WHITE HOUSE|mh|||Avenida Avenida Marginal 46 r/c|2725-086|Algueirão-Mem Martins||||al
+CHALET VITORINO|mh|||Avenida Avenida Bombeiros Voluntários 2|2705-180|Colares||||al
+QUARTO DO PIRICA|mh|||Rua Rua Tanque Novo 43|2705-277|Colares||||al
+PAÇO DO BISPO-BOUTIQUE HOUSE|mh|||Largo Largo São Brás 88|2710-005|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+RUSTIC SINTRA COTTAGE|mh|||Travessa Travessa Pendoa 10|2710-610|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quinta do Pé Descaçco|mh|||Estrada Estrada da Várzea, Casal de S. Pedro - Cazal de S. José, S/N|2710-403|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DA PENHA FERRIM|mh|||Calçada Calçada São Pedro 6,8 E 10|2710-507|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CHALET O AMORZINHO - APARTAMENTOS TURISTICOS|mh|||Avenida Avenida Luís Augusto Colares 85|2705-109|Colares||||al
+CIDADES E DINASTIAS|mh|||Rua Rua Pinheiro Manso 6|2705-852|São João das Lampas||||al
+PEPE HOUSE|mh|||Avenida DE FRANÇA 10|2605-766|Casal de Cambra||||al
+SANTOS DA VILA|mh|||Escadinhas Escadinhas Hospital 6 - 8|2710-577|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Casa de Santo Amaro|mh|||1ª Rua Rua de Santo Amaro 73568|2710-566|Algueirão-Mem Martins||||al
+CERRADO DA SERRA|mh|||Travessa Travessa Celeiro S/N|2715-427|Almargem do Bispo||||al
+VILLA ESTEFÂNEA AL|mh|||Rua Rua Sacadura Cabral 21|2710-530|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Galo Preto - Sintra Guesthouse|mh|||Rua Rua Eça de Queirós 47|2710-671|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SINTRA1012 BOUTIQUE GUEST HOUSE II|mh|||Largo Largo Latino Coelho 6/7|2710-585|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+HAPPY SINTRA GUEST HOUSE BY CASA DO PRETO|mh|||Estrada Estrada Chão de Meninos 46|2710-194|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DO MARCO|mh|||Rua Rua Marco 47|2710-272|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Pátio do Saloio|mh|||Rua Rua Padre Amaro Teixeira de Azevedo 14|2710-633|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+MOURALUA|mh|||Rua Rua Capitão Mário Alberto Soares Pimentel 7 1º|2710-589|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DA VÁRZEA|mh|||Estrada DO MAGOITO - CASAL DA GRANJA  26|2710-252|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SHAMBALLAH YOGA RETREATS|mh|||Rua Rua Chão Velho 10|2705-627|São João das Lampas||||al
+Casa da Pendôa e Caracota|mh|||Largo Largo da Caracota 2 2º|2710-547|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Monte Abrãao Guest House|mh|||1ª Rua Alves de Sousa 5 1 Direito||União das freguesias de Massamá e Monte Abraão||||al
+STORYTELLERS VILLAS|mh|||1ª Rua Rua Marquês de Viana e Rua Dr. Leão de Oliveira 21,23,25,2|2710-516|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SALTYWAY|mh|||Rua Rua Alfredo Keil 42|2705-123|Colares||||al
+CONCHA|mh|||Rua Rua Musa em Férias 3|2705-145|Colares||||al
+QUINTA DO CASTANHEIRO - CASA DAS GLICÍNIAS|mh|||Travessa Travessa Santa Maria 11/13|2710-505|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Charm inn|mh|||Largo Largo Sousa Brandão 7|2710-506|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Casal de Santo António|mh|||Praceta Praceta Atlântica 6|2705-302|Colares||||al
+VILLA AEDAN SINTRA|mh|||Rua Rua José Antunes dos Santos 5-7A|2710-582|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+AL Penaferrim Sintra Rooms|mh|||Rua Rua Marquês Viana 2|2710-516|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DO GASPAR|mh|||Rua Rua Estrela da Manhã 2|2710-394|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CASA DO ALTO DA COLINA|mh|||Rua Rua Professor Doutor Edgar Cardoso 15|2710-732|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Rose Garden House I|mh|||Largo Largo Igreja 14|2710-487|Algueirão-Mem Martins||||al
+Rose Garden House II|mh|||Largo Largo Igreja 12|2710-487|Algueirão-Mem Martins||||al
+Casalinho da Azenha Charm House|mh|||Rua  Casalinho da Azenha|2710-404|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Mystic House of the Fog - Sintra|mh|||Calçada Calçada São Pedro|2710-509|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Apartamentos turisticos queluz|mh|||Rua Rua Heliodoro salgado 5 1º|2745-182|Queluz|168|2n3||al
+OASIS ANYWHERE - UNIP, LDA|mh|||Estrada Estrada Rodízio 86 A|2705-337|Colares||||al
+Casa da Lagartinha|mh|||Rua Rua 28 de Setembro n.º 70|2710-125|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Sintra Charm II|mh|||Escadinhas Escadinhas Santa Maria 6|2710-506|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+REQUINTE|mh|||Rua Rua Cerrado do Metro 11|2710-071|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CONVENTO DE SÃO SATURNINO|mh|||Rua Rua Campo da Bola S/N|2705-001|Colares||||al
+Bela Sintra|mh|||Avenida Avenida Liberdade 30 4 E|2745-297|União das freguesias de Massamá e Monte Abraão||||al
+CASA DA FERRARIA|mh|||Rua Rua Ferraria 3|2710-555|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Meraki Hostel|ah|||Avenida Avenida Eugene Levy 62, 64 1º|2705-304|Colares||||al
+Lugar da Vigia|mh|||Caminho Caminho Beira Mar 262|2705-564|São João das Lampas||||al
+Santa Maria Casa Nostra,Lda|mh|||Rua Rua Professor Doutor Joaquim Fontes 34 0|2710-654|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+THE PEAK SURF HOUSE|ah|||Rua Rua Jordão 4|2710-413|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quinta Dos Lobos e Almosquer|mh|||Caminho Caminho Frades 1|2710-560|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Happy Holiday Sintra|mh|||Rua Rua Doutor Alfredo da Costa 7 cave|2710-524|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SUN ROCA|mh|||Travessa Travessa Palmeiras 13|2705-349|Colares||||al
+PAU DE CANELA DOCE, ACTIVIDADES HOTELEIRAS, LDA|mh|||Rua Rua Doutor Alfredo da Costa 72|2710-524|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Nicolau Tolentino 13th|mh|||Rua Rua Nicolau Tolentino de Almeida 13 2 D|2745-183|Queluz||||al
+Cerrado das Fontainhas Lda|mh|||Rua Rua Tapada 35|2715-403|Almargem do Bispo||||al
+Cerrado das Fontainhas, Edificio C|mh|||Rua Rua Tapada 27|2715-403|Almargem do Bispo||||al
+VILADRAGA PORTUGAL|mh|||Travessa Travessa dos Caiadas Nº 2|2705-024|Colares||||al
+Chicken Raiser Cabin|mh|||Beco Beco Algarvio 4|2705-001|Colares||||al
+Azenhas do Mar Valley House|mh|||Rua Rua Costa Alva 28|2705-099|Colares||||al
+CASA DO ALBUQUERQUE|mh|||Rua Rua André Albuquerque 16 1º andar|2710-529|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+30Suite_AB|mh|||Rua Rua Forno 30 2 Esquerdo|2710-043|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+OSBORNE GUEST HOUSE|mh|||Rua Doutor Alfredo da Costa 86|2710-523|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quinta de Santa Maria|mh|||Rua Trindade Coelho 9 R/c|2710-625|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+QUINTA DA PEDRA FIRME|mh|||Rua Mesquita 15|2705-352|Colares||||al
+SINTRA MARMORIS CAMELIA|mh|||Rua Doutor Alfredo da Costa 9-11|2710-524|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Classic- Motel|ah|||Estrada Real 7|2710-450|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+PAÇO MARMÓRIS FIELD|mh|||Rua Capela Nossa Senhora da Conceição 33|2715-029|Pêro Pinheiro||||al
+Queluz Residence|mh|||Praceta Soares dos Reis 4 R/C Dtº|2745-222|Queluz||||al
+Maria Helena Mascarenhas|mh|||Praceta Soares dos Reis 4 7º Esquerdo|2745-222|Queluz||||al
+Stay in Sintra|mh|||Pátio Olivença 6|2710-600|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Chalet do Eléctrico 92|mh|||Avenida Nunes de Carvalho 92|2710-596|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Collares Petit Palais|mh|||Escadinhas Escadinhas do Pelourinho 1|2705-202|Colares||||al
+Your Home Queluz|mh|||Rua Combatentes da Grande Guerra 34 3 Dto|2745-094|Queluz||||al
+Vivenda Creative Home|mh|||Rua José Alfredo da Costa Azevedo 24|2710-464|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Sintra Universe|mh|||Rua Pendoa 12 3|2710-610|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Quartos de Sofia|mh|||Impasse Oca 5 R/C ESQ|2735-152|União das freguesias de Agualva e Mira-Sintra||||al
+Casa do Chafariz|mh|||Rua Direita de Massamá 96 1 E|2745-751|União das freguesias de Massamá e Monte Abraão||||al
+MOBY DICK LODGE SINTRA|mh|||Rua Verde Pinho 3|2705-176|Colares||||al
+Deep Sintra - Authentic Country Side Experience|mh|||Rua do Espírito Santo 22|2715-675|Montelavar||||al
+Come Inn Sintra|mh|||Avenida Heliodoro Salgado 23|2710-575|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Sintra lousa|mh|||Rua João de Deus 82|2710-579|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+45 Pines West|mh|||Rua do Alto dos Fetos 102|2705-437|São João das Lampas||||al
+CASA DO ALBUQUERQUE II|mh|||Rua André Albuquerque 16 R/C|2710-529|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Sintra Retreat Residences|mh|||Rua Tomé de Barros Queirós 8/14|2710-624|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Casa do Visconde de Ouguela|mh|||Escadinhas Visconde Ouguela 1|2710-601|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+CHALLET AZENHAS|mh|||Avenida Nossa Senhora Esperança 179|2705-616|São João das Lampas||||al
+ALDEIAS DE SINTRA|mh|||Rua 5 de Outubro 4|2705-880|Terrugem||||al
+Casa do Ouriço|mh|||Rua da Malhada 18B|2705-112|Colares||||al
+Sintra Paradise|mh|||Rua da Pendoa 12 1|2710-610|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Lemon Tree House|mh|||Rua do Rio da Azenha 36|2725-433|Algueirão-Mem Martins||||al
+VILLAGE SINTRA GUEST HOUSE|mh|||Rua Particular 6 1º D|2710-605|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Silent Place|mh|||Rua António José da Luz 8|2635-650|Rio de Mouro||||al
+QUINTA DO OLIVAL|mh|||Rua Maria Inácia Perdigão Silva 17|2635-564|Rio de Mouro||||al
+Casa do Algarvito|mh|||Avenida 29 de Junho 40|2705-841|Terrugem||||al
+Vale da Lua|mh|||Rua Doutor Alfredo da Costa 62 1 -|2710-523|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+SLEEPIN SINTRA 2|mh|||Rua Gago Coutinho 24 1|2710-566|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Stay Easy Sintra|mh|||Estrada da Várzea s/n|2710-403|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)||||al
+Casa do Forno Guest House - Sintra Country Cottages|mh|||Rua das Buracas 10 e 12|2715-625|Montelavar||||al
+Vivenda Felicidade - Coliving Surf & Permaculture|mh|||Largo Largo 7 R/C|2705-776|Colares||||al
+Sintra Soul Retreat|mh|||Estrada do Rodízio 32||Colares||||al
+Casa Portela Sintra|ap|||Rua Rua António Joaquim das Neves n.12 3º ESQ|2710-422|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)|1jt|1ql|m|al
+Ribeira dos Marinheiros Azul|ap|||Rua Rua Marinheiros 27 R/C ESQ|2705-198|Colares|1iz|16i|m|al
+NOÉMIA MARIA DOS SANTOS ANTUNES GONÇALVES|ap|||Rua Rua Elias Garcia 195 1 A|2735-682|União das freguesias do Cacém e São Marcos|1ap|283|m|al
+Apartamento Portela Sintra|ap|||Praça D. Afonso V 5 6º F|2710-521|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)|1jw|1pc|m|al
+Apartomento Fitares|ap|||Avenida Avenida de Fitares 25 6 A|2635-009|Rio de Mouro|1fq|278|m|al
+CASA DA ROCHA|mr|||Rua Rua Entre Quintas 9|2710-462|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)|1l9|1kd|m|al
+Casa Monte Lua 1|mr|||Rua Rua Barbosa Du Bocage DEP 2|2710-517|União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)|1h9|1if|m|al
+COZY APARTMENT CACÉM|ap|||Rua João de Deus 13 1º A|2735-286|União das freguesias do Cacém e São Marcos|1b4|2av|m|al

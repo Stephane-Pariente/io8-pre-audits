@@ -1,4 +1,5 @@
 @paljezur|37.1|-9.0|pt|Aljezur
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Praia do Canal Nature Retreat|h|5|56|Vale dos Polvos - Valinhos|8670-156|Aljezur|18t|1be
 Utopia|h|3|30|Urbanização Paisagem Oceano Lt 110|8670-158|Aljezur|1ju|160
 Vale da Telha|h|2|26|Apartado 101 Vale da Telha|8670-156|Aljezur|1kk|15s
@@ -10,7 +11,7 @@ Vale Palheiro|ag||11|Rua Vale Palheiro|8670-016|Aljezur|1oq|1gi
 Herdade Monte do Sol|cc||10|Herdade Monte do Sol, Arrifana|8670-111|Aljezur|1hw|15z
 Monte Velho|cc||10|Herdade do Monte Velho - Carrapateira|8670-230|Bordeira|jj|yq
 Monte da Vilarinha|cc||10|Monte da Vilarinha - Vilarinha|8670-238|Bordeira|j6|13e
-Monte do Cardal - Casa de Campo|cc||9|Lugar do Cardal|8670-320|Odeceixe|2bq|1ns
+Monte do Cardal - Casa de Campo|cc||9|Lugar do Cardal|8670-320|Odeceixe|2bq|1ns|
 Quinta das Alfambras|cc||9|Charneca Monte das Moças - Francelho Caixa Postal 551 Monte Ruivo|8670-143|Bordeira|wv|1gg
 Vila Lira|cc||9|Sítio da Azia, Caixa Postal 81C Azia|8670-411|Rogil|25j|1s9
 Muxima - Montes Ferreiros|cc||8|Montes Ferreiros, cx postal 265A|8670-050|Aljezur|1jp|1kx
@@ -40,7 +41,7 @@ Monte Barranco da Baía|cc||2|Estrada da Baía dos Tiros, Maria Vinagre|8670-412
 Monte da Sapaleira|cc||2|Monte da Sapaleira - Carrascalinho|8670-417|Aljezur|1yc|1p0
 Quinta do Oryon|cc||2|Montes Galegos|8670-144|Aljezur|1lo|1fn
 Calma Aljezur 30|cc||1|Rua Serro do Mosqueiro, 30|8670-056|Aljezur|1nl|1ia
-Calma Aljezur 32|cc||1|Rua Serro do Mosqueiro, 32|8670-056|Aljezur|1nl|1ic
+Calma Aljezur 32|cc||1|Rua Serro do Mosqueiro, 32|8670-056|Aljezur|1nl|1ic|
 Carpe Vita casa retiro do surfista|cc||1|Rua Serro do Mosqueiro, 26|8670-056|Aljezur|1nk|1id
 Casa dos Cantoneiros|mh||1||||17w|1gf|o
 Casa retiro do árabe|cc||1|Rua Serro do Mosqueiro, 28|8670-156|Aljezur|1nl|1ib
@@ -48,8 +49,8 @@ Monte da Xara|cc||1|Monte Velho da Seiceira, Caixa Postal 208C|8670-446|Aljezur|
 Retiro do Mocho|cc||1|Pero Vicente - Caixa Postal 414 L|8670-440|Rogil|27e|1ft
 Amazigh Design Hostel|ah|||Rua da Ladeira 5|||1ob|1ij|o
 Anchor House Portugal|mh|||Sector E, Lote 315 315|8670-156||1m5|189|o
-Apartamentos Canal de Água|mo||||||2iw|1q4|o
-Arrifana Destination Boutique Hotel|ah||||8670-111||1i7|12k|o
+Apartamentos Canal de Água|ap||||||2iw|1q4|o
+Arrifana Destination Boutique Hotel|mh||||8670-111||1i7|12k|o
 Arrifana Ocean View|mh||||||1iy|14k|o
 Azimute Guest House|mh|||Urbanização Vale da Telha G121|8670-156||1nv|142|o
 Bohemian antique guesthouse|mh|||Largo 1º de Maio 6|||2kj|1ru|o
@@ -65,15 +66,15 @@ Casa de Hospedes Margarita|mh||||||2ko|1ro|o
 Dorita|mh||||||2ml|1k5|o
 Hospedaria D. Maria|mh|||Rua do Rio 22|8670-320||2kq|1s2|o
 Hospedaria Firmino Bernardino|mh||||||2ks|1ri|o
-Hostel Seixe|mh|||Rua Nova 17|||2ke|1rt|o
+Hostel Seixe|ah|||Rua Nova 17|||2ke|1rt|o
 Hostel do Mar|ah|||Rua de Ferragudo 2|8670-230||nc|t6|o
 Kanalu Lifestyle House|h|||Vale de Telha 166|8670-156||1on|11x|o
 Lago Silencioso|h||||||1ks|1a9|o
 Living Lodge|mh|||Urb. Arrifa mar Lote 11|||1hu|12f|o
-Mayla Surf House|mo||||||1lc|17l|o
+Mayla Surf House|ah||||||1lc|17l|o
 MissionToSurf Portugal - Surfcamp|ah|||Urbanização Vale da Telha H12|8671-909||1m4|13g|o
 Monte da Cunca|mh||||||pb|uf|o
-Monte da Fome Aguda|mh||||||2cw|1u0|o
+Monte da Fome Aguda|ap||||||2cw|1u0|o
 Nomad Surf Resort - Russo Surf Camp|mh||||||10e|163|o
 Oceano|mh||||||1io|10u|o
 Onda vicentina b&b|mh||||||1oc|14p|o
@@ -81,16 +82,16 @@ Pensão Luar|mh||||||2kg|1r7|o
 Pensão das Dunas|mh|||Rua da Padaria 9|||nk|sb|o
 Residencial Laranjeira|mh||||||2ko|1rq|o
 Residência do Parque|mh||||||2kc|1s0|o
-Royal Blue Ocean|mh|||1|||234|1ji|o
+Royal Blue Ocean|mr|||1|||234|1ji|o
 Sol Mar|mh||||||2ko|1rb|o
 Stressfree Charme House|ah|||Rua Nova 6|||2ki|1ru|o
-Sudoeste Guest House|mh|||Travessa das Amoreias|||2kn|1rp|o
+Sudoeste Guest House|mr|||Travessa das Amoreias|||2kn|1rp|o
 Surf School Camp|mh||||||n9|xc|o
 Surf'N'Sand Eco Farm|ah||||||oi|tr|o
 Surfcamp Arrifana|ah||||||1hr|12g|o
 The Lighthouse Hostel|ah|||Urbanização Arrifamar, lote 26|8670-156||1hr|12t|o
 Villa-Sem-Estresse|mh|||F1|||1m8|14t|o
-Villaceixe Housestay|mh|||Rua 25 de Abril 28|8670-320||2kd|1rd|o
+Villaceixe Housestay|mr|||Rua 25 de Abril 28|8670-320||2kd|1rd|o
 Yucca Garden Lodge|mh|||Sector J 59|||1of|12x|o
 Alma Cheia|ap||||||2er|1j5|mo
 C40|ch||||||1u1|17h|mo
@@ -105,3 +106,280 @@ Parque de Campismo do Serrão|cp|3||Herdade do Serrão|8670-121|Aljezur|1uu|1fw|
 Retiro do Adelino|ap||||||2kd|1rx|mo
 Sítio do Castelo|ap||||||k0|qy|mo
 casa Nela holiday house|ch|||Rua das Parreiras 16|8670-320||2ke|1ro|mo
+Arrifana Louge Guest House|mh|||Urbanização Arrifamar, Lote 46|8670-111|Aljezur||||al
+Solar dos Vales|mh|||Zona Vales|8670-158|Aljezur||||al
+Casa Barbara Andrea Jager|mh|||Urbanização Vale da Telha,sector D,lote 96|8670-156|Aljezur||||al
+Utopia Guesthouse|mh|||Urbanização Paisagem Oceano, Lote 110|8670-158|Aljezur||||al
+Daguasoul House|mh|||Urbanização Urbanização Vale Telha  R/C|8670-156|Aljezur||||al
+O PALAZIM|mh|||Estrada Nacional 120|8670-014|Aljezur|1sf|1lj||al
+Casa Arrifana Surflodge|mh|||Urbanização Vale da Telha,sector B, Lt 58|8670-156|Aljezur||||al
+CASA DA ANA|mh|||Zona Palmeirinha do Picão|8670-111|Aljezur||||al
+CASA DA MARIA|mh|||Zona Palmeirinha do Picão|8670-111|Aljezur||||al
+Casa do Tramelo|mh|||Zona Tramelo - Alfambras|8670-237|Bordeira||||al
+Casa da Oliveira|mh|||Urbanização Espartal, lote 118-1ªfase|8670-119|Aljezur|1um|16o||al
+CASA FAJARA|mh|||Zona Carrapateira|8670-230|Bordeira||||al
+Aljezur Villas Hostel|ah|||Urbanização Vale da Telha|8670-156|Aljezur||||al
+Casa Secret Spot Friendshouse|mh|||Urbanização Vale da Telha,sector G,Lt170|8670-156|Aljezur||||al
+Casa Boa Vida Social Club|ah|||Urbanização Vale da Telha,sector F, Lt 52|8670-156|Aljezur||||al
+AMAZIGH|ah|||Rua Rua da Ladeira 5|8670-065|Aljezur||||al
+CASA ANNELIESE|mh|||Zona Brejinhos|8670-446|Aljezur||||al
+ALOJAMENTO FURTADO|mh|||Zona Bacelos do Rio|8670-230|Bordeira||||al
+Arrifana SURF HOSTEL|mh|||Urbanização Vale da Telha|8670-156|Aljezur||||al
+Alto da Lua|mh|||Volta Corte Pêro Jaques|8670-120|Bordeira||||al
+CASA DE HOSPEDES "A LAREIRA"|mh|||Rua 13 de Janeiro|8670-025|Bordeira||||al
+HOSPEDARIA CLÁUDIO|mh|||Rua Rua da Estrada Nacional 15|8670-320|Odeceixe|2kd|1rz||al
+Hospedaria Magarida Malveiro|mh|||Rua das Amoreiras 16|8670-320|Odeceixe||||al
+Arrifana Retreat|mh|||Zona Sector A Lote 64|8670-156|Aljezur||||al
+Casa da Pipa|mh|||Urbanização Vale da Telha,sector D,Lt 116|8670-156|Aljezur||||al
+Casa Conceição|mh|||Urbanização dos Malhadais Bloco 2 Lote 4|8670-320|Odeceixe||||al
+Nomad Resort Vale Figueiras|mh|||Zona Malhada dan Serva|8670-000|Aljezur||||al
+Ocean Life|mh|||Urbanização Paisagem Oceano-Picão de Bixo Lote 2|8670-156|Aljezur||||al
+Casa Cláudia|mh|||Rua de Timor - Lote 3|8670-320|Odeceixe||||al
+Casa do Vale|mh|||Zona Vale da Telha Sector A Lote 57|8670-111|Aljezur||||al
+Casa da Agnes|mh|||Urbanização do Arneiro, Lt 8|8670-230|Bordeira||||al
+Amado Surf House|mh|||Zona Cerca da Alcaria|8670-230|Bordeira||||al
+Carrapateira House|mh|||Rua do Pescador 11|8670-230|Bordeira||||al
+Quartos Quinta do Sabugueiro|mh|||Quinta do Sabugueiro - Estrada Nacional 120 - Aljezur|8670-000|Aljezur||||al
+Moradia Mar|mh|||Urbanização dos Malhadais, Lote 9, 2ª fase|8670-320|Odeceixe|2ib|1r5||al
+Volta à Terra|mh|||Rua Estrada Nacional|8670-320|Odeceixe||||al
+Casa Florindo|mh|||Rua Florindo 10|8670-058|Aljezur|1no|1i1||al
+aljezurwestcoastsurfcamp|mh|||Urbanização Urbanização Vale Telha Sector B Lote 99|8670-156|Aljezur||||al
+Casa Oliveira|mh|||Rua Rua Timor Lote 5 - Loteamento dos Malhadais|8670-320|Odeceixe||||al
+Hi Arrifana Destination Hostel ( Pousada da Juventude da Arrifana)|ah|||Zona  Arrifana|8670-111|Aljezur||||al
+Monte da Sacha|mh|||Zona  Picão de Cima||Aljezur||||al
+Monte das Águias|mh|||Zona Cabeço de Águia|8670-415|Rogil||||al
+Vivenda Duarte|mh|||Estrada Nacional Estrada Nacional|8670-230|Bordeira||||al
+Arrifana em Flor|mh|||Urbanização Urbanização Vale Telha Sector A Lote 7 Caixa Postal 1728|8670-156|Aljezur||||al
+Casa Mariposa|mh|||Rua Vilarinha|8670-230|Bordeira||||al
+Surf-4-Life|mh|||Urbanização Urbanização Vale Telha Sector G Lote 150|8670-156|Aljezur||||al
+Arrifana Pines|mh|||Zona Vales|8670-158|Aljezur||||al
+Casa Dachamama|mh|||Urbanização Vale da Telha, Sector H, Lote 137|8670-156|Aljezur||||al
+Casa Piteira|mh|||Urbanização Urbanização Vale Telha Sector H Lote 191|8670-156|Aljezur||||al
+Casa Saudade|mh|||Urbanização Vale da Telha, Sector H, Lote 107|8670-156|Aljezur||||al
+Quintinha Mojud|mh|||Zona Sitio de Esteveirinha|8670-418|Rogil|264|1k2||al
+Vicente House|mh|||Urbanização Urbanização Vale Telha|8670-156|Aljezur||||al
+Casa Arrifana|mh|||Urbanização Vale da Telha, Sector A, Lote 50|8670-156|Aljezur||||al
+Casa Ermelinda|mh|||Rua da Serra 28|8670-130|Aljezur|1nz|1l8||al
+Casa Maracuya|mh|||Urbanização Urbanização Vale Telha Sector L Lote 185|8670-156|Aljezur||||al
+L- Colesterol|mh|||Zona Hortas do Rio|8670-230|Bordeira||||al
+Casa Olinda|mh|||Urbanização Vale da Telha, sector A, Lote 52|8670-156|Aljezur||||al
+Casinha do Mar|mh|||Rua Urbanização dos Malhadais - Rua Zeca Afonso lote 31 31|8670-320|Odeceixe|2ii|1rf||al
+Casa dos Arcos|mh|||Rua dos Bombeiros 1|8670-084|Aljezur||||al
+Quinta Vicentina|mh|||Zona Corte Sobro Caixa Postal 462 - C|8670-000|Aljezur||||al
+JO HOUSE|mh|||Travessa Rua da Escola  23|8670-021|Aljezur|1o4|1k8||al
+Villa Vicentina|mh|||Urbanização Vale da Telha, Sector J, lote 206|8670-156|Aljezur||||al
+Casa da Água|mh|||Zona Sítio Monte da Cunca|8670-230|Bordeira||||al
+Verdemar Guest House|mh|||Rua Rua 25 de Abril n.º 150 B e C|8670-088|Aljezur|1n4|1ij||al
+Quinta Reuffurth|mh|||Zona  Corte de Sobro|8670-417|Aljezur|203|20t||al
+Casa Graciete|mh|||Rua da Padaria Lote D|8670-230|Bordeira||||al
+Barranco da Parreira|mh|||Zona Barranco da Parreira|8670-220|Bordeira||||al
+Quinta Brilho do Sol|mh|||Zona Vale José Gomes|8670-415|Rogil||||al
+Casa da Família Feliz|mh|||Urbanização do Espartal 19-B|8670-119|Aljezur|1uv|16w||al
+Casa Petúnia|mh|||Rua Moinho da Cruz|8670-137|Aljezur||||al
+O Monte|mh|||Zona O Monte - Almarjanito|8670-001|Aljezur|144|1lo||al
+Refúgio do Sol|mh|||Rua das Pedras Pretas 33|8670-440|Rogil|22u|1ik||al
+Casa da Olívia|mh|||Rua Rua Direita 22|8670-230|Bordeira||||al
+Daguasoul Hostel|ah|||Rua Rua 25 de Abril 140|8670-088|Aljezur|1n8|1ii||al
+Casa do Vicênte|mh|||Avenida Avenida 16 de Junho 56|8670-440|Rogil|23o|1jo||al
+Bonnys Cove|mh|||Urbanização Arrifamar   8|8670-111|Aljezur||||al
+Discutella Vicêntina|mh|||Urbanização  Urbanização Arrifamar Lote 15|8670-111|Aljezur||||al
+Horta do Vale - Nature House|mh|||Zona Barranco do Vale  7|8670-320|Odeceixe|2k1|1ru||al
+Thomas Gary Crewe|mh|||Zona Maria Serrão|8670-000|Aljezur||||al
+Monte na Praia|mh|||Urbanização Urbanização Espartal Lote 52|8670-119|Aljezur|1uh|16l||al
+Sunset Room|mh|||Loteamento  Loteamento Municipal de Maria Vinagre Lote 9|8670-430|Rogil||||al
+Atlantic Lodge|mh|||Rua Rua Dom Francisco Gomes de Avelar 4|8670-083|Aljezur|1o2|1kx||al
+Casa das Dunas|mh|||Rua Rua Padaria 7|8670-230|Bordeira||||al
+Villa Arrifana|mh|||Urbanização  Vale da Telha, setor L, lote 166, cxp 363|8670-156|Aljezur||||al
+Casa de Mar|mh|||Urbanização Urbanização Vale da Telha C-88|8670-156|Aljezur||||al
+Casa Wan|mh|||Urbanização Urbanização Vale da Telha Sector AL - Lote 28|8670-156|Aljezur||||al
+Studio 303|mh|||Urbanização  Vale da Telha setor E 303|8670-156|Aljezur||||al
+Casa Lua|mh|||Urbanização  Setor J 26|8670-156|Aljezur||||al
+CarrapateiraMar Guesthouse|mh|||Urbanização Urbanização Bacelos do Rio 129-P|8670-230|Bordeira||||al
+A casa dos amigos|mh|||Estrada Estrada Charneca 1|8670-061|Aljezur||||al
+Joeri Van de Vliet|ah|||Urbanização Urbanização Espartal 53|8670-119|Aljezur|1uk|16m||al
+Villa Flávia|mh|||Urbanização Urbanização Vale da Telha Lote 86|8670-156|Aljezur||||al
+Casa Nook Arrifana|mh|||Urbanização Urbanização Vale da Telha C 104 R/C|8670-156|Aljezur||||al
+casas do poente|mh|||Travessa do Poente 1|8670-440|Rogil||||al
+SULSEIXE GUESTHOUSE|mh|||Rua 25 de Abril 16|8670-320|Odeceixe||||al
+Casa Presente|mh|||Urbanização Bacelos do Rio CX 113 R/C-A|8670-230|Bordeira||||al
+Casa da Boa Vista|mh|||Travessa Boavista 9|8670-230|Bordeira||||al
+ZENERGY - GUEST HOUSE|mh|||Rua Isaura de Oliveira Reis LT 44|8670-320|Odeceixe||||al
+Odeceixe Beach Houses|mh|||Rua 25 de Abril 19|8670-320|Odeceixe||||al
+Casa Mira|mh|||Urbanização Vale da Telha, Sector E, lote 55, 8670-156 Aljezur 55|8670-156|Aljezur||||al
+Casa das Árvores|mh|||Zona Sítio do Salto, Bordeira|8670-220|Bordeira||||al
+Casa Salsa|mh|||Urbanização Vale da Telha Lote 83|8670-156|Aljezur||||al
+Flor.Al|mh|||Rua 25 de Abril 58 R/C A|8670-088|Odeceixe||||al
+Dowdle house|mh|||Urbanização Vale da Telha, Setor L, Lote 153|8670-156|Aljezur||||al
+Pamela Manuhutu|mh|||Rua do Comércio 2|8670-220|Bordeira||||al
+Casa da Maré – Odeceixe|mh|||Rua da Flor 4|8670-320|Odeceixe||||al
+Casinha Menta|mh|||Rua Direita 20|8670-230|Bordeira||||al
+Vila Gira Odeceixe|mh|||Rua da Amoreira Edf. A|8670-320|Odeceixe||||al
+Casa Primavera|mh|||Urbanização Vale da Telha, Setor C, lote 22|8670-156|Aljezur||||al
+Sunset Guesthouse|mh|||Rua São João Deus 3|8670-085|Aljezur||||al
+Casa Serena|mh|||Urbanização Vale da Telha, Sector G, Lote 76|8670-156|Aljezur||||al
+Aldeia Caiçara Arrifana|ah|||Urbanização Vale da Telha L36|8670-156|Aljezur||||al
+Casa dos Avós|mr|||Avenida 16 de Junho 141|8670-440|Rogil|22j|1jf|m|al
+Casa das Andorinhas|mr|||Avenida 16 de Junho  139 1º|8670-440|Rogil|22k|1jg|m|al
+Quinta da Ribeira - Casa Amarela|mr|||Zona Vale de Carros|8670-440|Rogil|23l|1pt|m|al
+Casa Espartal Villa 25 AL|mr|||Urbanização Espartal, lote C 25|8670-119|Aljezur|1u9|17a|m|al
+Casa Soalheira Grande|mr|||Zona Maria Vinagre|8670-430|Rogil|293|1nc|m|al
+CASA JASMIN|mr|||Zona Praia do Monte Clérigo|8670-140|Aljezur|1ud|14s|m|al
+CASA QUINTAL DA NORA|mr|||Rua Rua da Várzea 26|8670-320|Odeceixe|2kh|1r8|m|al
+CASA DOS PAIS|mr|||Rua Rua das Amoreiras 13|8670-320|Odeceixe|2ko|1rp|m|al
+Casa Sol da Praia|mr|||Caminho Municipal Caminho Municipal 1001|8670-325|Odeceixe|2mk|1k8|m|al
+MONTE DO TANOEIRO - CASA TONEL|ap|||Zona Camarate - Rogil|8670-416|Rogil|24f|1nm|m|al
+CASA KOKOPELLI|mr|||Urbanização Espartal|8670-119|Aljezur|1ux|177|m|al
+VIVENDA DA PAZ|mr|||Urbanização Vale da Telha|8670-156|Aljezur|1oi|135|m|al
+Casa Limão|mr|||Rua das Parreiras- Cabeças 13|8670-071|Aljezur|1pa|1io|m|al
+Odeceixe Hostel|mr|||Rua Rua das Amoreiras|8670-320|Odeceixe|2kq|1rm|m|al
+Casa Campo e Praia|mr|||Rua Pedras Pretas 19|8670-440|Rogil|22v|1iy|m|al
+THE BOATHOUSE|mr|||Urbanização Espartal|8670-119|Aljezur|1vj|17t|m|al
+Casa Margarida|mr|||Urbanização Espartal, Lote B1, fracção D|8670-119|Aljezur|1us|177|m|al
+Casa Azul|ap|||Rua da Padaria - Apartamento A 17|8670-230|Bordeira|ne|sx|m|al
+Monte do Sul- Casa Limoeiro|mr|||Zona Monte do Cagaçal|8670-320|Odeceixe|2jz|1ns|m|al
+Casa do Mar|mr|||Rua 25 de Abril  133|8670-320|Odeceixe|2jl|1r4|m|al
+Casa da Várzea|ap|||Rua da Várzea   R/C I|8670-320|Odeceixe|2ku|1rj|m|al
+Adilia Guerreiro Pacheco Rosa|mr|||Rua da Praia  10|8670-440|Rogil|23d|1j7|m|al
+Casa da Vila|mr|||Rua Costa do Castelo 17|8670-057|Aljezur|1np|1i9|m|al
+Beachouse|mr|||Zona Praia do Monte Clérigo|8670-140|Aljezur|1u4|14r|m|al
+MORADIAODE 119B|mr|||Rua 25 de Abril 119 B r/c|8670-320|Odeceixe|2jo|1r6|m|al
+MORADIAODE 119|mr|||Rua 25 de Abril 119 r/c|8670-320|Odeceixe|2jp|1r6|m|al
+Casa Senhorinha|mr|||Rua das Figueiras 15/17|8670-069|Aljezur|1nf|1ic|m|al
+Casa B|mr|||Rua das Figueiras 11|8670-059|Aljezur|1ne|1ic|m|al
+Casa Figueira|mr|||Rua das Figueiras 9|8670-059|Aljezur|1nd|1ic|m|al
+Casas do Zé|ap|||Rua Principal  10 1.º|8670-320|Odeceixe|2mn|1kb|m|al
+Vila Sofia|mr|||Urbanização Espartal, 1ªfase, Lote 103|8670-140|Aljezur|1u0|173|m|al
+Casa de Seixe|mr|||Rua das Camélias 3|8670-320|Odeceixe|2k6|1rj|m|al
+Casa da Vila|mr|||Rua Nova 30|8670-320|Odeceixe|2ka|1rt|m|al
+Casa dos noivos|mr|||Rua 25 de Abril  112|8670-320|Odeceixe|2j5|1r0|m|al
+KASA ODECEIXE|ap|||Rua da Liberdade 17|8670-320|Odeceixe|2j4|1r4|m|al
+Casa Azul|mr|||Rua das Amoreiras 15|8670-320|Odeceixe|2ko|1ro|m|al
+Casa da Botelha|mr|||Rua da Botelha 32 1º|8670-320|Odeceixe|2k6|1ru|m|al
+Casa Malaveiro|ap|||Rua das Amoreiras 16 r/c|8670-320|Odeceixe|2ko|1rp|m|al
+Casa Ode 119 A|mr|||Rua 25 de Abril 119 A r/c|8670-320|Odeceixe|2jp|1r6|m|al
+Casa dos Avós|mr|||Rua do Miradouro 3|8670-320|Odeceixe|2k4|1rj|m|al
+Casa Mediterranica|mr|||Urbanização do Espartal, Lote 104|8670-119|Aljezur|1u2|172|m|al
+Casa da Várzea|ap|||Rua do Forno 29 2º Frente|8670-320|Odeceixe|2kh|1rf|m|al
+Apartamento Bela Vista|ap|||Rua do Forno 29 3º Esq.º|8670-320|Odeceixe|2ki|1rg|m|al
+Quinta da Bunheira - Casa do Milhano|ap|||Zona Bunheira|8670-440|Rogil|246|1eq|m|al
+Casa Blanca|mr|||Travessa Travessa 25 de Abril 177|8670-320|Odeceixe|2j6|1r0|m|al
+Casa Alba|mr|||Rua Rua Rossio n.º 15 R/C|8670-320|Odeceixe|2kk|1rx|m|al
+Casa Clara|mr|||Rua Rua Forno n.º 17|8670-320|Odeceixe|2km|1rj|m|al
+Monte das Inteirissas|mr|||Zona Serominheiro - Monte das Inteirissas|8670-130|Aljezur|1ya|1rk|m|al
+Casa dos Malhadais|mr|||Urbanização dos Malhadais - 5ª fase 4|8670-320|Odeceixe|2i2|1rc|m|al
+Odeceixe Mar|ap|||Rua do Forno  29|8670-320|Odeceixe|2kh|1rg|m|al
+Casa da Terra|mr|||Rua da Boa Vista 17|8670-060|Aljezur|1ph|1in|m|al
+Casa da Marta|mr|||Urbanização dos Malhadais lote 24 2.º fase|8670-320|Odeceixe|2ic|1rq|m|al
+Furadouro|mr|||Zona Furadouro|8670-440|Odeceixe|2hs|1yg|m|al
+Casa Cardal de Cima|mr|||Zona Cardal|8670-320|Odeceixe|2bo|1nw|m|al
+Caso do Sargo|ap|||Rua do Posto|8670-320|Odeceixe|2mm|1kd|m|al
+Várzea Gonçala|ap|||Zona  Ribeira da Cerca|8670-014|Aljezur|1r6|212|m|al
+Casa Silva|ap|||Rua Rua Liberdade 35|8670-320|Odeceixe|2iy|1r5|m|al
+Retiro dos Pinheiros|mr|||Zona  Sítio do Serominheiro  Caixa Postal 378-C|8670-417|Aljezur|1z7|1su|m|al
+Fonte de Paz e Felicidade|mr|||Zona Craveira|8670-088|Aljezur|1gi|1ef|m|al
+Casa do Limoeiro|mr|||Rua 25 de Abril 73|8670-320|Odeceixe|2k2|1rj|m|al
+Casa Atlântico|mr|||Zona Monte das Parreiras, Odeceixe|8670-320|Odeceixe|2gx|1qq|m|al
+O Cantinho Algarvio - Odeceixe|mr|||Rua 25 de Abril 114|8670-320|Odeceixe|2j5|1r0|m|al
+Horta Velha - Monte Alegre|mr|||Quinta Horta Velha - Monte Alegre|8670-320|Odeceixe|2jh|1mv|m|al
+Eco- Casa|mr|||Rua Rua Cerro do Mosqueiro 56|8670-056|Aljezur|1ne|1ie|m|al
+Casa Bougainvillea|mr|||Zona Sitio do Carvalhal Apartado 6|8670-014|Aljezur|1v4|1lq|m|al
+Casa Passarinho|mr|||Rua da Alegria  6|8670-000|Aljezur|1nn|1i4|m|al
+Casa do Barranco|mr|||Rua do Barranco 5|8670-320|Aljezur|1nr|1i9|m|al
+Casa Verde|mr|||Rua do Vento 25|8670-082|Aljezur|1nk|1ih|m|al
+Casa Azul|ap|||1º Beco  Praia de Odeceixe  1º.|8670-325|Odeceixe|2mq|1k8|m|al
+Casinha do Sobreiro|mr|||Zona Vale da Ripa|8670-211|Bordeira|w8|1e4|m|al
+Musa House|mr|||Zona Corte de Sobro|8670-417|Aljezur|1zr|1vx|m|al
+Casa Madalena|mr|||Travessa do Barranco  1-A|8670-057|Aljezur|1nr|1ia|m|al
+Vivenda Costa A|ap|||Rua dos Covões 10|8670-320|Odeceixe|2jz|1ru|m|al
+Vivenda Costa B|ap|||Rua dos Covões 10|8670-320|Aljezur|214|1q6|m|al
+Casas do Zé Villa|ap|||Variante 19 de Abril 20 1 Esq|8670-325|Odeceixe|2kl|1r4|m|al
+Casa Lice|ap|||Travessa Rua 25 de Abril 11 1.º B|8670-320|Odeceixe|2kb|1ro|m|al
+Casa Matias|mr|||Rua dos Bombeiros, Lote 13|8670-084|Aljezur|1of|1lg|m|al
+OBH|mr|||Urbanização do Espartal, Lote 13 B|8670-119|Aljezur|1v0|176|m|al
+Casa Aurea|mr|||Rua 25 de Abril 120|8670-320|Odeceixe|2j3|1r0|m|al
+Casa da Areia|ap|||Rua Rua da Praia 20 1º B|8670-320|Odeceixe|2ki|1r9|m|al
+ALL SWELL - Sup/Surf Family Farm - A|ap|||Zona Vidigal|8670-417|Aljezur|1ya|1q4|m|al
+Casa da Esteveira|mr|||Zona Esteveira|8670-440|Rogil|2a6|1gx|m|al
+Lucas House 1|mr|||Zona Praia do Monte Clérigo|8670-140|Aljezur|1uz|157|m|al
+Lucas House 2|mr|||Zona Praia do Monte Clérigo|8670-140|Aljezur|1uy|157|m|al
+Casas Serro do Forte B|mr|||Rua Serro do Forte|8670-417|Aljezur|1p7|1ij|m|al
+Casa da Boa Vista|mr|||1ª Rua da Boa Vista 13|8607-060|Aljezur|1pf|1im|m|al
+Casa Dinis|mr|||Urbanização do Espartal, Lote B 13, 2ª fase|8670-119|Aljezur|1v1|176|m|al
+Moradia Rossio,11|mr|||Rua Rua Rossio 11|8670-320|Odeceixe|2ki|1rv|m|al
+Analog Apartment|mr|||Rua da Boavista 21|8670-087|Aljezur|1pj|1in|m|al
+Casa Nova da Frente|mr|||Zona Maria Vinagre  5|8670-430|Rogil|2ao|1ok|m|al
+Casa de praia e surf|mr|||Urbanização do Espartal 8-A|8670-140|Aljezur|1ug|16c|m|al
+Bonito studio|mr|||Avenida 16 de Junho 91-A|8670-440|Rogil|23b|1jk|m|al
+Aljezur Old Town|mr|||1ª Rua Rua do Gabão 20|8670-078|Odeceixe|2ki|1rj|m|al
+Moinho da Arregata|mr|||Estrada Municipal Cabeço dos Marreiros|8670-440|Rogil|1zg|1ka|m|al
+Araceli|mr|||Urbanização Espartal - Lote 110|8670-119|Aljezur|1ub|16z|m|al
+STEERSMAN HOUSE|ap|||Urbanização do Espartal, Lote I 1, Fracção letra F, 2º Dtº|8670-119|Aljezur|1t0|17c|m|al
+Casa do Espartal|mr|||Zona  Espartal Lote C33|8670-119|Aljezur|1u8|17h|m|al
+AGAPITO BEACH HOUSES - CASA 1|ap|||2ª Azinhaga DOS PESCADORES|8670-325|Odeceixe|2mo|1k9|m|al
+Casa Poente|mr|||Zona  Vale de Guiso|8670-417|Aljezur|1xq|1s1|m|al
+Casa Sul|mr|||Zona Vale de Guiso|8670-417|Aljezur|1xq|1s1|m|al
+Casa Dizoko|mr|||Rua 25 de Abril 12|8670-320|Odeceixe|2kc|1rj|m|al
+Figueiras|mr|||Rua das Figueiras 27|8670-069|Aljezur|1nk|1ia|m|al
+Casa Branca|mr|||Rua Rua Costa do Castelo 15|8670-057|Aljezur|1np|1ia|m|al
+Sítio do Caramachão|mr|||Zona Monte do Caramachão|8670-320|Odeceixe|2l6|1k6|m|al
+Quinta - Verde|ap|||Zona Cabeça Calva - Fracção B|8670-014|Aljezur|1sq|1mw|m|al
+Whyte House|mr|||Urbanização Urbanização Espartal  H24|8670-119|Aljezur|1tt|17j|m|al
+Casa da Vila|mr|||Rua Rua Nova 1|8670-320|Odeceixe|2ki|1rt|m|al
+Casa da Pedra|mr|||Rua Cerro do Mosqueiro 22|8670-056|Aljezur|1np|1i5|m|al
+Beach House Espartal|ap|||Urbanização do Espartal, Lote I 5, Fracção E  2º Esq.º|8670-119|Aljezur|1sv|17d|m|al
+Casinhas Proença|mr|||Rua Rua da Encosta  19|8670-000|Aljezur|1np|1i7|m|al
+Vila Maria|mr|||Avenida 16 de Junho 132|8670-440|Rogil|22c|1jg|m|al
+Gal Donsky|mr|||Zona Bouça|8670-320|Odeceixe|2hx|1yp|m|al
+Fisherman's house one|ap|||Urbanização do Espartal, Lote I1, fracção A  r/c esq.º|8670-119|Aljezur|1t0|17c|m|al
+Casa Vizinha da Adega|ap|||Zona  Alturas de Maria Vinagre  5|8670-430|Rogil|293|1na|m|al
+Casa da Praia|ap|||Urbanização do Espartal Lote I 4  R/c Dto|8670-119|Aljezur|1sx|17e|m|al
+Casa da Estêva|mr|||Rua Rua 25 de Abril 37|8670-320|Odeceixe|2kc|1rd|m|al
+Casa Domingos|mr|||Loteamento  Loteamento da Barrada Lote B-6|8670-113|Aljezur|1or|1k6|m|al
+ESPARTALINN|ap|||Urbanização Urbanização Espartal Lote 3 1 Dto|8670-119|Aljezur|1sz|17e|m|al
+A Casa d´Irene|mr|||Estrada Nacional Estrada Nacional 120 9|8670-440|Rogil|2ag|1of|m|al
+Casa Malta|ap|||Urbanização Urbanização Espartal I5 1 Esq|8670-119|Aljezur|1sv|17d|m|al
+Apartamento " Vistas Infinitas"|ap|||Variante Variante 19 de Abril|8670-320|Odeceixe|2km|1r5|m|al
+Casa Sorriso|mr|||Rua Rua Bairro Social 2|8670-440|Rogil|22n|1iw|m|al
+Casa da Avó Bia|mr|||Rua Rua Encosta 2|8670-062|Aljezur|1nm|1ig|m|al
+Monte do Pardal - Casa Ali|ap|||Zona  Monte dos Caixeiros|8670-211|Bordeira|x6|1hc|m|al
+Guest Apartment Espartal|ap|||Urbanização Urbanização Espartal Lote I 6 2.º dto|8670-119|Aljezur|1sy|17e|m|al
+Mira- Rio|ap|||Rua  Principal|8670-325|Odeceixe|2mo|1kb|m|al
+Casa Costa do Castelo|mr|||1ª Rua Rua Costa do Castelo 23|8670-057|Aljezur|1nq|1i7|m|al
+Nomis House|ap|||Rua Francisco Gomes de Avelar 24 1.º dto|8670-083|Aljezur|1o1|1l5|m|al
+Casa do Mar|mr|||Zona  Monte Clérigo|8670-140|Aljezur|1u9|14n|m|al
+Casa Craveirinha|mr|||Rua Rua José Craveirinha 24|8670-004|Aljezur|1oc|1l2|m|al
+CASA DO PÁTIO|mr|||Rua Rua Norte 25|8670-081|Aljezur|1pa|1is|m|al
+VILLA MACHADO|mr|||Urbanização Urbanização Espartal A22|8670-119|Aljezur|1v4|178|m|al
+Cantinho na Vicentina|mr|||Rua Rua Professora Ema Vieira Alvernaz 25|8670-440|Rogil|231|1ja|m|al
+Chill and Surf House|mr|||Zona Perdigão|8670-447|Rogil|255|1tu|m|al
+Casa Lua|mr|||Rua Rua Saudade 4|8670-067|Aljezur|1nl|1if|m|al
+Casa SAAL|mr|||Bairro Bairro Saal 10|8670-130|Aljezur|1o6|1k9|m|al
+Casa da Praia da Amoreira|mr|||Urbanização Urbanização Espartal Lote B6|8670-119|Aljezur|1ux|17f|m|al
+Refúgio dos Lobos|mr|||Rua Rua Figueiras 31|8670-069|Aljezur|1nk|1i8|m|al
+Casa Bombordo|mr|||Rua Rua Norte 11|8670-230|Bordeira|nh|tf|m|al
+Casa da Saudade|mr|||Rua Rua Saudade 28|8670-067|Aljezur|1ne|1ig|m|al
+Casa das Dunas|mr|||Estrada Estrada Esteveira- Casa das Dunas|8670-440|Rogil|2at|1fw|m|al
+A Porta Azul|mr|||Rua Rua Costa do Castelo 18|8670-057|Aljezur|1np|1ib|m|al
+Casa Pompona|mr|||Travessa Travessa 16 de junho 3|8670-440|Rogil|23q|1jt|m|al
+Casa da Ponte|ap|||Rua Rua 25 de Abril 8|8670-088|Aljezur|1o5|1ij|m|al
+Casa Bela Vista|qt|||Zona  Pica Nós Apartado 8|8670-320|Odeceixe|2g0|1xg|m|al
+SUKHA LOFT|mr|||Travessa Travessa Barranco 3|8670-090|Aljezur|1nr|1ia|m|al
+Herdade da Vagem|mr|||Rua Praia Vale dos Homens|8670-440|Rogil|24s|1fg|m|al
+Royal West Coast|mr|||Estrada Estrada Carriagem 1|8670-440|Rogil|22s|1iw|m|al
+Chez Zoe|ap|||Urbanização Urbanização Espartal, lote I-6 r/c E|8670-119|Aljezur|1st|17d|m|al
+CACTUS COUNTRY HOUSE|qt|||Estrada LGR SEICEIRA vv|8670-417|Aljezur|216|1sa|m|al
+Casa da Ponte|mr|||Travessa Travessa Cruz 5|8670-089|Aljezur|1p8|1iv|m|al
+Casa da Altura|ap|||Rua Rua Altura 1|8670-059|Aljezur|1nj|1ib|m|al
+Casa da Encosta 1|mr|||Rua Rua Cerro do Mosqueiro 10|8670-056|Aljezur|1nr|1i0|m|al
+Casa do João|mr|||Rua Rua Gabão 4|8670-320|Odeceixe|2km|1rm|m|al
+Casa do Emanuel|mr|||Rua Rua Gabão 6|8670-320|Odeceixe|2km|1rm|m|al
+Little House Aljezur|mr|||Rua Rua da Serra 22|8670-130|Aljezur|1nz|1l5|m|al
+ALJEZUR Beach & Nature|ap|||Urbanização Urbanização Espartal LOTE I5 1 DRT|8670-119|Aljezur|1sz|17d|m|al
+Lemonlodge|mr|||Zona  Alcaria|8670-012|Aljezur|1ry|1t2|m|al
+Cairnvillas|mr|||Urbanização Urbanização Espartal C45|8670-119|Aljezur|1ub|17g|m|al
+Cairnvillas|mr|||Urbanização Urbanização Espartal C40|8670-119|Aljezur|1u6|17i|m|al
+Sítio do Arneiro Branco|qt|||Acesso Sítio do Arneiro Branco|8670-014|Aljezur|1u5|1ko|m|al
+Casetta|mr|||Largo Largo 1º de Maio 12 1.º|8670-130|Aljezur|1o1|1kr|m|al
+Temple of the Earth|mr|||Estrada Estrada Monchique|8670-052|Aljezur|1lp|1rb|m|al
+Casa Serranito|mr|||Zona Sítio do Serranito - Estrada do Serrão|8670-121|Aljezur|1u7|1ge|m|al
+Casa Bule-bule|mr|||Zona Sítio do Serranito - Estrada do Serrão|8670-121|Aljezur|1u6|1ge|m|al

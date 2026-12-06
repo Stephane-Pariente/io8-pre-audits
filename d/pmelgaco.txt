@@ -1,4 +1,5 @@
 @pmelgaco|41.9|-8.4|pt|Melgaço
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Oca Grande Hotel Do Pezo|h|4|60|AVENIDA DO PESO 1000 EN202|4960-256|Paderne|1l5|vr
 Monte Prado Hotel & SPA|h|4|50|Monte Prado Melgaço|4960-320|União Das Freguesias De Prado E Remoães|1pb|yt
 Hotel Castrum Villae|h|3|32|Lugar de Vila|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|10c|1uo
@@ -74,6 +75,41 @@ Moinho do Poço Verde|cc||1|Vila - Castro Laboreiro|4960-061|União Das Freguesi
 Moinho do Poço Verde - Moinho de Cacau|cc||1|Vila - Castro Laboreiro|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|126|1vk
 Aldeia de Pontes|mh||||||oe|1tm|o
 Boasvista 1|h||||||1kw|vf|o
-Casa das Cortes|mh||||||1ii|12b|o
+Casa das Cortes|mr||||||1ii|12b|o
 Parque de Campismo e Caravanismo das Termas do Peso|cp|||Lugar do Peso|4960-256|União Das Freguesias De Prado E Remoães|1l2|wy|m
 Parque de Campismo e Caravanismo de Lamas de Mouro|cp|||LU de Porto Ribeiro|4960-170|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|11o|1ko|m
+Miradouro do Castelo|mh|||Entrada Estrada|4960-061|União das freguesias de Castro Laboreiro e Lamas de Mouro|zf|1uo||al
+Villas do Laboreiro - Casa 8|mh|||Rua da Vila de Castro Laboreiro 8|4960-035|União das freguesias de Castro Laboreiro e Lamas de Mouro|zm|1uu||al
+Albergue das Veigas|ah|||Parque Lugar N/A N/A N/A|4960-095|União das freguesias de Castro Laboreiro e Lamas de Mouro|132|1ts||al
+AL Ponto Norte|mh|||Praça Ribeiro do Porto 1 N/A N/A|4960-409|União das freguesias de Vila e Roussas||||al
+Casa das Bouças|mr|||Rua de Bouças S/n|4960-010|Alvaredo|1if|mg|m|al
+Inês Negra Alojamento Local|ap|||Rua Rua José Cândido Gomes Abreu 42 3º Andar Esqº|4960-554|União das freguesias de Vila e Roussas|1nq|13r|m|al
+Residência Universitária|ap|||Travessa Rua Santiago 63 2.º|4960-613|União das freguesias de Vila e Roussas|1nu|12q|m|al
+Casa da Lage|mr|||1ª Rua  Lugar de Lage|4960-330|União das freguesias de Prado e Remoães|1lz|w4|m|al
+Casa do Carvalhal|mr|||Rua Lugar de Podre, Apartado 205 S/N N/A N/A|4960-078|União das freguesias de Castro Laboreiro e Lamas de Mouro|sh|1s3|m|al
+Casa da Longa|mr|||Bairro  Coriscadas|4960-052|União das freguesias de Castro Laboreiro e Lamas de Mouro|151|1w6|m|al
+Recantos de Castro - Casa de Adofreire|mr|||Rua  Lugar|4960-022|União das freguesias de Castro Laboreiro e Lamas de Mouro|17j|1y0|m|al
+Just Natur Guesthouse|mr|||Zona Lugar da Vila s/n|4960-035|União das freguesias de Castro Laboreiro e Lamas de Mouro|107|1vf|m|al
+As Marias|mr|||Rua Rua Doutor Augusto César Esteves|4960-402|União das freguesias de Vila e Roussas|1n0|13u|m|al
+Casa das Infusões|mr|||1ª Rua Souto|4960-010|Alvaredo|1ir|op|m|al
+Casa de Castro Laboreiro|ap|||Estrada Nacional EN202_3 S/Nº 1º|4960-035|União das freguesias de Castro Laboreiro e Lamas de Mouro|10k|1uy|m|al
+Casinha da Fonte|mr|||Rua  Lugar da Fonte|4960-010|Alvaredo|1iy|on|m|al
+Casinha da Adega AL|mr|||Avenida Avenida Peso 1141|4960-256|Paderne|1ks|vf|m|al
+Pomares Country House|mr|||Largo Largo São Tiago|4960-255|Paderne|18b|z3|m|al
+Casa da Rua Direita AL|mr|||Rua Rua Direita 18|4960-542|União das freguesias de Vila e Roussas|1nh|133|m|al
+Apartamento Vila Melgaço|ap|||Rua Rua 1 de Maio 29|4960-518|União das freguesias de Vila e Roussas|1nd|13j|m|al
+Quinta Alvaredo, AJ|mr|||Rua Estrada Nacional de Alvaredo 1821|4960-010|Alvaredo|1gz|pv|m|al
+Nomad Suits & Rooms|ap|||Rua Rua Senhora Orada 38 2º|4960-618|União das freguesias de Vila e Roussas|1nx|149|m|al
+Apartamento do Castelo|ap|||Rua José Cândido Gomes Abreu 131 2 Esquerdo|4960-554|União das freguesias de Vila e Roussas|1nt|13o|m|al
+Varanda do Outeiro|mr|||Estrada Varzea 22|4960-276|Paderne|1ki|vr|m|al
+Mirandoespanha AL|mr|||Rua São Gregório 339|4960-130|Cristoval|1ux|1km|m|al
+Casa da Barbosa|mr|||Travessa Barbosa 87|4960-527|União das freguesias de Vila e Roussas|1nm|14q|m|al
+Peso River House|mr|||Avenida Peso 1623|4960-256|Paderne|1k0|uk|m|al
+Cantinho da Avó Bina|mr|||Travessa do Souto 25|4960-320|União das freguesias de Prado e Remoães|1kx|10r|m|al
+Laboreiro Mountain Spot|mr|||Rua da Vila de Castro Laboreiro casa 1|4960-035|União das freguesias de Castro Laboreiro e Lamas de Mouro|zj|1uq|m|al
+Casa do Demo|mr|||Caminho de Grova|4960-130|Cristoval|1sz|1ia|m|al
+Casa 1883 Cevide|mr|||Rua Santo António de Cevide|4960-130|Cristoval|1y1|1k8|m|al
+Villa Rosa|mr|||Rua dos Ferreiros 111 N/A N/A|4960-236|Paderne|1ic|zc|m|al
+Refúgio da Raia|ap|||Largo de São Gregório 56-58 N/A|4960-130|Cristoval|1uu|1l4|m|al
+Casa D' Os Afonsos|mr|||Rua da Lage 111 N/A N/A|4960-330|União das freguesias de Prado e Remoães|1lr|wb|m|al
+Apartamento Portas de Melgaço|ap|||Avenida Capitão Salgueiro Maia  1 Esq.|4960-570|União das freguesias de Vila e Roussas|1ly|122|m|al

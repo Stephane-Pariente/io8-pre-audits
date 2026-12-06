@@ -1,4 +1,5 @@
 @psetubal|38.4|-9.1|pt|Setúbal
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 B&B HOTEL Setúbal Bonfim|h|3|120|Estrada Machadas, nº 4|2900-465|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|10k|1k6
 Meliá Setúbal|h|4|112|Av. Alexandre Herculano, 58|2900-206|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|zr|1me
 Hotel Novotel Setúbal|h|4|105|R Alexandre O'Neill s/n°, Monte Belo|2910-509|Setúbal (São Sebastião)|11f|1qs
@@ -23,9 +24,9 @@ Quinta da Arrábida|cc||7|Quinta da Arrábida, EN 379-1, Casais da Serra|2925-31
 Casa Do Mar E Moinho Do Luar|cc||5|ALTO DE S. FILIPE CCI 3114|2900-300|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|wz|1f8
 Quinta de Alcube|ag||4|Rua do Alto das Necessidades - Quinta de Alcube S/N|2925-055|União Das Freguesias De Azeitão (São Lourenço E São Simão)|10a|zh
 Arrábida Heritage|cc||2|Quinta das Conselheiras - Largo de S.Sebastião - Aldeia de Irmãos|2925-031|União Das Freguesias De Azeitão (São Lourenço E São Simão)|ue|j5
-Quinta dos Moinhos de S. Filipe|cc||2|Quinta dos Moinhos de S. Filipe|2900-300|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|we|1ex
+Quinta dos Moinhos de S. Filipe|cc||2|Quinta dos Moinhos de S. Filipe|2900-300|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|we|1ex|
 Arrabid In Hostel|ah||||||yk|1ju|o
-Carrascal|mh||||||13r|11n|o
+Carrascal|ap||||||13r|11n|o
 Casa Zanzibar|mh||||2965-441||1jr|3o5|o
 Casa de Calhariz|mh||||2970-210||hj|ca|o
 Day Off Suite&Hostel|h|||Rua Arronches Junqueiro 80|2900-248||ye|1mq|o
@@ -35,7 +36,7 @@ Mia Guest House|mh|||Praça do Brasil 30|||10f|1nk|o
 Pousada de Juventude de Setúbal|ah|||Largo José Afonso 24,25|2900-650||xs|1ke|o
 Rio Azul|mh||||||ym|1m5|o
 Stay DB Setúbal|h||||||yp|1lj|o
-Varandas & Colinas|ah||||||yj|1lu|o
+Varandas & Colinas|mh||||||yj|1lu|o
 PÊPA Guesthouse & Lounge Bar|ap||4|Praça General Luís Domingues 61|2910-585||ym|1ne|mo
 Alojamento Monte dos Patos|ap||||||12h|25g|mo
 Casa da Oliveira|ch||||||hk|c9|mo
@@ -46,3 +47,87 @@ Casa do Sobreiro|ch||||||hl|cb|mo
 Ecoparque do Outão|cp|3||EN 379 KM3|2900-183|União Das Freguesias De Setúbal (São Julião, Nossa Senhora Da Anunciada E Santa Maria Da Graça)|s3|1bk|m
 L Tosado|ap|||Rua Armando Cyrillo Soares 9A|2925-777||vv|m0|mo
 Parque de Campismo de Gâmbia|cp|3||Antiga EN 10, Gâmbia/Setúbal|2910-206|Gâmbia-Pontes-Alto Da Guerra|18y|2hh|m
+Sulhostel|ah|||Avenida Alexandre Herculano  10 1|2900-038|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa6|mh|||Estrada do Portinho da Arrábida 6|2925-378|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Quinta das Arcadas|mh|||Rua Quinta do Picão, Lote 11|2925-759|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Urban House|ah|||Rua General Daniel de Sousa 75|2900-345|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Residencial Alentejana|mh|||Avenida Luísa Todi 124 1º  Esqº|2900-450|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Bocage Alojamento Local|mh|||Rua Rua José António Januário da Silva  29|2900-611|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Quintinha do Norte|mh|||Rua Quinta do Picão 13|2925-759|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+BRINCALQUIMIA|mh|||Avenida General Daniel de Sousa  43/45|2900-343|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Residencial Tody|mh|||Avenida Luisa Tody 244|2900-244|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Russos Hostel|ah|||Avenida Luisa Todi 227|2900-463|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Blue Coast Hostel|ah|||Avenida Avenida 5 de Outubro 140|2900-309|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+ARRÁBIDA´S SWEET HOME|mh|||Rua Rua Joly Braga Santos 10|2925-787|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Quinta da Conceição - Azeitão|mh|||Rua Rua Quinta dos Canais|2925-677|União das freguesias de Azeitão (São Lourenço e São Simão)|vk|g5||al
+Setúbal Bay Hostel e Suites|ah|||Rua Claudio Lagrange  2 a 14|2900-584|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa do Paulo|mh|||Rua Rua Maria Adelaide Rosado Pinto 5 4º D|2900-693|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Carmen Rosado|mh|||Rua Rua General Daniel de Sousa 29 1 Esquerdo|2900-345|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+RM Guest House|mh|||Rua Padre Silvestre Serrão 8|2900-424|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)|y0|1md||al
+Arrábida Mountain Guest House|mh|||Estrada ESTRADA DOS PICHELEIROS - SÍTIO DO FACEM|2925-346|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Y. Gastronómico|mh|||Rua Rua Doutor Vicente José Carvalho 12 1º|2910-699|Setúbal (São Sebastião)||||al
+Y.Poético|mh|||Rua Rua Doutor Vicente José Carvalho 12 R/C|2910-699|Setúbal (São Sebastião)||||al
+Day Off Hostel Setúbal|ah|||Rua Rua Arronches Junqueiro 80|2900-248|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casal Oliveiras|mh|||Estrada Estrada Castelo de São Filipe CCI 3121|2900-300|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+6/4 de Sado|mh|||Avenida Avenida Luísa Todi 124 2º Dto|2900-450|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa do Bairro|mh|||Rua Rua Aviadores Gago Coutinho e Sacadura Cabral 9|2900-257|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+"CASA DOS FERROS"|mh|||Quinta CAMINHO PRIVADO|2925-000|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Carpe diem|mh|||Rua Rua Centro Ciclista Azeitonense 15|2925-416|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Ricardo Silva|mh|||Rua General Daniel de Sousa 29 2 Esq|2900-345|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Blue Room da Ana|mh|||Rua Rua Pulido Valente 5 3 Esq|2910-642|Setúbal (São Sebastião)||||al
+Laranjeiras|mh|||Avenida D. Pedro V 13 4 Esq.|2900-546|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+CASA 70|mh|||1ª Rua Fernando Santos 70|2900-365|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Alojamento Cafofos da Zeta II|mh|||Rua Rua Antão Girão 62 1º Esq|2900-228|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Y.Baixa-Boutique Apartments|mh|||Rua Rua dos  Almocreves 70 1.º|2900-213|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Carnot House|mh|||Travessa Travessa do Mirante 21|2910-610|Setúbal (São Sebastião)||||al
+casa baixa|mh|||Rua Rua Antão Girão 67|2900-229|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Raio de Soll|mh|||Urbanização São Lourenço- Guarda do Pinheiro 129|2925-588|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Casa do Armador|mh|||Rua Rua João Eloy do Amaral 86|2900-413|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa da Avó Sofia|mh|||Rua Rua dos 4 Caminhos 26 3.º E|2910-644|Setúbal (São Sebastião)||||al
+CONTOUR SETUBAL|mh|||Rua Rua 4 Caminhos 25 3º ESQ|2910-644|Setúbal (São Sebastião)||||al
+QUINTA DE CATRALVOS|mh|||Estrada Nacional Estrada Nacional 379  2.º ANDAR|2925-708|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Etapas e Instantes|mh|||Praceta Praceta José Malhoa 6 1º Esq|2900-167|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Caserna|ah|||Avenida Avenida Combatentes da Grande Guerra 30|2900-328|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+HOOKED ON TROINO|mh|||Praça Praça Machado dos Santos 48 1|2900-178|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa do Sapalinho|mh|||Travessa Travessa do Sapalinho 2 e 4|2900-632|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa do Mestre|mh|||Rua Rua João Eloy do Amaral 92 2º|2900-413|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+D'Lis Hostel|ah|||Rua Rua General Daniel de Sousa 42 1.º|2900-343|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+DAORALISBON|ah|||Praça Praça Bocage 129-131|2900-276|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+34 Guest House|mh|||Avenida Avenida Combatentes da Grande Guerra 34|2900-328|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Arrábida Guest House|mh|||Rua Rua General Daniel de Sousa 38|2900-343|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Grato Limite - Alojamento|mh|||Avenida Avenida Manuel Maria Portela 79 1º Dtº|2900-479|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Memórias de Setúbal - AL|mh|||Praça Praça Bocage 129|2900-276|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Suite Bambú 1|mh|||Praça Praça Marquês de Pombal 20 1.º|2900-562|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casanossa|mh|||Avenida Avenida Doutor Manuel de Arriaga 12|2900-473|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Ir Por Ai Arrábida|mh|||Estrada Nacional 379-1|2925-318|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+History Inside Guesthouse|mh|||Largo Santos e Silva 6|2910-655|Setúbal (São Sebastião)||||al
+"BAÍA DO MUNDO"|mh|||Rua Antão Girão 25|2900-229|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa Fran Pacheco 76|mh|||Rua Fran Pacheco 76|2900-373|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+5 Senses|ah|||Praça Bocage 129 1|2900-276|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Setúbal Central Terrace Apartment|mh|||Rua Antão Girão 33 2.º andar|2900-229|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Filipe Alexandre Palhoça Casimiro|ah|||Rua João Soveral 14 RC|2900-420|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Pedro Alexandre Cordeiro Dias|mh|||Rua do Romeu 24/26 1 FT|2900-595|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+OS SOBREIRINHOS|mh|||Rua Carolina Beatriz Ângelo 22|2925-038|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Alexandre Miguel Calado de Oliveira|mh|||Rua 1º de Junho 47 cave/r.c.|2910-024|Gâmbia-Pontes-Alto da Guerra||||al
+Garrett Premium Bedrooms|mh|||Rua Almeida Garrett 30 e 32|2900-211|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+ALOJAMENTOS VISTA MAR - LUISA TODI 2|mh|||Avenida Luísa Todi 118 3º|2900-450|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Casa do Lago|mh|||Travessa Ocidental do Lago 1,3 e 5 Sótão|2900-515|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Daniela Faria Dias|mh|||Rua de São Sebastião 4|2910-269|Setúbal (São Sebastião)||||al
+Carnot House Downtown|mh|||Rua de Fran Paxeco 37|2900-375|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Falcoaria|mh|||Estrada Nacional 10 - 9013- Bxa S Luís - Quinta De Santa Efigénia|2900-722|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Cine Studios PT|mh|||Rua de Aljubarrota 5 cv esq|2910-389|Setúbal (São Sebastião)||||al
+Cine Studios Setubal|mh|||Rua de Nossa Senhora Carmo 24A|2900-146|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+VT Guesthouse|mh|||Rua Dom Pedro Denis 4|2900-160|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Setúbal Fisherman|mh|||Rua de Fran Paxeco 126|2900-374|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Rua do Ligeiro|mh|||Rua Do Ligeiro 62 R/C Esq|2900-442|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Baixa V in Setubal|mh|||Rua dos Almocreves 72|2900-213|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Backpackers Guest House / BGA|mh|||Rua José de Groot Pombo 27 R/C|2910-561|Setúbal (São Sebastião)||||al
+SAILOR SETÚBAL|mh|||Largo António Joaquim Correia 36|2900-231|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+RM Maison Privé|mh|||Rua Infantaria 11 39 1 Direito|2900-587|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Santo António Apart|mh|||Rua Major Afonso Pala 43 1|2900-199|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+In Setúbal Marina|mh|||Ladeira das Fontainhas 14|2910-081|Setúbal (São Sebastião)||||al
+Estação Setúbal|ah|||Avenida dos Ciprestes, 23B s/n|2900-319|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)||||al
+Fresh House|mh|||Rua Almirante Reis|2925-486|União das freguesias de Azeitão (São Lourenço e São Simão)||||al
+Casa Sul Mar|mr|||Estrada Estrada Portinho da Arrábida  R/c D|2925-378|União das freguesias de Azeitão (São Lourenço e São Simão)|iw|uh|m|al
+Quinta das Torres|mr|||Quinta Quinta das Torres - Estrada Nacional 10|2925-601|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)|yn|1l6|m|al
+Choco House|ap|||Rua Rua Marques da Costa 1-A 2.º Dto|2900-489|União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)|xr|1j4|m|al

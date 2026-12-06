@@ -1,4 +1,5 @@
 @ploule|36.9|-8.3|pt|Loulé
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Tivoli Marina Vilamoura|h|5|383|Avenida da Marina|8125-401|Quarteira|1c8|1e0
 Crowne Plaza Vilamoura Algarve - Hotel & SPA|h|5|328|Rua Stefano Saviotti nº 5|8125-478|Quarteira|1c1|1fo
 Hyatt Regency Vilamoura Algarve|h|4|266|Rua do Atlântico|8125-478|Quarteira|1ci|1fl
@@ -85,7 +86,7 @@ QV Norrgren B&B|mh||5|Ruas das Quintas|8100-315||1wh|1t8|o
 Quinta Lobisomem|cc||5|Vale Lobisomem, Corrego da Gondra|8135-171|Almancil|14g|28o
 Quinta da Cebola Vermelha, Turismo Rural, Lda|cc||5|CAMPINA DE BOLIQUEIME|8100-073|Boliqueime|1vw|182
 Vila da Lua|cc||5|Sítio de Parreira e Ladeira, Boliqueime|8100-062|Boliqueime|20n|1ag
-A Tia Bia|h||||8100-159||2mj|2ss|o
+A Tia Bia|mh||||8100-159||2mj|2ss|o
 Algarve Wheelchair Holidays|h||||||1t0|11v|o
 Almancil Hostel|ah||||||1fk|1zk|o
 Almeixar Guest Hotel|h||||||1ht|1zx|o
@@ -93,14 +94,14 @@ Almeixar guest House|h|||Avenida 5 de Outubro 312|8135-103||1fw|22t|o
 Apartmento A Floresta do José|h|||Encosta do Lobo|||1c7|1xo|o
 Bennetts Bedrooms|mh||||||1nz|1e5|o
 Casa Mocho Branco|mh||||||1zd|1ku|o
-Casa da Mãe|h||||||2ov|1zo|o
+Casa da Mãe|mh||||||2ov|1zo|o
 Casa dos Teixeiras|mh||||||1bk|1hd|o
 Correo Hostel|h|||Avenida José da costa Almeida 68|||1tw|265|o
 Dunas Douradas|h||||||149|1wg|o
 Guest House RSA|mh||||||1ha|20i|o
 Lagunamar|h|||Urbanização Ancão Village|8125||13g|22i|o
-Loulé Inn Algarve|h|||Avenida José da Costa Mealha 110|||1tr|26h|o
-Monte dos Avos|h||||||2cg|2e2|o
+Loulé Inn Algarve|mh|||Avenida José da Costa Mealha 110|||1tr|26h|o
+Monte dos Avos|mh||||||2cg|2e2|o
 Mourastock (Hotel Hilton)|h||||||1hn|1g7|o
 Oasis Hotel Vilamoura|h|||Caminho do Lago|8125-423||1hv|1cf|o
 Quinta do Coração|mh||||||2pn|2d6|o
@@ -127,3 +128,99 @@ Quinta da Calma|ch||||||1d9|287|mo
 Villa 33|ap||||||1ag|1qh|mo
 Villa 46|ap||||||1ae|1q4|mo
 Villa Moinho|ch||||||1p2|u7|mo
+Bambus House Blue|mh|||Rua do Carteiro 3 R/C|8125-195|Quarteira||||al
+Bambus House Green|mh|||Rua do Carteiro 3 1º Esq|8125-195|Quarteira||||al
+Casa Madeira|mh|||Rua Combatentes da Grande Guerra 20|8100-545|Loulé (São Clemente)||||al
+Central Nando|mh|||Rua Eng. Joaquim Apolónia|8100-081|Salir||||al
+Horizonglória, Unipessoal Lda|mh|||Rua Eng. Joaquim Apolónia|8100-081|Salir||||al
+Boliqueime Inn|mh|||Zona Casas Leirias- Malhadais|8100-000|Salir||||al
+Casa Branca|mh|||Zona Monte Poço de Vale Judeu|8100-000|Salir||||al
+Conii Hostel & Suites|ah|||Rua Rua Gago Coutinho 25|8125-217|Quarteira||||al
+Residencial Sul Americano|mh|||Avenida Avenida 5 de Outubro 247|8135-102|Almancil||||al
+BOUTIQUE BOLIQUEIME|mh|||Rua Rua Doutor João Baptista Ramos Faísca|8100-070|Boliqueime||||al
+PENSÃO ALGARVE|mh|||Rua Rua Quinta de Betunes 50|8100-616|Loulé (São Clemente)||||al
+RESIDENCIAL TRIÂNGULO|mh|||Rua Dr.José Pedro 25|8125-000|Quarteira||||al
+AL Casa Beny|mh|||Rua de S.Domingos 13 1º e 2º.|8100-536|Loulé (São Clemente)||||al
+HOSPEDARIA DOM FERNANDO|mh|||Travessa do Mercado|8100-648|Loulé (São Clemente)||||al
+Quartos de Boliqueime|mh|||Zona Povo de Boliqueime|8100-070|Boliqueime||||al
+RESIDENCIAL IBÉRICA|mh|||Avenida Avenida Marçal Pacheco 157|8100-504|Loulé (São Clemente)||||al
+HOSTEL PEREIRA|ah|||Zona FARFÃ Nº 4|8100-242|Salir||||al
+HOSPEDARIA PACÍFICA|mh|||Largo Afonso Albuquerque, nº.6-1º.|8125-000|Quarteira||||al
+Quinta do Moinho|ah|||Rua Rua Nossa Senhora Piedade Lote 10|8100-710|Loulé (São Sebastião)||||al
+PENSÃO RESIDENCIAL CAVACO|mh|||Rua Cândido Guerreiro, nº. 32|8100-681|Benafim||||al
+Hostel 1850|ah|||Avenida Avenida 5 de Outubro 76/78|8135-101|Almancil||||al
+RESIDENCIAL NOSSO PARAISO|mh|||Rua RUA DO LEVANTE, 7/9|8125-229|Quarteira||||al
+ESTRELA DO ALGARVE|mh|||Zona FONTE DE BOLIQUEIME|8100-069|Boliqueime||||al
+S/ NOME|mh|||Largo LARGO DA IGREJA|8100-000|Salir||||al
+CORGOS DO MONTE SECO - MONTE SECO-LOULÉ|mh|||Caminho CORGOS DO MONTE SECO|8100-295|Salir||||al
+Diogo Menezes|mh|||Praça Banco Português do Atlântico 5 12 1202|8125-434|Quarteira||||al
+RESIDENCIAL BATISTA|mh|||Avenida INFANTE SAGRES, 15|8125-000|Quarteira||||al
+PENTHOUSE VILAMOURA|mh|||Avenida Avenida Tivoli 703 7 B|8125-410|Quarteira||||al
+CAMPINA LOULÉ HOSTEL|ah|||Rua Rua Diogo Lobo Pereira N.º33|8100-558|Loulé (São Clemente)||||al
+Old Town Guest House|mh|||Rua Rua São Gonçalo de Lagos 36|8125-253|Quarteira||||al
+NICE Guest House|mh|||Rua Rua Portugal N.º3 1ºB|8100-554|Loulé (São Sebastião)||||al
+ALmeixar|mh|||Avenida Avenida 5 de Outubro 312|8135-103|Almancil||||al
+Condomínio Solar do Pinheiro - Vilamoura|mh|||Rua do Pombo Correio, Condomínio Solar do Pinheiro 5 1º 211|8125-507|Quarteira||||al
+ALTE TRADITION GUESTHOUSE|mh|||Largo Largo José da Graça Mira 3/3A|8100-012|Alte||||al
+PARADISE ALGARVE|mh|||Rua Infante Santo 18|8125-224|Quarteira||||al
+CASA PRAZERES|mh|||Urbanização Urbanização Quinta do Romão Lote FM8 4ºR|8125-301|Quarteira||||al
+Aleixomor'Aqui - 1.º Piso|mh|||Rua Rua Engenheiro Duarte Pacheco 79 R/C|8100-570|Loulé (São Clemente)||||al
+aleixomor'Aqui - 2.º Piso|mh|||Rua Rua Engenheiro Duarte Pacheco 79 1.º|8100-570|Loulé (São Clemente)||||al
+aleixomor'Aqui - 3.º Piso|mh|||Rua Rua Engenheiro Duarte Pacheco 79 2.º|8100-570|Loulé (São Clemente)||||al
+Casa D'Alte|mh|||Largo Largo da Igreja Casa de D'Alte|8100-012|Alte||||al
+hospedaria almargem|mh|||Rua Rua Almargem|8125-020|Quarteira||||al
+SANTA TERESA|mh|||Rua Comércio 11-13|8135-124|Almancil||||al
+Casa Serenida|mh|||1ª Rua  Cabeceira de Apra 49|8100-221|Loulé (São Clemente)|1xn|2go||al
+Casa Monte da Eira|mh|||Rua Liberdade|8135-119|Almancil||||al
+Casa Gerações|mh|||Rua Liberdade 11|8135-119|Almancil||||al
+NR|mh|||Rua Manuel Faria Bl 14 n 34 4º Direito|8125-231|Quarteira||||al
+Casa Noava|mh|||Rua 9 de Abril 31|8100-609|Loulé (São Clemente)||||al
+Apartamento Quarteira|mh|||Rua do Portão Bloco B Urb. Urbamar Bloco B 3 Centro|8125-617|Quarteira||||al
+Henk Bulckaert|mh|||Ladeira Alfarrobeira|8100-221|Boliqueime||||al
+JT|mh|||Avenida de Ceuta - Edifício D. João II 7 3 AB|8125-116|Quarteira||||al
+Lusoapart|mh|||Avenida José da Costa Mealha  2 2ºEsq.|8100-500|Loulé (São Clemente)||||al
+VILAMORYA|mh|||Avenida da Marina - Edifício Marina Garden Apartamento 1G . Avenida do Cerro, Vila Moura.  1G|8125-401|Quarteira||||al
+Spot na Serra|mh|||Estrada Nacional EN 2 Km 708,300|8100-159|Salir||||al
+GUESTHOUSE OLIVEIRA|mh|||Estrada Regional 125 89 1|8100-069|Boliqueime||||al
+CASA OURIÇO DO MAR|mh|||Rua ALTO DO RELÓGIO CCI 263 S|8200-240|Loulé (São Clemente)||||al
+Casa da Colina|mh|||Rua Cerro do Mocho - Casa da Colina s/n|8100-256|Loulé (São Clemente)||||al
+Quinta 1|mh|||Rua da Fonte Santa  r/c|8125-020|Quarteira||||al
+Casa do Pajem|mh|||Rua 5 de Outubro 5 1.º e ST|8100-683|Loulé (São Clemente)||||al
+Eleven - Boutique House and Garden|mh|||Rua Doutor João Baptista Ramos Faísca 11|8100-070|Boliqueime||||al
+Rosmaninho|mh|||Beco do Valinho 3|8100-034|Alte||||al
+Golf garden|mh|||Avenida Vilamoura XXI V  Lote 4.14|8125-406|Quarteira||||al
+Casa Andorinhas|mh|||Rua Nova da Igreja 1|8100-012|Alte||||al
+Casa da Floresta|ah|||Caminho Cerro das Casas|8100-168|Loulé (São Clemente)||||al
+Marina Vilamoura Triplex|ap|||Avenida Cerro da Vila – Edifício Vilamarinha, Lote 1.B.2.1.1.B.2.2, Apartamento 29 Levante 25 5º|4510-192|Quarteira|1dm|1df|m|al
+Apartamento do Pinhal|ap|||Caminho Caminho Lebre 2 J3|8125-412|Quarteira|1eo|1hj|m|al
+Villa Domingues|mr|||Beco Beco Duas Sentinelas 48|8125-305|Quarteira|1ho|1s3|m|al
+Edificio Alfa, Lote 7, Apart. 5.º B, Quarteira|ap|||Avenida Avenida Doutor Francisco Sá Carneiro 7 5.º B|8125-118|Quarteira|1b2|1ig|m|al
+CASA DE PRAIA|ap|||Avenida Avenida Doutor Francisco Sá Carneiro, edf Cambra Mar   2º cx|8125-154|Quarteira|1a3|1l3|m|al
+CANTINHO|ap|||Avenida Avenida Doutor Francisco Sá Carneiro,Torre Péron 3  4º Esq|8125-143|Quarteira|1a5|1k8|m|al
+MAR APARTMENT|ap|||Avenida Avenida Doutor Francisco Sá Carneiro, Edf Portão do Mar, Ap T1  6º|8125-146|Quarteira|19y|1ko|m|al
+Miguel Godinho|ap|||Urbanização Urbanização  4|8125-298|Quarteira|1a9|1l1|m|al
+AP714|ap|||Rua Rua do Sol, Conjunto Impervilla B 10/1 714 1º|2125-489|Quarteira|1dm|1ft|m|al
+Tiago Correia|mr|||Estrada  Conseguinte, Casa da Âncora|8100-294|Loulé (São Sebastião)|1n2|1jk|m|al
+Sol Europa|ap|||Avenida Avenida Doutor Francisco Sá Carneiro EDF Sol Europa  4 D|8125-092|Quarteira|1a7|1kq|m|al
+AP PEROLA AVENIDA QUARTEIRA|ap|||Avenida Avenida Doutor Francisco Sá Carneiro, Edf. Perola Avenida  Bloco A 1º N.º3|8125-154|Quarteira|19n|1lo|m|al
+Apartamento Loulé|ap|||Urbanização Urbanização Santa Catarina Lote 96, fração N, 1º andar|8100-794|Loulé (São Clemente)|1pf|26o|m|al
+TERRAÇOS DA FALÉSIA|ap|||Loteamento TERRAÇOS DA FALÉSIA, LOTE 5.2.6/1 9 RC|8100-470|Quarteira|1ff|1cz|m|al
+Quinta Estrela Montes|mr|||1ª Rua Rua de Vale Silves|8100-094|Loulé (São Sebastião)|1un|24v|m|al
+navita|mr|||Rua Rua António Vaz Mascarenhas 17|8100-794|Loulé (São Clemente)|1p3|277|m|al
+Quinta Girassol|ap|||Quinta EN396 - Quinta Girassol - Semino  1º C|8125-903|Quarteira|1f4|1or|m|al
+Quinta de Betunes|ap|||Praceta Praceta Nascimento Fernandes 4 4 B|8100-231|Loulé (São Clemente)|1sz|2ae|m|al
+ALOJAMENTO ROMÂNTICO|mr|||Rua Rua Paulo Madeira, Urb. Santa Catarina Lote 26|8100-247|Loulé (São Clemente)|1p4|270|m|al
+Al Alsol|ap|||Avenida Avenida Francisco Sá Carneiro - Urbanização Algarve Sol - Edificio Algarvesol Bloco A Cave Fração J|8125-298|Quarteira|1ax|1jw|m|al
+Casa Jeremias|ap|||Rua do Marco Fontanário 19 1 Esq|8125-001|Quarteira|1bl|1im|m|al
+Apartment Girasol Beach Holidays Algarve|ap|||1ª Rua Avenida Infante Sagres, Edifício Girassol 16 3|8125-097|Quarteira|19k|1lh|m|al
+Apart.|ap|||Praceta Estanco Louro 7 1 FRT|8100-231|Loulé (São Clemente)|1sy|2ad|m|al
+J&J Homes|ap|||Rua da Moura Lídia  10 2º I|8125-481|Quarteira|1lt|1b7|m|al
+AL Irene's Place|ap|||Praça Praça Parlatório Romano, Apartamento 10, Marina Arcadas Bloco 8 2º|8125-437|Quarteira|1dp|1et|m|al
+IMPERVILAapt223|ap|||Largo Largo Cinema bloco200 2 223|8125-432|Quarteira|1e8|1fw|m|al
+CENTRO COMERCIAL QUARTEIRA APT.3ºD|ap|||Rua VASCO DA GAMA Nº. 74, CENTRO COMERCIAL QUARTEIRA-APT.3º.D FRAÇAO S|8125-000|Quarteira|1bc|1hm|m|al
+Marina Plaza 32B - 2E|ap|||Zona vilamoura - Conjunto Marimar Edifício Bermudas Bloco 32 Fracção M|8125-600|Quarteira|1cm|1ea|m|al
+PAULA BELA 17|ap|||Rua Rua Vasco da Gama, Edificio Paula Bela,17|8125-256|Quarteira|1bc|1hm|m|al
+MARINA PLAZA 14B-2D|ap|||Zona MARINA PLAZA, EDIF. PUERTO BANUS, BLOCO 14B-2D|8125-000|Quarteira|1cm|1ea|m|al
+MARINA PLAZA 17-2ºE|ap|||Zona MARINA PLAZA, EDIF. IBIZA, Nº. 17-2ºE|8125-000|Quarteira|1cm|1ea|m|al
+MIRAMAR 2AA-2º.ANDAR|ap|||Avenida CEUTA, EDIFICIO MIRAMAR 2AA-2º.ANDAR|8125-000|Quarteira|1bd|1ju|m|al
+Quaterira-Mar|ap|||Avenida Francisco Sá Carneiro, Edifício Cambra-Mar Torre A 6 BE|8125-154|Quarteira|19w|1l3|m|al

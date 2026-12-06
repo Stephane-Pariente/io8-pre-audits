@@ -1,4 +1,5 @@
 @pportel|38.1|-7.9|pt|Portel
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Herdade Vale de Cabras|ag||13|Herdade Vale de Cabras, Apartado 42|7220-999|Portel|1qa|1ok
 Hotel Rural Refúgio da Vila|hr|4|12|Largo Dr. Miguel Bombarda, 8|7220-369|Portel|1lg|1j0
 Casa de Campo Herdade Amieira|cc||9|Herdade da Amieira, Amieira, Portel|7220-133|Amieira|1ly|1i5
@@ -11,3 +12,9 @@ Cantinho da Bia|mh|||Largo de São Thiago 11|||1mn|1ii|o
 Herdade da Várzea|mh||||||y3|1sv|o
 Matriz Guest House|mh||||||1m1|1i7|o
 O Castelo|mh||||||1m5|1h2|o
+Hospedaria Castelo|mh|||Rua Luís de Camões 6||Portel|1m5|1h3||al
+A Casa|mh|||Rua Liberdade 14|7220-386|Portel|1ln|1ik||al
+Encosta do Castelo|mr|||Rua Rua Outeiro de Beja 17|7220-410|Portel|1lz|1io|m|al
+Suão|mr|||Rua Rua Doroa 24|7220-111|Amieira|1fi|2ns|m|al
+Monte de S. Bruno|mr|||Travessa Travessa Lavadores|7220-046|Alqueva|x0|2rw|m|al
+Casulo|mr|||Rua Rua Comenda 27|7220-567|Vera Cruz|100|1oy|m|al

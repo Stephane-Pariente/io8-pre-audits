@@ -1,4 +1,5 @@
 @palfandegadafe|41.3|-7.2|pt|Alfândega da Fé
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel & Spa Alfândega da Fé|h|4|25|Alto da Serra de Bornes, apart. 23|5350-312|Sambade|ws|1hq
 Quinta do Barracão da Vilariça|ag||18|EN 102, Km 37|5360-011|União Das Freguesias De Assares E Lodões|9a|138
 Casa de Campo das Felgueiras|cc||10|Rua de Cima - Lugar de Felgueiras - Agrobom|5350-101|União Das Freguesias De Agrobom, Saldonha E Vale Pereiro|wt|271
@@ -16,3 +17,16 @@ Casa do Forno|cc||2|Rua do Bairrinho, 34|5350-312|Sambade|v9|1s4
 Casa do Largo|cc||2|Rua do Bairrinho nº 34|5350-312|Sambade|va|1s5
 Casa Pequena|cc||1|Rua do Bairrinho|5350-312|Sambade|va|1s4
 Oca Douro Valley Hotel & Spa|h|4|||||wz|1ht|o
+OVIMAR, AL|mh|||Avenida Avenida Doutor Francisco Sá Carneiro 62|5350-005|Alfândega da Fé|b9|1tv||al
+PENSÃO RESIDENCIAL NOBRE, AL|mh|||Avenida Avenida Doutor Francisco Sá Carneiro 173|5350-005|Alfândega da Fé|ay|1tx||al
+Cantinho de S. Francisco|mh|||Rua Rua Vale do Boi|5350-061|Alfândega da Fé|cg|1vt||al
+Alojamento Rural de Gouveia|ah|||Estrada Estrada Municipal|5350-262|União das freguesias de Eucisia, Gouveia e Valverde|-1c|1k9||al
+CASA COELHO|mr|||Rua CONSELHEIRO EDUARDO COELHO 61|5350-055|Alfândega da Fé|bl|1t5|m|al
+Quintinha dos Cedros|mr|||1ª Rua Rua do Vale do Boi de Baixo|5350-022|Alfândega da Fé|cc|1vz|m|al
+Casa da Coutada Douro|mr|||Rua Rua António Manuel da Fonseca 27|5350-001|Alfândega da Fé|dj|1tw|m|al
+LAMBISCO - AL|mr|||Rua Rua Francisco Manuel Alves Abade de Baçal s/n|5350-024|Alfândega da Fé|bl|1ts|m|al
+CASA PEREIRA|mr|||Rua Rua Junta de Freguesia 15|5350-360|União das freguesias de Gebelim e Soeima|11d|1sl|m|al
+Alojamento Júlia|mr|||Rua Rua Escola 1|5350-351|União das freguesias de Parada e Sendim da Ribeira|-2x|2du|m|al
+Burgotributo Investimentos Imobiliários SA|mr|||Rua António Manuel da Fonseca Lote 27|5350-001|Alfândega da Fé|dj|1tw|m|al
+CASA MACEDO|mr|||Rua da Junta de Freguesia 13|5350-360|União das freguesias de Gebelim e Soeima|11a|1sv|m|al
+Casa da Viela|mr|||Rua João Bernardino Ferreira 86|5350-066|Alfândega da Fé|d8|1up|m|al

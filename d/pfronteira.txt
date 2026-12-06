@@ -1,4 +1,5 @@
 @pfronteira|38.9|-7.8|pt|Fronteira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Casa do Castelo|cc||10|Rua do Castelo, nº 1|7460-128|Fronteira|17z|167
 Quinta do Cabeçote|cc||8|Cabeço de Vide|7460-050|Cabeço De Vide|1qq|1ol
 Herdade da Ordem|cc||6|Herdade da Ordem - Estrada Nacional Cabeço de Vide km 369|7460-050|Cabeço De Vide|1sh|1pz
@@ -9,3 +10,7 @@ Estalagem Rainha Dona Leonor|h||||||1ti|1q0|o
 Monte dos Caliços|mh||||||11f|12t|o
 Hôtel (nom non renseigné)|h||||||1sr|1mq|mo
 Pensão Residencial A Estalagem|ap|||Largo do Senado 1|7460-133||16w|16e|mo
+Alojamento de Cabeço de Vide - Portalegre|mh|||Avenida da Libertação 47 1|7460-002|Cabeço de Vide||||al
+Monte de São Francisco Country House|mh|||Bairro de São Saturnino|7460-201|São Saturnino||||al
+Casa da Viajante|mh|||Rua de Santo António 22|7460-124|Fronteira||||al
+Nôma Olive House|mh|||Rua de Avis 22 a 24|7460-120|Cabeço de Vide||||al

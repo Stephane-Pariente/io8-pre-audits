@@ -1,4 +1,5 @@
 @ppalmela|38.4|-9.1|pt|Palmela
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Amazónia  Palmela  Apartamentos|at|4|40|Estrada Nacional, 379-2 Sítio de Poços – Vale de Touros|2950-425|Palmela|1fz|1ef
 Pousada do Castelo de Palmela|po||29|Castelo de Palmela|2950-317|Palmela|1a3|1j6
 Hotel Varandazul|h|2|17|Rua Hermenegildo Capelo, 3|2950-234|Palmela|1b9|1ij
@@ -14,10 +15,58 @@ Enjoy Arrábida Natural Park|mh||||||14f|1ak|o
 Lux Inn|h||||||1ak|198|o
 Montado Hotel & Golf Resort|h||||||1b3|2ah|o
 Quinta do Moinho da Páscoa|mh||||||14f|1bs|o
-Quinta do Vento|mh||||||159|1dh|o
+Quinta do Vento|mr||||||159|1dh|o
 Recanto Tropical|mh|||Rua 1º de Maio 49|||1mu|1bb|o
 Retiro dos Batudes|mh||||||1jn|1kj|o
 Sonho de Paula|mh||||||1o8|1ok|o
 Lagus Campo e Aventura|cp|3||Estrada Nacional 379-2 km 7.5 Olhos de água|2950-571|Quinta Do Anjo|1oh|13q|m
 Parque Ecológico Campismo e Caravanismo "Vasco da Gama"|cp|3||Rua Lagoa Brazida,  Salgueirinha, Pinhal Novo|2955-075|Pinhal Novo|1wz|1ja|m
 airlines|ap||||||1yr|1d3|mo
+Arrábida Hills & Sea|mh|||Estrada Barris cci 4229|2950-055|Palmela|15u|18i||al
+Quinta Laranjal da Arrábida|mh|||Rua Quinta de N.ª Senhora de Fátima, Rua de São Brás, CCI 8314|2950-293|Palmela|1c7|1cq||al
+GRAND ANCHORAGE - BEACH & VINEYARD|mh|||Rua Rua Vitor Inácio CCI 2413|2950-140|Palmela|1kx|1zf||al
+SIMPLY COZY|mh|||Rua Rua Tristão Vaz Teixeira 5|2950-700|Quinta do Anjo||||al
+HAPPY HOUSE|mh|||Caminho ORVIDAIS CCI 7412|2950-070|Palmela||||al
+Zé House|mh|||Largo Largo Boavista 13|2950-282|Palmela||||al
+PALMELA CENTRAL|mh|||Rua Rua Saboaria 7|2950-274|Palmela||||al
+PORTA DA ARRÁBIDA HOSTEL & SUITES LDA|ah|||Rua Rua Contra Almirante Jaime Afreixo 123|2950-266|Palmela||||al
+Y.Palmela|mh|||Alameda Alameda Dom Nuno Álvares Pereira 8|2950-265|Palmela||||al
+CASAL DOS CANTOS|mh|||Rua Rua Venâncio da Costa Lima|2950-701|Quinta do Anjo||||al
+Old  Cork Tree|mh|||Rua Rua Sem Saída Lote 6|2950-064|Palmela||||al
+Casal do Areeiro|mh|||Estrada Estrada Barris|2950-055|Palmela||||al
+ARRABIDA VILLA|mh|||Rua Rua Francisco Martins Cardoso LOTE 16|2950-749|Quinta do Anjo||||al
+DELMIRA VINEYARD HOUSE|mh|||Rua Rua Sociedade|2965-545|União das freguesias de Poceirão e Marateca|1v7|35i||al
+Chalé do Vale|mh|||Rua Rua Palmeiras CCI3734|2955-318|Pinhal Novo||||al
+CASA BELA VISTA|mh|||Rua António Marques Maia 20|2950-614|Quinta do Anjo||||al
+Azulrelax - Sports Hostel|ah|||Rua Sanheiros s/n|2955-357|Pinhal Novo||||al
+CALMinho|mh|||Rua de Nenhures 8|2950-220|Palmela||||al
+Casa do Castelão|ah|||Estrada Fernando Pó|2965-565|União das freguesias de Poceirão e Marateca||||al
+Artist Residency|mh|||Rua Casal da Serra|2950-054|Palmela||||al
+Paulo Jorge Rodrigues Fernandes|mr|||Avenida Natália Correia 59|2955-098|Pinhal Novo|1ug|1fk|m|al
+Casas do Moinho|mr|||Caminho Roteiro dos Moinhos casa 3|2950-131|Palmela|1al|1gc|m|al
+Lagus Resort - Bed And Breakfast|mr|||Estrada Nacional 379-2 KM 7,5|2950-571|Quinta do Anjo|1pg|13h|m|al
+CASAL DO PINHEIRO|mr|||Estrada Estrada Barris|2950-055|Palmela|14f|1ak|m|al
+São Gonçalo-Alojamento|mr|||Estrada Quatro Castelos 18|2950-536|Quinta do Anjo|15w|wi|m|al
+MOINHO DE  SÃO PEDRO|mr|||Rua Rua Castelo|2950-221|Palmela|19v|1k2|m|al
+CASA BARRIS|mr|||Estrada Estrada Barris|2950-055|Palmela|14r|1av|m|al
+HORACIO RODRIGES HENRIQUES|mr|||Rua Rua Potes 18|2950-436|Palmela|1gp|1de|m|al
+COSTA VELHA|mr|||Estrada Estrada Barris|2950-055|Palmela|15t|1f3|m|al
+Casa do Cerrado|mr|||Estrada Estrada Canórios|2950-804|Quinta do Anjo|18c|193|m|al
+Vila Home Carlos Moreira/Vila Home Golf Montado|mr|||Estrada Estrada Algeruz - Urbanização Golf do Montado, Lote 3 M3|2950-051|União das freguesias de Poceirão e Marateca|1bj|29p|m|al
+QUINTA DAS AMENDOEIRAS|mr|||Rua DAS PEREIRAS - QUINTA DAS AMENDOEIRAS|2950-059|Palmela|1c9|1qj|m|al
+VILLA MONTADO|mr|||Estrada Estrada Algeruz LOTE 108|2950-051|Palmela|1ak|28c|m|al
+CASA DA ADEGA|mr|||Rua Rua Venâncio da Costa Lima 98|2950-701|Quinta do Anjo|1ah|184|m|al
+QTª SERENA|mr|||Rua Rua Transformador 64|2950-765|Palmela|1h0|1co|m|al
+ALECRIM COUNTRY HOUSE|mr|||Rua Rua 9 de Março 92|2965-505|União das freguesias de Poceirão e Marateca|1ea|2g3|m|al
+PÁTEO DA MEMÓRIA|mr|||Rua DUQUE DE PALMELA 6 A|2950-717|Quinta do Anjo|199|18a|m|al
+MARIA|mr|||Rua Rua António Severino de Matos LOTE 3|2950-647|Quinta do Anjo|17o|12q|m|al
+CASA SANTOS|mr|||Praceta Praceta Angola 66|2950-106|Palmela|19e|1oy|m|al
+Quinta da Bicharada|mr|||Aceiro Fonte da Prata S/N|2955-228|Pinhal Novo|1z3|1cg|m|al
+QUINTA DO PILOTO|mr|||Rua Rua Helena Cardoso|2950-131|Palmela|1ag|1fp|m|al
+Casa do Oliveira|ap|||Rua Rua António Botto 23 1 A|2950-565|Quinta do Anjo|1de|16m|m|al
+amarte|mr|||Rua Rua Xavier Santana|2950-065|Palmela|1o5|27x|m|al
+The Silly pony farm house|mr|||Rua Rua Agro Pecuária|2955-223|Pinhal Novo|1q0|17v|m|al
+Janota Week Golf|mr|||1ª Rua Caixinhas|2950-010|União das freguesias de Poceirão e Marateca|18x|2dw|m|al
+Casa das Pipas|mr|||1ª Rua pioneiros 19|2955-011|Pinhal Novo|1li|18v|m|al
+QUINTA DO TIO VIAGEM|mr|||Rua Rua Duque Palmela 46,48, 50|2950-717|Quinta do Anjo|18z|17w|m|al
+Humus Farm - Qta. Sto. António - Casa de S. José|mr|||Caminho Municipal Estrada de Fernando Pó (CM 1038)|2965-565|União das freguesias de Poceirão e Marateca|1t9|35n|m|al

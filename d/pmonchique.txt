@@ -1,4 +1,5 @@
 @pmonchique|37.1|-8.7|pt|Monchique
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Monchique Resort & Spa|ha|5|195|Lugar do Montinho|8550-232|Monchique|1e0|15a
 Hotel Termal|h|3|46|Caldas de Monchique|8550-232|Monchique|1f7|14h
 Pure Monchique Hotel|h|4|22|Caldas de Monchique|8550-232|Monchique|1fc|14o
@@ -23,14 +24,40 @@ Jardim das Oliveiras|cc||2|Restaurante Jardim das Oliveiras, Bloco1 - 1ª, Porto
 Quinta do Cano|cc||2|Quinta do Cano, Maçarotal CCI 707|8550-302|Monchique|1is|vn
 Quinta do Moinho da Foz do Besteiro|cc||2|Foz do Besteiro|8550-133|Marmelete|28r|c7
 Abrigo da Montanha|h|||Estrada da Fóia|8550-257||1mh|106|o
-Descansa Pernas|mh||||||1p9|152|o
+Descansa Pernas|mr||||||1p9|152|o
 Estalagem Dom Lourenço|h||||||1dy|14e|o
 Estrela do Monchique|mh||||||1on|13t|o
 Fóia Mountain Lodge|mh||||||1mi|wj|o
-Horta do Zé Miguel|mh||||||1jd|jq|o
+Horta do Zé Miguel|mr||||||1jd|jq|o
 Joia da Foia|mh|||Estrada da Fóia|8550-218||1l1|tj|o
 Mirante|mo|||Rua dos Combatentes do Ultramar|||1nz|145|o
 Quinta Algarve|mh||||||1px|12u|o
-Vila Foia|h||||||1ll|z4|o
+Vila Foia|mh||||||1ll|z4|o
 moinhos velhos|mh||||||r6|l|o
 Maison d'hôtes (nom non renseigné)|mh||||||1mp|98|mo
+Miradouro da Serra|mh|||Rua Combatentes do Ultramar|8550-459|Monchique|1nz|145||al
+Casa SPA D' Alma|mh|||Zona Alto de Baixo|8550-012|Alferce|1rk|1ky||al
+Vila Ribeira do Banho|mh|||Zona Caldas Monchique|8550-232|Monchique|1dj|14h||al
+AL-Bela Vista|mh|||Praça Praça Afonso Henriques 11 2.º|8550-434|Monchique||||al
+Relva de Cima|mh|||Zona  Relva|8550-362|Monchique|1kn|u0||al
+Casa Pirilampo|mh|||Zona  Saramagal CCI 701|8550-375|Monchique|1kw|w8||al
+Casa dos Batalim|mh|||Rua Rua Porto Fundo 34|8550-455|Monchique||||al
+Nova Alofa|mh|||Zona  Chã da Casinha CCI 116|8550-248|Monchique||||al
+Casa do Sol|mh|||Estrada  Estrada Velha - Meia Viana CCI 1129|8550-307|Monchique||||al
+Mont Astral|mh|||Zona  Recanto CP 193|8550-361|Monchique||||al
+Casa Childs|mr|||Zona Caldas de Monchique|8550-232|Monchique|1fq|13j|m|al
+Quinta da Relva|mr|||Zona Relva - Fóia|8550-274|Monchique|1kf|u0|m|al
+Chalé dos Cantinhos|mr|||Zona Caldas de Monchique|8550-232|Monchique|1fn|14z|m|al
+Casa Galaia|mr|||Zona Saramagal||Monchique|1lh|vp|m|al
+Casa das Oliveiras|mr|||Zona Esgravatadouro|8550-267|Monchique|1fr|162|m|al
+Casa Estrelícia|mr|||Zona Portela do Cano|8550-348|Monchique|1ji|vw|m|al
+Casa Golfinhos|mr|||Zona Vale Verde|8550-395|Monchique|1gd|w8|m|al
+Casa Pica-Pau|mr|||Zona Portela do Cano|8550-348|Monchique|1jd|w0|m|al
+Quinta Mimosa|mr|||Zona Pocilgais|8550-213|Monchique|1bf|15p|m|al
+Casa Meia Viana|mr|||Zona  Meia Viana|8550-307|Monchique|1la|12x|m|al
+Casa Jomage|mr|||Rua Rua Estalagem Velha 6-8|8550-437|Monchique|1os|13k|m|al
+VIVENDA DAS CINCO PALMEIRAS|mr|||Estrada N266|8550-218|Monchique|1kp|um|m|al
+Casa José Duarte|mr|||Rua Rua Prior Francisco Jorge de Melo 38|8550-464|Monchique|1p2|13u|m|al
+Casa na Vila Termal|mr|||Zona  Caldas de Monchique|8550-232|Monchique|1fe|14g|m|al
+Bodhi Bhavan|mr|||Zona  Montinhos da Serra,  Apartado 136|8550-381|Monchique|1nl|1bq|m|al
+Vivenda Azul|mr|||Estrada  SARAMAGAL|8550-375|Monchique|1ll|wj|m|al

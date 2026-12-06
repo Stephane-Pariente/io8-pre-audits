@@ -1,4 +1,5 @@
 @panadia|40.3|-8.6|pt|Anadia
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel das Termas - Curia|h|3|101|Curia|3780-541|União Das Freguesias De Tamengos, Aguim E Óis Do Bairro|z9|11o
 Curia Palace Hotel|h|4|100|Curia|3780-541|União Das Freguesias De Tamengos, Aguim E Óis Do Bairro|yf|12k
 Grande Hotel da Curia|h|3|84|Rua dos Plátanos|3780-541|União Das Freguesias De Tamengos, Aguim E Óis Do Bairro|zd|11c
@@ -8,5 +9,55 @@ Hotel do Parque Curia|h|2|21|R. Pinheiro Manso, 2|3780-545|União Das Freguesias
 Casa de Mogofores|th||6|Rua Nossa Senhora Auxiliadora|3780-453|União Das Freguesias De Arcos E Mogofores|15s|12m
 Pensão Lourenço|cc||17|Rua dos Ulmeiros|3780-550|União Das Freguesias De Tamengos, Aguim E Óis Do Bairro|z0|10a
 Quinta de S.Lourenço|ag||7|S.lourenço do Bairro|3780-179|São Lourenço Do Bairro|124|sn
-Curia Clube|h||||||10l|12q|o
+Curia Clube|ap||||||10l|12q|o
 Pensão Parreira|mh||||||1lz|16e|o
+Virgílio dos Leitões|mh|||Estrada Nacional 1|3780-623|União das freguesias de Tamengos, Aguim e Óis do Bairro|tl|14q||al
+Casa Batista|mh|||Rua Tílias 3|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|zn|12a||al
+Virginia Augusta C. Alves Rocha|mh|||Rua Tílias|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|zq|12d||al
+Casa de Cruzes|mh|||Rua Plátanos|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|yv|12c||al
+QUINTA-DO-CHAINHO FARMHOUSE|mh|||Rua Rua Principal 25|3780-622|União das freguesias de Tamengos, Aguim e Óis do Bairro|sf|15c||al
+Quintal d´avó|mh|||Travessa Travessa Almas|3780-594|Vilarinho do Bairro|vf|8x||al
+Ana Maria Ramos do Roseiro|mh|||Rua Rua São Geraldo 806|3780-523|Sangalhos||||al
+Avelino Almeida Cerveira|mh|||Rua Rua Hibiscos 22|3780-549|União das freguesias de Tamengos, Aguim e Óis do Bairro|zf|103||al
+Moinho de Vale da Mó|mh|||Alto  Alto do Vale da Cabra|3780-480|Moita|13d|1sv||al
+GATE 5|mh|||Rua Rua Escola 5|3780-480|Moita|13r|1rd||al
+Quinta das Donas|mh|||Rua Rua Carreira 98|3780-292|União das freguesias de Arcos e Mogofores|15t|16t||al
+Torres da Vila|mh|||Rua Rua Francisco Gomes Porto 56|3780-566|Vila Nova de Monsarros|uk|1j3||al
+Casa Idalina da Fonseca|mh|||Rua Rua Cabo Cedros 3|3780-543|União das freguesias de Tamengos, Aguim e Óis do Bairro|yq|zp||al
+Casa de Arcos|mh|||Rua Igreja 29|3780-309|União das freguesias de Arcos e Mogofores|155|17u||al
+Vila Avenida|mh|||Avenida José Luciano de Castro 44|3780-204|União das freguesias de Arcos e Mogofores||||al
+Casa S. José|mr|||Rua Tílias|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|zq|12d|m|al
+Pharmacyhostel|mr|||Rua Pinheiro Manso|3780-545|União das freguesias de Tamengos, Aguim e Óis do Bairro|y7|122|m|al
+Chalet Cruz|mr|||Rua Tílias|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|zg|12b|m|al
+José Pires - Qintas das Orquideas|mr|||Rua Rua Marcos 27|3780-562|Vila Nova de Monsarros|r9|1c7|m|al
+Casa da Alzira|mr|||Rua Rua Central 17|3780-175|São Lourenço do Bairro|117|od|m|al
+Casa Gala|ap|||Rua Rua António Joaquim Rodrigues 3|3780-011|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|1dd|gy|m|al
+Casa da Avó Micas|mr|||Rua Rua Termas 8|3780-480|Moita|13e|1rc|m|al
+Discover Bairrada|ap|||Rua Rua Narciso da Marça 366 r/c ESQ|3780-082|Sangalhos|1cq|12i|m|al
+Quinta da Foguera|mr|||1ª Rua Principal|3780-527|Sangalhos|1fv|qc|m|al
+Maria Helena Conceição Pereira Lusio|ap|||Urbanização Encosta do sol  53 1 drt|3780-174|União das freguesias de Arcos e Mogofores|140|15i|m|al
+Quinta do Sobreiro Real|qt|||Rua Rua Doutor Oliveira 30|3780-594|Vilarinho do Bairro|we|89|m|al
+Quintinha das Ladeiras|qt|||Rua Rua Ladeiras 14|3780-629|União das freguesias de Tamengos, Aguim e Óis do Bairro|wq|171|m|al
+Casa Adega|mr|||Rua Rua Cuba 3|3780-597|Vilarinho do Bairro|v4|aq|m|al
+Casa da Tia|mr|||Largo Largo Nossa Senhora Piedade 12|3780-994|Vilarinho do Bairro|vw|8c|m|al
+Tamengos Guesthouse|qt|||Rua Rua Palmeiras 3|3780-544|União das freguesias de Tamengos, Aguim e Óis do Bairro|yx|zb|m|al
+QUINTA DO OUTEIRO|mr|||Rua Rua São João Bosco 81|3780-453|União das freguesias de Arcos e Mogofores|15e|10u|m|al
+Paula Maria Rodrigues de Sousa|mr|||Rua Rua Central 12|3780-611|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|152|pv|m|al
+Casa Gorjão|qt|||Rua Nova 6|3780-611|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|14y|qc|m|al
+Chez Paula|qt|||Rua São João Bosco 32|3780-453|União das freguesias de Arcos e Mogofores|15x|11w|m|al
+Refúgio da Póvoa|qt|||Rua Principal 3|3780-414|Avelãs de Cima|18n|1q9|m|al
+O Lagar|mr|||Rua Carril|3780-412|Avelãs de Caminho|1bx|191|m|al
+D´Ancas Country House|mr|||Rua Joaquim Alves Seabra 9|3780-051|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|19t|qe|m|al
+Casa das Bonecas|mr|||Rua Santo André 39|3780-502|União das freguesias de Tamengos, Aguim e Óis do Bairro|10g|wh|m|al
+EFITURISMO-GESTÃO, EXPLORAÇÃO E REALIZAÇÕES IMOBILIÁRIAS LDA|ap|||Rua das Tílias, bloco g - curia clube apt 125 2º 2ºd.t|3780-541|União das freguesias de Tamengos, Aguim e Óis do Bairro|10l|12x|m|al
+Pinheiro Manso|mr|||Rua do Pinheiro Manso 47|3780-545|União das freguesias de Tamengos, Aguim e Óis do Bairro|wq|129|m|al
+OLINDA GOMES|mr|||Rua Mouchão 5|3780-051|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|1as|qe|m|al
+Lages|ap|||Estrada Nacional 1, Edificio das Lages Bloco 3 3 esquerdo|3780-294|União das freguesias de Arcos e Mogofores|143|152|m|al
+Vivenda Barros|qt|||Rua Principal da Fogueira 200|3780-523|Sangalhos|1ez|t6|m|al
+Casa dos Barreos|mr|||Rua de São Francisco 228|3780-524|Sangalhos|1dy|xa|m|al
+CASA DOS NETO SANTIAGO|mr|||Rua Principal 14|3780-585|Vilarinho do Bairro|11q|9j|m|al
+Quinta dos Cedros|qt|||Rua Viso 151|3780-527|Sangalhos|1gg|qf|m|al
+Casinha das Bonecas|mr|||Rua Portouro de Cima 7|3780-011|União das freguesias de Amoreira da Gândara, Paredes do Bairro e Ancas|1gw|j1|m|al
+Casa Puro da Cepa|mr|||Rua Luís de Camões 66|3780-492|Moita|14m|1eg|m|al
+CASA DOS NETO CARRIÇO|mr|||Rua Principal 18|3780-585|Vilarinho do Bairro|11s|9e|m|al
+Casa do Caminho de Santiago de Compostela|mr|||Praceta do Miracrasto 12|3780-314|União das freguesias de Arcos e Mogofores|176|18w|m|al

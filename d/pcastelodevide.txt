@@ -1,4 +1,5 @@
 @pcastelodevide|39.3|-7.6|pt|Castelo de Vide
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Sol e Serra|h|3|86|Avenida da Europa nº 2|7320-202|Santa Maria Da Devesa|vh|150
 Hotel Castelo de Vide|h|3|53|Avenida da Europa|7320-202|Santa Maria Da Devesa|v7|15o
 Casa do Parque|h|2|25|Avenida da Aramenha, 37|7320-101|Santa Maria Da Devesa|vm|14z
@@ -14,3 +15,14 @@ Aromas dos Salgueiros|cc||3|Quintinha dos Salgueiros, S/N|7320-146|Santa Maria D
 Casa de Vila|mh||2|Rua Cândido dos Reis 80|||w3|14p|o
 Burgo da Villa|h|||Praça Dom Pedro V 14|||w0|140|o
 Quinta do Pomarinho|cp|3||Apartado 8|7320-421|São João Baptista|s0|vi|m
+Alojamento Local Casa da Muralha|mh|||Bairro Muralha|7320-146|São João Baptista||||al
+Casa da Rua Nova|mh|||1ª Rua Nova 36 - 38|7320-000|Santiago Maior||||al
+Alojamento local Vila Maria|mh|||Estrada S. Vicente|7320-102|Santa Maria da Devesa||||al
+Casa Machado|mh|||Rua Luís de Camões 33-35|7320-422|Santiago Maior||||al
+Isabelinha|mh|||Largo Paço Novo 1|7320-111|Santa Maria da Devesa||||al
+Convento Senhora da Vitoria|ah|||Caminho Municipal Caminho Municipal 1006-1|7320-440|Santiago Maior||||al
+Quinta Fonte de Água - Campismo Rural, Lda|mh|||1ª Transversal  Quinta do Pomarinho||São João Baptista|s0|vh||al
+Maria Antónia Gordo da Silva Branco|mh|||Rua Rua Doutor José António Serrano 7-9|7320-195|Santa Maria da Devesa||||al
+CASA DOS BIJOS|mh|||Terreiro dos Bijos 2-8|7320-145|São João Baptista||||al
+Monte da Casada|mr|||Caminho  Monte da Casada|7320-402|São João Baptista|t0|104|m|al
+Mem Soares - Country House|ap|||Zona Zona Industrial|7320-305|Santiago Maior|10b|sj|m|al

@@ -1,4 +1,5 @@
 @plourinha|39.1|-9.5|pt|Lourinhã
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Apartamentos Turísticos Ocean View Apartments|at|3|41|Avenida de Paimogo, Vale Frade, nº 80|2530-214|Lourinhã|1bw|1a3
 Estalagem Bela Vista|h|4|29|Rua D. Sancho I|2530-144|Lourinhã|11l|1ge
 LAURUS Hotel|h|2|20|Largo Mestre Anacleto Marques da Silva, S/N|2530-124|Lourinhã|149|1f7
@@ -19,7 +20,7 @@ Casal Dos Patos|mh|||Alameda Ver o Mar 1|||1al|19s|o
 Da Silva Surfcamp|ah|||Rua Pôr do Sol 21|||1cd|1e8|o
 Homebase - Bed and Breakfast|mh||||||11x|18y|o
 Lemon Tree Hostel|ah||||||19p|1b5|o
-Mar do Norte|h||||||vg|17b|o
+Mar do Norte|mh||||||vg|17b|o
 Pousada da Juventude|ah||||||1ah|19r|o
 Silver Coast Vacation Inn|mh||||||11b|18z|o
 Underdog Surf House|ah||||||19q|1b9|o
@@ -33,3 +34,22 @@ Casa Plaj|ch||||||zz|1a7|mo
 Hôtel (nom non renseigné)|h||||||1ar|1a0|mo
 Parque de Campismo da Praia da Areia Branca|cp|||Rua do Campismo, nº 31|2530-226|Lourinhã|199|1ah|m
 edificio areal|ap||||||19n|1ad|mo
+Hostel Paradise-Zambeachouse|ah|||Rua Rua Estrela do Mar 7|2530-220|Lourinhã||||al
+Alojamento Local Marés Vivas|mh|||Avenida António José do Vale 28 1º|2530-213|Lourinhã||||al
+A Fonte|mh|||Rua Rua Fonte 25  A|2530-781|Vimeiro||||al
+DROP IN BEACHLODGE|mh|||Entrada Estrada do Areal 14|2530-065|Lourinhã||||al
+MAVERICK|ah|||Rua Rua das Fontes 15  A|2530-319|Lourinhã||||al
+Casa Belo Horizonte|mh|||Rua Rua Belo Horizonte 4 2º Esq|2530-880|Lourinhã||||al
+Casa das Barcas|mh|||Estrada Estrada Porto Barcas 71  B|2530-015|Atalaia||||al
+Casa D'Areia|ah|||Avenida Avenida António José do Vale 54|2530-213|Lourinhã||||al
+Capitan Cook|mh|||Avenida Avenida António José do Vale 28|2530-213|Lourinhã||||al
+PAB House|mh|||Rua Rua Flávio Ferreira Alves 13|2530-907|Lourinhã||||al
+Furnaka Village|ah|||Estrada Estrada Atalaia 17|2530-009|Atalaia|11v|1et||al
+VILLA SINERGIA|mh|||Rua Rua Bolardo 4|2530-183|Lourinhã||||al
+Caravela Alojamento|mh|||Rua Rua Caravelas 10|2530-223|Lourinhã||||al
+Neptune Beach House|mh|||Rua Rua Foz 5|2530-221|Lourinhã||||al
+DROP IN - BEACHHOUSE|ah|||Estrada Estrada Areal 10|2530-065|Lourinhã||||al
+Refúgio da Rainha|mh|||Estrada Estrada Portas do Sol 22  fração B|2530-514|União das freguesias de São Bartolomeu dos Galegos e Moledo||||al
+AAJV16|mh|||Avenida António José do Vale 16|2530-213|Lourinhã||||al
+Braga Residencial|ah|||Rua 21 de Agosto 25|2530-814|Vimeiro||||al
+PAÇO7 STAYS|mh|||Rua Principal 78|2530-689|União das freguesias de São Bartolomeu dos Galegos e Moledo||||al

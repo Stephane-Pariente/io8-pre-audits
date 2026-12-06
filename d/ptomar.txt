@@ -1,4 +1,5 @@
 @ptomar|39.4|-8.6|pt|Tomar
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel dos Templarios|h|4|177|Largo Candido dos Reis nº 1|2300-326|União Das Freguesias De Tomar (São João Baptista) E Santa Maria Dos Olivais|1lj|1fr
 Hotel Vila Galé Collection Tomar|h|4|100|Rua Santa Iria, 8|2300-473|União Das Freguesias De Tomar (São João Baptista) E Santa Maria Dos Olivais|1kq|1gq
 Hotel Trovador|h|2|30|Rua 10 de Agosto de 1385 22-24|2300-553|União Das Freguesias De Tomar (São João Baptista) E Santa Maria Dos Olivais|1je|1gb
@@ -13,7 +14,7 @@ Hotel Bonjardim|h|2|12|Praceta de Santo André|2300-445|União Das Freguesias De
 Quinta da Bizelga Holiday Cottages|ag||8|EN-358 Km 1,9 a partir da EN-110 em Santa Cita, direção Fátima/Paialvo/Curvaceiras|2305-123|União Das Freguesias De Madalena E Beselga|136|1fn
 Quinta do Valle|ag||8|Quinta do Valle - Asseiceira - Tomar|2305-120|Asseiceira|14c|1km
 Casa da Avó Genoveva|cc||7|Rua 25 de Abril.16 Curvaceiras|2305-509|Paialvo|121|18d
-Quinta de São Jose dos Montes|ag||5|Montes      Olalhas|2300-087|Olalhas|1tg|2m4
+Quinta de São Jose dos Montes|ag||5|Montes      Olalhas|2300-087|Olalhas|1tg|2m4|
 Quinta do Lagar de São José|cc||5|Avenida Vera Cruz, nº 74|2305-515|Paialvo|197|119
 Casa de S. Miguel|cc||3|Rua das Casas Velhas, 8 C|2305-014|União Das Freguesias De Além Da Ribeira E Pedreira|297|1fy
 Quinta do Troviscal|cc||3|Alverangel|2300-186|São Pedro De Tomar|150|26l
@@ -24,8 +25,8 @@ Family House Cup|mh|||Rua Serpa Pinto 63|||1kp|1fx|o
 Horto do Amor|mh||||||1hk|1wp|o
 Hostel 2300 Thomar|ah|||Rua Serpa Pinto 43|||1kr|1g2|o
 Hotel Estalagem Ilha do Lombo|h||||||1lu|2jo|o
-Monte do Valinho|mh||||||17p|25x|o
-O Paço|h|||Rua Voluntários da República 166|||1ky|1gz|o
+Monte do Valinho|mr||||||17p|25x|o
+O Paço|mh|||Rua Voluntários da República 166|||1ky|1gz|o
 Pensão Luanda|ah||||||1l2|1fi|o
 Pensão União|h||||||1kq|1ft|o
 RESIDENCIA SANTA MARTA- Aparthotel|h||||||1i2|1nn|o
@@ -37,3 +38,41 @@ Chalet (nom non renseigné)|ch||||||134|260|mo
 Maison d'hôtes (nom non renseigné)|mh||||||1jr|1hc|mo
 Maison d'hôtes (nom non renseigné)|mh||||||2dq|1e9|mo
 Parque de Campismo Rural Pelinos|cp|||Pelinos 77|2300-093|Olalhas|1u6|214|m
+Ninho do Falcão-Actividades Hoteleiras, Lda|mh|||Estrada Estrada do Castelo do Bode 24|2300-184|São Pedro de Tomar||||al
+Residencial União-GuestHuse-AL|mh|||Rua Rua Serpa Pinto 94|2300-592|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+António José dos Santos/Residencial Luz|mh|||Rua Rua Serpa Pinto 144|2300-592|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Casa do Trovador|mh|||Estrada Estrada do Ôuteiro da Barreira|2300-263|Serra|1jd|2dv||al
+Hostel Luanda|mh|||Avenida Marquês de Tomar 15|2300-586|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Thomar Story|mh|||Rua Everard 49 a 53|2300-561|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Alojamento Local-Santa Cita|mh|||Rua Rua Assunção Rasteiro,  5|2305-123|Asseiceira||||al
+Horta dos Cedros|mh|||Rua Rua Horta do Perú s/n|2300-316|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais|1mz|1h2||al
+A Casa do Olival|mh|||1ª Rua  Rua do Olival 18|2300-218|Junceira||||al
+Casa do Pinheiro|mh|||1ª Rua  Rua Maximina dos Santos 16|2300-211|Junceira||||al
+Moinhos de Matrena|mh|||Quinta  Quinta de Matrena s/n|2305-115|União das freguesias de Madalena e Beselga||||al
+Casa do Vale|mh|||Travessa Casa do Vale  S/n|2300-152|São Pedro de Tomar|165|27w||al
+Comenda da Povoa - Casa de Pisar as Uvas|ah|||Rua Rua Direita 28|2305-020|União das freguesias de Além da Ribeira e Pedreira||||al
+Quinta da Ti Júlia|mh|||Rua Rua Escola Primária 80|2300-608|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Templar's Home|mh|||1ª Rua Rua do Teatro 10 n/a n/a|2300-573|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Villa Nova Nautic & Nature Hostel|ah|||Rua  Cadavias - Serra de Tomar 430|2300-262|Serra|1ct|2ks||al
+Casa do Alambique|mh|||Avenida Avenida Dom João I 197|2300-338|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Andreia Godinho de Andrade|mh|||Rua Rua João Santos Simões 74 6º Esq.|2300-501|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+CO PROJECT|mh|||Rua Rua Lagar de Azeite 15|2300-234|Serra|1hl|2j9||al
+Lameira da Longra|mh|||Rua Rua Santo António 85|2305-173|União das freguesias de Madalena e Beselga||||al
+Retiro dos Aztecas|mh|||Rua Rua Capela 23|2305-632|Sabacheira||||al
+Take Time|ah|||Avenida Avenida Dom Nuno Álvares Pereira 71 a 75|2300-532|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Quinta de S. Pedro de Tomar|mh|||Rua Rua Igreja|2300-192|São Pedro de Tomar||||al
+D'El Rey Guest House|mh|||Casal  Casal do Láparo 40|2300-376|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+FAMILYHOUSE|mh|||Rua Rua Serpa Pinto 63 1º|2300-592|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+THOMAR HOUSE|mh|||Avenida Combatentes da Grande Guerra S/N|2300-533|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+LARGO DA PENA|mh|||Largo da Pena 153|2305-554|União das freguesias de Além da Ribeira e Pedreira||||al
+Flattered to be in Tomar|mh|||Rua Santa Iria 21 1º ESQ.|2300-475|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+RUA DOS MOINHO - JP|mh|||Rua Moinhos 15 1.º|2300-575|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Escola da Portela - Alojamento e Núcleo Museológico|ah|||Rua Alegria|2300-182|São Pedro de Tomar||||al
+Paraiso Azul 1|mh|||Rua Barca do Loureiro 52|2300-262|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+Santa Catarina|mh|||Rua de Santa Catarina 29A B|2305-512|Paialvo||||al
+A Casa Dani|mh|||Rua Granja das Fontes 138|2305-228|Carregueiros||||al
+ACavalheiro|mh|||Rua Tonito Gonçalves 66|2300-305|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais||||al
+A Casa do Avô|mr|||Rua  do Vale 57|2300-236|Serra|1c1|29x|m|al
+Casa da Lameira|mr|||1ª Rua Capela 40|2630-236|Serra|1cj|2bj|m|al
+Vista do Vale|qt|||Rua Rua Central do Alto do Piolhinho 644|2300-308|União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais|1hp|1go|m|al
+Wake Villa - Guesthouse|mr|||Estrada  Vale da Menina S/N|2300-256|Serra|1cg|2gr|m|al

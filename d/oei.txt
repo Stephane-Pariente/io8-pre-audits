@@ -1,20 +1,492 @@
 @oei|38.5|-9.5|pt|Oeiras
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Lagoas Park Hotel|h|4|182|Lagoas Park, Rua Encosta das Lagoas|2740-245|Porto Salvo|1np|1gu
 Holiday Inn Express Lisboa - Alfragide|h|3|128|Rua Quinta do Paizinho, N.º 11|2790-236|União Das Freguesias De Carnaxide E Queijas|1pp|26h
 Holiday Inn Express Lisbon-Oeiras|h|3|126|Avenida D. Félix Niza Ribeiro|2740-243|Porto Salvo|1np|1jp
 MS Aparthotel Lisboa|ha|4|119|Rua Manuel da Silva Gaio, 2|2795-132|União Das Freguesias De Algés, Linda-A-Velha E Cruz Quebrada-Dafundo|1l6|1z5
 Hotel Moov Oeiras|h|3|115|Avenida Santa Casa da Misericórdia nº 4|2740-287|Porto Salvo|1np|1j5
-Hotel Real Oeiras|h|4|100|Rua Álvaro Rodrigues Azevedo, N.º 5|2770-197|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1mc|1mq
+Hotel Real Oeiras|h|4|100|Rua Álvaro Rodrigues Azevedo, N.º 5|2770-197|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1mc|1mq|
 Amazónia Jamor Hotel|h|4|97|Av. Tomás Ribeiro, 129|2790-466|União Das Freguesias De Carnaxide E Queijas|1nk|1v0
 B&B Hotel Lisboa Oeiras|h|3|93|Rua José Malhoa nº 18 e 18-A|2780-001|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1jd|1if
 Hotel Vila Galé Collection Palácio dos Arcos|h|5|76|Largo Conde das Alcáçovas, 3|2770-031|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1il|1mk
 Flag Hotel Oeiras|h|2|61|Área de serviço da auto-estrada A5 - Km 9,6|2780-875|Porto Salvo|1nn|1n0
 Solar Palmeiras|h|4|34|Alameda Quinta da Terrugem nº1-1A|2770-142|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1iw|1o0
 Hjem|h|||Avenida Gomes Freire 3, Caxias|||1jk|1pz|o
-Lisbon Country Villa|mh|||Estrada do Cacém|||1q4|1qf|o
+Lisbon Country Villa|mr|||Estrada do Cacém|||1q4|1qf|o
 Researchers House|mo|||Rua Bela Vista 2|2780-312||1g6|1fw|o
 Seminário Torre D' Aguilha - Hotel|h||||||1ma|1a4|o
 Vivere Jamor|h||||||1qd|1x4|o
 Motel (nom non renseigné)|mo||||||1ot|1re|mo
 Sra Fernanda|ap||||||1qn|1at|mo
 casa ines|ap||||||1qk|1ar|mo
+Bonvalot Guest House|mh|||Rua Rua Carlos Bonvalot 1|2770-026|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ih|1ks||al
+Andar com jardim e estacionamento|mh|||Rua Costa Pinto 168 1º|2770-214|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ia|1lq||al
+Discovery Apartment Carnaxide|mh|||Rua Manuel Anastácio Alves 9 2 Dto|2790-098|União das freguesias de Carnaxide e Queijas|1ra|22s||al
+Tagus 5 Colours Suites|mh|||Rua Rua General Humberto Delgado 18 cave dtª|1495-067|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jl|23d||al
+Casa de Família|mh|||Rua Rua Amândio César 28 r/c dtº|2790-206|União das freguesias de Carnaxide e Queijas|1pd|23w||al
+Horizon|mh|||1ª Rua Raul Indipwo lote 1B 1º Esq|2780-384|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ld|1gk||al
+OHM SWEET OHM|mh|||Avenida Avenida Carlos Silva 29 1|2780-354|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gz|1gu||al
+Reis House|mh|||Rua Rua Cidade de Elvas 12|2740-249|Porto Salvo|1q8|1g6||al
+Vila Stella|mh|||Rua Rua Nova Stella 8 R/C|2760-087|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1je|1rt||al
+Quarto em Moradia em Paço de Arcos|mh|||Rua Rua José Ferrão Castelo Branco 14|2770-095|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iz|1m8||al
+Residência Familiar em Oeiras|mh|||Alameda Alameda Queijas 34|2790-402|União das freguesias de Carnaxide e Queijas|1q2|1u6||al
+Vila Fria|mh|||Rua Rua Maria Canas Cosme 1|2740-097|Porto Salvo|1nw|1l8||al
+Pontes|mh|||Estrada Estrada Consiglieri Pedroso 3|2730-054|Barcarena|1we|1ta||al
+A Casa da Luísa|mh|||Rua Rua Marcela Pires Messias 8 6 Esq.|2770-116|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jj|1nj||al
+The Marquis|mh|||Rua Rua Heliodoro Salgado 30  B|2780-324|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hb|1ft||al
+Casa do Castro|mh|||Rua Rua 7 de Junho 60 - -|2730-174|Barcarena|1ru|1ok||al
+Fica Aqui|mh|||Avenida Avenida Combatentes da Grande Guerra 129 2 esq|1495-041|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ky|235||al
+Encostas Garden|mh|||Rua Rua Bela Vista 1  A|2780-312|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g4|1fs||al
+Relax|mh|||Largo Largo Alberto Sampaio 3 4 D|2795-007|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mi|1yq||al
+HUGA-SWEET HOME|mh|||Largo Largo Ana de Castro Osório 2 3º Dtº|2760-007|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kl|1pt||al
+Loft in Algés|mh|||Avenida Avenida República 75 4 esq|1495-111|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kb|22n||al
+M P Apartment|mh|||Praceta Praceta Gonçalves Zarco 1 2º Esq|2780-058|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1eu|1d5||al
+Vinaica|mh|||Rua Rua Quinta das Palmeiras 70  A|2780-145|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ht|1cb||al
+Joana Morais Lança de Morais|mh|||Rua Rua Eugénio dos Santos 15 15 d|2780-105|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1c4||al
+BEAUTIFUL ROOM|mh|||Avenida Avenida Bombeiros Voluntários de Algés 34 1º|1495-020|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ko|23w||al
+TREM BOM|ah|||Rua Rua Costa Pinto 67 1ºandar|2770-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ib|1lw||al
+Alojamento Local|mh|||Rua Rua Cândido dos Reis 134 1º|2780-212|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hj|1g5||al
+Carcavelos Infante Guest House|mh|||Avenida Avenida Infante Dom Henrique 20 2 dto|2780-060|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fc|1dp||al
+Lisboa Blue House|mh|||Rua Rua Dom João de Castro 12|2780-253|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fw|1fa||al
+Nova apartments I|mh|||Praceta Praceta Valverde 3 RC Dto|2780-082|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f3|1d8||al
+Carcavelos Dom Joao Guest House|mh|||Avenida Avenida Dom João I 11 1 Dto|2780-065|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f8|1dx||al
+Batalha 1 Ocean Living|mh|||Rua Rua Batalha 1 1 Dto|2780-050|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f1|1df||al
+StudioBnB|ah|||Largo Largo Almirante Gago Coutinho 6 e 6A R/C|2780-245|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g1|1f3||al
+casa do Rio|mh|||Rua Mata de São Mateus 34|2795-237|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k4|1zi||al
+Paradise Space|mh|||Rua Rua Olivença 95 C/V Dta.|1495-099|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kd|225||al
+RESPOSTA PRINCIPAL|mh|||Rua Qta Alfragide de Cima e Casal do Canas 58|2790-005|União das freguesias de Carnaxide e Queijas|1rr|235||al
+Guesthouse Caxias|mh|||Rua Dálias 23|2760-040|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1n5|1s9||al
+NOVA APARTMENTS II|mh|||Rua Batalha 2 4 E|2780-050|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f1|1dc||al
+MADEIRA 14 SHARED APARTMENT|mh|||Rua Madeira 1 4 DTO.|2780-067|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1et|1da||al
+Porta 30|mh|||Rua do Sol Nascente 30|2780-167|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h5|1bt||al
+Hilltop Lisboa Oeiras 1|mh|||Rua Rodrigues de Freitas 59|2730-157|Barcarena|1sk|1r2||al
+SLEEP SHOP|mh|||Estrada da Portela 5 0 porta 5|2790-113|União das freguesias de Carnaxide e Queijas||||al
+Wonderfull Paço de Arcos|ap|||Rua José de Oliveira Raposo 2 4 Esq|2770-093|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ib|1lh|m|al
+Zulmira Martins|ap|||1ª Rua Associação Desportiva de Oeira 14 1 esquerdo|2780-310|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gf|1hu|m|al
+Thiago Domingues|ap|||Rua Piedade 35 2º Esq.|1495-104|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jv|21n|m|al
+Gonçalo Pedro Nunes Moreira Baptista|mr|||Avenida Casal de Cabanas 77|2730-277|Barcarena|1v3|1li|m|al
+Casa em Carnaxide|ap|||1ª Rua Ana Maria Almeida 19 r/c|2790-196|União das freguesias de Carnaxide e Queijas|1rn|1y6|m|al
+Casa da Praia|ap|||1ª Rua da Torre 12 r/c A|2780-081|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fb|1f6|m|al
+Casa do Limoeiro|mr|||Rua Rua Visconde Moreira de Rey 8|2790-162|União das freguesias de Carnaxide e Queijas|1qn|1xs|m|al
+Casa do Bairro|mr|||Beco Beco Mouros 3 R/C|2790-389|União das freguesias de Carnaxide e Queijas|1nj|1vm|m|al
+COSY BEACH APART AT CENTER|ap|||Rua Rua Dionísio dos Santos Matias 15 1.º DT.º|2770-050|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ie|1kx|m|al
+Arcosbay|ap|||Rua Rua Luís Filipe de Araújo 15 3º Dtº|2770-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jv|1nj|m|al
+771D|ap|||Avenida Avenida República 77 1 Dtº|2780-160|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hz|1d0|m|al
+Apartamento Oeiras Praia|ap|||Rua Rua Gonçalo Mendes da Maia 18 5º esqº|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fq|1gm|m|al
+LIGHTHOUSE APARTMENT|ap|||Rua Rua Quinta da Fonte Nova Bloco 6 15 2C|2760-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jh|1sm|m|al
+SEA VIEW|ap|||Rua Rua José Henriques Coelho 2 6 B|2770-102|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1he|1jr|m|al
+Casa Turquesa|ap|||Rua Rua Santa Cruz 1 1 dtº C|2780-356|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g2|1h0|m|al
+Apartamento Praia|ap|||Rua Rua Gonçalo Mendes da Maia 14 1º andar esquerdo|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ft|1gg|m|al
+Apartamento|ap|||Rua Rua Veiga Beirão 3 R/c Drt|2770-169|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hn|1k2|m|al
+UP2Lisbon Guest House|ap|||Rua Rua Rebelo da Silva 8 1º andar  esquerdo|2795-165|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lq|1zr|m|al
+Apartamento Junto ao Rio|ap|||Rua Rua Sacadura Cabral 71 1º  D|1495-704|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jo|1xz|m|al
+Casa do SOL|ap|||Avenida Avenida Patrão Joaquim Lopes 22 3º dtº|2770-134|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1io|1m0|m|al
+ACross de River|ap|||Avenida Avenida Ivens 32-E 2º  esqº|1495-726|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jh|1zn|m|al
+Apartamento Mar|ap|||Rua Rua Marquês Fronteira 2 1 Dt/Frt|2770-123|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hs|1k9|m|al
+Casa Buganvilia|ap|||Rua Rua Gonçalo Mendes da Maia 4|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fu|1ga|m|al
+Paço de Arcos House|ap|||Rua Rua Adelino Amaro da Costa 2 r/c Esq|2770-001|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h8|1je|m|al
+Lisbon Beach & Business Apartment|ap|||Avenida Avenida Jaime Cortesão 27 5º D|1495-238|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1my|22l|m|al
+Casa do Mar|ap|||Rua Rua Cândido dos Reis 2 1º Esq|2770-025|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hz|1lb|m|al
+Tejo Luxus Apartment|ap|||Rua Rua Major Afonso Palla 27 3º D|1495-001|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1j9|238|m|al
+Belo Horizonte|ap|||Rua Rua Vera Cruz 13 1º Ap 19|2780-306|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g3|1h9|m|al
+OEIRAS HISTORIC BEDROOMS|qt|||Avenida Avenida Aliados 18 2º Esq|2780-308|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hl|1gy|m|al
+Casa do Ingo|ap|||Rua Rua Professor José Ferreira Marques 9 3º DT|2780-335|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g6|1hm|m|al
+Antóni Manuel Monte|ap|||Rua Rua Pedro Nunes 24 11º C|2780-142|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i9|1d3|m|al
+Lightoasis|ap|||Rua Rua São Pedro do Arieiro 3 1º Esq|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fg|1fa|m|al
+Sol Nascente|ap|||Rua Rua São Pedro do Arieiro 3 1º Dto|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fg|1fa|m|al
+Vila José|ap|||Rua Rua São Pedro do Arieiro 3 R/C Esq|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fg|1fa|m|al
+Apartamento Lisboa|ap|||Praceta Filinto Elísio 12 11ºDTO C|2790-069|União das freguesias de Carnaxide e Queijas|1qv|217|m|al
+Alojamento do Pedro|ap|||Rua Rua Porto Alegre 16 3º Frente|2780-030|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1ii|m|al
+Alojamento da Paula|ap|||Rua Rua Porto Alegre 16 1º Frente|2780-030|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1ii|m|al
+Casa do Mar|mr|||Avenida Avenida Tomás Ribeiro 127|2790-466|União das freguesias de Carnaxide e Queijas|1nl|1v7|m|al
+Santo Amaro Getaway|ap|||Rua Rua Mateus Fernandes 9 r/c esq A|2780-233|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1ht|m|al
+BEACHES COZY SPACIOUS CENTRAL|ap|||Avenida Avenida Senhor Jesus dos Navegantes 11 1º Dtº|2770-161|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1il|1lj|m|al
+Lisboa com Praia|ap|||Rua Rua António Galvão 9 3 B|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ep|1d8|m|al
+Casa Oceano|ap|||Rua Rua Gonçalo Mendes da Maia 8 4º ESQ|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fu|1gg|m|al
+Apartamento Acolhedor em Oeiras|ap|||Praceta Praceta Maputo 1 R/C FRT|2780-023|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ht|1i8|m|al
+Julíadas|ap|||2ª Rua Rua Dom António Luís de Meneses 7 1 Esquerdo|2780-048|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ff|1d2|m|al
+Apartamento 50m da praia com pátio|ap|||Rua Rua Fornos 8 RC|2770-066|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i0|1li|m|al
+Casa da Universidade|ap|||Rua Rua Francisco Roque Aguiar 15 2º DT|2780-056|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fe|1ct|m|al
+Casa Santa Catarina|ap|||Rua Rua Cláudio de Oliveira Basto 14 1º B|2795-235|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kb|200|m|al
+Casa da Praia|ap|||Rua Rua Francisco Roque Aguiar 13  D|2780-056|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fd|1cu|m|al
+Vista mar|ap|||Rua Rua Manuel Pinhanços 19 1º  Esqº|2770-115|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iu|1kn|m|al
+Casa Belavista|ap|||Avenida Avenida Pedro Álvares Cabral 61 3º DT|2780-353|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g6|1i2|m|al
+Sea You|ap|||Avenida Avenida Pedro Álvares Cabral 61 3º Dto|2780-353|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g6|1i2|m|al
+EBVZ|ap|||Rua Rua Comandante Luís Filipe de Araújo 16 Duplex -1 Direito|2770-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ju|1nn|m|al
+T2 Caxias|ap|||Rua Rua de Milão 5 2 F|2760-084|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1mz|1pz|m|al
+SEA HOUSE|ap|||Avenida Avenida Marquês Pombal 2 R/Chão|2770-121|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i5|1lo|m|al
+Mary's House|ap|||Praceta Praceta Manuel Maria Barbosa Du Bocage 4 Cave Esq|2790-101|União das freguesias de Carnaxide e Queijas|1rc|21g|m|al
+Beach Studio Oeiras|ap|||Praceta Praceta José Epifânio de Abreu 3 3º D|2770-094|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h2|1iy|m|al
+Casa Tomás Ribeiro|ap|||Avenida Avenida Tomás Ribeiro 51 2.º  Esquerdo|2795-183|União das freguesias de Carnaxide e Queijas|1qc|1z5|m|al
+Apartamento jamor|ap|||Rua Rua Actor Chaby Pinheiro 7 e 7A 2 A|2795-060|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mw|1xs|m|al
+Limons House|mr|||Rua Rua Instituto Conde de Agrolongo 4|2770-080|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jj|1ls|m|al
+Pateo House|ap|||Rua Rua Anjos 65 r/c Esq249|1495-007|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kd|232|m|al
+Casa do Parque Oeiras Beach|mr|||Rua Rua Carlos Vieira Ramos 15|2770-028|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1is|1jy|m|al
+Casa Maria|ap|||Rua Rua Doutor José Joaquim de Almeida 38-D R/C DT|2780-337|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fy|1fo|m|al
+Chez Mary|ap|||Rua Rua 1º de Maio 13 2º Esq|1495-745|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ji|1yx|m|al
+Casa Caracóis|ap|||Rua Rua Adelino Amaro da Costa 9 8º B|2770-002|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hd|1j8|m|al
+Casa da Sofia|ap|||1ª Rua António Galvão 3 1 Esq|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1em|1d6|m|al
+Casa Verena|ap|||Alameda Alameda Alto da Barra 2 5º E|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1e8|1e8|m|al
+Cozy Apart Lisbon Coast|ap|||Praceta Luis de Freitas Branco 4 3 G|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h7|1j0|m|al
+Casa Origens|ap|||Rua Rua Bernardo Santareno 29 R/C E|2795-036|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mh|1y1|m|al
+Alojamento Policarpo Anjos|ap|||Avenida Rua Policarpo Anjos 69 4 A|1495-728|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jk|1xs|m|al
+Casa Azul|mr|||Alameda Alameda Conde Oeiras 41|2780-134|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hf|1e0|m|al
+Apartamento Perto da Praia|ap|||Rua Rua António Galvão 4 4º esq|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ek|1db|m|al
+Casinha|ap|||1ª Rua Da Piedade|1495-103|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jt|21k|m|al
+Lisboa Linda|ap|||Avenida Avenida Edmundo Lima Bastos 6 5º B|2790-486|União das freguesias de Carnaxide e Queijas|1p5|23e|m|al
+Cosy & Sunny Apartment|ap|||Rua Rua Santa Cruz 7 1º Direito|2780-356|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g7|1gz|m|al
+Sweet Spot @ Algés|ap|||Rua Anjos 27 R/C direito|1495-007|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k8|22x|m|al
+Queijas|ap|||Rua Rua Abóbodas 13 1 D|2790-506|União das freguesias de Carnaxide e Queijas|1oq|1sw|m|al
+Ana Filipa M. Barbosa Marques|ap|||Rua Rua António Galvão 8 R/C  Esq|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1em|1dc|m|al
+Estúdio dos Arcos|ap|||Rua Rua Manuel Pinhanços 19 1º Q|2770-115|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iu|1kn|m|al
+Zhenzhen Wu|ap|||Rua Rua Major Afonso Palla|1495-001|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1j9|238|m|al
+Nomad Soul|ap|||Rua Rua António Galvão 4 r/c esq.|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ek|1db|m|al
+Parque dos Poetas Apartamento|ap|||Rua Rua Actor António Sacramento 8 5 C|2770-183|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1jp|m|al
+Beautiful Duplex House|ap|||Rua Rua Mateus Fernandes 21 6º E|2780-233|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ha|1i0|m|al
+Casa do Tio|ap|||Rua Rua José Henriques Coelho 3 3º A6800|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hd|1jm|m|al
+beach apartement|ap|||Rua Gonçalo Mendes da Maia 4A 1º dto|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fu|1ga|m|al
+By The River Vintage Flat|ap|||Rua Rua 1º de Maio 23 3º Frente80|1495-745|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jo|1yx|m|al
+Kasa Tuga|ap|||Rua Rua Quinta da Fonte Nova 13 4 A|2760-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jh|1sm|m|al
+Vista Alegre|ap|||Rua Rua Vista Alegre 8 2º F|2770-176|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ib|1lz|m|al
+Terraço|ap|||Praceta Praceta Areais 5 r/c dto|2780-309|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gl|1hs|m|al
+Appartement Avec Beaucoup de Lumiere|ap|||Rua Rua José Henriques Coelho 7 8 C|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hg|1jl|m|al
+Casa da Praia|ap|||Praceta Praceta Quirino Lopes 2 2º C|2770-147|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hc|1ji|m|al
+Mary´s  House II|ap|||Rua Rua Aquilino Ribeiro 8 2º  esq|2790-027|União das freguesias de Carnaxide e Queijas|1rb|206|m|al
+Guest house in Santo Amaro|ap|||Rua Rua José Diogo da Silva 34 1º|2780-330|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gp|1fo|m|al
+Sunny Happy Place|ap|||Rua Rua 7 de Junho de 1759 4 1 dto|2780-298|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hh|1ft|m|al
+Paradise Tejo2e|ap|||2ª Rua Ernesto da Silva 11 2 E||União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|23e|m|al
+Paradise Tejo2d|ap|||3ª Rua Ernesto da Silva 11 2 D|1495-056|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|23e|m|al
+Paradise Tejo3|ap|||3ª Rua Ernesto da Silva 11 3 F||União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|23e|m|al
+Paradise Tejo1|ap|||Rua Rua Ernesto da Silva 11 1º D||União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|23e|m|al
+LUXURY BEACH EXPERIENCE IN LISBON (with Swimming Pool)|ap|||Rua Rua Gonçalo Mendes da Maia 15-Bloco A 3 D|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fs|1gp|m|al
+Apartamento em Oeiras|ap|||Rua Rua José Henriques Coelho 7 4º C|2770-102|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hg|1jl|m|al
+Terrace Algés|ap|||Rua Rua Luís de Camões 3 cave esq.|1495-083|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jo|23a|m|al
+NOSTALGICLAND|ap|||Avenida Avenida Doutor Francisco de Sá Carneiro 4 2.º Esquerdo|2780-240|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hn|1i2|m|al
+Real Santo Amaro|ap|||Rua Rua Santa Cruz 1 1 dto g|2780-356|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g2|1h0|m|al
+Palm Tree|ap|||Rua Rua São Paulo 5 2º Esq|2780-038|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1is|1im|m|al
+Terraços da Barra|ap|||1ª Rua Doutor archer de lima 7 2 b|1495-684|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jz|1yq|m|al
+Casa de Férias|ap|||Avenida Avenida Patrão Joaquim Lopes 18 3º Dtº|2770-134|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1il|1m0|m|al
+HOME & AWAY By Cris|mr|||Estrada Estrada de Outurela 87|2790-116|União das freguesias de Carnaxide e Queijas|1pq|23l|m|al
+Sea River Apartment|ap|||Alameda Alameda Calouste Gulbenkian 18 2º  esq.|2770-021|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jk|1o2|m|al
+Casa do Espargal|mr|||Rua Rua Espargal 3 - -|2780-012|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hu|1j1|m|al
+alges apartament|ap|||Rua policarpo anjos 63 2 esq|1495-166|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jj|1xz|m|al
+Casa de Paço de Arcos|ap|||1ª Rua Rua Visconde de Porto Salvo 23|2770-175|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kf|1n7|m|al
+Família Oliveira|ap|||Rua Rua Sousa Martins 5 7 A|2780-168|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1im|1cn|m|al
+Casa de Santo António|ap|||Calçada Calçada Rio 31 2º  esq|1495-115|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kx|23h|m|al
+MATEUS HOLIDAY RESIDENCE|ap|||Rua Rua Gago Coutinho 1 R/C  A|2760-060|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1lv|1q1|m|al
+solemar|ap|||Rua Rua Porto Alegre 4 5º  Esq|2780-030|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1ir|m|al
+Casa das Buganvilias|mr|||1ª Rua Olivença 59 D|1495-099|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k9|22b|m|al
+Karel|ap|||Largo Largo Leonor Faria Gomes 12 3º B B|2770-108|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1m6|m|al
+Charming Apartment|ap|||Rua Instituto Conde de Agrolongo 1 1 drt|2770-081|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ji|1lo|m|al
+T3 duplex com terraço Cruz Quebrada|ap|||1ª Rua Rua Manuel Ferreira 18 -1 B|2795-133|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kw|1zr|m|al
+Vila Monaco|ap|||Rua Rua Direita de Caxias 1 2º Dtº|2760-042|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j2|1rf|m|al
+Apartment S. Julião da Barra|ap|||Avenida Avenida Infante Dom Henrique 12 1º Dtº|2780-060|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f5|1dm|m|al
+Algés Country House|ap|||Rua Rua Elias Garcia 6 1 esq|1495-053|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ko|23h|m|al
+Ecofrendly house|ap|||Rua Rua Alegre 7  a|1495-002|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k8|22a|m|al
+Oeiras 7|ap|||Rua Rua São Pedro do Arieiro M RC Dt|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fc|1fb|m|al
+Oeiras 6|ap|||Rua Rua São Pedro do Arieiro M 1º dt|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fc|1fb|m|al
+Cruz Quebrada Rio|ap|||Rua Rua Conselheiro Dias e Sousa 6 3º Esq|1495-689|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1js|1x9|m|al
+Blue Building 3|ap|||Rua Rua Costa Pinto 31 2º|2770-046|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ib|1m7|m|al
+Paço-de-Arcos|ap|||Largo Largo Leonor Faria Gomes 10 9º A|2770-108|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ik|1ma|m|al
+Algés Guest House|ap|||Avenida Avenida Bombeiros Voluntários de Algés 27 1º Dtº|1495-024|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kd|23p|m|al
+Vista sobre o Rio Tejo|ap|||Rua Rua Doutor Augusto José da Cunha 3 4º C|1495-240|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kh|21d|m|al
+Alameda Alto da Barra 1|ap|||Alameda Alameda Alto da Barra 1 3º Dtº|2780-180|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1e7|1ek|m|al
+Kerija Krumina Soares|ap|||Avenida Avenida República 72 C/V Esq|1495-111|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kf|22u|m|al
+TR AP2|ap|||Praceta Praceta Combatentes da Grande Guerra 190 4º  DTO|1495-038|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ky|237|m|al
+Apartamentos c/ 3 quartos , Vista Rio|ap|||Rua Rua Quinta da Formiga-  15 2º esq|1495-170|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lt|22p|m|al
+Alojamento Valdimir|ap|||Rua Rua José Henriques Coelho  1º Esq Fte|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hc|1jn|m|al
+Miratejo|ap|||Rua Rua Manuel Ferreira 10 1º -A|2795-230|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kj|1zr|m|al
+Dreamy - Oeiras|ap|||Rua Rua António Galvão 8 1º Esq|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1em|1dc|m|al
+Alfa Villa|mr|||Rua Rua Carlos Mardel 51|2780-097|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1go|1cj|m|al
+Casa de Oeiras|ap|||Avenida Avenida Engenheiro Bonneville Franco 28 2º D|2770-056|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h3|1j5|m|al
+Casa Linda Velha - Algés|ap|||Rua Praceta Antonio Enes 2 1 Dt|2795-021|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1m6|1yy|m|al
+Janela dos Pombos|ap|||Largo Largo Comandante Augusto Madureira 5 5º Esq.|1495-012|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1l1|23o|m|al
+Oeiras View 77|mr|||Estrada Ribeira da Lage 77|2780-291|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1l6|1gc|m|al
+O Cantinho da Maria|ap|||Rua Rua Sacadura Cabral 119 1º Esq|1495-704|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jy|1x4|m|al
+Joseph Bleck  Tejo Stunning Views|ap|||Rua Rua Joseph Bleck 21 1 Esq||União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1js|208|m|al
+Carolina Anjos|ap|||Calçada Calçada Conde Tomar 15 4 D|1495-710|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kr|1x7|m|al
+T1Praia|ap|||Rua Rua José Henriques Coelho 7 4 B|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hg|1jl|m|al
+Sol de Linda-a-Velha|ap|||Rua Rua Luís de Camões 68 2o DTO|2795-124|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nz|1zn|m|al
+OEIRAS´ROOM -JEAN & ANDREIA|qt|||Praceta Praceta Sofala 3 6º esq|2780-043|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i4|1iu|m|al
+Nomad Home|ap|||Rua Rua Dom João de Castro 34 R/C Esquerdo|1495-074|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ku|22y|m|al
+cAsA dA prAiA|ap|||Praceta Praceta Gonçalves Zarco 5 4 D|2780-058|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ex|1d8|m|al
+T1 SEA&POOL|ap|||Rua Rua Quinta da Fonte Nova 15 1º  B|2760-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jh|1sm|m|al
+BellaVita Oeiras|ap|||Rua Rua António Galvão 9 2 C|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ep|1d8|m|al
+Beach View Apartment|ap|||Praceta Praceta Luís de Freitas Branco 3 6º D|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h9|1j1|m|al
+Caxias Lisbon Apartment|ap|||Rua Rua Gago Coutinho 4 1º|2760-060|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1lx|1q2|m|al
+Mon Coeur Voyage|ap|||Rua Rua Quinta de Coruche 5 2º esq|2770-141|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ih|1lt|m|al
+Confort and Elegance Apartment in Lisbon|ap|||Avenida Avenida Edmundo Lima Bastos 15 7º C|2790-484|União das freguesias de Carnaxide e Queijas|1p4|22v|m|al
+Alges|ap|||Rua Rua Ernesto da Silva 45|1495-056|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jv|230|m|al
+Rita Alves|mr|||Rua Rua Luís de Camões 47 3|1495-083|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ka|23c|m|al
+A House In The Palace|mr|||Largo Largo Conde Alcáçovas 2|2770-031|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iu|1m8|m|al
+Dafundo|ap|||Avenida Avenida Ivens 12 1º DTO|1495-725|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jd|205|m|al
+Praceta Luis deLuis Freitas Branco|ap|||Praceta Praceta Luís de Freitas Branco 4 5 D|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h7|1j0|m|al
+HISTORIC  CENTER HOME|ap|||Rua Rua Álvaro António dos Santos 12 3 dto|2780-182|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hf|1gm|m|al
+O Nº26 da Rua Ivens|ap|||Avenida Avenida Ivens 26 1º Dtº|1495-726|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jd|1zr|m|al
+Alojamento Local|ap|||Rua Rua Instituto Conde de Agrolongo 1 1º  Dtº|2770-081|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ji|1lo|m|al
+Little Luciana|ap|||Rua Rua Costa 3 1 D|2780-229|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hs|1g1|m|al
+Casa da Lena|ap|||Avenida Avenida Embaixador Augusto de Castro 15 4º  frente|2780-200|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1id|1gx|m|al
+Paradise Lisboa|ap|||Rua Rua Cândido dos Reis 51 2 Direito|1495-030|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kd|21z|m|al
+Palpite Peixinho Junior|ap|||Rua Rua Peixinho Júnior 1 7 Drt Fte|2770-136|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hk|1jt|m|al
+Santo Amaro beach Apartment|ap|||Rua Rua Gonçalo Mendes da Maia 15  A 2º  A|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fs|1gp|m|al
+Priscila Theisen|ap|||Rua Rua Peixinho Júnior 1 3 Esq|2770-136|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hk|1jt|m|al
+Casa no Céu|mr|||Rua Rua Vasco da Gama 26|2760-117|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ks|1pb|m|al
+ALGES2|ap|||Rua Rua Latino Coelho 24 C/V E|1495-079|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kg|239|m|al
+Quarto do Gato|qt|||Rua Rua São Francisco de Assis 9 RC DTO|2790-433|União das freguesias de Carnaxide e Queijas|1qj|1tq|m|al
+MARTA e  HELENA|ap|||Rua Rua Actor António Silva 3 1º esq|2795-025|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mk|1xt|m|al
+Apartamento Algés|ap|||Rua Rua Bernardino de Oliveira 2 2  esq|1495-016|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jy|21v|m|al
+The Mini Penthouse - Terrace & SPA|ap|||Rua Rua Veiga Beirão 2 5 Dto|2770-169|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hk|1k4|m|al
+Ocean Bloom Residence|ap|||Rua Rua António Galvão 2 2 A|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ej|1da|m|al
+IN BETWEEN: Lisbon old town and Cascais/Sintra|ap|||Rua Rua Quinta de Santo António 1 Rc C|2795-161|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nl|1yd|m|al
+Cantinho de Algés|ap|||Avenida Avenida Combatentes da Grande Guerra 57 1 DTO|1495-039|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k1|233|m|al
+Oeiras Alges ZZ|ap|||Rua Rua Doutor Mário Charrua 23 -2 Dto|1495-169|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k7|21m|m|al
+Amazing Tailor Made Penthouse by the Beach #2|ap|||Alameda Alameda Alto da Barra 4 6 Dtº|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1e6|1e8|m|al
+HSH Home Suite Home Oeiras|ap|||Rua Rua Quinta das Palmeiras 55 4ºEsq|2780-151|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i6|1c3|m|al
+Starfish Home: Beach & Lisbon|ap|||Travessa Travessa Ermida 9 1 Dto|2770-059|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ie|1m7|m|al
+Rooms|mr|||Rua Rua Luís de Camões 44|2795-125|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ni|1zy|m|al
+Dafundo Rooms|ap|||Rua Rua Egas Moniz 18 R/C  Esq|1495-719|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k3|208|m|al
+Conde de Tomar Apartment|ap|||Calçada Calçada Conde Tomar 35 3 E|1495-201|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k7|1xj|m|al
+JP37-Mare|ap|||Rua Rua Doutor Mário Charrua 9 3 dto|1495-169|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1km|226|m|al
+Apartamento|ap|||Rua Rua Serrado do Velhinho 13 2 D|2770-162|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ks|1k5|m|al
+Casa Santa Catarina|ap|||Rua Rua Manuel Ferreira 24 1 B|2795-133|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1l3|1zr|m|al
+Casa de Ucrânia|mr|||Estrada Portela 68|2790-122|União das freguesias de Carnaxide e Queijas|1pi|25g|m|al
+Beach Front in Private Condominium|ap|||Avenida Avenida Miguel Bombarda Lote 4 2 D|2780-343|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g8|1g9|m|al
+BRISA SUL|ap|||Rua Rua São Pedro do Arieiro 1 1º|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fe|1fa|m|al
+GAL T2 Linda a Velha - Edificio Atlântico|ap|||Rua Rua Ceuta 4 14 B|2795-056|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1n6|229|m|al
+Apartamento Algés|ap|||Rua Rua Anjos 57 Cave Esq|1495-007|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kf|22y|m|al
+Queijas Dream|mr|||Avenida Avenida Tomás Ribeiro   D|2790-469|União das freguesias de Carnaxide e Queijas|1nl|1vi|m|al
+Sea View|ap|||Largo Largo Leonor Faria Gomes 11 2 C|2770-108|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1m7|m|al
+Casa de Sassoeiros|ap|||Rua Rua Doutor Manuel de Arriaga 1 4.º Frente|2780-132|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ik|1bm|m|al
+Oeiras Yard Apartment|ap|||Largo Largo Boavista 2 1º Esq|2780-205|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hf|1fv|m|al
+GAL modern T1 in Carnaxide, Oeiras, Lisboa|ap|||Avenida Avenida Edmundo Lima Basto 3 9 B|2790-223|União das freguesias de Carnaxide e Queijas|1p1|23g|m|al
+BULL22 LDA|ap|||Rua Rua Gonçalo Mendes da Maia Lote15A 2  C|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fs|1gp|m|al
+Alice Monica dos Santos Lelis|ap|||Rua Rua Direita de Caxias 2 1 FTE|2760-042|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j3|1rl|m|al
+Chez Papillonette|qt|||Rua Rua 1º de Maio 21 4|1495-745|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jm|1yx|m|al
+EDER E LARISSA|ap|||Rua Rua Fernando Pessoa 6 2º  drt|2770-062|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1jh|m|al
+Zhouyan Chen|ap|||Avenida Avenida Bombeiros Voluntários de Algés n17 2º Esquerdo|1495-024|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k4|23m|m|al
+Rest by the ocean|ap|||Praceta Luís de Freitas Branco 6 2 A|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h3|1j2|m|al
+ABEL JORGE|ap|||Rua Rua Ceuta 40 5º  esq|2795-057|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1np|21e|m|al
+Paulo Jorge Nobre Fazenda da Conceição Silvério|ap|||Rua Rua Carlos Luz 4 4 esquerdo|2770-027|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ik|1lq|m|al
+Oeiras Ocean View 2 Bedrooms|ap|||Alameda Alameda Alto da Barra 18 6º  Esq|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ds|1e5|m|al
+Classic TM Flat With Balcony and Sea View|ap|||Rua Rua Policarpo Anjos 77 1 Esq|1495-744|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jk|1xo|m|al
+CASA DO SOL|ap|||Rua Rua Torre 12 2 B|2780-081|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fb|1f6|m|al
+Sunrise Apartment|ap|||Alameda Alameda Alto da Barra 22 6º  Dtº|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1dq|1e3|m|al
+Miguel Sambento Inocentes|ap|||Rua Rua António Galvão 1 R/C ESQ|2780-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1el|1d5|m|al
+Algés Premium 2-Bed #0|ap|||Rua Rua Duarte de Almeida 7 RC D|1495-045|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jm|21d|m|al
+OEIRAS MAR|ap|||Rua Rua Antero de Quental 11 7º C|2780-084|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hz|1c5|m|al
+Apartamento Alto da Barra|ap|||Alameda Alameda Alto da Barra 23 1 Esquerdo|2780-181|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1di|1dy|m|al
+CASA BRANCA SM|ap|||Rua Rua Bernardino de Oliveira 21 R/C Direito|1495-017|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k5|21x|m|al
+Lisbon Peace Center|mr|||Rua Rua São Valentim 236  B|2740-184|Porto Salvo|1qq|1gp|m|al
+Oeiras Central Guest House - 3|ap|||Largo Largo Almirante Gago Coutinho 6 e 6-A 2.º andar|2780-245|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g1|1f3|m|al
+GAL T2 Algés with balcony|ap|||Rua Rua Quinta da Formiga 15 3 D|1495-170|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lt|22p|m|al
+CASA ELITE DO VALE SILÍCIO|mr|||Rua Rua Casal do Deserto 19|2740-031|Porto Salvo|1o4|1ha|m|al
+Youspot - Cozy apartment|ap|||Rua Rua Quinta da Maruja 17 cave  esquerda|2795-160|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1li|201|m|al
+António Goes|mr|||Rua Rua Dom João de Castro 16|1495-074|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kt|23a|m|al
+BoniTê|qt|||Rua Rua Doutor Manuel de Arriaga 2 9 B|2780-132|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ig|1bk|m|al
+Ocean Gate Palace|ap|||Rua Rua Direita de Caxias 1 1 A|2760-042|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j2|1rf|m|al
+Gaya Home|qt|||Rua Rua Fernando Pessa 10 1 B|2780-268|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ly|1ho|m|al
+Sweet Garden View|ap|||Rua Rua Sacadura Cabral 15 3 A|1495-701|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jo|1zm|m|al
+RS AL|ap|||Rua Rua Conselheiro Dias e Sousa 8 3 D|1495-689|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|1x7|m|al
+Amazing 2BDR Apartment|ap|||Rua Rua Brito Camacho 11 4º Direito|2780-008|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ib|1i9|m|al
+ZHULIN SHU WU|mr|||Rua Abrunheiro 6|2780-363|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ku|1hz|m|al
+São Julião Terrace|ap|||Rua Ernesto Veiga de Oliveira 22 lote 2 RC Esq|2780-052|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fm|1ct|m|al
+AL Luanda|ap|||Praceta Praceta Luanda|2780-018|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hu|1i0|m|al
+Beach House Paço d'Arcos|mr|||Avenida Conde São Januário 44  C|2770-040|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kj|1ml|m|al
+Apartamento Santo Amaro|ap|||Rua Associação Desportiva de Oeiras 18 3º esqº|2780-310|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gd|1hw|m|al
+Lin Tianhong|ap|||Rua Luís de Camões 41 1 Esquerdo|1495-081|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k9|23c|m|al
+Quaint Lisbon|ap|||Rua Anjos 65 1º  Dtº|1495-007|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kd|232|m|al
+Riverside-AL|ap|||Rua Policarpo Anjos 60 1 A|1495-207|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jl|1y7|m|al
+Casa|qt|||Rua São João de Deus 13 2 direito|1495-748|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jv|20b|m|al
+Apartamento Dafundo|ap|||Avenida Ivens 32B 1 Direito|1495-727|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jf|1zo|m|al
+Casa da Vila|ap|||Rua João XXI|2790-370|União das freguesias de Carnaxide e Queijas|1og|1tp|m|al
+OEIRAS MATEUS FERNANDES APT|ap|||Rua Mateus Fernandes 9 2 Esq|2780-233|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1ht|m|al
+Karioca Homes|ap|||Praceta Praceta Quirino Lopes 2 1º A|2770-147|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hc|1ji|m|al
+Apartamento Oeiras|ap|||Rua Cândido dos Reis 91 2 204|2780-210|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hk|1fy|m|al
+Live Ap|ap|||Avenida Embaixador Augusto de Castro 18 Fração M|2780-199|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1if|1gv|m|al
+Boavista Beach House|ap|||Largo Boavista 2 1 Direito|2780-205|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hf|1fv|m|al
+Casa Rosa|ap|||Rua Mata de São Mateus 5 RC D|1495-737|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k7|209|m|al
+RS AL Brasilia|ap|||Avenida Brasília 24 R/C  Frt|2780-207|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iv|1ii|m|al
+AL PA82|ap|||Rua Adelino Amaro da Costa 8 2 G|2770-001|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hc|1jb|m|al
+Laura Areal Calvet Pita Groz|ap|||Rua Adelino Amaro da Costa 9 6 F|2770-002|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hd|1j8|m|al
+RS AL Cesario Verde 9|ap|||Rua Cesário Verde 9 R/C  Frt|2780-218|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i1|1h4|m|al
+Tercena|ap|||Avenida Santo António de Tercena 21 r/c A|2730-163|Barcarena|1vu|1o2|m|al
+Elevate Your Lifestyle: Stunningly Decorated and Spacious Property in Algés|ap|||Calçada Rio 2 3 Esq.|1495-113|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ko|23l|m|al
+Apartamento Marginal Dafundo|ap|||Rua 1º de Maio 25 1 C|1495-745|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jp|1yx|m|al
+Ocean View|ap|||Rua Inês de Castro 6 1º  ESQ|2780-912|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f3|1fb|m|al
+T1 PAÇO DE ARCOS|ap|||Rua Peixinho Júnior 9 3 D|2770-136|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hn|1jn|m|al
+Casa Sara|ap|||Rua Luís de Camões 59 1 esquerdo|2795-126|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nz|1zj|m|al
+Casa Tejo|ap|||Avenida Ivens 54 r/ch direito|1495-725|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jg|1yr|m|al
+Oeiras Top Floor Apt|ap|||Rua Porto Santo|2780-077|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ej|1em|m|al
+Apartamento Algés junto ao Mercado|ap|||Rua Luís de Camões 50 2 Esquerdo|1495-081|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ke|23e|m|al
+APPLAUSE OEIRAS|ap|||Alameda Alto da Barra 26 3º DRT|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1dp|1e0|m|al
+Quarto privativo|qt|||Praceta António Enes 14 5 esq|2795-019|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1m7|1z5|m|al
+Coast Home|ap|||Calçada Rio 42 3|1495-113|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1l4|23h|m|al
+INOV LIVING|ap|||Praceta Quelimane 3 6 Esquerdo|2780-032|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hv|1ij|m|al
+Xiaohong Li|ap|||Avenida Bombeiros Voluntários de Algés 17 4 ESQUERDO|1495-024|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k4|23m|m|al
+Casa de São Mateus|mr|||Rua Mata de São Mateus 47|1495-739|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k5|1yq|m|al
+Casa Rosmaninho|mr|||Rua Rosmaninho 13|2760-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1mk|1so|m|al
+Quinta da Ribeira|mr|||Estrada Ribeira da Lage 105|2780-332|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1lv|1fu|m|al
+Casa Dafundo T2|ap|||Rua 1º de Maio 13 1 esquerdo|1495-745|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ji|1yx|m|al
+House of Colors|mr|||Rua São Pedro do Arieiro 21|2780-296|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fv|1f6|m|al
+Your Home Queijas Oeiras|ap|||Rua João XXI 10 3 Dto|2790-370|União das freguesias de Carnaxide e Queijas|1og|1ts|m|al
+LightHouse Oeiras|ap|||Alameda Alto da Barra 13 6 Esq|2780-180|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1dw|1ec|m|al
+Mebi Beach House|ap|||Rua Dom António Luís de Meneses 9 1º-A|2780-048|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fg|1d0|m|al
+Dafundo|ap|||Rua Dom Francisco de Almeida|1495-720|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jr|201|m|al
+Home Empire|ap|||Avenida Tomás Ribeiro 47 1 DT|2795-222|União das freguesias de Carnaxide e Queijas|1q9|1z8|m|al
+Olivier Apartments|ap|||Rua Manuel Ferreira 14 4 Direito|2795-228|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ks|1zr|m|al
+Ocean Eight|ap|||Rua Gonçalo Mendes da Maia 8 1 Dto|2780-323|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fu|1gg|m|al
+Jardim Room|qt|||Rua Amendoeiras 3|2760-006|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1mj|1sh|m|al
+Aomo|mr|||Rua Doutor Sílvio Pelico lote 220|2780-166|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gq|1eu|m|al
+Lighthouse|ap|||Avenida Bombeiros Voluntários de Algés 24 10º ESQ|1495-019|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kf|23u|m|al
+Market House|ap|||Rua Sport Algés e Dafundo 8 RC|1495-123|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jz|23g|m|al
+Oeiras Apartment 1|ap|||Rua Teixeira de Pascoais 3 R/C. Esquerdo|2780-080|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fi|1dr|m|al
+PA 12A|ap|||Rua José Henriques Coelho 1 2 A|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hc|1jn|m|al
+T2 Candido dos Reis|ap|||Rua Cândido dos Reis 63 3º|2780-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1g4|m|al
+By the river|ap|||Rua Comandante Luís Filipe de Araújo 15 r/c Drt|2770-186|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1jv|1nj|m|al
+Prédio Rola|ap|||Rua Costa Pinto 170 1,2,3,4 frt|2770-214|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i9|1lp|m|al
+Penthouse|ap|||Rua Mateus Fernandes 9 7º|2780-233|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1ht|m|al
+Apartamento Alfredo de Sousa|ap|||Rua Alfredo de Sousa 6 1º B|2780-176|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hd|1if|m|al
+Boosty|mr|||Rua 1º de Maio 2|2730-144|Barcarena|1s7|1pr|m|al
+APARTAMENTO PANORAMA|ap|||Avenida Senhor Jesus dos Navegantes 2 CV|2770-161|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1id|1ln|m|al
+Clever Alternative, unipessoal lda.|ap|||Rua Lino de Assunção 20 3|2770-109|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1il|1kx|m|al
+apartamento com 3 quartos em Porto Salvo|ap|||Estrada Porto Salvo 24 1 B|2740-302|Porto Salvo|1no|1iq|m|al
+Nogueira Azul, Lda|mr|||Rua Dom João de Castro 12|2780-253|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fw|1fa|m|al
+Olivia Blue Apartment|ap|||Avenida Angola 1 R/C Direito|2780-003|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hx|1ht|m|al
+Algés Apartment|ap|||Avenida Duque Loulé 10A|2795-117|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1la|20a|m|al
+JAMOR RESIDENCE|mr|||Calçada Conde Tomar 9|1495-201|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kq|1x5|m|al
+Atlantic Oasis Apartment|ap|||Rua Loureiro 22 1º esquerdo|2760-127|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1mj|1s3|m|al
+Conde das Acáçovas 2D|ap|||Largo Conde das Alcáçovas 1 2º Dto|2770-059|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ie|1mb|m|al
+Casa de Paço de Arcos|ap|||Rua Manuel Pinhanços lote 1 R/C Esquerdo|2770-115|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iv|1kx|m|al
+Fraccao AD|ap|||Rua Peixinho Júnior 2 3º Dto|2770-135|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hp|1js|m|al
+TagusRiver|ap|||Praceta Piedade 2 3º Esq|1495-105|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|21s|m|al
+Bedroom Lisbon|qt|||Rua Estêvão Lopes 24 5 A|2795-018|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nf|20o|m|al
+Green retreat by the beach between Lisbon and Cascais|qt|||Rua Doutor José Joaquim de Almeida 13|2780-337|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fx|1fo|m|al
+Casa dos Meiers|ap|||Rua Policarpo Anjos 29A Cave Esq|1495-743|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jj|1ym|m|al
+TagusRiver2|ap|||Praceta Piedade 2 3º Dto|1495-105|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ju|21s|m|al
+Real Porto Salvo Apartment|ap|||Rua Artur Moura 10 2|2740-020|Porto Salvo|1ol|1k7|m|al
+Fifteen Floor|ap|||Rua Ceuta 4 15 B|2795-056|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1n6|229|m|al
+Ocean Villa|mr|||Rua Sara Beirão 27|1495-707|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kk|1yd|m|al
+Ricardo Patricio gaspar da Silva|ap|||Rua Soeiro Pereira Gomes 12 R/C Esquerdo|2730-176|Barcarena|1w7|1sg|m|al
+Quarto 1 Palmeiras|qt|||Passeio Vitorino Nemésio 2 1 B|2780-170|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hl|1bz|m|al
+LURDES MARIA MONTEIRO SANTOS|ap|||Rua Henrique Lopes de Mendonça  3 3 C|1495-562|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kn|1xc|m|al
+Cantinho do Paço|ap|||Rua Peixinho Júnior 2 5º G|2770-135|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hp|1js|m|al
+Casa do Jamor|ap|||Avenida Ivens 26E 1º direito|1495-726|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jh|1zq|m|al
+Oeiras Beach|ap|||Rua Francisco Roque Aguiar 13 1 Esquerdo|2780-056|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1fd|1cu|m|al
+CARINA REIS|ap|||Rua Henrique Lopes de Mendonça  3 3º C|1495-562|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kn|1xc|m|al
+Your Home in Oeiras|ap|||Rua Varela Silva 30 2º D|2730-233|Barcarena|1t7|1p3|m|al
+14742|ap|||Rua Professor José Ferreira Marques 1 2|2780-335|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g6|1hs|m|al
+Chillstay 2|qt|||Passeio Vitorino Nemésio 2 8 B|2780-170|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hl|1bz|m|al
+Josefa Searle|qt|||Rua Batalha 6 4 Esquerdo|2780-050|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1f8|1da|m|al
+Home For All|ap|||Rua Quinta das Palmeiras 65 2 D|2780-151|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i5|1bu|m|al
+Paco|ap|||Rua Francisco Manuel de Melo 26 1º  Esq. Frt.|2780-242|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1io|1gd|m|al
+GAL - T3 Quinta do Marquês - Vista Mar|ap|||Rua Bartolomeu de Gusmão 2 7 C|2780-091|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1iz|1cq|m|al
+Arcos Residence|ap|||Rua José Pedro da Silva 15 1 esquerdo|2770-107|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1k9|1l8|m|al
+KLM Alojamento Local|ap|||Avenida Minas Gerais 4 5º Esq.|2780-024|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1in|1ih|m|al
+Paulo Pereira|ap|||Rua José Henriques Coelho 7 8º F|2770-103|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hg|1jl|m|al
+Aluguer de Quarto|qt|||Avenida Carolina Michaelis 50 RC FRT|2795-046|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nz|212|m|al
+Maison Soleil|ap|||Rua Abel Manta 24 1 Esquerdo|2780-174|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j1|1ib|m|al
+TA Flat|ap|||Rua Joaquim Moreira Rato 40 RC Direito|2770-088|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ir|1kq|m|al
+Apartamento Avenida Ivens 54|ap|||Avenida Ivens 54 1 Esq|1495-727|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jg|1yr|m|al
+Suite Chillstay|qt|||Passeio Vitorino Nemésio 2 1 B|2780-170|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hl|1bz|m|al
+Oeiras Valley|ap|||Rua Fernando Pessa 12 1 C|2780-268|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1m0|1hn|m|al
+RIVER FRONT FLAT|ap|||Rua Policarpo Anjos 67 2 direito|1495-744|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jj|1xv|m|al
+Apartamento Laurent|ap|||Rua de Vera Cruz 13 3 39|2780-306|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1g3|1h9|m|al
+Encosta's Beach|ap|||Praceta Luís de Freitas Branco 5 6 D|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h5|1j0|m|al
+Lux Dragon Lda|ap|||Rua Costa Pinto 170 2|2770-214|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i9|1lp|m|al
+Curado Ribeiro 18|ap|||Rua Fernando Curado Ribeiro 18 4 B|1495-094|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1m9|22m|m|al
+Moradia Barcarena|mr|||Rua Fernando Pessoa 3|2730-080|Barcarena|1sd|1ny|m|al
+Moradia Feliciano|mr|||Rua Fernanda Machado 29|2790-551|União das freguesias de Carnaxide e Queijas|1ox|24t|m|al
+João Paulo Garcia Lopes da Cruz|ap|||Rua Goa 30 3º Esquerdo|2795-089|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mo|1zr|m|al
+Estúdio do Tejo|ap|||Praceta José Epifânio de Abreu 3 7º Q|2770-094|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h2|1iy|m|al
+Tailor Made Villa with Ocean View in Caxias|mr|||Rua São Gabriel 12|2760-107|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1k6|1os|m|al
+Diana Costa|ap|||Rua Peixinho Júnior 9 6 A|2770-136|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hn|1jn|m|al
+Sunny Flat between Lisbon Centre and Oeiras Beaches|ap|||Rua António Feliciano de Castilho 32 2A|2790-307|União das freguesias de Carnaxide e Queijas|1ot|1ut|m|al
+Oeiras In&Out|ap|||Rua Jaime Cortesão 8 Cave Esq|2780-252|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i2|1gq|m|al
+CLEVER ALTERNATIVE|ap|||Rua Quinta de Coruche 3  R/C DA|2770-141|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ii|1lv|m|al
+OCEANS CLASSIC|mr|||Rua Damão 7 moradia|2760-041|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kf|1q9|m|al
+Casa do Rio Duplex|ap|||Rua Policarpo Anjos 23 1 Esq|1495-743|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jj|1yt|m|al
+Riverside 32|ap|||Avenida Ivens 32A 3 Esquerdo|1495-726|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1je|1zn|m|al
+OCEANS FRIST|mr|||Estrada Ribeira da Lage 47|2780-291|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1l4|1gu|m|al
+Casa Marquês de Pombal|ap|||Largo do Mercado 3 1.º  frente|2795-141|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mz|1zk|m|al
+Casa Logos|qt|||Avenida de Moçambique 12 4 Dto|2780-027|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i2|1ig|m|al
+OEIRAS VALLEY ROOM|mr|||Avenida 25 de Abril 61-A 1º DRT|2740-176|Porto Salvo|1oz|1m4|m|al
+Caxias Villa|mr|||Rua das Madressilvas 6  A|2760-078|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1n9|1sk|m|al
+Albano Pereira|ap|||Rua Jorge de Sena 88 2º D|2780-122|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hv|1bn|m|al
+DIANA CARLA TETSLAW|ap|||Rua José Duarte Pedroso 12 1 esq|1495-076|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lk|22z|m|al
+OEIRAS ATELIER|mr|||Rua do Espargal 9|2780-012|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hx|1iz|m|al
+Oeiras Ocean|ap|||Rua António Sérgio 3 1º Esq T|2780-188|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i7|1hg|m|al
+La Plage 01|ap|||Praceta Luís de Freitas Branco 6 2º A|2770-113|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h3|1j2|m|al
+Room Next to the Golf|mr|||Rua dos Engenhos 10/  A|2730-279|Barcarena|1u9|1mk|m|al
+joao pinheiro|qt|||Avenida Ivens 32A rc esq|1495-726|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1je|1zn|m|al
+Ricardo Patricio gaspar da Silva|ap|||Rua Cândido dos Reis 55 2|2780-210|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1g5|m|al
+Palmeira House|ap|||Rua Antero de Quental 7 6º C|2780-085|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hu|1c4|m|al
+Maria Laurentina Dantas Gomes|qt|||Rua Pêro de Alenquer 111|2760-096|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1le|1pj|m|al
+Nuno Mota|qt|||Rua Manuel Teixeira Gomes 27 2º Esq.|2790-105|União das freguesias de Carnaxide e Queijas|1rh|20p|m|al
+Apartamento Alfama|ap|||Rua Doutor António Granjo 3 RC Dto|1495-011|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1k5|23h|m|al
+Cosmos|mr|||Rua José Ferrão Castelo Branco 20|2770-096|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j3|1mk|m|al
+VILLA REIS II|mr|||Rua Luís de Camões 22|2795-123|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1n8|209|m|al
+Casa do Jacarandá|mr|||Rua de Angola 1|2770-014|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1j3|1mc|m|al
+Casa Branca de Caxias|mr|||Rua Esmeraldas 28|2760-052|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ng|1qh|m|al
+Sta. Teresinha Villa|mr|||Rua Luís de Camões 54 e 54 A|2795-123|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1no|1zt|m|al
+ana rita veiga|ap|||Avenida Ivens 26 F R/C Esquerdo|1495-727|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jg|1zq|m|al
+Stay Classy|qt|||Rua Joaquim Quirino 12 10 Esq|2770-089|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1k7|1kj|m|al
+OEIRAS LOUNGE|qt|||Praceta Malange 7 2º andar Esquerdo|2780-021|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i1|1ht|m|al
+OEIRAS|qt|||Avenida Miguel Bombarda 8 F|2780-343|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ga|1gc|m|al
+1º ANDAR|ap|||Rua Costa Pinto 153 1º|2770-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i3|1la|m|al
+AF|ap|||Rua Costa Pinto 153 AG.FU|2770-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i3|1la|m|al
+R/C|ap|||Rua Costa Pinto 153 R/C|2770-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i3|1la|m|al
+2º ANDAR|ap|||Rua Costa Pinto 153 2º|2770-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i3|1la|m|al
+Algés T0|ap|||Avenida Combatentes da Grande Guerra 174 R/C Esquerdo|1495-039|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kr|237|m|al
+Débora Gusmão|ap|||Travessa Pinto Correia 7 3 dto|1495-698|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jr|1xe|m|al
+Aquarius Lisbon Retreat|ap|||Rua Sacadura Cabral 25 2 C22|1495-166|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jq|1z7|m|al
+Beach House|ap|||Rua José Henriques Coelho 11 R/C  Dto|2770-104|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hj|1jl|m|al
+The Old Sawmill|mr|||Rua dos Lusíadas 26|2780-341|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h2|1g9|m|al
+Oeiras Urban Haven|ap|||Rua Aquilino Ribeiro 18 R/C Dto.|2780-191|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i7|1gm|m|al
+CAXIAS FAMILY RETREAT|mr|||Rua Pêro de Alenquer 24|2760-093|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kn|1og|m|al
+Turquesa|ap|||Rua Policarpo Anjos 04 B01|1495-743|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jl|1z6|m|al
+Edificio Vaz Monteiro|ap|||Rua Peixinho Júnior 2 RC D|2770-135|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hp|1js|m|al
+Red Rose|mr|||Rua António Maria Costa Macedo 67 e 67   A|2790-310|União das freguesias de Carnaxide e Queijas|1pw|1uu|m|al
+Casa da Praia D´Arcos|ap|||Praceta José Epifânio de Abreu 3 5 R|2770-094|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h2|1iy|m|al
+Casa Arco|ap|||Rua Joseph Bleck 12 r/c direito|1495-724|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jt|207|m|al
+Licença utilização|ap|||Rua José Henriques Coelho 6 5 D|2770-102|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hg|1jo|m|al
+Home Sweet Home|ap|||Alameda Alto da Barra Bloco D 5º Direito porta 30|2780-179|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1dm|1dv|m|al
+LISBON OCEAN VIEWS|ap|||Rua Joaquim Quirino 1 4 DTO|2770-089|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1k0|1kg|m|al
+Serra Pedro Business Solutions, Lda|ap|||Rua Dr. Manuel Arriaga 43 R/C Esq.|1495-001|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kj|23j|m|al
+Albetross T3 Lisboa|ap|||Rua Thomaz de Mello 1 2 direito|2770-167|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1kc|1ly|m|al
+Oeiras Comfortable Living|ap|||Rua São Luís 1 1 Esq|2780-035|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ii|1i2|m|al
+Atlantic Ocean View Apartment|ap|||Avenida Engenheiro Bonneville Franco 22 5 E|2770-055|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ha|1jk|m|al
+Atlantic Apartments Lisbon 2A|ap|||Rua Major Afonso Palla 26 2 A|1495-001|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1j9|23i|m|al
+Apartment by the Beach|ap|||Rua dos Bombeiros Voluntários do Dafundo 2 0 B|1495-714|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ji|1yd|m|al
+Estúdio do Rio|ap|||Rua Peixinho Júnior 7 2º D|2770-136|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ho|1jp|m|al
+T0 DAFUNDO|ap|||Rua Ruy Cinatti B14 1º|1495-166|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jl|1z6|m|al
+Jamor Terrace|ap|||Rua Pereira Palha 19 Cave Direita|1495-741|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jh|1zy|m|al
+Casa de Oeiras|mr|||Rua Carlos Mardel 27B/C|2780-098|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1gk|1cm|m|al
+GAL - T2 Barcarena|ap|||Rua Varela Silva 25 RC Esq|2730-233|Barcarena|1t4|1p3|m|al
+Espírito Santo  - Linda-a-Velha|ap|||Largo do Mercado 3 3 DTO|2795-141|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mz|1zk|m|al
+BUTTERFLYCONCEPT - UNIPESSOAL, LDA|ap|||Rua Fernando Pessoa 06 3 ESQUERDO|2770-062|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hi|1jh|m|al
+Quarto da Praia|qt|||Rua Bernardim Ribeiro 2A 2 Direito|2760-016|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1k2|1q6|m|al
+OCEAN BALCONY|ap|||Rua José Henriques Coelho 11 7 ESQ|2770-104|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hj|1jl|m|al
+APARTAMENTO ALGES|ap|||Rua José Duarte Pedroso 14 14 1 DTO|1495-076|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lj|22y|m|al
+Arcos Beach Loft|ap|||Largo Fornos 3 1.º Esquerdo|2770-067|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hu|1lg|m|al
+Chalet Linda-a-Velha|mr|||Rua Fontes Pereira de Melo 10|2795-184|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1nk|1ys|m|al
+Girassol Riverview|ap|||Rua Carlos Saraiva 12 12 D|2795-250|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mu|21s|m|al
+Apartamento Romeiras|ap|||Estrada das Romeiras 11 2|1495-118|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1lj|237|m|al
+Oeiras Retreat|ap|||Rua Quinta das Palmeiras 83 4 C|2780-153|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1hn|1bp|m|al
+Flower View|ap|||Rua Fernando Curado Ribeiro 8 esq, 8 esq.|1495-094|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1m9|22v|m|al
+Family Luxury Villa w/ S-Pool|mr|||Rua Cândido dos Reis 1D|2780-213|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ho|1h8|m|al
+SA104|ap|||Rua João Chagas 55 -1 Direito|1495-072|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ka|20t|m|al
+Villa Moreno|qt|||Rua Angra do Heroísmo 85|2790-306|União das freguesias de Carnaxide e Queijas|1qg|1sl|m|al
+Casa Alto Algés|ap|||Rua da Eira 58 3º Esquerdo|1495-233|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1kr|22b|m|al
+Linda Stay|ap|||Praceta António Enes 8 R/C Frente|2795-019|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mc|1yy|m|al
+5066N17|ap|||Rua Costa Pinto 163 RC E|2770-047|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i1|1l4|m|al
+dafundo|ap|||Rua Pereira Palha 4 1º esq|1495-741|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1ji|203|m|al
+Terraces Mirear|ap|||Alameda Engenheiro José Mattos E Silva 9 2 2k|1495-211|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1my|24r|m|al
+Luxe Terrace Apartment|ap|||Alameda Engenheiro José Mattos E Silva 7 10 B|1495-211|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mq|24o|m|al
+Oeiras cozy flat|ap|||Rua Porto Alegre 16 3 Tardoz|2780-030|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1ii|m|al
+Oeiras traditional falt|ap|||Rua Porto Alegre 16 4 Tardoz|2780-030|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1ij|1ii|m|al
+Quinta da Maruja|ap|||Rua Quinta da Maruja 15 1 ESQUERDO|2795-160|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1li|202|m|al
+Chaby Pinheiro|qt|||Rua Actor Chaby Pinheiro 6 4 direito|2795-060|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1mu|1xv|m|al
+Jorge Anjo Santos|ap|||Rua da Piedade 15 R/C c|1495-104|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jw|222|m|al
+Turco|ap|||Rua Sacadura Cabral 25 - Bl C 3 C31|1495-702|União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo|1jp|1z6|m|al
+Casa de Saudade|mr|||Travessa do Forte de S. Pedro, No 32  32|2770-025|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1i1|1la|m|al
+Oeiras Balcony|ap|||Avenida Dom José I 32 4 ESQ|2780-124|União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias|1h3|1c3|m|al

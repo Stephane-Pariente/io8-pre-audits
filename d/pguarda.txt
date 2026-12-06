@@ -1,4 +1,5 @@
 @pguarda|40.2|-7.5|pt|Guarda
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Versatile|h|4|81|Avenida Monsenhor Mendes do Carmo|6300-586|Guarda|2nb|1sw
 Hotel Lusitânia Congress & Spa|h|4|63|Urbanização Quinta das Covas, Lote 34|6300-389|Guarda|2rv|22t
 Hotel Pombeira|h|3|24|Rua da Pombeira|6300-035|Arrifana|2tp|24l
@@ -6,7 +7,7 @@ Hotel Santos|h|3|24|Rua Tenente Valadim, n.º 14|6300-764|Guarda|2lv|1sa
 Quinta da Pedrulha|th||12|Caminho Municipal 1179, Quinta da Pedrulha|6300-235|Valhelhas|1jj|yp
 Solar de Alarcão|th||5|Rua D. Miguel de Alarcão, 25|6300-684|Guarda|2ls|1s2
 Alqueiturismo|ag||12|Quinta da Alqueidosa|6300-090|Meios|29o|17j
-Hotel Rural Soadro do Zêzere|hr|3|10|Rua Dr. Alvaro de Castro nº 2|6300-235|Valhelhas|1le|qy
+Hotel Rural Soadro do Zêzere|hr|3|10|Rua Dr. Alvaro de Castro nº 2|6300-235|Valhelhas|1le|qy|
 Quinta Do Veledo|ag||8|QUINTA DO VELEDO|6300-245|Videmonte|28l|nk
 Quinta do Moinho -Turismo de Natureza|cc||7|Quinta do Moinho|6300-025|Aldeia Viçosa|2tp|1fb
 Quinta do rio Noémi|cc||7|Estrada Rural, S/n|6300-776|Guarda|2e3|1t8
@@ -33,3 +34,17 @@ Residencial Ferrinho|h||||||2mn|1r2|o
 Urbe Sanchina|ah||||||2mh|1sn|o
 Parque de Campismo Município da Guarda|cp|||Avenida do Estádio Municipal|6300-705|Guarda|2la|1q0|m
 Valhelhas Camping|cp|||Parque de Campismo de Valhelhas|6300-235|Valhelhas|1kf|qn|m
+Casa  da Sé|mh|||Rua Augusto Gil 17|6300-516|Guarda||||al
+Residencial Pinto|mh|||Zona Lugar da Pombeira|6300-035|Arrifana|2tr|24i||al
+Dormidas Moreira|mh|||Rua Mousinho de Albuquerque 47|6300-734|Guarda||||al
+Residencial Beira Serra|mh|||Rua Infante D. Henrique  35|6300-717|Guarda||||al
+Fôlego Rústico|mh|||Quinta Quinta do Quinto|6300-080|Cavadoude||||al
+Residência Filipe|mh|||Rua Rua Vasco da Gama n.º 9 9|6300-772|Guarda||||al
+Beiraltur 1056 Serviços de Hotelaria Lda|mh|||Urbanização Urbanização do Ferrinho|6300-566|Guarda||||al
+Senses|mh|||Quelha Quelha Rio|6300-095|Faia||||al
+Nº7 Sacadura Cabral|mh|||Rua Rua Sacadura Cabral 7 1º|6300-751|Guarda||||al
+Afonso´s House and Rooms|mh|||Rua Rua Amoreira 7|6300-245|Videmonte||||al
+São Miguel Fit N´Care|ah|||Avenida João de Ruão 74-82 1º.|6300-841|Guarda||||al
+VERDE CANTINHO|mh|||Rua Rui de Pina 35|6300-598|Guarda||||al
+Herdade do Mondego|mh|||Caminho Municipal 1150|6300-080|Cavadoude||||al
+Casa de Xisto Ti Maria|mr|||Rua Rua Serra 14|6300-245|Videmonte|2fl|tf|m|al

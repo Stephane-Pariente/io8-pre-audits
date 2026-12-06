@@ -1,4 +1,5 @@
 @ppacosdeferreira|41.1|-8.5|pt|Paços de Ferreira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Paços Ferrara Hotel|h|3|35|Avenida 1º de Dezembro, 137|4590-505|Paços De Ferreira|1d7|yr
 Glicinia Boutique Hotel|hr|4|11|Rua Leoplodo Saraiva, 48|4590-408|Freamunde|1h6|183
 Hotel de Charme Quinta do Pinheiro|hr|4|10|Rua do Miraldo, nº 262|4590-390|Figueiró|1j9|18q
@@ -6,3 +7,9 @@ Quinta do Alves|cc||6|R. do Fundo da Vila 198|4595-044|Arreigada|156|s0
 Quinta do Passal|cc||6|Rua de S. João, 279, Sanfins Lamoso Codessos|4590-163|Codessos|1r8|17g
 Rua da Inveja 221|mh|||Rua da Inveja 221|4595-324||1gf|o0|o
 Hôtel (nom non renseigné)|h||||||1j8|18k|mo
+Palácio das Camélias|mh|||Rua Rua Comércio 80|4590-410|Lamoso||||al
+Agrafonte|mh|||Rua Rua Agrafonte 50|4590-844|Ferreira||||al
+Alojamento Amanhecer N´aldeia|ah|||Avenida Sobrão 48|4595-278|Meixomil||||al
+Villa Maria Caetana|mh|||Rua António Jorge 48|4595-153|Frazão||||al
+Miquinhas|mh|||Rua da Paz 28|4590-328|Freamunde||||al
+INOTEL - Paços de Ferreira|mh|||Rua Doutor Queirós Ribeiro 137 1 Andar|4590-590|Paços de Ferreira||||al

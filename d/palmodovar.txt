@@ -1,4 +1,5 @@
 @palmodovar|37.4|-8.2|pt|Almodôvar
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Serafim Hotel|h|2|13|Rua do Afonso|7700-053|Almodôvar|vd|132
 Monte Góis|cc||11|Rua da Ponte Romana, n.º 2 E|7700-040|Almodôvar|8y|tg
 Herdade do Monte Gordo|cc||8|Herdade do Monte Gordo|7700-301|Aldeia Dos Fernandes|1bn|1d
@@ -12,5 +13,22 @@ Vila Bita|mh||4||7700-218||lr|1op|o
 Vila Bita turismo agricultura e ambiente unipessoal lda|ag||4|Monte Vila Bita CX 757 guedelhas|7700-218|Almodôvar|uz|12w
 Agro-Turismo Velly Country House|ag||3|Estrada das Guedelhas -  Viúvas - Agro-Turismo Velly Coutry House|7700_081|Santa Cruz|tg|1wn
 Quinta dos Sonhos|cc||3|Rua Nova Igreja, n.º17|7700-313|Aldeia Dos Fernandes|1al|84
-Quinta Solar da Portela|h||||7700||v6|zo|o
-Residencial Apartamentos Camões|h|||Rua A do Maldonado 11F|7700-012||ux|10y|o
+Quinta Solar da Portela|qt||||7700||v6|zo|o
+Residencial Apartamentos Camões|ap|||Rua A do Maldonado 11F|7700-012||ux|10y|o
+Estabelecimento de hospedagem "Primavera"|mh|||Rua Ferraria 19|7700-035|Almodôvar|v6|135||al
+A CASA DA VILA|mh|||Rua Rua António Cândido Colaço 76|7700-016|Almodôvar|v3|138||al
+A Casa da Cerca|mh|||Travessa Travessa Mártir de Santo 4 e 6  A|7700-021|Almodôvar|vn|133||al
+Cantinho da Mina|mh|||Largo do Rato|7700-232|Rosário||||al
+Alojamento Local "Cerca da Ponte"|mr|||Cerca da Ponte|7700-000|Almodôvar|uo|15y|m|al
+Alojamento Local Monte Abaixo|mr|||Zona Monte Abaixo|7700-263|São Barnabé|1i|47|m|al
+Casarão|ap|||Estrada São Sebastião 9|7700-018|Almodôvar|uv|12g|m|al
+Casa Ponto de Encontro|mr|||Rua Rua Igreja 11|7700-240|Santa Clara-a-Nova|oq|fg|m|al
+Casa Pôr-do-Sol|mr|||1ª Rua  sem nome|7700-205|Almodôvar|1dd|17q|m|al
+Alojamento Local "Casa do Povo"|mr|||Largo Largo São Sebastião 11|7700-222|Gomes Aires|vz|6g|m|al
+Casa da Igrejja|mr|||Rua Rua Doutor José Caetano da Ponte 14|7700-070|Almodôvar|v4|12s|m|al
+Casa da Aldeia|mr|||Rua Rua Serro de Lá|7700-240|Santa Clara-a-Nova|od|fn|m|al
+"Corvatos Casas do Monte"|mr|||Zona  Cerro da Arraia|7700-212|Almodôvar|d9|13j|m|al
+Happy House Aldeia Sofia Silvestre|mr|||Travessa Vales Esmolas 2|7700-316|Aldeia dos Fernandes|1ay|7p|m|al
+Casa do Serro de Lá|mr|||Rua do Serro de Lá 8|7700-240|Santa Clara-a-Nova|og|fk|m|al
+Alojamento Local "Vale da Lama"|mr|||Caminho Vale da Lama|7700-207|Almodôvar|cj|17c|m|al
+Monte da Califórnia - NATURE SANCTUARM|qt|||Estrada Municipal 506|7700-250|Santa Cruz|2p|1xq|m|al

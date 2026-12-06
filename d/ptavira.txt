@@ -1,4 +1,5 @@
 @ptavira|37.0|-7.8|pt|Tavira
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel Vila Galé Tavira|h|4|268|Rua 4 de Outubro|8800-362|União Das Freguesias De Tavira (Santa Maria E Santiago)|y8|170
 AP Cabanas Beach & Nature|h|4|182|Rua Tuberária Major – Cabanas de Tavira|8800-591|Cabanas De Tavira|10r|1gy
 Eco Hotel Vila Galé Albacora|h|4|161|Quatro Águas, Antigo Arraial Ferreira Neto|8800-361|União Das Freguesias De Tavira (Santa Maria E Santiago)|x2|1c4
@@ -44,15 +45,15 @@ Monte das Açoteias - Agroturismo, Lda|ag||4|Poço do Álamo, Cx. Postal 91-Z - 
 Quinta do Açude|cc||4|Malhada do Nobre|8800-166|Santa Catarina Da Fonte Do Bispo|1e4|3k
 Casa Margarida|mh||3||||13t|q7|o
 Monte das Estrelas|cc||3|Monte das Estrelas, Sitio do Malhão|8800-507|Santo Estêvão|146|np
-Apartamento Formosa Cabanas|ah||||||12o|1ky|o
-Bea's Bed and Breakfast|ah||||||yt|162|o
+Apartamento Formosa Cabanas|ap||||||12o|1ky|o
+Bea's Bed and Breakfast|mh||||||yt|162|o
 Casa Alcarias|mh|||Caminho de Alcarias Alcarias 843A|8800-153||158|5w|o
 Casa da Osga|mh||||||17z|x8|o
 Casa do Camaleon|h|||EM1239|8800-052||18j|1l3|o
 Casa do Escritor|h|||EM1239|8800-052||18l|1l6|o
 Fam. Schock|mh|||Rua Otilio Dourado 10|8800-108||p0|s3|o
 Fazenda Nova|h||||||xm|ci|o
-Golden Club Cabanas|h||||||117|1i0|o
+Golden Club Cabanas|ap||||||117|1i0|o
 Guest House Viana|mh||||||11z|1km|o
 Hotel Residencial Marés|h||||||yr|16p|o
 Lusitano|h||||||155|1dv|o
@@ -77,3 +78,440 @@ Parque de Campismo da Ilha de Tavira|cp|||Ilha de Tavira|8800-000|União Das Fre
 Quinta Velha|ap||||||135|1j7|mo
 Quinta da Vida|ch||||||yj|-1i|mo
 Tavira Ocean Light|ap||||||po|rr|mo
+Casa do Rio Tavira INN|mh|||Rua Chefe António Afonso 39|8800-636|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Lagoas|mh|||Rua Almirante Cândido dos Reis 22-26|8800-318|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Residencial Marés|mh|||Rua José Pires Padinha 134-140|8800-354|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Estabelecimento de hospedagem|mh|||Travessa Fonte 20 e 22|8800-371|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Almargem Lusitano|mh|||Zona Almargem|8800-053|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Casa Portas do Postigo|mh|||Rua Portas do Postigo 13|8800-423|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Taah Billa - Guest House|mh|||Rua Rua José Pires Padinha 44 1º Dtº  Fração H|8800-354|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+CASA VALE DEL REI|mh|||1º Ramal M1236|8800-053|Conceição||||al
+al-gharb tavira guest house|mh|||Rua Rua Pelames 1|8800-411|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Quinta da Rosa Branca|mh|||Zona Sítio da Calada - Bernardinheiro|8800-252|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Miguel Estevão de Figueiredo|mh|||1ª Rua Rua Ilha da Abóbora 8 R/C Esq.|8800-595|Cabanas de Tavira|12o|1jt||al
+Calçada Guest House|mh|||Calçada Calçada Dona Ana 12|8800-308|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Downtown Alegria B&B|mh|||Rua Rua Dom Marcelino Franco 48 1º Esq|8800-347|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+TURICARACOL|mh|||Rua Rua São Pedro 11 A - I|8800-405|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Calmness and Beauty|mh|||Rua Rua Francisco José Nascimento Bateira (fração T) 36 r/c dtº|8800-532|Santa Luzia||||al
+VILAPURA|mh|||Caminho  Sitio do Bernardinheiro, Caixa Postal 1536|8800-513|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Casa do Vale|mh|||Zona  Casas Novas Cx P 283-U|8800-166|Santa Catarina da Fonte do Bispo||||al
+São Paulo Boutique Guest House|mh|||Praça Praça Doutor António Padinha, nº 22 (fração C)|8800-637|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Fazendinha, Lda.|mh|||Travessa Travessa Asseca, Caminho da Bodega, Asseca, Sitio da Fazendinha, apartado 317|8800-638|União das freguesias de Tavira (Santa Maria e Santiago)|17l|wo||al
+Casa Beleza Do Sul|mh|||Rua Rua Doutor Parreira 43|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|ys|16d||al
+Enchanted Villa|mh|||Rua Rua Doutor Augusto Silva Carvalho|8800-324|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Suíte Bela Vista|mh|||Urbanização Urbanização Quinta da Barra - Mira Flores 20 2º|8800-215|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+ALMATERE|mh|||Rua António Pinheiro 40|8800-323|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Moradia Estrada da Fonte HR 11|mh|||Rua Sophia de Mello Breyner Andresen 11|8800-608|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Tavira Nomad Guesthouse|mh|||Avenida Doutor Mateus Teixeira de Azevedo 13|8800-379|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Casa das Olarias|mh|||Rua das Olarias 6|8800-404|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Quinta Cornélia|mh|||Estrada Nacional 270|8800-166|Santa Catarina da Fonte do Bispo||||al
+Quinta Olival|mh|||Estrada Municipal 1341, Sitio da Campina CP 991|8800-107|Luz de Tavira||||al
+Casa Bruna|mh|||Rua dos Machados 34|8800-416|União das freguesias de Tavira (Santa Maria e Santiago)||||al
+Casa Dade|mh|||Estrada Municipal 1347 362  Bloco C|8800-531|Santa Luzia||||al
+Quinta Lago da Nora|mh|||Quinta Lago da Nora|8800-054|Cabanas de Tavira||||al
+José Manuel Monteiro de Brito Subtil|ap|||Rua Pescadores 19 r/c Dto|8800-591|Cabanas de Tavira|11o|1iq|m|al
+Stephen Lewis|ap|||Rua Pescadores 21 2 Dto|8800-591|Cabanas de Tavira|11n|1io|m|al
+Tamboril|ap|||Rua da Canada 6 1 Esq|8800-591|Cabanas de Tavira|11i|1ij|m|al
+Cabanas Gardens|ap|||Largo Miguel Ferreira Batista 1 2 I|8800-595|Cabanas de Tavira|12u|1l0|m|al
+Apt. Bella|ap|||Rua Doutor João Amaral 6 r/c Esq|8800-591|Cabanas de Tavira|11s|1j1|m|al
+Knud Mollenbach|ap|||Rua Raul Brandão lote 18 1 Esq|8800-595|Cabanas de Tavira|12z|1jl|m|al
+Roger Cross|ap|||Rua Mouzinho de Albuquerque 7 2 dto|8800-591|Cabanas de Tavira|11u|1jg|m|al
+Casa da Praia|ap|||Rua Pescadores 17 1º Dto|8800-591|Cabanas de Tavira|11p|1ir|m|al
+Stephen John Reid|ap|||Rua Raul Brandão 14 1 Fte|8800-595|Cabanas de Tavira|12v|1jm|m|al
+Banif Imobiliária, S.A.|ap|||Largo Miguel Ferreira Batista 1 Lote H 1 M|8800-595|Cabanas de Tavira|12u|1ky|m|al
+Apartamento Cabanas Getaway|ap|||Rua Ilha da Abóbora 5 2 dto|8800-595|Cabanas de Tavira|12m|1js|m|al
+Roland Zoder|ap|||Urbanização Golden Club lote 8.1D r/c fte|8800-591|Cabanas de Tavira|10y|1ha|m|al
+Apartamento F BL 5|ap|||Rua Tristão Vaz Teixeira 5 1 B|8800-595|Cabanas de Tavira|12a|1l0|m|al
+Christopher Anthony Phelan|ap|||Largo Miguel Ferreira Batista 1 r/c J|8800-595|Cabanas de Tavira|12t|1kw|m|al
+William Swindells|ap|||Rua Ilha da Abóbora 2 1 Fte|8800-595|Cabanas de Tavira|12i|1ju|m|al
+Anthony Frederick Hillard|ap|||Rua Pescadores 27 2 Esq|8800-591|Cabanas de Tavira|11j|1ij|m|al
+John James Earl|ap|||Rua Ilha da Abóbora 9 2 Esq|8800-595|Cabanas de Tavira|12q|1jr|m|al
+Diane Spoolder|ap|||Urbanização Monte Velho 6 2 dto|8800-594|Cabanas de Tavira|12n|1jz|m|al
+Peter McNabb|ap|||Rua Ilha da Abóbora 7 1 Dto|8800-595|Cabanas de Tavira|12o|1jr|m|al
+Zani|ap|||Urbanização Golden Club lote 4Q r/c B|8800-591|Cabanas de Tavira|10u|1h5|m|al
+Dermot Cormac Gath|ap|||Urbanização Golden Club lote 8.2F 1 O|8800-591|Cabanas de Tavira|110|1hh|m|al
+Paul Barker|ap|||Rua Tristão Vaz Teixeira 1 1 C|8800-595|Cabanas de Tavira|128|1l5|m|al
+Maria Deonilde Domingues Cabral Batista|ap|||Urbanização Golden Club lote 9.1F 1 Dto|8800-591|Cabanas de Tavira|112|1hk|m|al
+Desmond Richard Glanville|ap|||Rua João Gonçalves Zarco 1 1 D|8800-595|Cabanas de Tavira|12a|1l6|m|al
+Arminda Silva|ap|||Urbanização Golden Club lote 4R r/c A|8800-591|Cabanas de Tavira|10t|1h6|m|al
+Maria Antonieta dos Santos Reis Beldade|ap|||Rua Fortaleza 16 1 Esq|8800-595|Cabanas de Tavira|120|1kp|m|al
+Richard James Porter|ap|||Rua Pescadores 13 r/c E|8800-591|Cabanas de Tavira|11r|1iu|m|al
+Margaret Mary Brennan|ap|||Rua Gaspar Corte Real 13 r/c  Esq|8800-601|União das freguesias de Tavira (Santa Maria e Santiago)|12p|1be|m|al
+David O'Byrne|ap|||Rua Rui Calvino 8 3 A|8800-077|Conceição|14g|1io|m|al
+Costa de Cabanas, Apart. 62 - Lote 22|ap|||Rua José Roiz Allaçém 22 1 Dto|8800-595|Cabanas de Tavira|12t|1ki|m|al
+Gerard Oliver O'Brien|ap|||Rua Ilha da Abóbora 19 r/c Esq|8800-595|Cabanas de Tavira|131|1jo|m|al
+João Nobre|ap|||Rua Ilha da Abóbora 9 1 Esq|8800-595|Cabanas de Tavira|12q|1jr|m|al
+JOVE BLUE|ap|||Rua ARMAÇÃO MEDO DAS CASCAS 12 r/c Dto|8800-591|Cabanas de Tavira|11m|1it|m|al
+Fração B|ap|||Rua João Moitinho 4|8800-595|Cabanas de Tavira|12j|1k1|m|al
+Howard Smith|ap|||Urbanização Tavira Garden lote 8 2 A|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|127|1cg|m|al
+John Jones|ap|||Travessa Júlio Parra 4 r/c|8800-076|Conceição|14z|1ij|m|al
+James Robin Laidlaw|ap|||Rua Doutor Parreira 112 1 Esq|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yo|16u|m|al
+Joanne Scott|ap|||Rua Pedro Nunes 7 1 G|8800-595|Cabanas de Tavira|12r|1ku|m|al
+Stephen Richard Surplus|ap|||Rua Banda Musical de Tavira 21 2 Esq|8800-082|Conceição|14i|1hd|m|al
+Charles Scott Davies|ap|||Impasse Pomar 2 1 Esq|8800-596|Cabanas de Tavira|13s|1ho|m|al
+Maria Gannon|ap|||Rua Comendador Domingos de Sousa Uva lote 41 2 Dto|8800-082|Conceição|14j|1hr|m|al
+David Graham Parsons|ap|||Praceta Papa João XXI ltB bl 8 1 A|8800-595|Cabanas de Tavira|12a|1l2|m|al
+Apartamento T1|ap|||Urbanização Aldeia Formosa lote A r/c B|8800-595|Cabanas de Tavira|127|1ky|m|al
+N.º 11 afeto a AL|mr|||1ª Rua Miguel do Vale 11|8800-595|Cabanas de Tavira|11z|1ka|m|al
+Peter Westera|ap|||Rua Tristão Vaz Teixeira 1 r/c A|8800-595|Cabanas de Tavira|128|1l5|m|al
+AMILCAR FRANCISCO PINTO|ap|||Rua Doutor João Amaral 6 2º dtº|8800-591|Cabanas de Tavira|11s|1j1|m|al
+Q102|ap|||Rua Giestas Lote Q r/c Dto|8800-591|Cabanas de Tavira|10u|1h5|m|al
+L211|ap|||Rua Tomilho lote L 1|8800-591|Cabanas de Tavira|111|1hk|m|al
+Mary Clare Reynolds|ap|||Rua Ilha da Abóbora 4 r/c F|8800-595|Cabanas de Tavira|12k|1ju|m|al
+David Purves|ap|||Rua Miguel Corte Real 3 1º D|8800-595|Cabanas de Tavira|128|1kv|m|al
+Robert Neil Johnson|ap|||Rua Raul Brandão 12 r/c Esq|8800-595|Cabanas de Tavira|12s|1jn|m|al
+José Filipe Guerreiro|mr|||Urbanização Almargem lote 64|8800-593|Cabanas de Tavira|13d|1ir|m|al
+Claire Lipetz|ap|||Rua Banda Musical de Tavira 2 1º Esq|8800-082|Conceição|147|1hi|m|al
+Apartamento 179|ap|||Urbanização Pedras d'el -Rei Aptº.  179 R/C|8800-531|Santa Luzia|pg|xr|m|al
+Apartamento 180|ap|||Urbanização Pedras d'el -Rei Aptº.  180 R/C|8800-531|Santa Luzia|pg|xr|m|al
+NEO|ap|||Rua Pescadores 25 2º Dto|8800-591|Cabanas de Tavira|11k|1ik|m|al
+Quinta da Lua|mr|||Quinta da Lua|8800-513|União das freguesias de Tavira (Santa Maria e Santiago)|vu|u8|m|al
+Golden Sun & Sea|ap|||Rua Tuberária Major lote 15.4 1º|8800-591|Cabanas de Tavira|115|1if|m|al
+Laranjas Garden|ap|||Largo Miguel Ferreira Batista Lote I 1º 2H|8800-595|Cabanas de Tavira|12u|1kx|m|al
+GOLDEN CLUBE I303|ap|||Urbanização GOLDEN CLUBE CABANAS LOTE 9.1 E 2º ESQ|8800-591|Cabanas de Tavira|113|1hk|m|al
+Apartamentos Cabanas Ria - 101|ap|||Avenida Ria Formosa 2 1º 101|8800-591|Cabanas de Tavira|11v|1kj|m|al
+Paul George|ap|||Rua Banda Musical de Tavira 19 2º Esq|8800-082|Conceição|14f|1hd|m|al
+Apartamento Conceição AP|ap|||1ª Travessa Manuel Vaz Velho 7 A|8800-082|Conceição|14w|1hx|m|al
+N106|ap|||Rua Tuberária Major 8.1C R/C FTE.|8800-591|Cabanas de Tavira|10z|1hd|m|al
+Afonso Apartamento|ap|||Rua Doutor João Amaral 2 r/c  Esq|8800-591|Cabanas de Tavira|11u|1j0|m|al
+Quinta da Gomeira|ap|||Rua João Moitinho 17 1.º Frente|8800-595|Cabanas de Tavira|12z|1ju|m|al
+Mariana Pinto Guerreiro|ap|||Rua Carlos Pereira Calixto 4 1.º  Esq. - F|8800-595|Cabanas de Tavira|128|1k7|m|al
+Suzanne Berverly Greevy|ap|||Rua Mouzinho de Albuquerque 15|8800-591|Cabanas de Tavira|11u|1jh|m|al
+Royal C Golf|ap|||Rua Dom Jerónimo Osório 16 1.º Frente|8800-082|Conceição|145|1h9|m|al
+Almargem|mr|||Urbanização Almargem 77|8800-593|Cabanas de Tavira|13h|1in|m|al
+Apartamentos turisticos Cabanas Ria|ap|||Avenida 28 de Maio 38 primeiro bh|8800-594|Cabanas de Tavira|11q|1k3|m|al
+Lost Paradise In The Algarve|ap|||Rua Junco 3/9 r/c e 1º B|8800-591|Cabanas de Tavira|10l|1gw|m|al
+Caia Formosa|ap|||Rua Tristão Vaz Teixeira 3 1.º B O|8800-595|Cabanas de Tavira|129|1l2|m|al
+Praia na Ilha|ap|||Rua Carlos Porfirio 7 2º Esq|8800-082|Conceição|14p|1i1|m|al
+Casa Yello|ap|||Rua Doutor Jorge Augusto Correia 14 1º C|8800-591|Cabanas de Tavira|11q|1jj|m|al
+Bodo Eibich|mr|||Urbanização Quinta Velha 30A|8800-591|Cabanas de Tavira|12z|1j8|m|al
+Maria Odete Martins Seabra Fernandes|ap|||Beco Gil Gonçalves da Costa 1 r/c apart. 5|8800-077|Conceição|14j|1ih|m|al
+Howard Stephen Rees|ap|||Rua Doutor João Amaral 2 1º Dto|8800-591|Cabanas de Tavira|11v|1j0|m|al
+Kisling Pereira Guerreiro|ap|||Rua Maria do Rosário 15 1.º Esq.|8800-601|União das freguesias de Tavira (Santa Maria e Santiago)|12b|1b6|m|al
+Helena Louise Clennell|ap|||Rua Capitão Nobre Canellas 14 1º H|8800-595|Cabanas de Tavira|138|1jy|m|al
+Apartamentos Ria Formosa|ap|||Avenida Ria Formosa 32 2 BR|8800-591|Cabanas de Tavira|11q|1k4|m|al
+Stephen Hill|ap|||Rua João Moitinho 4A 1 Direito|8800-592|Cabanas de Tavira|12j|1k0|m|al
+Mark Charles Tyler|ap|||Rua Ilha da Abóbora 7 1º  fracção E|8800-595|Cabanas de Tavira|12p|1jr|m|al
+Nathalie Meganck - Cabanas Gardens|ap|||Urbanização Urbanização Aldeia Formosa - Cabanas Gardens Lote I 1 Apart. J|8800-591|Cabanas de Tavira|128|1ky|m|al
+Nathalie Meganck - Canada|ap|||Avenida Ria Formosa 20 2 AC|8800-591|Cabanas de Tavira|11r|1k8|m|al
+Rua João Moitinho, nº13, 2ºEsq, Cabanas de Tavira|ap|||Rua João Moitinho nº13, 2ºEsq Esq 2|8800-593|Cabanas de Tavira|12w|1ju|m|al
+Edifício Cabanas Mar|qt|||Rua Da Fortaleza 6 RC Ap.11 Fr.L|8800-595|Cabanas de Tavira|122|1kv|m|al
+Alan Jenkins|ap|||Rua Rua Cabanas da Armação 8 2º Dto|8800-595|Cabanas de Tavira|127|1k8|m|al
+rua da Banda Musical, 11 -1º Dto - Fração CT|ap|||Rua Rua Banda Musical de Tavira 11 1º Dto|8800-082|Conceição|149|1he|m|al
+Cassia|ap|||Rua Rua Pescadores 7 2º Esq.|8800-591|Cabanas de Tavira|11t|1iy|m|al
+Casa do Pina|mr|||Quinta Velha lote 13 B r/c e 1º|8800-591|Cabanas de Tavira|136|1j2|m|al
+Casa da Praia|ap|||Rua Rua João Moitinho 17 r/c Dto|8800-595|Cabanas de Tavira|130|1jt|m|al
+Nicholas William Dickson|ap|||Rua Rua João Moitinho 8 1 Dto|8800-595|Cabanas de Tavira|12p|1jz|m|al
+Benjamin Hughes Gwynne|ap|||Rua Rua Banda Musical de Tavira 8 2º Dto|8800-082|Conceição|14b|1hh|m|al
+João Pedro Mestre Mendonça|ap|||Rua Rua Ilha da Abóbora 21 r/c esquerdo|8800-595|Cabanas de Tavira|133|1jn|m|al
+Belar|mr|||Rua Rua Doutor José Francisco Teixeira Azevedo 2|8800-075|Conceição|15b|1jg|m|al
+Hugh Creamer|ap|||Rua João Moitinho 1 1º tardoz|8800-593|Cabanas de Tavira|12j|1jy|m|al
+Casa La Jokada|mr|||Urbanização Urbanização Quinta Velha 30-B|8800-591|Cabanas de Tavira|12z|1j9|m|al
+Cabanas IN-1|ap|||Rua rua João Gonçalves Zarco 1 1º B|8800-591|Cabanas de Tavira|129|1l6|m|al
+Rui Frade|ap|||Rua Rua Capitão Batista Marçal 61 1 Fte|8800-591|Cabanas de Tavira|11y|1kk|m|al
+Cornelius Gerard Gough|ap|||Rua Charles Bonnet 27  F|8800-591|Cabanas de Tavira|13l|1hp|m|al
+Charles Bonnet 19|ap|||Rua Charles Bonnet 19|8800-591|Cabanas de Tavira|13l|1hs|m|al
+APTALG|ap|||Rua Rua Dom Jerónimo Osório 18 r/c D|8800-082|Conceição|147|1h9|m|al
+Cabanas Beach LT 23 r/c dto|ap|||Rua Rua Pescadores 23 r/c dto|8800-591|Cabanas de Tavira|11l|1im|m|al
+Casa Cavalo Branco|mr|||Zona  Sitio do Cerro da Zorra|8800-218|Santo Estêvão|12r|r2|m|al
+Apartamento Cabanas|ap|||Rua Rua Jornal Povo Algarvio 14 2º|8800-591|Cabanas de Tavira|11n|1ji|m|al
+Apartamento T1 Canto dos Poetas|ap|||Rua Rua Maria do Rosário 15 1º Fte|8800-601|União das freguesias de Tavira (Santa Maria e Santiago)|12b|1b6|m|al
+Luc Lucien Leon Perrichon|ap|||Rua Rua Armação Medo das Cascas 10 1º Dto|8800-591|Cabanas de Tavira|11n|1iu|m|al
+Dr. João Amaral 2 - 1º Esq|qt|||Rua Rua João Amaral 2 1º Esq|8800-591|Cabanas de Tavira|11u|1j0|m|al
+Aldeia Formosa|ap|||Rua Rua Tristão Vaz Teixeira 7 r/c A|8800-595|Cabanas de Tavira|12a|1kx|m|al
+O Pomar - apartamento 7.3-101|ap|||Impasse Impasse Pomar 2 r/c Dto|8800-596|Cabanas de Tavira|13q|1hs|m|al
+Vania Ivarsson|ap|||Urbanização Golden Clube Cabanas lote 8.2C 2º Esq|8800-591|Cabanas de Tavira|10x|1hh|m|al
+Moradia 14-B|mr|||Urbanização  Quinta Velha Lote 14-B|8800-593|Cabanas de Tavira|134|1j2|m|al
+Apartamento|ap|||Rua Tuberária Major Lote 8.2 H 1º Dto|8800-591|Cabanas de Tavira|112|1hf|m|al
+Oskar's Alojamento|ap|||Rua Rua Parreira 21 1º e 2º|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|ys|167|m|al
+Sean Gearoid O'Domhanaill|ap|||Rua Rua José Roiz Allaçém 28 R/C - E|8800-595|Cabanas de Tavira|12x|1kg|m|al
+Paradise|ap|||Rua Rua Tristão Vaz Teixeira 5 RC A|8800-595|Cabanas de Tavira|12a|1kz|m|al
+Apartamento Monte Verde|ap|||Beco Beco João Rosado 2 1º Apart 10|8800-077|Conceição|14p|1il|m|al
+Mark Charles Tyler|ap|||Urbanização Urbanização Monte Velho, Rua António Aleixo 41 1º|8800-594|Cabanas de Tavira|134|1k5|m|al
+Dean Robert Warriner|ap|||Rua Rua Banda Musical de Tavira 21 r/c Esq|8800-082|Conceição|14h|1hd|m|al
+Cabanas Golf, Lote 17, 2º direito|ap|||Rua Rua Banda Musical de Tavira 17 2º Direiro|8800-082|Conceição|14e|1hd|m|al
+Sefisol|ap|||Rua Rua Banda Musical de Tavira 13 1º Dtº|8800-082|Conceição|14b|1he|m|al
+Tavira House|ap|||Rua Maria do Rosário 15 r/c Esquerdo|8800-601|União das freguesias de Tavira (Santa Maria e Santiago)|12c|1b6|m|al
+Ronnie Hermann Crutcher|ap|||Rua Rua Dom Jerónimo Osório 6 2 FRT|8800-082|Conceição|146|1hm|m|al
+Cabanas for rent|ap|||Praceta Praceta João XXI 1 R/C B|8800-595|Cabanas de Tavira|12a|1l2|m|al
+Apartamento Gomes|ap|||Rua Rua Vasco Santana lote 30 3º Esq|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|125|1c5|m|al
+Vista Formosa|ap|||Rua Rua Tuberária Major lote 10.1 2º Apart 249|8800-591|Cabanas de Tavira|117|1hw|m|al
+O. Gildea - Leite Vasconcelos|ap|||Rua Rua Leite de Vasconcelos Nº2 Lt 17 R/C Dto Apt102|8800-596|Cabanas de Tavira|13h|1hy|m|al
+Férias em Cabanas|ap|||Rua Rua Capitão Jorge Ribeiro 55 1º Dto|8800-591|Cabanas de Tavira|121|1ja|m|al
+Greg Campbell Findlay|ap|||Rua Rua Doutor João Amaral 4 R/c Dto|8800-591|Cabanas de Tavira|11u|1j0|m|al
+Apartamento Mato Santo Espírito|ap|||Rua Rua Brigadeiro António Pedro de Brito 36 3 Direito|8800-453|União das freguesias de Tavira (Santa Maria e Santiago)|12f|1bz|m|al
+Golden Club Cabanas|ap|||Loteamento Golden Club Cabanas 81E R/C - F|8800-591|Cabanas de Tavira|10x|1hc|m|al
+António de Paiva e Silva|ap|||Urbanização Cabanas Village 22|8800-591|Cabanas de Tavira|12x|1jf|m|al
+Rua Raul Brandão, Lote 3, 1ºAndar, Quinta da Gomeira|ap|||Rua Raul Brandão, Lote 3, 1ºandar , Quinta da Gomeira|8800-593|Cabanas de Tavira|12e|1jn|m|al
+Aldina Rodrigues da Silva Pereira|ap|||Rua Rua João Moitinho 58|8800-595|Cabanas de Tavira|13a|1jt|m|al
+Anselmo Lopes|ap|||Rua Rua Banda Musical de Tavira 13 2º Frente|8800-082|Conceição|14a|1he|m|al
+Catarina Magarido|ap|||Travessa Travessa Dom Jorge, Apartamento 5 1 r/c esq.|8800-077|Conceição|14n|1ig|m|al
+Gomeira Terrace|ap|||Rua Rua Ilha da Abóbora 8 2º Esq|8800-595|Cabanas de Tavira|12p|1jt|m|al
+Apartamento 2 Cabanas|ap|||Rua Rua João Gonçalves Zarco 2 r/c B|8800-595|Cabanas de Tavira|12b|1l9|m|al
+Terraços de Cabanas|ap|||Rua Rua Capitão Nobre Canellas, nº4 Bloco 8 1 G|8800-595|Cabanas de Tavira|13a|1k1|m|al
+Dany Ferreira Sá|ap|||Rua Rua Capitão Nobre Canellas 18 2º S|8800-595|Cabanas de Tavira|13a|1jy|m|al
+Apartamento 1º andar I|ap|||Rua Capitão Nobre Canellas 8 1 I|8800-595|Cabanas de Tavira|137|1k2|m|al
+Penthouse Olivia|ap|||Rua Rua Pescadores 17 2º Dto Fracção U|8800-591|Cabanas de Tavira|11p|1ir|m|al
+Catchdale|mr|||Rua Rua dos Pescadores 21 1º frente|8800-591|Cabanas de Tavira|11n|1io|m|al
+AMANDA OAKLEY|ap|||Rua Rua Pescadores 19 2º Esq|8800-591|Cabanas de Tavira|11o|1ip|m|al
+T1 Lagar|ap|||Rua Rua Carlos Porfirio 5A 2º Esq|8800-082|Conceição|14o|1i3|m|al
+Edifício 9.1A - 1º andar dtº|ap|||Zona Canada 9.1A 1º Dtº|8800-591|Cabanas de Tavira|116|1hn|m|al
+Edifício 8.2F, fração B, apartamento 102|ap|||Rua rua do Tomilho, Edifício 8.2F, fração B, Apartamento 102 8.2F r/c|8800-591|Cabanas de Tavira|110|1hi|m|al
+Residência Magnólia|ap|||Rua da Canada lote 12/1 1º 1211|8800-591|Cabanas de Tavira|11e|1ie|m|al
+Casas Zé Barrela|ap|||Rua Rua Doutor Parreira 124,126 2º fogo|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yn|16w|m|al
+Anyro|ap|||Rua Rua Capitão Nobre Canellas Nº14 2º P|8800-595|Cabanas de Tavira|137|1jy|m|al
+APARTAMENTO 2º ANDAR CABANAS DE TAVIRA - VISTA MAR|ap|||1ª Rua Tuberária Major 4302 2|8800-591|Cabanas de Tavira|10x|1gq|m|al
+Victoria Milford|ap|||Rua Rua Ilha da Abóbora 4 r/c dto|8800-595|Cabanas de Tavira|12k|1jv|m|al
+Jean Magdalen Ashmore|ap|||Rua Rua Doutor João Amaral  (fração D) 4 1º Dtº|8800-591|Cabanas de Tavira|11t|1j0|m|al
+Casa dos Candeias|ap|||Rua Beatriz Costa Lote 36 3º N|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|127|1cb|m|al
+Coco Loco|mr|||Rua António Aleixo 35|8800-591|Cabanas de Tavira|12l|1k5|m|al
+Lar das Cabanas|ap|||Beco Beco Gil Gonçalves da Costa 1 r/c nº 5|8800-077|Conceição|14k|1if|m|al
+Casa Rosa|mr|||Rua Rua Nora Branca Lote 5B|8800-595|Cabanas de Tavira|13b|1j3|m|al
+Miramar|ap|||1ª Rua Tristão Vaz Teixeira 3 1 A|8800-595|Cabanas de Tavira|129|1l2|m|al
+Apartamento Conceição Tavira|ap|||Rua Rua Comendador Domingos de Sousa Uva 51 2º Esq|8800-082|Conceição|14o|1hk|m|al
+Casa Vista|ap|||Rua Rua Pescadores 27 2º Fte|8800-591|Cabanas de Tavira|11j|1ij|m|al
+CABANAS APARTAMENT|ap|||1ª Rua D JERONIMO OSORIO  10 r/c F|8800-051|Conceição|141|1hd|m|al
+Mervyn Samuel|ap|||Rua Rua Raul Brandão 4 2º Dtº|8800-593|Cabanas de Tavira|12j|1jp|m|al
+Apartamento Pera|ap|||Rua Rua Ilha da Abóbora 3 2|8800-593|Cabanas de Tavira|12k|1js|m|al
+Golden Vox|ap|||Rua Rua Tuberária Major Lote 2 apto 1310|8800-591|Cabanas de Tavira|10x|1gq|m|al
+Cabanas.Mar|ap|||Rua Rua Vivaldo Viegas 9 2º Esq.|8800-591|Cabanas de Tavira|11z|1js|m|al
+Petit Poisson|ap|||Rua Rua Guilherme Camacho 1 1º  Dto|8800-082|Conceição|14k|1hx|m|al
+Cabana da Ria|ap|||Rua Rua Junco 3.1 r/c e 1º Esq.|8800-591|Cabanas de Tavira|10i|1gp|m|al
+TV11 Buganvília|ap|||Rua Rua Doutor Parreira 86 r/c e 1º|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yp|16o|m|al
+AL.Cabanas House|ap|||Urbanização Urbanização Alta da Ria (rua Mestre Henrique Pires Faleiro) - fração J 3 2º Fte|8800-595|Cabanas de Tavira|123|1jn|m|al
+TV11 Orquidea|ap|||Rua Rua Palmeira 11 r/c|8800-692|União das freguesias de Tavira (Santa Maria e Santiago)|yo|16n|m|al
+TV11 Malmequer|ap|||Rua Rua Doutor Parreira 82 1º Esq|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yp|16n|m|al
+TV11 Jasmim|ap|||Rua Rua Palmeira 9 r/c|8800-692|União das freguesias de Tavira (Santa Maria e Santiago)|yo|16m|m|al
+TV11 Tulipa|ap|||Rua Rua Doutor Parreira 82 1º Dto|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yp|16n|m|al
+Apt. Jane|ap|||Rua Rua Banda Musical de Tavira Nº 5 2º Esq Fracção CB|8800-082|Conceição|146|1hf|m|al
+Casa AllGreen|ap|||Rua rua Raul Brandão 6 r/c B|8800-593|Cabanas de Tavira|12m|1jp|m|al
+Leon Lupasco|ap|||Beco Beco Gil Gonçalves da Costa 1 2º Fracção U|8800-077|Conceição|14j|1ig|m|al
+Penthouse Beach Alto da Ria|ap|||Rua Rua Vivaldo Viegas 9 2º  TDZ|8800-591|Cabanas de Tavira|11z|1jt|m|al
+Amandio Batista|ap|||1ª Rua Rua da Banda Musical de Tavira 6 2 Esqº|8800-591|Conceição|14a|1hi|m|al
+Amandio Batista|ap|||1ª Rua João Moitinho  2 1 I|8800-591|Cabanas de Tavira|12g|1k1|m|al
+Apartamento Vale Caranguejo - Tavira|ap|||Rua Rua Beatriz Costa 40 R. chão Dto|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|12d|1ca|m|al
+Peixe Agulha|mr|||Rua Rua Padre Evaristo Guerreiro do Rosário 45|8800-340|União das freguesias de Tavira (Santa Maria e Santiago)|yk|16y|m|al
+Apartamento - FLORESTA|ap|||Rua Rua Armação do Medo das Cascas, Rua dos Pescadores, n.º 2 R/C Esqº 2 R/C Esqº|8800-591|Cabanas de Tavira|11q|1iz|m|al
+For Sea Apartamento|ap|||Rua Rua Vivaldo Viegas 9 2º Fte|8800-591|Cabanas de Tavira|11z|1jt|m|al
+Belige Orange|ap|||Rua Rua Banda Musical de Tavira 13 r/c D|8800-082|Conceição|14a|1he|m|al
+Royal Cabanas|ap|||Rua Rua Dom Jerónimo Osório 12 r/c esq|8800-082|Conceição|142|1ha|m|al
+Casa Anabela|ap|||Rua Rua Comandante Henrique de Brito (fração G) 1 1º esq|8800-591|Cabanas de Tavira|11q|1jt|m|al
+TYE|ap|||Rua Rua Pescadores 27 r/c Esq|8800-591|Cabanas de Tavira|11j|1ij|m|al
+Craig Peter Swift|ap|||Rua Rua Pescadores 27 1 Esq|8800-591|Cabanas de Tavira|11j|1ij|m|al
+CABANAS GREEN APARTMENT RIA FORMOSA|ap|||Urbanização GOLDEN CLUBE CABANAS LOTE 8.2F APART. FRAÇÃO AB -  L301 L301 2º|8800-591|Cabanas de Tavira|110|1hh|m|al
+CABANAS APARTMENTS SEA VIEW|ap|||Urbanização GOLDEN CLUBE CABANAS LOTE 8.2F APART. FRAÇÃO AH - L307 L307 2º|8800-591|Cabanas de Tavira|111|1hh|m|al
+Paula Cristina Monteiro de Sousa|ap|||Rua Rua 25 de Abril (fração E) 9 2º|8800-591|Cabanas de Tavira|11i|1iv|m|al
+MONTE DOS AVÓS VILLAGE 14|ap|||Zona Sitio da Arroteia|8950-411|Luz de Tavira|jm|hp|m|al
+Brisa da Ria T1 by YHA|ap|||Rua Beco Vasco da Gama (fração A) 9 r/c D|8800-595|Cabanas de Tavira|124|1kq|m|al
+Mar à Vista T1 by YHA|ap|||Rua Beco Vasco da Gama (fração B) 9 R/C E|8800-595|Cabanas de Tavira|124|1ks|m|al
+ALEXANDER MALCOLM DUGGAN|ap|||Travessa Travessa Padre João Rodrigues 3 2º FRENTE|8800-082|Conceição|149|1h8|m|al
+K301|ap|||Zona Golden Club Cabanas, Lote 8.2D (fração F) 8.2 2º  esq|8800-591|Cabanas de Tavira|10y|1hi|m|al
+Casa da Praia|ap|||Rua Rua Doutor João Amaral (fração BS) 6 r/c D|8800-591|Cabanas de Tavira|11s|1j1|m|al
+Anne Perucic|ap|||Rua Rua dos Pescadores Nº 7, 1º Esq 7 1º Esquerdo|8800-591|Cabanas de Tavira|11t|1ix|m|al
+Sítio da Praia II|ap|||Largo Largo Armação da Abóbora (fração A) nº 4|8800-595|Cabanas de Tavira|11z|1kk|m|al
+Oceano|ap|||Rua Rua Tuberária Major 13.1 1 AP 2203|8800-591|Cabanas de Tavira|11b|1ic|m|al
+THE PARADISE IN CABANAS|ap|||Rua Rua Tuberária Major 15/5 0 3109|8800-591|Cabanas de Tavira|117|1ik|m|al
+Miguel Adão|ap|||Zona Sítio da Canada, Golden Club Cabanas, lote 10.1 (fração AS)|8800-591|Cabanas de Tavira|116|1hw|m|al
+Cabanas I|ap|||Rua Rua Raul Brandão 2 1º Fte|8800-595|Cabanas de Tavira|12h|1jq|m|al
+Diouma|ap|||Urbanização Golden Club Cabanas, Lote 9.2A - r/c (fração E)|8800-591|Cabanas de Tavira|116|1hr|m|al
+C-11|ap|||Rua Rua João Moitinho 11 r/c Esq|8800-595|Cabanas de Tavira|12t|1jv|m|al
+L107|ap|||Urbanização Golden Club Cabanas, Lote 8.2F (fração G)|8800-591|Cabanas de Tavira|110|1hh|m|al
+Apartamento 3306|ap|||Rua Tuberaria Maior 15.5 2|8800-591|Cabanas de Tavira|117|1ij|m|al
+Jane Elizabeth Brice|ap|||Rua Rua Pedro Nunes Nº 7  R/C e 1º Fracção L|8800-595|Cabanas de Tavira|12q|1ku|m|al
+Casa das Giestas|ap|||Rua Rua Giestas - Golden Club Cabanas, Lote 4 N (fração A)|8800-591|Cabanas de Tavira|10w|1h2|m|al
+Yin House Tavira|ap|||Rua Rua Doutor Parreira 32 1º|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yr|169|m|al
+Apartamento Valdi|ap|||Rua Rua Comendador Domingos de Sousa Uva (fração F) 16 2º esq|8800-082|Conceição|14k|1hp|m|al
+O Pomar 7/2 202|ap|||Estrada ESTRADA DA CANADA 2 1 ESQ|8800-591|Cabanas de Tavira|13k|1if|m|al
+Apartamento Loma|ap|||Rua Rua Brigadeiro António Pedro de Brito 48 3º Fte|8800-453|União das freguesias de Tavira (Santa Maria e Santiago)|12p|1bv|m|al
+Lazulli|ap|||Rua Rua Doutor José Francisco Teixeira Azevedo (fração H) 2|8800-075|Conceição|156|1jh|m|al
+Triângulo Amarelo|ap|||Rua Rua Dom Jerónimo Osório 6 1.º Dto|8800-082|Conceição|146|1hm|m|al
+Casa Matos|ap|||Rua Rua José Branquinho 16 2 esq|8800-592|Cabanas de Tavira|12w|1jd|m|al
+Christan Danglade|ap|||Rua rua Dr. Jerónimo Rodrigues, nºs 2 e 4 e Rua Banda Musical de Tavira, nº 15 a 21 (fração CL)|8800-082|Conceição|14d|1hd|m|al
+Gomeira II / GII|ap|||Rua Rua Capitão Nobre Canellas 4 1º O|8800-595|Cabanas de Tavira|139|1k1|m|al
+Cozy Apartment Cabanas de Tavira|ap|||Rua Rua Pedro Álvares Cabral 9 2º Dto|8800-591|Cabanas de Tavira|11t|1jb|m|al
+GREENHILL APARTMENT|ap|||Travessa Travessa Dom Jorge|8800-591|Conceição|14n|1ig|m|al
+Bola Casa|ap|||Rua Rua Doutor João Amaral (fração BO) 4 1º dtº|8800-591|Cabanas de Tavira|11u|1j1|m|al
+Luxury T3/privatecondominium/pool/Cabanas de Tavira|ap|||Rua Ilha da Abóbora 8 1º Direito|8800-591|Cabanas de Tavira|12p|1jt|m|al
+Cabanas Dream|ap|||1ª Rua José Correia do Nascimento 8 1 Frente|8800-591|Cabanas de Tavira|11m|1jo|m|al
+Cabanas Leisure|ap|||Avenida Ria Formosa 38 2 108|8800-591|Cabanas de Tavira|11p|1k3|m|al
+Casa Silva|ap|||Zona Sítio da Canada - Golden Club Cabanas, Lote 10.1 (fração AT) apartamento 345  2º|8800-591|Cabanas de Tavira|116|1hw|m|al
+Casa Canada|ap|||Rua Rua da Canada 6 R/C ESQ.|8800-591|Cabanas de Tavira|11i|1ik|m|al
+Apartamento Correia|ap|||Rua Rua Doutor Manuel José Ramires Fernandes Lote 1 1º A|8800-082|Conceição|14c|1hv|m|al
+Apartamento MARGARIDA|ap|||Rua Rua dos pescadores 19 1 Esqº|8800-591|Cabanas de Tavira|11o|1iq|m|al
+Casa Célia|ap|||Rua rua Iha da Abóbora (fração G) 7 2º|8800-593|Cabanas de Tavira|12p|1jr|m|al
+Cabanas Apartment|ap|||Rua Rua Dom Jerónimo Osório 26 r/c Dto|8800-082|Conceição|14j|1h6|m|al
+Sunset Apartment|ap|||Rua Raúl Brandão 20 Rés Chão frente|8800-593|Cabanas de Tavira|130|1jl|m|al
+Buganvília|ap|||Rua Rua José Branquinho (fração D) 2 1º Dtº|8800-592|Cabanas de Tavira|12t|1jh|m|al
+Casa Mar|ap|||Rua Rua Banda Musical de Tavira (fração AB) 2 1º dto|8800-082|Conceição|147|1hj|m|al
+Apartamento Claudine|ap|||Rua Rua Dom Jerónimo Osório 8 2º Esq|8800-082|Conceição|145|1hl|m|al
+Cabanas II|ap|||Rua Rua João Moitinho 3 r/c B|8800-595|Cabanas de Tavira|12k|1jx|m|al
+Casa Amarela|ap|||Travessa Travessa Padre João Rodrigues 3 r/c Dto|8800-082|Conceição|14a|1ha|m|al
+HnM|ap|||Largo Largo Miguel Ferreira Batista 1 r/c J|8800-595|Cabanas de Tavira|12u|1kz|m|al
+RP Cabanas|ap|||Rua Rua Tuberária Major Lote 8.1B r/c F Apart103|8800-591|Cabanas de Tavira|112|1hg|m|al
+David Montgomery - Rua D. Jerónimo Osório 6|ap|||Rua Rua D. Jerónimo Osório 6 R/C Frt.|8800-082|Conceição|146|1hm|m|al
+Lua Cheia|ap|||Rua Golden Club Cabanas, 7/1   (fração B)  1º|8800-591|Cabanas de Tavira|10s|1hg|m|al
+Casa Beco da Praia|mr|||Beco Beco Vasco da Gama, nº 3 e 4|8800-595|Cabanas de Tavira|124|1kn|m|al
+Apartamento Monteiro|ap|||Rua Rua Dom Jerónimo Osório 26 1º Dto|8800-082|Conceição|14j|1h6|m|al
+Casa Emma|ap|||Rua rua da Canada (fração B) 6 r/c F|8800-591|Cabanas de Tavira|11i|1ik|m|al
+Cabanas Village Apartement|ap|||Rua Rua José Branquinho 16 1|8800-592|Cabanas de Tavira|12x|1jd|m|al
+Nelleke Van Schuylenborg van Es|ap|||Rua Rua José Roiz Allaçém 24 2º Dto|8800-595|Cabanas de Tavira|12u|1kh|m|al
+Casa da Mata|mr|||Rua Vale Grande|8800-051|Cabanas de Tavira|12m|1if|m|al
+Deborah Laura Marques Vitorino|ap|||Rua Da Banda Musical De Tavira 6 R/C Drt|8800-082|Conceição|14a|1hh|m|al
+Apartamento Miranda|ap|||Rua Rua Tuberária Major - Sítio da Canada, Urbanização Bareal, nº 15/5 3103 r/c|8800-591|Cabanas de Tavira|117|1ij|m|al
+Convento das Bernardas AR|ap|||Campo Mártires da República, 39, Convento das Bernardas, Fração AR|8800-684|União das freguesias de Tavira (Santa Maria e Santiago)|xg|16t|m|al
+Cabanas III / CIII|ap|||Rua Pedro Nunes 7 2 D|8800-591|Cabanas de Tavira|12p|1kv|m|al
+George Cristian Jiglau Gherghe|ap|||Rua Rua Beatriz Costa 39 3º esqº - F|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|12c|1cb|m|al
+Apartamento 1107 Cabanas|ap|||Rua Rua Tuberária Major (ant. Urbanização do Bareal lote 12.1 - Canada) lote 12.1 r/c 1107|8800-591|Cabanas de Tavira|11e|1ie|m|al
+Rua João Moitinho Nº 8A 1º Andar Direito|qt|||1ª Rua Rua João Moitinho 8A 8A 1 e 2º  Dto|8800-595|Cabanas de Tavira|12p|1jz|m|al
+Alta Da Ria LT5-RCTD|ap|||Rua Rua Mestre Henrique Pires Faleiro Lt 5 RC TD|8800-595|Cabanas de Tavira|125|1jo|m|al
+Casa Cabanas (AT)|ap|||1ª Rua Rua Ilha da Abóbora 17 1 esq|8800-595|Cabanas de Tavira|12y|1jp|m|al
+Sun Apartment Cabanas|ap|||Rua Rua Ilha da Abóbora 10 2º|8800-595|Cabanas de Tavira|12q|1jt|m|al
+Caranguejos sea view apartment|ap|||1ª Rua Beatriz Costa 45-46-47 2|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|12j|1ca|m|al
+Casa Maria de Jesus|ap|||Rua Rua Comendador Domingos de Sousa Uva 1A r/c esq|8800-082|Conceição|14g|1i7|m|al
+Casa do Nuno|qt|||Urbanização Golden Club Cabanas (fração F) 9.1A 2º esq|8800-591|Cabanas de Tavira|114|1hs|m|al
+Pansy|ap|||Urbanização Urbanização Vale Caranguejo (fração J) - rua Vasco Santana 28 2º Dt A|8800-737|União das freguesias de Tavira (Santa Maria e Santiago)|12a|1c4|m|al
+Lilás|ap|||Rua Tristão Vaz Teixeira 3 1º C|8800-595|Cabanas de Tavira|129|1l2|m|al
+Amôr Perfeito|ap|||1ª Rua João Gonçalves Zarco 2 R/c A|8800-595|Cabanas de Tavira|12b|1la|m|al
+Green & Blue|ap|||Rua Rua Julieta Sancho, nº 4  (fração B)  1º B|8800-077|Conceição|14e|1if|m|al
+Apartamento James|ap|||Rua Rua Capitão Joaquim Maria Galhardo 14 2 F|8800-601|União das freguesias de Tavira (Santa Maria e Santiago)|12c|1be|m|al
+Gerard Guillomina - Trv. Pd. João Rodrigues|ap|||Travessa Travessa Padre João Rodrigues 1 2.º  Esq.|8800-082|Conceição|14a|1hb|m|al
+Sunshine Apartment|ap|||Rua Rua da Banda Musical 8 R/C FRT|8800-051|Conceição|14b|1hg|m|al
+WPCG 37|ap|||Largo Largo Miguel Ferreira Batista 1 1º Apart. J|8800-595|Cabanas de Tavira|12v|1kz|m|al
+Apartamento EGRET|ap|||Rua Rua Dr. João Amaral 6 1 Esqº|8800-591|Cabanas de Tavira|11s|1j1|m|al
+T1 em Cabanas de Tavira|ap|||Rua Rua Tristão Vaz Teixeira 3 R/C B|8800-595|Cabanas de Tavira|129|1l1|m|al
+O Lagar By Algartur|ap|||1ª Rua Rua Guilherme Camacho 17 r/c esq|8800-061|Conceição|14p|1hl|m|al
+Apartamento Warwick|ap|||Rua Rua João Gonçalves Zarco 2 1 A|8800-595|Cabanas de Tavira|12b|1l9|m|al
+Chamade 2|ap|||Rua Rua Banda Musical de Tavira 7 1º Esq.|8800-082|Conceição|147|1hf|m|al
+Ferienwohnung Cabanas|ap|||Travessa Travessa Manuel Vaz Velho 5A 2º Esq|8800-081|Conceição|14u|1i2|m|al
+Setenta e Cinco|ap|||1ª Rua José Roiz Alacem 18 2º Dº|8800-595|Cabanas de Tavira|12r|1kj|m|al
+Terrance T. - Tv. Pd. João Rodrigues, 3|ap|||Travessa Travessa Padre João Rodrigues 3 R/C Frt.|8800-082|Conceição|149|1h9|m|al
+Grant Mullock|ap|||Travessa Travessa Apolinário Cândido Andrade 3 2º Dto|8800-082|Conceição|14j|1ha|m|al
+Raul Brandão Nº 2 - 1º Esq|ap|||1ª Rua  Rua Raul Brandão Nº 2 -1º Esq 2 1 Esq|8800-593|Cabanas de Tavira|12h|1jq|m|al
+Rua das Giestas C.3A|mr|||Rua Rua Giestas 63  A||Cabanas de Tavira|10p|1h9|m|al
+Convento das Bernardas BO|ap|||Campo Campo Mártires da Pátria 64 e 66 1 e 2|8800-684|Santa Luzia|ud|134|m|al
+Golden Beach Apartment|ap|||Rua Rua Giestas Lote 4 J|8800-591|Cabanas de Tavira|10s|1h3|m|al
+François Michel Durand|ap|||Rua Rua Dom Jerónimo Osório 8 1 dto|8800-082|Conceição|145|1hk|m|al
+Cabanas Best View II|ap|||Avenida Avenida Ria Formosa 6 2 24|8800-591|Cabanas de Tavira|11u|1kh|m|al
+Terraço da Ria|ap|||Rua Rua João Moitinho 2A R/C A|8800-595|Cabanas de Tavira|12h|1k1|m|al
+Apartamento Beach|ap|||Rua Rua Pedro Nunes 7 r/c e 1º Fração C|8800-595|Cabanas de Tavira|12q|1kv|m|al
+Cozy Home|ap|||Rua Rua Tomilho Lote 8.2F r/c  Apart 112|8800-591|Cabanas de Tavira|111|1hh|m|al
+CASA FOCA|mr|||Rua Rua Doutor Parreira 94|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yp|16q|m|al
+Cantinho da Gaivota|ap|||Rua Rua Tuberária Major Lt 8.2 J r/c Esq|8800-591|Cabanas de Tavira|113|1hf|m|al
+Casa dos Terraços|ap|||Rua Rua Ilha da Abóbora 16 2º Esq|8800-595|Cabanas de Tavira|12x|1jr|m|al
+Scott|ap|||Rua Rua Dom Jerónimo Osório 1 2º C|8800-082|Conceição|149|1hs|m|al
+Casa Amarela|ap|||Rua Rua Julieta Sancho 10 r/c|8800-077|Conceição|14s|1is|m|al
+Cabanas Apt120|ap|||Rua Doutor João Amaral 2 2º Dto|8800-591|Cabanas de Tavira|11u|1j0|m|al
+Gomeira Top Floor|ap|||Rua Rua João Moitinho 15 2º Fração G|8800-595|Cabanas de Tavira|12y|1ju|m|al
+Mark's Marina in Cabanas|ap|||Praceta Praceta Comandante Henrique de Brito 1 r/c D|8800-591|Cabanas de Tavira|11q|1jt|m|al
+Avelino Pompeu|ap|||Rua Rua Pedro Nunes (fração D) 7 1º|8800-595|Cabanas de Tavira|12q|1kv|m|al
+Cabana da Ria Formosa|ap|||Rua Rua Tuberária Major lote 13/1 r/c 2102|8800-591|Cabanas de Tavira|11b|1ia|m|al
+LileaCloe|ap|||Rua Rua Vasco da Gama 22 2º esq|8800-595|Cabanas de Tavira|12m|1ke|m|al
+Golden Lote 13/1-Apt2201|ap|||Rua Rua Tuberária Major Lt 13/1 1.º Apart.2201|8800-591|Cabanas de Tavira|11b|1ic|m|al
+Cabanas Beach Apartament - Michele Brelivet|ap|||Rua Rua Pescadores 23 1º dtº|8800-591|Cabanas de Tavira|11l|1im|m|al
+Cacau's Guest House|qt|||Rua Rua Comendador Domingos de Sousa Uva 30         1º|8800-082|Conceição|14r|1hc|m|al
+APARTAMENTO CABANAS DE TAVIRA|ap|||Rua Rua Tuberária Major, Lote 13/1 - Apartamento 2311 - (Aldeamento Golden Club)|8800-591|Cabanas de Tavira|11b|1ic|m|al
+D. Wallace - Impasse 13.2, 102|ap|||Impasse Impasse do Pomar, n.º 3 Edif. 13.2 R/C esq. Apt. 102|8800-596|Cabanas de Tavira|13u|1i3|m|al
+Vista Formosa|ap|||Rua Rua Tuberária Major Lote 12.1 3º apto 1408|8800-591|Cabanas de Tavira|11d|1ie|m|al
+António João Marques Bila|ap|||Rua Rua Beatriz Costa 36 R/C D|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|127|1cb|m|al
+Casa Heintz|ap|||Rua Rua Vivaldo Viegas (fração A) 28|8800-591|Cabanas de Tavira|11x|1jw|m|al
+Sol e Sombra|ap|||Urbanização  Urbanização Cabanas Village, Lote 5  1º e 2º Esq|8800-593|Cabanas de Tavira|12s|1j5|m|al
+Perfect Summer|ap|||Rua Rua Tuberária Major, Lote 13.1 - apartamento 2307  2º|8800-591|Cabanas de Tavira|11b|1ib|m|al
+PT G1|ap|||Largo Largo Miguel Ferreira Batista 2 2º 3 E|8800-595|Cabanas de Tavira|12u|1l1|m|al
+Seaview Apartments|ap|||Rua Rua Tomilho L312 2 F|8800-591|Cabanas de Tavira|10x|1hj|m|al
+Blige Red|ap|||Rua Rua Banda Musical de Tavira 13 1º  frente|8800-082|Conceição|14b|1hd|m|al
+Casa da Praia|ap|||Rua Rua Tuberária Major 1307 3 Lote 12|8800-591|Cabanas de Tavira|11a|1ii|m|al
+WPCG 47|ap|||Largo Largo Miguel Ferreira Batista H r/c Frente|8800-595|Cabanas de Tavira|12u|1l2|m|al
+WPCG 45|ap|||Largo Largo Miguel Ferreira Batista L r/c Frente|8800-595|Cabanas de Tavira|12v|1l1|m|al
+Pereira|ap|||Rua Rua João Moitinho 9 1º dtº|8800-595|Cabanas de Tavira|12r|1jw|m|al
+Apartamento Cabanas|ap|||Rua Rua Pedro Nunes 2 1º D|8800-595|Cabanas de Tavira|12e|1ku|m|al
+Cabanas de Tavira - O Pomar|ap|||Impasse Impasse Pomar, 13.1 3 1º dtº|8800-596|Cabanas de Tavira|13v|1hw|m|al
+Alojamento Algharb|ap|||Rua Rua Engenheiro Arantes e Oliveira 17A 1º|8800-591|Cabanas de Tavira|11x|1ji|m|al
+FLH Cabanas|ap|||Rua Rua Pedro Nunes 8, Edificio 18, Lote D, RC-C|8800-594|Cabanas de Tavira|12l|1kx|m|al
+Casa do Canto|mr|||Rua Rua Doutor Parreira 144|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yl|171|m|al
+Lina|ap|||Rua Rua Banda Musical de Tavira (fração F) 8 1º Dtº|8800-082|Conceição|14b|1hh|m|al
+Villa Canada|mr|||Rua Rua Canada 28|8800-596|Cabanas de Tavira|13m|1hk|m|al
+WPCG 51|ap|||Largo Largo Miguel Ferreira Batista 3B 1º|8800-595|Cabanas de Tavira|12q|1ku|m|al
+Palmeira|ap|||Largo Largo Miguel Ferreira Batista, lote 2 - nº 1 I|8800-595|Cabanas de Tavira|12u|1l2|m|al
+Casa Lucinda|ap|||Travessa Travessa Padre João Rodrigues 2 2 esq|8800-082|Conceição|14d|1h9|m|al
+FORMOSA BAY DT|ap|||Rua Rua Pedro Nunes G|8800-595|Cabanas de Tavira|12i|1kw|m|al
+Casa do Monte Velho|mr|||Rua Vasco da Gama 15|8800-595|Cabanas de Tavira|12e|1ke|m|al
+AL DOMINGOS|ap|||Rua Rua Pescadores 19 1º. Drt|8800-591|Cabanas de Tavira|11o|1iq|m|al
+Apartamento P 101|ap|||Urbanização Golden Club Cabanas, Lote 4 N ( Fracção B)|8800-591|Cabanas de Tavira|10v|1h2|m|al
+Best of|ap|||Avenida Avenida Ria Formosa 6 2 29|8800-591|Cabanas de Tavira|11u|1kh|m|al
+Apartamento R -113|ap|||Urbanização Golden Club Cabanas - Lote 4 I ( Fracção B)  R/C|8800-591|Cabanas de Tavira|10s|1h3|m|al
+Apartamento Ysnel|ap|||Rua  Capitão Nobre Canellas 14 R/C|8800-593|Cabanas de Tavira|137|1jy|m|al
+Apartment Sol|ap|||Rua Rua João Moitinho 18 1º R|8800-595|Cabanas de Tavira|136|1ju|m|al
+Apartamento Bica|ap|||Rua Rua João Moitinho 20 1º Tardoz Dto|8800-595|Cabanas de Tavira|137|1ju|m|al
+Apart. Golden 13/2211|ap|||Rua Rua Tuberária Major Lt 13 2 2211|8800-591|Cabanas de Tavira|11a|1i9|m|al
+Apartamento Conceição/Cabanas|ap|||Rua Rua Banda Musical de Tavira 17 1º Esq|8800-082|Conceição|14f|1hd|m|al
+Cabanas Pateo|mr|||Rua Rua Tuberária Major 5.1|8800-591|Cabanas de Tavira|110|1h8|m|al
+Flamingo Terrace|ap|||Rua Rua Doutor José Francisco Teixeira Azevedo E|8800-075|Conceição|159|1jd|m|al
+Keith Wicks|ap|||Rua Guilherme Camacho 14 1º dto|8800-082|Conceição|14r|1hh|m|al
+Impasse do Camaleão|ap|||Impasse Impasse Camaleão, Nº 2 R/C E|8800-596|Cabanas de Tavira|13n|1i5|m|al
+Casa Rosa|mr|||Rua Rua Charles Bonnet 34|8800-596|Cabanas de Tavira|13l|1hj|m|al
+Cantinho da Lurdes|ap|||Rua Rua Capitão Batista Marçal, nº 19A  1º  dtº|8800-591|Cabanas de Tavira|11u|1k8|m|al
+WPCG 55|ap|||Rua Rua Fortaleza 3D 2ª|8800-595|Cabanas de Tavira|12u|1kz|m|al
+Riso Formosa House|ap|||Rua Rua Pero Escobar 2 1ºC|8800-595|Cabanas de Tavira|12d|1l8|m|al
+stéphanie cordeiro|ap|||Rua Rua Capitão Nobre Canellas N°10  RC|8800-595|Cabanas de Tavira|136|1k2|m|al
+Villa 112A|mr|||Aldeamento  Pedras de El Rei 112-A|8800-531|Santa Luzia|pm|x6|m|al
+Cabanas d'Alma T1 by YHA|ap|||Rua Rua Pedro Nunes, 7 Lote H 1 - D|8800-595|Cabanas de Tavira|12q|1kv|m|al
+Casa Simão|mr|||Rua Rua José Branquinho 7|8800-592|Cabanas de Tavira|12s|1j8|m|al
+Apartamento McClelland|ap|||Rua Rua Mouzinho de Albuquerque 20|8800-591|Cabanas de Tavira|11u|1jm|m|al
+Edificio 9.2 A - ( G 201)|ap|||Urbanização Golden Club Cabanas . Edificio 9.2 A - Apartº 201 ( G 201)  1º|8800-591|Cabanas de Tavira|116|1hq|m|al
+Edificio 8.2 F - ( L 101)|ap|||Urbanização Golden Club Cabanas - Edificio 8.2 F - Apartº 101 ( L 101) L 101 R/C|8800-591|Cabanas de Tavira|110|1hi|m|al
+SOFIA|ap|||Largo Largo Miguel Ferreira Batista 2 r/c E|8800-595|Cabanas de Tavira|12u|1l2|m|al
+Cabanas Beach Club & Golf Apartment|ap|||Rua Rua Pescadores 19 R/C Dto|8800-591|Cabanas de Tavira|11o|1iq|m|al
+Edificio 8.1 A - N 101|ap|||Urbanização Golden Club Cabanas - Edificio 8.1 A - Rés chão Esqº ( N 101) N 101 R/C Esqº|8800-591|Cabanas de Tavira|10x|1ha|m|al
+Apartamentos do Mar|ap|||Rua Rua Tuberária Major 15/4|8800-591|Cabanas de Tavira|115|1if|m|al
+Apartamentos do Mar|mr|||Quinta Velha Village  12B|8800-593|Cabanas de Tavira|138|1j1|m|al
+Casa Andorinhas|ap|||Urbanização Urbanização Quinta Velha 40|8800-597|Cabanas de Tavira|13d|1jc|m|al
+Casa Marino|ap|||Urbanização Urbanização Quinta Velha 40 107|8800-597|Cabanas de Tavira|13d|1jd|m|al
+Apartamentos do Mar|ap|||Rua Raúl Brandão  14 2 D|8800-593|Cabanas de Tavira|12v|1jm|m|al
+casa max|mr|||Rua Rua Doutor António Cabreira 26|8800-344|União das freguesias de Tavira (Santa Maria e Santiago)|zg|15v|m|al
+Mouzinho Blueapartment|ap|||Rua Rua Mouzinho de Albuquerque 15 1 Dto|8800-591|Cabanas de Tavira|11v|1jh|m|al
+Fortaleza_L|ap|||Rua Rua Pedro Nunes, Nº 2, 4, 6 e 8 D 1º E|8800-594|Cabanas de Tavira|12h|1kw|m|al
+Mar Azul|ap|||Rua Rua Capitão Nobre Canellas 18 1 O|8800-595|Cabanas de Tavira|139|1jy|m|al
+Royal Cabanas Golf By Algartur|ap|||Rua Rua D. Jerónimo Osório 1 0 A|8800-051|Conceição|149|1ht|m|al
+Cabanas Garden Apartamento 1G|ap|||Largo Largo Miguel Ferreira Batista 1 R/C G|8800-595|Cabanas de Tavira|12v|1ky|m|al
+Navaz|ap|||Campo Campo Mártires da Pátria 00 R/C BB|8800-684|União das freguesias de Tavira (Santa Maria e Santiago)|xt|16j|m|al
+Casa do Barril 2020|ap|||Rua  João Baptista Silva Lopes 386|8800-531|Santa Luzia|pz|xy|m|al
+Fernandes|ap|||Urbanização Urbanização Nora Velha 102 1|8800-209|União das freguesias de Tavira (Santa Maria e Santiago)|11w|19y|m|al
+P86|mr|||Rua Rua Doutor Parreira 80-86|8800-346|União das freguesias de Tavira (Santa Maria e Santiago)|yp|16n|m|al
+Apartamento da Wild em Cabanas|ap|||Rua Rua Ilha da Abóbora 47 1.º I Tardoz Dir|8800-595|Cabanas de Tavira|138|1jl|m|al
+O cantinho da abóbora|ap|||Rua Rua Ilha da Abóbora 47 r/c dto.|8800-595|Cabanas de Tavira|138|1jl|m|al
+Van der Voort Apartment|ap|||Rua Rua André Dias da Franca 4 1º C|8800-595|Cabanas de Tavira|12d|1kk|m|al
+Terrace of the Sea|ap|||Rua Rua Tuberária Major Lt.13/1 2303 2|8800-591|Cabanas de Tavira|11b|1ib|m|al
+Fred Meyer|ap|||Rua Giestas - Urb Golden Club, Lote 8.2B  2 Dto|8800-591|Cabanas de Tavira|10w|1hk|m|al
+Apartament  Cabanas|ap|||Rua Rua Pedro Nunes 5 1º C|8800-595|Cabanas de Tavira|12n|1kv|m|al
+Philip Coady|ap|||Rua Rua Dom Jerónimo Osório 10 2º Esquerdo|8800-082|Conceição|141|1hd|m|al
+R. Pedro Nunes_BA|ap|||Rua Rua Pedro Nunes 2 4 6 8 D 1 C|8800-594|Cabanas de Tavira|12d|1ku|m|al
+Cozy Flat With Explendid View|ap|||Urbanização Urbanização Nora Velha Bloco F 3º 315|8800-209|União das freguesias de Tavira (Santa Maria e Santiago)|11i|1a1|m|al
+Flikehome mediacao imobiliaria|ap|||Campo Campo Mártires da Pátria 27 a 39 fraccao BG R/C|8800-684|União das freguesias de Tavira (Santa Maria e Santiago)|xt|16i|m|al
+Cabanas de Tavira Premium Apartment|ap|||Rua Rua Charles Bonnet 2 R/C D|8800-596|Cabanas de Tavira|13w|1i6|m|al
+Cabanas Terraces|ap|||Rua Rua João Moitinho 19 2 Direito|8800-595|Cabanas de Tavira|132|1jt|m|al
+Cozy Tavira Holidays|ap|||Urbanização Urbanização Nora Velha, Rua 2, Bloco F  1|8800-209|União das freguesias de Tavira (Santa Maria e Santiago)|11v|1a0|m|al
+Pé na Areia|ap|||Rua Rua Raul Brandão 4 1 Esq|8800-595|Cabanas de Tavira|12i|1jp|m|al
+Yves Defontaine -Rua João Gonçalves Zarco Nº1 1ºD|ap|||Rua Rua João Gonçalves Zarco 1 1ºD|8800-595|Cabanas de Tavira|12a|1l6|m|al
+Thomas Novacki|ap|||Impasse do Camaleão - Lote 4.1 - Apt 202 2 1ºDrt Frt|8800-596|Cabanas de Tavira|13o|1i8|m|al
+Penthouse Puro|ap|||Rua Rua Andre Dia da França 1-2-3-4|8800-594|Cabanas de Tavira|12c|1kl|m|al
+Apartamento BALL|ap|||Rua Rua Pescadores 25 1 Esq.º|8800-591|Cabanas de Tavira|11k|1il|m|al
+KR14102|ap|||Rua Rua Leite de Vasconcelos 14 R/C 102|8800-596|Cabanas de Tavira|13r|1ic|m|al
+Casa da Praia|mr|||Rua Rua Doutor José Francisco Teixeira Azevedo 2  4D|8800-075|Conceição|15b|1jh|m|al
+Formosa Terrace|ap|||Rua Rua Pedro Nunes 8 2 B|8800-595|Cabanas de Tavira|12l|1kx|m|al
+Apartamento Culf|ap|||Rua Rua Dom Jerónimo Osório 1 2º B|8800-082|Conceição|149|1hs|m|al
+Casa de Cabanas|mr|||Rua Rua Maria da Piedade Vinhas 5|8800-595|Cabanas de Tavira|12e|1kb|m|al
+O Pomar - Moradia 11TH3|mr|||Rua Rua Charles Bonnet 36|8800-596|Cabanas de Tavira|13k|1hi|m|al
+Vistas do Vale|ap|||Rua Rua Beatriz Costa 45E|8800-225|União das freguesias de Tavira (Santa Maria e Santiago)|12i|1ca|m|al
+Casa Amem|ap|||1ª Rua  Ilha da Abóbora 1 1 E|8800-593|Cabanas de Tavira|12i|1jt|m|al
+MJ Borralho, Unipessoal, Lda|ap|||Rua Rua Tomilho 8.2 F 1º L208|8800-591|Cabanas de Tavira|110|1hh|m|al
+Zancadas|ap|||Rua Rua Tomilho, 8.2 F - Bloco L - Apart. 303  2º|8800-591|Cabanas de Tavira|110|1hh|m|al
+Formosa Beach|ap|||Rua Rua Pedro Nunes 2 1 d|8800-595|Cabanas de Tavira|12e|1ku|m|al
+Gomeira Flat|ap|||Rua Rua Raul Brandão 4 R/C Fte|8800-595|Cabanas de Tavira|12j|1jp|m|al
+Golden Moradia|mr|||Rua Rua Giestas 6-5  d|8800-591|Cabanas de Tavira|10p|1ha|m|al
+M304|ap|||Rua Rua Tuberária Major 8.2H 2º Dto|8800-591|Cabanas de Tavira|112|1hf|m|al
+Vista Verde|ap|||Rua Rua André Dias da Franca, nºs 1, 2, 3, 4 e 4A ( rés-dochão fração C) lote M 2 R/C C|8800-595|Cabanas de Tavira|12c|1kk|m|al
+Charming Formosa|ap|||Rua Rua Pedro Nunes M-4 2C|8800-595|Cabanas de Tavira|12g|1kv|m|al
+Near the sea|ap|||Rua Rua Pedro Nunes D - 4 1 d|8800-595|Cabanas de Tavira|12g|1kv|m|al
+Perogil 40A|mr|||Rua  Rua Maria Amália Vaz de Carvalho 40A|8800-593|Cabanas de Tavira|13y|1ip|m|al
+Casa Suecia|mr|||Rua Rua Marechal Carmona 27|8800-591|Cabanas de Tavira|11u|1jq|m|al
+River Terrace Tavira|ap|||Rua Rua Dr Parreira 31|8800-354|União das freguesias de Tavira (Santa Maria e Santiago)|ys|16a|m|al

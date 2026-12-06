@@ -1,4 +1,5 @@
 @pvinhais|41.7|-7.2|pt|Vinhais
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Vinhais Hotel|h|2|22|RUA DOS FRADES S/N|5320-331|Vinhais|113|1hy
 Varandas da Capela|ag||10|Tuizelo|5320-198|Tuizelo|1hp|13q
 Quinta dos Castanheiros|cc||9|Rua da Fonte, n.º 1, Lugar da Negreda|5320-021|Celas|5p|1v4
@@ -16,3 +17,4 @@ Albergue|ah||||||12l|b7|o
 Castelo do Mau Vizinho. Alojamento Local|mh||||||wn|-9c|o
 Casa Retiro das Termas do Tuela|ch||||||1jg|210|mo
 Parque De Campismo e Caravanismo de Vinhais|cp|||Alto da Cidadelha -|5320-326|Vila Verde|182|1mt|m
+Manhas Gulosas|mr|||Rua Rua José Morais Sarmento|5320-334|Vinhais|10m|1h3|m|al

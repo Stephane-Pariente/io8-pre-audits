@@ -1,4 +1,5 @@
 @parganil|40.1|-8.2|pt|Arganil
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Hotel de Arganil|h|3|34|Av. Forças Armadas|3300-011|Arganil|xa|14v
 INATEL Piódão|h|4|27|Piódão|6285-011|Piódão|10d|2uw
 Hotel Canário|h|2|24|Rua Oliveira Matos,13|3300-062|Arganil|ws|14i
@@ -19,14 +20,119 @@ Casa do Avô|cc||4|Casal Novo|3300-221|União Das Freguesias De Cepos E Teixeira
 Casa do Forno|cc||4|Casal Novo|3300-221|União Das Freguesias De Cepos E Teixeira|h7|1z2
 inXisto Lodges|cc||3|C.M.1354 Malhada, Chãs de Égua|6285-012|Piódão|11m|32a
 Casa do Rosmaninho|cc||2|Lugar dos Pardieiros - Benfeita|3305-038|Benfeita|yx|227
-Adcasinha|mh|||Rua Manuel Luz Trinidad|3300-121||mp|1bz|o
+Adcasinha|mr|||Rua Manuel Luz Trinidad|3300-121||mp|1bz|o
 Alojamento e Restaurante Pardieiros|ah||||||yu|22n|o
 Casa Traca|mh||||||ws|1cz|o
-Casa do Avô|mh||||||102|2w3|o
-Fonte d'Amandos|mh|||Rua Doutor Veiga Simões 4|3300-032||wj|14f|o
+Casa do Avô|mr||||||102|2w3|o
+Fonte d'Amandos|mr|||Rua Doutor Veiga Simões 4|3300-032||wj|14f|o
 Onze Stek|mh||||||1a1|i4|o
 Casa Estaro|ap||3|Rua da Liga dos Melhoramentos|3305-010||1d3|26r|mo
 Casa da Alfazema|ap||||||19t|2g5|mo
 Parque de Campismo da Bica|cp|||Rua Dr. Vasco Campos|3305-259|Pomares|1b3|2bt|m
 Parque de Campismo de Coja|cp|||Prego do Soito|3305-096|União Das Freguesias De Côja E Barril De Alva|1af|1kw|m
 Parque de campismo Municipal de Arganil|cp|3||Largo Professor José Dias Coimbra, Nº 70|3300-432|Sarzedo|135|10u|m
+comissão de Melhoramentos dos Pardieiros|mh|||Largo Doutor Fausto Dias|3305-038|Benfeita|yt|22m||al
+Flores Silvestres|mh|||Quinta Lomba- Pardieiros -|3305-038|Benfeita|yx|21h||al
+Casa do Rio|mh|||Rua Cascalheira 470|3300-450|Secarias|15n|19u||al
+D'aqui e D'acolá - Pardieiros|mh|||Rua Rua Fundação Doutor Fausto Dias 98|3305-038|Benfeita|yt|22m||al
+Casa da Nova Terra|mh|||Rua Vale do Pão|3305-286|União das freguesias de Vila Cova de Alva e Anseriz||||al
+Bela Colina|mh|||Largo de Santa Teresinha 20|3300-321|Pombeiro da Beira|101|p3||al
+Casal da Quinta 1930 Unipessoal Lda|mh|||Rua Doutor Fernando Vale 15|3305-115|União das freguesias de Côja e Barril de Alva||||al
+Casa de Verão|mr|||Zona Ramal das Medas|3305-183|União das freguesias de Côja e Barril de Alva|171|1gi|m|al
+Vivenda a Nossa Coroa|mr|||Zona Ramal das Medas|3305-183|União das freguesias de Côja e Barril de Alva|17c|1gk|m|al
+Casa da Roda|mr|||Rua Principal|3300-323|Pombeiro da Beira|128|lk|m|al
+Casa da Moenda|mr|||1ª Travessa da Moenda 15|3305-031|Benfeita|106|1yq|m|al
+Quinta da Essência|mr|||Largo Largo Capela de São Pedro|3300-118|Arganil|10d|130|m|al
+Casa Boa Vista|mr|||Rua Rua Alfobres|3305-139|União das freguesias de Côja e Barril de Alva|1ab|1nb|m|al
+Santa Clara|mr|||Rua Rua Doutor Alberto Moura Pinto|3305-142|União das freguesias de Côja e Barril de Alva|1aw|1lh|m|al
+Bela Vista|mr|||Estrada  Alqueve|3300-252|Folques|11j|1nz|m|al
+Casa da Alagoa|mr|||Travessa  Alagoa|3300-101|Arganil|107|14i|m|al
+Casa de Xisto|mr|||Estrada  Bocado|3300-252|Folques|ye|1m7|m|al
+Casa da Eira|mr|||Estrada  Quinta da Candosa|3305-286|União das freguesias de Vila Cova de Alva e Anseriz|1a2|22e|m|al
+Casa da Montanha|mr|||Rua Abranches de Figueiredo 104|3305-285|União das freguesias de Vila Cova de Alva e Anseriz|1fd|20k|m|al
+Casa do Alto - Benfeita|mr|||Rua Rua Outeiro 180|3305-031|Benfeita|109|1z8|m|al
+CASINHA DO ARCO|mr|||Rua Dr. Adolfo Correia da Fonseca s/n|3305-119|União das freguesias de Côja e Barril de Alva|1ax|1mk|m|al
+Margarida Quaresma|mr|||Rua Rua Conselheiro Neves e Sousa s/n|3305-122|União das freguesias de Côja e Barril de Alva|1b6|1mg|m|al
+A Casa Francesa|qt|||Rua Rua Doutor José Alves Pais 52|3305-010|União das freguesias de Vila Cova de Alva e Anseriz|1dg|273|m|al
+Casa da Lomba|mr|||Estrada Estrada Serra 196|3300-111|Arganil|t9|1ao|m|al
+Casa do Vale|mr|||Rua Rua Vale 9|3305-050|União das freguesias de Cerdeira e Moura da Serra|17j|20j|m|al
+Casa Velha do Vale|mr|||Quelha  do Vale|3300-252|Folques|y9|1ma|m|al
+Casal da Igreja|ap|||Rua Rua António Nunes Leitão 129|3305-031|Benfeita|10e|1yr|m|al
+Apartamento Santo António|mr|||Rua Rua Santo António|3300-267|Folques|xs|1hz|m|al
+Casa da Glória|ap|||Rua Rua Fundadores Sociedade Melhoramentos Freguesia de Pomares 1 1º|3305-259|Pomares|1bg|2ck|m|al
+Casa da Menina|mr|||Rua  Vale de Baixo 2|3305-010|União das freguesias de Vila Cova de Alva e Anseriz|1dy|27c|m|al
+Casa da Alta|mr|||Rua D.ª Maria da Nazaré Dias|3305-038|Benfeita|yk|22k|m|al
+Casa Vale de Coelhos|mr|||Rua Rua Posto Médico 2|3300-325|Pombeiro da Beira|x3|nd|m|al
+Casa do Mel|mr|||Rua  Bocado|3300-252|Folques|yh|1mc|m|al
+3 Caprichos|mr|||Rua das tosqueiras|3305-286|União das freguesias de Vila Cova de Alva e Anseriz|1cc|1xh|m|al
+Casa do Passal|mr|||1ª Rua Rua padre José Costa Ventura 7|3300-271|Folques|xv|1he|m|al
+Barril Paradise|mr|||Rua Rua Junta de Freguesia 114||União das freguesias de Vila Cova de Alva e Anseriz|1df|26b|m|al
+Casa do Loureiro|mr|||Largo Largo Outeiro|3305-264|Pomares|103|2nd|m|al
+Quinta da Tapada|mr|||1ª Rua  Quinta da Tapada  s/n|3305-281|União das freguesias de Cerdeira e Moura da Serra|18b|1vt|m|al
+Casa de Maladão|mr|||Rua  Vale de Maladão|3300-333|Pombeiro da Beira|13l|rs|m|al
+Canto Azul Arganil Guesthouse Village|mr|||Travessa Travessa Frederico Freitas Simões 2|3300-067|Arganil|wp|14p|m|al
+Casa Rural Chapinheira|qt|||Rua Rua Canto 47|3300-308|Pombeiro da Beira|tp|7g|m|al
+Cantinho nas Secarias|qt|||Rua Rua Esperança 215|3300-450|Secarias|10y|18t|m|al
+Quinta de Santo António|mr|||Rua Rua António Freire Carvalho Albuquerque 71|3305-020|União das freguesias de Côja e Barril de Alva|1go|1td|m|al
+Lugar das Várzeas|mr|||Rua Rua Engenheiro Rui Alves da Silva Sanches|3300-207|Celavisa|nb|1cx|m|al
+Casa Alfazema do Vale|mr|||Rua Rua Famelga 230|3300-372|São Martinho da Cortiça|1an|fn|m|al
+Quinta do Barbeiro|mr|||Rua Rua Linharinho|3305-020|União das freguesias de Côja e Barril de Alva|1fw|1rq|m|al
+Casa Perolinha|mr|||Rua  Rua do Paraíso|3300-316|Arganil|p5|w4|m|al
+Casa dos Pais|mr|||Rua  Rua do Paraíso 4|3300-316|Arganil|p5|w4|m|al
+Casa Bella Vista|mr|||Rua Rua Fonte 462|3300-315|Pombeiro da Beira|x0|9o|m|al
+Villa Montês Guesthouse|mr|||Rua Rua António Santos Calinas 34|3305-120|União das freguesias de Côja e Barril de Alva|1ao|1nz|m|al
+Casa Mimosa|mr|||Rua Rua Padre José Costa Ventura|3300-271|Folques|xs|1hy|m|al
+Casa do Valado|mr|||Rua  Valado 97|3305-228|União das freguesias de Cerdeira e Moura da Serra|12m|28n|m|al
+Casa do Pelourinho|ap|||Praça Praça Doutor Alberto Vale 59 1º|3305-118|União das freguesias de Côja e Barril de Alva|1as|1mn|m|al
+Quinta da Carvalhinha|mr|||Rua  Rua da Carvalhinha|3305-286|União das freguesias de Vila Cova de Alva e Anseriz|1ak|1zi|m|al
+Casa da Moagem|mr|||Estrada Nacional Estrada Nacional 344|3305-036|Benfeita|119|27v|m|al
+Curral do Chapéu|mr|||Rua Egas Fafes 522|3305-191|União das freguesias de Côja e Barril de Alva|18l|1ob|m|al
+Vila Flor|mr|||Rua Rua Irmãos Duarte 190|3300-450|Secarias|12u|19j|m|al
+Casa Travessa do Casal|mr|||Rua  Casal do Alqueve|3300-252|Folques|11v|1n9|m|al
+Story Studio Piódão|mr|||Rua Rua Eugénio Correia 4|3305-242|Piódão|101|2w8|m|al
+Quinta da Estrelícia|mr|||Rua  Qta da Ladeira - Qta da Estelicia s/n|3305-286|União das freguesias de Vila Cova de Alva e Anseriz|1am|1zj|m|al
+Casa do Rio|mr|||Rua Rua Fábrica 320|3300-450|Secarias|13g|18j|m|al
+Casinha de Xisto Monte Frio|qt|||Rua Rua Santo 21|3305-036|Benfeita|117|27v|m|al
+Casa da Andorinha|mr|||Rua Rua Olivença 89|3305-038|Benfeita|yy|22a|m|al
+Villa Alva|mr|||Largo Largo José Bernardo Mousinho 10|3305-116|União das freguesias de Côja e Barril de Alva|1aq|1n0|m|al
+Quinta do Alagão|qt|||Rua Rua Jaime Sinde Monteiro|3305-148|União das freguesias de Côja e Barril de Alva|19p|1oo|m|al
+Matouco Country House|qt|||Rua Rua Vale de Clérigo 29|3300-372|São Martinho da Cortiça|1a5|fv|m|al
+Matouco Valley Country Suites|mr|||Rua Rua Famelga 65|3300-372|São Martinho da Cortiça|1ay|ff|m|al
+Love, made in Xisto|mr|||Largo Largo Comendador Artur Santos Pereira|3305-234|Piódão|11t|33h|m|al
+Sonhos Cósmicos|qt|||Rua Rua Colaço|3305-020|União das freguesias de Côja e Barril de Alva|1fb|1s9|m|al
+Casa da Avó Emília|mr|||Estrada Municipal 544 s/n|3300-123|Arganil|s5|1ll|m|al
+Casa da Ponte|mr|||Rua Conselheiro Neves e Sousa 1|3305-122|União das freguesias de Côja e Barril de Alva|1b4|1me|m|al
+RAIZ guest-house|mr|||Rua Junta de Freguesia 59|3305-010|União das freguesias de Vila Cova de Alva e Anseriz|1di|26i|m|al
+Casa da Terra|mr|||Rua Outão 35|3305-199|União das freguesias de Côja e Barril de Alva|1ae|1n6|m|al
+Casa do Vale Nicolau|mr|||Zona Vale Nicolau|3300-126|Arganil|xj|x2|m|al
+La Maison du Bonheur|qt|||Rua António José Dias 85|3300-204|Celavisa|p6|14d|m|al
+Casa Toupeira|mr|||Rua Capitão António Pedro Fernandes|3300-264|Folques|yv|1i2|m|al
+Casa Suas Duas|mr|||Rua Casa do Povo|3305-285|União das freguesias de Vila Cova de Alva e Anseriz|1ev|206|m|al
+Coja Flores|mr|||Rua Levada 25|3305-127|União das freguesias de Côja e Barril de Alva|1ab|1mz|m|al
+Abrigo do Mocho|qt|||Rua Embaixador Albano Nogueira 67|3300-137|Arganil|xf|10k|m|al
+Casa Yuki|mr|||Rua Doutor José Alves Pais 7|3305-010|União das freguesias de Vila Cova de Alva e Anseriz|1dl|26u|m|al
+Casa dos Padrinhos|mr|||Rua Desembargador Abel Pereira Vale 135 1|3305-132|União das freguesias de Côja e Barril de Alva|1az|1mm|m|al
+Quinta da LuzArcoIris|ap|||Quinta Quinta da LuzArcoIris  SEM NUMERO SEM ANDAR SEM LADO|3305-189|União das freguesias de Côja e Barril de Alva|172|1k5|m|al
+Casa da Ti Cristina|mr|||Largo Aníbal Mendes Campos 5|3305-259|Pomares|1bf|2d2|m|al
+Ana Mendes|mr|||Rua da Capela 20|3305-267|Pomares|18p|2ni|m|al
+Casas do Oiteirinho|mr|||Rua da Comissão de Melhoramentos 18|3305-228|União das freguesias de Cerdeira e Moura da Serra|12s|28m|m|al
+Rita Pais Matias da Silveira Ramos|mr|||Travessa da Algaça 14 NA NA|3305-031|Benfeita|100|1yv|m|al
+Meison Madureira|mr|||Rua da Piedade 25|3300-307|Pombeiro da Beira|109|cl|m|al
+A Casa Amarela|qt|||Rua Vale da Fonte 16|3300-373|São Martinho da Cortiça|196|d7|m|al
+Casa da Fonte|qt|||Rua Fonte Lagares 149|3305-031|Benfeita|10u|1y3|m|al
+O Ninho|qt|||Rua Comissão de Melhoramentos|3300-222|União das freguesias de Cepos e Teixeira|h0|1qv|m|al
+Casinha da Relvas|mr|||Rua António Marques Dias|3300-464|União das freguesias de Cepos e Teixeira|ld|223|m|al
+Pic-Nic do Paço|mr|||Rua Doutor Egas Fafe 60|3305-144|União das freguesias de Côja e Barril de Alva|1ai|1lz|m|al
+Encanto de Xisto|ap|||Rua Padre Miguel Pedro Fontinha|3305-242|Piódão|103|2we|m|al
+Casa do Rochio|mr|||Largo do Rochio 41|3300-356|São Martinho da Cortiça|16p|4b|m|al
+Casa do Ferreiro|mr|||Travessa do Vale|3300-252|Folques|ya|1m9|m|al
+Quinta do Pisão|mr|||Rua Conselheiro Doutor Albino de Figueiredo 418|3305-186|União das freguesias de Côja e Barril de Alva|168|1sd|m|al
+Casa das Cerejeiras|mr|||Rua das Cerejeiras S/N|3305-264|Pomares|zz|2n8|m|al
+Sereia de Alva|qt|||Rua Colaço s/n|3305-020|União das freguesias de Côja e Barril de Alva|1fc|1s9|m|al
+As Rossadas A|mr|||Rua da Ribeira|3305-033|Benfeita|14e|1xh|m|al
+Quinta Fonte da Pipa|mr|||Estrada Nacional 344|3305-051|União das freguesias de Côja e Barril de Alva|179|1uj|m|al
+Quinta WOW|mr|||Rua de Olivença|3305-038|Benfeita|yy|22c|m|al
+Tojo Natur|mr|||Escadas da Eira|3305-240|Piódão|va|2ma|m|al
+Casa Torta|mr|||Rua Estrada de Padelares 611|3300-413|Sarzedo|11u|12t|m|al
+Pátria Nova|ap|||Rua da Filarmónica Pátria Nova 8|3305-126|União das freguesias de Côja e Barril de Alva|1ao|1mo|m|al
+Campos Essência|qt|||Rua da Alagoa 110|3300-101|Arganil|10d|12z|m|al

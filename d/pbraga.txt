@@ -1,4 +1,5 @@
 @pbraga|41.4|-8.6|pt|Braga
+#al|Registo Nacional de Alojamento Local (Turismo de Portugal, données ouvertes, licence CC BY 4.0), relevé le 06/12/2026
 Melia Braga Hotel & Spa|h|5|167|Av. General Carrilho da Silva Pinto, 8|4715-380|Gualtar|17i|1kv
 Basic Braga By Axis|h|2|135|Largo da Estação n.º 30 - Maximinos|4700-223|União Das Freguesias De Braga (Maximinos, Sé E Cividade)|151|19t
 Hotel Mercure Braga Centro|h|4|128|Praceta João XXI|4715-036|União Das Freguesias De Braga (São José De São Lázaro E São João Do Souto)|14q|1e4
@@ -34,11 +35,11 @@ Porta 80|h|2|13|Rua de São Marcos 80|4700-328|União Das Freguesias De Braga (S
 AMMA Braga|at|3|11|Praça Conde de Agrolongo nº 145|4700-402|União Das Freguesias De Braga (São José De São Lázaro E São João Do Souto)|169|1cj
 Braga Heritage Lofts|at|4|10|Rua Eça de Queirós, 98|4700-315|União Das Freguesias De Braga (São José De São Lázaro E São João Do Souto)|164|1c3
 Hotel Residencial Dora|h|2|10|Largo Senhora A Branca 92-94|4710-926|Braga (São Vítor)|165|1ez
-Casa dos Lagos|th||7|Estrada do Bom Jesus 71-73|4715-261|União Das Freguesias De Nogueiró E Tenões|17m|1pk
+Casa dos Lagos|th||7|Estrada do Bom Jesus 71-73|4715-261|União Das Freguesias De Nogueiró E Tenões|17m|1pk|
 Casanova Farmhouse|ag||19|Rua da Casa Nova 11|4700-765|União Das Freguesias De Merelim (São Paio), Panoias E Parada De Tibães|1a3|zs
 Villae Verdasca - Tourism & Sport Lda|cc||14|Travessa da Verdasca 42|4700-748|Palmeira|1jl|19v
 Hotel Rural Alves|hr|4|10|Travessa de Torneiros, 9, Penso São Vicente|4705-628|União Das Freguesias De Escudeiros E Penso (Santo Estêvão E São Vicente)|o0|1a6
-Quinta das Areias|ag||9|Rua de Areias, 185|4715-563|União Das Freguesias De Este (São Pedro E São Mamede)|1ad|1rd
+Quinta das Areias|ag||9|Rua de Areias, 185|4715-563|União Das Freguesias De Este (São Pedro E São Mamede)|1ad|1rd|
 Casa do Engenho Braga|cc||7|Rua do Engenho 32|4710-184|Adaúfe|1ln|1ip
 Casa Cachada|cc||5|Rua do Campo, nº 19|4715-477|União Das Freguesias De Este (São Pedro E São Mamede)|1cf|1un
 Quinta de Chousas|ag||5|Rua de Chousas, N.º8|4710-631|União Das Freguesias De Crespos E Pousada|1m3|1se
@@ -52,12 +53,12 @@ Bragatruthotel**|h||||||15q|1cy|o
 Braga Bells|mh||||||15m|1br|o
 Braga Historic Center Hostel|ah||||||15w|1bk|o
 Castelo do Bom Jesus|h||||||17v|1q3|o
-Collector's Hostel|ah|||Rua Francisco Sanches 42|||15s|1cj|o
+Collector's Hostel|mh|||Rua Francisco Sanches 42|||15s|1cj|o
 DiROMANE|mh|||Rua Dom António Bento Martins Júnior 161|4710-373||17s|1gd|o
 Grande Hotel|h||||||16m|1qt|o
 Hostel In Braga|ah||||||166|1b6|o
 Mãe D'Água|h||||||169|1qg|o
-Palatial Suites|h||||||yf|1ea|o
+Palatial Suites|mh||||||yf|1ea|o
 Residencial Dona Sofia|h|3|||||15l|1cg|o
 Residencial Satélite|h||||||119|18c|o
 Residência Universitária Santa Tecla|ah||||||14e|1hh|o
@@ -73,3 +74,71 @@ Casinhas do Ribeiro|ch||||||1gu|21q|mo
 Chalet (nom non renseigné)|ch||||||15h|18k|mo
 Fraião - lote 5|ap||||||11v|1ii|mo
 Parque Municipal de Campismo e Caravanismo de Braga - Camping Braga|cp|||Avenida Dr.º Viriato Amaral Nunes - S. José de S. Lázaro - Braga|4715-053|União Das Freguesias De Braga (São José De São Lázaro E São João Do Souto)|12k|1de|m
+Seminário Conciliar de Braga|mh|||Arruamento D. Afonso Henriques 104|4700-030|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Quinta do Passadiço|mh|||Avenida Doutor Artur Soares 81|4700-363|Braga (São Vicente)||||al
+Justgo|ah|||Avenida Liberdade 546 6.º e 7.º|4710-250|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+inBraga Hostel|mh|||Rua Boavista 21 1º/2º|4700-416|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Casa do Sobrado|mh|||Rua Rua do Sobrado 21|4700-760|Mire de Tibães||||al
+DREAM INN BRAGA|mh|||Alameda Alameda Fujacal 333 1º ESQ|4705-096|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+SOUTO GUEST HOUSE|mh|||Rua Rua Janes 26 2º3º4º|4700-318|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+SABORES GELADOS|mh|||Rua Rua Souto 141 3º/4º|4700-329|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+TAXA VITTIS SUITES|mh|||Rua Rua Taxa 67|4710-448|Braga (São Vítor)||||al
+SÉ GUESTHOUSE|mh|||Rua Rua Dom Paio Mendes 43|4700-424|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+MICRORENT ROOMS|mh|||Rua Rua 25 de Abril 454 6º  ESQ.|4710-914|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Villa do Souto|mh|||1ª Rua Rua do Souto 27|4705-209|União das freguesias de Lomar e Arcos||||al
+Associação Humanitária Habitat|mh|||Rua Rua Ribeiro 2|4700-735|Palmeira||||al
+GBR RESIDENCE|mh|||Travessa Travessa Boucinha 10|4700-760|União das freguesias de Merelim (São Paio), Panoias e Parada de Tibães||||al
+MOSTEIRO E FALPERRA|mh|||Avenida Avenida Doutor Artur Soares 14 3º Trás|4700-363|Braga (São Vicente)||||al
+Casa Vieira|mh|||Rua Rua Araújo Carandá 166 2º esq.|4715-005|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+PALÁCIO E S. BENTO|mh|||Avenida Avenida Doutor Artur Soares 14 2º TRÁS|4700-363|Braga (São Vicente)||||al
+Residencial Centro Comercial Avenida|mh|||Avenida Avenida Central 27 a 37 2|4710-229|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Quinta da Senra de Cima|mh|||Rua Rua Engenheiro Fernando Cardoso Lima 16|4715-251|União das freguesias de Nogueira, Fraião e Lamaçães||||al
+Alojamento para curiosos|mh|||Praça Praça Monsenhor Elísio Fernandes de Araújo 12 6º drtº|4715-315|Espinho||||al
+Hospedaria do Convento de Tibães|mh|||Rua Do Mosteiro|4700-565|Mire de Tibães||||al
+Moradia em Gualtar|mh|||Rua Rua José Maria Rodrigues 21|4710-080|Gualtar||||al
+Avenida da Liberdade apartment|mh|||Largo Largo Senhor Aflitos 31 3 Esquerdo|4715-560|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Rosa House|mh|||1ª Rua Rua Nascente 208 3.º Direito|4715-038|Braga (São Vítor)||||al
+Apartamento T3 junto à estação CP, Braga|mh|||Rua Rua Caires 338 5 Ap. 18|4700-207|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Campo das Hortas 28|mh|||1º Largo Senhora da Boa Luz|4700-210|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Ck House|mh|||Rua Rua Nascente 208 3º Esqº|4715-038|Braga (São Vítor)||||al
+Sir Manuel|mh|||Rua Rua Doutor Domingos Soares 116|4710-295|Braga (São Vicente)||||al
+Quinta do Galgo|mh|||Rua Rua Aveleira 8|4710-730|União das freguesias de Crespos e Pousada||||al
+Estação Amazónia House|mh|||Rua Rua Doutor Domingos Soares 106|4710-295|Braga (São Vicente)||||al
+CAPICUA|mh|||1ª Rua Rua D. Antonio Bento Martins Junior 75||Braga (São Vítor)||||al
+Berço de Mordomias|mh|||Rua Rua Dom Diogo de Sousa 77 1º,2º e 3º|4700-422|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+ÍSIS|mh|||Rua Rua Dom Paio Mendes 45|4700-424|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+São Victor Studios|mh|||Rua Rua São Victor 142|4710-439|Braga (São Vítor)||||al
+Luso Guest House|mh|||Rua Rua Sá de Miranda 116|4700-352|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Anjo 33 Flats|mh|||Rua Rua do Anjo 33|4700-305|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Porta Nova Collection House|mh|||Rua Rua Dom Diogo de Sousa 6 a 10|4700-422|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Casa da Praça Velha|mh|||Largo Largo Praça Velha 15|4700-439|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+CasaGaea Stay|ah|||Rua Rua Dom Afonso Henriques 70 2º|4700-030|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+25 Braga Suites do Anjo|mh|||Rua Rua Anjo 25|4700-305|Mire de Tibães||||al
+PB4HOUSE|mh|||Rua Rua Doutor Domingos Soares 106|4710-295|Braga (São Vicente)||||al
+Habtiar  Guest House|mh|||Avenida Avenida Liberdade 33 1 Esquerdo|4710-251|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Jardim de Albarraque|mh|||Rua Gonçalves Correia 7|2635-045|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Sintra Green Chalet|mh|||Rua Rua Veiga da Cunha 18|2710-627|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Liber Guest House|mh|||Avenida Avenida Liberdade 610 4|4710-249|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+GlobalSEB Residence|mh|||Avenida Avenida General Norton de Matos 104 2 c|4700-387|Braga (São Vicente)||||al
+N150 APARTMENTS AND SUITES|mh|||Rua Rua Chãos 150 2|4710-230|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+sirmanuel - S. Vicente|ah|||Rua Rua Conselheiro Januário 1C|4700-373|Braga (São Vicente)||||al
+Vila Santa Cruz Guest House|mh|||Largo Largo Santa Cruz 36|4700-322|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Arcanjo Hostel 2|ah|||Avenida Avenida Central 156|4710-229|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+João Silva|mh|||Rua Novaínho 28|4710-048|Gualtar||||al
+Guest House Barão 35|ah|||Largo Barão São Martinho 35 3º|4700-306|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+José António da mota Rocha dias|mh|||Rua São Vicente 37 1|4710-312|Braga (São Vicente)||||al
+Negocionahora unipessoal lda|mh|||Rua São Vicente 31 2 D|4710-312|Braga (São Vicente)||||al
+São Paulo|mh|||Rua Dom Diogo de Sousa 69|4700-422|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Braga_Bento Martins|mh|||Rua Dom António Bento Martins Júnior 41 2 Esquerdo|4710-373|Braga (São Vítor)||||al
+Âmbar Guest House|mh|||Rua dos Chãos 115 2 Dto|4710-230|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Sé - Braga Lounge Suites Collection by Perpetual Relax|mh|||Rua de São Sebastião 31 2º Direito|4700-043|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Braga Essence Cruz de Pedra|mh|||Rua da Cruz de Pedra 183|4700-219|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+São Francisco Suites|mh|||Largo de São Francisco 24/26 2|4700-307|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Couteiro|mh|||Rua Nova do Couteiro 188|4705-103|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Casa Augusta 6|mh|||Rua da Cruz de Pedra 157|4700-219|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Micampus Living Braga|mh|||Rua Quinta da Armada 22|4710-340|Braga (São Vítor)||||al
+Sao Marcos Guest House|mh|||Rua de São Marcos 87 1 Direito|4700-328|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+ACM Guest House|mh|||Rua António da Costa Magalhães 44|4700-254|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
+Alojamento Praça do Município|mh|||Praça do Comércio 139 e 140|4700-370|Braga (São Vicente)||||al
+Senat|mh|||Rua do Souto 9|4700-329|União das freguesias de Braga (São José de São Lázaro e São João do Souto)||||al
+Recanto da Muralha|mh|||Largo de São Paulo 13 1 E4|4700-042|União das freguesias de Braga (Maximinos, Sé e Cividade)||||al
