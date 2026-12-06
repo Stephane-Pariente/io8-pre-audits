@@ -40,29 +40,29 @@ Hôtel Novotel Paris Gare de Lyon|h|4|252|2 rue Hector Malot|012||14e|24h|
 Hôtel Courtyard By Marriott Gare de Lyon|h|4|249|209/211 rue de Bercy|012||14c|23c|
 Hôtel Meininger Paris Porte de Vincennes|h|2|249|37 Boulevard Carnot|012||13u|2ez
 Hôtel Novotel Paris Porte de Versailles|h|4|245|4 avenue de la Porte de la Plaine|015||106|1hc|
-Four Seasons Hôtel George V|h|5|244|31 Avenue George V|008||1aw|1js|
+Four Seasons Hôtel George V|h|5|244|31 Avenue George V|008||1aw|1js|p
 25hours Hôtel Terminus Nord|h|4|237|12 boulevard de Denain|010||1dw|1yt|
 Hôtel Campanile Paris la Villette|h|3|208|147-151 avenue de Flandre|019||1hr|25s|
-Hôtel Plaza Athénée|h|5|208|25 avenue Montaigne|008||1a6|1ks|
+Hôtel Plaza Athénée|h|5|208|25 avenue Montaigne|008||1a6|1ks|p
 Hôtel Holiday Inn Paris Gare de l'Est|h|4|207|5 rue du 8 mai 1945|010||1cw|1zw
 Hôtel Mama Shelter Paris West|h|3|207|20 avenue de la Porte de la Plaine|015||zv|1hd|
 Résidence Citadines Paris Saint-Germain-Des-Prés|rt|4|204|53 ter quai des grands augustins|006||177|1uy|
 Hôtel ibis Budget Paris Nord 18e|h|2|203|7-9 impasse Marteau|018||1k0|20v
 Hotel Campanile Paris Bercy Village|h|3|201|17 rue Baron Le Roy|012||11k|27w|
 Hôtel Sofitel le Scribe Paris Opéra|h|5|201|1 rue Scribe|009||1be|1ru|
-The Peninsula Paris|h|5|200|19 avenue Kléber|116||1bi|1hp|
+The Peninsula Paris|h|5|200|19 avenue Kléber|116||1bi|1hp|p
 Hôtel Novotel Paris Centre Gare Montparnasse|h|4|199|17 rue du Cotentin|015||12i|1nq|
 Hôtel Novotel Paris Vaugirard Montparnasse|h|4|198|257 rue de Vaugirard|015||12x|1kk|
 Hôtel ibis Paris Bercy Village|h|3|195|19 place des Vins de France|012||10s|27p
 Auberge Fiap Jean Monnet|ac||192|30 rue Cabanis|014||108|1u6
 Hôtel Marriott Paris Champs-Élysées|h|5|192|70 avenue des Champs-Elysées|008||1bi|1ky|
-Hôtel le Bristol|h|5|189|112 rue du Faubourg Saint-Honoré|008||1bp|1no|
+Hôtel le Bristol|h|5|189|112 rue du Faubourg Saint-Honoré|008||1bp|1no|p
 Résidence Citadines Paris les Halles|rt|4|189|4 rue des innocents|001||18m|1wn|
 Hôtel Mercure Paris Gare Montparnasse|h|4|188|20 rue de la Gaité|014||12u|1q4
 B&B Hotel Paris Nord 18ème|h|4|187|1 impasse Marteau|018||1k0|20v|
 Hotel Moxy Paris Bastille|h|3|185|34 / 36 rue Saint Sabin|011||17u|22w
 Hôtel ibis Styles Paris Meteor Avenue d'Italie|h|3|185|18/20 Avenue d'Italie|013||103|1z2
-Hôtel Mandarin Oriental Lutetia Paris|h|5|184|45 boulevard Raspail|006||160|1r4|
+Hôtel Mandarin Oriental Lutetia Paris|h|5|184|45 boulevard Raspail|006||160|1r4|p
 The Original Boutique Hôtel Maison Montmartre|h|4|184|32 avenue de la Porte de Montmartre|018||1jp|1ti|
 Résidence Adagio Paris XV|rt|3|183|20 rue d'Oradour-sur-Glane|015||10h|1ev|
 Hôtel Mercure Paris Philharmonie la Villette|h|4|182|216 avenue Jean Jaurès|019||1gf|29j|
@@ -79,7 +79,7 @@ Hôtel ibis Styles Paris Gare de l'Est Château Landon|h|3|163|1/3 rue château 
 Hôtel M Social Paris|h|4|163|12 Boulevard Haussmann|009||1bx|1u2|
 Hôtel B&B Paris Porte de la Villette|h|3|162|4 rue Émile Reynaud|019||1k0|27i
 Hôtel So Paris|h|5|162|10 rue Agrippa d'Aubigné|004||15o|20w|
-Hôtel le Meurice|h|5|160|228 rue de Rivoli|001||19w|1rd|
+Hôtel le Meurice|h|5|160|228 rue de Rivoli|001||19w|1rd|p
 Hôtel Prince de Galles|h|5|159|33 Avenue George V|008||1az|1js|
 Hôtel Park Hyatt Paris Vendôme|h|5|156|5 rue de la Paix|002||1aw|1s2|
 Hôtel citizenM Paris Champs-Elysées|h|4|151|128 rue de la Boétie|008||1bh|1l7
@@ -87,7 +87,7 @@ Hôtel Novotel Paris Bercy|h|4|151|85 rue de Bercy|012||12l|25y|
 Hôtel Novotel Paris Porte d'Orléans|h|4|150|15-17-21 boulevard Romain Rolland|014|||
 Hôtel Kimpton Saint-Honoré Paris|h|5|149|27-29 boulevard des Capucines|002||1ba|1s2|
 Hôtel Warwick|h|4|149|5 RUE DE BERRI|008||1bs|1kg
-Le Royal Monceau-Raffles Paris|h|5|149|37 avenue Hoche|008||1cu|1jn|
+Le Royal Monceau-Raffles Paris|h|5|149|37 avenue Hoche|008||1cu|1jn|p
 OKKO Hotels Paris Porte de Versailles|h|4|149|2 rue du colonel Pierre Avia|015||10r|1dh|
 Hôtel Sofitel Paris le Faubourg|h|5|148|15 rue Boissy d'Anglas|008||1as|1pi|
 Résidence Odalys City Paris Xvii|rt|3|148|14 rue Helène et Francois Missoffe|017||1ji|1pl
@@ -119,7 +119,7 @@ Hôtel Holiday Inn Gare de Lyon Bastille|h|4|128|11 rue de Lyon|012||14s|23h
 Hotel Kopster Porte de Versailles|h|4|126|1 Boulevard Victor|015||11z|1d3
 Le Grand Hôtel Cayré|h|4|125|4 boulevard Raspail|007||175|1qn|
 Résidence Adagio Paris 19 Cite de la Musique|rt|4|125|28 Boulevard d'Indochine|019||1fn|2ah|
-Hôtel de Crillon|h|5|124|10 place de la Concorde|008||1ah|1pf|
+Hôtel de Crillon|h|5|124|10 place de la Concorde|008||1ah|1pf|p
 Hôtel Sofitel Arc de Triomphe|h|5|124|14 rue Beaujon|008||1cm|1jx|
 Molitor Hotel & Spa Paris MGallery Collection|h|5|124|13 rue Nungesser et Coli|016||14a|16d|
 Hôtel Canopy By Hilton Paris Eiffel Tower|h|4|123|16 avenue d'Eylau|016|||
@@ -162,10 +162,10 @@ Hôtel Bel Ami|h|5|102|7/11 rue Saint-Benoît|006||16z|1sq
 Hôtel ibis Paris Maine Montparnasse 14ème|h|3|102|160 rue du château|014||115|1py
 Hôtel Voco Paris Montparnasse.|h|4|102|79-81 avenue du Maine|014||12e|1px
 Hôtel Westminster|h|5|102|13 rue de la Paix|002||1b1|1s7
-Hôtel Barrière Fouquet's Paris|h|5|101|46 Avenue George V|008||1bj|1jw|
+Hôtel Barrière Fouquet's Paris|h|5|101|46 Avenue George V|008||1bj|1jw|p
 Hôtel Villa Modigliani|h|4|101|13 rue Delambre|014||13c|1rc|
 Pley Hôtel Paris|h|4|100|214 rue du Faubourg Saint Honoré|008||1cs|1kp
-Shangri-La Hôtel Paris|h|5|100|10 avenue d'Iéna|116||19i|1ho|
+Shangri-La Hôtel Paris|h|5|100|10 avenue d'Iéna|116||19i|1ho|p
 Hôtel Costes|h|5|99|239 rue Saint-Honoré|001||1ab|1rc|
 Hôtel Novotel Suites Paris Expo Porte de Versailles|h|4|99|4 boulevard Brune|014||zh|1ku|
 Résidence Adagio Paris Opéra|rt|4|99|43 Rue de Caumartin|009||1bz|1re|
@@ -242,7 +242,7 @@ Hôtel Astra Opéra|h|4|73|29 rue de Caumartin|009||1bq|1rd|
 Hôtel la Fantaisie|h|5|73|24 rue Cadet|009||1cq|1vn|
 Hôtel Quality Suites Bercy Bibliothèque|h|3|73|15 rue de Tolbiac|013||zy|24c
 Hôtel Villa M|h|4|73|24-30 boulevard Pasteur|015||13j|1n2
-Hôtel Cheval Blanc Paris|h|5|72|8 quai du Louvre|001||184|1v9
+Hôtel Cheval Blanc Paris|h|5|72|8 quai du Louvre|001||184|1v9|p
 Hôtel ibis Paris Place d'Italie 13ème|h|3|72|25 avenue Stephen Pichon|013||10v|1zz
 Hôtel ibis Styles Paris Place d'Italie Butte aux Cailles|h|3|72|22 Rue Barrault|013||zo|1wq
 Hôtel Royal Garden Champs Elysées|h|4|72|218-220 rue du Faubourg Saint-Honoré|008||1ct|1km|
@@ -726,7 +726,7 @@ Hôtel ibis Styles Paris Paris Jardin de la Villette|h|3|40|219 rue de Crimée|0
 Hôtel Kube Paris|h|4|40|1-5 Passage Ruelle|018||1fv|1zv|
 Hôtel la Comtesse|h|4|40|29 avenue de Tourville|007||16r|1lk
 Hôtel la Régence Étoile|h|4|40|24 avenue Carnot|017||1d2|1hl|
-Hôtel la Réserve Paris|h|5|40|42 Avenue Gabriel|008||1b5|1n9|
+Hôtel la Réserve Paris|h|5|40|42 Avenue Gabriel|008||1b5|1n9|p
 Hôtel Lazare Nomade|h|4|40|23 RUE D'ATHENES|009||1df|1r9
 Hôtel le 55 Montparnasse|h|3|40|55 rue de Plaisance|014||114|1oi
 Hôtel le Jardin de Cluny|h|4|40|9 rue du Sommerard|005||15m|1wk
@@ -1709,7 +1709,7 @@ Belfort Hôtel|h||||010||1c2|1ym|o
 Best Western Premier Le Swann|h|4|||008||1dy|1pb|o
 Bloum|h||||009||1d2|1up|o
 Briard|h||||018||1hk|218|o
-Bvlgari|h||||008||1ar|1k0|o
+Bvlgari|h||||008||1ar|1k0|op
 Café hôtel de Limoges|h||||013||10o|1zo|o
 Campanile|h|3|||014||11c|1q6|o
 Carladez Cambronne|h|3|||015||13h|1kg|o

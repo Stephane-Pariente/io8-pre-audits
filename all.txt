@@ -7515,29 +7515,29 @@ Hôtel Novotel Paris Gare de Lyon|h|4|252|2 rue Hector Malot|012||14e|24h|
 Hôtel Courtyard By Marriott Gare de Lyon|h|4|249|209/211 rue de Bercy|012||14c|23c|
 Hôtel Meininger Paris Porte de Vincennes|h|2|249|37 Boulevard Carnot|012||13u|2ez
 Hôtel Novotel Paris Porte de Versailles|h|4|245|4 avenue de la Porte de la Plaine|015||106|1hc|
-Four Seasons Hôtel George V|h|5|244|31 Avenue George V|008||1aw|1js|
+Four Seasons Hôtel George V|h|5|244|31 Avenue George V|008||1aw|1js|p
 25hours Hôtel Terminus Nord|h|4|237|12 boulevard de Denain|010||1dw|1yt|
 Hôtel Campanile Paris la Villette|h|3|208|147-151 avenue de Flandre|019||1hr|25s|
-Hôtel Plaza Athénée|h|5|208|25 avenue Montaigne|008||1a6|1ks|
+Hôtel Plaza Athénée|h|5|208|25 avenue Montaigne|008||1a6|1ks|p
 Hôtel Holiday Inn Paris Gare de l'Est|h|4|207|5 rue du 8 mai 1945|010||1cw|1zw
 Hôtel Mama Shelter Paris West|h|3|207|20 avenue de la Porte de la Plaine|015||zv|1hd|
 Résidence Citadines Paris Saint-Germain-Des-Prés|rt|4|204|53 ter quai des grands augustins|006||177|1uy|
 Hôtel ibis Budget Paris Nord 18e|h|2|203|7-9 impasse Marteau|018||1k0|20v
 Hotel Campanile Paris Bercy Village|h|3|201|17 rue Baron Le Roy|012||11k|27w|
 Hôtel Sofitel le Scribe Paris Opéra|h|5|201|1 rue Scribe|009||1be|1ru|
-The Peninsula Paris|h|5|200|19 avenue Kléber|116||1bi|1hp|
+The Peninsula Paris|h|5|200|19 avenue Kléber|116||1bi|1hp|p
 Hôtel Novotel Paris Centre Gare Montparnasse|h|4|199|17 rue du Cotentin|015||12i|1nq|
 Hôtel Novotel Paris Vaugirard Montparnasse|h|4|198|257 rue de Vaugirard|015||12x|1kk|
 Hôtel ibis Paris Bercy Village|h|3|195|19 place des Vins de France|012||10s|27p
 Auberge Fiap Jean Monnet|ac||192|30 rue Cabanis|014||108|1u6
 Hôtel Marriott Paris Champs-Élysées|h|5|192|70 avenue des Champs-Elysées|008||1bi|1ky|
-Hôtel le Bristol|h|5|189|112 rue du Faubourg Saint-Honoré|008||1bp|1no|
+Hôtel le Bristol|h|5|189|112 rue du Faubourg Saint-Honoré|008||1bp|1no|p
 Résidence Citadines Paris les Halles|rt|4|189|4 rue des innocents|001||18m|1wn|
 Hôtel Mercure Paris Gare Montparnasse|h|4|188|20 rue de la Gaité|014||12u|1q4
 B&B Hotel Paris Nord 18ème|h|4|187|1 impasse Marteau|018||1k0|20v|
 Hotel Moxy Paris Bastille|h|3|185|34 / 36 rue Saint Sabin|011||17u|22w
 Hôtel ibis Styles Paris Meteor Avenue d'Italie|h|3|185|18/20 Avenue d'Italie|013||103|1z2
-Hôtel Mandarin Oriental Lutetia Paris|h|5|184|45 boulevard Raspail|006||160|1r4|
+Hôtel Mandarin Oriental Lutetia Paris|h|5|184|45 boulevard Raspail|006||160|1r4|p
 The Original Boutique Hôtel Maison Montmartre|h|4|184|32 avenue de la Porte de Montmartre|018||1jp|1ti|
 Résidence Adagio Paris XV|rt|3|183|20 rue d'Oradour-sur-Glane|015||10h|1ev|
 Hôtel Mercure Paris Philharmonie la Villette|h|4|182|216 avenue Jean Jaurès|019||1gf|29j|
@@ -7554,7 +7554,7 @@ Hôtel ibis Styles Paris Gare de l'Est Château Landon|h|3|163|1/3 rue château 
 Hôtel M Social Paris|h|4|163|12 Boulevard Haussmann|009||1bx|1u2|
 Hôtel B&B Paris Porte de la Villette|h|3|162|4 rue Émile Reynaud|019||1k0|27i
 Hôtel So Paris|h|5|162|10 rue Agrippa d'Aubigné|004||15o|20w|
-Hôtel le Meurice|h|5|160|228 rue de Rivoli|001||19w|1rd|
+Hôtel le Meurice|h|5|160|228 rue de Rivoli|001||19w|1rd|p
 Hôtel Prince de Galles|h|5|159|33 Avenue George V|008||1az|1js|
 Hôtel Park Hyatt Paris Vendôme|h|5|156|5 rue de la Paix|002||1aw|1s2|
 Hôtel citizenM Paris Champs-Elysées|h|4|151|128 rue de la Boétie|008||1bh|1l7
@@ -7562,7 +7562,7 @@ Hôtel Novotel Paris Bercy|h|4|151|85 rue de Bercy|012||12l|25y|
 Hôtel Novotel Paris Porte d'Orléans|h|4|150|15-17-21 boulevard Romain Rolland|014|||
 Hôtel Kimpton Saint-Honoré Paris|h|5|149|27-29 boulevard des Capucines|002||1ba|1s2|
 Hôtel Warwick|h|4|149|5 RUE DE BERRI|008||1bs|1kg
-Le Royal Monceau-Raffles Paris|h|5|149|37 avenue Hoche|008||1cu|1jn|
+Le Royal Monceau-Raffles Paris|h|5|149|37 avenue Hoche|008||1cu|1jn|p
 OKKO Hotels Paris Porte de Versailles|h|4|149|2 rue du colonel Pierre Avia|015||10r|1dh|
 Hôtel Sofitel Paris le Faubourg|h|5|148|15 rue Boissy d'Anglas|008||1as|1pi|
 Résidence Odalys City Paris Xvii|rt|3|148|14 rue Helène et Francois Missoffe|017||1ji|1pl
@@ -7594,7 +7594,7 @@ Hôtel Holiday Inn Gare de Lyon Bastille|h|4|128|11 rue de Lyon|012||14s|23h
 Hotel Kopster Porte de Versailles|h|4|126|1 Boulevard Victor|015||11z|1d3
 Le Grand Hôtel Cayré|h|4|125|4 boulevard Raspail|007||175|1qn|
 Résidence Adagio Paris 19 Cite de la Musique|rt|4|125|28 Boulevard d'Indochine|019||1fn|2ah|
-Hôtel de Crillon|h|5|124|10 place de la Concorde|008||1ah|1pf|
+Hôtel de Crillon|h|5|124|10 place de la Concorde|008||1ah|1pf|p
 Hôtel Sofitel Arc de Triomphe|h|5|124|14 rue Beaujon|008||1cm|1jx|
 Molitor Hotel & Spa Paris MGallery Collection|h|5|124|13 rue Nungesser et Coli|016||14a|16d|
 Hôtel Canopy By Hilton Paris Eiffel Tower|h|4|123|16 avenue d'Eylau|016|||
@@ -7637,10 +7637,10 @@ Hôtel Bel Ami|h|5|102|7/11 rue Saint-Benoît|006||16z|1sq
 Hôtel ibis Paris Maine Montparnasse 14ème|h|3|102|160 rue du château|014||115|1py
 Hôtel Voco Paris Montparnasse.|h|4|102|79-81 avenue du Maine|014||12e|1px
 Hôtel Westminster|h|5|102|13 rue de la Paix|002||1b1|1s7
-Hôtel Barrière Fouquet's Paris|h|5|101|46 Avenue George V|008||1bj|1jw|
+Hôtel Barrière Fouquet's Paris|h|5|101|46 Avenue George V|008||1bj|1jw|p
 Hôtel Villa Modigliani|h|4|101|13 rue Delambre|014||13c|1rc|
 Pley Hôtel Paris|h|4|100|214 rue du Faubourg Saint Honoré|008||1cs|1kp
-Shangri-La Hôtel Paris|h|5|100|10 avenue d'Iéna|116||19i|1ho|
+Shangri-La Hôtel Paris|h|5|100|10 avenue d'Iéna|116||19i|1ho|p
 Hôtel Costes|h|5|99|239 rue Saint-Honoré|001||1ab|1rc|
 Hôtel Novotel Suites Paris Expo Porte de Versailles|h|4|99|4 boulevard Brune|014||zh|1ku|
 Résidence Adagio Paris Opéra|rt|4|99|43 Rue de Caumartin|009||1bz|1re|
@@ -7717,7 +7717,7 @@ Hôtel Astra Opéra|h|4|73|29 rue de Caumartin|009||1bq|1rd|
 Hôtel la Fantaisie|h|5|73|24 rue Cadet|009||1cq|1vn|
 Hôtel Quality Suites Bercy Bibliothèque|h|3|73|15 rue de Tolbiac|013||zy|24c
 Hôtel Villa M|h|4|73|24-30 boulevard Pasteur|015||13j|1n2
-Hôtel Cheval Blanc Paris|h|5|72|8 quai du Louvre|001||184|1v9
+Hôtel Cheval Blanc Paris|h|5|72|8 quai du Louvre|001||184|1v9|p
 Hôtel ibis Paris Place d'Italie 13ème|h|3|72|25 avenue Stephen Pichon|013||10v|1zz
 Hôtel ibis Styles Paris Place d'Italie Butte aux Cailles|h|3|72|22 Rue Barrault|013||zo|1wq
 Hôtel Royal Garden Champs Elysées|h|4|72|218-220 rue du Faubourg Saint-Honoré|008||1ct|1km|
@@ -8201,7 +8201,7 @@ Hôtel ibis Styles Paris Paris Jardin de la Villette|h|3|40|219 rue de Crimée|0
 Hôtel Kube Paris|h|4|40|1-5 Passage Ruelle|018||1fv|1zv|
 Hôtel la Comtesse|h|4|40|29 avenue de Tourville|007||16r|1lk
 Hôtel la Régence Étoile|h|4|40|24 avenue Carnot|017||1d2|1hl|
-Hôtel la Réserve Paris|h|5|40|42 Avenue Gabriel|008||1b5|1n9|
+Hôtel la Réserve Paris|h|5|40|42 Avenue Gabriel|008||1b5|1n9|p
 Hôtel Lazare Nomade|h|4|40|23 RUE D'ATHENES|009||1df|1r9
 Hôtel le 55 Montparnasse|h|3|40|55 rue de Plaisance|014||114|1oi
 Hôtel le Jardin de Cluny|h|4|40|9 rue du Sommerard|005||15m|1wk
@@ -9184,7 +9184,7 @@ Belfort Hôtel|h||||010||1c2|1ym|o
 Best Western Premier Le Swann|h|4|||008||1dy|1pb|o
 Bloum|h||||009||1d2|1up|o
 Briard|h||||018||1hk|218|o
-Bvlgari|h||||008||1ar|1k0|o
+Bvlgari|h||||008||1ar|1k0|op
 Café hôtel de Limoges|h||||013||10o|1zo|o
 Campanile|h|3|||014||11c|1q6|o
 Carladez Cambronne|h|3|||015||13h|1kg|o
@@ -12929,7 +12929,7 @@ Quinta do Lagar - Apartamento 1|mr|||Zona Quinta do Lagar- Ilha da Madeira  Apar
 Albufeira Ocean Apartment 3|ap|||Largo de Camões 1 2 3-O|8200-062|Albufeira e Olhos de Água|1fp|1v1|m|al
 Casa Matos|ap|||Travessa Carlos Porfírio 16 rc direito|8200-291|Albufeira e Olhos de Água|1ko|23m|m|al
 @f06029|43.4|6.8|fr|Cannes
-Hôtel Martinez|h|5|410|73 Boulevard de la Croisette|06400||152|1s2
+Hôtel Martinez|h|5|410|73 Boulevard de la Croisette|06400||152|1s2|p
 Hôtel Carlton Cannes, A Regent Hotel|h|5|369|58 boulevard de La Croisette|06400||15h|1r3
 Hôtel Barrière le Majestic|h|5|349|10 Boulevard de la Croisette|06400||15x|1p3
 Hôtel Jw Marriott Cannes|h|5|262|50 boulevard de la Croisette|06400||15n|1ql
@@ -15346,17 +15346,17 @@ Résidence Écrin Blanc|rt|4|67|1380 route des Eaux Vives|73120||1ny|1wf
 Hôtel Alpes Hotel du Pralong|h|5|64|Route de l'Altiport|73120||1jr|1to
 Hôtel le Carlina|h|5|61|180 rue de Bellecote|73120||1na|1td|
 Hôtel Écrin Blanc Courchevel|h|4|60|1380 route des Eaux Vives|73120||1ny|1wf|
-L'apogée Courchevel|h|5|56|Rue du jardin alpin|73120||1lx|1sy
+L'apogée Courchevel|h|5|56|Rue du jardin alpin|73120||1lx|1sy|p
 Hôtel Rosewood Courchevel le Jardin Alpin|h|5|51|38 sentier du jardin alpin|73120||1mi|1t8
-Hôtel les Airelles|h|5|48|Jardin Alpin|73120||1lx|1sy
+Hôtel les Airelles|h|5|48|Jardin Alpin|73120||1lx|1sy|p
 Crystal Hôtel Courchevel|h|3|44|ROUTE DE L'ALTIPORT|73120||1jr|1to
 Hôtel le Portetta|h|4|44|Rue des Marquis|73120||1of|1yc
-Hôtel Fouquet's Courchevel|h|5|42|422 rue de Bellecôte|73120||1my|1tt|
+Hôtel Fouquet's Courchevel|h|5|42|422 rue de Bellecôte|73120||1my|1tt|p
 Hôtel le Chabichou|h|5|41|RUE DES CHENUS|73120||1o2|1rj
 Hôtel les Sherpas|h|4|39|779 rue du jardin alpin|73120||1ln|1sz
-Le K2 Palace|h|5|39|238 rue des Clarines|73120||1my|1uc|
+Le K2 Palace|h|5|39|238 rue des Clarines|73120||1my|1uc|p
 Résidence Pierre & Vacances Premium les Chalets du Forum|rt|4|38|1 rue du Plantret|73120||1nt|1se
-Cheval Blanc Courchevel|h|5|36|Le Jardin Alpin|73120||1lx|1sy|
+Cheval Blanc Courchevel|h|5|36|Le Jardin Alpin|73120||1lx|1sy|p
 Hôtel la Sivolière|h|5|35|444 rue des Chenus|73120||1o6|1rc|
 Le Grand Hôtel de Courchevel|h|5|34|Rue Park City|73120||1ns|1sa
 Hôtel Blanche Neige|h|3|33|Lieu-Dit 1650|73120|||
@@ -15482,7 +15482,7 @@ Hôtel Ambassadeur Antibes Juan-Les-Pins|h|4|221|50 Chemin des sables|06160||1ar
 Hôtel Thalazur Antibes|h|4|162|770 chemin des moyennes bréguières|06160||1fx|1bp
 Résidence Residéal Antibes|rt|4|131|100 Rue Line Renaud, Loulou Gasté|06600||1gt|1ou|
 Résidence Zenitude le Maestria|rt|3|113|664 Rue des Trois Moulins|06600||1ki|1c8|
-Hôtel du Cap-Eden-Roc|h|5|111|Boulevard John Fitzgerald Kennedy|06160||15r|1qf
+Hôtel du Cap-Eden-Roc|h|5|111|Boulevard John Fitzgerald Kennedy|06160||15r|1qf|p
 Résidence Appart'hôtel Odalys Olympe|rt|3|101|670 1ère avenue|06600||1jm|1hm|
 Soblue Hôtel|h|3|95|600 avenue Georges Bizet|06160||1al|1np
 Résidence Lagrange Appart'hotel les Jardins d'Olympie|rt|4|94|180 voie Marie Fischer|06600||1jf|1f5|
@@ -18418,14 +18418,14 @@ Résidence Pierre & Vacances Eden Parc|rt|2|104|13 chemin des Amoureux|83990||19
 Hôtel Ventura Tapestry Saint Tropez|rt|4|95|1 chemin des amoureux|83990||1ao|11h
 Hôtel de Paris Saint-Tropez|h|5|90|Place de la Croix de Fer|83990||1b3|11x
 Hôtel Byblos|h|5|87|20 Avenue Paul Signac|83990||1bc|140
-Château de la Messardière|h|5|86|2 route de tahiti|83990||19y|yw
+Château de la Messardière|h|5|86|2 route de tahiti|83990||19y|yw|p
 Hôtel la Mandarine|h|5|44|Chemin de la Belle Isnarde|83990||18x|15n
 Hôtel des Lices|h|4|41|10 avenue Augustin Grangeon|83990||1au|133|
 Hôtel Mas Bellevue|h|4|41|Route de Tahiti|83990||18g|11z
 Hôtel Sezz|h|5|37|151 route de Salins|83990||19h|1b8
 Résidence Maéva Amandine|rt|3|35|13 chemin des Amoureux|83990||19x|11o
 Hôtel Lou Pinet|h|5|34|70 chemin du pinet|83990||18w|17s
-Hôtel Cheval Blanc Saint-Tropez|h|5|33|Plage de La Bouillabaisse|83990||19n|ys
+Hôtel Cheval Blanc Saint-Tropez|h|5|33|Plage de La Bouillabaisse|83990||19n|ys|p
 Hôtel Lou Cagnard|h|4|33|30 avenue paul roussel|83990||1ap|12i|
 Hôtel le Yaca|h|5|32|1 boulevard d'Aumale|83990||1bx|138
 Hôtel Bastide du Port|h|4|29|73 avenue Général Leclerc|83990||1ae|100
@@ -18595,7 +18595,7 @@ Hôtel l'Arboisie|h|4|69|483 route du Gollet|74120||188|1r7
 Hôtel les Fermes de Marie|h|5|67|163 Chemin de la riante colline|74120||172|1mh|
 Résidence les Loges Blanches|rt|4|61|500 route de la Plaine|74120||19j|1po|
 Résidence Mamie Megève|rt|4|60|725 route du gollet|74120||18a|1rp|
-Four Seasons Resort Megève|h|5|55|373 Chemin des Follières|74120||150|1vc
+Four Seasons Resort Megève|h|5|55|373 Chemin des Follières|74120||150|1vc|p
 Hôtel le Fer à Cheval|h|5|53|36 Route du Crêt|74120||18f|1px|
 Hôtel le Lodge Park|h|5|49|100 RUE D'ARLY|74120||17x|1og|
 Hôtel & Spa le M de Megève|h|5|42|15 route de Rochebrune|74120||172|1o7|
@@ -25690,7 +25690,7 @@ Village Club *** Miléade du Mont-Dore|vv|||Route du Sancy|63240||19i|1nd||dt
 @f74119|46.2|6.4|fr|Évian-les-Bains
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Evian-Les-Bains By Leonardo Hotels|h|4|170|53 quai Paul Léger|74500||1jy|1j0|
-Hôtel Royal - Evian Resort|h|5|150|13 Avenue des Mateirons|74500||1ii|1ha
+Hôtel Royal - Evian Resort|h|5|150|13 Avenue des Mateirons|74500||1ii|1ha|p
 Résidence les Terrasses du Lac|rt|3|94|8 bis route de l'Horloge|74500||1hy|1d5|
 Résidence Odalys les Chalets d'Évian|rt|3|94|Impasse du Tir aux Pigeons|74500||1gm|1hq
 Auberge Ethic Etapes Côté Lac Evian|ac||68|535 Avenue de Neuvecelle|74500||1jg|1hu
@@ -29073,7 +29073,7 @@ Camping les Fruitiers|cp|3||8 rue Pierre Latécoère|65200||23c|17e|m
 Hôtel (nom non renseigné)|h||||65200||21e|15t|mo
 @f97701|17.7|-63.0|fr|Saint-Barthélemy
 Hôtel Rosewood le Guanahani St Barth|h|5|66|Grand Cul de Sac|97133||1li|1iv
-Cheval Blanc St-Barth Isle de France|h|5|61|Plage des Flamands|97133||1ob|13o
+Cheval Blanc St-Barth Isle de France|h|5|61|Plage des Flamands|97133||1ob|13o|p
 Hôtel Christopher|h|5|48|Pointe Milou|97133||1ni|1f7
 Le Barthélemy Hôtel & Spa|h|5|46|Baie de Grand cul de sac|97133||1lf|1iq
 Hôtel Manapany|h|5|43|Anse des Cayes|97133||1n1|16n
@@ -29306,7 +29306,7 @@ Hôtel Restaurant KYRIAD Tarbes - Bastillac|h||||65000||xu|13r|o
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Ferme d'Augustin|h|4|48|Route de Tahiti|83350||1x6|18z
 Hôtel Villa Marie|h|5|45|1100 chemin Val de Rian|83350||1w7|12z
-Hôtel la Réserve Ramatuelle|h|5|40|Chemin de la Quessine|83350||1hf|14z
+Hôtel la Réserve Ramatuelle|h|5|40|Chemin de la Quessine|83350||1hf|14z|p
 Hôtel Storia Ramatuelle|h|4|31|2159 Route de l'Escalet|83350||1h7|12a
 Hôtel Saint-André|h|3|30|418 allée de la mer|83350||1w5|1a2
 Hôtel la Garbine|h|4|29|Route De Tahiti|83350||1x6|18z
@@ -30774,7 +30774,7 @@ Alpage & Spa|h|3||Sainte Marie 356 Grand Rue|05560||1hw|1gm||dt
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Jardins d'Azur|rt|4|92|1167 CHEMIN DE LA SINE|06140||vn|1g7
 Hotel la Vague de Saint Paul|h|4|50|Chemin des salettes|06140||ud|1kp
-Château Saint-Martin & Spa|h|5|47|2490 Avenue des Templiers|06140||10a|1l7
+Château Saint-Martin & Spa|h|5|47|2490 Avenue des Templiers|06140||10a|1l7|p
 Hôtel Mas de Vence|h|3|41|539 avenue Emile Hugues|06140||xa|1n2|
 Hôtel Restaurant le Floréal|h|3|41|440 avenue Rhin et Danube|06140||yk|1jw|
 Hôtel Restaurant & Spa Cantemerle|h|4|33|258 chemin de cantemerle|06140||w7|1pb|
@@ -38374,7 +38374,7 @@ Pierre et Vacances|h|||Avenue de l'Ange Gardien 130|06230||so|y8|o
 Saint-Michel|h||||06230||w2|z3|o
 @f84050|43.8|5.0|fr|Gordes
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
-Les Airelles la Bastide de Gordes|h|5|41|Rue de la Combe|84220||v8|1j2|
+Les Airelles la Bastide de Gordes|h|5|41|Rue de la Combe|84220||v8|1j2|p
 Hôtel les Bories & Spa|h|5|34|Route de l'abbaye de Senanque|84220||zt|1g7|
 Auberge de Carcarille|h|3|20|Les gervais|84220|||
 Hôtel le Mas de la Senancole|h|3|20|Hameau les Imberts|84220|||
@@ -44249,7 +44249,7 @@ Hôtel de Strasbourg|h||||93600||ze|1gw|o
 Uncle sultan home|ap||||93600||172|1iy|mo
 @f40097|43.5|-0.5|fr|Eugénie-les-Bains
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
-Hôtel les Prés d'Eugénie - Maison Guérard|h|5|45|334 rue René Vielle|40320||1ic|xs|
+Hôtel les Prés d'Eugénie - Maison Guérard|h|5|45|334 rue René Vielle|40320||1ic|xs|p
 Hôtel la Maison Rose|h|3|36|Avenue des Thermes|40320||1iu|xt|
 Hôtel le Relais des Champs|h|3|30|339 Route Nicolas|40320||1jj|x7
 Hôtel le Clos Nicolas|h|3|29|475 route de nicolas|40320||1jo|x0|
@@ -44678,7 +44678,7 @@ Le Sousmont|mh|||66 rue Maurice Berteaux le SOUSMONT|41110||1an|1c7||dt
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Delcloy|h|3|102|3 avenue Jean Monnet|06230||1gf|119
 Hôtel Royal Riviera|h|5|94|3 avenue Jean Monnet|06230||1gf|119
-Grand-Hôtel du Cap-Ferrat Four Seasons|h|5|74|71 Boulevard Du Général De Gaulle|06230||1f1|yw
+Grand-Hôtel du Cap-Ferrat Four Seasons|h|5|74|71 Boulevard Du Général De Gaulle|06230||1f1|yw|p
 Hôtel la Villa Cap Ferrat|h|4|22|49 avenue denis semeria|06230||1h7|106
 Hôtel Brise Marine|h|3|16|58 avenue jean mermoz|06230||1g2|12j|
 Grand Hôtel du Cap Ferrat|h|5|49||06230||1d6|10i|o
@@ -59851,7 +59851,7 @@ Camping à la ferme La Carral|cp||||24220||126|1gh||dt
 @f13080|43.5|5.3|fr|Le Puy-Sainte-Réparade
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Château de Fonscolombe|h|5|50|Route de Saint Canadet|13610||146|16b
-Villa la Coste|h|5|28|2750 route de la Cride|13610||11j|y8
+Villa la Coste|h|5|28|2750 route de la Cride|13610||11j|y8|p
 Camping Messidor|cp|3||70 montée du Château d'Eau|13610||146|18u|m
 Camping naturiste Messidor|cp|3||70 Montée Du Château d'Eau|13610||13x|179||dt
 Hôtel Château de Fonscolombe|h|5||Route de Saint Canadet - CD13|13610||12z|1ak||dt
@@ -72008,7 +72008,7 @@ Gîte de groupe - La Bréhannière|ac|||2012 Route De Saussay|72450||1aq|on||dt
 Gîte de groupe - La Tannerie|ac|||2006 route de Saussay|72450||1bc|p6||dt
 Gîte Le Cormier|ac|||Le Cormier|72450||171|xw||dt
 @f33274|44.6|-0.7|fr|Martillac
-Hôtel les Sources de Caudalie|h|5|62|Chemin de Smith Haut Lafitte|33650||10g|13p|
+Hôtel les Sources de Caudalie|h|5|62|Chemin de Smith Haut Lafitte|33650||10g|13p|p
 @xcrecylachapelle77|0|0|fr|Crecy-La-Chapelle
 Hôtel les Suites Domaine de Crecy|h|3|33|Route de Guerard|77580|||
 Camping Country Park|cp|4||Route de Serbonne|77580||agy3|ml7|m
@@ -74443,7 +74443,7 @@ Neige d'écume|ap||||29242||18i|uo|mo
 Le Rocher des Abeilles|h|3|13|963 Route de Cereste|84750||17c|1d3
 @f51119|48.9|3.8|fr|Champillon
 #dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
-Le Royal Champagne Hotel & Spa|h|5|47|9 rue de la République|51160||1fx|1co
+Le Royal Champagne Hotel & Spa|h|5|47|9 rue de la République|51160||1fx|1co|p
 Royal Champagne Hotel & Spa|h|5||9 rue de la République|51160||1h5|1d4||dt
 @f97106|16.0|-61.9|fr|Bouillante
 Les Galets Rouges Lodges & Spa|h|4|23|RUE DE L'ABBE|97125||15k|yt
