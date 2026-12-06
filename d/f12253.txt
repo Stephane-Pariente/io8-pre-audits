@@ -1,3 +1,8 @@
 @f12253|44.0|2.6|fr|Salles-Curan
 Hôtel Gaubert|h|2|17|Lieu-dit Saint-Martin des Faux|12410||1d5|127
 Hôtel aux Berges de Pareloup|h|2|11|Saint Martin des Faux|12410||1d5|127
+Camping Beau-Rivage du Lac de Pareloup|cp|4||Route des vernhes|12410||1lf|1dr|m
+Camping Parc du Charouzech|cp|4||Lac de Pareloup|12410||1f8|1ft|m
+Camping de la Presqu'île|cp|2||Le Mas Atche|12410||1j5|14c|m
+Camping le Touring|cp|2||20 route de saint-martin|12410||1h5|1cf|m
+Camping les Genêts|cp|5||Lac de Pareloup|12410||1f8|1ft|m

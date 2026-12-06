@@ -2,3 +2,12 @@
 Hôtel-Restaurant & Spa la Robéyère|h|4|40|Quartier Robéyère|05200|||
 Hôtel Restaurant le Lac|h|3|36|7 avenue du Lac|05200||15s|1eo
 Hôtel de la Mairie|h|3|29|Place Barthelon|05200||19l|1if
+Hôtel du tourisme|h||||05200||19z|1iu
+Camping de la Clapière|cp|4||Avenue du lac|05200||15z|1e7|m
+Camping de la Vieille Ferme|cp|4||6 chemin sous le roc|05200||16x|1fs|m
+Camping du Club Nautique Alpin Serre Ponçon|cp|3||Chemin de Chadenas|05200||16h|1cm|m
+Camping la Madeleine|cp|1||La Madeleine|05200||16x|1kz|m
+Camping la Tour|cp|2||Route de la Madeleine|05200||16x|1kz|m
+Camping les Esparons|cp|2||Route de la madeleine|05200||16x|1kz|m
+Camping les Grillons|cp|3||Lieu-Dit La Madeleine|05200||16x|1kz|m
+Le Nid des Fauvettes|ap|||Allée des Fauvettes 2|05200||19y|1gh|m

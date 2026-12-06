@@ -1,3 +1,7 @@
 @f40001|43.6|-0.4|fr|Aire-sur-l'Adour
 N'atura Hôtel|h|2|31|28 Avenue du 4 Septembre|40800||t1|134
 Hôtel Restaurant les Platanes|h|2|9|2/4 place de la liberté|40800||t0|12s
+Au passage de l'Adour|mh|||Rue Césaire Daugé 30|40800||sp|110
+La Maison des Pèlerins|mh|||Rue du Général Labat 4|40800||s1|11i
+Auberge de jeunesse (nom non renseigné)|ah||||40800||rm|10y|m
+Camping les Ombrages de l'Adour|cp|2||10 rue des graviers|40800||sh|13t|m

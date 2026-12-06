@@ -12,3 +12,8 @@ Hôtel Lou Paradou|h|3|30|Route de Valensole|04800||1d6|1kz
 Hôtel Restaurant Spa les Colonnes|h|2|30|8 avenue des Marronniers|04800||180|1fj
 Hôtel les Alpes|h|3|26|19 avenue des alpes|04800||183|1ek
 Appart Hotel le Moulin du Verdon|h|2|17|272 avenue du verdon|04800||17d|1gv
+Camping Regain|cp|3||Route de Saint-Pierre|04800||15k|1f0|m
+Camping Verdon Parc|cp|5||Chemin de la Paludette|04800||163|1i2|m
+Camping la Pinède|cp|4||Route de Saint Pierre|04800||15k|1f0|m
+Camping le Verseau|cp|4||113 chemin gaspard de besse|04800||167|1em|m
+Village de Vacances Club Domaine de Château Laval|vv|3||Route de Valensole|04800||1d6|1kz|m

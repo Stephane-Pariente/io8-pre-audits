@@ -8,3 +8,355 @@ Résidence Villa Del Re|rt|2|11|1 LE MOULIN D'ANGIBAUD|17630||1e0|19z
 Résidence le Clos du Phare Bleu|rt|2|9|18 rue Grandmaison|17630||1fd|1bb
 Hôtel Hippocampe|h|2|8|16 rue du Château des Mauléons|17630||1gc|1bu
 Résidence le Clos des Flots|rt|2|7|4 AVENUE DU 8 MAI|17630||1f5|1bf
+Bâbord|mh||1|Rue Volcy Fèvre 32|17630||1gk|1b2
+La Cabine|mh||1|Avenue des Vieux Moulins 36|17630||1fi|1a8
+La Petite Ancre|mh||1|Rue des Barbotins 22|17630||1et|1e3
+Le Grain de Sable|mh||1|Rue Volcy Fèvre 32|17630||1gl|1b2
+Le Petit Navire|mh||1|Rue Volcy Fèvre 32|17630||1gl|1b1
+Les Amarres|mh||1|Avenue des Vieux Moulins 36|17630||1fn|1ad
+Les Baigneuses|mh||1|Avenue des Vieux Moulins 36|17630||1fj|1a8
+Les Bouées|mh||1|Avenue des Vieux Moulins 36|17630||1fk|1a8
+Les Embruns|mh||1|Avenue des Vieux Moulins 36|17630||1fi|1a9
+Tribord|mh||1|Rue Volcy Fèvre 32|17630||1gk|1b2
+Le Môle|h|||Cours Félix Faure 2|17630||1gc|1cq
+Appartement touristique (nom non renseigné)|ap||9|Rue des Tamaris 13|17630||1en|1cf|m
+Appartement touristique (nom non renseigné)|ap||6|Rue de la Garenne 3|17630||1gb|1a8|m
+Appartement touristique (nom non renseigné)|ap||6|Rue Camille Magué 32|17630||1fw|1c0|m
+Appartement touristique (nom non renseigné)|ap||6|Chemin des Pouzereaux 10|17630||1f8|1fi|m
+Villa Grenadine|ap||6|Rue de la Touche 8ter|17630||1gs|19t|m
+Villa Majorelle|ap||6|Ruelle des Moulins 2|17630||1fd|1e2|m
+Appartement touristique (nom non renseigné)|ap||5|Rue de la Petite Touche 2bis|17630||1gm|18r|m
+Appartement touristique (nom non renseigné)|ap||5|Rue du Moulin des Sables 17|17630||1g5|19a|m
+Appartement touristique (nom non renseigné)|ap||5|Rue du Moulin des Sables 11|17630||1g1|19h|m
+Appartement touristique (nom non renseigné)|ap||5|Route du Fort de la Prée|17630||1cc|1n4|m
+Citronnelle|ap||5|Rue Jean Henry-Laîné 8|17630||1fy|1d0|m
+Erato|ap||5|Rue de la Touche 26|17630||1gu|193|m
+Grand Ciel|ap||5|Rue du Peux Griffard 9|17630||1ew|1dl|m
+La Maison du Bonheur|ap||5|Rue Jean Henry-Laîné 6|17630||1fy|1cz|m
+Le Clos Charly|ap||5|Rue Volcy Fèvre 41|17630||1gl|1ap|m
+Le Clos de la Corderie|ap||5|Rue de la Corderie 2|17630||1fz|1db|m
+Le Huit en Ré|ap||5|Chemin du Chiron Jaunet 8|17630||1gx|18o|m
+Ma Lucarne en Ré|ap||5|Rue de Bellevue 9|17630||1f6|1f9|m
+Pivoine|ap||5|Rue du Bois 8|17630||1eq|1cf|m
+Puits Charraud|ap||5|Rue du Puits Charraud 1bis|17630||1fj|1bm|m
+Villa Andréa|ap||5|Clos de l'Airmorin 15a|17630||1fd|1ca|m
+Villa Bellevue|ap||5|Rue de Bellevue 12ter|17630||1ex|1fa|m
+Villa Cali|ap||5|Impasse du Platin 2|17630||1h2|19z|m
+Villa La Grainetière|ap||5|Rue de la Grainetière 11|17630||1gf|17p|m
+Villa Nola|ap||5|Rue de la Garenne 11|17630||1gf|1am|m
+Villa Palm Tree|ap||5|Chemin des Fontaines à Dieu 6|17630||1fd|1a6|m
+Villa Saint-Nicolas|ap||5|Rue Saint-Nicolas 2bis|17630||1gk|1aw|m
+Villa Sylvabelle|ap||5|Rue du Fond de Coquereau 11bis|17630||1gx|19d|m
+Villa SéRéna|ap||5|Rue du Cimetière des Protestants 1|17630||1f6|1cc|m
+Villa Yokah|ap||5|Chemin du Gros Moulin 19b|17630||1f0|1eq|m
+Villa du Marché|ap||5|Square du 11 Novembre 7|17630||1g8|1c6|m
+Anabel|ap||4|Rue de la Touche 25bis|17630||1gq|19e|m
+Appartement touristique (nom non renseigné)|ap||4|Raize des Tremieres 2|17630||1go|19o|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Clos Armelle 11|17630||1i0|19t|m
+Appartement touristique (nom non renseigné)|ap||4|Raize du Fond de Coquereau 1|17630||1h2|19k|m
+Appartement touristique (nom non renseigné)|ap||4|Chemin de la Garenne 2b|17630||1g7|19x|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Moulin des Sables 2|17630||1fy|1a4|m
+Appartement touristique (nom non renseigné)|ap||4|Chemin du Moulin Blanc 8|17630||1fo|19s|m
+Appartement touristique (nom non renseigné)|ap||4|Rue des Lauriers 8|17630||1gc|1aq|m
+Appartement touristique (nom non renseigné)|ap||4|Rue des Glandiers 7|17630||1fr|1b4|m
+Appartement touristique (nom non renseigné)|ap||4|Avenue des Vieux Moulins 72|17630||1f8|1b3|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Puits Charraud 4|17630||1fo|1bo|m
+Appartement touristique (nom non renseigné)|ap||4|Rue Grand'Maison 3|17630||1g5|1be|m
+Appartement touristique (nom non renseigné)|ap||4|Rue de l'Hospice 6|17630||1gd|1bm|m
+Appartement touristique (nom non renseigné)|ap||4|Rue des Pêcheurs 7|17630||1gm|1bf|m
+Appartement touristique (nom non renseigné)|ap||4|Cours Eugène Chauffour 5|17630||1gm|1bx|m
+Appartement touristique (nom non renseigné)|ap||4|Ruelle Sainte-Catherine 4|17630||1g8|1bz|m
+Appartement touristique (nom non renseigné)|ap||4|Rue Basse 14|17630||1f6|1dn|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Parc 1quater|17630||1fl|1ce|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Temple 5bis|17630||1fb|1cq|m
+Appartement touristique (nom non renseigné)|ap||4|Chemin de la Fontaine 1|17630||1f5|1d0|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Puits Lizet 5bis|17630||1fb|1dn|m
+Appartement touristique (nom non renseigné)|ap||4|Rue de l'Ardillier 9|17630||1en|1db|m
+Appartement touristique (nom non renseigné)|ap||4|Impasse Baptiste Bernard 3|17630||1en|1er|m
+Appartement touristique (nom non renseigné)|ap||4|Impasse Baptiste Bernard 11|17630||1er|1eq|m
+Appartement touristique (nom non renseigné)|ap||4|Rue du Puits Liloux 11|17630||1ev|1f2|m
+Appartement touristique (nom non renseigné)|ap||4|Chemin de Bellevue 11|17630||1f2|1fi|m
+Appartement touristique (nom non renseigné)|ap||4|Rue des Flots 8|17630||1fo|1fs|m
+Appartement touristique (nom non renseigné)|ap||4|Rue de la Mer 18|17630||1fq|1ek|m
+Capucine|ap||4|Rue du Château des Mauléons 4bis|17630||1gh|1c0|m
+Clos Gustav|ap||4|Rue du Peux Griffard 12|17630||1eu|1dh|m
+Clos Ysée|ap||4|Promenade de la Côte 3bis|17630||1hh|1aj|m
+L'Huitrière|ap||4|Chemin du Gros Moulin 18bis|17630||1f0|1ej|m
+L'Olivier Bleu|ap||4|Rue des Oliviers Sauvages 18|17630||1g5|1ak|m
+La Demeure de Catherine|ap||4|Rue du Moulin Rouge 2|17630||1fh|1ay|m
+La Flottille|ap||4|Rue de la Garenne 8|17630||1ga|1aj|m
+La Garance|ap||4|Rue Charles Biret 13|17630||1fx|1cr|m
+La Maison de La Tribu|ap||4|Rue Jean Henry-Laîné 11|17630||1fy|1d9|m
+La P'tite Tribu|ap||4|Rue Aristide Guignier 1|17630||1g1|1bq|m
+La Porte Rouge|ap||4|Rue de la Porte Rouge 5|17630||1fe|1bu|m
+La Suite|ap||4|Rue Gustave Dechézeaux 21|17630||1fq|1c3|m
+La Villa Belem|ap||4|Chemin du Gros Moulin 16|17630||1f4|1el|m
+La Villa Rose de Ré|ap||4|Rue du Puits de Fer 4|17630||1f8|1df|m
+La Villa des Lauriers|ap||4|Rue des Lauriers 13|17630||1gg|1ar|m
+Le Boutch|ap||4|Rue de l'Église 4|17630||1g6|1br|m
+Le Chai Claudette|ap||4|Rue Gaston Lem 45|17630||1fj|1d0|m
+Le Charme Réthais|ap||4|Rue du Moulin des Sables 3b|17630||1g0|19r|m
+Le Clos du Marché|ap||4|Square du 11 Novembre 2|17630||1g6|1ce|m
+Les 4 Vents|ap||4|Rue de l'Océan 15|17630||1fl|1f1|m
+Les Passeroses|ap||4|Rue Gaston Lem 6|17630||1fr|1c6|m
+Livedore|ap||4|Rue Jean Henry-Laîné 24|17630||1fq|1dl|m
+Louise|ap||4|Rue de la Porte Rouge 11|17630||1fc|1c1|m
+Moulin des Sables|ap||4|Rue du Moulin des Sables 14|17630||1g3|19p|m
+Patio|ap||4|Rue Gaston Lem 50|17630||1fh|1cv|m
+Phare de Chauveau|ap||4|Rue de la Maladrerie 6ter|17630||1hv|19b|m
+Roméo|ap||4|Rue Gaston Lem 7bis|17630||1fr|1cc|m
+Sol en Ré|ap||4|Rue du Général Leclerc 6|17630||1fs|1cx|m
+Turquoise|ap||4|Rue de l'Église 8|17630||1g7|1bp|m
+Villa La Querencia|ap||4|Route du Fort de la Prée 37|17630||1cg|1ni|m
+Villa Le Clos du Pertuis|ap||4|Chemin du Petit Praud 8|17630||1im|193|m
+Villa Les Pins|ap||4|Venelle de la Touche 25|17630||1ft|19o|m
+Villa Rhéa|ap||4|Venelle de la Touche 20|17630||1fy|19n|m
+Villa Rélax|ap||4|Raize des Pelletantes 2|17630||1gi|19s|m
+Villa Tamaris|ap||4|Rue des Tamaris 9|17630||1eq|1cb|m
+Villa de L'Estran|ap||4|Rue de l'Estran 6|17630||1fa|1g5|m
+Villa de La Serpent|ap||4|Rue de la Serpent 4|17630||1hw|19i|m
+Villa des Alizés|ap||4|Rue du Marché 3|17630||1fz|1cb|m
+Villa des Olivers Sauvages|ap||4|Rue des Oliviers Sauvages 14bis|17630||1g9|1am|m
+Villa du Pertuis|ap||4|Route du Fort de la Prée 41bis|17630||1cc|1nl|m
+Abricot|ap||3|Rue Camille Magué 36|17630||1fv|1c1|m
+Adèle|ap||3|Rue de l'Estran 2|17630||1fc|1g6|m
+Alma|ap||3|Rue de la Maladrerie 3bis|17630||1hh|191|m
+Amande|ap||3|Rue du Clos Armelle 1|17630||1i1|19n|m
+Appartement touristique (nom non renseigné)|ap||3|Rue des Pelletantes 24|17630||1fx|18v|m
+Appartement touristique (nom non renseigné)|ap||3|Rue du Fond de Coquereau 19|17630||1gx|193|m
+Appartement touristique (nom non renseigné)|ap||3|Route de Saint-Martin 53|17630||1h9|198|m
+Appartement touristique (nom non renseigné)|ap||3|Avenue des Vieux Moulins 17|17630||1g3|1a6|m
+Appartement touristique (nom non renseigné)|ap||3|Ruelle de la Touche 21|17630||1gl|1a5|m
+Appartement touristique (nom non renseigné)|ap||3|Promenade de la Côte 11|17630||1hb|1al|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de la Côte 11|17630||1gq|1b0|m
+Appartement touristique (nom non renseigné)|ap||3|Rue Volcy Fèvre 11bis|17630||1gi|1b6|m
+Appartement touristique (nom non renseigné)|ap||3|Rue des Sept Chemins 27|17630||1g4|1b5|m
+Appartement touristique (nom non renseigné)|ap||3|Place Sainte-Catherine 4|17630||1fi|1b5|m
+Appartement touristique (nom non renseigné)|ap||3|Rue des Comtesses 4|17630||1f1|1av|m
+Appartement touristique (nom non renseigné)|ap||3|Rue Sagebin Sibille Lavertu 21|17630||1eo|1be|m
+Appartement touristique (nom non renseigné)|ap||3|Rue du Peux Gaillot 8|17630||1ex|1bg|m
+Appartement touristique (nom non renseigné)|ap||3|Cours Eugène Chauffour 6|17630||1gn|1c4|m
+Appartement touristique (nom non renseigné)|ap||3|Cours Eugène Chauffour 31bis|17630||1gx|1be|m
+Appartement touristique (nom non renseigné)|ap||3|Rue Gaston Lem 34|17630||1fk|1co|m
+Appartement touristique (nom non renseigné)|ap||3|Route de Saint-Martin 2|17630||1h7|1ac|m
+Appartement touristique (nom non renseigné)|ap||3|Rue Gustave Dechézeaux 14|17630||1fw|1c8|m
+Appartement touristique (nom non renseigné)|ap||3|Impasse du Petit Village 8|17630||1fo|1cq|m
+Appartement touristique (nom non renseigné)|ap||3|Carrefour Saint-Pierre 6|17630||1fs|1cj|m
+Appartement touristique (nom non renseigné)|ap||3|Avenue du 8 Mai 1945 21|17630||1f2|1c2|m
+Appartement touristique (nom non renseigné)|ap||3|Rue du Peux Baudin 13|17630||1e8|1cd|m
+Appartement touristique (nom non renseigné)|ap||3|Rue André Favreau 14|17630||1fi|1d8|m
+Appartement touristique (nom non renseigné)|ap||3|Rue des Barbotins 4|17630||1f4|1e0|m
+Appartement touristique (nom non renseigné)|ap||3|Chemin de la Fontaine 8ter|17630||1f0|1db|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de Beauregard 8|17630||1ez|1e7|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de l'Ardillier 38|17630||1eh|1dw|m
+Appartement touristique (nom non renseigné)|ap||3|Rue Pierre Brochard 10|17630||1en|1dt|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de l'Océan 2d|17630||1fg|1ex|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de l'Océan 12ter|17630||1fo|1ff|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de Bellevue 29|17630||1ev|1fl|m
+Appartement touristique (nom non renseigné)|ap||3|Clos du Puits Lizet 13|17630||1fd|1ej|m
+Appartement touristique (nom non renseigné)|ap||3|Rue de la Côte 2|17630||1h0|1b7|m
+Appartement touristique (nom non renseigné)|ap||3|Chemin du Gros Moulin 14|17630||1f6|1ef|m
+Appartement touristique (nom non renseigné)|ap||3|Route de Saint-Martin 2|17630||1h5|1a6|m
+Appartement touristique (nom non renseigné)|ap||3|Chemin des Vieux Moulins 6|17630||1fk|19v|m
+Aumière|ap||3|Rue Volcy Fèvre 47|17630||1gn|1ak|m
+Baleine|ap||3|Rue Gustave Dechézeaux 30|17630||1fr|1c1|m
+Bella|ap||3|Avenue de la Plage 24|17630||1fy|1ds|m
+Bernache|ap||3|Rue de la Touche 37|17630||1go|18z|m
+Bernache|ap||3|Raize de la Sartière 2|17630||1f3|1er|m
+Bleu de Ré|ap||3|Rue Volcy Fèvre 39|17630||1gl|1aq|m
+Cannelle|ap||3|Impasse du Petit Coquereau 21|17630||1h0|19v|m
+Clos les Oyats|ap||3|Avenue du 8 Mai 1945 27|17630||1ex|1ce|m
+Courlis|ap||3|Chemin du Gros Moulin 19|17630||1f4|1ep|m
+Daisy|ap||3|Rue de l'Océan 5|17630||1fh|1er|m
+Elina|ap||3|Carrefour Saint-Pierre 9ter|17630||1ft|1ch|m
+Elizabeth|ap||3|Rue Volcy Fèvre 22|17630||1gj|1b7|m
+Fleur de Sel|ap||3|Clos de l'Airmorin 2|17630||1fg|1cc|m
+L'Avocette|ap||3|Rue du Puits Lizet 10|17630||1f8|1do|m
+L'Escale Révée|ap||3|Rue Gustave Dechézeaux 10|17630||1fx|1c9|m
+L'Orangeraie|ap||3|Rue de l'Électricité 10|17630||1fv|1bl|m
+L'Échappé Belle|ap||3|Rue des Lauriers 12|17630||1gb|1ar|m
+La Clairette|ap||3|Chemin de la Clavette 8|17630||1gu|1b7|m
+La Clavette|ap||3|Rue de la Touche 36|17630||1gq|18m|m
+La Clémentine|ap||3|Raize de la Lauzière 7|17630||1f8|1d9|m
+La Fleur de Sel|ap||3|Rue des Barbotins 20bis|17630||1eu|1e3|m
+La Flora|ap||3|Rue de la Touche 44|17630||1gq|188|m
+La Geoffrielles|ap||3|Rue des Geoffrielles 32|17630||1ew|1c5|m
+La Lulotte|ap||3|Rue de la Touche 23ter|17630||1go|19e|m
+La Maison Forget|ap||3|Rue Gustave Dechézeaux 46|17630||1fo|1bx|m
+La Maison de Corentin|ap||3|Rue du Fond de Coquereau 35|17630||1h1|18w|m
+La Maison de Place|ap||3|Place Baptiste Bernard 4|17630||1em|1ew|m
+La Maison des Embruns|ap||3|Rue Saint-Nicolas 14|17630||1gf|1aw|m
+La Maison des Passeroses|ap||3|Rue de la Touche 7bis|17630||1gq|19w|m
+La Maison du Coin|ap||3|Rue du Moulin Sainte-Catherine 4|17630||1fq|1b0|m
+La Maison du Pertuis|ap||3|Route de Saint-Martin 41|17630||1h6|19h|m
+La Maison du Puits de Fer|ap||3|Rue du Puits de Fer 15|17630||1ew|1d9|m
+La Mariette-Angélique|ap||3|Impasse du Petit Saint-Martin 3|17630||1gh|1bg|m
+La Marotte|ap||3|Rue Camille Magué 5|17630||1g2|1bt|m
+La Marée Basse|ap||3|Rue de la Côte 7bis|17630||1gn|1b3|m
+La Petite Flottaise|ap||3|Rue Saint-Nicolas 13|17630||1gg|1ay|m
+La Puisatière|ap||3|Rue Gaston Lem 21|17630||1fo|1ci|m
+La Rêverie|ap||3|Rue du Général Leclerc 9|17630||1fm|1cx|m
+La Viilla des Courans|ap||3|Rue des Courans 8|17630||1eq|1bs|m
+La Villa des Marins|ap||3|Rue du Moulin Rouge 7b|17630||1fk|1ay|m
+La Villa des Matelots|ap||3|Avenue du 8 Mai 1945 4bis|17630||1f3|1bg|m
+LaRé 27|ap||3|Rue Baptiste Bernard 27|17630||1ep|1f7|m
+Le 7|ap||3|Rue de l'Église 7|17630||1g6|1bp|m
+Le Clos DésiRé|ap||3|Rue Charles Biret 22|17630||1fu|1cr|m
+Le Clos des Dunes|ap||3|Rue Baptiste Bernard 6|17630||1ek|1et|m
+Le Clos des Jardins|ap||3|Ruelle des Jardins 7|17630||1fo|1co|m
+Le Figuier|ap||3|Impasse de l'Église 6|17630||1g5|1bk|m
+Le Grenouillé 2|ap||3|Rue du Grenouillé 3|17630||1fp|1d6|m
+Le Pin Parasol|ap||3|Rue du Moulin des Sables 25ter|17630||1g7|190|m
+Le Refuge Rétais|ap||3|Ruelle des Lauriers 4|17630||1gj|1aq|m
+Lem'Ré|ap||3|Rue Gaston Lem 27|17630||1fm|1cm|m
+Les Sables|ap||3|Rue du Moulin des Sables 42|17630||1g7|18k|m
+Ma Maison des Champs|ap||3|Rue de la Grainetière 5|17630||1gi|17s|m
+Maison des Oliviers|ap||3|Rue des Oliviers Sauvages 20|17630||1g4|1al|m
+Mirabel|ap||3|Rue du Moulin des Sables 13|17630||1g3|19e|m
+Moulin Blanc|ap||3|Chemin du Moulin Blanc 12|17630||1fm|19n|m
+Salicorne|ap||3|Rue du Puits Lizet 9|17630||1f9|1dq|m
+Saline|ap||3|Rue du Parc 1|17630||1fl|1cf|m
+Serenity|ap||3|Rue du Moulin Blanc 17bis|17630||1g4|1a9|m
+Tadorne|ap||3|Ruelle des Mouettes 4|17630||1fv|1f4|m
+Thalaos|ap||3|Rue Maxime Dervieux 2|17630||1ft|1ad|m
+Trémière|ap||3|Rue du Clos Armelle 19|17630||1i4|19q|m
+Valériane|ap||3|Rue du Général Leclerc 5|17630||1fq|1cz|m
+Victoria|ap||3|Rue des Pelletantes 14bis|17630||1gb|190|m
+Villa Balata|ap||3|Rue des Levailles 6|17630||1gf|18g|m
+Villa Capri|ap||3|Raize des Pelletantes 19|17630||1gc|19a|m
+Villa Chamade|ap||3|Avenue du 8 Mai 1945 32|17630||1et|1ch|m
+Villa Pierrot|ap||3|Rue de l'Électricité 3|17630||1fx|1bs|m
+Villa Rafaël|ap||3|Promenade de la Côte 3|17630||1hg|1aj|m
+Villa Terre Mer|ap||3|Rue des Pelletantes 15bis|17630||1g5|18y|m
+Villa des Pouzereaux|ap||3|Raize des Pouzereaux 3|17630||1f5|1g1|m
+Villa des Trémières|ap||3|Raize des Tremieres 5|17630||1gm|19q|m
+A l'Ombre du Pin|ap||2|Rue du Fond de Coquereau 3|17630||1gu|19n|m
+Acacia|ap||2|Rue Jean Henry-Laîné 17bis|17630||1fx|1dp|m
+Agathe|ap||2|Route de Saint-Martin 2|17630||1h5|1af|m
+Appartement touristique (nom non renseigné)|ap||2|Avenue de la Plage 34|17630||1ft|1ek|m
+Appartement touristique (nom non renseigné)|ap||2|Rue de la Petite Touche 16|17630||1gc|18v|m
+Appartement touristique (nom non renseigné)|ap||2|Rue de la Serpent 18|17630||1ho|19x|m
+Appartement touristique (nom non renseigné)|ap||2|Ruelle du Cimetière 3|17630||1gk|1ab|m
+Appartement touristique (nom non renseigné)|ap||2|Route de Saint-Martin 2|17630||1h2|1ag|m
+Appartement touristique (nom non renseigné)|ap||2|Ruelle de la Pantouflette 6|17630||1gf|1b3|m
+Appartement touristique (nom non renseigné)|ap||2|Cours Félix Faure 12bis|17630||1gi|1ce|m
+Appartement touristique (nom non renseigné)|ap||2|Rue de la Fontaine 14|17630||1ex|1cv|m
+Appartement touristique (nom non renseigné)|ap||2|Rue de l'Ardillier 28|17630||1ei|1do|m
+Appartement touristique (nom non renseigné)|ap||2|Ruelle de la Mer 5|17630||1fy|1fd|m
+Appartement touristique (nom non renseigné)|ap||2|Rue de l'Océan 12|17630||1fl|1fd|m
+Appartement touristique (nom non renseigné)|ap||2|Route de Rivedoux 15|17630||1fi|1fs|m
+Appartement touristique (nom non renseigné)|ap||2|Rue des Marais 10|17630||1g7|1g4|m
+Appartement touristique (nom non renseigné)|ap||2|La Pointe des Barres 4|17630||1g1|1j7|m
+Appartement touristique (nom non renseigné)|ap||2|La Pointe des Barres 29|17630||1gd|1jg|m
+Appartement touristique (nom non renseigné)|ap||2|Chemin des Pouzereaux 20|17630||1f4|1fu|m
+Appartement touristique (nom non renseigné)|ap||2|Rue André Favreau 33|17630||1fj|1dd|m
+Appartement touristique (nom non renseigné)|ap||2|Rue des Tamaris 6|17630||1et|1c2|m
+Cocraud|ap||2|Route de Saint-Martin 2|17630||1h3|1a5|m
+Coquereau|ap||2|Rue du Fond de Coquereau 15|17630||1gx|197|m
+Iris|ap||2|Clos de l'Airmorin 15a|17630||1fd|1ce|m
+L'Airmorin|ap||2|Ruelle de l'Airmorin 10|17630||1fi|1c8|m
+L'Avocette|ap||2|Rue du Moulin Sainte-Catherine 3|17630||1fn|1az|m
+L'Envolée Bleue|ap||2|Rue du Général de Gaulle 12|17630||1g3|1cj|m
+L'Océan|ap||2|Avenue du 8 Mai 1945 4|17630||1f3|1bd|m
+La Clavette|ap||2|Rue de la Clavette 3|17630||1gk|1bi|m
+La Dune|ap||2|Avenue du 8 Mai 1945 4|17630||1f3|1bd|m
+La Fée Lée|ap||2|Rue Gustave Dechézeaux 42|17630||1fq|1bz|m
+La Félicia|ap||2|Rue de la Touche 23|17630||1gq|19h|m
+La Maison Bohème|ap||2|Rue du Puits Lizet 8|17630||1f8|1dn|m
+La Maison de la Sauzaie|ap||2|Ruelle de la Sauzaie 3|17630||1fd|1ds|m
+La Maison des Flots|ap||2|Rue des Flots 18|17630||1g2|1fs|m
+La P'tite Maison de Ré|ap||2|Route de Saint-Martin 2|17630||1h4|1ai|m
+La Petite Flottaise|ap||2|Rue de l'Océan 12bis|17630||1fn|1fd|m
+La Petite Fontaine|ap||2|Rue de la Fontaine 6|17630||1f8|1ct|m
+La Petite Maison de la Côte|ap||2|La Pointe des Barres 18|17630||1gc|1jb|m
+La Petite Maison sur l'Ile de Ré|ap||2|Rue du Puits de Fer 15bis|17630||1eu|1d7|m
+La Petite Rhéthaise|ap||2|Rue du Temple 21|17630||1ep|1d1|m
+La Plage|ap||2|Avenue du 8 Mai 1945 4|17630||1f4|1be|m
+La Vague|ap||2|Avenue du 8 Mai 1945 4|17630||1f3|1bc|m
+La Vigie|ap||2|Ruelle des Ormes 19|17630||1g4|1co|m
+Latitude|ap||2|Rue du Clos Armelle 13|17630||1i1|19s|m
+Le Chai|ap||2|Ruelle du Puits de Fer 14|17630||1f6|1ds|m
+Le Chai|ap||2|Rue de l'Électricité 11|17630||1fs|1bm|m
+Le Jardin d'Iris|ap||2|Chemin du Chiron Jaunet 2bis|17630||1ha|18w|m
+Le Nid Rétais|ap||2|Route de Saint-Martin 2|17630||1h3|1af|m
+Le Petit Moussaillon|ap||2|Rue des Barbotins 22|17630||1es|1e2|m
+Le Viao|ap||2|Route de Saint-Martin 2|17630||1h5|1al|m
+Les Galets|ap||2|Rue de l'Océan 23|17630||1fq|1ff|m
+Les Moussaillons|ap||2|Rue Charles Biret 1ter|17630||1fy|1cl|m
+Les Ormes|ap||2|Ruelle des Ormes 19|17630||1g5|1cn|m
+Les Roses Trémières|ap||2|Les Roses Trémières 8|17630||1h8|19b|m
+Lisanna|ap||2|Rue de la Maladrerie 8|17630||1i0|19e|m
+Logis des Grainetières|ap||2|Rue Raymond Poncet 4|17630||1gj|185|m
+Maison Bleue|ap||2|Rue du Moulin des Sables 23bis|17630||1g7|194|m
+Maison Flore|ap||2|Rue Gaston Lem 23bis|17630||1fn|1ck|m
+Maison Leontine|ap||2|Rue de la Maladrerie 9c|17630||1hr|196|m
+Maison Les Glandiers|ap||2|Rue des Glandiers 9|17630||1fr|1b2|m
+Maison Madeleine|ap||2|Rue de la Maladrerie 9c|17630||1hq|195|m
+Maison d'hôtes (nom non renseigné)|mh||2|Rue de la Porte Rouge 8|17630||1fa|1bu|m
+Maison d'hôtes (nom non renseigné)|mh||2|Rue du Général de Gaulle 4|17630||1g4|1cn|m
+Maison de l'Arnerault|ap||2|Rue Jean Henry-Laîné 25bis|17630||1fw|1e3|m
+Maison de l'Estran|ap||2|Rue de la Côte 1bis|17630||1gz|1bc|m
+Maison de l'Océan|ap||2|Rue de la Côte 1|17630||1h0|1ba|m
+Mavilla Ré|ap||2|Route de Saint-Martin 2|17630||1h6|1a6|m
+Phare 3|ap||2|Rue Grand'Maison 18|17630||1fg|1b7|m
+Rêve en Ré|ap||2|Rue de l'Airmorin 4ter|17630||1fe|1c6|m
+Saturne|ap||2|Rue de l'Océan 9|17630||1fj|1ev|m
+Sofolilen|ap||2|Route du Fort de la Prée 41|17630||1cc|1nh|m
+Sérénité|ap||2|Ruelle Sainte-Catherine 3|17630||1g9|1bz|m
+Vacances en Ré|ap||2|Rue de la Petite Touche 5|17630||1gj|18t|m
+Valène|ap||2|Route de Saint-Martin 2|17630||1h3|1a6|m
+Wyart Location|ap||2|Avenue des Vieux Moulins 57|17630||1fc|1b6|m
+Andromède|ap||1|Rue de l'Océan 9|17630||1fk|1ev|m
+Appartement touristique (nom non renseigné)|ap||1|Rue de la Maladrerie 7bis|17630||1hm|194|m
+Appartement touristique (nom non renseigné)|ap||1|Rue de la Serpent 17|17630||1ht|19z|m
+Appartement touristique (nom non renseigné)|ap||1|Rue du Temple 24|17630||1f4|1cp|m
+Appartement touristique (nom non renseigné)|ap||1|Chemin des Pouzereaux 24|17630||1f1|1fx|m
+Appartement touristique (nom non renseigné)|ap||1|Raize des Pouzereaux 9|17630||1f8|1gd|m
+Appartement touristique (nom non renseigné)|ap||1|Rue du Marché 32|17630||1g4|1c1|m
+Appartement touristique (nom non renseigné)|ap||1|Avenue du 8 Mai 1945 21|17630||1f5|1c5|m
+Aston's House|ap||1|Rue Baptiste Bernard 19|17630||1ep|1ez|m
+Au Bords des Flots|ap||1|Rue Jean Henry-Laîné 27|17630||1fu|1e7|m
+Carline|ap||1|Route de Saint-Martin 2|17630||1h4|1ad|m
+Chez Annette|ap||1|Rue Gaston Lem 41|17630||1fj|1cv|m
+Entre Vents et Marées|ap||1|Rue Charles Biret 18|17630||1fv|1cp|m
+Grand Mât|ap||1|Rue du Marché 17|17630||1g0|1c7|m
+Harmony|ap||1|Avenue du 8 Mai 1945 21|17630||1f5|1c5|m
+La Cachette du Port|ap||1|Rue Charles Biret 18|17630||1fv|1cp|m
+La Flotille|ap||1|Rue Charles Biret 28|17630||1fs|1ct|m
+La Garenne|ap||1|Rue de la Garenne 22|17630||1ge|1ax|m
+La Jolie Brise|ap||1|Avenue du 8 Mai 1945 21|17630||1f6|1c5|m
+La Petite Rose Trémière|ap||1|Les Roses Trémières 11|17630||1h6|19c|m
+La Praline|ap||1|Rue Camille Magué 22|17630||1fz|1bv|m
+Le Clos Fleuri|ap||1|Rue de la Maladrerie 7|17630||1hk|193|m
+Le Nid Réthais|ap||1|Rue du Moulin des Sables 42bis|17630||1g7|18m|m
+Le Paradis Bleu|ap||1|Rue Gustave Dechézeaux 7|17630||1fw|1cc|m
+Le Tadorne|ap||1|Cours Félix Faure 12bis|17630||1gi|1ce|m
+Les Jardins du Puits Liloux A|ap||1|Rue du Puits Liloux 20bis|17630||1es|1f1|m
+Maison Pêcheur 1|ap||1|Avenue de la Plage 3bis|17630||1g6|1d7|m
+Maison Réthaise 1|ap||1|Rue du Marché 32|17630||1g4|1c1|m
+Maison de la Côte Sauvage|ap||1|Rue de la Côte 1bis|17630||1gz|1b8|m
+Maison de la Piscine|ap||1|Rue de la Côte 1bis|17630||1gz|1bb|m
+Maison du Port|ap||1|Rue de la Côte 1bis|17630||1h1|1bb|m
+Tourne-Pierre|ap||1|Raize de la Sartière 2b|17630||1f3|1es|m
+Villa Réver|ap||1|Chemin des Comtesses 1ter|17630||1fa|1ap|m
+Agapanthe|ch|||Clos de l'Airmorin 15a|17630||1ff|1cd|m
+Bleuet|ch|||Clos de l'Airmorin 15a|17630||1fe|1ce|m
+Cabane 22|ch|||Impasse du Café Moderne 1|17630||1g0|1cn|m
+Camping Bellevue Bon Accueil|cp|2||13 Route de Rivedoux|17630||1ff|1fh|m
+Camping Gcu la Flotte-En-Ré|cp|1||La Prée|17630||1e8|1mp|m
+Camping l'Île Blanche|cp|4||Chemin des Bardonnières|17630||1gp|16c|m
+Camping la Grainetière|cp|5||Route de Saint-Martin-de-Ré|17630||1ha|19h|m
+Camping les Peupliers|cp|4||Route de Rivedoux|17630||1fe|1fg|m
+Chalet (nom non renseigné)|ch|||Rue Aristide Guignier 16|17630||1g0|1bi|m
+Chèvrefeuille|ch|||Clos de l'Airmorin 15a|17630||1fe|1ce|m
+Croix Blanche|ch||||17630||1gj|164|m
+Flower Camping Bel-Air|cp|4||5 route de la Noue|17630||1ev|1az|m
+Gîte Bleu|ch|||5|17630||1e2|19y|m
+L'Océane|ch|||Ruelle de l'Océan 3|17630||1fj|1f5|m
+La Cagouille|ch|||Rue des Pelletantes 16bis|17630||1g4|18w|m
+La Villa du Clos d'Anita|ch|||Ruelle du Cimetière 4|17630||1gj|1a6|m
+Le Chai|ch|||Cours Eugène Chauffour 13|17630||1gu|1bm|m
+Le Moulin|ch|||Cours Eugène Chauffour 17|17630||1gw|1bj|m
+Le Pavillon|ch|||Cours Eugène Chauffour 13|17630||1gu|1bk|m
+Le Phare|ch|||Cours Eugène Chauffour 13|17630||1gv|1bl|m
+Églantine|ch|||Clos de l'Airmorin 15a|17630||1fe|1cf|m

@@ -23,3 +23,66 @@ Auberge du Bon Vivant|h|2|10|1 route de la Mer|66700||15n|10n
 Hôtel les Charmettes|h|3|10|30 avenue du tech|66700||17c|13l
 Hôtel Oasis le Racou|h|1|9|20 avenue torre d'en sorra|66700||127|16y
 Hôtel le Méditerranée Argelès|h|2|8|Chemin du pas de las baques|66700||1c9|yy
+Hôtel & Spa Les Mouettes|h||||66700||114|18x
+Plage des Pins|h||||66700||17n|14l
+Villa Côte Vermeille|mh||||66700||10o|16h
+Villa les sirènes|h|2|||66700||17u|13x
+l'Hostalet|h||||66700||14v|y2
+Hôtel (nom non renseigné)|h|3|49||66700||19r|v4|m
+Camping Al Sol|cp|5||Route de Taxo d'Amont|66700||1d4|pj|m
+Camping Argelès Vacances|cp|4||Chemin de Néguebous|66700||18e|x1|m
+Camping Beauséjour|cp|4||Avenue du tech|66700||17q|13e|m
+Camping Bouix|cp|3||Avenue du Général de Gaulle|66700||15u|14b|m
+Camping Catalan|cp|2||Avenue du général De Gaulle|66700||15u|14b|m
+Camping Clos du Thym|cp|3||Chemin de Negue Bous|66700||||m
+Camping Club le Littoral|cp|5||Route du Littoral|66700||1bk|12i|m
+Camping Del Mar|cp|4||Route du littoral|66700||1bk|12i|m
+Camping Rêve des Îles|cp|3||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping Sol Y Mar|cp|3||Chemin De La Salanque|66700||1ab|10j|m
+Camping Taxo les Pins|cp|4||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping au Flamenco|cp|3||Route de taxo à la mer|66700||1b5|vq|m
+Camping de Pujol|cp|3||Avenue de la RETIRADA|66700||18k|10s|m
+Camping des Mimosas|cp|2||Chemin de la Massane|66700||110|yt|m
+Camping du Paris Roussillon|cp|4||Avenue de la Retirada|66700||18k|10s|m
+Camping l'Europe|cp|3||Avenue du Général de Gaulle|66700||15u|14b|m
+Camping l'Hippocampe|cp|5||Route de Taxo|66700||1dt|qd|m
+Camping l'Étoile d'Or|cp|4||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping la Chapelle|cp|5||Avenue du Tech|66700||17q|13e|m
+Camping la Coste Rouge|cp|3||Route de Collioure|66700||131|11m|m
+Camping la Marende|cp|4||Avenue du Littoral|66700||1bk|12i|m
+Camping la Marinade|cp|3||Chemin de la salanque|66700||1ab|10j|m
+Camping la Pinède Enchantée|cp|3||Chemin de Saint-André|66700||166|rp|m
+Camping la Plage Argeles|cp|3||Avenue Général De Gaulle|66700||15u|14b|m
+Camping la Sardane|cp|4||Avenue du Grau|66700||14x|152|m
+Camping la Sirène|cp|5||Route de Taxo|66700||1dt|qd|m
+Camping le Bois Fleuri|cp|5||Route de Sorède|66700||13k|u9|m
+Camping le Bois de Valmarie|cp|5||Le Racou|66700||152|159|m
+Camping le Dauphin|cp|5||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping le Domaine de Maël|cp|5||Taxo d'Avall|66700||1dt|qd|m
+Camping le Front de Mer|cp|4||AVENUE DU GRAU|66700||14x|152|m
+Camping le Lagon d'Argelès|cp|4||25 avenue Molière|66700||15u|10e|m
+Camping le Neptune|cp|4||Avenue de la retirada|66700||18k|10s|m
+Camping le Pearl|cp|4||Route de Taxo à la mer|66700||1b5|vq|m
+Camping le Rancho|cp|3||Route de Sorède|66700||13k|u9|m
+Camping le Roussillonnais|cp|3||Boulevard de la mer|66700||18r|14f|m
+Camping le Soleil|cp|5||Route du Littoral|66700||1bk|12i|m
+Camping le Texas|cp|3||Taxo d'avall|66700||1dt|qd|m
+Camping les Criques de Porteils|cp|5||Corniche de Collioure|66700||131|11m|m
+Camping les Galets|cp|4||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping les Jardins Catalans|cp|4||Route de Taxo à la Mer|66700||1b5|vq|m
+Camping les Marsouins|cp|5||AVENUE DE LA RETIRADA|66700||18k|10s|m
+Camping les Peupliers|cp|3||Avenue du Général de Gaulle|66700||15u|14b|m
+Camping les Pingouins|cp|3||Chemin de la salanque|66700||1ab|10j|m
+Camping les Pins|cp|4||Avenue du Tech|66700||17q|13e|m
+Camping Équinoxe|cp|3||Route du littoral|66700||1bk|12i|m
+Gite Wanakaset|ch||||66700||y0|s8|m
+Gîte du Roua|ch||||66700||11w|re|m
+L'Orangeraie|ap||||66700||13m|wo|m
+Les Pierres de la Massane|ap||||66700||133|s8|m
+Mas Paret|ap||||66700||10y|oq|m
+Mon Faré|ch||||66700||12o|11h|m
+Parc Résidentiel de Loisirs le Bois Fleuri|pr|5||Route de Sorède|66700||13k|u9|m
+Prl le Méditerranée Argelès|pr|5||Chemin du pas de las baques|66700||1c9|yy|m
+Villa Capricorne|ap||||66700||118|1br|m
+Village de Vacances Azureva Argelès-Sur-Mer|vv|2||Chemin de Valmy|66700||111|105|m
+Village de Vacances Fondation Maison de la Gendarmerie Argelès-Sur-Mer|vv|2||Route de Collioure|66700||131|11m|m

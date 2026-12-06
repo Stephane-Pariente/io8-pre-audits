@@ -1,3 +1,62 @@
 @pgouveia|40.3|-7.8|pt|Gouveia
 Hotel Eurosol Gouveia|h|3|48|Avenida 1º de Maio|6290-541|Gouveia|1ic|1lp
 Casa Grande|th||5|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18d|15o
+Estrela Serenity|cc||22|Caminho das Regadas nº 1|6290-369|Folgosinho|1oy|2d4
+Estrela Serenity|cc||12|Rua das Regadas nº 1|6290-081|Folgosinho|1oz|2d5
+Estrela Serenity|cc||11|Rua das Regadas nº 1|6290-081|Folgosinho|1p0|2d6
+Hotel Rural Quinta do Adamastor|hr|3|11|Rua do Hospital, n.º 215|6290-071|União Das Freguesias De Figueiró Da Serra E Freixo Da Serra|1u4|2eq
+Estrela Serenity|cc||10|Rua das Regadas nº 1|6290-081|Folgosinho|1oz|2d5
+Madre de Água Hotel Rural de Charme|hr|4|10|Vinhó|6290-651|União Das Freguesias De Moimenta Da Serra E Vinhó|1hp|1ex
+Casas de Folgosinho|cc||8|Largo da Igreja, nº8|6290-081|Folgosinho|1mj|27i
+Casa da Fonte|cc||7|Rua Direita nº 55|6290-526|Gouveia|1hj|1lr
+Casa da Ribeira de Mello-Turismo Rural Lda|cc||6|Rua da Ponta nº1|6290-121|União Das Freguesias De Melo E Nabais|1ov|21f
+Casa do Lagar de Tázem|cc||6|Rua Alberto Almeida Andrade Alguquerque, Nº 22, Tázem, Vila Nova de Tázem|6290-631|Vila Nova De Tazem|1hl|lg
+Quinta da Tapada do Pontão|cc||6|Avenida da Sede da Junta de Freguesia, 12|6290-241|Paços Da Serra|18f|16f
+casa flor da ponte|cc||6|Estrada rio torto / vila nova de tazem, nr. 7.|6290-261|União Das Freguesias De Rio Torto E Lagarinhos|1mf|11n
+Casa São Julião|cc||5|Travessa São Julião nº18|6290-546|Gouveia|1hq|1l9
+Casa da Francela|cc||5|Largo das Amoreiras- Mangualde da Serra|6290-111|União Das Freguesias De Aldeias E Mangualde Da Serra|19y|1du
+Casa Oliva|cc||4|Rua da Republica nº 98|6290-546|Gouveia|1hw|1ky
+Casa do Balcão do Toural|cc||4|Rua do Toural nº 12|6290-526|Gouveia|1he|1lu
+Casa do Caseiro do Toural|cc||4|Rua Direita nº 80|6290-526|Gouveia|1hn|1lv
+Casa do Olival|cc||4|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18i|15o
+Casa do Olival da Quinta do Conde|cc||4|Quinta da Caramuja, Ap33, Quinta da Caramuja, Ap33|6290-332|Gouveia|1fd|1f4
+Casas de Vinhó|cc||4|Rua Prof Anibal Alves Perfeito nº 1, Vinhó|6290-651|União Das Freguesias De Moimenta Da Serra E Vinhó|1ic|1bu
+Quinta do Lagar da Moira|cc||4|Quinta da Moira|6290-622|Vila Franca Da Serra|271|21w
+Quinta do Paço da Nespereira|ag||4|Quinta do Paço - Nespereira|6290-208|Nespereira|1m7|1gz
+Casa Bento de Moura Portugal|cc||3|Rua Bento Moura Portugal 1|6290-141|União Das Freguesias De Moimenta Da Serra E Vinhó|1cd|1aj
+Casa Cardia|cc||3|Travessa da Cardia nº9|6290-546|Gouveia|1hu|1lf
+Casa da Bôcha|cc||3|Rua da Bocha|6290-061|Cativelos|1sr|tl
+Casa do Feitor do Toural|cc||3|Rua Direita nº 80|6290-526|Gouveia|1hh|1ls
+Casa do Rio|cc||3|Ponte Nova - Vila Franca da Serra - Gouveia|6290-621|Vila Franca Da Serra|27g|1t0
+Casa do Telheiro|cc||3|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18h|15o
+Casa dos Limos Verdes - Casa de Campo|cc||3|Rua Fonte dos Limos Verdes, nº 13|6290-081|Folgosinho|1ms|27p
+Estrela Serenity|cc||3|Rua das Regadas nº 1|6290-081|Folgosinho|1oz|2d5
+Casa Dr. Inês|cc||2|Rua Dr. José Inês Louro, n.º 20|6290-051|Arcozelo|1vc|1ch
+Casa Pelourinho|cc||2|Rua aquiles goncalves nº27|6290-121|União Das Freguesias De Melo E Nabais|1p4|21k
+Casa Rainha|ag||2|Rua Direita nº 74|6290-526|Gouveia|1hm|1lu
+Casa da Azeitona|cc||2|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18g|15p
+Casa da Lourdes do Toural|cc||2|Rua Direita nº  66|6290-526|Gouveia|1hn|1lt
+Casa da Palheira|cc||2|Rua Dr. José Ines Louro, n.º 22|6290-051|Arcozelo|1vc|1ch
+Casa da Palheira do Toural|cc||2|Rua Direita nº 80|6290-526|Gouveia|1hm|1lu
+Casa da Quinta do Conde|cc||2|Quinta da Caramuja|6290-332|Gouveia|1fh|1eq
+Casa de São Cosmado|cc||2|Rua Eira das Bichas|6290-012|União Das Freguesias De Aldeias E Mangualde Da Serra|1c3|1l0
+Casa do Lagarinho|cc||2|Rua Eira das Bichas|6290-012|União Das Freguesias De Aldeias E Mangualde Da Serra|1bq|1ix
+Casa dos Anjos|cc||2|Largo do Canto - Eira Velha 7|6290-241|Paços Da Serra|186|14p
+Casinha do Adro|cc||2|Rua do Adro, Nº10|6290-241|Paços Da Serra|18o|16d
+Quinta da Estrela|cc||2|Quinta das Fontainhas|6290-621|Vila Franca Da Serra|286|1w5
+Casa da Burra|cc||1|R do Cavoico, nº 2|6290-081|Folgosinho|1m8|27i
+Casa da Caseira|cc||1|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18f|15p
+Casa do Beirado|cc||1|Rua Prof. Aníbal Perfeito nº37, Vinhó|6290-000|União Das Freguesias De Moimenta Da Serra E Vinhó|1ie|1bi
+Casa do Burro|cc||1|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18f|15p
+Casa do Rancho|cc||1|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Serra|18c|15n
+Mancha del negro|cc||1|Rua combatentes ultramar 5|6290-651|União Das Freguesias De Moimenta Da Serra E Vinhó|1id|1bm
+Quinta de Santa Guilha|cc||1|Santa Guilha|6290-327|Gouveia|1fk|1jr
+casa pelourinho|cc||1|Rua Dr. Aquiles Goncalves nº29|6290-121|União Das Freguesias De Melo E Nabais|1p5|21m
+Honey House|mh||||||1pq|23d
+Monteneve|h||||||1hu|1lm
+Quinta dos Gata|mh|||Ramal de Nabainhos|6290-123||1rl|1z1
+Quintal do Forno|h||||||179|175
+Residencial Senhora da Lomba|mo||||||1a6|w4
+Parque de Campismo do Curral do Negro|cp|3||Parque de Campismo Curral do Negro|6290-528|Gouveia|1gv|1r6|m
+Quinta das Cegonhas|cp|3||Quinta das Cegonhas|6290-122|União Das Freguesias De Melo E Nabais|1pd|1zr|m
+Quinta do Tapadao|ap||||||1y0|29z|m
