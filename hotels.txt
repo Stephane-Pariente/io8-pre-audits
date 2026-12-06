@@ -1,4 +1,4 @@
-@lis
+@lis|38.6|-9.4|pt
 Lisbon Marriott Hotel|h|4|577|Av. dos Combatentes, 45|1600-042|São Domingos De Benfica|14x|1tg
 Corinthia Hotel Lisbon|h|5|518|Avenida Columbano Bordalo Pinheiro, n.º 105, 105A a 105H|1050-176|Campolide|12i|1su
 EPIC SANA Marquês|h|5|379|Avenida Fontes Pereira de Melo, 8|1069-310|Santo António|zf|1xx
@@ -378,7 +378,7 @@ Old Town Dalma|ha|2|2|Rua dos Cegos, 2 a 6|1100-137|Santa Maria Maior|vl|22s
 Lisbon Art Stay|ha|1|1|Rua dos Sapateiros, nº 158-A|1100-580|Santa Maria Maior|v1|20o
 Apartamentos Turísticos Hapimag|at|3||Rua de S. José, n.º 41|1150-321|Santo António|wy|1zh
 Rossio Garden Suites|at|3||Rua Jardim do Regedor n.º 2|1150-192|Santa Maria Maior||
-@par
+@par|48.7|2.1|fr
 Hôtel le Méridien Paris Arc de Triomphe|h|4|1022|81 boulevard Gouvion Saint Cyr|017||1dv|1fe
 Hôtel Hyatt Regency Paris Étoile|h|4|995|3 place du Général Koenig|017||1e6|1fa
 Hôtel Pullman Paris Montparnasse|h|4|957|19 rue commandant mouchotte|014||12h|1p7
@@ -2043,3 +2043,683 @@ Hôtel Confidentiel|h|4|6|64 rue de l'Arbre Sec|001||18t|1ve
 Hôtel Vestay George V|h|1|6|12, rue Marbeuf|008||1am|1kb
 Hôtel Vestay Montaigne|h|1|6|10 RUE MARBEUF|008||1ak|1ka
 La Belle Auberge Parc Monceau|ac||3|12 rue de Logelbach|017||1ei|1lt
+@oei|38.5|-9.5|pt
+Lagoas Park Hotel|h|4|182|Lagoas Park, Rua Encosta das Lagoas|2740-245|Porto Salvo|1np|1gu
+Holiday Inn Express Lisboa - Alfragide|h|3|128|Rua Quinta do Paizinho, N.º 11|2790-236|União Das Freguesias De Carnaxide E Queijas|1pp|26h
+Holiday Inn Express Lisbon-Oeiras|h|3|126|Avenida D. Félix Niza Ribeiro|2740-243|Porto Salvo|1np|1jp
+MS Aparthotel Lisboa|ha|4|119|Rua Manuel da Silva Gaio, 2|2795-132|União Das Freguesias De Algés, Linda-A-Velha E Cruz Quebrada-Dafundo|1l6|1z5
+Hotel Moov Oeiras|h|3|115|Avenida Santa Casa da Misericórdia nº 4|2740-287|Porto Salvo|1np|1j5
+Hotel Real Oeiras|h|4|100|Rua Álvaro Rodrigues Azevedo, N.º 5|2770-197|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1mc|1mq
+Amazónia Jamor Hotel|h|4|97|Av. Tomás Ribeiro, 129|2790-466|União Das Freguesias De Carnaxide E Queijas|1nk|1v0
+B&B Hotel Lisboa Oeiras|h|3|93|Rua José Malhoa nº 18 e 18-A|2780-001|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1jd|1if
+Hotel Vila Galé Collection Palácio dos Arcos|h|5|76|Largo Conde das Alcáçovas, 3|2770-031|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1il|1mk
+Flag Hotel Oeiras|h|2|61|Área de serviço da auto-estrada A5 - Km 9,6|2780-875|Porto Salvo|1nn|1n0
+Solar Palmeiras|h|4|34|Alameda Quinta da Terrugem nº1-1A|2770-142|União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias|1iw|1o0
+@cas|38.5|-9.6|pt
+Kimpton Quinta da Marinha|h|5|198|Rua das Palmeiras, 247, Quinta da Marinha|2750-005|União Das Freguesias De Cascais E Estoril|1lk|13r
+Hotel Cascais Miragem|h|5|195|Avenida Marginal, 8554|2754-536|União Das Freguesias De Cascais E Estoril|1kb|1gk
+Sheraton Cascais Resort|ha|5|191|Rua das Palmeiras Lote 5 Qta da Marinha|2750-005|União Das Freguesias De Cascais E Estoril|1m6|12o
+Hotel Atlantis Sintra Estoril|h|4|178|Estrada Nacional nº 9, km 6|2645-545|Alcabideche|1wg|1ll
+Hotel Palácio do Estoril|h|5|161|Rua Particular|2769-504|União Das Freguesias De Cascais E Estoril|1kw|1kh
+Carcavelos Beach Hotel|h|4|154|Rua do Gurué, nº 16|2775-581|União Das Freguesias De Carcavelos E Parede|1ew|1zp
+Pestana Cascais Aparthotel|ha|4|149|Avenida Manuel Júlio Carvalho e Costa 115|2754-518|União Das Freguesias De Cascais E Estoril|1il|18y
+The Oitavos Hotel|h|5|144|RUA THE OITAVOS, QUINTA DA MARINHA|2750-374|União Das Freguesias De Cascais E Estoril|1kb|114
+Evolution Cascais - Estoril Hotel|h|4|133|Avenida Marginal, 7034|2765-587|União Das Freguesias De Cascais E Estoril|1km|1l1
+Riviera Hotel Carcavelos|h|4|130|Rua Bartolomeu Dias|2775-551|União Das Freguesias De Carcavelos E Parede|1fi|1zb
+Hotel Vila Galé Estoril|h|4|126|Avenida Marginal|2765-259|União Das Freguesias De Cascais E Estoril|1ko|1ke
+Pousada de Cascais Cidadela HistoricHotel & Art District|po||126|Fortaleza da Cidadela, Avenida Dom Carlos I|2750-310|União Das Freguesias De Cascais E Estoril|1hs|1e3
+Grande Real Villa Itália Hotel & Spa|h|5|124|Rua Frei Nicolau de Oliveira, N.º 100|2750-319|União Das Freguesias De Cascais E Estoril|1h2|1cv
+Hotel Londres|h|3|118|Av. Fausto Figueiredo, 279|2765-412|União Das Freguesias De Cascais E Estoril|1lf|1ii
+Hotel Baía|h|4|113|Passeio de D. Luís I, Hotel Baía|2754-509|União Das Freguesias De Cascais E Estoril|1iv|1dy
+Hotel Eurostars Cascais|h|4|101|Travessa da Republica, 35 35A|2750-374|União Das Freguesias De Cascais E Estoril|1ic|19k
+Hotel Lido|h|4|92|Rua do Alentejo, N.º 12|2765-188|União Das Freguesias De Cascais E Estoril|1m4|1j6
+Hotel Apartamento InterContinental Estoril|ha|5|84|Avenida Marginal, 8023|2765-249|União Das Freguesias De Cascais E Estoril|1kp|1hy
+Onyria Marinha Boutique Hotel|h|5|72|Rua do Clube, Quinta da Marinha|2750-715|União Das Freguesias De Cascais E Estoril|1jy|13m
+Juiceven Studios|at|3|70|Estrada Nacional 9|2645-543|Alcabideche|1ur|1jo
+Hotel Inglaterra|h|4|69|Rua do Porto nº1|2765-271|União Das Freguesias De Cascais E Estoril|1l6|1ky
+Hotel Apartamento Clube do Lago|ha|4|59|Av. do Lago nº 45 a 49, Avª Sabóia nº 1017|2765-420|União Das Freguesias De Cascais E Estoril|1m2|1hz
+Legacy Hotel Cascais, Curio Collection by Hilton|h|4|59|Avenida 25 de Abril, 528|2750-511|União Das Freguesias De Cascais E Estoril|1jo|1c9
+Marinha Prime|at|5|55|Rua dos Eucaliptos, 575|2750 268|União Das Freguesias De Cascais E Estoril|1k0|15b
+Hotel Alvorada|h|3|51|Rua de Lisboa, n.º 3|2765-240|União Das Freguesias De Cascais E Estoril|1lu|1jy
+Hotel Albatroz|h|5|45|Rua Frederico Arouca 100|2750-353|União Das Freguesias De Cascais E Estoril|1ji|1eq
+Cascais City & Beach Hotel|h|3|43|Av. Valbom, 14|2750-508|União Das Freguesias De Cascais E Estoril|1jb|1e4
+Hotel São Mamede**|h|2|43|Avenida Marginal, 7105|2765-607|União Das Freguesias De Cascais E Estoril|1kg|1kr
+Longevity Senses Cascais Boutique Hotel & Clinic|h|5|42|Av Ns do Cabo|2750-065|União Das Freguesias De Cascais E Estoril|1ih|13y
+Cascais Hotel|h|3|40|Travessa da Alfarrobeira, 1/3|2750-285|União Das Freguesias De Cascais E Estoril|1j7|1dl
+Hotel Apartamento Vila Galé Cascais|ha|4|38|Rua Frei Nicolau de Oliveira, 80, Parque da Gandarinha|2750-641|União Das Freguesias De Cascais E Estoril|1h4|1da
+Farol Hotel|h|5|33|Avenida Rei Humberto II de Itália, 7|2750-800|União Das Freguesias De Cascais E Estoril|1gx|1dj
+Fortaleza do Guincho|h|5|27|Estrada do Guincho 2413|2750-642|União Das Freguesias De Cascais E Estoril|1re|yf
+Estoril Boutique Hotel|h|2|26|Rua José Viana n.º 63|2765-238|União Das Freguesias De Cascais E Estoril|1l2|1lq
+Estalagem Muchaxo Hotel|h|4|24|Praia do Guincho|2750-642|União Das Freguesias De Cascais E Estoril|1rr|yy
+Kavia Hotel do Largo|h|3|22|Rua Visconde da Luz 1|2750-338|União Das Freguesias De Cascais E Estoril|1j1|1dr
+Hotel Apartamentos Sguest Carcavelos|ha|1|20|Praça do Junqueiro, N.º 16|2775-581|União Das Freguesias De Carcavelos E Parede|1f5|1zm
+Edifício Parthenon|at|3|19|Av. Manuel Júlio Carvalho e Costa, 293|2750-424|União Das Freguesias De Cascais E Estoril|1im|18g
+Estoril Vintage Hotel|h|5|18|Rua Alfredo da Silva 61|2765-393|União Das Freguesias De Cascais E Estoril|1ka|1gt
+ARTSY Cascais|h|5|17|Avenida Dom Carlos I nº 246|2750-310|União Das Freguesias De Cascais E Estoril|1i5|1dx
+Amazónia Estoril Hotel|h|4|17|Rua Eng.º Álvaro Pedro de Sousa, n.º 175|2765-191|União Das Freguesias De Cascais E Estoril|1lo|1jg
+Onyria Marinha Edition Villas|at|5|12|Lote CC - Quinta da Marinha|2750-715|União Das Freguesias De Cascais E Estoril|1jt|139
+Pergola House B&B Cascais Portugal|th||10|Avenida Valbom, 13|2750-508|União Das Freguesias De Cascais E Estoril|1ji|1e3
+@alm|38.4|-9.4|pt
+Tryp Lisboa Caparica Mar|h|4|352|Av. General Humberto Delgado, nº 47|2829-506|Costa Da Caparica|1uz|19j
+Hotel Mercure Lisboa Almada|h|4|106|Rua Abel Salazar Nº 9 - 9 A|2805-313|União Das Freguesias De Almada, Cova Da Piedade, Pragal E Cacilhas|239|1rn
+Aroeira Lisbon Hotel - Sea & Golf|h|4|68|Av. Pinhal da Aroeira, nº 1|2820-112|União Das Freguesias De Charneca De Caparica E Sobreda|1dp|1qw
+Crowne Plaza Caparica Lisbon|ha|4|58|Largo Aldeia dos Capuchos|2825-017|União Das Freguesias De Caparica E Trafaria|1wv|1co
+Hotel Praia do Sol|h|2|54|Rua dos Pescadores, 12|2825-386|Costa Da Caparica|1vk|19i
+WOT Costa da Caparica|h|2|28|Av.Drº.Aresta Branco, nº.22 - 22-A|2825-295|Costa Da Caparica|1vf|1ai
+Real Caparica Hotel **|h|2|20|Rua Mestre Manuel, 18|2825-358|Costa Da Caparica|1vi|19f
+Villa 3 Caparica|h|3|13|Rua Teresa Leitão de Barros 4|2820-574|União Das Freguesias De Charneca De Caparica E Sobreda|1sq|1lb
+Quinta de Vale Mourelos - Sociedade de Turismo Lda|th||7|Rua António Calado, nº 40|2815-729|União Das Freguesias De Charneca De Caparica E Sobreda|20r|1np
+@sei|38.4|-9.3|pt
+Upon Harbor Seixal Bay|ha|4|102|Praça 1° de Maio 21,|2840-485|Seixal|1uq|1i5
+Evidencia Belverde Atitude Hotel|h|4|66|Av. de Belverde, 70|2845-483|Amora|1j8|18k
+7Even Motel|h|2|32|Estrada Nacional 10, KM 16, 5|2840-074|Paio Pires|1in|1wv
+@bar|38.5|-9.2|pt
+Hotel Santo André|h|2|17|Rua Laura Ayres nº 21|2830-196|União Das Freguesias De Alto Do Seixalinho, Santo André E Verderena|136|14k
+@ses|38.3|-9.3|pt
+OceanSesimbra|ha|4|207|Rua 4 de Maio Lote 50, Altinho de São João|2970-621|Sesimbra (Santiago)|14t|1hl
+Hotel do Mar|h|4|168|Rua General Humberto Delgado, 10|2970-628|Sesimbra (Santiago)|13z|1hj
+SANA Sesimbra Excellence Concept Hotel|h|4|100|Avenida 25 de Abril,11|2970-634|Sesimbra (Santiago)|13l|1k0
+Sesimbra Oceanfront Hotel|h|5|92|Rua Navegador Rodrigues Soromenho|2970-773|Sesimbra (Santiago)|13n|1kq
+Hotel dos Zimbros|h|4|38|Facho de Azoia - Cabo Espichel|2970-335|Sesimbra (Castelo)|14k|150
+Edition Prestige|at|3|24|Av. dos Náufragos 36 a 36E|2970-637|Sesimbra (Santiago)|13u|1hx
+@lyo|45.6|4.7|fr
+Radisson Blu Hôtel Lyon|h|4|245|129 rue Servient|69003|a3|18p|16r
+Hôtel ibis Lyon la Part-Dieu les Halles|h|3|216|78 rue de Bonnel|69003|a3|18y|161
+Hôtel Marriott Lyon Cité Internationale|h|4|204|70 quai Charles De Gaulle|69006|a6|1fd|16h
+Hôtel Novotel Lyon Gerland Musée des Confluences|h|4|186|70 avenue Leclerc|69007|a7|110|y8
+Hôtel Lyon Métropole|h|4|174|85 quai Joseph Gillet|69004|a4|1gf|xb
+Hôtel Campanile Prime Lyon Centre - Gare Part Dieu|h|3|173|31 rue Maurice Flandin|69003|a3|18j|19j
+Hôtel Pullman Lyon|h|4|168|14, Place Charles Béraudier|69003|a3|18d|182
+Hôtel Sofitel Lyon Bellecour|h|5|164|20 quai Gailleton|69002|a2|16w|11c
+Hôtel Crowne Plaza Cité Internationale|h|4|156|22 Quai Charles de Gaulle|69006|a6|1fi|17m
+Hôtel Mama Shelter Lyon|h|4|156|13 rue Domer|69007|a7|14t|14b
+Hôtel Mercure Lyon Centre Saxe Lafayette|h|4|156|29 Rue de Bonnel|69003|a3|18x|14i
+Hôtel Novotel Lyon Confluence|h|4|150|3 Rue Paul Montrochet|69002|a2|137|w2
+Hôtel Première Classe Lyon Centre Gare Part Dieu|h|2|148|75 BOULEVARD VIVIER MERLE|69003|a3|17c|187
+Hôtel Bikube Lyon|h|4|146|9 rue Saint Théodore|69003|a3|15c|19h
+Résidence Bikube Lyon|rt|4|146|9 rue Saint Théodore|69003|a3|15c|19h
+Hôtel ibis Lyon Gare la Part-Dieu|h|3|144|2 place renaudel|69003|a3|17q|17p
+Hôtel Intercontinental Lyon Hôtel Dieu|h|5|144|20 quai Jules Courmont|69002|a2|184|123
+Résidence Staycity Lyon Rue Garibaldi|rt|3|144|365 rue Garibaldi|69007|a7|154|166
+Hôtel ibis Budget Aéroport Lyon Saint-Exupéry|h|2|141|60 rue du Royaume Uni|69125|||
+Hôtel Campanile Lyon Centre Berges du Rhône|h|3|134|4/6 rue Mortier|69003|a3|17f|13h
+The Ruck Hotel|h|4|134|345 avenue Jean Jaurès|69007|a7|yy|109
+Résidence Appart'city Lyon Part Dieu Villette|rt|3|133|6 Avenue Lacassagne|69003|a3|17h|19b
+Résidence Odalys City Lyon Bioparc|rt|4|133|60 avenue Rockefeller|69008|a8|12x|1ga
+Hôtel Boscolo Lyon|h|5|132|11 quai Jules Courmont|69002|a2|18q|129
+Hôtel Axotel Lyon Perrache|h|3|130|12 rue Marc Antoine Petit|69002|a2|147|yy
+Résidence Aparthôtel Lagrange City Lyon Lumière|rt|4|130|81/85 Cours Albert Thomas|69003|a3|14o|1az
+Hôtel ibis Lyon Gerland Musée des Confluences|h|3|129|68 avenue Leclerc|69007|a7|112|y4
+Résidence Appart'city Lyon Vaise Saint Cyr|rt|2|127|51 bis Rue de St Cyr|69009|a9|1eo|tr
+Hôtel ibis Lyon Centre Perrache|h|3|123|28 cours de Verdun Perrache|69002|a2|157|zr
+Résidence Appart'city Confort Lyon Gerland|rt|3|123|175 avenue jean jaurès|69007|a7|12b|129
+Hôtel Mercure Lyon Centre Château Perrache|h|4|120|12 cours de Verdun Rambaud|69002|a2|15j|yo
+Résidence Appart'city Lyon Part Dieu Garibaldi|rt|2|118|40 Rue de l'Abondance|69003|a3|16q|170
+Hôtel Charlemagne|h|4|117|23 cours Charlemagne|69002|a2|14k|yf
+Hôtel B&B Lyon Centre Part-Dieu Gambetta|h|3|116|93 COURS GAMBETTA|69003|a3|161|171
+Résidence Citadines Presqu'île Lyon|rt|3|116|2 rue Thomassin|69002|a2|18w|10v
+Résidence les Privilodges Lyon Lumière|rt|3|116|14 rue Jacqueline Auriol|69008|a8|11l|1cn
+Hôtel B&B Lyon Centre Perrache Berthelot|h|3|113|43 Rue Raulin|69007|a7|153|11m
+Hôtel Saphir Lyon|h|3|110|18 Rue Louis Loucheur|69009|a9|1aq|ss
+Hôtel ibis Budget Lyon Centre Gare Part-Dieu|h|2|108|52 rue de la Villette|69003|a3|18b|18v
+Hôtel Mercure Lyon Centre Gare Part-Dieu|h|4|108|50 rue de la Villette|69003|a3|18c|18v
+Hôtel ibis Budget Lyon Gerland|h|2|105|1 Boulevard Jules Carteret|69007|a7|z0|133
+Montempo+ Lyon Cite Internationale|rt|3|104|35 quai Charles de Gaulle|69006|a6|1fg|17f
+Résidence Adagio Lyon Patio Confluence|rt|4|103|50 cours Charlemagne|69002|a2|14d|y4
+Hôtel Lyon Ouest|h|3|102|50 quai Paul Sedallian|69009|a9|1gd|w0
+Hôtel Parksaône|h|3|100|26 rue Félix Mangini|69009|a9|1hh|x4
+Hôtel ibis Styles Lyon Centre Gare Part-Dieu|h|3|99|54 rue de la Villette|69003|a3|18a|18v
+Keystone Hotel|h|4|99|17 rue Casimir Périer|69002|a2|13k|xq
+Mob Hôtel Lyon Confluences|h|3|99|55 Quai Rambaud|69002|a2|11b|w8
+Hôtel du Helder|h|2|98|38 rue de Marseille|69007|a7|168|12z
+Résidence Citadines Part-Dieu Lyon|rt|3|98|91/95 rue Moncey|69003|a3|18u|15n
+Résidence Q7 Lodge|rt|4|97|7 rue Félix Brun|69007|a7|133|116
+B&B Hôtel Lyon Monplaisir|h|2|95|9 Rue Antoine Lumière|69008|a8|13s|1b9
+Hôtel ibis Styles Lyon Confluence|h|3|95|24 QUAI PERRACHE|69002|a2|13x|z0
+Résidence Belambra Clubs Lyon Villemanzy|rt|3|88|21 Montée Saint-Sébastien|69001|a1|1br|11n
+Résidence Séjours & Affaires Park Lane|rt|2|88|43 rue du sergent michel berthet|69009|a9|1az|te
+Résidence Warwick Reine Astrid Lyon|rt|4|88|24-26 Boulevard des Belges|69006|a6|1ci|153
+Prime Hotel Campanile Lyon Centre Perrache|h|3|86|17 place Carnot|69002|a2|15n|zo
+OKKO Hotels Lyon Centre|h|4|85|14 bis Quai du Général Sarrail|69006|a6|19q|13e
+Hôtel ibis Budget Lyon Confluence|h|2|84|24 QUAI PERRACHE|69002|a2|13x|z0
+Residence Residhome Lyon Gerland|rt|3|84|2 rue Marie Madeleine Fourcade|69007|a7|123|126
+Hôtel Mercure Lyon Centre Plaza République|h|4|82|5 rue Stella|69002|a2|18n|11z
+Résidence So Cloud|rt|4|81|53 rue Desaix|69003|a3|17t|17r
+Hôtel Carlton Lyon MGallery By Sofitel|h|4|80|4 rue jussieu|69002|a2|18q|11z
+Hôtel ibis Lyon Gerland Mérieux|h|3|80|246 rue Marcel Mérieux|69007|a7|zt|105
+Greet Hotel Lyon Confluence|h|3|79|26 cours de Verdun perrache|69002|a2|15a|zi
+Hôtel Mercure Lyon Centre Lumière|h|4|78|69 cours Albert Thomas|69003|a3|14u|1ah
+Résidence Adagio Access Lyon Centre Universite|rt|3|77|31 rue Chevreul|69007|a7|15f|12k
+Hôtel Mercure Lyon Centre Beaux Arts|h|4|76|73-75 rue Président édouard Herriot|69002|a2|18o|119
+Résidence Montempo+ Lyon Part Dieu|rt|3|76|30 avenue Georges Pompidou|69003|a3|187|19v
+Hôtel Fourvière Lyon|h|4|75|21/23 rue Roger Radisson|69005|a5|18c|wa
+Résidence Residhotel Lyon Part Dieu|rt|3|75|79 Boulevard Marius Vivier Merle|69003|a3|178|188
+Hôtel le Royal Lyon MGallery By Sofitel|h|5|72|20 place Bellecour|69002|a2|17g|10z
+Hôtel Oceania Lyon|h|3|72|2 - 4 Ter rue du Professeur Calmette|69008|a8|13k|1d5
+Best Western Hôtel Créqui Lyon Part-Dieu|h|4|65|37 rue de Bonnel|69003|a3|18y|14t
+Hôtel la Résidence|h|3|65|18 rue Victor Hugo|69002|a2|175|109
+Radisson Collection Hôtel Cour des Loges Lyon|h|5|60|6 rue du Boeuf|69005|a5|19d|ze
+Hôtel Globe et Cecil|h|4|59|21 rue Gasparin|69002|a2|185|112
+Hôtel Mercure Lyon Centre Brotteaux|h|4|59|112-114 boulevard des Belges|69006|a6|1ar|183
+Hôtel ibis Styles Lyon Croix Rousse|h|3|55|48 rue Hénon|69004|a4|1dw|z6
+Hôtel le Lacassagne|h|4|55|245 Avenue Lacassagne|69003|a3|144|1hh
+Best Western Hôtel du Pont Wilson|h|4|54|6 rue Mazenod|69003|a3|180|13b
+Hôtel ibis Lyon Centre|h|3|54|51 rue de l'Université|69007|a7|15b|13r
+Grand Hôtel des Terreaux|h|4|53|16 rue Lanterne|69001|a1|1a7|10m
+Hôtel des Remparts|h|3|52|19 place Carnot|69002|a2|15t|z4
+Hôtel Victoria|h|2|50|3 Rue Delandine|69002|a2|156|zq
+Hôtel le Roosevelt|h|4|48|48 rue de Sèze|69006|a6|1ar|156
+Hôtel Silky|h|4|46|2 place Francisque Régaud|69002|a2|19b|11d
+Hôtel des Artistes|h|3|45|8 rue Gaspard André|69002|a2|18d|10g
+Hôtel Maison Nô|h|4|45|11 rue du Bât d'Argent|69001|a1|1a6|11o
+Hôtel des Savoies|h|3|44|80 rue de la Charité|69002|a2|15l|102
+Hôtel Villa Berlioz|h|3|43|12 Cours Charlemagne|69002|a2|14x|ym
+Résidence Adonis Lyon Dock Ouest|rt|3|43|39 RUE DES DOCKS|69009|a9|1fs|ux
+Hôtel le Lumière|h|3|41|26 rue Villon|69008|a8|148|1a4
+Collège Hôtel Lyon|h|4|40|5 place Saint-Paul|69005|a5|1a2|zh
+Hôtel de Normandie|h|2|39|3 rue du bélier|69002|a2|157|zd
+Hôtel Hotelo Lyon Ainay|h|3|38|19 cours de Verdun|69002|a2|15s|z0
+Hôtel Boutique le Richelieu Lyon Gare Part-Dieu|h|3|37|25 rue Lalande|69006|a6|19n|18d
+Hôtel du Simplon|h|3|37|11 rue Duhamel|69002|a2|15q|104
+Hôtel & Spa Fort Saint Laurent - Handwritten Collection|h|4|35|1B Place Bellevue|69001|a1|1cg|11x
+Hôtel Best Western Saint Antoine|h|3|35|4 rue de l'Ancienne Préfecture|69002|a2|18r|10o
+Republik Hôtel|h|3|35|18 rue Bellecordière|69002|a2|180|11p
+Hôtel Alexandra|h|4|34|49 rue Victor Hugo|69002|a2|16g|zv
+Hôtel Villa Florentine|h|5|34|25 montée Saint Barthélémy|69005|a5|19a|yx
+Hôtel Villa Maia|h|5|34|8 rue Professeur Pierre Marion|69005|a5|188|y8
+Hôtel d'Azur|h|2|33|64 rue Victor Hugo|69002|a2|168|zo
+Hôtel Taggât|h|2|33|110 rue Vendome|69006|a6|1af|14c
+Le Phénix Hôtel|h|4|33|7 quai de Bondy|69005|a5|1aa|zl
+Hôtel Edmond W. Lyon la Part-Dieu|h|4|32|17 Rue Professeur Weill|69006|a6|1au|17g
+Hôtel au Patio Morand|h|3|31|99 rue de Créqui|69006|a6|1as|14m
+Hôtel du Dauphiné Lyon|h|2|31|3 rue Duhamel|69002|a2|15t|zu
+Best Western Hôtel de Verdun|h|4|30|82 rue de la Charité|69002|a2|15k|102
+Hôtel de  Paris|h|3|30|16 rue de la Platière|69001|a1|1a4|10q
+Hôtel Élysée|h|2|29|92 rue président édouard herriot|69002|a2|18d|117
+Hôtel de Noailles|h|3|27|30 cours Gambetta|69007|a7|16z|145
+Hôtel Bayard Bellecour|h|4|26|23 place Bellecour|69002|a2|17h|10u
+Hôtel des Célestins|h|3|24|4 rue des Archers|69002|a2|18b|10t
+Hôtel du Théâtre|h|2|24|10 rue de Savoie|69002|a2|18i|10n
+Hôtel Saint-Vincent|h|3|23|9 rue Pareille|69001|a1|1au|zj
+Hôtel Tête d'Or|h|2|23|62 rue Garibaldi|69006|a6|1b5|15q
+Hôtel de la Marne|h|2|22|78 rue de la Charité|69002|a2|15n|103
+Hôtel du Parc|h|3|22|16 boulevard des Brotteaux|69006|a6|1ax|17l
+Hôtel de l'Abbaye|h|4|21|20 rue de l'Abbaye d'Ainay|69002|a2|16o|z9
+Hôtel Hotelo|h|3|17|37 cours de verdun recamier|69002|a2|15h|zz
+Hôtel Foch|h|3|16|59 avenue Maréchal Foch|69006|a6|1b6|13y
+Hotel Vaubecour|h|2|15|28/30 rue Vaubecour|69002|a2|16n|yy
+Hôtel le Boulevardier|h|2|14|5 rue de la fromagerie|69001|a1|19u|115
+Hôtel du Dauphin|h|2|13|9 rue Victor Hugo|69002|a2|17b|10f
+Académie Hôtel|h|4|12|6 rue Lainerie|69005|a5|19x|zj
+Hôtel Lyon Mon Amour|h|1|9|34 rue Albert Falsan|69009|a9|1ko|119
+@mar|43.1|5.2|fr
+Hôtel Toyoko Inn Marseille Saint Charles|h|3|267|25 AVENUE DU GÉNÉRAL LECLERC|13003|a3|1ks|1cj
+Résidence Odalys Marseille Centre Euromed|rt|4|252|4 bis, Rue Jean Gaspard Vence|13002|a2|1n5|1ak
+Ruby Lilou Hôtel Marseille|h|4|237|42 avenue robert schuman|13002|a2|1kc|1ab
+Résidence Appart'city Marseille Euromed|rt|3|216|118-120 rue de Ruffi|13002|a2|1no|1b3
+Hôtel Golden Tulip Marseille Euromed|h|4|210|6 place Henri Verneuil|13002|a2|1m4|1aj
+Hôtel Mercure Marseille Centre Vieux Port|h|4|200|1 rue neuve St Martin|13001|a1|1j7|1cm
+Intercontinental Marseille - Hotel Dieu|h|5|194|1 place Daviel|13002|a2|1iy|1b1
+Meininger Hotel Marseille Centre la Joliette|h|2|194|25 rue de Forbin|13002|a2|1l6|1bj
+Hôtel ibis Marseille Centre Euroméditerranée|h|3|192|25 boulevard de Dunkerque|13002|a2|1lr|1al
+Radisson Blu Hôtel Marseille Vieux Port|h|4|189|38/40 quai de Rive Neuve|13007|a7|1hg|1af
+Hôtel Nh Collection 4*|h|4|176|37 boulevard des Dames|13002|a2|1k9|1av
+Hôtel ibis Marseille Centre Gare Saint-Charles|h|3|172|6 square de Narvik|13001|a1|1kb|1eh
+Hôtel The Babel Community – Marseille Vieux Port|h|1|168|21 RUE HAXO|13001|a1|1hy|1d7
+Hôtel B&B Marseille Prado Vélodrome|h|3|162|6 allée Marcel Leclerc|13008|a8|1ar|1i5
+Hôtel Nhow Marseille|h|4|150|200 corniche Kennedy|13007|a7|1eg|16r
+Hôtel ibis Budget Marseille Vieux Port|h|2|147|46 rue Sainte|13001|a1|1he|1c9
+Hotel Ligo|h|4|142|14-16 rue Jean Trinquet|13002|a2|1jz|1bf
+Hôtel Villa M Marseille|h|4|140|17 place Louis Bonnefon|13008|a8|16w|1eg
+Hôtel Crowne Plaza Marseille le Dome|h|4|138|14 rue sainte adélaide|13004|a4|1n9|1kv
+Hôtel Sofitel Marseille Vieux Port|h|5|134|36 Boulevard Charles Livon|13007|a7|1hg|18r
+Résidence Montempo Apparthotel Marseille Centre Dome|rt|2|134|5 impasse Madeleine Simon|13004|a4|1ni|1kp
+Residhôtel le Grand Prado|rt|3|132|Allée Turcat Méry|13008|a8|1e7|1ga
+Hôtel B&B Marseille Euromed|h|2|128|44 rue de Ruffi|13003|a3|1mn|1bp
+Hôtel Novotel Suites Marseille Centre Euromed|h|4|127|33 Boulevard de Dunkerque|13002|a2|1ln|1an
+Résidence Residhome Marseille|rt|4|127|23 rue mazenod|13002|a2|1kc|1a1
+Hôtel Ac By Marriott Marseille Velodrome|h|4|125|4 allée Marcel Leclerc|13008|a8|1av|1hw
+Hôtel B&B Marseille la Joliette|h|3|125|52 rue de Forbin|13002|a2|1kx|1am
+Mama Shelter Marseille|h|4|125|64 rue de la loubière|13006|a6|1gx|1gi
+Résidence Adagio Access Marseille Saint Charles|rt|3|125|23 rue Honnorat|13003|a3|1ks|1eg
+Nature Hotel Campanile Marseille Saint-Antoine|h|3|122|329 avenue de Saint-Antoine|13015|a15|25i|17l
+Hôtel Marseille Centre Gare St Charles|h|4|120|15 boulevard Maurice Bourdet|13001|a1|1kb|1dt
+Hôtel Novotel Marseille Centre Prado Vélodrome|h|4|120|103 avenue du Prado|13008|a8|1by|1fq
+B&B Hôtel Marseille Prado Parc des Expositions|h|3|116|6 rue de Cassis|13008|a8|1dv|1gn
+Résidence Adagio Marseille Timone|rt|3|114|21 chemin de l'armée d'Afrique|13005|a5|1h2|1ku
+Easyhotel Marseille Euromed|h|2|111|108 boulevard de Paris|13003|a3|1md|1ba
+Greet Hotel Marseille Parc Chanot Velodrome|h|3|111|23 Boulevard Rabatau|13008|a8|1c9|1hm
+Hôtel Novotel Marseille Vieux Port|h|4|110|36 boulevard Charles Livon|13007|a7|1hg|18r
+Résidence Staycity Aparthôtels Marseille Centre Vieux Port|rt|3|108|4 place Pierre Bertas|13001|a1|1jp|1ck
+Résidence Adagio Access Marseille Prado Perier|rt|3|103|161 avenue du Prado|13008|a8|1dm|1gb
+Résidence Residhome Saint Charles|rt|3|103|10 boulevard Charles Nédelec|13001|a1|1k5|1d3
+Hôtel Mercure Marseille Centre Prado Vélodrome|h|4|100|11 Avenue de Mazargues|13008|a8|1b4|1ga
+Newhotel Of Marseille|h|4|100|71 boulevard Charles Livon|13007|a7|1hc|17z
+Hôtel Soleo Prado|h|3|98|9/11 Boulevard de Louvain|13008|a8|1d0|1h6
+Résidence Citadines Castellane Marseille|rt|3|98|60 rue du Rouet|13006|a6|1eu|1g0
+Résidence Odalys le Dôme|rt|3|98|27 boulevard Maréchal Juin|13004|a4|1ml|1kg
+Hôtel ibis Budget Marseille Timone|h|2|96|69 boulevard Sakakini|13005|a5|1i4|1ju
+Hôtel Rockypop Marseille|h|4|96|60 rue du Rouet|13006|a6|1eu|1g0
+Hôtel ibis Budget Marseille la Valentine|h|2|91|149 Traverse de la Martine|13012|a12|1jl|24c
+Hotel ibis Styles Marseille Palais des Congres|h|3|90|162 Boulevard Rabatau Daniel Matalon|13010|a10|1e8|1jg
+Hôtel B&B Marseille les Ports|h|2|90|7 Rue André Allar|13015|a15|1qf|19z
+Hôtel Mercure Marseille Canebiere Vieux Port|h|4|90|48 LA CANEBIERE|13001|a1|1io|1dt
+Hôtel ibis Marseille Timone|h|3|89|107 boulevard Sakakini|13005|a5|1i4|1ju
+B&B Hotels Marseille Bonneveine|h|3|88|8 avenue Elsa Triolet|13008|a8|157|1gk
+Hôtel B&B Marseille la Valentine|h|2|84|ZAC La Valentine|13011|a11||
+Hôtel ibis Budget Marseille l'Estaque|h|2|83|17 rue du docteur Zamenhof|13016|a16|202|y6
+ibis Centre Préfecture Marseille|h|3|83|13 rue Lafon|13006|a6|1h9|1ek
+B&B Hotel Marseille la Valentine Porte d'Aubagne|h|3|82|6 avenue de Saint Menet|13011|a11|1gs|29k
+B&B Hôtel Marseille Parc Chanot|h|2|82|35 boulevard Rabatau|13008|a8|1cf|1hv
+Hôtel B&B Marseille la Valentine Saint Menet|h|2|82|141 avenue de Saint-Menet|13011|a11|1gm|2ah
+Hôtel Première Classe Marseille Est la Valentine|h|1|82|117 traverse de la Montre|13011|a11|1j0|24y
+Hôtel Novotel Marseille Est|h|4|77|62 avenue de Saint Menet|13011|a11|1gk|2b6
+Résidence Citadines Prado Chanot Marseille|rt|3|77|9-11 boulevard de Louvain|13008|a8|1d0|1h6
+Aparthotel Zenitude Marseille Prado|rt|3|75|46 rue des mousses|13008|a8|19y|1cy
+Grand Hôtel Beauvau MGallery By Sofitel|h|4|73|4 Rue Beauvau|13001|a1|1i7|1cm
+Hôtel F1 Marseille la Valentine|h|1|71|117 traverse de la montre|13011|a11|1j0|24y
+Hôtel B&B Marseille Estaque|h|2|70|ZAC de Saumaty Séon|13016|a16|20a|xh
+Appart'city Confort Marseille Centre Prado Velodrome|rt|3|69|1 Rue Vandel|13008|a8|1e0|1gz
+Le Drips Hôtel et Restaurant Arty|h|4|69|Rue Elsa Triolet|13008|a8|157|1gk
+Best Western Plus Hôtel la Joliette|h|4|64|49 avenue Robert Schuman|13002|a2|1kl|1aa
+Maisons du Monde Hôtel & Suites Marseille Vieux Port|h|4|63|43 quai des Belges|13001|a1|1i2|1ci
+Résidence Odalys City Prado|rt|3|63|114 rue du Rouet|13008|a8|1dx|1gy
+Hôtel Carré Vieux Port|h|3|61|6 rue Beauvau|13001|a1|1i6|1cn
+Greet Hôtel|h|2|60|4 allée Léon Gambetta|13001|a1|1j9|1ec
+ibis Styles Saint Charles|h|3|59|28 Boulevard d'Athènes|13001|a1|1jv|1e8
+Hôtel ibis Budget Marseille Est Porte d'Aubagne|h|2|57|184 avenue de Saint Menet|13011|a11|1gm|2ah
+Hôtel ibis Styles Marseille Castellane|h|3|53|31 rue du Rouet|13006|a6|1f4|1fn
+Hôtel Terminus Saint-Charles|h|3|53|1 place des Marseillaises|13001|a1|1jx|1e2
+Hôtel ibis Styles Marseille Vieux Port|h|3|52|7-9 Cours Saint louis|13001|a1|1ie|1dk
+Hôtel B&B Marseille Timone|h|2|51|1/3 chemin de l'armée d'Afrique|13005|a5|1h1|1kx
+Hôtel Marseille Bourse Vieux Port|h|3|51|14 cours Belsunce|13001|a1|1it|1dc
+B&B Hôtel Marseille Centre Vieux Port|h|3|50|62 RUE PUVIS DE CHAVANNES|13002|a2|1je|1bz
+Hôtel Grand Juste|h|3|50|80 RUE AUGUSTE BLANQUI|13005|a5|1he|1gk
+Hôtel Mercure Marseille Centre Bompard la Corniche|h|4|50|2 rue des Flots Bleus|13007|a7|1e9|187
+Hôtel la Résidence du Vieux Port|h|4|48|18 quai du Port|13002|a2|1il|1c0
+Newhotel le Quai|h|4|48|3 bis rue Reine Elisabeth|13001|a1|1il|1ci
+Residhotel Marseille Vieux Port|rt|3|47|4 rue Coutellerie|13002|a2|1ip|1c3
+Hôtel Escale Océania Marseille|h|3|45|5 la Canebière|13001|a1|1ic|1ck
+Hôtel Kyriad Marseille Blancarde Timone|h|3|41|4 rue Émile Duclaux|13004|a4|1im|1js
+Hôtel Life Marseille Vp|h|3|39|35 quai des belges|13001|a1|1i1|1ck
+Le M Hôtel|h|3|37|115 117 RUE PARADIS|13006|a6|1gf|1dp
+Hotel Maison Montgrand|h|3|36|35 rue Montgrand|13006|a6|1h4|1d0
+Alex Hotel|h|3|33|13-15 Place des Marseillaises|13001|a1|1k0|1dw
+Hôtel le Rocher|h|1|32|141 avenue de lattre de tassigny|13009|a9|14l|1om
+Auberge le Vertigo|ac||31|38, Rue du Fort Notre Dame|13007|a7|1h6|1br
+Hôtel du Mucem|h|3|29|22 rue Mazenod|13002|a2|1k9|1a2
+Hôtel Hermès|h|2|29|2 rue Bonneterie|13002|a2|1im|1br
+Hôtel du Sud|h|2|25|18 rue Beauvau|13001|a1|1hy|1cq
+Hotel Amoi Vieux-Port Marseille|h|3|23|26 rue de Breteuil|13006|a6|1gr|1cv
+Hôtel Amista|h|3|23|2 rue des Récolettes|13001|a1|1ig|1dm
+Hôtel le Corbusier|h|3|21|280 boulevard Michelet|13008|a8|18x|1ir
+Hôtel C2|h|5|20|48 Rue Roux de Brignoles|13006|a6|1gp|1c5
+Hôtel les Bords de Mer|h|4|19|52 CORNICHE KENNEDY|13007|a7|1gn|172
+Auberge Hi Marseille - Château de Bois Luzy|ac||18|Château de Bois Luzy 58, allée des Primevères|13012|a12|1n5|1q9
+Boutique Hôtel Provencia|h|4|18|12 boulevard salvator|13006|a6|1h1|1eh
+Hôtel 96|h|3|18|96 chemin de la soude|13009|a9|12s|1l8
+Hôtel le Mistral|h|2|18|8 avenue des goumiers|13008|a8|152|1co
+Hôtel le Saint Ferréol|h|3|18|19 rue Pisançon|13001|a1|1hx|1di
+Massilia Hôtel|h|3|18|59 rue des Dominicaines|13001|a1|1jr|1e1
+Hotel Europe|h|2|16|12 RUE BEAUVAU|13001|a1|1i2|1cp
+Hôtel Edmond Rostand|h|3|16|31 rue Dragon|13006|a6|1ga|1e4
+Hôtel le Petit Nice Passedat|h|5|16|17 rue des Braves|13007|a7|1e3|167
+Hôtel Bellevue|h|3|15|34 quai du Port|13002|a2|1il|1bs
+Hôtel le Rhul|h|3|13|269bis corniche j-f kennedy|13007|a7|1eg|16r
+@nic|43.5|7.0|fr
+Radisson Blu Hôtel Nice|h|4|331|223 promenade des Anglais|06200||1f7|1ta
+Hôtel le Méridien Nice|h|4|318|1 promenade des Anglais|06000||1jr|25b
+Hôtel Sheraton Nice Airport|h|4|234|480 Promenade des Anglais|06200||1a9|1mw
+Hôtel ibis Nice Centre Gare|h|3|199|14 avenue Thiers|06000||1kh|209
+Hôtel Mercure Nice Centre Notre-Dame|h|4|198|28 avenue Notre Dame|06000||1kl|225
+Hôtel Palais de la Méditerranée|h|5|187|13 Promenade des Anglais|06000||1jr|25b
+Hôtel Novotel Nice Centre|h|4|180|8 /10 Esplanade du Parvis de l'Europe|06300|||
+Hôtel B&B Nice Aéroport Arenas|h|3|167|108 boulevard René Cassin|06200||1bd|1oy
+Hôtel Campanile Prime Nice Aéroport|h|3|167|459 PROMENADE DES ANGLAIS|06200||1ae|1np
+Résidence Sunset Nice Arenas|rt|4|165|3 rue Maurice Mignon|06200||1bw|1py
+Hôtel Première Classe Nice Promenade des Anglais|h|2|158|385 promenade des anglais|06200||1b9|1pt
+Hôtel Nh Nice|h|4|152|2 esplanade parvis de l'Europe|06300|||
+Hôtel Anantara Plaza Nice|h|5|151|12 Avenue de Verdun|06000||1in|22i
+Hôtel ibis Budget Nice Aéroport Promenade des Anglais|h|2|151|455 Promenade des Anglais|06200||1ag|1o5
+Radisson Hôtel Nice Aéroport|h|4|151|179 BOULEVARD RENÉ CASSIN|06200||1ak|1m3
+Hôtel Aston la Scala|h|4|149|12 Avenue Felix Faure|06000||1j1|23q
+Hôtel Ac By Marriott Nice|h|4|143|59 promenade des Anglais|06000||1jr|25b
+Hôtel le Royal|h|3|140|23 promenade des Anglais|06000||1jr|25b
+Residhome Nice Aeroport|rt|3|137|455 Promenade des Anglais, Bâtiment Nouvel'R|06200||1ag|1o5
+Hôtel ibis Styles Nice Centre Gare|h|3|135|3-5 avenue Durante|06000||1jz|20w
+OKKO Hôtels Nice Aeroport|h|4|135|147 boulevard René Cassin|06200||1b0|1nd
+Résidence Adagio Nice Centre|rt|3|135|22 boulevard du Général Louis Delfino|06300||1l0|275
+Maison Albar Hotels le Victoria|h|5|132|6 B AVENUE DE SUEDE|06000||1ik|21z
+Hôtel Holiday Inn Express Nice Grand Arénas|h|3|131|179 boulevard René Cassin|06200||1ak|1m3
+Hôtel Holiday Inn Nice Centre|h|4|131|20 boulevard Victor Hugo|06000||1jf|21i
+Hôtel Novotel Nice Aéroport Arénas|h|4|131|455 Promenade des Anglais|06300|||
+Splendid Hôtel & Spa|h|4|130|50 boulevard Victor Hugo|06000||1j4|204
+Hôtel Crowne Plaza Nice Grand Arénas|h|4|129|2 rue Costes et Bellonte|06200||1an|1mm
+Hôtel ibis Budget Nice Californie Lenval|h|2|129|58/60 Avenue de la Californie|06200||1gk|1us
+Résidence Appart'city Nice Acropolis|rt|3|129|18 bis route de Turin|06300||1mb|274
+Hôtel ibis Nice Aéroport Promenade des Anglais|h|3|128|359 Promenade des Anglais|06200||1bl|1qa
+Hôtel Negresco|h|5|128|37 promenade des Anglais|06300|||
+B&B Hotel Nice Stade Riviera|h|3|127|311 Boulevard du Mercantour|06200||1jd|1gn
+Hôtel Mercure Nice Promenade des Anglais|h|4|124|2 rue Halévy|06000||1ia|21q
+Hôtel West End|h|4|121|31 promenade des Anglais|06000||1jr|25b
+Résidence Appart'hôtel Adagio Access Nice Acropolis|rt|2|121|42 BOULEVARD RISSO|06300||1kk|260
+Hôtel Nice Riviera|h|4|120|45 rue Pastorelli|06000||1jm|22x
+Hôtel Nice Riviera Suites|h|4|119|373 Promenade des Anglais|06000||1jr|25b
+Hôtel Beau Rivage|h|4|114|24 rue saint François de Paule|06300||1ic|22y
+Hôtel ibis Styles Nice Vieux Port|h|3|114|8 rue Emmanuel Philibert|06300||1jm|26o
+Boscolo Nice Hotel & Spa|h|5|112|12 boulevard Victor Hugo|06000||1jj|21t
+Hôtel Moxy Nice|h|3|112|6 Rue colette Pons-Dreyfus|06200||1eh|1ke
+Best Western Plus Hôtel Masséna Nice|h|4|110|58 rue Gioffredo|06000||1j6|23b
+Hôtel Doubletree By Hilton Nice Centre Iconic|h|4|105|8 AVENUE THIERS|06000||1kw|215
+Hôtel Mama Shelter Nice|h|4|102|21/23 Boulevard de Riquier|06300||1kc|28b
+Nice Pam Hôtel|h|4|102|26 rue Smolett|06300||1kh|275
+Hôtel Monsigny|h|3|100|17 avenue Malausséna|06000||1lr|215
+Hôtel Westminster & Spa|h|4|99|27 promenade des Anglais|06000||1jr|25b
+Hôtel Apollinaire Nice|h|4|95|25 Boulevard Dubouchage|06000||1jz|23b
+Hôtel du Pin|h|3|91|6 rue Emmanuel philibert|06300||1jp|26o
+Hôtel ibis Styles Nice Aéroport Arénas|h|3|91|127 boulevard René Cassin|06300|||
+Hotel du Couvent|h|5|88|1 rue Honoré Ugo|06300||1is|25g
+Hôtel Servotel Nice|h|4|88|30 avenue Auguste Verola|06200||1mj|1hh
+Hôtel Mercure Nice Centre Grimaldi|h|4|85|6 rue Grimaldi|06000||1j3|21q
+Hôtel Novotel Suites Nice Aéroport|h|4|84|125 boulevard René Cassin|06200||1b5|1o3
+Ikonik Marengo|h|4|81|35 BOULEVARD RAINBALDI|06000||1l6|21n
+Résidence Residhome Nice Promenade|rt|3|81|3-5 boulevard Grosso|06000||1i6|1xz
+Hôtel Kyriad Nice Stade|h|3|79|27 Avenue Vérola|06200||1mi|1hm
+Hôtel Busby|h|3|78|38 rue Maréchal Joffre|06000||1j1|20p
+Hôtel le Saint Paul|h|3|75|29 boulevard Franck Pilatte|06300||1h8|296
+Résidence Apart'hôtel Adagio Nice Promenade des Anglais|rt|4|73|179 promenade des Anglais|06200||1g5|1uh
+Hôtel Albert 1er|h|4|72|4 avenue des Phocéens|06300||1tp|2ci
+Hôtel ibis Budget Nice Palais Nikaia|h|2|72|8 Avenue Pierre Isnard|06300|||
+Hôtel Campanile Nice Centre Acropolis|h|3|70|58 Boulevard Risso|06300||1k5|25p
+Résidence Zenitude Nice|rt|4|70|25 Bd de l'Armée des Alpes|06300||1lq|29a
+Hôtel de Suède|h|3|69|18 avenue de Suède|06000||1im|21q
+Hôtel Khla|h|3|68|31 Rue Paganini|06000||1kr|21a
+Hôtel Boreal|h|3|65|9 rue Paul Deroulede|06300|||
+Hôtel Saint Gothard|h|3|65|20 RUE PAGANINI|06000||1ko|21b
+The Deck Hôtel|h|4|65|2 rue Maccarani|06000||1ir|21m
+Hôtel Byakko|h|3|64|4-6 rue Miron|06000||1l1|22e
+Hôtel Univers|h|4|64|2 rue de la Liberté|06000||1j7|22n
+Résidence Appart'hôtel Adagio Access Nice Magnan|rt|2|61|12 AVENUE DE LA CALIFORNIE|06200||1h3|1vr
+Hôtel Brice Garden|h|4|59|44 rue maréchal joffre|06000||1iy|20d
+Hôtel Windsor|h|4|57|11 rue dalpozzo|06000||1iy|20m
+Hôtel Vendôme|h|3|56|26 rue Pastorelli|06000||1js|23d
+Hôtel de Berne|h|2|54|1 avenue Thiers|06000||1kz|21g
+Hôtel Ikonik Jean Medecin|h|4|54|47 bis avenue Jean Médecin|06000||1kw|21o
+Hôtel la Pérouse|h|4|53|11 quai rauba capeu|06300||1hw|25k
+Hôtel ibis Nice Centre Notre Dame|h|3|52|41 rue Lamartine|06300||1jq|277
+Hôtel le Florence|h|3|52|3 rue paul déroulède|06000||1jt|226
+Best Western Hôtel Lakmi Nice|h|3|50|44 avenue Maréchal Foch|06000||1kb|227
+Hôtel So'co|h|3|50|27 Avenue Thiers|06000||1kc|202
+Hôtel Mercure Nice Marché aux Fleurs|h|4|49|91 quai des États-Unis|06300||1i8|23l
+Hôtel Locarno|h|3|48|4 avenue des Baumettes|06000||1i2|1xx
+Résidence Goldstar Resort & Suites Nice|rt|4|48|45 rue Maréchal Joffre|06000||1ix|20d
+Best Western Hôtel Roosevelt|h|4|47|16 rue du maréchal joffre|06000||1ja|21v
+Hôtel la Villa Nice Victor Hugo|h|3|47|19 bis Boulevard Victor Hugo|06000||1jd|21g
+Hôtel le Grimaldi|h|4|47|15 rue Grimaldi|06000||1jc|21k
+Hôtel la Malmaison|h|4|46|48 boulevard Victor Hugo|06000||1j5|20a
+Hôtel la Villa Nice Promenade|h|4|46|11 rue Saint-Philippe|06000||1i5|1yx
+Hôtel Trocadero|h|2|46|7 rue de Belgique|06000||1ks|21c
+Hôtel Villa Bougainville|h|4|46|29 Avenue Thiers|06000||1kc|200
+Hôtel l'Oasis|h|3|45|23 rue Gounod|06000||1jt|20e
+Hôtel 64|h|4|44|64 avenue Jean Médecin|06000||1l0|21o
+Hôtel Bristol|h|3|43|22 rue Paganini|06300||1jd|26l
+Hôtel d'Ostende|h|2|43|3 rue Alsace Lorraine|06000||1kp|21n
+Hôtel Helvétique|h|3|43|47 rue des Postes|06000||1jc|235
+Hôtel Nap|h|3|43|44 Rue Pastorelli|06000||1jk|22p
+Hôtel Palais Ségurane|h|4|43|22 RUE CATHERINE SEGURANE|06300||1j9|269
+Hôtel Excelsior Nice|h|4|42|19 AVENUE DURANTE|06000||1ki|20w
+Hôtel Relais Acropolis|h|3|42|20 boulevard Risso|06300||1l4|26e
+Best Western Plus Nice Cosy Hôtel|h|4|41|3 rue de Belgique|06000||1kt|21g
+Hôtel 66|h|4|41|6 rue de belgique|06000||1ku|21h
+Hôtel Nice Azur Riviera|h|4|40|19 rue Assalit|06000||1l7|227
+Crisol Mozart|h|4|39|9 AVENUE BAQUIS|06000||1jj|20u
+Hôtel Posidonia|h|4|38|49 Rue de l'Hôtel des Postes|06000||1jb|232
+Hôtel Suisse|h|4|38|15 Quai Rauba Capeu|06300||1hx|25k
+Hôtel Villa Otero|h|4|38|58 rue Hérold|06000||1k8|1zz
+Hôtel Villa Victoria|h|4|38|33 boulevard Victor Hugo|06000||1j7|20p
+Résidence The Jay|rt|4|38|21 rue Meyerbees|06000||1iq|20c
+The Jay Hôtel|h|4|38|21 rue Meyerbeer|06000||1iq|20c
+Hôtel Esprit d'Azur|h|3|37|4 rue Barberis|06300||1l0|26m
+Hôtel Igesa Furtado Heine|h|1|36|121 RUE DE FRANCE|06000||1hv|1y3
+Hôtel Paganini|h|3|36|20 rue Alsace Lorraine|06000||1km|211
+Hôtel Riviera Collection|h|4|36|36 rue Rossini|06000||1jr|1zz
+Hôtel Alba|h|4|35|41 AVENUE JEAN MEDECIN|06000||1kn|21t
+Hôtel Ambassador|h|4|35|8 avenue de Suède|06000||1ik|21x
+Hôtel Gounod|h|4|35|3 RUE GOUNOD|06000||1jb|209
+Hôtel le Seize|h|3|34|16 rue chauvain|06000||1jc|23a
+Hôtel Amaryllis|h|3|33|5 rue Alsace Lorraine|06000||1ko|21m
+Esatitude Hôtel|h|3|31|3 rue de Roquebillière|06300||1ns|28f
+Hôtel Aria|h|3|30|15 avenue Auber|06000||1jt|20n
+Hôtel de France|h|3|30|58 rue de France|06000||1ib|1zm
+Hôtel Saint Georges|h|4|30|7 avenue Georges Clémenceau|06000||1k5|21q
+Hôtel de la Fontaine|h|3|29|49 rue de France|06000||1ie|20d
+Hôtel l'Alcove|h|3|28|12 RUE ANDRIOLI|06000||1if|1yk
+Hôtel Carlton|h|3|27|26 boulevard Victor Hugo|06000||1jc|216
+Hôtel du Centre|h|2|27|2 rue de suisse|06300|||
+Hôtel Lépante|h|2|27|6 rue de Lépante|06000||1kh|236
+Hôtel Palais Saleya|h|4|26|21 rue du marché|06300||1iu|24c
+Auberge Hi Nice - les Camélias|ac||25|3 rue Spitaliéri|06000||1k4|22u
+Hôtel des Dames|h|1|25|10 rue barberis|06300||1ky|26q
+Hôtel le Petit Palais Nice|h|4|25|17 AVENUE EMILE BIECKERT|06000||1l5|24b
+Hôtel Villa Rivoli|h|3|24|10 rue de Rivoli|06000||1ip|1zv
+Hôtel le Meurice|h|3|23|14 avenue de Suède|06000||1il|21s
+Hôtel Maison Durante|h|4|23|16 avenue Durante|06000||1ki|20x
+Hôtel Parisien|h|3|22|10 rue Vernier|06000||1ll|20p
+Hôtel Nice Côte d'Azur|h|4|20|18 avenue Durante|06000||1ki|20x
+Aparthotel Ammi Nice Lafayette|h|3|19|32 RUE HOTEL DES POSTES|06000||1jd|234
+Hôtel les Cigales|h|3|19|16 Rue Dalpozzo|06000||1iv|20o
+Residence Hoteliere Aston la Scala|rt|4|17|2 rue chauvain|06000||1j1|23g
+Residence Lamartine|rt|4|17|34 Rue Lamartine|06000||1kr|22d
+Palm Hotel|h|3|16|8 b rue Maccarani|06000||1j1|21i
+Hôtel Flots d'Azur|h|3|14|101 promenade des anglais|06300|||
+Hôtel Naomi Nice|h|3|12|39 rue de l'Hôtel des Postes|06000||1jf|23e
+Hôtel Solara|h|2|12|7 rue de france|06000||1il|21g
+Arome Hôtel Nice|h|3|11|65 rue de la Buffa|06000||1ih|1zb
+Hôtel le Panoramic|h|2|11|107 boulevard Bischoffsheim|06300||1o4|2al
+Hôtel Villa Rose|h|3|11|43 Avenue Bellevue|06100||1nl|1zq
+Hôtel Ammi Vieux Nice|h|3|10|10 boulevard Jean Jaurès|06300||1j5|24w
+Hôtel Villa Eden|h|2|10|99 bis promenade des Anglais|06000||1jr|25b
+Hôtel Danemark|h|2|9|3 bis avenue des Baumettes|06000||1i0|1xp
+Nice Garden Hôtel|h|3|9|11 Rue du Congrès|06000||1iv|210
+Hôtel Villa Victorine|h|2|8|11 RUE DU DOCTEUR émile roux|06200||1cw|1qn
+Hôtel Victor Hugo Nice|h|2|7|59 Boulevard Victor Hugo|06000||1iy|1zn
+Hôtel Villa les Cygnes|h|3|6|6 avenue Château de la Tour|06000||1i9|1x7
+@bdx|44.7|-0.7|fr
+Hôtel The Babel Community - Bordeaux|h|1|226|54 boulevard Godard|33000||172|yl
+Hôtel Mercure Bordeaux Château Chartrons|h|4|215|81 cours Saint-Louis|33300||186|10a
+Hôtel ibis Bordeaux Centre Meriadeck|h|3|210|35 cours du Maréchal Juin|33000||11u|wh
+Auberge Eklo Bordeaux|ac||201|10, rue de la Gare d'Orléans|33100||142|13x
+Hôtel Mercure Bordeaux Centre-Ville|h|4|194|5 rue Robert Lateulade|33000||12n|vk
+Hôtel Novotel Bordeaux Lac|h|4|175|Avenue Jean Gabriel Domergue|33300||1go|113
+Hôtel Hilton Garden Inn Bordeaux Centre|h|4|166|17 allée de Rio|33800||z7|15w
+Hôtel Pullman Bordeaux le Lac|h|4|166|Avenue Jean Gabriel Domergue|33000|||
+Résidence Appart'city Bordeaux Centre|rt|3|159|36 RUE DU GÉNÉRAL de LARMINAT|33000||10z|so
+Hôtel Renaissance Bordeaux|h|4|148|16 rue de Gironde|33300||19o|15c
+Hôtel Firstname Bordeaux|h|4|147|14 rue Claude Bonnier|33000||12d|wc
+Hôtel Novotel Bordeaux Centre Ville|h|4|142|45 cours du Maréchal Juin|33300|||
+Hôtel ibis Budget Bordeaux Centre Gare Saint-Jean|h|2|140|60 rue Eugène Le Roy|33800||z1|13f
+Résidence Appart'city Bordeaux Chartrons|rt|3|140|194 Boulevard Godard|33300||19f|wy
+Résidence All Suites Appart Hôtel Bordeaux Marne|rt|3|138|21 Cours Barbey|33300||1dc|zp
+Nature Hotel Campanile Bordeaux le Lac|h|3|136|Centre Hôtelier du Lac|33300|||
+Hôtel Moxy Bordeaux|h|3|133|25 quai du Maroc|33300||19l|155
+Hôtel Intercontinental Grand Hôtel de Bordeaux & Spa|h|5|130|Place de la Comédie|33000||13k|yt
+Résidence Montempô Bordeaux Centre|rt|2|128|161 rue Lucien Faure|33000|||
+Hôtel B&B Bordeaux Centre Gare Saint Jean|h|3|126|7 allée du Corail|33300|||
+Hôtel Radisson Blu Resort & Spa Bordeaux|h|4|125|63 RUE LUCIEN FAURE|33300||19r|139
+Résidence Staycity Bordeaux|rt|3|125|45 rue Leyteire|33000||115|107
+Hôtel B&B Bordeaux Bassins à Flot|h|3|124|Bassin à Flot n°2|33300||1ba|11r
+Hôtel ibis Budget Bordeaux le Lac|h|2|120|Rue du Petit Barail, Centre Hôtelier Du Lac|33300||1gy|11m
+Hôtel ibis Bordeaux le Lac|h|3|116|Rue du Petit Barail|33300||1gy|11m
+Résidence Adagio Bordeaux Gambetta|rt|4|111|40 rue Edmond michelet|33000||12v|wk
+Résidence Résidhotel Galerie Tatry|rt|3|110|174 cours du médoc|33300||18c|10k
+Hôtel ibis Budget Bordeaux Centre Mériadeck|h|2|109|37 cours du Maréchal Juin|33000||11u|wg
+Radisson Hôtel Bordeaux Saint Jean|h|4|109|13 RUE DES GAMINS|33800||xs|14h
+Résidence de Tourisme Mer & Golf City Bordeaux|rt|3|104|21 rue de Gironde|33300||19q|159
+Hôtel ibis Styles Bordeaux Mériadeck|h|3|102|Avenue du Général de Larminat|33000||112|te
+Hôtel Indigo Bordeaux Centre Chartrons|h|4|100|18 parvis des Chartrons|33000||15p|zv
+Hôtel Mercure Bordeaux Lac|h|4|100|RUE DU GRAND BARAIL|33300||1gj|11v
+Résidence Victoria Garden Bordeaux|rt|3|100|127 cours de la Somme|33000||16q|zu
+Hôtel Novotel Bordeaux Gare Saint-Jean|h|4|99|28/30 rue de Tauzia|33800||zz|136
+Hotel Mondrian Bordeaux les Carmes|h|5|97|81 Cours du Médoc|33000|||
+Hôtel Mama Shelter  Bordeaux|h|4|97|19 rue poquelin moliere|33000||12v|y1
+Résidence Mer et Golf City Bordeaux Lac|rt|3|97|88 avenue des Quarante Journaux|33000|||
+Résidence Montempo Bordeaux Belvedere|rt|2|97|1 place de la Cité des Fleurs|33000||119|rw
+Résidence Residhome Bordeaux|rt|3|97|87 Quai de Bacalan|33300||18i|14h
+Hôtel ibis Bordeaux Centre Bastide|h|3|92|16 allée serr|33100||13r|135
+Hôtel 56 - Bordeaux Paludate|h|4|89|56 QUAI PALUDATE|33800||zj|151
+Hôtel ibis Budget Bordeaux Centre Bastide|h|2|89|26 allée Serr|33100||13u|13b
+Quality Hôtel Bordeaux Centre|h|3|86|27 rue du Parlement|33000||133|zk
+Hôtel Burdigala|h|5|83|115 rue Georges Bonnac|33000||12v|vh
+Hôtel ibis Styles Bordeaux Gare Saint-Jean|h|3|83|68 rue de Tauzia|33800||zu|13a
+Résidence Ténéo Apparthotel Bordeaux|rt|2|83|4 cours Barbey|33300||1cj|zo
+Hôtel ibis Bordeaux Centre Gare Saint-Jean|h|3|80|19 quai de Paludate|33300||17r|12u
+City Résidence Bordeaux les Chartrons|rt|3|77|14 Bis Place Paul et Jean Paul Avisseau|33300||178|10z
+Hôtel Mercure Bordeaux Gare Atlantic|h|4|72|69 rue Eugène Leroy|33800||yz|13l
+Sure Hôtel Bordeaux Lac|h|3|72|RUE DU GRAND BARAIL|33300||1gj|11v
+Hôtel F1 Bordeaux Ville|h|1|71|50 Rue Emile Henriot, Quai de la Souys|33100||10j|16u
+ibis Styles Bordeaux Centre Gare|h|3|70|6/8 Rue Charles Domercq|33800||zq|144
+Hôtel de Normandie|h|4|68|7 et 9 cours du 30 juillet|33000||141|ys
+Hôtel ibis Bordeaux Centre Gare Saint Jean Euratlantique|h|3|68|28 rue Charles Domercq|33800||z5|13r
+Ténéo Apparthotel Bordeaux Maritime|rt|2|66|6 RUE ACHARD|33300||19r|15v
+Best Western Premier Bordeaux Hôtel Bayonne Etche Ona|h|4|61|4 rue Martignac|33000||13j|yh
+Marty Hôtel  Bordeaux Tapestry Collection By Hilton|h|4|61|153 rue Georges Bonnac|33000||12n|v0
+Hôtel Life Bordeaux Gare|h|2|60|34 rue de Tauzia|33800||zy|137
+Hôtel de Sèze|h|4|54|23 Allée de Tourny|33000||147|yc
+Hôtel Konti|h|4|51|10 Rue Montesquieu|33000||13j|xp
+Hôtel le Provençal|h|3|47|Rue du petit barail|33300||1gy|11m
+Hôtel Clémenceau|h|3|45|4 cours Georges Clémenceau|33000||13f|xf
+Hôtel Majestic|h|4|45|2 rue de condé|33000||13u|z8
+Résidence Adagio Access Bordeaux Rodesse|rt|2|44|1 BIS RUE JEAN RENAUD DANDICOLLE|33000||111|vx
+Seeko'o Hôtel|h|4|44|54 quai de Bacalan|33300||185|13q
+Snc Hotel la Zoologie|h|4|40|151 COURS DE LA MARNE|33800||zp|124
+Hôtel Best Western Plus Gare Saint-Jean|h|4|37|15 rue charles domercq|33800||z7|13t
+Grand Hôtel Français Bordeaux|h|3|35|12 rue du Temple|33000||139|xw
+Hôtel des 4 Soeurs|h|3|34|6 Cours du XXX juillet|33000||13t|yx
+Hôtel Gambetta|h|2|31|66 rue Porte Dijeaux|33000||133|xp
+Hotel de l'Opera|h|2|30|35 rue esprit des lois|33000||13r|z2
+Hôtel Régina|h|2|30|34 rue Charles Domercq|33800||yu|13m
+Le Boutique Hôtel et Spa|h|5|29|3 rue Lafaurie de Monbadon|33000||13r|xg
+Hôtel le Palais Gallien|h|5|28|144 RUE ABBÉ DE L'ÉPÉE|33000||14l|w7
+Hôtel de la Presse|h|3|27|6-8 rue de la porte dijeaux|33300|||
+Hôtel du Théâtre|h|2|23|10 rue de la Maison Daurade|33000||13e|yx
+Hôtel Notre Dame|h|3|22|36 rue Notre Dame|33000||15t|zk
+Hôtel la Maison Bord'eaux|h|4|21|111-113 rue du docteur albert barraud|33300|||
+Hôtel Bleu de Mer|h|2|20|12 rue Saint Rémi|33000||13a|zs
+Hôtel des Grands Hommes|h|2|20|7 rue Franklin|33000||13k|xt
+Hôtel Rosa|h|3|20|22 rue Charles Domercq|33800||zb|13s
+Hôtel Villas Foch|h|5|20|25 cours du Maréchal Foch|33000||14x|ym
+Hôtel Yndo|h|5|20|108 RUE Abbé DE L'épée|33300|||
+Hôtel la Maison du Lierre|h|3|18|57 RUE HUGUERIE|33000||145|x1
+Hôtel Madame|h|2|18|4 rue Bouffard|33000||130|xc
+Auberge de Jeunesse Barbey|ac||15|22 cours Barbey|33800||zg|120
+Central Hostel|ac||15|2 PLACE SAINT PROJET|33000||12h|yx
+Hotel Churchill|h|3|14|82 RUE DU PALAIS GALLIEN|33000||145|ww
+Hôtel de Tourny|h|3|12|16 rue Huguerie|33000||147|xk
+Hôtel Vatel Bordeaux|h|4|12|4 cours du Médoc|33000|||
+Hôtel des Voyageurs|h|2|11|3 bis avenue Thiers|33100||133|139
+Hôtel Cardinal|h|4|10|4 rue Elisée Reclus|33000||126|xj
+Hôtel des Quinconces|h|5|9|22 cours Marechal Foch|33000||14z|yp
+Hôtel Singulier Bordeaux|h|4|7|12 rue Toulouse Lautrec|33000||12x|x4
+@tls|43.4|1.2|fr
+The Social Hub|h|4|354|1 RUE DE SEBASTOPOL|31000||1mc|1ry
+Résidence Zénitude Toulouse le Parc de l’Escale|rt|4|242|8 rue de Caulet|31300||1l9|17w
+Résidence Zénitude Toulouse Métropole|rt|3|202|1 allée Antoine Osète|31100||1ha|1kg
+Hôtel Courtyard By Marriott Toulouse Airport|h|4|187|4 bis rue Alain Fournier|31300||1lk|1bh
+Résidence Odalys City Toulouse Centre Compans Caffarelli|rt|3|181|39 rue du Béarnais|31000||1m2|1r7
+Hôtel ibis Toulouse Centre|h|3|178|2 rue Claire Pauilhac|31000||1me|1wd
+Hôtel Mercure Toulouse Centre Saint-Georges|h|4|148|Rue Saint-Jérome|31000||1ki|1wt
+Hôtel Mercure Toulouse Centre Compans|h|4|136|8 esplanade Compans Caffarelli|31000||1mi|1t8
+Résidence Residhome Tolosa|rt|3|136|279 avenue de Grande Bretagne|31300||1li|1jc
+Hôtel Novotel Toulouse Centre Compans Caffarelli|h|4|135|5 place Alfonse Jourdain|31000||1mq|1s8
+Hôtel Novotel Toulouse Centre Wilson|h|4|133|15 place Wilson|31000|||
+Alezan Appart'hotel|h|1|132|2 Allée antoine Osete|31100||1hd|1kk
+Hôtel ibis Budget Toulouse Centre Gare|h|2|130|27 boulevard des Minimes|31200||1oi|1tq
+Firstname Hôtel Toulouse|h|4|125|84 allée Jean Jaurès|31000||1ly|1yf
+Résidence At Home Appart Hôtel|rt|2|124|7 rue du pont Montaudran|31000||1j9|1z2
+Hôtel Novotel Toulouse Aéroport|h|4|123|23 impasse de Maubec|31300||1l5|1is
+Hôtel Mama Shelter Toulouse|h|4|120|54 Boulevard Lazare Carnot|31000||1kx|1xf
+Résidence Montempo Apparthotel Toulouse Centre|rt|2|119|17 rue Sainte Catherine|31400||1h0|1wj
+Résidence Apart'hôtel Toulouse Saint Michel|rt|3|117|36 grande rue saint michel|31400||1g3|1wj
+Adagio Toulouse Centre la Grave|rt|4|114|24 RUE DU PONT SAINT PIERRE|31500|||
+Résidence Appart'city Confort Toulouse Purpan|rt|3|108|4 impasse de Lisieux|31300||1j7|1i5
+Résidence Residhome Occitania|rt|3|108|93 avenue de Lombez|31300||1hv|1md
+Hôtel ibis Styles  Toulouse Canal du Midi|h|3|105|5-7 boulevard de la Gare|31500||1mn|1yy
+Hôtel ibis Toulouse Ponts Jumeaux|h|3|104|99 boulevard Marquette|31000||1mk|1p7
+Résidence Citadines Wilson Toulouse|rt|3|104|8 boulevard de Strasbourg|31000||1le|1wx
+Résidence Néméa Appart'hôtel Concorde|rt|4|101|16 boulevard Bonrepos|31000||1mv|1xz
+Auberge Collective Eklo Toulouse|ac||100|181, avenue de Grande-Bretagne|31300||1kd|1lq
+Firstname Residence Toulouse|rt|4|99|86 allée Jean Jaurès|31000||1lz|1yh
+Résidence Residhome Toulouse Ponts Jumeaux|rt|3|96|105 boulevard de l'embouchure|31200||1mt|1p7
+Hôtel Mercure Toulouse Centre Wilson Capitole|h|4|95|7 rue Labeda|31000||1kv|1x1
+Résidence Adagio Access Toulouse Jolimont|rt|3|95|11 Avenue Léon Blum|31500||1nn|213
+B&B Hotel Toulouse Centre Canal du Midi 3 Étoiles|h|3|92|77 boulevard de l'Embouchure|31200||1n3|1r1
+Hôtel B&B Toulouse Purpan Zénith|h|2|92|21 Impasse de Lisieux|31300||1j9|1ib
+Hôtel ibis Styles Toulouse Cité de l'Espace|h|3|92|19 avenue Marcel Dassault|31000|||
+Hôtel Mercure Toulouse Sud|h|4|90|3 avenue Irène Joliot-Curie|31100||172|1ru
+Hôtel Palladia|h|4|90|271 avenue de Grande Bretagne|31000|||
+Résidence Adagio Access Toulouse Saint Cyprien|rt|3|90|37 ter avenue Étienne Billières|31300||1ip|1qz
+B&B Hôtel Toulouse Université|h|3|88|44 rue Jacques Babinet|31100||1cr|1ln
+Hôtel ibis Toulouse Purpan|h|3|87|1 rue Jean Viollis|31300||1nf|1ih
+Prime Toulouse Sud Balma - Cité de l'Espace|h|3|85|Rue Maurice Hurel|31500||1f5|29p
+Résidence Sevenline Aparthotel Work & Spa|rt|4|85|334 Avenue de Grande Bretagne|31300||1lp|1jm
+Hôtel B&B Toulouse Basso Cambo|h|3|83|12 rue Claude Marie Perroud|31100||1d4|1e0
+Résidence Odalys City Colombélie|rt|4|80|76 rue de la Colombette|31300||1i2|1q4
+Résidence Nemea Toulouse Saint Martin|rt|3|79|4 rue Alain Fournier|31300||1ln|1bm
+Hôtel de Brienne|h|4|77|20 boulevard maréchal leclerc|31000||1lr|1sc
+Hôtel Restaurant Campanile Toulouse Ouest Purpan|h|3|75|33 route de Bayonne|31300||1lr|1i0
+Hôtel Sangha Toulouse|h|3|75|8 place de la charte des libertés communales|31300||1k1|1li
+Hôtel Première Classe Toulouse Nord Sesquières|h|1|74|1 rue du Pôle|31200||1wg|1or
+Hôtel B&B Toulouse Cité de l'Espace|h|2|72|1 Impasse René Mouchotte|31300||1ld|1ck
+Hôtel ibis Toulouse Gare Matabiau|h|3|71|14 boulevard Bonrepos|31000||1mn|1y3
+Hôtel ibis Styles Toulouse Centre Capitole|h|3|70|2 rue du Taur|31000||1ky|1vh
+B&B Hôtel Toulouse Cité de l'Espace Hurel|h|2|69|4 rue Maurice Hurel|31500||1f7|29p
+Hôtel ibis Styles Toulouse Nord Sesquières|h|3|68|49 avenue Jean Zay|31000|||
+B&B Hôtel Toulouse Cité de l'Espace Gonord|h|3|67|3 avenue jean gonord|31500||1fb|294
+Alezan Hôtel|h|3|64|2 allée Antoine Osete|31000||1kw|1v0
+Hôtel Arena|h|3|64|1 Avenue Jean Gonord|31500||1f9|295
+Hôtel ibis Styles Toulouse Gare Centre Matabiau|h|3|62|13 boulevard Bonrepos|31000||1mm|1y4
+Hôtel de France|h|3|61|5 rue d'Austerlitz|31000||1l7|1wq
+Hôtel des États-Unis|h|3|59|230 avenue des États-Unis|31200||1wa|1qy
+Citiz Hôtel|h|4|56|18 allée Jean Jaurès|31000||1l5|1x8
+Grand Hôtel d'Orleans|h|3|55|72 RUE BAYARD|31000||1mm|1xz
+Grand Hôtel de l'Opéra|h|4|55|1 place du Capitole|31000||1kn|1vt
+Hôtel les Capitouls Toulouse Centre|h|4|55|29 allée jean jaurès|31000||1lh|1xf
+Alfred Hotels Toulouse Centre Wilson|h|3|53|17 rue castellane|31000||1l6|1xk
+Résidence de Diane|rt|4|53|3 route de saint-simon|31100||188|1ag
+Hotel Ariane|h|3|52|30 rue des Cosmonautes|31400||18g|2a7
+Hôtel le Clocher de Rodez|h|3|51|14 place Jeanne d'Arc|31000||1m1|1wg
+Résidence Privilège Appart Hôtel Clément Ader|rt|4|50|23 rue de Bayard|31000||1m6|1x2
+Hôtel Campanile Toulouse Nord Sesquières|h|3|49|1 rue du pôle|31200||1wg|1or
+L'initial Hôtel|h|4|48|1 rue Boudeville|31100||159|1ia
+Hôtel Albert 1er|h|3|47|8 Rue Rivals|31000||1l8|1w2
+Hôtel le Grand Balcon Hôtel|h|5|47|8-10 rue Jean-Antoine Romiguières|31000||1kw|1vc
+Résidence Appart'city Toulouse Saint Simon|rt|3|45|6 Impasse de Las Brugues|31100||1ai|1bw
+Hôtel Innès|h|4|43|13 bis rue Matabiau|31300||1fv|1qb
+Hôtel la Quietat|h|3|42|203 route de revel|31400||1b1|2c6
+Hôtel le Père Léon|h|3|41|2 Place Esquirol|31000||1jq|1vr
+Hôtel d'Orsay|h|2|40|8 boulevard Bonrepos|31000||1mg|1y7
+Hôtel Gascogne|h|2|40|25 allée Charles de Fitte|31300||1ia|1sj
+Hôtel Raymond 4 Toulouse|h|3|39|16 rue Raymond IV|31500||1e6|279
+Hôtel le Moderne|h|3|36|25 Place Victor Hugo|31000||1li|1we
+Hôtel Icare Toulouse|h|2|35|11 boulevard Bonrepos|31000||1mj|1y6
+Résidence Privilège Appart Hotel Saint-Exupery|rt|4|34|10 rue Lafon|31000||1md|1xu
+Hôtel le Capitole|h|2|33|10 rue rivals|31000||1l8|1w3
+Hôtel Ambassadeurs|h|2|32|68 rue Bayard|31000||1ml|1xw
+Hôtel le Président|h|2|32|43/45 rue Raymond IV|31300||1hz|1jh
+Hôtel Ours Blanc Wilson|h|4|32|2 rue Victor Hugo|31300||1le|1nf
+Hôtel Victor Hugo|h|2|32|26 Boulevard de Strasbourg|31000||1ln|1wn
+La Cour des Consuls Hôtel & Spa MGallery|h|5|32|46 rue des Couteliers|31000||1je|1v4
+Hôtel de Bordeaux|h|2|31|4 boulevard Bonrepos|31000||1mb|1yb
+Quality Hotel Toulouse Centre|h|3|31|28 rue Nicolas Bachelier|31000||1li|1xy
+Hôtel le Cousture|h|3|30|40 boulevard Carnot|31000||1kq|1xl
+Hôtel Wilson Square|h|2|30|12 rue d'Austerlitz|31000||1l9|1wr
+Sporting House Hôtel|h|3|29|272 route de Launaguet|31200||1xw|1u9
+Hôtel la Chartreuse|h|2|28|4 bis boulevard Bonrepos|31000||1mc|1y9
+Hôtel le Pastel|h|2|21|1 rue de l'Orient|31000||1ma|1x6
+Hôtel Alizé|h|2|17|17 rue Baqué|31200||1pw|1tc
+Hôtel Saint Sernin|h|3|17|2 rue Saint Bernard|31300||1mk|1i1
+Hôtel Villa du Taur|h|4|17|62 rue du Taur|31000||1lp|1v9
+Hôtel Maison Soclo|h|4|16|34 bis rue Valade|31000||1l3|1u3
+Hotel Ovyo|h|4|14|22 descente de la halle aux poissons|31000||1je|1uz
+Hôtel Croix Baragnon|h|2|14|17 rue Croix Baragnon|31000||1jg|1wi
+Hôtel Héliot|h|3|12|3 Rue Héliot|31000||1lj|1xc
