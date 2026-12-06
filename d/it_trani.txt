@@ -1,0 +1,975 @@
+@it_trani|36.6|7.5|it|Trani
+#3|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/01/2025)
+#11|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/04/2026)
+#16|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (21/09/2026)
+#17|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (04/05/2026)
+#18|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/10/2026)
+#19|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (14/07/2026)
+#22|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/09/2025)
+#24|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (28/09/2026)
+#29|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (27/03/2025)
+#37|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (25/07/2025)
+#62|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (21/05/2026)
+#74|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (16/11/2026)
+#76|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/06/2025)
+#91|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (22/07/2026)
+#94|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (11/12/2025)
+#121|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/04/2025)
+#123|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/05/2025)
+#125|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/04/2025)
+#129|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (14/11/2026)
+#130|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (05/01/2026)
+#145|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (13/06/2025)
+#156|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/04/2025)
+#157|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (28/11/2025)
+#159|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (12/09/2025)
+#172|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/06/2025)
+#176|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/03/2026)
+#179|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (03/11/2025)
+#183|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (08/10/2025)
+#190|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (27/02/2026)
+#191|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (24/02/2025)
+#197|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/11/2026)
+#208|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (18/09/2025)
+#215|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (29/09/2026)
+#217|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (03/03/2025)
+#222|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (11/07/2025)
+#240|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (18/02/2025)
+#250|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/06/2025)
+#254|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (20/10/2026)
+#268|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (20/11/2026)
+#271|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (12/05/2026)
+#278|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (17/02/2025)
+#293|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (16/10/2025)
+#299|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/09/2025)
+#326|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (29/04/2025)
+#332|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (03/03/2026)
+#344|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (17/03/2025)
+#348|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/01/2026)
+#352|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (31/07/2026)
+#360|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (20/03/2026)
+#376|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (11/02/2026)
+#379|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (13/10/2025)
+#380|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (03/09/2025)
+#389|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (23/04/2026)
+#396|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (01/06/2025)
+#403|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (25/02/2026)
+#409|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/03/2026)
+#424|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/09/2025)
+#427|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (20/07/2026)
+#431|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (12/02/2026)
+#447|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (07/05/2025)
+#452|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/01/2026)
+#453|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (04/08/2025)
+#458|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (17/11/2025)
+#465|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (07/07/2025)
+#473|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/12/2025)
+#484|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/09/2026)
+#494|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/06/2026)
+#495|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (27/10/2025)
+#515|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (04/06/2026)
+#532|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (22/01/2026)
+#536|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/10/2025)
+#542|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (17/11/2026)
+#544|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (11/07/2026)
+#561|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/08/2026)
+#590|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (08/02/2025)
+#595|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/10/2026)
+#604|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (18/08/2025)
+#616|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (26/12/2025)
+#649|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/09/2026)
+#653|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/12/2024)
+#654|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/07/2026)
+#655|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/11/2026)
+#663|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/05/2025)
+#664|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/10/2024)
+#671|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/06/2026)
+#674|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/08/2026)
+#677|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2024)
+#679|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/09/2026)
+#680|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/10/2024)
+#693|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/06/2025)
+#695|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/06/2025)
+#698|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/06/2024)
+#699|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/08/2026)
+#700|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/09/2026)
+#701|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/09/2026)
+#705|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/12/2024)
+#706|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/12/2024)
+#707|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/09/2024)
+#709|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/05/2025)
+#711|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/02/2025)
+#712|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/09/2026)
+#713|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2026)
+#714|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/08/2026)
+#718|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/08/2026)
+#719|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/06/2025)
+#721|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/05/2025)
+#722|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/06/2024)
+#723|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/09/2025)
+#724|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/09/2024)
+#726|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/02/2025)
+#727|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/09/2026)
+#728|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/08/2024)
+#729|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/03/2025)
+#730|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/09/2026)
+#731|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/01/2026)
+#734|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/02/2026)
+#736|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/06/2026)
+#737|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/11/2024)
+#738|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/01/2026)
+#744|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/09/2026)
+#745|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/07/2025)
+#746|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/11/2026)
+#761|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/09/2024)
+#768|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/09/2025)
+#770|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/01/2025)
+#772|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/01/2025)
+#774|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/06/2024)
+#776|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/12/2024)
+#780|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/05/2026)
+#785|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/03/2025)
+#786|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/01/2025)
+#792|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/03/2026)
+#793|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/04/2025)
+#794|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/05/2025)
+#796|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/06/2025)
+#797|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/09/2026)
+#798|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/12/2024)
+#799|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/09/2024)
+#803|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/09/2024)
+#805|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/08/2024)
+#806|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/08/2024)
+#809|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/09/2024)
+#812|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/06/2024)
+#813|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/08/2024)
+#817|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/09/2024)
+#819|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/10/2024)
+#823|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/07/2025)
+#825|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/11/2024)
+#830|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/09/2026)
+#832|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/06/2025)
+#834|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/12/2025)
+#836|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/07/2026)
+#840|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/04/2026)
+#851|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/09/2024)
+#854|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/01/2026)
+#863|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/09/2026)
+#873|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/09/2026)
+#876|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/06/2026)
+#879|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/11/2025)
+#887|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/09/2024)
+#898|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/04/2026)
+#901|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/01/2025)
+#905|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/01/2025)
+#914|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/10/2024)
+#917|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/01/2025)
+#923|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/09/2026)
+#925|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/06/2026)
+#926|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/09/2024)
+#935|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/11/2024)
+#937|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/11/2024)
+#942|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/06/2024)
+#943|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/08/2025)
+#945|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/05/2025)
+#951|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/10/2026)
+#956|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/01/2025)
+#960|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/12/2025)
+#962|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/07/2025)
+#963|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/05/2025)
+#964|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/08/2025)
+#968|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/11/2024)
+#969|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/02/2025)
+#970|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/09/2024)
+#973|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/12/2025)
+#974|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/05/2025)
+#982|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/02/2026)
+#986|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/03/2026)
+#989|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/10/2024)
+#993|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/03/2025)
+#994|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/07/2024)
+#1005|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/09/2026)
+#1016|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/05/2026)
+#1018|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/05/2026)
+#1021|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/08/2026)
+#1026|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/07/2026)
+#1027|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/09/2026)
+#1029|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/01/2025)
+#1037|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/01/2026)
+#1041|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/07/2026)
+#1052|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/12/2024)
+#1054|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/06/2026)
+#1059|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/09/2026)
+#1060|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/03/2025)
+#1062|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/09/2025)
+#1067|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/01/2026)
+#1073|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/06/2026)
+#1074|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/09/2024)
+#1078|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/09/2025)
+#1082|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/03/2025)
+#1083|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/01/2025)
+#1101|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/02/2025)
+#1105|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/02/2025)
+#1120|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/01/2026)
+#1126|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/09/2026)
+#1130|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/05/2026)
+#1135|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/10/2026)
+#1137|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/01/2026)
+#1139|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/11/2024)
+#1141|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/08/2024)
+#1145|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/10/2026)
+#1161|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/08/2024)
+#1162|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/03/2025)
+#1165|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/12/2024)
+#1171|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/02/2025)
+#1181|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/05/2026)
+#1182|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/06/2026)
+#1187|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/11/2025)
+#1189|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/11/2024)
+#1193|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/09/2025)
+#1199|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/03/2025)
+#1207|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/04/2025)
+#1219|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/04/2025)
+#1222|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/08/2025)
+#1223|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/09/2025)
+#1224|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/11/2024)
+#1228|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/07/2024)
+#1229|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/12/2024)
+#1240|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/01/2026)
+#1242|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/02/2026)
+#1247|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/08/2026)
+#1254|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/02/2025)
+#1255|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/06/2026)
+#1261|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/04/2026)
+#1268|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/01/2025)
+#1270|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/08/2026)
+#1274|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/10/2026)
+#1275|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/01/2025)
+#1283|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/12/2025)
+#1290|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/01/2026)
+#1295|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/07/2026)
+#1297|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/04/2025)
+#1299|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/02/2025)
+#1301|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/09/2026)
+#1304|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/08/2026)
+#1306|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/01/2025)
+#1307|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/06/2024)
+#1309|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/06/2025)
+#1313|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/10/2025)
+#1315|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/05/2025)
+#1320|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/10/2024)
+#1331|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/07/2024)
+#1336|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/12/2024)
+#1341|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/09/2025)
+#1342|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/06/2026)
+#1357|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/09/2024)
+#1368|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/11/2024)
+#1370|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/04/2025)
+#1373|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/05/2026)
+#1381|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/09/2025)
+#1382|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/02/2026)
+#1385|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/04/2026)
+#1387|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/06/2024)
+#1404|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/03/2026)
+#1407|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/12/2025)
+#1422|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/11/2024)
+#1424|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/09/2026)
+#1428|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/08/2025)
+#1432|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/09/2024)
+#1473|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/05/2024)
+#1474|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/03/2026)
+#1496|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/05/2026)
+#1502|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/01/2026)
+#1506|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/08/2025)
+#1514|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/09/2024)
+#1530|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/06/2024)
+#1544|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/07/2026)
+#1546|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/09/2025)
+#1561|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/03/2025)
+#1574|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/05/2025)
+#1594|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/07/2026)
+#1599|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/10/2025)
+#1606|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/02/2026)
+#1607|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/08/2024)
+#1610|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/07/2026)
+#1611|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/05/2026)
+#1636|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/11/2025)
+#1651|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/10/2025)
+Hotel Trani|h|3|46|Corso Imbriani 137||||||156
+Hotel Royal|h|3|39|De Robertis 29||||||3
+Hotel San Paolo Al Convento|h|4|33|Statuti Marittimi 111|||103q|1wuk||37
+Riviera|h|3|26|Via Galilei 6||||||130
+Don Marino S.r.l.|h|3|25|Via San Giovanni Russo 85||||||3
+Capirro|h|2|14|Via A. Maria Di Francia 168||||||3
+Mare' Resort|h|4|13|Piazza Quercia 8||||||3
+Palazzo Dogali|mh||12|P.zza Dogali 1||||||268
+Colonna Rooms & Apartments|h|3|11|Via Grado 15-17||||||3
+Palazzo Filisio Hotel|h|4|10|Piazza Mons. Addazi 2||||||3
+Palazzo Fiore Hotel|h|4|10|P.zza Mons. R. Addazi 2 (Trani)||||||18
+Villa Tasca Farmhouse|h|5|10||||55w|1hwg|o
+Residence Trani Srl|h|3|8|115^ Strada A Denominarsi 2||||||3
+Ognissanti|h|4|7|Via Banchina al Porto 6 / 8 (Trani)||||||190
+B&b Porta Vetere|mh||6|Via Romito 160 (trani)||||||3
+B&b Tenuta San Giovanni|mh||6|Contrada San Giovanni Accesso Da Viale Capricciosa Sc||||||74
+B&b Torre Canina|mh||6|Vicolo Corte Canina 24||||||3
+Borgobeltrani|mh||6|Via Beltrani 27||||||3
+Dimora Corteinfiore|mh||6|Piazza Teatro 24||||||3
+Dimorascosa Relax|mh||6|Via Avv. V. Malcangi E Via Bari 342/b - 6||||||389
+Dimore Marinare|mh||6|Vico Statuti Marittimi 3||||||3
+Enjoy Trani|mh||6|Via Sant'agostino 35||||||3
+Extra Bed &breakfast|mh||6|Via Edoardo Fusco 7 (trani)||||||453
+Galileo Suite|mh||6|Via Galileo Galilei 17/19/21 (TRANI)||||||3
+Il Podere|mh|4|6|LAMA DELLE CAMPANE 8 (trani)||||||3
+La Cattedrale dai Tetti s.a.s.|mh||6|VIA RODUNTO 28 (Trani)||||||465
+La Maison|mh|3|6|Via San Giovanni Russo 8/10||||||3
+Le Stanze Di Corte In Fiore|mh||6|Via Ognissanti  (ang.vico Templari) 18||||||215
+Muragie Del Castello|mh||6|Via Alvarez 15||||||3
+PALAZZO PETTA -Charming Suites|mh||6|Via La Giudea 7||||||473
+Quattro Ducati|mh||6|Via Annibale Di Francia 15||||||3
+Redamare|mh||6|Via Goffredo Da Trani 50||||||376
+Sigo'|mh||6|Via Sinagoga 49||||||3
+Suite Dimore del Sud|mh||6|Aldo Moro 10||||||3
+Suite Paciotti|mh||6|Via Giudea 41||||||3
+Trani Rent Rooms|mh||6|Via Avvocato Enrico de Nicola 95 (Trani)||||||396
+Villa Galentino|mh||6|ANNIBALE MARIA DI FRANCIA 152/a (TRANI)||||||123
+Villa Galentino 2|mh||6|Annibale Maria Di Francia 152/a||||||172
+Villa Wanda|mh||6|Via Bonomo 2||||||3
+Ascosa 1904|mh||5|Piazzale Santa Maria Di Colonna 4||||||3
+B&b Portadamare|mh||5|Mercadante, 18 (trani)||||||29
+Cala Bianca|mh||5|Via Ettore Baldassarre 20||||||409
+Edward Rooms And Wellness|mh||5|Via Giovanni Bovio 67||||||3
+Fabris Palace|mh||5|Vico N. Vischi 9||||||3
+Germinario|mh||5|Via Bovio 4||||||3
+Hasu  Rental Rooms|mh||5|Vico San Gaetano 06||||||3
+Le Dimore Del Re|mh||5|Via La Giudea 41||||||3
+Le Duchesse Rooms and Events|mh||5|Duchessa D'Andria 2 (Trani)||||||222
+Mamaco Trani|mh||5|Via Bellini 12 (Trani)||||||18
+Marcone Luxury Rooms - Il Giardino Di Pietra|mh||5|Via San Martino, P. T-1-2-3 24||||||3
+Novecento|mh||5|VIA E. FUSCO 47 (trani)||||||278
+Piazza Teatro|mh||5|Via Bellini 12||||||157
+Suite White House|mh||5|San Donato 5 (Trani)||||||17
+Torre Lama Room Breakfast|mh||5|Strada Adriatica 115||||||215
+4 Camere A Trani|mh||4|Piazza Tomaselli 13||||||3
+Ammare B&b|mh||4|Lungomare Cristoforo Colombo 47||||||24
+B&b Palazzo Paciotti|mh||4|Via La Giudea 41|||103y|1wt9||3
+Cittadella28 Like At Home|mh||4|Cittadella 28 (trani)||||||123
+Deas b&b|mh||4|c.so Vittorio Emanuele 242 (Trani)||||||145
+Dimore Mediterranee|mh||4|Comneno 29 (Trani)||||||18
+Gorga|mh||4|S.P. 13  BISCEGLIE-ANDRIA Km. 10,700||||||3
+Harbour Exclusive Rooms|mh||4|Mercadante 4||||||18
+I Colori Della Puglia|mh||4|Via Mario Pagano 49||||||3
+Il Sole|mh||4|Via Pisa 7||||||159
+La Grazia  Di Erriquez Miriam|mh||4|Lorenzo Festa Campanile 15||||||348
+Lagalante Wellness Rooms|mh||4|Attilio Lagalante 7||||||197
+Palazzo Marina Boutique|mh||4|Via Tiepolo 9||||||3
+Shabby Home|mh||4|Via Avv. Nicola Rasoli 10||||||3
+South Blue|mh||4|giustina rocca 49 (Trani)||||||452
+Tabula Maris|mh||4|VIA OGNISSANTI 96 (Trani)|||103f|1wti||129
+Tabula Maris B&b|mh||4|Via Ognissanti 86 86 (trani)|||103f|1wti||18
+White House|mh||4|Prologo 6 (Trani)||||||17
+longobardi 3109|mh||4|lorenzo festa campanile 3 (trani)||||||3
+Agora' B&b|mh||3|VIA CALATAFIMI 94 (Trani)||||||176
+Al Vico|mh||3|Vico Statuti Marittimi 10||||||3
+Almarea|mh||3|Mario Pagano 100|||fxe|1sju||3
+Arco' Suite|mh||3|Via A. Prologo 6||||||299
+B&B Umberto 33|mh||3||||61w|1gzh|o
+B&b Baia Del Gruccione|mh||3|Via Malcangi 263||||||3
+B&b Chilometro 06|mh||3|Via San Gervasio 6 (trani)||||||62
+B&b Il Pesciolino|mh||3|Via V.vecchi 5||||||191
+B&b Lucy Ai Giardini Sul Mare|mh||3|Piazza Plebiscito 11||||||3
+B&b Port'antica Trani - Affittacamere|mh||3|La Giudea 56 (centro Storico)||||||94
+B.& B. Villa Fatima|mh||3|Via I Capirro 4 (trani)||||||3
+Dimore Del Sud|mh||3|Via Aldo Moro 10||||||3
+FESTA Affittacamere by LE MARINELLE|mh||3|Via Lorenzo Festa Campanile 16 (TRANI)||||||76
+Fenix|mh|3|3|Annibale Maria Di Francia 146||||||3
+Gioia Rooms Trani|mh||3|Via Avv. G. Gioia 4||||||3
+Giuvinci|mh||3|Umberto I° 8 (Trani)||||||3
+Homing Borgia 1|mh||3|Via Cambio 7||||||3
+La Banchina Luxury Suites|mh||3|Cambio 1 (Trani)||||||458
+La Bella Trani|mh||3|Lungomare Cristoforo Colombo 168||||||3
+La Casa Di Felix|mh||3|Via Ognissanti 13||||||125
+La Ginestra|mh|2|3|Via Duchessa D'andria 65||||||3
+La Home 1909|mh||3|San Giorgio 41 (Trani)||||||595
+La Maison Rouge|mh||3|CONTRADA CASA ROSSA s.n.c.||||||494
+La Sinagoga|mh||3|Via San Donato 21||||||3
+La Soffitta|mh||3|VIA OGNISSANTI 123 (Trani)|||1y52|u2x||271
+Le Dimore Di Don Corrado|mh||3|Via San Giorgio 7||||||3
+Le Palme|mh||3|Lungomare Cristoforo Colombo 20||||||3
+Le Stanze Di Ambra|mh||3|cavour 84 (Trani)||||||3
+Levante|mh||3|Via Genova 3||||||3
+Maremaris B&B Trani|mh||3|Via Grado 1||||||3
+Mulberry House|mh||3|Via Marsala 55||||||431
+Mulberry House|mh||3|Via Marsala 55 (trani)||||||62
+My Room In Trani|mh||3|Via E. Baldassarre 43||||||3
+MyHouse B&B|mh||3|Via Aldo Moro 10/5 (Centro)||||||544
+Oroverde Rooms Nel Cuore Di Trani|mh||3|Piazza Garibaldi 13 (trani)||||||250
+Palazzo Bianchi Domus Holidays|mh||3|Via Arcangelo Prologo 23||||||3
+Palazzo Lavi 1923|mh||3|Via La Giudea 52 (trani)||||||18
+Piazza Teatro Apartments & Rooms|mh||3|Via Rossini 8 (TRANI)||||||3
+Porto Trani|mh||3|Via Statuti Marittimi 44||||||22
+Posta Di Colonna|mh||3|Via Malcangi 253||||||3
+Radici|mh||3|Via Mario Pagano 49||||||424
+Suite Santa Chiara|mh||3|Via Pedaggio Santa Chiara 166||||||447
+Tornare'|mh||3|Corso Regina Elena 39||||||3
+Torrente Antico|mh||3|Via Santa Maria 66||||||3
+VICO Affittacamere by LE MARINELLE|mh||3|Vico Forno Vecchio 7 (TRANI)||||||76
+Via Verdi Cinquanta|mh||3|Via Verdi 50||||||3
+Vigna Caracciolo|mh||3|Via Bisceglie 111||||||360
+Villa Erry|mh||3|Via Martiri Di Palermo 119||||||3
+Villa Pietra Bianca B&b|mh||3|Vecchia Trani-corato 9 (trani)|||126|1mqe||3
+Volpe & Uva|mh||3|Via Casale 1 (trani)|||628|1gz9||536
+frida suite home|mh||3|corso italia 19 (trani)||||||3
+42Zanardelli|mh||2|G.zanardelli 42 (trani)||||||3
+A Casina|mh||2|Via Mario Pagano 36||||||3
+Ai Carrettieri|mh||2|Via Carrettieri 28||||||3
+Antico  Molino|mh||2|Via N. De Roggero n. 66 66|||1alm|zoo||3
+B&b Dimora Leonardo|mh||2|VIA CRISTINA DI SVEZIA 8 (Trani)||||||91
+B&b Suite Home Trani|mh||2|VICO CAMBIO II 1 (Trani)||||||561
+B&b Valleluna|mh||2|69^ Strada A Denominarsi 33||||||3
+B.&b. Terra Del Sole|mh||2|Piazza Quercia 19 (trani)||||||3
+Bebio Rooms|mh||2|VIA BEBIO 67 (Trani)||||||616
+Bellatmosfera|mh||2|Martiri Di Palermo 3 (trani)|||1nqj|tce||3
+Beltrani Rent Rooms|mh||2|Via Fra' Diego Alvarez 29/27||||||3
+Bianca's Rooms Di Antonio Franzese|mh||2|Vico Forno Vecchio 7 (trani)||||||3
+Camera A Sud Trani|mh||2|Via Goffredo 38 (trani)||||||121
+Casa Angela|mh||2|Via Pedaggio Santa Chiara 83||||||3
+Casa Vischi|mh||2|Via Nicola Vischi 12||||||3
+Casabera|mh||2|Piazza Garibaldi 15||||||3
+Corte Kyrios|mh||2|Piazza Campo Dei Longobardi 2 (trani)||||||3
+De Roggiero Rooms|mh||2|Via Nicola De Roggiero 100-102 (trani)||||||453
+Dimora-26|mh||2|Gorizia 26||||||18
+Dimore Blanco|mh||2|Vico Sant'agata 2||||||3
+Dimore Marinare Luxury Suites|mh||2|Statuti Marittimi 86 (Trani)||||||352
+Dolce Riposo|mh||2|Ruggero Leoncavallo 6-8||||||458
+Donato Rooms|mh||2|Via E. Comnen0 67||||||3
+Fabricanovantacinque|mh||2|Via Nicola De Roggiero 95||||||3
+Gallo Home|mh||2|Via Nigretti 27||||||3
+I Trulli Sul Mare|mh||2|S.s. 16 Trani-bisceglie 115||||||293
+Il Moretto|mh||2|Via Cambio 41||||||3
+In Rada|mh||2|Via E.comneno 29||||||3
+La Casa Dei Nonni|mh||2|Via Delle Crociate 43||||||3
+La Giudecca Trani|mh||2|VIA LA GIUDEA 58 (Trani)||||||532
+La Mitria Rooms And Breakfast|mh||2|Via San Giovanni Russo 53||||||3
+Le Case di S|mh||2|Via Goffredo da Trani 23||||||3
+Locanda bed&Breakfast Trani|mh||2|Via Zanardelli 10/12||||||3
+Maison Divino|mh||2|Via Scolanova 23|||sb0|1te0||344
+Ognissanti|mh||2|Via Ognissanti 101||||||3
+Petra B&B|mh||2|Via Umberto 73 (Trani)||||||179
+Porto Trani Maison D'hôtes|mh||2|EDOARDO FUSCO 4 (Trani)||||||3
+Sotrani|mh||2|Via Lorenzo Festa Campanile 9||||||3
+Sottovento|mh||2|Corso A. De Gasperi 49/b||||||3
+Suite 210|mh||2|Via Malcangi 210||||||3
+Suite Home Trani|mh||2|VIA NIGRETTI 11 (Trani)||||||3
+Suite Port View|mh||2|Via Statuti Marittimi 52 (Trani)||||||3
+Suites Elifani|mh||2|Piazza plebiscito 21/22 (Trani)||||||484
+Sweet Home Guendalina|mh||2|Via Cittadella 28 (trani)||||||217
+Talino|mh||2|Nigrò 64||||||16
+Terra Bianca|mh||2|1 Capirro 25||||||3
+Trani Palace Vi.ma.|mh||2|Via Carrettieri 15||||||3
+Turenum Apartment B&b|mh||2|Via Marsala 41||||||3
+Villa Pintucci|mh||2|Via Capirro I 35 (trani)||||||3
+Vischi Affittacamere By Le Marinelle|mh||2|Ognissanti , Vicolo La Rosa 70, 11 (TRANI)||||||76
+di sole di luna|mh||2|duchessa d andria 71 (trani)||||||3
+3 Archi|mh||1|Piazza Tomaselli 3||||||3
+APulia casa e cucina|mh||1|dei Mirti 7 (Trani)||||||3
+Ajde Rooms & Breakfast|mh||1|Via Montebello 11||||||3
+Alma B&b|mh||1|Via Umberto I 174||||||3
+Appartamento Il Monastero|mh||1|Lungomare Cristoforo Colombo 168||||||11
+Arco.1.6.6|mh||1|Pedaggio Santa Chiara 166 (trani)||||||3
+B&B Dalmazia|mh||1|Dalmazia 18 B (TRANI)|||1jin|svo||447
+B&B Il Pittore del Mare|mh||1|Via Nicola de Roggiero 156 (Trani)||||||3
+B&b Incentro Trani|mh||1|Istria 7 (trani)||||||379
+B&b Oltremare|mh||1|Via Andrea Gusmai 18 (trani)||||||3
+B&b Torre Canina Suite|mh||1|Vicolo Corte Canina 10||||||3
+Bed&Breakfast Palazzo Bianchi|mh||1|Arcangelo Prologo 23||||||3
+Bolina|mh||1|Via Portantica 22||||||3
+Borgosangiovanni|mh||1|Via San Giovanni Russo 30||||||183
+Casa Amabile|mh||1|Piazza Mazzini 15||||||3
+Casa Neva|mh||1|via ognissanti 36||||||403
+Dimora 281|mh||1|Amedeo 281 (Trani)||||||458
+Donna Isabella|mh||1|Via San Nicola 12|||qwo|29hb||3
+Donna Porzia|mh||1|Piazza Della Repubblica 29/15||||||3
+Dormire' Trani|mh||1|Via San Giovanni Russo 4/6||||||3
+Golden Bay|mh||1|Viale De Gemmis 3||||||254
+Il Faletto|mh||1|VIA SIMONE DE BRADO 28 (Trani )||||||3
+LOFT CARRETTIERI Affittacamere by LE MARINELLE|mh||1|Carrettieri 22 (trani)||||||76
+La Banchina holiday ROOMS|mh||1|Ognissanti 49 (Trani)||||||332
+La Casetta Di Guendalina B&b|mh||1|Cittadella 18||||||3
+La Dimora Del Principe|mh||1|Via Bebio 19||||||3
+La Sorgente B&B|mh||1|Via Palestro 25||||||3
+Loft 43|mh||1|Giorgio Amendola 43||||||18
+Loft 45|mh||1|Via Giorgio Amendola 45 (trani )||||||427
+Monolocale Blanco|mh||1|Via San Giovanni Russo 20||||||3
+Montebello Trani|mh||1|VICO SPIRITO SANTO 18 (Trani)||||||590
+Novecento  Mazzini|mh||1|Piazza Mazzini 19 (Trani)||||||495
+Officina15|mh||1|Cesare Lambertini 15 (trani)||||||3
+Palazzo Romanelli|mh||1|Via Ten. L. Morrico 5||||||3
+Piazzetta Scolanova|mh||1|Via Scolanova 13||||||3
+Realia Home|mh||1|Via Madonna Delle Grazie 23 (trani)||||||326
+San Domenico|mh||1|Via Elena Comneno 9||||||3
+Struttura ricettiva: La Reggia del Sol|mh||1|Ademario Da Trani 10 (trani)||||||3
+Travel & Living|mh||1|Piazza della Repubblica 29/15|||102o|1wuc||3
+Villa Allegra|mh||1|Primo Capirro 44 b||||||3
+Villa Bianca|mh||1|Via Vecchia Trani-corato 28||||||3
+Villa Carcano|mh||1|Vicinale Moschetto 3||||||240
+Villa Mediterranee|mh||1|Strada Don Tito I¿ 51||||||3
+Agriturismo Baglio Pollicarini|mh||||||716|1gmv|o
+Agriturismo Borgo Furma|h||||||6po|1gw2|o
+Agriturismo Casalgismondo|h||||||5zj|1ii1|o
+Agriturismo Colle San Mauro|mh||||||4ne|1hqp|o
+Agriturismo Fazzolari Nicola|h||||||izm|21c7|o
+Agriturismo Il Melograno|h||||||kah|21p1|o
+Agriturismo La Pizzuta|h||||||k2j|21xa|o
+Agriturismo Leonida|h||||||jex|21ej|o
+Agriturismo Masseria Mandrascate|mh||||||6ug|1h1b|o
+Agriturismo Parco Verde|mh||||||sec|1sv2|o
+Agriturismo Piccola Raieda|mh|||Via Brento 3|40037||1nrs|t8x|o
+Agriturismo Valle dell’Elsa|mh||||||5ew|1h7i|o
+Agriturismo a Casa di Elena|h||||||jqq|2256|o
+Al Ritrovo|h||||||681|1h45|o
+Azienda agrituristica Paparanza|mh||||||725|1h5g|o
+B&B Alfredo & Filippa|mh||||||6at|1hlq|o
+B&B Lucy|h|||Piazza Plebiscito 11|76125||103m|1wut|o
+B&B Ruggero I di Sicilia|mh|||10|||61m|1gzl|o
+B&B Suite Trani|mh||||||103e|1wtt|o
+B&B Sulla via degli Dei|mh|||Via Brento 11|40037||1nss|t8r|o
+Bed & Breakfast Germinario|mh|||Via Giovanni Bovio 4|76125||103p|1ws5|o
+Casa Nera|mh|||Via Ognissanti 36|||103v|1wtc|o
+Corteinfiore|mh||||||103z|1wte|o
+Cosmo Rooms|mh||||||fxe|1sjz|o
+Hotel NH Caltagirone Villa San Mauro|h|4|||||4t1|1i42|o
+Hotel Pomara|h|3|||||58i|1hgv|o
+Hotel Villa Sturzo|h||||||4vf|1ick|o
+La Banchina|mh||||||103r|1wte|o
+La Ganzaria|mh||||||594|1hi4|o
+La Mitria|mh|3||Via San Giovanni Russo 53|76125||1048|1wsb|o
+La Quercia e l'Asino|mh||||||658|1gyv|o
+Leano agriresort|h||||||5wa|1h8k|o
+Locanda Garzelli|h||||||1gx7|m3x|o
+Ostello del Borgo|ah||||||620|1gzz|o
+Parco degli Angeli Resort|h||||||1y1x|u3h|o
+Salemi Agriturismo|mh||||||5z5|1hbz|o
+San Giorgio Rooms|mh||||||4y4|1i4q|o
+Villa Romana|h|3|||||61k|1h0a|o
+Cittadella Sanguis Christi|x||52|Arno 2 (trani)|||||m|3
+residence la pietra|x||8|benedetto ronchi 2 (trani)|||||m|380
+Fabris Palace Residence|x||6|Vico Ii Cambio 6|||||m|3
+Dimora San Francesco|x||4|Fusco 4|||ucn|24ma|m|18
+G. Bassi|x||4|Via San Giorgio 1|||||m|515
+Oroverde Suite Nel Cuore Di Trani|x||3|Piazza Garibaldi 13/14 (trani)|||||m|250
+Palazzo Apulia|x||3|Lionelli 32-36|||||m|604
+Che Vista|x||2|Nicola de Roggiero 46 (trani)|||||m|3
+Maison & Suite|x||2|Via Malcangi 141 A/B (TRANI)|||||m|208
+Malù|x||2|San Martino 30|||||m|424
+Ostello Hub Porta Nova|x||2|Nigrò 18 (Trani)|||||m|3
+Palazzo Bianchi Domus Holidays|x||2|Via Arcangelo Prologo 23|||||m|3
+piazzetta 42 holiday room|x||2|piazza nassirya 42 (trani)|||||m|19
+Arco14|x||1|via cittadella 14|||||m|18
+Fondaco Dei Longobardi|x||1|Via Statuti Marittimi 24|||||m|3
+Home72|x||1|Via Cambio 14|||||m|3
+Mamaco Trani Homey|x||1|Via Santa Maria 51 (Trani)|||||m|18
+Oroverde Living Level Nel Cuore Di Trani|x||1|Piazza Garibaldi 14 (trani)|||||m|250
+Piazza Teatro|x||1|Via Santa Maria 51|||||m|542
+100 Passi Dal Castello|x|||Via Lionelli 18|||||m|854
+A Casa Di Nonna Rosa|x|||Via Don Rossi 10|||1pyw|7cc|m|951
+A Casa Di Sirena|x|||Via Tolomeo 14|||||m|674
+A Casa Tua|x|||Via Pedaggio Santa Chiara 130|||||m|964
+A Casa di Cico|x|||Piazza Tomaselli 9|||||m|963
+A Due Passi Dal Mare|x|||Via Ognissanti 62-64|||||m|926
+AP Luxury Room|x|||Via Nigrò 63|||||m|664
+Acqua cotta|x|||Piazza Cesare battisti 4|||||m|1101
+Aduepassi Temporary Apartment|x|||Via Giustina Rocca 17|||||m|677
+Ale&Anda|x|||Via Pietro Palagano 40|||||m|803
+Ale&Anda luxury room|x|||Vico San Donato 19|||||m|1082
+Ale&Anda2|x|||Via Marsala 77|||||m|1275
+Alla Corte di Manfredi|x|||Via Romito 86|||||m|1021
+Angiporto Ognissanto: la Vista|x|||Via Ognissanti 31|||||m|695
+Angiporto Ognissanto: le Mura|x|||via ognissanti 31|||||m|796
+Annare'|x|||Via Sinagoga 50|||||m|713
+Annunziata|x|||Vi Annunziata 3|||||m|776
+Antica Trani|x|||Via San Giovanni Russo 7|||||m|744
+Antica Trani|x|||Via San Giovanni Russo 7|||||m|730
+Appartamento Caccianferno|x|||Via San Nicola 5|||||m|709
+Appartamento Trani|x|||Via Nicola Vischi 14|||||m|1309
+Appartamento Turistico La Maiolica|x|||via Simone de Brado 74|||||m|677
+Appartamento turistico Miry|x|||Don Giuseppe Rossi n° 16|||||m|677
+Arco di Luna|x|||Vicolo Morola 26|||||m|1404
+Armea Suite Apartment|x|||C.so don Luigi Sturzo 10|||||m|1126
+Attico Blu|x|||Via Don Raffaele Sarno 5|||||m|711
+Attico sul mare|x|||Vico Gemona 3|||||m|677
+Audacia|x|||Via Giuseppe Verdi 50|||||m|1082
+Autentica Trani|x|||Vico Sant'agata 34|||||m|701
+B&B Dei Girasoli|x|||Via Dei Girasoli 8|||||m|700
+B&B Principe Amedeo|x|||via Principe Amedeo 51|||14wh|12k4|m|935
+B&B Raffaello|x|||Via Raffaello Piracci 7|||||m|1422
+B&b  Mazzini|x|||Piazza Giuseppe Mazzini 7|||||m|1301
+B&b L'ulivo|x|||Professore Giovanni Macchia (ex 93^ Strada  A Denominarsi) 7|||||m|1037
+B&b Romito|x|||Via Romito 4|||1gyx|lyv|m|677
+BROWN TEMPORARY HOUSE di Cannone Giovanni|x|||Via M. di Palermo 144|||||m|1546
+Bea Luxury Room Trani|x|||Via Fra' Diego Alvarez 39|||||m|794
+Bebio Rooms|x|||via bebio 67|||||m|960
+Bel Vedere|x|||Via Fra' Diego Alvarez 25|||||m|901
+Belleville|x|||Via Romito 15|||1iz4|mel|m|1145
+Beppe House|x|||Via Barisano 54|||||m|1247
+BiancaLuna|x|||Via San Giorgio 55|||||m|707
+Bilocale nel centro storico|x|||Via Scolanova 18 18|||||m|724
+Bitta|x|3||Vicolo  Maria Ciardi 7|||||m|774
+Blu Mare|x|||via Festa Campanile 9|||||m|1067
+Bookanvillea|x|||Via Attilio Gisotti 2|||||m|677
+Buongiorno E Benvenuti|x|||Via Domenico Sarlo 13|||||m|863
+CASA MARi'|x|||Via Frate Diego Alvarez 5|||||m|731
+CASA NiNi'|x|||Via Mario Pagano 164|||||m|1181
+Camera CORTE|x|||Via Lionelli 3|||||m|799
+Camera TOP|x|||Via Lionelli 3|||||m|799
+Capocefalo House|x|||Lungomare Cristoforo Colombo 120|||||m|677
+Caposele38|x|||via Caposele 38|||||m|1062
+Carrube Apartments|x|||Via Fiume 12|||||m|1027
+Casa  Martinclà|x|||Via Sasso 34|||||m|1261
+Casa Blu|x|||Via Giovanni Bovio 173|||||m|1120
+Casa Carmela|x|||Piazza Albanese 47|||||m|776
+Casa Cima|x|||Via Pisa 28|||||m|677
+Casa Claudette|x|||Via Fra Diego Alvarez 3|||||m|1219
+Casa Clo|x|||corso imbriani 103|||||m|951
+Casa Degli Artisti|x|||Via Attilio Lagalante 19|||||m|712
+Casa Fedele|x|||Via Cambio 19|||||m|770
+Casa Felice|x|||Via Nicola De Roggiero 74-76|||||m|1304
+Casa Gaia|x|||Via Angelo De Bramo 19|||||m|1607
+Casa Gilu'|x|||vico prof. Caiati 4|||||m|960
+Casa Il Vento Da Levante|x|||Via Mario Pagano 32|||||m|1074
+Casa Liberty|x|||Piazza Libertà 9|||||m|945
+Casa Marisol Trani|x|||Via Goffredo da Trani 23|||||m|649
+Casa Martina|x|||via sinagoga 25|||||m|679
+Casa Mavi|x|||via giustina rocca 17|||||m|679
+Casa Merina|x|||Via Romito 20|||||m|1228
+Casa Mia|x|||Via Aldo Moro 44|||||m|799
+Casa Nannina|x|||via La Giudea 4|||||m|1506
+Casa Nel Vicolo|x|||Via Biagio Molinaro 37|||||m|674
+Casa Patrizia|x|||Piazza re Manfredi 7|||||m|917
+Casa Per Affitto Turistico Albachiara|x|||Via Amedeo 279|||||m|774
+Casa Pitagora|x|||Via Montegrappa 32|||jh7|2206|m|700
+Casa Scilla|x|||via Gioacchino Rossini 8|||||m|1544
+Casa Serenity|x|||via giovanni bovio 85|||||m|786
+Casa Torrebianca|x|||via giacinto dell'Olio 3|||||m|879
+Casa Vacanza Castello|x|||Via Fra' Diego Alvarez 3|||||m|679
+Casa Vacanze Al Castello|x|||Via Romito 118|||||m|677
+Casa Vacanze Il Geco|x|||Via La Giudea 15|||||m|701
+Casa Vacanze Il Giardino Di Via Beltrani|x|||Via Beltrani 35|||||m|693
+Casa Vacanze Trani|x|||Via Malcangi 29|||||m|1610
+Casa Vacanze al castello|x|||Via Romito 118|||||m|817
+Casa Vintage|x|||Via Romito 15|||1k6j|pbv|m|701
+Casa al Porto di Trani|x|||Via Ognissanti 45|||||m|679
+Casa d'aMare|x|||Via Aldo Moro 10|||||m|649
+Casa di Erminio|x|||via Giustina Rocca 24|||||m|745
+Casa di Evan|x|||Piazzetta Pedaggio Santa Chiara 142|||||m|677
+Casa di Giovanna|x|||Via Sant'Agostino 30|||||m|937
+Casa mausoleo|x|||via mausoleo 11|||||m|970
+Casa mia|x|||Via San gervasio 88|||||m|677
+Casa paduos|x|||Via San Martino 9|||||m|677
+Casa vacanze Disque Rouge|x|||Via Romito 15|||||m|701
+Casa vacanze Trani|x|||Via Giacinto Dell¿Olio 3|||||m|1187
+Casa vacanze Valenziano|x|||via andria 20/P|||||m|785
+Casa vacanze da Raffaella|x|||Via radeprando 12|||||m|677
+Casa vacanze da Savio|x|||Via Palestro 17|||||m|1193
+Casavito|x|||l colombo 14|||||m|926
+Casetta del Vico|x|||Vico S. Leonardo 4|||||m|677
+Charme Room - Dimora d'incanto|x|||Via San Giovanni Russo 22|||||m|803
+Charming Apartment Centre Town|x|||Piazza Marconi Guglielmo 9|||||m|677
+Chiave di Volta|x|||Via Maraldo da Trani 42|||||m|698
+City Garden|x|||via merano 12|||xce|fb3|m|1162
+Civico 60|x|||Via Dalmazia 60|||||m|1320
+Come a casa|x|||Via accetta 6|||||m|1424
+Come una volta|x|||Via Fra Diego Alvarez 30|||||m|724
+Conchiglia Rosa|x|||Via Malcangi 210|||||m|677
+DIMORAdAMARE|x|||Via Gemona 9|||||m|1432
+Da Clodet|x|||Via Felicita Nigretti 08|||||m|677
+DaDa' Home|x|||Via Romito 15|||||m|701
+DeGasperi Studio Apartment|x|||Corso Alcide de Gasperi 73C|||||m|1530
+Deby Home|x|||via Firenze 24|||||m|1054
+Dimora Affaccio Sul Porto|x|||Via Cambio 4|||||m|993
+Dimora Alba Sul Mare|x|||Via Nicola De Roggiero 46|||||m|677
+Dimora Antica Santa Chiara|x|||Via Pedaggio Santa Chiara 60|||||m|792
+Dimora Brezza|x|||Via Elena Comneno 30|||||m|727
+Dimora Dei Templari|x|||Via Ognissanti 24|||||m|823
+Dimora Di Mare Trani|x|||Via Sinagoga 42|||||m|806
+Dimora Il Roseto|x|||Via Genova 9|||||m|823
+Dimora La Regina|x|||Via Fra Diego Alvarez 89|||||m|728
+Dimora Loconte|x|||Via Ognissanti 36|||||m|873
+Dimora Mazzini|x|||Via Porta Antica 8|||qs4|29t2|m|1041
+Dimora Montereale|ap||||||101v|1wwa|mo
+Dimora Moscato Reale|x|||Via Fra Diego Alvarez 87|||||m|728
+Dimora Olio & Pepe|x|||Via Antonello da Trani 11|||||m|701
+Dimora Parole Note|x|||Via delle Crociate 21|||||m|1240
+Dimora Pietra E Mare Trani|x|||via Simone De Brado 19|||||m|1290
+Dimora Scoglio Di Frisio Vista Mare|x|||Via Spalato 3|||||m|993
+Dimora dAmare|x|||Via Ognissanti 56|||||m|1141
+Dimora dell'Amore|x|||via Goffredo da Trani 27|||||m|1229
+Dimora di Goffredo|x|||Via Goffredo da Trani 30|||||m|677
+Dimora in centro|x|||Via Calatafimi 54|||||m|677
+Dimore Capirro|x|||via Giacomo Puccini 22|||||m|1428
+Emozioni dal Porto|x|||Via Ognissanti 59|||||m|1082
+Enjoy - Monolocali Int.5 E Int.6|x|||Via San'tagostino 35|||||m|1029
+Epoca suite house|x|||via rodunto 21|||||m|803
+Est Est Est|x|||Via Monte d'Alba 74|||||m|1496
+Flower|x|||Via Gorizia 30|||||m|1016
+Fondaco dei Longobardi|x|||via Statuti Marittimi 24|||||m|1165
+Galileo Al Mare|x|||Via G.GALILEI 1/A|||||m|677
+Galileo Rooms|x|||Lungomare Cristoforo Colombo 2|||||m|1297
+Ginex Luxury Suite|x|||Via Nicola Vischi Snc|||||m|812
+Giudea Home|x|||Via La Giudea 31|||||m|989
+Giuvinci 2|x|||Via Paolo Emilio 12 14|||||m|1073
+Golden rooms|x|||Piazza sarro 18|||||m|677
+Grazioso appartamento vista mare a Colonna, Trani|x|||viale de Gemmis 16|||||m|1139
+Green mini-House|x|||Via Maiorano 76|||||m|792
+Group blanco|x|||Via Romito 88|||||m|817
+GuestHost - La casa dei pini|x|||Via Caposele 55/59|||||m|1222
+GuestHost - Trani Centrale Cuore Autentico|x|||Via Stendardi 51|||||m|1021
+GuestHost - Trani Veranda 300m Mare|x|||Via Bari 2b|||||m|1295
+GuestHost ¿ Attic apartment with view in Trani|x|||Via Paolo Borsellino 57|||||m|721
+GuestHost ¿ La rosa dei venti|x|||Via Galileo Galilei 1/a|||||m|793
+Hakuna Matata Holiday House|x|||Via Caposele 19|||||m|1599
+Happy Sunday|x|||Via Sasso 38|||||m|677
+Happynesshouse|x|||Via Palestro 11|||||m|723
+Harry's House|x|||Via Cittadella 8|||||m|914
+Hauze Trani|x|||Via Pisa 24|||||m|1561
+Home Santa Chiara|x|||Via pedaggio santa chiara 130|||||m|1189
+Home Trani|x|||Via Dalmazia 115|||||m|905
+Home sweet home|x|||Via Capitano Renato Valente 4|||||m|1137
+House Loto|x|||VIA S. de BRADO 36|||||m|819
+Hôtel (nom non renseigné)|h||||||5zh|1ihx|mo
+I Doganieri - guesthouse|x|||Via Scolanova 12|||||m|707
+I Doganieri - guesthouse|x|||Via Scolanova 14|||||m|707
+I Doganieri - guesthouse|x|||Via Scolanova 14|||||m|1574
+I Sensi luxury suite Trani|x|||Via bovio 19|||||m|719
+Il Falso Pepe|x|||Via Annibale Maria di Francia 117|||||m|677
+Il Giardino della Giudecca|x|||Via La Giudea 44|||||m|974
+Il Nido Del Sole|x|||Via  Carrettieri 1|||||m|1381
+Il Nido Della Gioia|x|||Via Aldo Moro 19|||||m|700
+Il Piccolo Colosseo|x|||Via Galileo Galilei 10|||||m|968
+Il Rifugio del Mare|x|||Lungomare Cristoforo Colombo 156 A|||||m|1052
+Intranis|x|||Corso Vittorio Emanuele 134|||||m|970
+Iris Apartment|x|||Piazza dei Longobardi 13|||||m|1247
+Isabella Home|x|||Via Parenzo 33|||||m|836
+KidsApartments Trani|x|||Via De Nicola 71|||||m|798
+L'alba sul mare|x|||via S. Magno 4|||1dty|1czq|m|655
+L'attico di Dimore del Sud|x|||Via Firenze 21|||||m|1651
+La Casa Di Myriam|x|||Via Galileo Galilei 12|||1y4q|17jf|m|768
+La Casa di Cico|x|||piazza Tomaselli 9|||||m|963
+La Casa di Fabiola|x|||Piazza della Repubblica 35|||1bly|1du5|m|677
+La Casetta di Marilù|x|||Via Rodunto 18|||||m|653
+La Casina di Luna|x|||Vico Porta Antica 3|||||m|1368
+La Chiocciola|x|||Via Romito 14|||||m|825
+La Dimora Di Rina|x|||Via San Martino 34|||||m|677
+La Dimora di Nonna Lucia|x|||Via Giovanni Pascoli 6|||||m|863
+La Dimora di Piero|x|||Via Umberto 277|||||m|925
+La Fenice - Abbondanza|x|||vico G. Morola 34|||||m|914
+La Fenice - Delizia|x|||vico G. Morola 32|||||m|834
+La Fenice - Splendore|x|||vico G. Morola 32|||||m|834
+La Maison De Marguerite|x|||Vicolo San Francesco 17|||||m|942
+La Maison Des Amis|x|||Via Pietro Palagano 113|||||m|677
+La Scaletta Trani|x|||Via Pedaggio Santa Chaira 130|||||m|776
+La Torre Simo|x|||via San Giovanni Russo 10|||||m|677
+La Torretta di Sant¿Anna|x|||Vicolo Morola 18/20|||||m|711
+La casa bianca|x|||Strada Adriatica 11|||||m|1229
+La casa del viaggiatore|x|||corso Imbriani 105|||||m|960
+La casa della sposa|x|||Corso don Luigi Sturzo 58|||||m|1607
+La casa delle sorprese|x|||Vi Angelo De Bramo 19|||||m|1607
+La casa di Pepe|x|||via Fra Diego Alvarez 35|||||m|1207
+La casa sul mare|x|||Via Pola 2|||w41|1eeh|m|677
+La casa sul mare di Elena|x|||Via Pola 3|||||m|863
+La casetta di Cecilia|x|||via Sangervasio 77|||||m|654
+La casetta di Claudette|x|||Via Fra Diego Alvarez 3|||||m|1219
+La finestra sul porto|x|||Via Statuti marittimi 7|||||m|1078
+La perla di Ale|x|||via carrettieri 18|||||m|873
+La prima dimora|x|||Via Barisano da Trani 43|||||m|1161
+Le Due Ninfe|x|||Via Simone De Brado 113-115|||||m|1145
+Le Rondini|x|||Via Andria 162|||||m|1182
+Le Stanze Ritrovate|x|||Via Sinagoga 48|||||m|923
+Le dimore di Federico|x|||via g.Russo 45|||||m|1041
+Le volte di tufo|x|||via Mario Pagano 71|||||m|1594
+Levante Home|x|||Via Ragazzi Del 99 4|||||m|1342
+Levante home|x|||Via Nicola de Roggiero 46|||||m|1283
+Little Dreams Apartment|x|||Via Umberto 182|||||m|797
+Little Dreams Apartment|x|||Via Umberto 182|||||m|797
+Little Home|x|||Via ademario da trani 9|||||m|786
+Locazione Turistica|x|||Via Elena Comneno 21|||||m|679
+Locazione per tutti|x|||Via Palmiro Togliatti 29|||||m|736
+Locus Pendinelli|x|||Via Cambio 53|||||m|1331
+Loft 15|x|||Via Amedeo 188|||||m|1223
+Loger le soleil|x|||Via Dei Mandorli 6|||||m|726
+LuMaHouse|x|||via margherita di borgogna 27|||||m|1026
+Ludovica's house|x|||Via Malcangi 5|||||m|649
+Luxury Way kenzia|x|||via bebio 4|||||m|968
+Lyon Vischi|x|||via nicola vischi 21|||||m|1474
+MAIOLICA Holiday House|x|||Via Petronelli 17|||||m|674
+Magia e Incanto|x|||Via San Giovanni Russo 1|||||m|1016
+Maison Bleu JOLIE|x|||via statuti marittimi 58|||||m|1062
+Maison Bleu TRES JOLIE|x|||via statuti marittimi 58|||||m|674
+Maison d'hôtes (nom non renseigné)|mh||||||jqi|221w|mo
+Maison de Marie|x|||Via Sinagoga 39|||||m|677
+Mare dentro|x|||Via bebio 74|||||m|1105
+Maresia Di Merra Alessandra|x|||Via Palmieri 33|||||m|863
+Marevita|x|||Via Fiume 42|||||m|746
+Marilu|x|||Via Madonna delle Grazie 10|||||m|1295
+Marina's Rooftop Trani|x|||Via VIII Marzo 10|||||m|1313
+Marmor|x|||Corso Vittorio Emanuele 134|||||m|677
+Masseria Iudica|ch||||||6yw|1j5c|mo
+Matinelle|x|||Contrada Matinelle 71|||||m|994
+Mbacicc|x|||Via Mario Pagano 118|||||m|1357
+Meridiano Trani|x|||via Giovanni Bovio 10/12|||||m|1005
+Mille Bolle Blu|x|||Via Lionelli 32|||||m|901
+Milu' Apartment|x|||Via Malcangi 348|||||m|993
+Mini-House Sinagoga Silver|x|||Via Sinagoga 23|||||m|677
+Mini-House Sinagoga Violet|x|||Via Sinagoga 25|||||m|677
+Minicasa Trani|x|||Piazza Campo Dei Longobardi 35|||||m|840
+Monolocale prezioso/Suite Sara|x|||via leopardi 6A|||||m|805
+Monolocale soppalcato|x|||Via Ettore Baldassarre 44|||||m|1341
+Nausicaa|x|||Via Sant'Agostino 39|||||m|1242
+No Church Inside|x|||Vico Morola 38|||||m|677
+Nouvelle VAG|x|||via calatafimi 40|||||m|834
+Nuvole Appartamento|x|||Lungomare Cristoforo Colombo 10|||||m|993
+N¿ 4|x|||Vico Leopardi 4|||||m|677
+Ognissanti80|x|||Via Ognissanti 80|||||m|1274
+Palanto A Trani|x|||Via San Gervasio 15|||||m|1315
+Palazzo Beatrice|x|||Via Umberto 76|||||m|1060
+Palazzo Covelli - App. Castello Svevo|x|||Via Ognissanti 123|||||m|1135
+Palazzo Covelli - App. Monastero|x|||Via Ognissanti 123|||||m|718
+Palazzo Vischi|x|||Piazza Campo dei Longobardi 35|||||m|649
+Pangea - Africa|x|||Via Giustina Rocca 48|||||m|1407
+Pangea - Asia|x|||Via Giustina Rocca 48|||||m|1037
+Pasithéa|x|||Via Rodunto 22|||||m|677
+Perla Nera Int.1|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.10|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.11|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.12|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.2|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.3|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.4|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.5|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.6|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.7|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.8|x|||Via Pisa 2|||||m|1083
+Perla Nera Int.9|x|||Via Pisa 2|||||m|1083
+Piazza Repubblica|x|||Piazza Della Repubblica 42|||1z2b|1ajs|m|734
+Piccolo Arco Home|x|||Via Rodunto 20|||||m|798
+Porta 29 Int.10|x|||Via Malcangi 29|||||m|973
+Porta 29 Int.11|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.12|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.13|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.14|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.4|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.5|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.6|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.7|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.8|x|||Via Malcangi 29|||||m|1083
+Porta 29 Int.9|x|||Via Malcangi 29|||||m|1083
+Proprietà|x|||Via Statuti Marittimi 70|||||m|832
+Quercia17|x|||Vico Statuti Marittimi 10|||||m|677
+R1fless1 nosTrani|x|||via Pisa 24|||||m|1018
+Ranieri Home|x|||Via Accetta 16|||||m|1297
+Redamare apartments|x|||via postumia 19|||||m|982
+Residenza Rebecca|x|||Via Statuti Marittimi 24|||||m|677
+Rg House|x|||Via Caposele 86|||||m|677
+Rilu' 37|x|||Via Giovanni Beltrani 37|||||m|738
+Rooftop "La Rosa"|x|||vico la rosa 18|||||m|1306
+Room34Trani|x|||Via Stendardi 34|||||m|876
+Rosa d'Incanto|x|||via Zanardelli 6|||||m|714
+Rosse'|x|||Via San Giovanni Russo 53-55|||||m|970
+Roxy House|x|||Corso Don Luigi Sturzo 5|||||m|722
+Salsedine Seafront Apartament|x|||Lungomare C. Colombo 158|||||m|986
+SanGiorgio Rooftop Apartment|x|||Via san giorgio 47|||||m|1530
+Sant'Angelo Country house|x|||Via Sant¿Angelo 60|||||m|1073
+Santa rosa luxury Apartment|x|||Piazzale Chiarelli 12|||||m|935
+Scaringi Central Apartment|x|||Via Amedeo 298|||||m|706
+Scaringi Palace A|x|||Via Papa Giovanni Xxiii 85/d|||||m|1385
+Scaringi Palace B|x|||Via Papa Giovanni Xxiii 85/h|||||m|1385
+Sea Lion|x|||Vico Romito 1|||19p1|1fcy|m|1387
+Seaport|x|||Via Tiepolo 9|||||m|809
+Seaport|x|||Via Tiepolo 9|||||m|809
+Seaside Living ¿ Bright apartment in Trani|x|||Lungomare Cristoforo Colombo 124|||||m|729
+Seaside Living ¿ Cozy apartment with view in Trani|x|||Lungomare Cristoforo Colombo 124|||||m|729
+Second Floor|x|||Via Ognissanti 112|||||m|737
+Solevita|x|||Via San Giovanni Russo 21 23|||||m|1270
+Solevita|x|||Via Giovanni Russo 21-23|||||m|956
+Stella del porto|x|||via Statuti Marittimi 40|||||m|1021
+Stupor Mundi Rooms|x|||Via San Giovanni Russo 64|||||m|1336
+Sui tetti di Trani|x|||piazza campo dei longobardi 11|||||m|699
+Suite 126|x|||Corso don Luigi Sturzo 126/a|||||m|1165
+Suite 21|x|||Via Maiorano 130|||||m|1171
+Suite 55|x|||via san giorgio 55|||||m|898
+Suite 55 in centro|x|||via san giorgio 55|||||m|851
+Suite Bb Trani|x|||Via Mausoleo 17|||||m|1370
+Suite Duomo|x|||via San Nicola 6|||||m|761
+Suite Duomo|x|||via Ognissanti 51|||||m|761
+Suite Duomo|x|||via San Nicola 6/8|||||m|761
+Suite Room Trani|x|||via pozzo piano 45|||||m|1161
+Sweet Home|x|||Via Pola 47|||||m|744
+Sàle e Ascìnne|x|||Via Giuseppe De Robertis 32|||||m|830
+Tenuta della Rosa|x|||Strada Vicinale 2 Pozzi 66|||1jvq|s2i|m|772
+Terra di Trani|x|||Via Sinagoga 32|||||m|1283
+Terrazza del Nostromo Francesco|x|||Via La Giudea 8|||||m|677
+Torre Poesia|x|||Via Rodunto 18|||||m|649
+TraNest|x|||Via Ognissanti 69|||||m|962
+Traimari|x|||Lungomare Cristoforo Colombo 170|||||m|1424
+Trani Castello Svevo|x|||Via Lionelli 44|||||m|776
+Trani Centro|x|||Corso Matteo Renato Imbriani 33|||||m|674
+Trani Holiday House|x|||Via Pedaggio Santa Chiara 176|||||m|780
+Trani Slow House|x|||Via Paolo Borsellino 87|||||m|1255
+Trani residence|x|||via palestro 38|||||m|1636
+Trani with view: roomy apartment with balconies|x|||Corso Alcide De Gasperi 58|||||m|1254
+Unità Immobiliare Piano Terra|x|||Piazza Gradenigo 32|||||m|1514
+VITA LENTA Apulian rooms|x|||Via Cittadella 26|||||m|1502
+Verdemare|x|||Lungomare Cristoforo Colombo 156|||1jf1|1a9|m|1016
+Via Lagalante, 3º piano|x|||Via Lagalante 9|||||m|677
+Vicolo Degli Archi|x|||Via Romito 22|||||m|1299
+Villa|x|||Via Duchessa d'Andria 4|||||m|677
+Villa Cetty|x|||Strada Don Tito I 33|||||m|677
+Villa Dalu Non Solo Vacanze|x|||Via Sant'annibale Di Francia 122a|||||m|776
+Villa Gemma|x|||Via Zugarelli 47|||||m|671
+Villa Giada|x|||Via Ancona 5|||||m|1059
+Villa Grazia|x|||strada vicinale moschetto 31|||||m|1199
+Villa Liana Countryside|x|||via dei gelsi 12|||||m|663
+Villa Lidia|x|||Contrada Pezze Della Chiesa Cn|||||m|677
+Villa Maria|x|||Viale de gemmis 24|||||m|1606
+Villa Mary|x|||via Aquileia 23|||||m|701
+Villa Mary Apartment|x|||via Aquileia 25|||||m|1307
+Villa Matinella|x|||Strada Adriatica 45|||||m|887
+Villa Monte D'alba|x|||Via Monte D'alba 66|||||m|863
+Villa Raffaele|x|||Vicolo Vec. San Martino 4|||qyp|2bv5|m|1126
+Villa con accesso privato al mare|x|||Contrada Matinelle 79|||||m|770
+Villa dei Pini|x|||Via Grado 19|||||m|1268
+Villetta B|x|||Via Zugarelli 49|||||m|1611
+Villetta sul mare|x|||Contrada Matinelle Ss16 adriatica 91|||||m|926
+Villette Colonna|x|||Lungomare Cristoforo Colombo 174|||||m|1373
+Villino Capitano Altieri|x|||Via Galileo Galilei 4|||||m|705
+Villino Capitano Altieri|x|||via Galileo Galilei 4|||||m|705
+Vischi Apartaments|x|||Via Nicola Vischi 2|||||m|1130
+White Stone Apartment|x|||Via Mausoleo 31|||||m|863
+White Stone Suite|x|||Via Mausoleo 31|||||m|1382
+Yvanesse House|x|||Via Pedaggio Santa Chiara 65|||||m|724
+[CENTRO - CASTELLO SVEVO] Appartamento Grazioso|x|||Vicolo San Gaetano 1|||||m|677
+albamare|x|||via Avv. Vittorio Malcangi 198|||||m|761
+alvarez|x|||via alvarez 3 3|||||m|761
+alvarez mia|x|||via alvarez 3|||||m|761
+appartamento|x|||Via Tolomeo 66|||1faw|u47|m|677
+beb Altomare|x|||via lettini 4|||||m|776
+casa al castello e cattedrale|x|||vico Sant'Agata 2|||||m|677
+casa caruso|x|||via san Giovanni russo 46|||usl|1grq|m|1473
+casa da nonna angelina|x|||vico cesare battisti 7|||||m|830
+casa stefania|x|||via cittadella 22|||||m|680
+casa vacanza Le 5 Palme|x|||c.so De Gasperi 58E|||||m|851
+casa vacanze Cristoforo Colombo Holiday|x|||lungomare Cristoforo Colombo 124|||||m|744
+casa vacanze Rosina|x|||via Cittadella 6|||||m|714
+casavito|x|||largo g francia 2|||||m|926
+case vacanza La Playa del Sol|ap||||||fwy|1sji|mo
+dote|x|||via vecchia corato nessuno|||||m|1224
+il porto è di casa|x|||via santa maria 44|||||m|982
+imbriani|x|||corso imbriani 185|||||m|745
+insula maris|x|||via barletta 23|||||m|679
+la grotta|x|||Via Giovanni Russo 14|||||m|1240
+le dimore di federico 2|x|||via g.Russo 45|||||m|1041
+ledinbed|x|||via felicita nigretti 27|||||m|969
+michè|x|||via statuti marittimi 24|||||m|813
+schinosa|x|||via annibale maria di francia 178|||||m|1224
+the suite-trani centro|x|||ciardi 30|||||m|1182
+vico rovereto|x|||via rovereto 14|||||m|695
+villa miriana casa vacanze|x|||Via Veccia Trani Corato 28|||||m|943

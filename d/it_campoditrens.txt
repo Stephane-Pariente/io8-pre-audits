@@ -1,0 +1,64 @@
+@it_campoditrens|46.5|11.0|it|Campo di Trens
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#820|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/10/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#894|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (30/10/2026)
+#1069|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (14/11/2026)
+#1097|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (17/11/2026)
+#1115|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (10/09/2026)
+#1140|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (20/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1168|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (18/11/2026)
+#1203|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/11/2026)
+#1204|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1263|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/11/2026)
+#1345|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/11/2026)
+#1350|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/10/2026)
+#1397|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (27/10/2026)
+#1520|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (28/11/2026)
+#1662|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (22/08/2026)
+Albergo Alpenrosenhof|pe|1||Via Passo Pennes 29|39040||2gn|3er||1350
+Albergo Bellavista|pe|2||Dosso 11|39040|||||787
+Albergo Burgfrieden|pe|2||Castelpietra 9|39040||1hj|1h2||788
+Albergo Jägerheim|pe|2||Mules 16/C|39040|||||800
+Gasthof Schönblick|mh|2|||||2op|3r2|o
+Historic Guesthouse Bircher|pe|2||Via Innozenz Barat 1|39040|||||1168
+Hotel Albergo Larch|pe|3||Via Brennero 1|39040|||||1345
+Hotel Gasthaus Post|pe|3||Via I.-Barat 5|39040|||||1520
+Hotel Lener|pe|4||Via Blieger 2|39040|||||1204
+Hotel Saxl|pe|3||Via Brennero 5|39040|||||1140
+Hotel Wieser|pe|4||Stilves 55|39040|||||787
+Oberhaller Hof|mh|||Flanes 37|39040||2t2|41f||1115
+Pension Wiesenhof|mh||||||2q2|3vx|o
+Pensione Wiesenhof|pe|2||Fuldres 23|39040|||||869
+Residence Stilferhof|mh|||Stilves 61|39040|||||800
+Romantik Hotel & Ristorante Stafler|pe|4||Mules 10|39040|||||1263
+Sparberhof|mh|||Dosso 10|39040||31g|2rc||1140
+Sprechenstein|mh|||Sprechenstein 1A|39040|||||788
+Appartamenti per ferie Thumburg|x|||Pruno 16/A|39040||||m|787
+Appartement touristique (nom non renseigné)|ap||||||2oo|3ri|mo
+Autocamp Sadobre|cp|||Zona Artigianale Reifenstein 10|39049||||m|800
+Baumannsog|ap|3|||||1hl|1go|mo
+Fiechterhof|x|||Via Bache 25|39040||||m|789
+Gartnerhof|x|||Fuldres 39|39040||3ho|2zz|m|800
+Gasserhof|x|||Dosso 17|39040||||m|1203
+Hofstatthof|x|||Dosso 18/A|39040||2m7|3ou|m|1150
+Jagerhof|x|||Valgenauna 27|39040||||m|1150
+Knappnhof|x|||Dosso 4|39040||||m|789
+Kundlerhof|x|||Stilves 46|39040||2tf|3p5|m|787
+Lenerstodl - Apartments|x|||Via Blieger 7|39040||||m|1205
+Martlerhof|ap||||||2sc|44r|mo
+Martlerhof - Agriturismo|x|||Mules 53|39040||||m|1097
+Pfitscherhof|x|||Flanes di sotto 39A|39040||||m|800
+Pichlerhof|x|||Dosso 24|39040||||m|1069
+Posthof|x|||Via Conrad-Trautson 4|39040||2wd|3q7|m|1662
+Pretzerhof|x|||Novale 6|39040||2qb|3us|m|1205
+Ruanerhof|x|||Dosso 2|39040||2p1|3ro|m|894
+Saxlhof|x|||Stilves 40|39040||319|30o|m|788
+Simile Mahd Alm|x|||Flanes di sotto|39040||||m|1397
+Turlerhof|x|||Dosso 14|39040||2na|3q5|m|1069
+Zingerlehof|x|||Via Rudolf Maria Kruckenhauser 1|39040||||m|820

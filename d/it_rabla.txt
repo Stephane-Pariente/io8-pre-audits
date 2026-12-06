@@ -1,0 +1,63 @@
+@it_rabla|46.5|10.9|it|Rablà
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#820|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/10/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#894|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (30/10/2026)
+#1079|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/11/2026)
+#1140|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (20/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1168|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (18/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1354|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (07/11/2026)
+Hotel Rössl|pe|4|60|Via Venosta 26|39020||1b7|190|o
+Hotel Waldhof|h||55||||1ck|193|o
+Hotel Tyrol|h|4|47||||1cg|192|o
+Hotel Weiss|pe|3|27|Via Venosta 38|39020||1b8|19t|o
+Hotel Hanswirt|pe|4|22|Piazza Gerold 3|39020||1b5|188|o
+Hotel Rablanderhof|pe|3|21|Via Hans Guet  3|39020||1bu|195|o
+Hotel Am Meilenstein - Zimmer + FeWo|h||17||||1b9|17y|o
+Ennemoser|mh|3|14||||1bc|18p|o
+Schweigerhof|mh|1|9||||1b7|17k|o
+Linterhof  - Zimmer + FeWo|mh|2|5||||1bl|17x|o
+Wagnerhof - Zimmer & FeWo|mh|3|4||||1at|189|o
+Neuwirtshof - Zimmer + FeWo|mh|3|3||||1b4|18u|o
+Appartamenti Alber|mh|||Via Lahn 39|39020|||||787
+Appartamenti Alpenchalet|mh|||Via Hans Guet 7|39020|||||800
+Appartamenti Guntraun|pe|3||Via Cutraun 33|39020|||||787
+Appartamenti Schnitzer|mh|||Via Gerold 24|39020|||||788
+Appartamenti Texel|mh|||Via Texel 5|39020|||||788
+Appartamenti Villa Maria|mh|||Via St. Margareta, 1|39020|||||1079
+Appartamenti Zielspitz|mh|||Via Max-Valier 5|39020|||||820
+Casa Gerstl|mh|||Via Saring 28|39020||1ag|1ao||1205
+Casa Kofler|mh|||Via Cutraun 65|39020|||||894
+Flow Apartments Margareta|mh|||Via S. Margareta 6|39020|||||788
+Garni Appartamenti Wagnerhof|pe|3||Via Venosta 12|39020|||||1205
+Garni Weghueb|pe|2||Via Gerold 25|39020||1bt|17n||1140
+Garni-Hotel Am Meilenstein|pe|3||Via Gerold 9|39020|||||787
+Hotel Panorama|pe|3||Via Venosta 25|39020|||||800
+Mias|mh|2||Via Saring 40|39020|||||1348
+Residence Augschöll|pe|3||Via Gfallwand 16|39020|||||1168
+Residence Ganthaler|pe|2||Via Hans Guet 15|39020|||||1168
+Residence Gerold|pe|2||Via Gerold 18 - 22|39020||1bg|189||1079
+Residence Sonja|pe|3||Via Lahn 22|39020|||||800
+Saringerhof|mh|1||Via Saring 40|39020||19r|1bd||787
+Vitalpina Hotel Waldhof|pe|4||Via Hans Guet 42|39020|||||1079
+byROSI Apartments|mh|||Via Hans Guet 17|39020||1cf|18q||869
+Gstrein - FeWo + Zimmer|ap|2|9||||1bh|18u|mo
+Amaris Suites|ap|4|2|Via Tschigat 2|39020||1bz|18r|mo
+Alber|ap|3|||||1c5|18c|mo
+Alpenchalet|ap|4|||||1bz|193|mo
+Augschöll - FeWo + Ferienhaus|ap|3|||||1c0|19i|mo
+Biohof Niedereben|x|||Via Saring 51|39020||||m|1354
+Gstrein|ap||||||1bh|18s|mo
+Guntraun|ap|3|||||1an|19s|mo
+Neuwirtshof|x|||Via Venosta 20|39020||||m|1150
+Niederebenhof|ap|3|||||18k|1az|mo
+Schnitzer|ap|3|||||1bf|184|mo
+Tanja|ap|2|||||1bw|18h|mo
+Texel|ap|3|||||1bz|18y|mo
+Villa Mirabilis|ap||||||1al|19p|mo
+Zielspitz|ap|3|||||1c8|18p|mo

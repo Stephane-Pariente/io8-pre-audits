@@ -1,0 +1,10 @@
+@it_stilfserjoch|46.4|10.3|it|Stilfserjoch
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#1661|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (08/07/2026)
+#1675|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/06/2026)
+Dipendace Piccolo Livrio|pe|3||Stilfserjoch|39029|||||1661
+Hotel Baita Ortler|pe|3||Stilfserjoch|39029||wr|17w||789
+Hotel Livrio|h||||||vb|1ad|o
+Hotel Stilfserjoch|pe|3||Stilfserjoch|39029|||||800
+Hotel Thöni 3000|pe|3||Stilfserjoch|39029||wr|188||1675

@@ -1,0 +1,79 @@
+@it_collalborenon|46.4|11.3|it|Collalbo Renon
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#820|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/10/2026)
+#894|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (30/10/2026)
+#1069|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (14/11/2026)
+#1079|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/11/2026)
+#1096|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (04/11/2026)
+#1097|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (17/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1168|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (18/11/2026)
+#1204|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1263|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/11/2026)
+#1339|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (26/10/2026)
+#1345|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1350|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/10/2026)
+#1351|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (24/11/2026)
+#1354|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (07/11/2026)
+#1355|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (10/11/2026)
+#1361|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/10/2026)
+#1395|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/09/2026)
+#1397|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (27/10/2026)
+#1439|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (26/11/2026)
+#1666|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (07/08/2026)
+Albergo Pemmern|pe|2||Via Tann 30|39054|||||1345
+Albergo Wiesenheim|pe|2||Wiesenheim 5|39054|||||1397
+Apartment Vigl Lodge|mh|||Via Peter Mayr 63D|39054|||||894
+Appartamento Harmonie|mh|||Via Peter-Mayr 21/A|39054|||||1350
+Berghotel  Zum Zirm|pe|3||Via Tann 19|39054|||||787
+Casa Bauer|mh|||Via Tann 8|39054|||||1354
+Gassl Haus|mh|||Siffiano 6|39054|||||787
+Guesthouse Ameiserhof|pe|2||Ameiser 36|39054||13k|18s||788
+Gästehaus Bemelmans|mh|||Wunderegg 3|39054|||||1395
+Haus Pichler|mh|||Via Viehweider 14 a|39054|||||788
+Hotel Ansitz Kematen|pe|3||Via Kematen 29|39054|||||1204
+Hotel Bemelmans - Posta|pe|4||Via Paese 8|39054|||||1079
+Hotel Bemelmans Post|h||||||127|19m|o
+Hotel Dolomiten|pe|3||Via Strickerboden 4|39054|||||1345
+Hotel Dolomitenblick|pe|3||Ameiser 40|39054|||||1345
+Hotel Schönblick|pe|3||Via Sciliar 19|39054|||||800
+Hotel Tann|pe|4||Via Tann 22|39054|||||1204
+Jogglwies|mh|||Via Tann 20|39028|||||1097
+Kaiserau|mh||||||12j|17w|o
+Linde|h|||Michael-Gamper-Weg - Via Michael Gamper 31|||13a|184|o
+Residence Belmonte|pe|2||Via Sciliar 21|39054|||||1096
+Residence Edelweiss|pe|3||Via Sciliar 17|39054|||||1355
+Residence Kaiserau 1907|pe|2||Via Peter Mayr 65|39054|||||788
+Residence Villa Anina|pe|4||Via Karl-Schönherr 6|39054|||||800
+Residence Villa Eva|pe|2||Wiesenheim 4|39054|||||1205
+Residence Wolfgang|pe|3||Alla Stazione 24|39054||yc|1lq||1150
+Ritten Hof|mh|||Via Michael Gamper 2|39054|||||789
+SchartnerAlm Residence Apartments|pe|4||Via Tann 12|39054|||||787
+Sonnenresidence|pe|3||Via Michael-Gamper 27|39054|||||1079
+Sonnenresidence Ritten|mh||||||138|17x|o
+Tann 11|mh|||Via Tann 11|39054|||||1069
+Brunnerhof-Schrof|x|||Siffiano 11|39054||||m|1263
+Ebnerhof in Gebrack|x|||Gebrack 19|39054||||m|800
+Flachenhof|x|||Via Tann 31|39054||||m|1666
+Himmelreich|x|||Tannstraße  9|39054||||m|1339
+Lärchhof|x|||Via Tann 26|39054||1ck|153|m|820
+Manuelas Hofschank|x|||Gissmann 14|39054||||m|1348
+Moosbachhof|x|||Via Zaberbach 9|39054||129|17o|m|787
+Moserhof|x|||Gebrack 11|39054||||m|1205
+Oberpfaffstallerhof|x|||Via Tann 13|39054||||m|1205
+Obersteinerhof|x|||Via Oberstein 5|39054||||m|1439
+Oberweidacherhof|x|||Via Weidacher 1|39054||||m|1351
+Rielingerhof|x|||Siffiano di Sotto 7|39054||||m|1079
+Ritzfeldhof|x|||Via Ritzfeld 4|39054||||m|1097
+Ronacherhof|x|||Gebrack 16|39054||169|xt|m|1168
+SchartnerAlm Camping|cp|4||Via Tann 12|39054||||m|1361
+Schrofhof|x|||Via Ritzfeld 1|39054||||m|1205
+Unterpfaffstallhof|x|||Via Tann 16|39054||||m|1204
+Weberhof in Gebrack|x|||Gebrack 21|39054||||m|1097
+Weidacherhof|x|||Viehweiderweg 1|39054||||m|1079
+Wiesenhof|x|||Via Caminata 21|39054||||m|789

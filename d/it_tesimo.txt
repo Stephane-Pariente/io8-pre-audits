@@ -1,0 +1,66 @@
+@it_tesimo|46.4|11.0|it|Tesimo
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#1069|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (14/11/2026)
+#1079|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/11/2026)
+#1097|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (17/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1203|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1263|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/11/2026)
+#1345|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1352|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (03/11/2026)
+#1354|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (07/11/2026)
+#1360|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/10/2026)
+#1447|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (01/09/2026)
+#1668|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (03/10/2026)
+#1674|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/09/2026)
+Albergo Gfrillerhof|pe|3||Via Passo delle Palade 15A|39010|||||1263
+Albergo Schmiedlhof|mh|||Via Grissiano 10|39010|||||789
+Chalets Schaller|pe|3||Via Unterer Wiesenweg 8|39010|||||1352
+Geranienhof|pe|2||Via Tirolo 73|39010||1aa|1ax||1097
+Haus Liesy|mh||||||1bz|19w|o
+Hotel Burggräfler|pe|3||Via dei Frankenberg 27|39010|||||1263
+Hotel Garni Residence Tisalis|pe|3||Via Tirolo 10|39010|||||1668
+Hotel Grissianerhof|pe|3||Via Grissiano 12|39010||12s|1er||787
+Hotel Ristorante Pizzeria TISENE|pe|3||Via Tirolo 6|39010|||||869
+Hotel Schloss Wehrburg|pe|3||Via Castello Wehrburg 7|39010|||||1345
+Hotel TIROLENSIS|pe|4||Via Salus 14|39010||17b|1dl||1674
+Koppenhaus|mh|||Via Klasen 4|39010||16m|1dp||869
+Mountain View Suites|mh|||Via Tirolo 54|39010|||||1079
+Mountain View Suites 2|mh|||Via Tirolo 54|39010|||||1447
+Pensione Felsenegg|pe|2||Via Casatsch 8A|39010|||||788
+Pensione Sunnwend|pe|3||Via San Martino 8|39010|||||1205
+Residence Adler|pe|2||Via Prissiano 12|39010|||||1263
+Residence Alpina|pe|3||Via Santa Caterina 6|39010|||||787
+Residence Kronstein|pe|2||Via dei Frankenberg 7|39010|||||1205
+Residence Liesy|pe|3||Via dei Brandis 5|39010|||||869
+Residence Rebgut|pe|2||Via San Martino 12|39010|||||1097
+Schloss Hotel Wehrburg - Hotel Castello Wehrburg|h||||||15e|1fm|o
+Schwarzer Adler|pe|3||Via Tirolo 37|39010|||||1069
+Tirolerhof|pe|3||Via Castello Zwingenburg 3|39010|||||789
+Wiesenleiten|mh|||Via Santa Caterina 25|39010|||||1150
+Zum Mohren|h||||||16h|1du|o
+franz&mathilde (coliving and workation retreat)|pe|2||Via Tirolo 64|39010|||||800
+schlosserhaus31|mh|||Via Schrann 1|39010|||||1205
+Camping Tisens|cp|4||Via dei Frankenberg 23|39010||||m|1360
+Feldbauer|x|||Via Burgal 6|39010||||m|788
+Florianshof|x|||Via Burgal 8|39010||||m|800
+Garberhof|x|||Vicolo Gerber 13|39010||||m|1203
+Haus Geiser|x|||Via Sandbichl 1|39010||15s|1dm|m|788
+Kühberghof|x|||Via Passo delle Palade 26|39010||||m|1348
+Oberprünst Hof|x|||Via Plazzoles 11|39010||||m|787
+Plattnerhof|x|||Via Narano di Sopra 2|39010||||m|869
+Reinmannhof|x|||via Narano di Sotto 1B|39010||1cy|188|m|1150
+Riedingerhof|x|||Via Burgal 3B|39010||232|1fn|m|800
+Röschhof|x|||Via Santa Caterina 12|39010||19y|1ay|m|1150
+Sunnleiter|x|||Via Burgal 19B|39010||||m|1263
+Tenuta Gurtenhof|x|||Via Santa Caterina 3|39010||||m|787
+Trogerhof|x|||Via San Martino 6|39010||||m|1354
+Tschengghof|x|||Via Passo delle Palade 24A|39010||||m|1150
+Weckhof|x|||Via Grissiano 18A|39010||||m|1150
+Zothhof|x|||Via Passo delle Palade 11|39010||||m|800

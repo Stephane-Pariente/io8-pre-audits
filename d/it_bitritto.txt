@@ -1,0 +1,59 @@
+@it_bitritto|44.4|11.2|it|Bitritto
+#3|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/01/2025)
+#121|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/04/2025)
+#130|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (05/01/2026)
+#154|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (31/03/2025)
+#172|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/06/2025)
+#191|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (24/02/2025)
+#200|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/09/2026)
+#292|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/05/2025)
+#303|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (10/04/2026)
+#316|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (14/01/2026)
+#324|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (07/11/2025)
+#479|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/11/2025)
+#660|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/09/2024)
+#663|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/05/2025)
+#677|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2024)
+#752|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/07/2025)
+#818|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/08/2025)
+#830|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/09/2026)
+#968|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/11/2024)
+#1005|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/09/2026)
+#1114|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/10/2024)
+#1139|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/11/2024)
+#1202|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/09/2026)
+#1465|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/10/2025)
+#1553|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/09/2025)
+Hotel New Bari|h|3|14|Mazzini 34||||||3
+Olivo'|h|3|14|Via Carlo Levi 6-12-14-16||||||303
+Palazzo Mimi'|mh||5|Luigi Cadorna 4-6||||||316
+Alla Casa In Fiore|mh||4|Via Fratelli Bandiera 13||||||3
+La Dimora Del Re|mh||4|Via Don Lorenzo Milani 2/4 (bitritto)||||||3
+B&b Odigitria|mh||3|Via Fascilla 1||||||172
+Il Bergamotto|mh||3|Via Monsignore Enrico Nicodemo 16||||||130
+La Torretta|mh||3|Via Cairoli 6||||||191
+Le Suite Del Re|mh||3|Mazzini 34 (bitritto)||||||324
+Paradise Rooms|mh||3|Largo Vincenzo Carone 4 (Bitritto)||||||292
+Paradise Rooms|mh||2|Nicola Balenzano 21||||||154
+B&b Z'minunno|mh||1|via Nicola Fumarola 12 (bitritto)||||||479
+Paradise Rooms|mh||1|Via Nicola Balenzano 23 (Bitritto)||||||121
+Vetritte Luxury|mh||1|Vescovo Giusti 6||||||200
+The Social Hub|h|||Via Aristotile Fioravanti 27|||ud|135|o
+Mini suite|ap||3|via Tasso 32|||tb|12v|mo
+Angel House 27/81|x|||Via Dante Alighieri 9|||||m|1139
+B&B Villa Rosa|x|||Via G.Amendola 8|||||m|660
+Carducci 10|x|||Via Carducci 10|||||m|677
+Casa Di Illy|x|||Via Settembrini 29|||||m|1005
+Casa Relax|x|||Viale Europa Unita 4|||||m|677
+Casa di Bacco|x|||Via Settembrini 3|||||m|1465
+Casa di Polly|x|||Via Padre Pio da Pietralcina 10 C5|||||m|818
+Casabella|x|||Viale 8 marzo 17/A|||||m|752
+Noah&Chris Apartments|x|||Via Domenico de Carlo 16-18|||||m|830
+Palatour 1|x|||via benedetto croce 6|||||m|1553
+Palatour 2|x|||via benedetto croce 6|||||m|1553
+Palatour 3|x|||via benedetto croce 6|||||m|1553
+Paradise Rooms Via Bari|x|||Via Damiano Chiesa 12|||||m|1202
+Roma 19|x|||Via Roma 19|||||m|677
+Stupor Mundi|x|||Via Bonghi 34|||||m|968
+The Flower House|x|||via Cadorna 40|||||m|1114
+Villa Giove|x|||Stradella Triggiani 12|||||m|663

@@ -1,0 +1,59 @@
+@it_supersano|39.9|17.9|it|Supersano
+#3|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/01/2025)
+#90|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/07/2025)
+#231|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (22/07/2025)
+#250|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (19/06/2025)
+#555|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (16/10/2026)
+#671|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/06/2026)
+#677|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2024)
+#706|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/12/2024)
+#712|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/09/2026)
+#726|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/02/2025)
+#806|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/08/2024)
+#809|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/09/2024)
+#832|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/06/2025)
+#838|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/08/2026)
+#909|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/03/2026)
+#971|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/07/2026)
+#986|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/03/2026)
+#1019|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/04/2025)
+#1040|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/10/2024)
+#1300|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/08/2025)
+#1302|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/04/2025)
+#1318|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/07/2026)
+#1490|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/07/2024)
+Hotel Buongusto|h|4|24|Via Nociglia 38||||||3
+Hotel Buongusto|h|4|24|Nociglia 38||||||231
+Masseria Pizzofalcone|h|4|19|SS 476 Cutrofiano-Supersano Contrada Pizzofalcone 2||||||3
+White & Grey Di Merico Emanuele|mh||3|Cesare Vanini 163||||||250
+B&b Belvedere|mh||2|Via Vittorio Emanuele 234||||||3
+La Serra|mh||1|Via Verdi 63||||||3
+Agriturismo Casale Sombrino|mh||||||145|2ei|o
+Masseria Pizzofalcone Relais|h|||Sp 362|73040||106|2ir|o
+Casale Sombrino|x||12|Strada Prov. 362 km 32 s.n.|||||m|90
+Agriturismo Serresalentine|x||7|Strada Provinciale Per Casarano Km 1|||||m|3
+Casa Vacanza Agrosi'|x||2|Via Trieste 2|||||m|555
+Appartamento Trieste 107|x|||Via Trieste 107|||||m|971
+B&b Kilometrozero|x|||Via Maggiore Galliano 23|||||m|1302
+Capasa House|x|||via raffaello 73|||||m|677
+Casa "lella"|x|||Via G. Ungaretti 3|||||m|832
+Casa Agrosi'|x|||Via Cavour 15|||||m|909
+Casa Delia|x|||via Vittorio Emanuele 320|||||m|712
+Casa Dyafa|x|||Via E.fermi 5|||||m|1318
+Casa Margottini|x|||Piazza Margottini 23|||||m|726
+Casa Ta' Nonna|x|||Via Vittorio alfieri 120|||||m|677
+Casa Vista Villa|x|||Via Diaz 94|||||m|986
+Casa di fronte la Chiesa Madre|x|||via Vittorio Emanuele 8|||||m|677
+Casa nel cuore del Salento|x|||via Tito Minniti 84|||||m|677
+Casetta Di Asia|x|||Via Paisiello 67|||||m|1300
+Dimora Attilio|x|||Contrada Schillanti Snc|||||m|1019
+Gallipoli|x|||Via Pedicare 1|||1bu|xx|m|706
+La Centenaria|x|||Via Roma 33|||||m|671
+Lecce|x|||Via Pedicare 1|||||m|1040
+Leuca|x|||Via Pedicare 1|||||m|677
+Loft Diaz|x|||Via Armando Diaz 3|||||m|809
+Otranto|x|||Via Pedicare 1|||||m|706
+Sciummate Relais|x|||via Martiri D'Otranto 165|||||m|838
+Supersanosalento|x|||Via Trento 24|||||m|806
+Villa Saracino|x|||Strada Vicinale I Pozzolevigne Snc|||||m|832
+beb la serra|x|||via verdi 63|||||m|1490

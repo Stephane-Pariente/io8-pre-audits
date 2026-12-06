@@ -1,0 +1,56 @@
+@it_barbiano|46.4|11.0|it|Barbiano
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#1079|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/11/2026)
+#1096|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (04/11/2026)
+#1140|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (20/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1204|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1345|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/11/2026)
+#1351|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (24/11/2026)
+#1352|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (03/11/2026)
+#1355|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (10/11/2026)
+#1356|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (10/10/2026)
+#1361|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/10/2026)
+Albergo Bad Dreikirchen|pe|3||Trechiese 12|39040||1oj|3xx||800
+Albergo Briol|pe|1||Briol 1|39040|||||1355
+Albergo Messnerhof|pe|2||Trechiese 8|39040|||||787
+Albergo Rösslwirt|pe|3||Paese 6|39040||1kb|40a||1351
+Albergo Unterhorn|pe|2||Via Corno 1|39054|||||789
+Albergo Zur Traube|pe|3||Paese 14|39040|||||1345
+Briol - Haupthaus|h||||||1nb|3x1|o
+Casa Hofer|mh|||Oberweger 4|39040|||||788
+Casa Pferscher|mh|||Via delle Cascate 4|39040|||||1096
+Dolomitenblick|pe|2||Via Rio Gondo 3|39040|||||869
+Gasthof Messnerhof Dreikirchen|mh||||||1oq|3xq|o
+Haus Tirol|mh|||Via Rio Gondo 1|39040|||||1352
+Hotel Barbianerhof|pe|3||Via dei Campi 19|39040|||||787
+Hotel Chalet Pennhof|pe|3||Saubach 21|39040|||||1140
+Hotel Haus an der Luck|pe|3||via Rosengarten 11|39040||1l9|40r||787
+Kircherstube|pe|3||Via Rosengarten 27|39040|||||787
+Tschörlerhof|mh|||Saubach 17|39040|||||1150
+haus urban Apartments|mh|||Via delle Cascate 1|39040||1jv|401||1079
+Kinnhof|ap||2|Via Barbiano 10|39040||1jy|42d|mo
+Briol - Dependance "Neubau"|ch||||||1ne|3yc|mo
+Briol - Mutterhäusl|ch||||||1ng|3y3|mo
+Briol - Welzenbacher Villa|ch||||||1n5|3xz|mo
+Einäugl - Albergo per l'inverno|x|||Briol 1|39040||||m|800
+Frühaufhof|x|||Via Rio Gondo 10|39040||||m|1361
+Gamperhof|x|3||Via Rio Gondo 2|39040||252|13y|m|1205
+Gasserhof|x|||San Ingenuino 22|39040||1g8|3y5|m|1361
+Gasslitterhof|x|||Via Barbiano 12|39040||||m|1361
+Gostnerhof|x|||Via Barbiano 9|39040||1k0|42o|m|1205
+JJ City Apartment|ap|4|||||259|13p|mo
+Marxhof|x|||Heiliggrab 7|39040||1ie|3zu|m|800
+Maso Fössinghof|x|||Via Rosengarten 25|39040||||m|1150
+Maso Matroner|x|||Via Rio Gondo 12|39040||||m|1356
+Oberfallerhof|x|||San Ingenuino 23|39040||||m|1204
+Oberpalwitter Biokräuterhof|x|||Via Rosengarten 28|39040||||m|1205
+Oberstarzerhof|x|||Via Barbiano 8 A|39040||||m|789
+Pardillerhof|x|||Saubach 27|39040||||m|788
+Rifugio Corno del Renon|x|||Hornweg 3|39040||||m|800
+Unterpalwitterhof|x|||Via Rosengarten 30|39040||||m|1205

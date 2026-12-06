@@ -1,0 +1,53 @@
+@it_verano|46.4|11.1|it|Verano
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#1069|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (14/11/2026)
+#1097|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (17/11/2026)
+#1140|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (20/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1200|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/10/2026)
+#1203|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1339|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (26/10/2026)
+#1345|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (16/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1364|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/10/2026)
+Albergo Alpenrose|pe|2||Via Verano 1|39010|||||788
+Albergo Grüner Baum|pe|2||Via Leadner-Alm-Weg 1|39010|||||787
+Albergo Waldbichl|pe|3||Via Eschio 11|39010||1pm|15h||1339
+Appartamento Alber Edith|mh|||Via Unterdorfer 2|39010|||||1205
+Appartamento Vent|mh|||Via Larcher 18|39010|||||1097
+Appartement Vent 1|mh|||Via Larcher 18|39010|||||1200
+Baita Kohlstatt|mh|||Via Hinterkofl 12|39010|||||869
+Berg Chalet Fuchsberger|mh|||Via Funivia 2|39010|||||1203
+Bergchalet Platzl|mh|||Vicolo Hinterkofler 10|39010|||||1348
+Bäcksteiner Alm|mh|||Via Leadner Alm 8|39010|||||1150
+Chalet am Waldrand|mh|||Via Verano 66/2|39010|||||869
+Hotel Oberwirt|pe|3||Via Verano 25|39010|||||1140
+Hotel Restaurant Alber|pe|3||Via Funivia 10|39010|||||1339
+Oberfahrer|h||||||1hk|1gw|o
+Residence Rossboden|pe|4||Via Verano 56|39010||1ki|106||1364
+Schmied Panorama Apartments|mh|||Via Funivia, 7|39010|||||788
+Waldheim|mh|||Via Verano 24|39010|||||787
+Weiss Hans Georg|mh|||Via Larcher 1e|39010|||||1205
+Beimsteinhof|x|||Via Verano 19|39010||1l9|10d|m|1140
+Boznermüllerhof|x|||Via Verano 31|39010||1ml|17o|m|800
+Eggerhof|x|||Via Verano 14|39010||||m|1069
+Eichernhof|x|||Via Unterdorfer  20|39010||||m|788
+Gruberhof|x|||Via Hinterkofl 7|39010||||m|789
+Haughof|x|||Via Eschio 10|39010||||m|1205
+Kuenhof|x|||Via Eschio 14|39010||||m|800
+Maison d'hôtes (nom non renseigné)|mh||||||1o9|z6|mo
+Mandlerhof|x|||Via Eschio 15|39010||1pq|16n|m|800
+Obermichelerhof|x|||Via Kompatsch 5|39010||1nt|1av|m|869
+Obertimpfler-Hof|x|||Via Verano 90/1|39010||||m|800
+Rotsteinhof|x|||Via Rotenstein 4|39010||1p0|xh|m|800
+Salahaus|x|||Via Verano 28|39010||1lv|yv|m|1140
+Spitalerhof|x|||Via Verano 100|39010||1mb|158|m|800
+Thalerhof|x|||Via Verano 20|39010||||m|869
+Untermathon Hof|x|||Via Bachweg 5|39010||||m|1345
+Untersteinhof|x|||Via Bachweg 23|39010||1jx|13g|m|800
+Wieserhof Verano|x|||Via Bachweg 12|39010||||m|800

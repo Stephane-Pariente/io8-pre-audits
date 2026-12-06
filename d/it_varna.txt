@@ -1,0 +1,41 @@
+@it_varna|46.6|11.5|it|Varna
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#1079|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/11/2026)
+#1096|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (04/11/2026)
+#1097|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (17/11/2026)
+#1263|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1392|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/09/2026)
+#1395|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/09/2026)
+#1444|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (08/10/2026)
+Albergo  "Zum Varhner See - Al Lago di Varna"|mh|||Via Lago di Varna 6|39040|||||1097
+Albergo Agnello d'Oro|pe|3||Via Brennero 107|39040|||||869
+Albergo Ortner|pe|2||Spelonca 10|39040|||||869
+Appartamento 55|mh|||via Brennero 55|39040|||||1395
+Appartamento 71|mh|||via Brennero 71|39040|||||1444
+Appartment Laura|mh|||vicolo S. Elisabetta 39/A|39040|||||1348
+Brückenwirt|h||||||13b|14y|o
+Casa Deltedesco|mh|||Via Brennero 57|39040|||||1097
+Garni "Maria"|pe|2||Via Brennero 47|39040|||||1263
+Goldenes Lamm|h||||||12j|12z|o
+Hotel "Zum alten Moar"|pe|3||via Isarco 15/1|39040||128|14v||1079
+Hotel Clara|pe|4||Via Brennero 64|39040|||||1079
+Hotel Löwenhof|pe|4||Via Brennero 60|39040||11e|14v||1079
+Hotel Villa Mayr Room & Suites|pe|4||Via del Paese 73|39040|||||1392
+Le Rose di Marianne|mh|||vicolo S. Elisabetta 39/a|39040|||||1097
+Pensione Bar Hanserhof|pe|2||Spelonca 9|39040|||||1097
+Pensione Sonngruber|mh|||Via Spelonca 4|39040|||||869
+Tschiederer Gästehaus|mh||||||122|141|o
+Camping Al Lago di Varna|cp|2||Via Lago di Varna 6|39040||||m|869
+Camping Löwenhof|cp|4||Via Brennero 60|39040||||m|1263
+Griesserhof|x|||Vicolo Griess 5|39040||||m|1096
+Maso "Schwaigerhof"|x|||vicolo Schwaiger 2 Scaleres|39040||||m|787
+Maso Blaseggerhof|x|||via Angelo Custode 13|39040||||m|1348
+Maso Gostnerhof|x|||Spelonca 14|39040||||m|800
+Maso Lercherhof|x|||Scaleres 8|39040||||m|800
+Maso Moarhof|x|||Via Isarco 15|39040||||m|1392
+Maso Punterhof|x|||Via Isarco 42|39040||||m|1392
+Maso Tschiederer|x|||Via Brennero 74|39040||||m|1392
+Moarhof|ap||||||126|14p|mo

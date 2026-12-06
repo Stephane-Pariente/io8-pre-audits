@@ -1,0 +1,897 @@
+@it_racale|35.3|8.0|it|Racale
+#3|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (30/01/2025)
+#18|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (09/10/2026)
+#78|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (29/05/2026)
+#156|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (02/04/2025)
+#188|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (25/06/2025)
+#193|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (04/06/2025)
+#212|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (13/09/2026)
+#285|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (07/04/2025)
+#546|Regione Puglia / Osservatorio DMS, Elenco delle Strutture Ricettive (CPS) (06/04/2025)
+#649|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/09/2026)
+#650|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/12/2024)
+#652|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/10/2024)
+#655|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/11/2026)
+#657|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/04/2026)
+#658|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/06/2026)
+#660|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/09/2024)
+#662|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/12/2024)
+#664|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/10/2024)
+#666|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/12/2024)
+#673|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/10/2024)
+#677|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2024)
+#679|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/09/2026)
+#680|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/10/2024)
+#682|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/09/2026)
+#687|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/07/2025)
+#695|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/06/2025)
+#696|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/07/2026)
+#701|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/09/2026)
+#702|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/09/2024)
+#704|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/05/2026)
+#705|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/12/2024)
+#706|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/12/2024)
+#707|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/09/2024)
+#708|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/09/2026)
+#711|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/02/2025)
+#712|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/09/2026)
+#714|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/08/2026)
+#715|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/10/2026)
+#717|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/01/2025)
+#721|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/05/2025)
+#722|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/06/2024)
+#723|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/09/2025)
+#724|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/09/2024)
+#725|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/12/2024)
+#727|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/09/2026)
+#734|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/02/2026)
+#738|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/01/2026)
+#739|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/10/2024)
+#744|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/09/2026)
+#748|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/01/2025)
+#749|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/04/2025)
+#750|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/11/2024)
+#751|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/05/2025)
+#754|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/08/2025)
+#756|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/09/2026)
+#759|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/04/2025)
+#760|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/05/2025)
+#761|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/09/2024)
+#763|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/02/2025)
+#767|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/10/2024)
+#769|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/05/2025)
+#770|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/01/2025)
+#772|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/01/2025)
+#773|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/10/2026)
+#775|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/08/2025)
+#776|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/12/2024)
+#777|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/09/2024)
+#783|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/10/2024)
+#784|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/12/2024)
+#785|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/03/2025)
+#792|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/03/2026)
+#796|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/06/2025)
+#798|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/12/2024)
+#799|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/09/2024)
+#803|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/09/2024)
+#804|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/03/2025)
+#806|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/08/2024)
+#808|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/01/2025)
+#810|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/06/2025)
+#812|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/06/2024)
+#816|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/01/2025)
+#817|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/09/2024)
+#818|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/08/2025)
+#819|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/10/2024)
+#822|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/03/2025)
+#823|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/07/2025)
+#828|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/01/2025)
+#830|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/09/2026)
+#831|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/03/2026)
+#832|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/06/2025)
+#833|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/04/2025)
+#835|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/06/2026)
+#838|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/08/2026)
+#841|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/03/2025)
+#846|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/02/2025)
+#850|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/05/2025)
+#851|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/09/2024)
+#852|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/03/2025)
+#853|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/07/2026)
+#855|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/06/2025)
+#856|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/12/2024)
+#857|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/07/2025)
+#860|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/06/2025)
+#862|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/08/2025)
+#863|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/09/2026)
+#865|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/10/2026)
+#866|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/02/2025)
+#867|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/11/2024)
+#870|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/05/2026)
+#871|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/11/2024)
+#873|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/09/2026)
+#874|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/01/2025)
+#875|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/08/2024)
+#876|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/06/2026)
+#886|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/07/2025)
+#887|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/09/2024)
+#898|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/04/2026)
+#899|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/09/2024)
+#901|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/01/2025)
+#908|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/05/2025)
+#914|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/10/2024)
+#916|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/05/2025)
+#920|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/12/2024)
+#922|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/07/2025)
+#924|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/02/2025)
+#926|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/09/2024)
+#927|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/08/2025)
+#930|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/04/2026)
+#932|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/08/2024)
+#935|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/11/2024)
+#941|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/02/2025)
+#944|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/11/2026)
+#945|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/05/2025)
+#950|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/05/2026)
+#952|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/12/2024)
+#956|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/01/2025)
+#959|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/05/2025)
+#962|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/07/2025)
+#965|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/06/2025)
+#967|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/05/2025)
+#968|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/11/2024)
+#969|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/02/2025)
+#974|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/05/2025)
+#975|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/09/2026)
+#977|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/03/2025)
+#980|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/09/2024)
+#981|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/09/2024)
+#991|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/01/2025)
+#992|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/11/2024)
+#993|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/03/2025)
+#999|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/05/2025)
+#1000|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/12/2025)
+#1001|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/07/2026)
+#1007|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/12/2024)
+#1008|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/10/2024)
+#1011|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/08/2024)
+#1015|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/10/2024)
+#1018|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/05/2026)
+#1021|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/08/2026)
+#1022|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/07/2024)
+#1029|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/01/2025)
+#1031|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/04/2025)
+#1032|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/07/2025)
+#1034|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/08/2024)
+#1038|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/10/2024)
+#1041|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/07/2026)
+#1045|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/10/2024)
+#1049|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/01/2026)
+#1052|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/12/2024)
+#1056|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/05/2025)
+#1060|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/03/2025)
+#1065|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/03/2026)
+#1071|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/03/2026)
+#1074|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/09/2024)
+#1075|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/04/2025)
+#1080|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/07/2026)
+#1082|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/03/2025)
+#1084|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/01/2025)
+#1085|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/03/2026)
+#1087|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/01/2025)
+#1088|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/02/2025)
+#1094|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/10/2026)
+#1095|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/06/2026)
+#1099|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/09/2025)
+#1104|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/10/2025)
+#1105|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/02/2025)
+#1106|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/06/2026)
+#1107|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/03/2025)
+#1108|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/12/2024)
+#1114|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/10/2024)
+#1116|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/01/2025)
+#1118|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/07/2026)
+#1119|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (31/03/2026)
+#1126|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/09/2026)
+#1127|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/11/2026)
+#1129|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/07/2025)
+#1132|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/03/2025)
+#1134|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/10/2024)
+#1143|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/04/2025)
+#1147|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/10/2024)
+#1148|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/03/2025)
+#1154|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/07/2026)
+#1156|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/06/2026)
+#1157|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/08/2026)
+#1159|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/03/2025)
+#1165|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/12/2024)
+#1169|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/07/2026)
+#1172|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/05/2025)
+#1174|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/09/2024)
+#1179|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/04/2025)
+#1180|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/11/2026)
+#1181|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/05/2026)
+#1184|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/01/2025)
+#1196|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/07/2025)
+#1199|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/03/2025)
+#1202|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/09/2026)
+#1207|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/04/2025)
+#1210|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (29/06/2026)
+#1212|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/05/2025)
+#1216|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (04/08/2025)
+#1217|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/02/2025)
+#1219|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/04/2025)
+#1227|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/02/2026)
+#1229|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/12/2024)
+#1233|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/04/2026)
+#1241|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/01/2025)
+#1243|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/09/2024)
+#1251|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (13/12/2024)
+#1254|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/02/2025)
+#1257|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/11/2026)
+#1258|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/04/2026)
+#1261|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/04/2026)
+#1262|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/10/2024)
+#1265|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (19/12/2025)
+#1267|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/03/2025)
+#1268|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/01/2025)
+#1275|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/01/2025)
+#1276|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (06/07/2025)
+#1281|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/01/2026)
+#1289|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/07/2026)
+#1295|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/07/2026)
+#1297|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (30/04/2025)
+#1300|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/08/2025)
+#1301|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/09/2026)
+#1309|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (12/06/2025)
+#1310|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/12/2024)
+#1326|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/06/2025)
+#1334|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (27/11/2024)
+#1368|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (20/11/2024)
+#1370|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/04/2025)
+#1375|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (02/08/2024)
+#1378|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/12/2025)
+#1382|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (07/02/2026)
+#1386|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/02/2026)
+#1387|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (08/06/2024)
+#1402|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (14/02/2026)
+#1410|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (01/09/2025)
+#1412|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (23/11/2025)
+#1425|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (05/08/2025)
+#1426|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/09/2026)
+#1456|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (22/07/2025)
+#1462|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (11/09/2024)
+#1467|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (28/05/2026)
+#1483|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (03/05/2025)
+#1487|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/05/2025)
+#1492|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/11/2025)
+#1495|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/12/2024)
+#1498|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (17/08/2024)
+#1509|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/04/2026)
+#1511|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/10/2026)
+#1513|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (09/11/2026)
+#1522|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/11/2024)
+#1538|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (26/01/2025)
+#1552|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (24/02/2026)
+#1558|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (16/02/2026)
+#1570|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (21/06/2024)
+#1590|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (10/10/2025)
+#1601|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (18/01/2026)
+#1603|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (25/07/2024)
+#1638|Regione Puglia / Osservatorio DMS, Elenco delle Locazioni turistiche (15/08/2026)
+Masseria Samenti|h|2|13|Via Andrea Doria snc (Torre Suda)|||zuh|25is||18
+Le Gemelle Boutique Hotel|h|3|11|Morelli 2 (torre Suda)||||||285
+Via Monti Hotel|h|3|9|Via Monti 19||||||3
+Salenthouse|h|3|8|Via Gallipoli 197||||||3
+Dimora Le Site|mh||6|VIA CURTATONE snc||||||3
+Don Alfonso|mh||6|Via Maggiore Prestinari 7 (racale)||||||193
+Palazzo Briganti|mh||6|Via Briganti, Ang. Via Regina Margherita -||||||3
+Triangolo|mh||6|Jonica 17 (Torre Suda)||||||3
+Verdeblu|mh||6|VIA MARTIRI DI BELFIORE sn|||10qf|1llb||3
+b&b la gemma del salento|mh||6|Mazzini 35/f||||||3
+Dimore Santagaeta|mh||5|Piazza San Sebastiano 28|73055||zyk|25wb|o
+L'Arte di Vittorio|mh||5|Via Lazio 9||||||3
+La Perla|mh||5|Via Lucania 25||||||3
+Preferisco|mh||5|Via Sannazaro 16 (torre Suda)||||||188
+Glem|mh||4|VIA FIUMI MARINA 94/a||||||3
+Luna Rossa|mh||4|Via Specchi 1||||||3
+Oroblu Torresuda.it|mh||4|Via Tasso 4||||||3
+Alba E Tramonto|mh||3|Via Tasso 7||||||3
+Amuri Ranni|mh||3||||ccr|1j3o|o
+Federico Holidays|mh||3|Contrada Casafuri 11||||||78
+Sunset Bay|mh||3|VIA JONICA 3 (Torre Suda)||||||3
+Torre Suda|mh||3|Via Marco Polo 16||||||3
+Via Alessandria|mh||3|Via Alessandria 11||||||3
+La Torre Esador|mh||2|VIA CORSO VITTORIA snc||||||3
+Agriturismo Terra dei Limoni|mh|3|||||c41|1iyw|o
+ApartHotel Angelo|x|||Via Pola 1||||||1172
+Baglio Siciliamo|mh||||||c38|1iz4|o
+CalaPalme|h||||||1jk|zka|o
+Calabernardo Resort|h|4|||||c3w|1j1v|o
+Don Alfonso Dimora d'Epoca|mh|||Via Dante Alighieri 13|73055||zyg|25w0|o
+El Mosaico del Sol Resort|h||||||1ja|zkj|o
+Grand Hotel Paclà|h|4|||||caz|1j1q|o
+Hotel Armonia|h||||||c4a|1j09|o
+Hotel Porthotel Calandra|h||||||1je|zjt|o
+La Locanda di Romeo|h||||||10tk|1lj9|o
+Puesto De Sol Residence|h||||||1je|zkc|o
+Resort moresco|h||||||1jw|zkm|o
+Silvia Affittacamere|h||||||1jh|zju|o
+Sun of Sicily|mh||||||c3w|1iz8|o
+Tenuta Terre di Bosco|h||||||10t1|1lo0|o
+Villa Felicia|mh||||||c3j|1iz6|o
+Alba Del Capo Di Leuca|x||17|Via Moruse 21|||||m|3
+Tia Maria Ranch|x||6|CONTRADA ARGILLARI snc|||||m|156
+La Torre|x||4|Via Vittoria Snc|||||m|546
+Elite Luxury Residence|x||1|Via Mameli Snc (Torre Suda)|||||m|3
+Il Paguro|x||1|Piemonte 42 (Racale)|||c4e|1j07|m|212
+Santagaeta Appartamento Azul|x||1|Piazza San Sebastiano 27|||||m|3
+Trullo La Luz|x||1|Localita' Li Specchi Sn|||||m|18
+Villa Oltremare|x||1|Via Luigi Rizzo Snc|||||m|546
+1863 relais di charme|x|||contrada Occhichiusi snc|||||m|739
+A Casa Di Giulia E Sofia|x|||Via Taormina 72|||||m|687
+A Casa Te Mare|x|||Via Taormina 79|||||m|822
+A Casa ta nonna Anna|x|||Via IV Novembre 21|||||m|707
+A casa di Maria|x|||Via Gorizia 9|||||m|1022
+A casa tu nicu|x|||via don gnoli 19|||||m|926
+A due passi dal mare|x|||Via Somalia Snc|||||m|798
+Abitazione Ottaviano|x|||Via Ottaviano 5|||||m|1080
+Abitazione privata|x|||carlo vitale 18|||||m|1295
+Alle Macchie|x|||S.P. 222 nc|||||m|874
+Alloggio Via Occhichiuso|x|||Contrada Occhichiuso 84|||||m|855
+Amabile|x|||Via Urbino 7|||||m|1229
+Angela|x|||Via Livorno 10|||||m|677
+Antonia|x|||via pesaro 3^ trav sinistra snc|||15wf|19zg|m|1289
+Apartamento A Racale|x|||via cesare battisti 9|||||m|677
+App. Mare|x|||Via Montanara snc|||||m|756
+App. Sole|x|||Via Montanara snc|||||m|756
+Appartamenti Torre Suda|x|||Contrada occhichiuso Snc|||||m|677
+Appartamento|x|||Corso Vittoria 59|||1pc0|q9b|m|1148
+Appartamento|x|||Via Confalonieri snc|||1pc0|q9b|m|677
+Appartamento|x|||Via Marsala 60|||1pc0|q9b|m|1262
+Appartamento|x|||Via Convento 26/a|||1pc0|q9b|m|773
+Appartamento 1|x|||Via Parallela Luigi Rizzo Snc|||||m|1233
+Appartamento 2|x|||Via Parallela Luigi Rizzo Snc|||||m|1233
+Appartamento 3|x|||Via Parallela Luigi Rizzo Snc|||||m|1233
+Appartamento 4|x|||Via Parallela Luigi Rizzo Snc|||||m|1233
+Appartamento 900|x|||Via Addolorata Sn|||||m|817
+Appartamento Alba Piano Terra|x|||Via Capano snc|||||m|748
+Appartamento Aurora 1°piano|x|||Via Capano snc|||||m|748
+Appartamento Blu 4|x|||Via G.pepe Snc|||||m|1241
+Appartamento Blu 5|x|||Via G.pepe Snc|||||m|1241
+Appartamento Campore|x|||via Luigi Rizzo snc|||||m|677
+Appartamento Caterina|x|||Via Tevere 6|||||m|1207
+Appartamento Corallo|x|||Via Doria Sn|||||m|1116
+Appartamento Corallo|x|||Via Leonardo Da Vinci 34/B|||||m|980
+Appartamento Dely|x|||Via Alliste 138|||||m|724
+Appartamento Manzo|x|||Via Astore (seconda Trav. A Sinistra) 12|||||m|1127
+Appartamento Mare Azzurro|x|||Contrada Occhichiuso Snc|||1jb|zkg|m|875
+Appartamento Mary|x|||Via Luigi Rizzo snc|||||m|857
+Appartamento Mesciu Cuntinu Garzia|x|||Via Alliste 119|||||m|1045
+Appartamento Morelli 3|x|||Via Morelli Sn|||||m|1052
+Appartamento Morelli 4|x|||Via Morelli Sn|||||m|1052
+Appartamento Morelli 5|x|||Via Morelli Sn|||||m|1052
+Appartamento Perla|x|||Via Leozappa 44|||||m|1207
+Appartamento Rossella|x|||Via taormina Sn|||||m|677
+Appartamento Rossella2|x|||Via isonzo 41|||||m|677
+Appartamento Silvy|x|||Via Salomone 10|||||m|677
+Appartamento Solatio B|x|||SS Provinciale 215 snc|||||m|677
+Appartamento Sole|x|||Via Doria Sn|||||m|1116
+Appartamento Stella Marina|x|||Via Doria Sn|||||m|1116
+Appartamento Torre Dell'Orologio|x|||Via De Cristoforis 3-5|||||m|1129
+Appartamento low cost nel cuore del Salento|x|||Via Vanzetti 13|||||m|677
+Aprea Bruna|x|||Via Marco Polo Snc|||||m|1261
+Attico Gabriella Vista Mare|x|||Via Muccera 17|||||m|916
+Attico Saker|x|||Via Gallipoli 300|||||m|1412
+Aurora's|x|||via goffredo mameli 24|||||m|673
+Aurora's Home|x|||Via Ionica 122|||||m|687
+B&B Tramontana Tre Archi|x|||via Rizzelli SNC|||||m|724
+B&b Maresalento|x|||Via Fiumi Marina 71|||||m|1116
+Bianca|x|||Via Gallipoli 178|||||m|677
+Blue Kate room Salento|x|||Via Torquato Tasso snc|||||m|999
+C&m|x|||Via Convento 26-b|||||m|769
+Caicos|x|||via luigi rizzo 21\a|||||m|677
+Camalo|x|||Corso Vittoria snc|||||m|677
+Capricorno 1|x|||Via Lipari /|||||m|1084
+Capricorno 2|x|||Via Lipari /|||||m|1084
+Casa|x|||Via Leonardo da vinci Sn|||||m|1601
+Casa|x|||C.da Occhochiuso 0|||||m|677
+Casa  Ma.rie|x|||VIA DANIELE CHIESA snc|||||m|1108
+Casa "Don Vito"|x|||Via Lungomare 58|||||m|1007
+Casa AURORA|x|||Via Conte di Torino Snc|||||m|1071
+Casa Ambra|x|||via Tommaso de Cristoforis 2|||||m|754
+Casa Angela|x|||Contrada Martini Snc|||||m|871
+Casa Antonio|x|||Contrada Michele gioia Snc|||||m|677
+Casa Arco|x|||Via Marco Polo 80|||||m|863
+Casa Ariosto|x|||Via Ariosto 3|||||m|677
+Casa Azzurra|x|||Via Montanara 12|||||m|677
+Casa Bianca|x|||via luigi rizzo snc|||||m|1216
+Casa Bruna|x|||Via Marco Polo Snc|||||m|835
+Casa Bruna|x|||Via Marco Polo Snc|||||m|835
+Casa Cervino|x|||Via Cervino 4|||||m|702
+Casa Charme|x|||Via Maggiore Pietro Toselli 34|||||m|862
+Casa Cod 205|x|||Via Adua 50|||||m|677
+Casa Codice 108|x|||Corso Vittoria 67|||||m|1147
+Casa Con Trullo|x|||Via Rimini Snc|||||m|968
+Casa DORIS 3|x|||via morelli 5|||||m|1196
+Casa Daniela|x|||Via Muccera 16|||||m|666
+Casa Daniela|x|||Cda Gioia 1|||||m|799
+Casa Di Luisa|x|||Via Goffredo Mameli 7|||||m|1184
+Casa Doris 1|x|||via morelli 5|||||m|1196
+Casa Doris 2|x|||via morelli 5|||||m|1196
+Casa Doris 4|x|||via morelli 5|||||m|1196
+Casa Eletta|x|||via curtatone 39|||||m|677
+Casa Gioia - Bilocale|x|||Sc Michele Gioia Snc|||||m|760
+Casa Gioia - Piano Uno|x|||Sc Michele Gioia Snc|||||m|760
+Casa Gioia - Piano terra|x|||Sc Michele Gioia Snc|||||m|760
+Casa Indipendente|x|||Via Pesaro 7/a|||||m|677
+Casa Letizia|x|||via benedetto croce snc|||||m|677
+Casa Linda|x|||Contrada Occhichiuso Snc|||||m|1015
+Casa Lorena|x|||via Montanara snc|||1te6|p3i|m|677
+Casa Macchie|x|||Via Mameli Case Sparse snc|||||m|677
+Casa Margherita|x|||Via Jonica 14|||||m|750
+Casa Maria Nel Salento|x|||C.da Masseria Nuova Snc|||||m|677
+Casa Marta Al mare|x|||Via Taormina 6|||||m|799
+Casa Moniceddhi|x|||Via benedetto croce 8|||||m|1310
+Casa Nei|x|||Via Andrea Costa 48|||||m|1132
+Casa Onda blu|x|||Via rimini 23|||||m|914
+Casa Pamela|x|||Via Ghandi 4|||||m|1105
+Casa Renjinella|x|||Via Viareggio 14|||||m|841
+Casa Rita|x|||contrada gioia 0|||||m|677
+Casa Rosy|x|||Contrada Occhichiuso snc|||||m|901
+Casa Salento|x|||Contrada Specchi snc|||||m|935
+Casa Salento Ionio|x|||Via curtatone 48|||||m|1032
+Casa Seba|x|||Via Generale Albertone 40|||||m|751
+Casa Simonetta|x|||Contrada Cafieri Snc|||2euf|suo|m|792
+Casa Susanna|x|||Via G. De Cristoforis 36|||||m|863
+Casa Te Mare|x|||Via nettunia 5a|||||m|1603
+Casa Tommasino|x|||Via Mameli Sn|||||m|662
+Casa Torre Suda|x|||Via Curtatone 8c|||||m|775
+Casa Torre Suda|x|||Via Somalia 2|||||m|677
+Casa Torre Suda 1|x|||Via Stella Del Mare Snc|||||m|981
+Casa Torre Suda 2|x|||Via Stella Del Mare Snc|||||m|981
+Casa Ulivo|x|||via curtatone 72|||||m|677
+Casa Vacanza|x|||Via Rimini 7|||||m|1462
+Casa Vacanza|x|||Via Torquato Tasso 6|||||m|852
+Casa Vacanza "fermata Salento"|x|||Via Grazia Deledda 25|||||m|1509
+Casa Vacanza "scalo"|x|||Via La Spezia 2|||||m|1119
+Casa Vacanza 234|x|||Parallela Via Luigi Rizzo -|||||m|1034
+Casa Vacanza 272|x|||Parallela Via Luigi Rizzo -|||||m|1034
+Casa Vacanza 383|x|||Via Luigi Rizzo 71|||||m|1243
+Casa Vacanza 930|x|||Parallela Via Luigi Rizzo -|||||m|1243
+Casa Vacanza 931|x|||Parallela Via Luigi Rizzo -|||||m|1034
+Casa Vacanza 938|x|||Parallela Via Luigi Rizzo -|||||m|1034
+Casa Vacanza 939|x|||Parallela Via Luigi Rizzo -|||||m|1099
+Casa Vacanza Mm|x|||Via Torre Suda Snc|||||m|705
+Casa Vacanza Veronica|x|||VIA TAORMINA -loc. Torre Suda 15|||||m|677
+Casa Vacanze|x|||Via Somalia 6 B|||||m|695
+Casa Vacanze|x|||Via Otranto 6|||||m|677
+Casa Vacanze|x|||via Luigi Rizzo 77|||||m|1275
+Casa Vacanze|x|||via Luigi Rizzo 77|||||m|1275
+Casa Vacanze|x|||Via Fiumi Marina 43|||||m|772
+Casa Vacanze 'il Sorriso Di Emi'|x|||via Ortles 10 int.2|||||m|1094
+Casa Vacanze - Dimora Anna|x|||via Viareggio sn|||||m|932
+Casa Vacanze L'incanto|x|||Via Parigi 29|||||m|677
+Casa Vacanze Leda|x|||Via Muccera 14|||||m|1370
+Casa Van Gogh|x|||via Traversa di via Rimini da denominare snc|||||m|1184
+Casa Venneri|x|||Via Vanzetti 2|||||m|662
+Casa Verde|x|||Via Montanara 12|||||m|677
+Casa Versilia Oasi Relax|x|||Via Lipari Snc|||||m|908
+Casa X|x|||Via Leonardo da Vinci snc|||||m|956
+Casa Zii Mpeu|x|||Via Martiri Di Marcinelle 48|||||m|991
+Casa abitativa|x|||Corso Vittoria 25|||||m|875
+Casa di Anna|x|||Via MAggiore Toselli 30|||||m|662
+Casa di Lucy|x|||Via makallè 15|||||m|1157
+Casa di Peppiceddhu|x|||Via Immacolata 4|||||m|677
+Casa di Vico Immacolata|x|||Via Immacolata 2|||||m|677
+Casa di Zoe e Ale|x|||Via Muccera 9|||||m|1498
+Casa in affitto Alloggio del Sole|x|||via Jonica 72|||||m|974
+Casa li Pacci|x|||via dessie 2|||||m|969
+Casa manni|x|||Via Taormina 78|||||m|1370
+Casa salentus|x|||Via petrarca 22|||||m|677
+Casa vacanza|x|||via Luigi Rizzo 80|||||m|816
+Casa vacanza|x|||via Luigi Rizzo 80|||||m|677
+Casa vacanza|x|||Via Luigi Rizzo 55|||||m|1219
+Casa vacanza|x|||contrada li specchi sn|||||m|1134
+Casa vacanza ADAMO|x|||Principe Di Napoli 33|||||m|1368
+Casa vacanza sofia|x|||Via grazia deledda 33|||||m|696
+Casa vacanze|x|||S.p.222 2|||||m|959
+Casa vacanze|x|||via Leonardo Da Vinci s/n|||||m|677
+Casa vacanze|x|||Contrada Cafieli Snc|||||m|677
+Casa vacanze Caseddhu ta Nenè|x|||Via Arno 37|||||m|873
+Casa vacanze Lucia|x|||via lungomare 126|||1m9e|13ar|m|926
+Casa vacanze Marra|x|||Via Silvati 14|||||m|1254
+Casa vacanze ROSA|x|||Via Viareggio Snc|||||m|846
+Casa vacanze Racale|x|||Via palmiro togliatti 11|||||m|1085
+Casa vacanze Racale|x|||Via palmiro Togliatti 11|||||m|1085
+Casa vacanze Stella Maris|x|||Via bologna 4|||12bv|1hj1|m|959
+Casamare Tabarano|x|||Via Daniele Manin 21|||||m|777
+Casavacanze Elisa|x|||Via Benedetto croce 8 a|||||m|856
+Case Vacanze Altea|x|||Via Gallipoli 286|||||m|677
+Caseddhi Bà|x|||Via Ortles 7|||||m|682
+Caseddhu Venneri|x|||Via Leonardo Da Vinci snc|||||m|1169
+Casetta 953|x|||Corso Vittoria 65|||||m|677
+Casetta Di Anna|x|||Via Ortles Snc|||||m|677
+Casetta Di Brunella|x|||Via Leonardo Da Vinci 16|||||m|927
+Casetta Erica|x|||Via Luigi Rizzo Snc|||||m|734
+Casetta Fronte Mare|x|||Via Jonica 76|||||m|974
+Casetta Mare Torre Suda|x|||Via Mameli traversa n.2 snc|||||m|1029
+Casetta Mediterranea|x|||Via Jonica 128|||||m|974
+Casetta Stella|x|||Via Formia 14|||||m|677
+Casolare Vignali|x|||via san francesco d'assisi 78|||||m|1590
+Chiara House|x|||Via Pascoli Snc|||||m|677
+Cinciallegra Home|x|||via positano Snc|||||m|1172
+Civico57 Torre Suda|x|||via marco polo 57|||||m|812
+Civile Abitazione|x|||Corso Vittoria 23|||||m|886
+Complesso Gardencasa 4|x|||via Ortles snc|||||m|666
+Complesso Gardencasa 5|x|||via Ortles snc|||||m|666
+Complesso Gardencasa 6|x|||via Ortles snc|||||m|666
+Conte Luxury Apartment|x|||Via Melissano 4|||||m|1031
+Corte Dei Tolomei|x|||Via Umberto I° 32|||||m|1483
+Corte I|x|||Corte I Immacolata 3|||||m|851
+Corte dei Marzani 1|x|||via Marzani 9|||||m|1426
+Corte dei Tolomei 1° Piano Bilocale|x|||Via Umberto I 30|||||m|1570
+Corte dei Tolomei 1° Piano Monolocle|x|||Via Umberto I 30|||||m|1570
+Corte dei Tolomei Piano Terra Bilocale|x|||Via Umberto I 30|||||m|1570
+Cortile Carducci|x|||Via Giosue' Carducci 4|||||m|1000
+Country Salenthouse|x|||C.da Occhichiuso snc|||||m|992
+Deva|x|3||Moschettino Snc -|||||m|1156
+Di Vittorio|x|||Via Giuseppe Di Vittorio S.n.|||||m|784
+Dimora Il Castello|x|||Via Umberto I 5|||||m|658
+Dimora La casa del melograno|x|||fogazzaro 3|||26uh|nbj|m|1257
+Dimora Lucia|x|||Vicinale Mare III SNC|||||m|1001
+Dimora Ospina|x|||Contrada li specchi snc|||||m|796
+Dimora San Nicola|x|||Via De Lutiano 28|||||m|870
+Dimora tra gli ulivi|x|||Via VIC MARE III SNC|||||m|777
+Discesa Al Mare|x|||S.p. 222 Km 2 3|||||m|777
+Don Felice|x|||Via Mameli 41|||||m|1084
+Emma's Villa|x|||via Livorno 2|||||m|860
+Enaita Casa Vacanze|x|||Contrada Masseria Nuova Snc|||||m|1105
+Enrica House|x|||Via Generale Da Bormida 9|||||m|1085
+FG1 - trullo|x|||Localita' Gioia Snc|||||m|867
+Fico D'India 1|x|||Via Luigi Rizzo 100|||||m|1241
+Fico D'India 2|x|||Via Luigi Rizzo 100|||||m|1241
+Filomena|x|||Via G. Silvati 2|||||m|677
+Filosalento|x|||Via Adua Sn|||||m|1107
+Fiore di Cactus|x|||Via Luigi Rizzo - Torre Suda 83|||||m|1074
+Fiore di Cactus|x|||Via Luigi Rizzo - Torre Suda 83|||||m|1375
+Frontemare A|x|||SS PROVINCIALE 215 snc|||||m|950
+Giardino Dell'orologio|x|||Via Vitt. Emuenuele Ii 19|||||m|818
+Giardino Segreto|x|||Via Makallè 57|||||m|967
+Giardino Segreto - Suite|x|||via Vittorio Emanuele II 5|||||m|677
+Giardino dei Baroni house|x|||S.p.222 S.n|||||m|1538
+Gió Holiday|x|||Via arno 0|||||m|962
+Goccia D'oro|x|||Via Rimini Snc|||||m|901
+Hôtel (nom non renseigné)|h||||||1jv|zkm|mo
+I Sogni Di Venere|x|||Via Bergamo Snc|||||m|721
+I Susini|x|||Piazza San Nicola 3|||||m|677
+I Trulli di Giorgia|x|||Via g.mameli Snc|||||m|941
+I caseddhi di Santo e Totò|x|||Via Curtatone snc|||||m|1267
+Il Giardino Degli Agrumi|x|||Via A.diaz 12|||||m|777
+Il Giardino del Sole|x|||Via IV Novembre 17|||1xen|3hy|m|677
+Il Trullo Incantato|x|||Sc Michele Gioia Sn|||||m|660
+Il Trullo agli Ulivi|x|||Via Mameli 8° trav destra 5|||||m|708
+Il Trullo di sofia|x|||Contrada cafieli 3|||||m|677
+Immobile 1|x|||Via Bergamo 8a|||||m|680
+Immobile via Carlo vitale|x|||Via carlo Vitale 33|||||m|798
+Immobile2|x|||Via Bergamo 8b|||||m|680
+Immobile3|x|||Via Bergamo 8|||||m|680
+Intramare|x|||Via Ottaviano 13|||||m|744
+Iron House|x|||Via Ortles SN|||||m|761
+La Casa del Mercante|x|||Via Carso 1|||||m|992
+La Casa di Claudia|x|||via Somalia 8|||||m|1467
+La Casa di Nonno Seba|x|||Via Pesaro 25|||||m|725
+La Casetta Tra I Fichi D'india|x|||Via Leonardo Da Vinci Snc|||||m|677
+La Dimora Degli Ulivi|x|||Contrada occhichiuso 15|||vsj|c5a|m|655
+La Dimora Di Lucia|x|||Via Piave 34|||||m|717
+La Gemma del Salento Apartments|x|||via Giuseppe Mazzini 35|||||m|1387
+La Lantana|x|||Via Marco Polo 88|||||m|1011
+La Macchia Incantata|x|||zona moschettini sns|||||m|704
+La Magnolia|x|||Via Torre Suda Sn|||||m|784
+La Randa|x|||via Conte di Torino snc|||||m|1495
+La Sirenetta Bellicosa|x|||via stella del mare 7|||||m|722
+La Terrazza di Anna|x|||Via Luigi Rizzo 74|||||m|930
+La Torre|x|||Via Conte di Torino 19|||||m|677
+La casa celeste Torre suda|x|||via positano snc|||||m|977
+Le Bianche 1|x|||Via Carlo Vitale 46|||||m|1095
+Le Bianche 2|x|||Via Carlo Vitale 46|||||m|830
+Le Bianche 3|x|||Via Carlo Vitale 46|||||m|687
+Le Bianche 4|x|||Via Carlo Vitale 46|||||m|1095
+Le Cimbe|x|||Via Melissano 20/b|||||m|1008
+Le Colonne|x|||Via Monte San Michele 3|||||m|748
+Le Macchie Di Nonno Emilio|x|||Via Leonardo Da Vinci Snc|||||m|677
+Le Maree|x|||via Adua 15|||||m|707
+Le Stanze di Chloe|x|||Contrada casafuri Snc|||||m|1511
+Le Terrazze - Appartamenti e camere|x|||Via Jonica 90|||||m|738
+Le due Stelle holiday home|x|||Guglielmo Marconi 8|||||m|1297
+Lu Mar|x|||Via Ludovico Ariosto 8|||||m|1638
+Luxury Virginia|x|||Vico immacolata 10|||||m|650
+Macchie|x|||Via Leonardo Da Vinci 46|||||m|846
+Maestrale|x|||via Luigi Rizzo 52|||||m|649
+Maison Monica|x|||località occhichiusi snc|||||m|1106
+Mare nostro|x|||Via Leonardo da Vinci SNc|||||m|784
+Marilena|x|||Contrada Mameli 0|||2eeb|twf|m|838
+Mariro'|x|||Via Foggia 3/5|||||m|763
+Martina 1|x|||Via Deledda sn|||||m|853
+Mono Rosa 1|x|||Strada Provinciale 247 snc|||||m|1049
+Mono Rosa 2|x|||Strada Provinciale 247 snc|||||m|1492
+Morelli 1|x|||Via Domenico Morelli 15|||||m|784
+Morelli 2|x|||Via Morelli 15|||||m|784
+Morelli 3|x|||Via Domenico Morelli 15|||||m|784
+Nana|x|||Via Veneto 26|||||m|1522
+Nessuna|x|||C.da Moschettini Sn|||||m|677
+Nido di mare|x|||Corso Vittoria S.n.c.|||||m|1212
+Nita House|x|||via Gul Bonsecolo 16a|||||m|1241
+Nonna Pippi|x|||Via Gugliemo oberdan /|||||m|759
+Nonna Tetta|x|||Via Iv Novembre 25|||||m|721
+Noto Sole di Sicilia|ap||||||c3m|1j20|mo
+Orgesa|x|||Via gran San Bernardo 4|||||m|677
+Palazzo Dante|x|||Via Dante Alighieri 1|||||m|956
+Palazzo La Perla|x|||Via Lucania 25|||||m|1075
+Palazzo dei Don|x|||Via Addolorata 30|||||m|926
+Perla Marina|x|||via  Lipari s.n.|||1wbk|299|m|1216
+Perla del Salento|x|||contrada uccello snc|||||m|806
+Piccola Villa Nene'|x|||via Montanara sn|||||m|677
+Racale|x|||Martiri Marcinelle 10|||||m|677
+Racale House|x|||Via Addolorata 6|||||m|1326
+RelaxSalento|x|||Via Conte di Torino Sn|||||m|803
+Residence Carluccio|x|||Contrada Ospina s.n.c|||||m|927
+Residence Villa Silvia|x|||Contrada Cafieli snc|||||m|673
+Residence Vista Mare 1|x|||Via Ischia Sn|||||m|865
+Residence Vista Mare 2|x|||Via Ischia Sn|||||m|865
+Residence Vista Mare 3|x|||Via Ischia Sn|||||m|865
+Residence Vista Mare 6|x|||Via Ischia Sn|||||m|865
+Residence Vista Mare 7|x|||Via Ischia Sn|||||m|865
+Residence Vista Mare 8|x|||Via Ischia Sn|||||m|865
+Respira Mare|x|||Via Jonica Sn|||||m|920
+Rossella|x|||Via Ionica Snc|||||m|749
+Rustichello|x|||Via Leonardo Da Vinci 34|||||m|980
+Salento Da Mare E Da Scoprire|x|||via, varsavia 7|||||m|677
+Salento Essentiae|x|||contrada Moschettini SNC|||||m|1202
+Salento Mille e una Notte - Salentuosi|x|||via Edmondo de Amicis 11|||||m|658
+Salento Mille e una Notte - Villa del Sole|x|||via Curtatone 58|||||m|658
+Salento SeaHouse|x|||Via Ortles SN|||||m|1180
+SalentoHolidays|x|||Via G. Silvati 9|||||m|1029
+SalentoHolidays|x|||Via G. Silvati 7|||||m|677
+Santagaeta Amarillo|x|||Piazza San Sebastiano 25|||||m|1106
+Santagaeta Azul|x|||Piazza San Sebastiano 26|||||m|1106
+Santagaeta Verde Oro|x|||via Regina Margherita 71|||||m|1106
+Santorini Style|x|||Via Positano Snc|||||m|920
+Sapore di mare|x|||Via Muccera 23|||||m|677
+Scilla|x|||Via Lipari /|||||m|853
+Sotto la Veranda|x|||via Conte di Torino snc|||||m|828
+Stella Marina|x|||VIA LUIGI RIZZO snc|||||m|1088
+Stella Marina|x|||Corso vittoria 41|||||m|677
+Stella Maris|x|||via Bergamo 24|||||m|898
+Suitecase|x|||Via Carlo Vitale Ang. Via Urbino Snc|||||m|1011
+T.reale|x|||contrada occhichiuso -|||||m|702
+Tavernetta|x|||Via Firenze 4|||||m|677
+Teddy's Home|x|||Via Fermi 6|||||m|677
+Tenuta Armony|x|||Contrada Paramonte snc|||||m|706
+Tenuta Dei Tramonti|x|||via Moschettini snc|||||m|1181
+Tenuta Lui Ro'|x|||Via Leonardo Da Vinci 46|||||m|1041
+Tenuta Margherita|x|||Contrada Paramonte snc|||||m|724
+Terrazze e conchiglie|x|||Via Massimiliano 5|||||m|701
+Teti|x|||Via Formia, Ang. Via L. Rizzo 2|||||m|945
+The White House|x|||Via Carlo Citale 15|||||m|1410
+Tiffany 101|x|||Parallela Via Luigi Rizzo -|||||m|1227
+Tiffany 108|x|||Parallela Via Luigi Rizzo -|||||m|1382
+Tiffany 109|x|||Parallela Via Luigi Rizzo -|||||m|1281
+Tiffany 110|x|||Parallela Via Luigi Rizzo -|||||m|1382
+Tiffany 111|x|||Parallela Via Luigi Rizzo -|||||m|1227
+Tiffany 112|x|||Parallela Via Luigi Rizzo -|||||m|1227
+Tilde 4|x|||Via Isonzo 10|||||m|677
+Tre Trulli|x|||Via Gioia Michele Snc|||1574|21bp|m|677
+Trilli|x|||Via Fiumi Marina sn|||||m|776
+Trullissima|x|||Contrada Michele Gioia Snc|||||m|899
+Trullo Di Eracle|x|||Contrada Masseria Nuova Snc|||||m|1199
+Trullo Franza|x|||Via San rocco snc|||||m|866
+Trullo Gioia|x|||Contrada Gioia snc|||||m|1217
+Trullo Meraviglia|x|||Traversa SP 247 snc|||||m|725
+Trullo Monia|x|||SP 222 (via E. Mameli) - località Occhiochiuso 2|||||m|677
+Trullo dei beneficati|x|||Via vicinale dei beneficati SN|||||m|944
+Trullo di Elena|x|||Via San Rocco 13|||||m|677
+Ts11|x|||Via Mameli 10|||||m|1301
+Ts12|x|||Via Mameli 10|||||m|1301
+Ugo's Home|x|||Contrada Masseria Nuova Snc|||||m|679
+VILLA RAFFAELLA/via Mameli|x|||Via Mameli 37|||||m|1143
+VILLA RAFFAELLA/via Tasso|x|||Via Torquato Tasso 16|||||m|715
+Valentina|x|||Via La Spezia Snc|||||m|749
+Vele Nel Mare (Appartamento Sasa')|x|||Via Viareggio 22|||||m|1265
+Venere|x|||via pesaro 2^ trav sinistra snc|||||m|1210
+Vento Sulle Onde (Casa Nunu')|x|||Via Viareggio 20|||||m|1265
+Via Maddalena 11|x|||Via U. Maddalena 11|||||m|819
+Via Sardegna|x|||Via Sardegna 26-28|||||m|784
+Viacomo36|x|||Via Como 36|||||m|810
+Villa|x|||Contrada Macchie snc|||||m|1386
+Villa Adua|x|||via Adua 69|||||m|1216
+Villa Aida|x|||Via sardegna snc|||||m|1104
+Villa Akire|x|||Via Taormina snc|||||m|816
+Villa Alisea|x|||Via Curtatone 4|||||m|727
+Villa Alma Sea House|x|||Corso Vttoria 40|||||m|1001
+Villa Angela|x|||via Luigi Rizzo 61|||||m|1159
+Villa Anna|x|||Via Adua 12|||||m|981
+Villa Antonietta|x|||Sp247 Snc|||||m|804
+Villa Bellavista|x|||Via Morelli 7|||||m|841
+Villa Bianca|x|||Via Luigi Rizzo 1|||||m|744
+Villa Blu|x|||Via Jonica 92|||||m|887
+Villa Caleddha|x|||Contrada Castelforte snc|||||m|810
+Villa Cielo e Terra|x|||Via Adua 14|||||m|823
+Villa Diletta Pp|x|||Via Ludovico Ariosto 26|||||m|1011
+Villa Diletta Pt|x|||Via Ludovico Ariosto 26|||||m|1011
+Villa Dolce Vita|x|||Contrada Rizzelli Snc|||||m|677
+Villa Edo|x|||contrada macchie snc|||||m|677
+Villa Eriberto|x|||traversa strada provinciale21 snc|||||m|1310
+Villa Esa|x|||Via Luigi Rizzo 69|||||m|677
+Villa Esador|x|||Corso Vittoria 1|||||m|711
+Villa Federica|x|||Via Marco Polo 90|||nus|1tu0|m|1031
+Villa Ferraro|x|||Via C/so Vittoria Snc|||||m|1114
+Villa Flora|x|||Via Sorrento 4|||||m|705
+Villa Full'House|x|||Via Vicinale di Civo snc|||||m|1082
+Villa Gabriele|x|||Via Vecchia Racale Taviano snc|||||m|1268
+Villa Gaia|x|||Via Rimini Snc|||||m|1257
+Villa Gioia|x|||Strada da denominare Sn|||||m|952
+Villa Gioia|x|||contrada gioia snc|||||m|677
+Villa Gloria|x|||Via Andrea Doria SN|||||m|1148
+Villa Il Solatio|x|||Via Somalia SNC|||||m|677
+Villa Ilda|x|||Via Campore Snc|||||m|660
+Villa Ischia|x|||Via Ischia Sn|||||m|865
+Villa Jole|x|||Zona "masseria Nova Rizzelli" Sn|||||m|751
+Villa Jole Bilo|x|||Via Leonardo Da Vinci 35|||||m|823
+Villa Jole Trilo|x|||Via Leonardo Da Vinci 33|||||m|823
+Villa Le Site|x|||Contrada Mariche snc|||||m|677
+Villa Lilia|x|||Via Sorrento Snc|||||m|714
+Villa Loredana|x|||Via Stella Del Mare 3|||2enb|ghv|m|1038
+Villa Lorentina|x|||Via Torquato Tasso 15|||||m|1558
+Villa Luana|x|||Via Fiume Marina 8|||||m|677
+Villa Lucrezia|x|||Via Carlo Vitale 20|||||m|1105
+Villa Madia|x|||via michele gioia snc|||||m|1487
+Villa Magnolia 1|x|||Traversa Via Andrea Doria snc|||||m|816
+Villa Magnolia 2|x|||Traversa Via Andrea Doria snc|||||m|816
+Villa Marcella|x|||Via Benedetto Croce 6|||||m|1402
+Villa Marcella|x|||via Pesaro snc|||||m|860
+Villa Maria|x|||VIA LEONARDO DA VINCI snc|||||m|833
+Villa Maria|x|||CONTRADA MAMELI 7 trav. destra snc|||||m|965
+Villa Maris|x|2||Contrada Occhichiuso Snc|||||m|924
+Villa Marzia|x|||Via Marco Polo 19|||||m|871
+Villa Meleleo|x|||Via Marco Polo 72|||||m|924
+Villa Melograno|x|||Contrada Moschettini snc|||||m|677
+Villa Michela|x|||Via Montanara snc|||2cgu|1h8|m|1268
+Villa Miramare|x|||via Luigi Rizzo 2|||||m|711
+Villa Morena|x|||Località castelforte 1|||||m|1034
+Villa Nicola|x|||Via Jonica 48/50|||1494|25tj|m|770
+Villa Raffaella/via Mameli 2|x|||Via Mameli 35|||||m|715
+Villa Raffaella/via Tasso2|x|||Via Tasso 16|||||m|715
+Villa Rita|x|||Via Leonardo da Vinci snc|||||m|1087
+Villa Romano - Apt. 2|x|||Via Luigi Rizzo Snc|||||m|1118
+Villa Romano - Apt. 3|x|||Via Luigi Rizzo Snc|||||m|1118
+Villa Rosa|x|||Via Adua 1|||||m|1114
+Villa Rosaria|x|||Via Sorrento Snc|||13z2|25lo|m|677
+Villa Rossa|x|||SP 202 verso Via Curtatone SNC|||||m|1060
+Villa Ruffino|x|||Via Pesaro 23|||||m|1513
+Villa Salento|x|||Via  Venezuela Snc|||||m|1251
+Villa San Martino|x|||Contrada Macchie Snc|||||m|1309
+Villa Serene'|x|||via Luigi Rizzo 29|||||m|941
+Villa Simeone|x|||Via Taormina 10|||||m|677
+Villa Simona|x|||Via Morelli Snc|||||m|1008
+Villa Sunset|x|||Corso Vittoria Sn|||||m|865
+Villa Trullo Rizzelli|x|||C. DA RIZZELLI-Torre Suda snc|||||m|706
+Villa Valentina|x|||CONTRADA "Li Pacci" s.n.|||||m|677
+Villa Valeria|x|||Via N. Tommaseo 12|||||m|677
+Villa Valeria|x|||via Mameli sn|||||m|1174
+Villa Valerio|x|||Via Urbino 2|||2ao8|9x0|m|677
+Villa Venere|x|||Via Melissano-Felline SP203 snc|||||m|816
+Villa Vittoria|x|||contrada masseria nova snc|||||m|652
+Villa White Dahlia|x|||Via Ischia 1|||||m|677
+Villa Zio Tore|x|||Via Lungomare Snc|||||m|711
+Villa della tamerice|x|||via marco polo 78|||1u40|10jw|m|1154
+Villa li Specchi|x|||Via Fiumi Marina S.N.|||||m|975
+Villadegliulivi|x|||Contrada Occhichiuso Snc|||||m|875
+Villatrullo Melograno|x|||via Pesaro snc|||||m|922
+Villetta|x|||Via Leozappa 13|||||m|798
+Villetta Antonella|x|||via Jonica 21|||||m|1126
+Villetta Bamboo|x|||Via Ferruccio Parri Snc|||||m|1402
+Villetta Bianca|x|||Contrada Moschettini Snc|||||m|1114
+Villetta Bianca Torre Suda|x|||via da denominarsi snc|||||m|1038
+Villetta Campure|x|||via Luigi Rizzo, 2a Traversa snc|||||m|823
+Villetta Celeste 1|x|||Traversa Via Luciano Manara snc|||||m|816
+Villetta Celeste 2|x|||Traversa Via Luciano Manara snc|||||m|816
+Villetta Celeste 3|x|||Traversa Via Luciano Manara snc|||||m|816
+Villetta Celeste 4|x|||Traversa Via Luciano Manara snc|||||m|816
+Villetta Celeste 5|x|||Traversa Via Luciano Manara snc|||||m|816
+Villetta Corte 5|x|||Via Amalfi snc|||||m|816
+Villetta Dora|x|||Via Marco Polo 44|||||m|898
+Villetta Eromina|x|||Via curtatone 35|||||m|1276
+Villetta Federica|x|||Via da Denominarsi snc|||||m|1165
+Villetta Fossalto-corvaglia|x|||Via Luigi Rizzo Snc|||||m|1126
+Villetta Gallipoli|x|||contrada occhichiuso snc|||||m|1038
+Villetta Garden Verardi|x|||Via Ortles 6|||||m|1495
+Villetta Giorgia Torre Suda|x|||via pesaro 3|||||m|992
+Villetta Giovanni|x|||Via Massafra S.n.c|||||m|1179
+Villetta Girasole|x|||Via Adua 12|||||m|832
+Villetta Greta|x|||Contrada Occhichiuso snc|||||m|677
+Villetta Isotta|x|||Via Marco Polo 66 A|||||m|657
+Villetta Leila|x|||Via Taormina 32|||||m|677
+Villetta Loredana|x|||Via Jonica 68|||||m|664
+Villetta Lorenzo|x|||Via Formia 14|||||m|1021
+Villetta Louis|x|||VIA GOFFREDO MAMELI 1 Trav snc|||||m|662
+Villetta MIKI|x|||Via Pepe 1|||||m|1425
+Villetta Macao 1|x|||Via San Giovanni 11|||||m|650
+Villetta Macao 2|x|||Via San Giovanni 9|||||m|650
+Villetta Manzo|x|||Contrada Ospina Snc|||||m|707
+Villetta Maria|x|||Via Morelli snc|||||m|734
+Villetta Miranda|x|||Via Mameli snc|||||m|724
+Villetta Mirella|x|||via fiumi marina 8|||||m|1334
+Villetta Nina|x|||Via Jonica 96|||||m|993
+Villetta Ottaviano|x|||Via Ottaviano 9|||||m|783
+Villetta Patrizia|x|||Via Vicinale snc|||||m|724
+Villetta Residence Torre Suda|x|||Via Adua 1|||||m|1065
+Villetta Sofia|x|||Contrada Mariche Snc|||||m|687
+Villetta Stella|x|||Via Mameli 53|||||m|999
+Villetta Sunset|x|||via Vicinale Schitto snc|||||m|723
+Villetta Tilde n°1|x|||Via Luigi Rizzo Snc|||||m|748
+Villetta Tilde n°2|x|||Via Luigi Rizzo Snc|||||m|748
+Villetta Torre Suda|x|||Via Silvati 1|||||m|677
+Villetta Tranquilla|x|||via San Rocco 19|||||m|952
+Villetta Tre Palme|x|||Via Formia snc|||||m|1378
+Villetta Vacanze Torre Suda|x|||Via Livorno 12|||||m|677
+Villetta Valerio|x|||Via Urbino 4|||||m|751
+Villetta Virginia|x|||Via Arno 14|||||m|980
+Villetta belfiore|x|||Via Martiri di Belfiore 1|||||m|680
+Villetta di Lelia|x|||Via Taormina 32|||||m|1181
+Villetta e monolocale Maris|x|||Via Adua 7|||||m|677
+Villetta immersa negli ulivi|x|||Contrada Occhichiuso sn|||||m|1165
+Villino Carlotta|x|||via Daniele Manin snc|||||m|832
+Villino Sharon|x|||Via Luigi Rizzo 39|||||m|770
+Vista Mare Graziella|x|||strada provinciale 247 24/A|||||m|1210
+Vista Mare Salvatore|x|||strada provinciale 247 24/B|||||m|1210
+Vita-giulia|x|||Via Jonica Sn|||||m|662
+Vittoria|x|||Via Marco Polo 40|||||m|705
+Vittoria|x|||Corso Vittoria 81|||||m|677
+Zaffiro|x|||Via Marco Polo 87|||||m|1018
+abitazione|x|||via Lazio 5|||||m|968
+apartment Simona|x|||Via Sorrento 10|||||m|876
+appartamento singolo|x|||via brindisi 4|||||m|677
+casa|x|||via leonardo da vinci inesistente|||||m|1254
+casa della nonna|x|||via mentana 21|||||m|677
+casa estiva|x|||via Luigi Rizzo 1|||||m|808
+casa jose|x|||trav. via montanara sn|||||m|677
+casa ledi|x|||s.p. 202 48|||||m|677
+casa re apulia|x|||Via Leonardo Da Vinci 91|||||m|1552
+casa simona|x|||trav. via montanara sn|||||m|677
+casa ta nei|x|||via  umberto I 50|||||m|677
+casa tu tore|x|||via addolorata snc|||||m|677
+casa vacanza affitti brevi|x|||via pacci 0|||||m|1082
+casa vacanze Elena|x|||via Conte di Torino snc|||||m|871
+casa vacanze scirocco & maestra-le|x|||via formia 8|||||m|1056
+casa vacanze valerie|x|||via formia 9|||||m|721
+casetta nel salento|x|||via contrada centra 12|||||m|1300
+casine tu paziu|x|||via luigi rizzo 98|||||m|677
+claudiavacanze1|x|||STRADA DA DENOMINARE sn|||||m|749
+cristale torre suda|x|||cda curtatone snc|||||m|887
+la casetta d'Amare|x|||via viareggio 24|||||m|1132
+mar|x|||VIA DA DENOMINARSI Piano T senza numero|||||m|1297
+mare e natura|x|||via Martiri Belfiore snc|||||m|1172
+maya|x|||via como 2|||||m|785
+pajara salentina|x|||via Conte di Torino snc|||||m|871
+sole e mare home|x|||Corso Vittoria 77|||||m|677
+torre suda|x|||via bergamo 29|||||m|1031
+trullo|x|||contrada moschettini nn|||15c3|20b6|m|831
+trullo|x|||via massafra 36|||15c3|20b6|m|677
+trullo contrada specchi|x|||via specchi 1 snc|||||m|767
+trullo le macchie|x|||via martiri di belfiore 9|||||m|767
+villa|x|||contrada michele gioia NA|||||m|712
+villa Silvietta|x|||via Andea Doria 7 a|||||m|850
+villa anna|x|||via morelli snc snc|||||m|830
+villa don felice|x|||via guglielmo oberdan contrada occhichiuso sn|||||m|1258
+villa giordano|x|||via urbino 3|||159p|1f0d|m|1257
+villa in oliveto|x|||L. DA Vinci snc|||||m|677
+villa leonardo da vinci|x|||via leonardo da vinci 47|||||m|816
+villa nel verde del salento|x|||via masseria nuova /|||||m|1456
+villa proce|x|||via rizzelli snc|||||m|799
+villetta Bianca|x|||via Luigi Rizzo 1|||||m|1241
+villetta cairoli 5|x|||via f.lli cairoli 3|||||m|922
+villetta campure|x|||via luigi rizzo 112|||||m|817
+villetta due palme|x|||via luigi rizzo snc|||||m|1118
+villetta melograno|x|||via luigi rizzo snc|||||m|980
+villetta una palma|x|||via luigi rizzo snc|||||m|1118

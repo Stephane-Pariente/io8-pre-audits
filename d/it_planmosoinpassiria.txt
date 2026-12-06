@@ -1,0 +1,73 @@
+@it_planmosoinpassiria|46.6|10.9|it|Plan/Moso in Passiria
+#787|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (02/11/2026)
+#788|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (21/11/2026)
+#789|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (25/11/2026)
+#800|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/08/2026)
+#820|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (12/10/2026)
+#869|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (09/11/2026)
+#894|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (30/10/2026)
+#1069|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (14/11/2026)
+#1140|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (20/11/2026)
+#1150|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (13/11/2026)
+#1205|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (11/11/2026)
+#1263|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/11/2026)
+#1348|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (31/10/2026)
+#1351|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (24/11/2026)
+#1361|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (29/10/2026)
+#1364|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (19/10/2026)
+#1429|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (06/08/2026)
+#1624|Provincia autonoma di Bolzano / NOI Open Data Hub (donnees LTS) (23/08/2026)
+Hotel Pfeldererhof|h|4|31||||1i7|1gw|o
+Hotel Das Edelweiss & Häuslerhof|h|3|17||||1il|1gm|o
+Alpshotel Bergland|pe|3|14|Via Lazins 2|39013||1i6|1gi|o
+Enzian|mh|2|13||||1i6|1ge|o
+Gasthof Zeppichl - FeWo + Zimmer + Lager|mh|2|10||||1he|1e9|o
+Hotel Das Lisann|pe|3|10|Via Plan 48|39013||1i4|1gf|o
+Hotel Rosmarie|h|3|9||||1i1|1ga|o
+Garni-Hotel Wiesental - Zimmer + FeWo|h|3|7||||1i5|1gk|o
+Thomashof - Zimmer + FeWo|mh|3|5||||1id|1gm|o
+Firn|mh|3|4||||1i1|1gh|o
+Dicktnerhof - Zimmer + FeWo|mh|2|3||||1hc|1e3|o
+KSJ-Freizeithaus Widum Pfelders|ah||2||||1ic|1gq|o
+Affittacamere privata Firn|mh|||Via Plan 39|39013|||||800
+Affittacamere privata Peterhof|mh|||Via Zeppichl 11|39013|||||789
+Albergo Innerhütt|pe|2||Strada Plata 96|39013||1mm|1s2||1140
+Appartamenti Brunner Karl|mh|||Via Plan 27|39013|||||1150
+Appartamenti Ferienhaus Maria|mh|||Strada Plata 94|39013|||||787
+Appartement Garden|mh|||Via Plan 12|39013|||||787
+Apparthotel Marteshof|pe|3||Via Plan 40|39013|||||869
+Casa di vacanze Lazins|mh|||Via Lazins 46|39013|||||1351
+Garni-Hotel Wiesental|pe|3||Via Lazins 4|39013|||||788
+Hotel Alpenblick|pe|3||Via Lazins 10|39013|||||1263
+Hotel Benessere & Sapori Rosmarie|pe|3||Via Plan 52|39013|||||820
+Hotel Das Edelweiss|pe|3||Via Zeppichl 12|39013|||||894
+Häuslerhof|mh||||||1ij|1gu|o
+Montresor Hotel Pfeldererhof|pe|4||Via Lazins 3|39013|||||1364
+Mountain Residence Zeppichl|pe|2||Via Zeppichl 25|39013|||||820
+Pensione Enzian|pe|2||Via Plan 46|39013|||||1429
+Peterhof|mh|3|||||1hi|1e9|o
+Residence Panorama|pe|3||Via Plan 41|39013|||||820
+Residence Texel|pe|3||Via Plan 50|39013|||||788
+Panorama - FeWo + Zimmer|ap|3|4||||1i0|1gj|mo
+Marteshof - FeWo + Zimmer|ap||3||||1ia|1gf|mo
+Steinerhof - FeWo - Zimmer|ap||2||||1iq|1gu|mo
+Agriturismo Bauernguet|x|||Via Zeppichl 18|39013||||m|1069
+Agriturismo Dicktnerhof|x|||Via Zeppichl 27|39013||||m|1205
+Agriturismo Hütterwirtshof|x|||Strada Plata 61|39013||||m|787
+Agriturismo Petergut|x|||Via Zeppichl 13|39013||||m|1348
+Agriturismo Seppner-Hof|x|||Via Zeppichl 21|39013||||m|789
+Agriturismo Steinerhof|x|||Plan 20 e Plan 34|39013||||m|1361
+Agriturismo Thomashof|x|||Via Plan 29|39013||||m|788
+Altes Krustnerhaus|ch||||||1p1|1tq|mo
+Bauernguet - FeWo|ap||||||1hf|1e0|mo
+Brunner Karl|ap|3|||||1ie|1gl|mo
+Camping Bergkristall|cp|1||Strada Plata 67|39013||1kh|1oc|m|1624
+Egarthof|ap|3|||||1p6|1uz|mo
+Hütterwirtshof - Zimmer + FeWo|ap|3|||||1mi|1s0|mo
+Kresspichlguet|ap||||||1kc|1na|mo
+Krustnerhof|ap|2|||||1p2|1u0|mo
+Lazins|ch|2|||||1f6|1aj|mo
+Petergut|ap|2|||||1hh|1eg|mo
+Rifugio Petrarca|x|||Via Passo del Rombo 38|39013||||m|800
+Rifugio Plan|x|||Plan|39013||||m|800
+Seppner-Hof|ap|3|||||1hg|1eb|mo
