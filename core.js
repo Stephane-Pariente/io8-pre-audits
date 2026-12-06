@@ -84,7 +84,7 @@ document.addEventListener('keydown',function(e){if(!m.hidden&&e.key==='Escape')c
 
 };
 var P0=window.IO8PA||{},id0=(new URLSearchParams(location.search).get('h')||'').toLowerCase(),k0=id0.lastIndexOf('-'),c0=k0>0?id0.slice(0,k0):'';
-if(c0&&P0.base&&!P0.fetched&&!new RegExp('(^|\\n)@'+c0+'(\\||\\n|$)').test(P0.raw||'')){P0.fetched=1;fetch(P0.base+'d/'+c0+'.txt').then(function(r){return r.ok?r.text():''}).then(function(t){P0.raw=t;CORE()}).catch(function(){P0.raw='';CORE()});return}
+if(c0&&P0.base&&!P0.fetched&&!new RegExp('(^|\\n)@'+c0+'(\\||\\n|$)').test(P0.raw||'')){P0.fetched=1;(c0.indexOf('_')>0?fetch(P0.base+'c/index.json').then(function(r){return r.json()}).then(function(K){var e=K.filter(function(x){return x[0]===c0.split('_')[0]})[0];return e&&e[4]?'https://cdn.jsdelivr.net/gh/Stephane-Pariente/'+e[4]+'@'+e[5]+'/':P0.base}).catch(function(){return P0.base}):Promise.resolve(P0.base)).then(function(b){return fetch(b+'d/'+c0+'.txt')}).then(function(r){return r.ok?r.text():''}).then(function(t){P0.raw=t;CORE()}).catch(function(){P0.raw='';CORE()});return}
 var P=window.IO8PA||{},LG=STR[P.lg]?P.lg:'fr',Z=STR[LG],root=document.getElementById('io8pa');if(!root||root.dataset.on)return;root.dataset.on=1;
 (function(){var m=document.querySelector('meta[name=robots]');if(!m){m=document.createElement('meta');m.name='robots';document.head.appendChild(m)}m.content='noindex,nofollow'})();
 function fm(t,o){return t.replace(/\{(\w+)\}/g,function(m,k){return o[k]==null?'':o[k]})}
