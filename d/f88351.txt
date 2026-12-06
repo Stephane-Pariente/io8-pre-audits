@@ -1,6 +1,7 @@
 @f88351|47.8|6.3|fr|Plombières-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Grand Hôtel|h|3|74|2/4 avenue des états-Unis|88370||197|17a
-Celine Hotel le Meridan|h|1|26|16 Rue Camillo Benso di Cavour 88370|88370||1a8|193
+Celine Hotel le Meridan|h|1|26|16 Rue Camillo Benso di Cavour 88370|88370||1a8|193|
 Hôtel Restaurant Fontaine Stanislas|h|2|14|Fontaine Stanislas 1|88370||16l|11i|o
 L'Empereur, sa femme et le petit prince|h||12|Avenue du Général de Gaulle 2|88370||19k|17p|o
 Central Hôtel|ap||||88370||19k|182|o
@@ -9,3 +10,5 @@ Hôtel Restaurant d'Alsace|h|2|||88370||19n|17u|o
 Camping Fraiteux|cp|3||81 rue du camping|88370||1a1|wh|m
 Camping de l'Hermitage|cp|3||54 rue du boulot|88370||1ak|14x|m
 Résidence des Acacias|ap||||88370||19d|17u|mo
+Chambre d'hôtes - la ferme Cornu|mh|||91 rue du Canton du Voicieux|88370||1ab|z1||dt
+Résidence du parc - 2 à 5 personnes|mh|||13 Avenue de Franche Comté|88370||188|169||dt

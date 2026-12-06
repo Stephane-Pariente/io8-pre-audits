@@ -1,5 +1,7 @@
 @f38107|45.3|4.7|fr|Chonas-l'Amballan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel les Jardins de Clairefontaine|h|4|18|105 CHEMIN DES FONTANETTES|38121||188|uv
-Hôtel le Cottage|h|3|12|616 chemin du Marais|38121||18f|t7
+Hôtel le Cottage|h|3|12|616 chemin du Marais|38121||18f|t7|
 Domaine de Clairefontaine|h||||38121||17m|uq|o
 Relais 500 de Vienne|h||||38121||18j|yr|o
+Les Jardins de Clairefontaine|h|4||105 Chemin des Fontanettes|38121||16z|u5||dt

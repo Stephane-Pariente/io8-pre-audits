@@ -1,10 +1,11 @@
 @f73232|45.4|6.7|fr|Sainte-Foy-Tarentaise
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Mmv Étoile des Cimes|rt|4|101|ZAC de Bonconseil|73640||1de|1i0
 Résidence les Fermes de Sainte Foy|rt|4|70|ZAC de Bonconseil|73640||1de|1i0
 Résidence Cgh le Ruitor|rt|4|35|Lieu-dit La bataillette|73640||1jg|1g4
 Hôtel le Monal|h|3|19|Route de val d'isère|73640||1e6|1fi
 Résidence Black Diamond Lodge|rt|3|7|24 Rue des Sivets|73640||1e4|1i4
-Résidence Club MMV L’Étoile des Cimes|h||||73640||1dt|1hx|o
+Résidence Club MMV L’Étoile des Cimes|vv||||73640||1dt|1hx|o
 mineral lodge & spa|h|||V.T.T. Route No. 9|73640||1iq|1hu|o
 Alpine Culture|ch||||73640||1e4|1fk|mo
 Appartement touristique (nom non renseigné)|ap|||Route du Grand Bois 1381|73640||1d2|1i4|mo
@@ -15,3 +16,5 @@ Le Rocher|ch||||73640||1d9|1hp|mo
 Les Piagnes|ap|||Route du Grand Bois 1121|73640||1cp|1i6|mo
 chalet du Praz|ch||||73640||1d3|1hx|mo
 Élan du fou|ap|||Route du Grand Bois 1109|73640||1cq|1i5|mo
+Hôtel Restaurant le Monal|h|3||Village Chef-lieu Route de Val d'Isère|73640||1gx|1ez||dt
+Black Diamond Sainte Foy Chalets|vv|||24 Rue des Sivets Black Diamond Sainte Foy Chalets La Bataillettaz|73640||1e6|1i3||dt

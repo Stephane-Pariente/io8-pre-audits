@@ -1,4 +1,5 @@
 @f56260|47.5|-2.9|fr|Vannes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercure Vannes le Port|h|4|89|19 Rue Daniel Gilard, Le Parc du Golfe|56000||12c|11o
 Padja Hôtel & Spa|h|4|83|5 rue Aristide Boucicaud|56000||1b4|ti
 Résidence Appart'city Vannes|rt|3|80|Rue Alfred Kastler|56000||13r|162
@@ -36,3 +37,4 @@ Maison de la Garenne|mh|||Rue Sébastien de Rosmadec 2|56000||171|14d|o
 Manoir Maison Douaud|h||||56000||199|10h|o
 Les Suites du 119|ap||4|Boulevard de la Paix 119|56000||17t|16p|mo
 Flower Camping le Conleau|cp|4||188 avenue du Maréchal Juin|56000||111|xc|m
+Test adt 56 VIT|cp||||56000||17z|12x||dt

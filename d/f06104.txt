@@ -1,13 +1,14 @@
 @f06104|43.6|7.3|fr|Roquebrune-Cap-Martin
-Résidence Bella Vista By Azureva Roquebrune|rt|3|90|654 avenue de Bellevue|06190||1af|1cv
-Résidence Pierre & Vacances Premium Julia Augusta|rt|4|70|137 avenue de la plage|06190||17t|1e3
-Hôtel ibis Roquebrune Cap Martin|h|3|69|173 AVENUE DE LA PLAGE|06190||17x|1e6
-Hôtel The Maybourne Riviera|h|5|65|1551 Route de la Turbie|06190||17k|143
-Hôtel Alexandra|h|3|40|93 Avenue Winston Churchill|06190||17h|1el
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Bella Vista By Azureva Roquebrune|rt|3|90|654 avenue de Bellevue|06190||1af|1cv|
+Résidence Pierre & Vacances Premium Julia Augusta|rt|4|70|137 avenue de la plage|06190||17t|1e3|
+Hôtel ibis Roquebrune Cap Martin|h|3|69|173 AVENUE DE LA PLAGE|06190||17x|1e6|
+Hôtel The Maybourne Riviera|h|5|65|1551 Route de la Turbie|06190||17k|143|
+Hôtel Alexandra|h|3|40|93 Avenue Winston Churchill|06190||17h|1el|
 Hôtel Monte Carlo Beach|h|5|40|Avenue Princesse Grace|06190||160|12o
-Hôtel Reine d'Azur|h|3|32|29 promenade du cap-martin|06190||187|1er
-Hôtel Victoria|h|4|32|7 Promenade du Cap|06190||17q|1eh
-Hôtel Regency|h|2|12|98 avenue Jean Jaurès|06190||18d|166
+Hôtel Reine d'Azur|h|3|32|29 promenade du cap-martin|06190||187|1er|
+Hôtel Victoria|h|4|32|7 Promenade du Cap|06190||17q|1eh|
+Hôtel Regency|h|2|12|98 avenue Jean Jaurès|06190||18d|166|
 Hôtel le Roquebrune|h|4|11|100 avenue Jean Jaurès|06190||18e|168
 Hôtel Le Grand Cap|h|2|||06190||17z|1dx|o
 La Belle Vue|h|||Avenue Gabriel Hanotaux 45-47|06190||19h|18l|o
@@ -16,3 +17,5 @@ Les Deux Frères|h|2||Place des Deux Frères 1|06190||19u|184|o
 Chalet (nom non renseigné)|ch|||Route de la Turbie 505|06190||19n|15w|mo
 Monaco Country Park|ap||||06190||16h|13x|mo
 Vila La Rocca|ch|||Avenue Gabriel Hanotaux 63|06190||19m|17z|mo
+Monte Carlo Beach Hôtel|h|5||Avenue Princesse Grace|06190||165|13s||dt
+Hôtel Le Roquebrune|h|4||100 avenue Jean Jaurès Corniche inférieure|06190||19z|184||dt

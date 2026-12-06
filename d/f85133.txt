@@ -1,5 +1,9 @@
 @f85133|46.2|-0.9|fr|Maillezais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Grange de Monsieur Rabelais|mh|||Rue du Champ de Foire 13|85420||1bf|18l|o
 Camping Municipal de l'Autize|cp|2||Rue du Champ de Foire|85420||1b6|18g|m
 Chalet (nom non renseigné)|ch||||85420||172|180|mo
-Gîte Le Ny d'Or|ch|||Chemin du Port d'Anchais 22 ter|85420||17d|1dy|mo
+Gîte Le Ny d'Or|ch|3||Chemin du Port d'Anchais 22 ter|85420||17d|1dy|mo
+Suite familiale "Pantagruel"|mh|||13  rue du champ de foire La grange de mr rabelais|85420||1bi|18m||dt
+LES OISILLONS|mh|||3, les Oisillières|85420||1el|15r||dt
+La Parenthèse|mh|||69 Rue de l'Abbaye|85420||1bw|17i||dt

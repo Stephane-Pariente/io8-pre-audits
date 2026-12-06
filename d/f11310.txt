@@ -1,4 +1,5 @@
 @f11310|42.8|2.2|fr|Rennes-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de France|h||||11190||xi|xg|o
 La Vie en Rose|mh||||11190||x4|x7|o
 La maison du pont|mh||||11190||xf|xj|o
@@ -6,3 +7,4 @@ Le Coeur de Rennes|mh||||11190||x0|xa|o
 Les Angelots|mh||||11190||xd|xj|o
 Maison Christina|mh||||11190||xj|xh|o
 Camping la Bernède|cp|3||19 chemin de la Bernède|11190||x3|xg|m
+CAMPING LA BERNÈDE DE RENNES-LES-BAINS|cp|3||19 chemin de la Bernède|11190||vj|x0||dt

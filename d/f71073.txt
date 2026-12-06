@@ -1,8 +1,12 @@
 @f71073|46.7|4.6|fr|Chagny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Chagny|h|3|20|Chemin des Petites Champagnes|71150||1ip|18q
 Hôtel Maison Lameloise Restaurant Éric Pras|h|4|16|36 place d'Armes|71150||1lr|16i
-Hôtel de la Ferté|h|3|12|11 boulevard de la Liberté|71150||1lf|16i
+Hôtel de la Ferté|h|3|12|11 boulevard de la Liberté|71150||1lf|16i|
 Auberge de la Musardière|h|2|||71150||1jp|184|o
 Hostellerie Château Bellecroix|h|3||Chemin de Bellecroix 20|71150||1j5|1a0|o
 Hôtel Central|h||||71150||1mg|168|o
 Hôtel de la Poste|h|3|||71150||1lr|16u|o
+Maison Lameloise - Hôtel Relais & Châteaux|h|4||36, place d'Armes|71150||1mi|16b||dt
+Camping Le Pâquier Fané|cp|3||20, rue du Pâquier Fané|71150||1ms|13y||dt
+Hôtel-Restaurant Le Chagny|h|3||RN6|71150||1mi|16b||dt

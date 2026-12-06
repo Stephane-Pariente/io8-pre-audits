@@ -1,4 +1,5 @@
 @f40312|43.4|-1.6|fr|Tarnos
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Bayonne Tarnos|h|2|74|50 Boulevard Jacques Duclos|40220||zp|122
 Miradour|mh||2|Route d'Urt 31|40220||rd|1eo|o
 Cabanes Fuscia|mh|||Allée de Castagnet 6|40220||132|15c|o
@@ -22,3 +23,6 @@ Maison Mickaela|ch||||40220||13c|10j|mo
 Maison Qu'at Bouly|ch||||40220||14n|10l|mo
 Maison Saint-Pierre|ch||||40220||16m|10b|mo
 Village de Vacances la Foret des Landes|vv|2||91 av julian grimau|40220||17j|t7|m
+Camping Jobel|cp|3||83 Rue de Conseillé|40220||15d|zm||dt
+Hôtel B&B|h|2||RD810 50 C Boulevard Jacques Duclos|40220||zq|122||dt
+Hôtel Le Dix|h|||21 Boulevard Jacques Duclos|40220||12o|12l||dt

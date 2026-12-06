@@ -1,2 +1,6 @@
 @f46329|44.2|1.5|fr|Vaylats
-Hotel Couvent de Vaylats|h|2|15|100 Rue du Couvent|46230||11w|13v
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Couvent de Vaylats|h|2|15|100 Rue du Couvent|46230||11w|13v|
+Hostellerie du Couvent|h|2||100 rue du couvent|46230||11u|13t||dt
+Les Yourtes de Bascot|mh|||Chemin de bascot|46230||13s|120||dt
+Le Mas de Raounel|mh|||129 chemin de Margoil|46230||vr|11i||dt

@@ -1,7 +1,13 @@
 @f58246|46.8|3.7|fr|Saint-Honoré-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge du Pré Fleuri|h|2|9|22 avenue Jean Mermoz|58360||tq|zh
-Domaine des Myosotis|mh|||Avenue Claude Dellys 5|58360||sx|11k|o
-Logis de Thermes|mh||||58360||tf|136|o
+Domaine des Myosotis|ap|||Avenue Claude Dellys 5|58360||sx|11k|o
+Logis de Thermes|ap||||58360||tf|136|o
 Camping Municipal du Guet|cp|2||13 avenue Eugène Collin|58360||sz|12o|m
 Camping et Gîtes les Bains|cp|3||15 avenue Jean Mermoz|58360||tp|zn|m
 Chalet (nom non renseigné)|ch||||58360||tb|z4|mo
+Maison Lanoiselée - Gîte de Groupe|ac|||4 Avenue Jean Mermoz|58360||tq|11s||dt
+Camping Pleine Nature Lotussy|cp|||Lieu-dit Tussy|58360||tv|19t||dt
+Aux Roses|ac|||1 Rue Henri Renaud|58360||tc|135||dt
+Gîte Sainte-Odile|ac|||12 Avenue du Général d'Espeuilles|58360||sx|13h||dt
+Villa des fleurs|ac|||17 Avenue Eugène Collin|58360||sx|12m||dt

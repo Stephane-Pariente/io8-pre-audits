@@ -1,14 +1,20 @@
 @f23176|46.1|1.3|fr|La Souterraine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Alexia|h|3|45|9 la prade|23300||116|1lq
-Hôtel à la Porte Saint Jean|h|2|35|2 rue des Bains|23300||124|1fx
-Hôtel le Passe Muraille|h|3|9|16/18 place du docteur Emile Parrain|23300||12l|1f6
+Hôtel à la Porte Saint Jean|h|2|35|2 rue des Bains|23300||124|1fx|
+Hôtel le Passe Muraille|h|3|9|16/18 place du docteur Emile Parrain|23300||12l|1f6|
 Chambre d'hôtes les Glycines|mh||5||23300||12d|1f1|o
 Château Lezat|mh||5||23300||16g|yg|o
 Chambre d'hôtes Floromel|mh||3||23300||152|16f|o
 Chambre d'hôtes Maison Volière|mh||3||23300||12m|1d5|o
 Chambre d'hôte Chez Martine|mh||2|4|23300||12h|1fe|o
-Gite d'étape Le Coucher du Soleil|ah|||33|23300||114|1i4|o
+Gite d'étape Le Coucher du Soleil|ac|||33|23300||114|1i4|o
 Hôtel Jinjaud|h||||23300||11p|1f5|o
 Camping l'Aquarelle du Limousin|cp|3||26 chemin du Cheix|23300||13j|1kw|m
 Chalet (nom non renseigné)|ch||||23300||13l|1lf|mo
 Chalet (nom non renseigné)|ch||||23300||13g|1lf|mo
+Hôtel Restaurant Alexia|h|3||9 La Prade|23300||10b|1lc||dt
+Saint-Michel|mh|||4 rue Haute Saint Michel|23300||12i|1fd||dt
+Camping L'Aquarelle du Limousin|cp|3||Allée du Cheix|23300||13x|1lj||dt
+La Carderie|ac|||1 Moulin de la Carderie|23300||15x|1g2||dt
+Sac à dos et dodo|mh|||5 Place Docteur Emile Parrain|23300||12k|1f9||dt

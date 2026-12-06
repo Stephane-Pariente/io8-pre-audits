@@ -1,12 +1,16 @@
 @f84054|43.8|4.9|fr|L'Isle-sur-la-Sorgue
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Provence Country Club|rt|4|106|1141 Route de Fontaine de Vaucluse|84800||yg|1b3
 Sowell Hôtel Domaine de la Petite Isle|h|4|82|871 Route d'Apt|84800||w2|1c8
-Résidence l'Oustau de Sorgue|rt|4|78|345 route de Fontaine de Vaucluse|84800||yu|1aq
-Hôtel l'Isle de Leos|h|5|49|1 Porte de Bouigas|84800||xg|177
+Résidence l'Oustau de Sorgue|rt|4|78|345 route de Fontaine de Vaucluse|84800||yu|1aq|
+Hôtel l'Isle de Leos|h|5|49|1 Porte de Bouigas|84800||xg|177|
 Hôtel les Nevons|h|3|44|205 chemin des Névons|84800||wi|182
-Hôtel Cantosorgue|h|2|35|800 cours Fernande Peyre|84800||yv|198
-Grand Hôtel Henri|h|4|17|1 cours René Char|84800||x5|17b
-Hôtel le Mas de Cure Bourse|h|3|13|120 chemin de la Serre|84800||s3|11a
+Hôtel Cantosorgue|h|2|35|800 cours Fernande Peyre|84800||yv|198|
+Grand Hôtel Henri|h|4|17|1 cours René Char|84800||x5|17b|
+Hôtel le Mas de Cure Bourse|h|3|13|120 chemin de la Serre|84800||s3|11a|
 Hôtel les Terrasses de David et Louisa|h|2|8|2 avenue du Général de Gaulle|84800||x7|179
 Camping la Sorguette|cp|3||871 Route d'Apt|84800||w2|1c8|m
 Village de Vacances Belambra Clubs Isle sur la Sorgue|vv|4||Chemin de Mousquety|84800||t8|1j3|m
+Domaine de la Petite Isle|h|4||871 Route d'Apt|84800||w1|1bk||dt
+Hôtel les Névons|h|3||205 Chemin des Névons|84800||wp|16z||dt
+Le Bassin Hôtel - Restaurant|h|2||2 Bis Avenue du Général de Gaulle|84800||x9|17a||dt

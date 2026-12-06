@@ -1,3 +1,6 @@
 @f72179|47.7|-0.2|fr|Malicorne-sur-Sarthe
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Ferme de Malicorne|mh||2|Le Perceau|72270||x8|wx|o
-Malicorn' Appart-Hôtel|h|||Place de la République 2|72270||vm|vn|o
+Malicorn' Appart-Hôtel|h|3||Place de la République 2|72270||vm|vn|o
+Camping Port Sainte Marie|cp|3||Route de Noyen Le Port Sainte Marie|72270||wm|vc||dt
+Chambres d'hôtes Les Houlaies|mh|||Les Houlaies|72270||y1|wu||dt

@@ -1,14 +1,17 @@
 @f83123|43.0|5.6|fr|Sanary-sur-Mer
-Best Western Plus Sanary|h|4|42|445 AVENUE DE L'EUROPE UNIE|83110||wx|1m6
-Hostellerie la Farandole|h|4|32|140 chemin de la Plage|83110||zt|1e9
-Hôtel Adonis Provence|h|3|31|25 Boulevard Estienne d'Orves|83110||wb|1l8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Plus Sanary|h|4|42|445 AVENUE DE L'EUROPE UNIE|83110||wx|1m6|
+Hostellerie la Farandole|h|4|32|140 chemin de la Plage|83110||zt|1e9|
+Hôtel Adonis Provence|h|3|31|25 Boulevard Estienne d'Orves|83110||wb|1l8|
 Auberge Centre Azur|ac||30|149 avenue du nid|83110||xf|1f3
 Hôtel de la Tour|h|2|24|24 Quai Général de Gaulle|83110||wo|1k2
-Hôtel Restaurant Sanary Holidays & Work|h|3|24|28 Avenue Gallieni|83110||wn|1j8
-Hôtel Restaurant le Mas de la Frigoulette|h|2|14|130 avenue des Mimosas|83110||wl|1hs
+Hôtel Restaurant Sanary Holidays & Work|h|3|24|28 Avenue Gallieni|83110||wn|1j8|
+Hôtel Restaurant le Mas de la Frigoulette|h|2|14|130 avenue des Mimosas|83110||wl|1hs|
 Hôtel l’Atmosphère|h|3|12|13 RUE GABRIEL PERI|83110||wo|1ki
 Hôtel Synaya|h|3|11|92 chemin Olive|83110||wi|1hj
-Hôtel Bon Abri|h|3|9|94 avenue des Poilus|83110||wq|1l7
-Hôtel le Castel|h|2|6|925 chemin de la Canolle|83110||12p|1bw
+Hôtel Bon Abri|h|3|9|94 avenue des Poilus|83110||wq|1l7|
+Hôtel le Castel|h|2|6|925 chemin de la Canolle|83110||12p|1bw|
 Camping Mas de Pierredon|cp|5||652 chemin Raoul Coletta|83110||10i|1nq|m
 Camping Parc Mogador|cp|4||167 Chemin De Beaucours|83110||yp|1er|m
+Hôtel de la Tour|h|2||24 quai Charles de Gaulle|83110||wn|1jq||dt
+Camping Campasun Parc Mogador|cp|4||167 chemin de Beaucours|83110||yn|1fx||dt

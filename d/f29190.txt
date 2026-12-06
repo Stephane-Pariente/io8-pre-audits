@@ -1,9 +1,19 @@
 @f29190|48.2|-4.9|fr|Plougonvelin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Domaine de Berthaume|rt|2|54|Boulevard de la mer, Plage du Trez Hir|29217||15c|1i9
 Hostellerie de la Pointe Saint-Mathieu|h|4|34|Lieu-dit Pointe Saint-Mathieu|29217||12r|1cz
 Hôtel Vent d'Iroise|h|3|24|La pointe Saint-Mathieu|29217||12r|1cz
 Hôtel du Large|h|3|12|30 rue de Saint-Mathieu|29217||12j|1bi
 Vent d’Iroise|h|3|24||29217||10m|103|o
-Le domaine de Bertheaume|mo||||29217||14n|1i6|o
+Le domaine de Bertheaume|vv||||29217||14n|1i6|o
 Camping les Terrasses de Bertheaume|cp|2||Route de Perzel|29217||137|1hg|m
 Village de Vacances Igesa le Trez Hir|vv|3||16 boulevard de la mer|29217||15d|1is|m
+Hostellerie de la Pointe Saint-Mathieu|h|4||Pointe Saint-Mathieu 7 place Saint-Tanguy|29217||10e|zy||dt
+Hôtel - restaurant du Large|h|3||30 rue Saint-Mathieu|29217||12n|1c0||dt
+Camping du Domaine de Kéryel|cp|||Kéryel, 1985 Route de Lochrist|29217||14a|185||dt
+Chambre d'hôtes de Madame Le Reste|mh|||8 Impasse de la Baie|29217||16l|1jw||dt
+Maison Holen|mh|||47 Rue du Perzel|29217||12w|1ig||dt
+La campagne à la mer|mh|||Entre plage et Stang|29217||13d|1eg||dt
+Chambre d'hôtes du Perzel|mh|||53 rue du Perzel|29217||12o|1ih||dt
+Le temps suspendu chez Dom et Eric|mh|||5 Streat Mez Cloz|29217||17i|1j3||dt
+Chambres d'hôtes Les Hortensias|mh|||3 route de Creachmeur|29217||12g|1fm||dt

@@ -1,2 +1,5 @@
 @f12248|43.7|2.5|fr|Saint-Sernin-sur-Rance
-Centre de Séjours Relais Valrance|h||||12380||1e7|vb|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Centre de Séjours Relais Valrance|vv||||12380||1e7|vb|o
+Chambres d'hôtes Chez Andrée Villeneuve|mh|||7 Route de Guergues|12380||1fm|sv||dt
+Camping de la Vallée du Rance|cp||||12380||1di|sy||dt

@@ -1,29 +1,40 @@
 @f28085|48.3|1.3|fr|Chartres
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Chartres|h|4|112|Avenue Marcel Proust|28000||15z|1ri
 Residhome Chartres|rt|3|87|2 Ter rue Pierre Mendès France|28000||13g|1hz
-B&B Hotel Chartres Centre Cathédrale|h|3|82|14 place Drouaise|28000||16g|1gm
-Hotel Mercure Chartres Est|h|4|77|24 AVENUE GUSTAVE EIFFEL|28000||14p|1u0
+B&B Hotel Chartres Centre Cathédrale|h|3|82|14 place Drouaise|28000||16g|1gm|
+Hotel Mercure Chartres Est|h|4|77|24 AVENUE GUSTAVE EIFFEL|28000||14p|1u0|
 Hôtel F1 Chartres|h|1|77|Avenue d'orléans, ZAC le Coudray|28000||10h|1mf
 Hôtel B&B Chartres Océane|h|2|73|6 rue Blaise Pascal|28000||165|1ug
-Hôtel Mercure Chartres Cathédrale|h|4|66|3 Rue général Koening|28000||14c|1ev
-Hôtel le Grand Monarque|h|4|58|22 place des épars|28000||144|1ew
+Hôtel Mercure Chartres Cathédrale|h|4|66|3 Rue général Koening|28000||14c|1ev|
+Hôtel le Grand Monarque|h|4|58|22 place des épars|28000||144|1ew|
 Prime Chartres Centre Gare - Cathédrale|h|3|58|6/8 avenue Jeahan de Beauce|28000||14x|1es
-Hôtel Greet Chartres Est|h|2|54|3 Avenue Marcel Proust|28000||15x|1rl
+Hôtel Greet Chartres Est|h|2|54|3 Avenue Marcel Proust|28000||15x|1rl|
 Hôtel Campanile Chartres|h|3|50|1 allée Prométhée|28000||178|1s5
 Hôtel ibis Budget Chartres|h|2|48|Avenue François Arago|28000||12g|1pi
-Hôtel Inn Design Chartres|h|2|38|9 rue Charles Coulomb|28000||12f|1p7
-L'hôtel Chartres|h|3|37|28 rue du Grand Faubourg|28000||13y|1el
-Hôtel Jehan de Beauce|h|4|35|1 place Pierre Semard|28000||150|1ej
-Hôtel des Poèmes de Chartres|h|3|29|5 Place Pierre Sémard|28000||151|1ei
-Hôtel du Boeuf Couronné|h|3|17|15 place Châtelet|28000||14q|1ey
-Maunoury Citybreak Maison d'hôtes|h||3|Rue du Docteur Maunoury 26|28000||13j|1es|o
-Auberge de jeunesse|ah||||28000||15s|1iq|o
-Campanile|h||||28000||14y|1es|o
+Hôtel Inn Design Chartres|h|2|38|9 rue Charles Coulomb|28000||12f|1p7|
+L'hôtel Chartres|h|3|37|28 rue du Grand Faubourg|28000||13y|1el|
+Hôtel Jehan de Beauce|h|4|35|1 place Pierre Semard|28000||150|1ej|
+Hôtel des Poèmes de Chartres|h|3|29|5 Place Pierre Sémard|28000||151|1ei|
+Hôtel du Boeuf Couronné|h|3|17|15 place Châtelet|28000||14q|1ey|
+Maunoury Citybreak Maison d'hôtes|mh||3|Rue du Docteur Maunoury 26|28000||13j|1es|o
+Auberge de jeunesse|ac||||28000||15s|1iq|o
+Campanile|h|3|||28000||14y|1es|o
 Centre Oecuménique et Artistique de Chartres|h|||Rue du Docteur Jacques de Fourmestraux 13|28000||157|1fi|o
 Hôtel Harvey|h|||Place Pierre Sémard 10|28000||15c|1ek|o
 Hôtel Métropole|h||||28000||16v|1g3|o
-Hôtellerie Saint-Yves|mh||||28000||153|1gn|o
+Hôtellerie Saint-Yves|h||||28000||153|1gn|o
 L'Hôtel|h|||Rue du Grand Faubourg 28|28000||141|1ej|o
 Le Chêne Fleuri|h||||28000||146|1i1|o
 Camping de Chartres|cp|3||9 Rue Launay|28000||11b|1jb|m
 Les Conviv'hôtes|ch||||28000||14i|1hs|mo
+Campanile|h|3||1 allée des Prométhées|28000||177|1sh||dt
+Ibis Budget|h|2||Avenue François Arago|28000||11x|1pg||dt
+Camping de Chartres|cp|3||9 rue de Launay|28000||11r|1iu||dt
+Apparthôtel Residhome Chartres|vv|3||2 Ter Rue Pierre Mendès France|28000||13v|1hr||dt
+Novotel Chartres|h|4||5 ter Avenue Marcel Proust|28000||16c|1rx||dt
+SPL Chartres Métropole Evenements département CRJS|ac|||1 rue Jean Monnet|28000||15m|1ks||dt
+La Rosace|mh|||18 rue Victor Gilbert|28000||137|1hx||dt
+Les Crépinières|mh|||23 rue des Crépinières|28000||131|1g9||dt
+Le Jardin Cathédrale|mh|||51 rue de Châteaudun|28000||13g|1ex||dt
+Cap West Chartres|vv|||Rue Gilles de Roberval|28000||15r|1w8||dt

@@ -1,4 +1,10 @@
 @f24559|44.8|0.9|fr|Tursac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Eau Naturelle|cp|2||102 Chemin de la Combe|24620||1av|14y|m
 Camping Ferme de la Brauge|cp|3||La Brauge|24620||18d|1ar|m
 Camping le Tilleul|cp|3||262 Impasse de Legal|24620||1ec|145|m
+Camping La Ferme du Pelou|cp|2||Le pelou Chemin du Pelou|24620||17a|144||dt
+Camping la Ferme de la Brauge|cp|3||464 route de la Brauge|24620||18a|1a4||dt
+Camping Le Vézère Périgord|cp|3||Sur les Rochers 303 route de Fontpeyrine|24620||1cn|143||dt
+Camping de la Ferme Fournet|cp|||Lespinasse 163 chemin de la Cale de Lespinasse|24620||1do|150||dt
+Himalaya en Périgord|mh|||Le Bourg 2338 route de la Vallée|24620||1as|147||dt

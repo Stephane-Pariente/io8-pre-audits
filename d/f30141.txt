@@ -1,5 +1,7 @@
 @f30141|44.0|4.5|fr|Laudun-l'Ardoise
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Villa Montesquieu|h|4|6|Rue Monstequieu|30290||t0|184
 Le Jardin Gourmand|h||||30290||t3|u0|o
 Le Mas de So|mh||||30290||uy|wv|o
 Camping le Dolium|cp|4||Route de saint-victor|30290||r7|17a|m
+Camping Le Dolium|cp|4||119 Chemin de la Cazelle|30290||r7|18d||dt

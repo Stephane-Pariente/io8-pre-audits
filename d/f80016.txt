@@ -1,7 +1,12 @@
 @f80016|49.8|2.5|fr|Albert
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Albert Pays de Somme|h|3|57|Parc d'activité Henri Potez|80300|||
-Hôtel Royal Picardie|h|4|23|138 avenue du general leclerc, HOTEL ROYAL PICARDIE|80300||1j4|11o
-Hôtel de la Basilique|h|3|10|3-5 rue Gambetta|80300||1kk|14x
-Hôtel de la Paix Albert|h|3|9|43 rue Victor Hugo|80300||1jo|15u
+Hôtel Royal Picardie|h|4|23|138 avenue du general leclerc, HOTEL ROYAL PICARDIE|80300||1j4|11o|
+Hôtel de la Basilique|h|3|10|3-5 rue Gambetta|80300||1kk|14x|
+Hôtel de la Paix Albert|h|3|9|43 rue Victor Hugo|80300||1jo|15u|
 Ibis Hotel|h||||80300||1mc|1bx|o
 Camping le Vélodrome|cp|3||Avenue Henry Dunant|80300||1m5|16y|m
+La Basilique|h|||3 et 5 rue Gambetta|80300||1jy|164||dt
+Le Royal Picardie|h|4||138 Avenue du Général Leclerc|80300||1jc|12e||dt
+Hôtel-Restaurant de la Paix|h|||43, rue Victor Hugo|80300||1jo|15u||dt
+Hôtel Ibis Albert - Pays de la Somme   Restaurant Le Béluga|h|3||Parc d'activités n°2 Henri Potez|80300||1m3|1bt||dt

@@ -1,5 +1,8 @@
 @f54265|48.5|6.0|fr|Houdemont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Nancy Sud|h|3|86|8 Allée de la Genelière|54180||12t|1f3
-Hôtel ibis Budget Nancy Porte Sud|h|2|84|6 allée de la Genelière|54180||12t|1f3
-Greet Hotel Nancy Sud|h|3|54|2, rue des EGREZ|54180||11t|1e4
+Hôtel ibis Budget Nancy Porte Sud|h|2|84|6 allée de la Genelière|54180||12t|1f3|
+Greet Hotel Nancy Sud|h|3|54|2, rue des EGREZ|54180||11t|1e4|
 Hôtel Arcole|h||||54180||11v|1e4|o
+Hôtel Ibis Styles Nancy Sud Houdemont|h|3||RN57 8 Allée de la Genelière|54180||12c|1f1||dt
+Hôtel Formule 1 Houdemont|h|||4 Allée de la Geneliere|54180||12p|1f1||dt

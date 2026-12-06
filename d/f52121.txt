@@ -1,11 +1,19 @@
 @f52121|47.9|5.0|fr|Chaumont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel F1 Chaumont|h|1|62|Route de Neuilly|52000||1f7|14j
 Hôtel B&B  Chaumont|h|3|55|Route de Langres|52000||1g9|14v
-Hôtel ibis Styles Chaumont Centre Gare|h|3|43|25 rue Toupot de Béveaux|52000||1mh|12i
-Hôtel les Remparts|h|3|17|72 rue de Verdun|52000||1mo|11o
-Hôtel le Royal|h|2|15|42 rue lévy Alphandéry|52000||1l7|11o
+Hôtel ibis Styles Chaumont Centre Gare|h|3|43|25 rue Toupot de Béveaux|52000||1mh|12i|
+Hôtel les Remparts|h|3|17|72 rue de Verdun|52000||1mo|11o|
+Hôtel le Royal|h|2|15|42 rue lévy Alphandéry|52000||1l7|11o|
 B&B Hotel|h||||52000||1h1|149|o
 Brasserie Saint-Jean|h||||52000||1nz|13e|o
 Florimont|h||||52000||1dw|14c|o
 Le Terminus|h||||52000||1mf|11c|o
-L’Étoile d’Or hôtel-restaurant|h||||52000||1ij|14g|o
+L’Étoile d’Or hôtel-restaurant|h|3|||52000||1ij|14g|o
+Chambre de la Corniche|mh|||44 rue de la corniche|52000||1o4|158||dt
+Hôtel B & B|h|3||Route de Langres|52000||1h1|149||dt
+F1|h|1||Route de Neuilly|52000||1fy|14h||dt
+Montmirel|mh|||4 Rue Edme Bouchardon|52000||1mx|12t||dt
+Au camping Sainte-Marie|cp|||110 rue des Tanneries|52000||1oy|10w||dt
+CHEZ GABY ET DOMINIQUE|mh|||2 bis Avenue Carnot|52000||1o6|130||dt
+Côté Donjon|mh|||12 Rue du Palais|52000||1n3|120||dt

@@ -1,12 +1,26 @@
 @f24082|44.7|1.1|fr|Carsac-Aillac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Abbys Hôtel|h|2|32|Lieu-dit Vialard|24200||19u|16g
 Hôtel la Villa Romaine|h|4|17|Lieu-dit Saint Rome|24200||zk|1d1
 Hôtel le Relais du Touron|h|3|17|Lieu-dit le Touron|24200||12i|1cu
 Domaine Lacoste La Tavernerie|mh||5|Route de la Coste 153|24200||132|1d3|o
-Domaine De Campagnac|h||||24200||152|1gc|o
+Domaine De Campagnac|mh||||24200||152|1gc|o
 Hôtel restaurant Delpeyrat|h||||24200||13c|1co|o
-Les Chambres de la Voie Verte|h||||24200||12z|1ct|o
+Les Chambres de la Voie Verte|mh||||24200||12z|1ct|o
 Camping Aquaviva|cp|4||Route de Souillac|24200||13f|1aq|m
 Camping le Plein Air des Bories|cp|3||Lieu-dit Les Bories|24200||11a|1bv|m
 Camping le Rocher de la Cave|cp|3||La Pommarède|24200||10h|1bw|m
 Village de Gites au Creux des Arbres|vv|2||343 route de combe chaude|24200||19g|1gb|m
+Camping le Rocher de la Cave|cp|3||1464 Route de la Rivière|24200||100|1ap||dt
+Camping Homair - Aqua Viva|cp|4||Route Sarlat-Souillac|24200||1ae|1ds||dt
+Hôtel-restaurant Le Relais du Touron|h|3||Lieu-dit le Touron|24200||12w|1e0||dt
+Camping Le Plein Air des Bories|cp|3||Les Bories 994 route de la rivière|24200||10z|1ab||dt
+Chambres d'hôtes Domaine de Pommarede|mh|||Carsac 5658 Route de Gourdon|24200||105|1d7||dt
+La Borie du Cambord / Chambres d'hôtes|mh|||1718 Route du Cambord La Borie du Cambord|24200||1bx|17g||dt
+La table de la Villa Romaine|h|||Lieu-dit "Saint Rome" 12 rue Marius Rossilon|24200||z5|1c5||dt
+La Feuillade|mh|||La Feuillade Basse 698, Route du Quercy|24200||1ae|1b7||dt
+Les chambres de la Garrigue|mh|||Bos de Bazet|24200||zw|1e9||dt
+L'Yeuse|mh|||Hermier|24200||184|1az||dt
+Chambres d'hôtes La Sembelie|mh|||La Sembelie|24200||12d|1em||dt
+Le Mas de la Feuillade|mh|||La Feuillade|24200||19h|1af||dt
+Les Fleurs de la Feuillade|mh|||La Feuillade Haute|24200||1ak|1ae||dt

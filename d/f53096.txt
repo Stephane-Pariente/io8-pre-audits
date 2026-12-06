@@ -1,3 +1,8 @@
 @f53096|48.1|-1.1|fr|Ernée
-Hôtel Restaurant le Grand Cerf|h|3|14|19 avenue Aristide Briand|53500||1id|1bk
-La Gasselinais chambres d'hôtes - ferme pédagogique|h|||La Gasselinais Ernée|53500||1j4|1lc|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Grand Cerf|h|3|14|19 avenue Aristide Briand|53500||1id|1bk|
+La Gasselinais chambres d'hôtes - ferme pédagogique|mh|||La Gasselinais Ernée|53500||1j4|1lc|o
+LA BROUILLERIE|cp|||la brouillerie|53500||1l5|119||dt
+CHAMBRES D'HOTES LA ROUAUDIÈRE|mh|||La Rouaudière|53500||1jw|r4||dt
+MOULIN DE MONTHOUDOUX|mh|||Impasse Monthoudoux|53500||1iv|17e||dt
+CENTRE D'HEBERGEMENT MUNICIPAL LES BIZEULS|ac||||53500||1lz|1b5||dt

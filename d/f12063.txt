@@ -1,3 +1,7 @@
 @f12063|43.9|3.0|fr|La Cavalerie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant de la Poste|h|2|30|54 route du grand chemin|12230|||
-Auberge le Cévenol|h|2|4|45 avenue du 122ème Régiment d'Infanterie|12230||u8|196
+Auberge le Cévenol|h|2|4|45 avenue du 122ème Régiment d'Infanterie|12230||u8|196|
+Hôtel de la Poste|h|2||668 avenue Simone Veil|12230||u6|16y||dt
+Le Gîte|ac|||140, rue Côte Bossue|12230||u9|18j||dt
+Le Gîte (groupes)|ac|||140, rue Côte Bossue|12230||uc|18j||dt

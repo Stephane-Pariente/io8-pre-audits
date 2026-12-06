@@ -1,6 +1,7 @@
 @f89206|47.8|3.2|fr|Joigny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Rive Gauche|h|3|42|Chemin du Port au Bois|89300||1eb|1gy
-Hôtel la Côte Saint Jacques|h|5|22|14 Faubourg de Paris|89300||1f0|1ff
+Hôtel la Côte Saint Jacques|h|5|22|14 Faubourg de Paris|89300||1f0|1ff|
 Joigny Appartement|mh||1|Rue Albert Camus 33|89300||1ee|1q3|o
 Le Relais Paris Nice|h||||89300||1d3|1i2|o
 Sofratel|h||||89300||1ex|1m1|o

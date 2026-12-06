@@ -1,3 +1,9 @@
 @f58214|46.9|3.0|fr|Pougues-les-Eaux
-Hôtel des Sources|h|3|28|Rue de la mignarderie|58320||1d7|s3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Sources|h|3|28|Rue de la mignarderie|58320||1d7|s3|
 Camping les Chanternes|cp|3||119 ALLEE DES LOISIRS|58320||1f7|pz|m
+Chambre des Métairies|mh|||331 Rue des Sources|58320||1cs|px||dt
+Château des Métairies|mh|||1 rue des Sources|58320||1ck|pt||dt
+La Mansarde des Sources|mh|||545 rue du Dr Jean Pidoux|58320||1df|t4||dt
+Les Métairies - La chambre cathédrale|mh|||Rue des Sources|58320||1cw|p0||dt
+Les Métairies - La chambre du parc|mh|||Rue des Sources|58320||1cw|p0||dt

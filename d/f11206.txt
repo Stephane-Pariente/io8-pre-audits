@@ -1,7 +1,11 @@
 @f11206|42.9|2.1|fr|Limoux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Grand Hôtel Moderne et Pigeon|h|3|13|1 place du Général Leclerc|11300||16m|wa
-Hôtel des Arcades|h|2|6|96 rue saint martin|11300||16q|wu
+Hôtel des Arcades|h|2|6|96 rue saint martin|11300||16q|wu|
 B&B Domaine La Monèze Basse|mh|||Route de Malras 24|11300||197|p5|o
 Le Mauzac|h||||11300||18p|vp|o
 Le Monastère|h|||Rue de la Mairie 3|11300||164|x9|o
 ChezMathilde à Limoux|ch||1|Rue Maréchal Lyautey 7|11300||19y|y4|mo
+HÔTEL MO|h|3||1 place du Général Leclerc|11300||16m|wa||dt
+ME.|h|||1 place Général Leclerc|11300||16m|wa||dt
+L'APHYLLANTHE|mh|||15 chemin de Villemartin Combe Loubine|11300||1dk|w3||dt

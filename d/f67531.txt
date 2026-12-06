@@ -1,6 +1,7 @@
 @f67531|48.3|7.1|fr|Wildersbach
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge Ferme de la Perheux|mh||||67130||zi|ws|o
 Chambre d'hôtes Wildersbach|mh||||67130||123|xm|o
 Gîte Le 1880|ch|||Rue de Rothau 59|67130||126|xx|mo
-Le Chalet Cozy & Spa|ch|||Rue de Leyde 64|67130||125|xt|mo
+Le Chalet Cozy & Spa|ch|2||Rue de Leyde 64|67130||125|xt|mo
 Meublé de Tourisme|ch|2|||67130||13h|yl|mo

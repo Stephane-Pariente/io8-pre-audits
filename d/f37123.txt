@@ -1,6 +1,9 @@
 @f37123|47.2|0.3|fr|Langeais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Bar du Marché|h||||37130||z9|u6|o
 La Fleur de Lys|h||||37130||yk|u6|o
-La Vie Voyage|h||||37130||y0|si|o
+La Vie Voyage|mh||||37130||y0|si|o
 Le clos du paradis|mh|||Rue Descartes 46|37130||z2|t7|o
 Camping Municipal de Langeais|cp|2||Route de Tours|37130||zu|vy|m
+Domaine du Val Sauvage|mh|||1145 chemin des Archers|37130||150|xi||dt
+Le Clos Marie|mh|||27 route des Bourges|37130||12p|mj||dt

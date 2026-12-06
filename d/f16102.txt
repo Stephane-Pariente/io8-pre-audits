@@ -1,14 +1,15 @@
 @f16102|45.5|-0.5|fr|Cognac
-Hôtel Chais Monnet & Spa|h|5|104|50 rue Paul Firino Martell|16100||1gs|1ao
-Hôtel le Valois|h|3|53|35 RUE DU 14 JUILLET|16100||1he|1c3
-Hôtel ibis Cognac|h|3|39|24 Rue élisée mousnier|16100||1h8|1bf
-Hôtel François Premier Cognac Centre|h|4|30|3 place François 1er|16100||1ho|1cp
-Hôtel Héritage Cognac Centre|h|3|29|25 rue d'Angoulême|16100||1hx|1c9
-Hotel Quai des Pontis|h|3|28|16 rue des Pontis|16100||1jk|1aq
-Hôtel l'Oliveraie|h|3|28|6/8 place de la Gare|16100||1fc|1c6
-Hôtel le Cheval Blanc|h|3|27|6 et 8 Place Bayard|16100||1hc|1c0
-Hôtel la Résidence|h|2|17|25 avenue Victor Hugo|16100||1hh|1cw
-La Nauve Hôtel et Jardin|h|5|12|12 Rue de la Nauve|16100||1fb|14i
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chais Monnet & Spa|h|5|104|50 rue Paul Firino Martell|16100||1gs|1ao|
+Hôtel le Valois|h|3|53|35 RUE DU 14 JUILLET|16100||1he|1c3|
+Hôtel ibis Cognac|h|3|39|24 Rue élisée mousnier|16100||1h8|1bf|
+Hôtel François Premier Cognac Centre|h|4|30|3 place François 1er|16100||1ho|1cp|
+Hôtel Héritage Cognac Centre|h|3|29|25 rue d'Angoulême|16100||1hx|1c9|
+Hotel Quai des Pontis|h|3|28|16 rue des Pontis|16100||1jk|1aq|
+Hôtel l'Oliveraie|h|3|28|6/8 place de la Gare|16100||1fc|1c6|
+Hôtel le Cheval Blanc|h|3|27|6 et 8 Place Bayard|16100||1hc|1c0|
+Hôtel la Résidence|h|2|17|25 avenue Victor Hugo|16100||1hh|1cw|
+La Nauve Hôtel et Jardin|h|5|12|12 Rue de la Nauve|16100||1fb|14i|
 Le Clos Saint-Jacques|mh||8||16100||1jp|1ag|o
 M. Auriol|mh||4||16100||1il|1bd|o
 Maison Gaudin|mh||4||16100||1i8|1be|o
@@ -23,3 +24,7 @@ Les Tilleuls|mh||||16100||1gd|1a7|o
 Résidence Nelson Mandela - Foyer de jeunes travailleurs|ah|||Rue Montesquieu|16100||1ds|19j|o
 Camping de Cognac|cp|3||Boulevard de Châtenay|16100||1iz|1ek|m
 Roulottes des Quais|ch||||16100||1jt|1ap|mo
+Suite en Terrasse à Cognac|mh|||79, Rue de Rochefort|16100||1fu|1ba||dt
+Camping de Cognac|cp|3||Boulevard de Chatenay|16100||1m1|1g1||dt
+Jardins en ville|mh|||85 rue Jean Jaurès|16100||1hp|1em||dt
+Chambres d'hôtes - Alain & Nicole|mh|||62 rue de l'industrie|16100||1g2|1dc||dt

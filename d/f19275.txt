@@ -1,6 +1,14 @@
 @f19275|45.4|2.2|fr|Ussel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant les Gravades|h|3|19|Route nationale 89, avenue de clermont|19200||18f|x1
-Le Grand Hôtel|h|3|14|9 avenue pierre semard|19200||17l|vr
+Le Grand Hôtel|h|3|14|9 avenue pierre semard|19200||17l|vr|
 Le Terminus|h||||19200||17l|vu|o
 Les Gravades|h|3|||19200||1c0|12v|o
 Gites de Ponty|ch||||19200||14c|oe|mo
+Aire naturelle de la grange du Bos|cp|||La Grange du Bos|19200||164|lv||dt
+Chez Sylvie et Daniel|mh|||25 RUE DU PUY SANCY 25 rue du Puy Sancy|19200||17v|sx||dt
+Camping de Ponty|cp|||Rue du Lac|19200||14z|nf||dt
+Hôtel-restaurant Les Gravades|h|3||6 le bourg st dezery le bourg de Saint Dézéry|19200||1c5|15p||dt
+Chambres d'hôtes Château de la Borde|mh|||Rue des Buis|19200||182|vv||dt
+Auberge de l'Empereur|h|||La Goudounèche|19200||zm|kv||dt
+Restaurant le Tilleul - Château du Theil|h|||1 allée du Château du Theil|19200||18b|z0||dt

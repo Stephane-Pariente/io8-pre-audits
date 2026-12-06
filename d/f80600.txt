@@ -1,7 +1,12 @@
 @f80600|50.0|1.6|fr|Noyelles-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Halte En B|mh||||80860||1fh|tx|o
 L'Ourasiane|mh||||80860||1fe|ty|o
 Les Saules|mh||||80860||1fu|sz|o
 Camping Domaine de la Roselière|cp|4||Route départementale 111|80860||1gn|wc|m
 Camping le Petit Rio|cp|2||29 route de sailly flibeaucourt|80860||1me|15o|m
 Camping le Rio|cp|2||23 rue Maréchal foch|80860||1fh|tr|m
+Mon plaisir|mh|||Noyelles-sur-Mer 10 rue du Maréchal Foch|80860||1fb|u8||dt
+Chambres d'hôtes à Noyelles|mh|||17 rue Violette Szabo|80860||1g0|v9||dt
+Camping le Petit Rio|cp|2||29 Rue de Sailly|80860||1gk|yn||dt
+Camping Domaine de la Roselière|cp|4||RD 111 - Lieu dit le Maraichon|80860||1gb|wr||dt

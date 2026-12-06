@@ -1,12 +1,14 @@
 @f18241|47.2|2.6|fr|Sancerre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Panoramic|h|4|52|Rempart des Augustins|18300||112|1ue
 Hôtel la Côte des Monts Damnes|h|3|12|Chavignol|18300||127|1iy
-Hôtel les Hauts de Sancerre|h|5|8|6 Esplanade Porte Cesar|18300||10w|1uz
+Hôtel les Hauts de Sancerre|h|5|8|6 Esplanade Porte Cesar|18300||10w|1uz|
 Hôtel Famille Bourgeois|h|3|12||18300||129|1ix|o
 Boutique-Hôtel Fólklore|h||4||18300||10g|1uk|o
-Logis Saint-Père|h||4||18300||100|1uc|o
+Logis Saint-Père|ap|4|4||18300||100|1uc|o
 Chante Vent|mh||||18300||10d|1uf|o
 Hôtel du Rempart|h|2|||18300||10q|1tt|o
 La Belle Époque|mh||||18300||10u|1u8|o
 Le Cep en Sancerrois|mh||||18300||10j|1u4|o
 Gîte du Connétable|ap||||18300||109|1up|mo
+Hôtel Le Panoramic|h|4||113 Rempart des Augustins|18300||115|1u1||dt

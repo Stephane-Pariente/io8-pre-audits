@@ -1,7 +1,21 @@
 @f12224|44.3|2.8|fr|Saint Geniez d'Olt et d'Aubrac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia le Village Goélia|rt|3|90|Route des monts d'Aubrac|12130||19s|1a6
-Hôtel de France|h|3|46|18 Place du Général de Gaulle|12130||19h|1ck
+Hôtel de France|h|3|46|18 Place du Général de Gaulle|12130||19h|1ck|
 Hôtel le Château de la Falque|h|4|10|Route de Prades|12130||19r|1aq
-Hôtel Restaurant le Lion d'Or|h|3|8|Place de l'hôtel de ville|12130||1a3|1c4
+Hôtel Restaurant le Lion d'Or|h|3|8|Place de l'hôtel de ville|12130||1a3|1c4|
 Camping Marmotel|cp|4||Zone d'Activité La Salle|12130||190|18p|m
 Camping Seasonova  Rives d'Olt et Aubrac|cp|4||Route de la cascade|12130||1ab|1dr|m
+Le Village Goélia|h|3||Route des Monts d'Aubrac St-Geniez-d'Olt|12130||19m|177||dt
+CHÂTEAU DE LA FALQUE, THE ORIGINALS RELAIS|h|4||Route des Monts d'Aubrac St-Geniez-d'Olt|12130||19h|17u||dt
+Résidence de Tourisme Le Colombier|h|||St-Geniez-d'Olt|12130||1b1|1do||dt
+Camping Seasonova Les Rives d'Olt et d'Aubrac****|cp|4||Route de la cascade|12130||1aw|1ek||dt
+Camping Marmotel****|cp|4||La Salle, St-Geniez-d'Olt|12130||18u|19d||dt
+Hôtel Le Mustang|h|||28 rue de la Tuilière, St-Geniez-d'Olt|12130||19n|1c7||dt
+Hôtel Le Mustang (groupes)|h|||28 rue de la Tuilière, St-Geniez-d'Olt|12130||19y|1cg||dt
+Chambre d'hôtes Les Mazes - Pierre et Thérèse Brousse|mh|||Aurelle-Verlac|12130||1os|1nk||dt
+GENiESE - Couvent de l'Union|h|||14 rue Rivié Saint-Geniez d'Olt|12130||1ac|1cq||dt
+Yvette Guiral|mh|||534 Avenue d'Espalion St-Geniez-d'Olt|12130||18s|1ak||dt
+Tente Tipi "La Familiale" - Ferme équestre de la Molière|mh|||La Molière|12130||1mq|1wp||dt
+Château Ricard (groupes)|vv|||St-Geniez-d'Olt 7 Rue Hygonnet|12130||1aa|1c3||dt
+Ecole Sainte Marie|ac||||12130||1a9|1cs||dt

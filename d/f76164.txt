@@ -1,6 +1,14 @@
 @f76164|49.4|0.6|fr|Rives-en-Seine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Marine|h|2|32|18 quai Guilbaud|76490||ym|yu
-Au Saule en Seine|mh|||Rue Saint-Amand 146|76490||v5|1cj|o
+Au Saule en Seine|ap|2||Rue Saint-Amand 146|76490||v5|1cj|o
 Clos Saint-Jacques|h||||76490||102|18w|o
 Maison Plûme|mh|||Rue Ernest Binet 1|76490||vf|kr|o
 Camping Barre-Y-Va|cp|4||16 route de Villequier|76490||xv|sd|m
+Duck House|mh|||38 Rue de Caillouville|76490||102|1c0||dt
+Maison aux Hirondelles|mh|||17 rue Saint-François|76490||z2|xw||dt
+Le Manoir des Roques|ac|||11 Rue Jean le Gaffric|76490||wj|mb||dt
+White House|mh|||12 Rue Louis le Gaffric|76490||vk|kv||dt
+Le Normandie|h|||19 Quai Guilbaud|76490||ym|yo||dt
+Chambre d'hôtes à Villequier - L'Antre|mh|||9 rue Ernest Binet|76490||va|km||dt
+L'Hirondelle|mh|||7 Rue Saint-Clair|76490||yu|10e||dt

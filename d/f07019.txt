@@ -1,10 +1,12 @@
 @f07019|44.5|4.2|fr|Aubenas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Aubenas Vals|h|3|63|42 route de montélimar|07200||vz|1ks
-Hôtel ibis Budget Aubenas|h|2|59|42 Route de Montélimar|07200||vz|1ks
-Auberge des Pins|h|2|8|95 route de Vals|07200||100|1e2
+Hôtel ibis Budget Aubenas|h|2|59|42 Route de Montélimar|07200||vz|1ks|
+Auberge des Pins|h|2|8|95 route de Vals|07200||100|1e2|
 Domaine de Lazuel|mh|||Route de Lazuel 66|07200||yv|1b0|o
 Hôtel de la Gare|h||||07200||uu|1gv|o
 La Pinède|h|2|||07200||zw|1d0|o
 Le Ponson|h||||07200||w5|1jr|o
-Villa Elisa M|h|||Rue Jean Beaussier|07200||vu|1gw|o
+Villa Elisa M|h|4||Rue Jean Beaussier|07200||vu|1gw|o
 Hôtel (nom non renseigné)|h||||07200||yh|1hl|mo
+Ibis Hôtel|h|3||42 Route de Montélimar|07200||w0|1ki||dt

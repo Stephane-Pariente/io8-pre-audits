@@ -1,4 +1,7 @@
 @f45082|47.7|2.1|fr|Châteauneuf-sur-Loire
-Hôtel du Parc|h|3|24|5 PLACE ARISTIDE BRIAND|45110||1a3|x3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Parc|h|3|24|5 PLACE ARISTIDE BRIAND|45110||1a3|x3|
 Hôtel la Capitainerie|h|3|11|1 square du Général de Gaulle|45110||19n|wz
 L'Aventure|mh|||Grande Rue du Port 16|45110||19c|x0|o
+Camping La Maltournée|cp|3||Route de Châteauneuf|45110||18c|y9||dt
+Studio de la Liberté chez David & Allison|ac|2||10 place de la Liberté|45110||1a8|x9||dt

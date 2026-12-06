@@ -1,8 +1,11 @@
 @f83042|43.1|6.4|fr|Cogolin
-Marina Hotel Club|h|2|143|Avenue de la plage - Les Marines de Cogolin|83310||198|1ez
-Hôtel ibis Golfe de Saint-Tropez|h|3|83|Rue Gaou|83310||15a|12c
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Marina Hotel Club|h|2|143|Avenue de la plage - Les Marines de Cogolin|83310||198|1ez|
+Hôtel ibis Golfe de Saint-Tropez|h|3|83|Rue Gaou|83310||15a|12c|
 Hôtel Font Mourier|h|4|49|Quartier Font Mourier|83310||184|1ao
 Bliss Hôtel|h|4|23|Place de la République|83310||165|112
 Maison charmante à Cogolin + Piscine|mh|||Impasse de Tous les Vents 334/5|83310||1ae|1c5|o
 Camping Marina Paradise|cp|4||20 avenue Frédéric Mistral|83310||19o|1ea|m
 Camping de l'Argentière|cp|4||93 route départementale 48|83310||1aq|ul|m
+Sunêlia l'Argentière|cp|4||93 RD 48 Avenue Saint Maur|83310||17h|vg||dt
+Camping Paradis Marina Paradise|cp|4||Carrefour de la Foux 20 avenue Frédéric Mistral|83310||19u|1d7||dt

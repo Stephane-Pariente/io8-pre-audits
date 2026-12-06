@@ -1,5 +1,8 @@
 @f04240|44.0|6.5|fr|Villars-Colmars
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Martagon|h|2|9|Le Pradas|04370||1a3|tx
 Camping le Haut Verdon|cp|4||Route Départementale 908|04370||||m
 Chalet Brunel|ch|||Quartier Les Clots|04370||195|ua|mo
 Hôtel (nom non renseigné)|h||||04370||1af|ti|mo
+Hôtel Le Martagon|h|2||Quartier le Pradas 1400 Sous le village|04370||1af|ti||dt
+Camping Le Haut Verdon|cp|4||Route départementale 908 780 Route des Clots|04370||18k|tf||dt

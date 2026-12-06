@@ -1,6 +1,13 @@
 @f58095|46.7|3.3|fr|Decize
-Hôtel du Port de Decize|h|2|12|La Jonction|58300||xm|16g
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Port de Decize|h|2|12|La Jonction|58300||xm|16g|
 Hôtel-Restaurant du port|h|2||La Jonction|58300||y7|17a|o
 Camping Onlycamp des Halles|cp|3||Allée Marcel Merle|58300||113|17w|m
 Gites du Gué du Loup|ch|||Avenue du Gué du Loup 1|58300||zb|1a0|mo
-Rêveries vannières - Gîte et gîte d'étape|ch|||Rue Jean-Jacques Rousseau 18|58300||zi|18m|mo
+Rêveries vannières - Gîte et gîte d'étape|ch|2||Rue Jean-Jacques Rousseau 18|58300||zi|18m|mo
+La Maisonnette|mh|||1 bis, Avenue du Gué du Loup|58300||za|1a1||dt
+Domaine du Troncin|mh|||Domaine du Troncin|58300||sv|1dc||dt
+Camping des Halles|cp|3||Allée Marcel Merle|58300||11g|176||dt
+Gîte d'étape du Port "L'itinérance"|ac|||Bassin de la Jonction|58300||xn|170||dt
+Hôtel-Restaurant du Port|h|2||La Jonction|58300||xm|16s||dt
+Hôtel Le Bel Air|h|||160, avenue de Verdun|58300||zp|1e0||dt

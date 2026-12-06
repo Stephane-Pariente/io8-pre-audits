@@ -1,13 +1,16 @@
 @f69264|45.8|4.6|fr|Villefranche-sur-Saône
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Villefranche-Sur-Saône Sud|h|3|87|305 Rue Gabriel Voisin|69400||1e1|13h
 Hôtel Mercure Villefranche en Beaujolais|h|4|78|384 Boulevard Louis Blanc|69400||1g2|xo
-Best Western Plus Hôtel Plaisance|h|3|68|96 avenue de la Libération|69400||1ff|wf
-Hôtel Balladins Villefranche-Sur-Saône|h|2|50|365 avenue Théodore Braun|69400||1ec|136
-Hôtel Campanile Villefranche-Sur-Saône|h|3|40|210 rue Georges Mangin|69400||1gu|12e
+Best Western Plus Hôtel Plaisance|h|3|68|96 avenue de la Libération|69400||1ff|wf|
+Hôtel Balladins Villefranche-Sur-Saône|h|2|50|365 avenue Théodore Braun|69400||1ec|136|
+Hôtel Campanile Villefranche-Sur-Saône|h|3|40|210 rue Georges Mangin|69400||1gu|12e|
 Hôtel Kyriad Villefranche-Sur-Saône|h|3|40|146 rue de la Sous-Préfecture|69400||1gh|wf
-Hôtel Newport|h|3|40|610 avenue de l'Europe|69400||1go|13r
-Hôtel The Liberty's|h|2|11|81 rue d'Anse|69400||1fc|wt
+Hôtel Newport|h|3|40|610 avenue de l'Europe|69400||1go|13r|
+Hôtel The Liberty's|h|2|11|81 rue d'Anse|69400||1fc|wt|
 Hostellerie la Ferme du Poulet|h|3|10|180 rue georges mangin|69400||1gt|12i
 Hôtel ici & là|h|4|||69400||1g3|xm|o
 Camping Parc Beaujolais|cp|1||2788 Route de Riottier|69400||1bx|167|m
 Carrefour voyages|ap||||69400||1gv|wy|mo
+L'Abbaye Caladoise|h|3||180 rue Georges Mangin|69400||1h6|12g||dt
+Hôtel Mercure Villefranche-sur-Saône|h|4||384 boulevard Louis Blanc|69400||1g0|xn||dt

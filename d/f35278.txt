@@ -1,6 +1,9 @@
 @f35278|48.0|-1.8|fr|Saint-Grégoire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Rennes Nord Saint-Grégoire|h|2|71|Rue du Moulin d'Olivet|35760||17p|sr
 Hôtel Océania Rennes|h|4|70|Boulevard Schuman, Centre Espace Performance|35760||16u|se
-Brit Hôtel Rennes Saint Grégoire le Villeneuve|h|3|56|6 avenue Saint Vincent|35760||13v|vt
-Hôtel ibis Styles Rennes Saint Grégoire|h|3|49|4 Boulevard de la Robiquette|35760||10y|tx
+Brit Hôtel Rennes Saint Grégoire le Villeneuve|h|3|56|6 avenue Saint Vincent|35760||13v|vt|
+Hôtel ibis Styles Rennes Saint Grégoire|h|3|49|4 Boulevard de la Robiquette|35760||10y|tx|
 B&b Hôtel|h|2||Espace Performance 3|35760||17b|ry|o
+Hôtel - restaurant Oceania|h|4||Boulevard Robert Schuman Centre Espace Performance|35769||16y|tg||dt
+Hôtel B&B Rennes Nord Saint-Grégoire|h|2||Espace Performance 3 Rue Paul Henri Spaak|35760||17b|rz||dt

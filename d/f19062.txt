@@ -1,5 +1,11 @@
 @f19062|45.2|1.7|fr|Corrèze
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Prieure Correze|h|4|29|11 RUE ST MARTIAL|19800||1bm|1bm
-La Tradition|h||||19800||1b7|1c3|o
+La Tradition|mh||||19800||1b7|1c3|o
 Camping Municipal de la Chapelle|cp|2||10 rue de la chapelle|19800||1br|1dw|m
 Camping au Bois de Calais|cp|3||Rue René Cassin|19800||19w|1ba|m
+Au Bois de Calais|cp|3||1 Rue René Cassin Au Bois De Calais|19800||1bz|1cg||dt
+Chambres d'hôtes Le Cache-Noisettes|mh|||27 Avenue de la Gare|19800||1ba|1c8||dt
+Camping le Corrèze|cp|2||10 rue de La Chapelle|19800||1bz|1cg||dt
+Hôtel-restaurant Le Prieuré Corrèze|h|4||11 Rue Saint-Martial|19800||1bz|1cg||dt
+Gite étape l'Alba-Paradis|ac|||7 Reygnac|19800||1b6|1el||dt

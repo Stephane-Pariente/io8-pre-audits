@@ -1,13 +1,14 @@
 @f47001|44.0|0.5|fr|Agen
-Résidence Appart'city Agen Centre|rt|3|103|34 rue Lafayette|47000||1kr|x8
-Hôtel Mercure Agen Centre|h|4|79|1350 AVENUE DU MIDI|47000||1gp|vv
-Hôtel B&B Agen|h|2|72|Rue Lespinasse|47000||1fm|w0
-Hôtel Stim'otel|h|3|58|105 boulevard du Président Carnot|47000||1kl|xg
-Hôtel ibis Agen Centre|h|3|56|16 RUE CAMILLE DESMOULINS|47000||1ko|y1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city Agen Centre|rt|3|103|34 rue Lafayette|47000||1kr|x8|
+Hôtel Mercure Agen Centre|h|4|79|1350 AVENUE DU MIDI|47000||1gp|vv|
+Hôtel B&B Agen|h|2|72|Rue Lespinasse|47000||1fm|w0|
+Hôtel Stim'otel|h|3|58|105 boulevard du Président Carnot|47000||1kl|xg|
+Hôtel ibis Agen Centre|h|3|56|16 RUE CAMILLE DESMOULINS|47000||1ko|y1|
 Hôtel Campanile Agen|h|3|50|ZAC d'Agen Sud|47000|||
-Hôtel Serra|h|4|50|2 AVENUE DU GENERAL DE GAULLE|47000||1k8|v5
+Hôtel Serra|h|4|50|2 AVENUE DU GENERAL DE GAULLE|47000||1k8|v5|
 Hôtel Première Classe Agen|h|1|48|Rue Bellile|47000||1f6|w7
-Hôtel Château des Jacobins|h|3|12|1 ter place des Jacobins|47000||1kj|vj
+Hôtel Château des Jacobins|h|3|12|1 ter place des Jacobins|47000||1kj|vj|
 B&B Hôtel|h||||47000||1fh|w2|o
 Campanile|h||||47000||1f8|vw|o
 Hôtel des Iles|h|||25 Rue Baudin|47000||1kr|um|o
@@ -15,3 +16,14 @@ Logis de France|h|||42 Rue Lamouroux|47000||1jj|vw|o
 Appartement touristique (nom non renseigné)|ap|||Rue Fumadelles 20|47000||1l5|zl|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue du Duc d'Orléans 207|47000||1m2|u6|mo
 Résidence Columba|ap|||Rue Semailles 229|47000||1g1|yr|mo
+L'Escapade|h|||105 boulevard du Président Carnot|47000||1kl|xh||dt
+Café Vélo|ac|||207 rue du Duc d'Orléans Pont Canal|47000||1m6|u6||dt
+Campanile Hôtel-Restaurant Agen|h|3||ZAC Agen Sud 240 Rue de Bellile|47000||1fd|w5||dt
+Villa Saint-Vincent|mh|||21 Avenue de Courpian|47000||1mj|ym||dt
+Hôtel Première Classe Agen|h|1||ZAC Agen Sud|47000||1et|x3||dt
+La Chambre d'hôtes Côté jardin|mh|||86 rue de Barleté|47000||1gl|12b||dt
+Quand la ville dort|mh|||71 quai Georges Leygues|47000||1mf|yx||dt
+Au coeur d'Agen|mh|||Rue Raymond Noubel|47000||1kr|vt||dt
+Chambre d'hôtes|mh|||24 Rue Faval|47000||1jl|10n||dt
+Résidence Domitys|vv|||Rue André Boillot|47000||1lf|138||dt
+Les jardins d'Arcadie|vv|||138 avenue Jean Jaurès|47000||1k7|10i||dt

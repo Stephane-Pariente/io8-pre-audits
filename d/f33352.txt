@@ -1,5 +1,9 @@
 @f33352|44.4|-0.2|fr|La Réole
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Amañi Hostel|ah|||Rue Peysseguin 2|33190||1ej|18q|o
 Le particulier|h||||33190||1eg|192|o
 Les Galantes|mh||||33190||1ee|18n|o
-Maison d'hôtes Arts & Remparts|mh|||Rue Numa Ducros 10|33190||1en|186|o
+Maison d'hôtes Arts & Remparts|ac|||Rue Numa Ducros 10|33190||1en|186|o
+Camping du Rouergue|cp|||Le Rouergue|33190||1df|1ab||dt
+Les capuc'Inn|mh|||8 Rue Bellot des Minières|33190||1eg|18n||dt
+Chambres Art Déco|mh|||93 Rue Armand Caduc|33190||1ej|184||dt

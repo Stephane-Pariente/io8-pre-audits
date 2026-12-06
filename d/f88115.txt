@@ -1,7 +1,11 @@
 @f88115|48.0|6.7|fr|Corcieux
-Hôtel le Commerce D Ophelie|h|2|12|6 PLACE DES FUSILLE|88430||1bu|1e6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Commerce D Ophelie|h|2|12|6 PLACE DES FUSILLE|88430||1bu|1e6|
 Au Grain Du Sel, Auberge, Restaurant|mh||||88430||1bk|1eq|o
 Camping au Clos de la Chaume|cp|3||21 Rue d'Alsace|88430||1ax|1g5|m
 Camping au Mica|cp|3||8 route du Plafond|88430||19s|1nz|m
 Camping le Domaine des Bans|cp|4||6 rue James Wiese|88430||1ao|1e2|m
 Gîte de l'aumonerie|ch|||Impasse de l'Aumônerie 93|88430||196|1bq|mo
+Camping Sites et Paysages Au Clos de la Chaume|cp|3||671 Rue d'Alsace|88430||1b4|1fn||dt
+Locatif de plein air camping Au Clos de la Chaume|pr|||671 Rue d'Alsace|88430||1aq|1gu||dt
+Camping au Mica|cp|3||1006 route du Plafond|88430||19z|1i4||dt

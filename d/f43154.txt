@@ -1,6 +1,11 @@
 @f43154|44.6|3.7|fr|Pradelles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Ponant|h|2|16|33 Avenue du Puy|43420||1da|1gh
 Aux Légendes|mh||||43420||1e2|1hh|o
-Hôtel restaurant le Ponant, Gîte de Stevenson|h|||Avenue du Puy 33|43420||1be|1eu|o
+Hôtel restaurant le Ponant, Gîte de Stevenson|h|2||Avenue du Puy 33|43420||1be|1eu|o
 Les 4 Vents|mh||||43420||1b9|1f0|o
 Village vacances La Valette|ap||||43420||1b8|1e5|mo
+Gîte Le Stevenson à Pradelles|ac|||Avenue du Puy|43420||1c0|1f6||dt
+Auberge de la Mère Cadenette|ac|||Avenue du Puy|43420||1bs|1f5||dt
+Camping Rocher de Grelet|cp|||Route de Langogne|43420||192|1fb||dt
+Gîte d'étape L'Ardennais|ac|||Rue basse-cour|43420||1aw|1ee||dt

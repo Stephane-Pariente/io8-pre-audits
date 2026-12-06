@@ -1,3 +1,7 @@
 @f67520|48.5|7.3|fr|Wasselonne
-Hostellerie de l'Étoile|h|2|33|1 place du Général Leclerc|67310||127|14w
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de l'Étoile|h|2|33|1 place du Général Leclerc|67310||127|14w|
 Camping Onlycamp  Wasselonne|cp|3||Rue des Sapins|67310||122|111|m
+Camping L'Orée d'Alsace *** - Only Camp|cp|3||6 rue des Sapins|67310||11y|10r||dt
+Camping naturiste - Centre Gymnique d'Alsace|cp|||6 rue des Pommiers|67310||11d|y2||dt
+Abri Schantz|ac||||67310||xx|y3||dt

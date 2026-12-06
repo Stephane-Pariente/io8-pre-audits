@@ -1,5 +1,7 @@
 @f67538|48.8|7.2|fr|Wingen-sur-Moder
-Château Hochberg|h|4|15|2 rue du Château Teutsch|67290||z8|19e
-Hôtel au Wingenerhof|h|3|12|1 rue Principale|67290||wv|1e7
-Hôtel Villa René Lalique|h|5|6|18 rue Bellevue|67290||x0|1a7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château Hochberg|h|4|15|2 rue du Château Teutsch|67290||z8|19e|
+Hôtel au Wingenerhof|h|3|12|1 rue Principale|67290||wv|1e7|
+Hôtel Villa René Lalique|h|5|6|18 rue Bellevue|67290||x0|1a7|
 Casse Noisettes|mh||||67290||yc|1cn|o
+Camping municipal|cp|||rue de Zittersheim|67290||wm|1b9||dt

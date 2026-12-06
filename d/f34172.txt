@@ -1,65 +1,66 @@
 @f34172|43.4|3.7|fr|Montpellier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Residence Bikube Montpellier|rt|4|170|46 boulevard de Strasbourg|34000||1kg|1e2
 Hôtel Novotel Montpellier|h|4|162|125 bis avenue de Palavas|34000||1nr|19l
-Résidence Appart'city Montpellier Gare Saint Roch|rt|3|147|29 boulevard Berthelot|34000||1ji|1bt
+Résidence Appart'city Montpellier Gare Saint Roch|rt|3|147|29 boulevard Berthelot|34000||1ji|1bt|
 Hôtel Crowne Plaza Montpellier Corum|h|4|144|190 rue d'Argencourt|34000||1n5|1f5
-Hôtel Novotel Suites Montpellier|h|4|139|45 avenue du Pirée|34000||1m9|1i9
-Hôtel ibis Montpellier Centre Polygone|h|3|125|95 place Vauban|34000||1mb|1fi
+Hôtel Novotel Suites Montpellier|h|4|139|45 avenue du Pirée|34000||1m9|1i9|
+Hôtel ibis Montpellier Centre Polygone|h|3|125|95 place Vauban|34000||1mb|1fi|
 Hôtel Courtyard By Marriott Montpellier|h|4|123|105 place Georges Frêche|34000|||
-Résidence Citadines Antigone Montpellier|rt|3|121|588 Boulevard d'Antigone|34000||1m1|1gp
-Hôtel Mercure Montpellier Centre Comédie|h|4|119|6 rue de la Spirale|34000||1m6|1fm
-Hôtel Mercure Montpellier Centre Antigone|h|4|114|285 boulevard de l'Aéroport International|34000||1m0|1hw
+Résidence Citadines Antigone Montpellier|rt|3|121|588 Boulevard d'Antigone|34000||1m1|1gp|
+Hôtel Mercure Montpellier Centre Comédie|h|4|119|6 rue de la Spirale|34000||1m6|1fm|
+Hôtel Mercure Montpellier Centre Antigone|h|4|114|285 boulevard de l'Aéroport International|34000||1m0|1hw|
 Résidence Appart'city Confort Ovalie 1|rt|3|113|105 rue Gilles Martinet|34070||1h4|17d
-Résidence Appart'city Montpellier Millenaire|rt|3|113|418 rue du Mas de Verchant|34000||1p3|1na
-Auberge Eklo Montpellier|ac||111|4 Rue Jules Ferry|34000||1l5|1ee
-Résidence Lagrange Apart’hotel du Millénaire|rt|3|110|1684 avenue Albert Einstein|34000||1ml|1od
-Hôtel ibis Montpellier Sud|h|3|107|164 avenue de Palavas|34070||1gm|1ha
-Résidence Goélia Sun City|rt|3|106|70-72 avenue du pont juvenal|34000||1l3|1gy
-Hôtel Belaroia|h|4|102|27 Rue Jules Ferry|34000||1kt|1du
+Résidence Appart'city Montpellier Millenaire|rt|3|113|418 rue du Mas de Verchant|34000||1p3|1na|
+Auberge Eklo Montpellier|ac||111|4 Rue Jules Ferry|34000||1l5|1ee|
+Résidence Lagrange Apart’hotel du Millénaire|rt|3|110|1684 avenue Albert Einstein|34000||1ml|1od|
+Hôtel ibis Montpellier Sud|h|3|107|164 avenue de Palavas|34070||1gm|1ha|
+Résidence Goélia Sun City|rt|3|106|70-72 avenue du pont juvenal|34000||1l3|1gy|
+Hôtel Belaroia|h|4|102|27 Rue Jules Ferry|34000||1kt|1du|
 Résidence Adagio Access Montpellier Centre|rt|3|102|40 avenue du Petit Train|34000||1l7|1fq
 Hôtel ibis Montpellier Centre Comédie|h|3|100|Allée Jules Milhau|34090||1o3|1eg
-Prime Montpellier Ouest - Croix d'Argent|h|4|100|135 Rue de Jugurtha|34070||1dh|1c6
-Hôtel Oceania le Metropole|h|4|96|3 rue clos René|34000||1le|1e4
-Résidence Appart'hôtel Odalys les Occitanes|rt|4|92|20 rue de la République|34000||1kz|1dx
+Prime Montpellier Ouest - Croix d'Argent|h|4|100|135 Rue de Jugurtha|34070||1dh|1c6|
+Hôtel Oceania le Metropole|h|4|96|3 rue clos René|34000||1le|1e4|
+Résidence Appart'hôtel Odalys les Occitanes|rt|4|92|20 rue de la République|34000||1kz|1dx|
 B&B Hotel Montpellier Centre le Millénaire|h|3|91|1211 rue de la Vieille Poste|34090|||
-Hôtel Holiday Inn Express Montpellier Odysseum|h|3|90|60 avenue nina simone|34000||1jy|1nw
-Hôtel ibis Budget Montpellier Nord Euromedecine|h|2|90|58 rue Georges Denizot|34090||1va|14b
-Hôtel Pullman Montpellier Centre|h|4|88|1 rue des Pertuisanes|34000||1lo|1fg
-Prime Hotel Campanile Montpellier Millenaire|h|3|88|1083 rue Henri-Becquerel|34000||1m4|1nm
-Hôtel Kyriad Montpellier Centre Antigone|h|3|82|890 avenue Jean Mermoz|34000||1me|1h5
-Hôtel ibis Budget Montpellier Centre Millénaire|h|2|80|25 rue des Frères Lumière|34000||1mk|1l8
+Hôtel Holiday Inn Express Montpellier Odysseum|h|3|90|60 avenue nina simone|34000||1jy|1nw|
+Hôtel ibis Budget Montpellier Nord Euromedecine|h|2|90|58 rue Georges Denizot|34090||1va|14b|
+Hôtel Pullman Montpellier Centre|h|4|88|1 rue des Pertuisanes|34000||1lo|1fg|
+Prime Hotel Campanile Montpellier Millenaire|h|3|88|1083 rue Henri-Becquerel|34000||1m4|1nm|
+Hôtel Kyriad Montpellier Centre Antigone|h|3|82|890 avenue Jean Mermoz|34000||1me|1h5|
+Hôtel ibis Budget Montpellier Centre Millénaire|h|2|80|25 rue des Frères Lumière|34000||1mk|1l8|
 Prime Montpellier Centre - Gare Saint-Roch|h|3|80|11 Rue Pagezy|34000||1kt|1dp
-Hôtel ibis Styles Montpellier Centre Comédie|h|3|76|6 rue Baudin|34000||1lx|1ef
-Hôtel The Babel Community – Montpellier|h|1|75|980 AVENUE JEAN MERMOZ|34000||1mb|1hi
-Best Western Plus Hôtel Comédie Saint Roch|h|3|72|6/8 rue jules ferry|34000||1l1|1e9
+Hôtel ibis Styles Montpellier Centre Comédie|h|3|76|6 rue Baudin|34000||1lx|1ef|
+Hôtel The Babel Community – Montpellier|h|1|75|980 AVENUE JEAN MERMOZ|34000||1mb|1hi|
+Best Western Plus Hôtel Comédie Saint Roch|h|3|72|6/8 rue jules ferry|34000||1l1|1e9|
 Hôtel ibis Budget Montpellier Sud Près d'Arènes|h|2|65|164 avenue de Palavas|34070||1gm|1ha
 Nature Hotel Campanile Montpellier Sud|h|3|56|397 avenue du mas d'Argelliers|34070||1g5|1gu
 Brit Hotel Montpellier Euromedecine|h|2|48|Parc euromédecine|34000|||
-Royal Hôtel|h|3|46|8 rue Maguelone|34000||1lf|1dy
-Privilege Hôtel Eurociel Centre Comedie|h|3|45|1 Avenue Pont Juvénal|34000||1lc|1ev
-Grand Hôtel du Midi|h|4|44|22 Boulevard Victor Hugo|34000||1lo|1dq
+Royal Hôtel|h|3|46|8 rue Maguelone|34000||1lf|1dy|
+Privilege Hôtel Eurociel Centre Comedie|h|3|45|1 Avenue Pont Juvénal|34000||1lc|1ev|
+Grand Hôtel du Midi|h|4|44|22 Boulevard Victor Hugo|34000||1lo|1dq|
 Résidence Appart'city Montpellier Ovalie II|rt|3|41|41 rue Gilles Martinet|34090||1rc|1ds
-Best Western Hôtel le Guilhem|h|3|35|18 rue Jean Jacques Rousseau|34000||1mx|1c6
-Hôtel Ulysse|h|3|28|338 avenue de Saint-Maur|34000||1nr|1g2
-Hôtel Lapeyronie|h|2|27|80 rue des pétètes|34090||1se|16x
+Best Western Hôtel le Guilhem|h|3|35|18 rue Jean Jacques Rousseau|34000||1mx|1c6|
+Hôtel Ulysse|h|3|28|338 avenue de Saint-Maur|34000||1nr|1g2|
+Hôtel Lapeyronie|h|2|27|80 rue des pétètes|34090||1se|16x|
 Aparthotel Adagio Centre Comedie|rt|4|26|6 Rue Baudin|34000||1lx|1ef
 Hôtel le Strasbourg|h|3|26|39 Boulevard de Strasbourg|34000||1kg|1e2
-Hôtel du Palais|h|3|25|3 rue du Palais des Guilhem|34000||1ms|1cb
-Hôtel de la Comédie|h|2|20|1 bis rue Baudin|34000||1lz|1ea
+Hôtel du Palais|h|3|25|3 rue du Palais des Guilhem|34000||1ms|1cb|
+Hôtel de la Comédie|h|2|20|1 bis rue Baudin|34000||1lz|1ea|
 Hôtel des Arts|h|2|20|6 boulevard Victor Hugo|34000||1ld|1df
-Hôtel Richer de Belleval|h|5|20|Place de la Canourgue|34000||1mt|1cf
+Hôtel Richer de Belleval|h|5|20|Place de la Canourgue|34000||1mt|1cf|
 Hôtel Colisée-Verdun|h|2|19|33 rue de Verdun|34090||1ry|1cm
 Hôtel Mistral Comedie Saint-Roch|h|2|19|25 rue boussairolles|34000||1lh|1en
-Hôtel des Arceaux|h|3|18|33-35 boulevard des arceaux|34000||1mr|19j
-Hôtel du Parc|h|2|16|8 rue Achille Bégé|34090||1om|1cl
+Hôtel des Arceaux|h|3|18|33-35 boulevard des arceaux|34000||1mr|19j|
+Hôtel du Parc|h|2|16|8 rue Achille Bégé|34090||1om|1cl|
 Hôtel les Troènes|h|2|14|17 Avenue Emile Bertin-Sans|34090||1rn|19g
 Hôtel des Etuves|h|1|13|24 RUE DES ETUVES|34000||1lk|1d8
 Hôtel Abelia|h|2|12|70 route de Lodève|34080||1nq|yo
-Hôtel d'Aragon|h|3|12|10 rue Baudin|34000||1lw|1ej
+Hôtel d'Aragon|h|3|12|10 rue Baudin|34000||1lw|1ej|
 Hôtel St-Roch Montpellier Centre|h|3|11|14 rue Jules Ferry|34000||1kt|1dy
-Hotel la Maison Soleil|h|4|10|14 rue Alexis Alquié|34000||1k3|1e2
+Hotel la Maison Soleil|h|4|10|14 rue Alexis Alquié|34000||1k3|1e2|
 Hôtel Nova|h|2|9|8 Rue Richelieu|34000||1li|1de
-Campanile|h||80|Rue Pagézy 11|34000||1ks|1dq|o
+Campanile|h|3|80|Rue Pagézy 11|34000||1ks|1dq|o
 B&b Hôtel|h|||Rue de la Vieille Poste 1211|34000||1oa|1mm|o
 Brit Hotel|h||||34090||1vw|13k|o
 Casa de Brigitte et Renoit|mh||||34090||1uk|14i|o
@@ -73,21 +74,32 @@ Hôtel Cosmos|h||||34000||1ld|1c4|o
 Hôtel Europa|h||||34000||1lg|1e0|o
 Hôtel Kalliste|h|||Rue Boussairolles 14|34000||1lp|1ec|o
 Hôtel Majestic|h||||34000||1lm|1d6|o
-Hôtel Marriott Courtyard|h||||34070||1jf|1im|o
+Hôtel Marriott Courtyard|h|4|||34070||1jf|1im|o
 Hôtel de Montcalm|h||||34000||1m7|1cu|o
 Hôtel de Paris|h|2|||34000||1lg|1ej|o
 Hôtel l'Acapulco|h|2||Rue Auguste Broussonnet 445|34090||1o8|1ay|o
 Ida|mh|||Rue Saint-Firmin 15 bis|34000||1mg|1cr|o
-JOST Hotel Montpellier Centre Saint-Roch|ah|||Rue Isabelle Eberhardt 50|34000||1jy|1d7|o
+JOST Hotel Montpellier Centre Saint-Roch|h|||Rue Isabelle Eberhardt 50|34000||1jy|1d7|o
 Le Saint-Eloi|h|||Avenue du Professeur Grasset 27|34000||1q8|1ag|o
 Les 4 étoiles|h||||34000||1mh|19i|o
 Les Acacias|h|2|||34090||1or|1bf|o
 Les Alizés|h|2||Rue Jules Ferry 14|34000||1ku|1dy|o
 Les Myrtes|h||||34070||1jr|1ab|o
-MAJE Hostel|ah|||Rue de la République 4|34000||1l7|1dc|o
+MAJE Hostel|ac|||Rue de la République 4|34000||1l7|1dc|o
 Radisson Blu Hotel|h|4|||34000||1n4|1f4|o
 Résidence étudiante Studéa Montpellier Millénaire|h|||Avenue du Mondial 98 1050|34000||1kg|1n4|o
 Villa Bellagio - Parc Euromédecine|h|3|||34090||1va|143|o
 Adagio Acces Montpellier Centre|ap|3|102|Avenue du Petit Train 40|34000||1k1|1hb|mo
 Emmanuel Place|ap||||34000||1l0|1d1|mo
-Miranove|ap||||34070||1jn|1id|mo
+Miranove|ap|4|||34070||1jn|1id|mo
+NOVOTEL MONTPELLIER|h|4||125 bis avenue de Palavas|34070||1gu|1hk||dt
+LE STRASBOURG HOTEL|h|3||39 boulevard de Strasbourg|34000||1ki|1f5||dt
+APPARTCITY CONFORT MONTPELLIER OVALIE I|h|3||Place Flandres Dunkerque 105 rue Gilles Martinet|34070||1h2|17e||dt
+B&B MONTPELLIER CENTRE LE  MILLENAIRE|h|3||1211 rue de la vieille poste|34000||1ob|1ml||dt
+RESIDENCE BIKUBE MONTPELLIER|h|4||46 Boulevard de Strasbourg|34000||1ki|1fx||dt
+TRIBE MONTPELLIER GARE SUD DE FRANCE|h|||10, PARVIS MELVIN JONES|34070||1ik|1px||dt
+POPINNS VILLA BELLAGIO MONTPELLIER|h|||1149 Rue de la Croix Verte|34090||1v9|141||dt
+APPARTEMENT ELISA - MAS DU CHÂTEAU DE LA PISCINE|mh|||129 Avenue de Lodeve|34070||1n2|13a||dt
+ODALYS CAMPUS ARTFX|vv|||145 Rue de la Galera|34090||1tz|121||dt
+ODALYS CAMPUS BOUTONNET|vv|||2 Rue du Colonel Marchand|34090||1pl|1az||dt
+CHEZ NOUS DANS NOTRE PETIT JARDIN CHAMBRE II|mh|||2 Rue de la Felouque|34080||1qf|13l||dt

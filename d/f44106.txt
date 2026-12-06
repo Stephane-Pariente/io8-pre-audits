@@ -1,4 +1,5 @@
 @f44106|46.9|-2.2|fr|Les Moutiers-en-Retz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping de Prigny|cp|3||1 route de Moraudeau|44760||19h|1ny|m
 Camping l'Hermitage des Dunes|cp|3||Rue du bois Millet|44760||1ac|1fs|m
 Camping la Plage|cp|2||53 route de la bernerie|44760||1b3|1fk|m
@@ -6,3 +7,11 @@ Camping le Domaine du Collet|cp|4||Route Verte|44760||19s|1q5|m
 Camping le Village de la Mer|cp|4||18 rue de Prigny|44760||19j|1kb|m
 Camping les Brillas|cp|3||Le bois des Tréans|44760||1ai|1hw|m
 Le chant des sables|ch||||44760||191|1o1|mo
+L'Hermitage des Dunes|cp|3||Rue du Bois Millet|44760||19w|1fs||dt
+Camping Le Domaine du Collet|cp|4||Route Verte|44760||11p|1nv||dt
+Camping Cybèle Vacances Les Brillas|cp|3||Le Bois des Tréans|44760||1cl|1hl||dt
+Le Moulin des Tréans|mh|||6 chemin des Tréans|44760||1dj|1h8||dt
+L'ABRI CÔTIER|mh|||33 rue de Prigny|44760||19q|1lm||dt
+Le Hameau du Littoral|cp|||Route du Bois des Tréans|44760||1bq|1h7||dt
+Centre ANAS|cp|||Route du Bois des Tréans|44760||1bn|1hb||dt
+Gîtes le Bois des Tréans|ac|||Le bois des Tréans|44760||1cm|1gj||dt

@@ -1,5 +1,9 @@
 @f14764|48.7|-0.6|fr|Pont-d'Ouilly
-L'Etape Saint-Christophe|h||5||14690||1fi|1f7|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+L'Etape Saint-Christophe|mh||5||14690||1fi|1f7|o
 Hôtel du Commerce|h|2|||14690||1c7|1he|o
 La Baronnerie|mh||||14690||1e7|150|o
 Camping Municipal Pont d'Ouilly|cp|2||9 rue du Stade René Vallée|14690||1bl|1gi|m
+Les Bungalows Toilés|cp|||11 rue du Stade René Vallée|14690||1bf|1gg||dt
+Gîte de groupes du Moulin Neuf|ac|||route de Saint Christophe|14690||1e6|1f6||dt
+Gîte de Groupe de la Potiche|ac|||Route du Pont Erambourg|14690||165|kr||dt

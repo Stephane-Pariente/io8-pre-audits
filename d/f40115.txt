@@ -1,5 +1,7 @@
 @f40115|43.6|-1.1|fr|Gousse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte Bleu|ch||||40465||1aq|1ih|mo
 Gîte Rouge|ch||||40465||1aq|1ib|mo
-Location - Gîte Gouday|ch|||Rue de la Tuilerie 252|40465||1bi|1k5|mo
-Location - Tastet Elisabeth|ch|||Impasse du Tuc 134|40465||1ag|1ih|mo
+Location - Gîte Gouday|ch|3||Rue de la Tuilerie 252|40465||1bi|1k5|mo
+Location - Tastet Elisabeth|ch|2||Impasse du Tuc 134|40465||1ag|1ih|mo
+Aux Aigrettes|mh|||280 Route du Bousquet|40465||1as|1j3||dt

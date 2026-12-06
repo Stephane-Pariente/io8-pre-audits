@@ -1,3 +1,5 @@
 @f18103|47.0|1.7|fr|Graçay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Saint Phalier|cp|2||Chemin de Trompe Souris|18310||11l|166|m
-Chez Patricia|ch|||Allée du Mail 10|18310||12x|14r|mo
+Chez Patricia|ch|3||Allée du Mail 10|18310||12x|14r|mo
+Camping de Graçay|cp|2||Chemin Trompe Souris|18310||116|163||dt

@@ -1,7 +1,8 @@
 @f92004|48.8|2.1|fr|Asnières-sur-Seine
-Résidence Adagio Access Paris Asnières|rt|3|132|16 rue des Fréres Chausson|92600||w8|1gh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Adagio Access Paris Asnières|rt|3|132|16 rue des Fréres Chausson|92600||w8|1gh|
 Résidence Residhome Asnières|rt|3|118|1 rue Eugénie Eboué|92600||wp|1o0
-Résidence Best Western Paris Asnières les Courtilles|rt|4|117|10 rue Ladji Doucoure|92600||10e|1ez
+Résidence Best Western Paris Asnières les Courtilles|rt|4|117|10 rue Ladji Doucoure|92600||10e|1ez|
 Résidence Residhome Paris Asnières Park|rt|3|114|3 rue Maria Montessori|92600||x5|1o0
 Kyriad Prestige Asnières sur Seine|h|4|98|2 Avenue de la Paix|92600||x3|1na
 Hôtel ibis Styles Asnières Centre|h|3|60|10 bis rue du château|92600||tm|1g3
@@ -12,3 +13,4 @@ B&B du Clos Ménil|h||||92600||x3|1gj|o
 Hôtel Sub|h||||92600||vi|1c9|o
 Les Jardins d'Asnières|h|2|||92600||w2|1hf|o
 Twenty Business Flats - Résidence Hôtelière|h||||92600||10n|1er|o
+L'HOTEL PARTICULIER|mh|||17 rue Franklin|92600||u5|1ej||dt

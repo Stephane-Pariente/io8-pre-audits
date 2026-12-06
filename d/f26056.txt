@@ -1,8 +1,13 @@
 @f26056|44.4|5.0|fr|Bourdeaux
-Tzig'Ane|mh||2||26460||1h9|17b|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Tzig'Ane|ap||2||26460||1h9|17b|o
 Gite d'etape Les Nuitées du Détour|mh||||26460||1fs|11c|o
-La Ferme du Rastel|mh||||26460||1kl|129|o
-La Fontaine des Lys|ah|||Cardinal|26460||1ao|uf|o
+La Ferme du Rastel|ap||||26460||1kl|129|o
+La Fontaine des Lys|ac|||Cardinal|26460||1ao|uf|o
 La Tulipe Sauvage|mh|||Rue du Pont 10|26460||1fq|117|o
 Camping le Gap des Tortelles|cp|3||Chemin du gap des tortelles|26460||1f7|125|m
 Camping les Bois du Châtelas|cp|4||Route de Dieulefit|26460||1eg|xd|m
+Camping les Bois du Chatelas|cp|4||1115 Route de Dieulefit|26460||1dg|zn||dt
+Le Petit Gîte du Détour|ac|||face à la Poste 80, rue de la Traversée|26460||1fs|11a||dt
+Le gîte des Sibourgs|ac|||520 chemin des Sibourgs|26460||1c7|17n||dt
+L'Oustal de Bourdeaux|ac|||1 Place de L'Eglise|26460||1fk|11a||dt

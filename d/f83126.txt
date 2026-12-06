@@ -1,7 +1,8 @@
 @f83126|42.9|5.7|fr|La Seyne-sur-Mer
-Hôtel Mercure Toulon la Seyne-Sur-Mer|h|4|96|1 quai du 19 Mars 1962|83500||1k0|1ez
-Hôtel ibis Styles Toulon la Seyne-Sur-Mer|h|3|86|80 chemin de Capellane|83500||1pg|15m
-Grand Hôtel des Sablettes Plage|h|4|75|575 avenue Charles de Gaulle|83500||1dt|1hg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Toulon la Seyne-Sur-Mer|h|4|96|1 quai du 19 Mars 1962|83500||1k0|1ez|
+Hôtel ibis Styles Toulon la Seyne-Sur-Mer|h|3|86|80 chemin de Capellane|83500||1pg|15m|
+Grand Hôtel des Sablettes Plage|h|4|75|575 avenue Charles de Gaulle|83500||1dt|1hg|
 B&B Hotel Toulon la Seyne-Sur-Mer|h|2|71|167 Boulevard de l'Europe|83500||1nq|175
 Hôtel Première Classe Toulon la Seyne sur Mer|h|1|70|225 avenue de Rome|83500||1lh|15t
 Kyriad Eco Toulon Ouest la Seyne|h|2|70|285 avenue de Rome|83500||1lc|15v
@@ -13,3 +14,10 @@ Camping Gcu Fabregas|cp|1||Chemin de Fabregas aux Moulières|83500||1co|1bx|m
 Camping Huttopia la Fôret de Janas|cp|4||1820 Route de Janas|83500||1dm|188|m
 Camping les Fontanettes|cp|4||523 avenue Marcel Paul|83500||1m3|16q|m
 Centre de Fabregas|vv|2||148 chemin du Ravin|83500||1ce|1dl|m
+Rives d'Or Hôtel|h|3||2177 Corniche Georges Pompidou Les Sablettes|83500||1ef|1hv||dt
+B&B Hôtel|h|2||167 boulevard de l'Europe|83500||1nu|17a||dt
+Parc des Fontanettes|cp|4||Route de Sanary 523 avenue Marcel Paul|83500||1md|16e||dt
+Camping G.C.U. Fabrégas|cp|2||route de Fabrégas|83500||1bt|1bw||dt
+Camping Buffalo Hacienda|cp|4||1661 route de Janas|83500||1bq|18d||dt
+Camping Huttopia Forêt de Janas|cp|4||1820 route de Janas|83500||1b9|16s||dt
+Kyriad Direct|h|2||285 avenue de Rome|83500||1lc|15v||dt

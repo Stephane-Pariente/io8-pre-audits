@@ -1,8 +1,9 @@
 @f05139|44.5|5.8|fr|Dévoluy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys l'Orée des Pistes|rt|4|93|Superdevoluy|05250||1eh|149
 Hôtel Restaurant Spa la Neyrette|h|3|14|Lieu-dit la Neyrette|05250|||
 Hôtel la Souloise|h|2|6|Place du Village|05250||1lf|th
-Hôtel-Restaurant Auberge La Souloise|h||6|Impasse du Saut du Loup 2|05250||1ho|135|o
+Hôtel-Restaurant Auberge La Souloise|h|2|6|Impasse du Saut du Loup 2|05250||1ho|135|o
 Gîte La Ruche|ah||||05250||1pk|yp|o
 Hôtel Club Chalets Margot|h|||Super Dévoluy Station|05250||1cj|10o|o
 L'Ecrin des neiges|h||||05250||1ga|qk|o
@@ -13,3 +14,7 @@ Gites « Le Beau Rêve »|ch||||05250||1fo|154|mo
 Gîte Le Maréva|ch||||05250||1eg|148|mo
 LA BELLE ÉTOILE (locations saisonnières)|ch|||Rue du Bois (vers Rue des Bains) 2|05250||1gj|p7|mo
 Le Gite de l'Aup|ch|||Route de Mère Église 24|05250||1uj|ty|mo
+Le Liéraver|ac|||Saint-Etienne-en-Dévoluy|05250||1h9|139||dt
+Chambres d'Hôtes La Tourtette|mh|||Saint-Etienne-en-Dévoluy|05250||1i3|133||dt
+Gîte de l'Yvraie|ac|||La Cluse|05250||12p|dg||dt
+Gîte de Saint Disdier|ac|||La Ribière - Saint-Disdier|05250||1tc|qj||dt

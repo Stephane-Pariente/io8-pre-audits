@@ -1,4 +1,5 @@
 @f73098|45.5|5.8|fr|Les Déserts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Vacanceole les Balcons d'Aix|rt|2|65|Les Déserts|73230||14e|1ev
 Chalet du Golet|mh||||73230||14i|1ll|o
 Gite Les Alpes Fleuries|mh||||73230||156|1o0|o
@@ -12,3 +13,5 @@ Le Repaire|ap|||2348|73230||13k|1ht|mo
 Maison d'hôtes (nom non renseigné)|mh||||73230||151|1la|mo
 Maison d'hôtes (nom non renseigné)|mh||||73230||14d|1je|mo
 Résidence Les Balcons d'Aix|ap||||73230||13f|1e6|mo
+Madame Vacances - Résidence Les Chalets du Berger|vv|||Les Deserts RD 913 B|73230||155|1em||dt
+Les Gîtes des 3 Sapins|ac|||2117 route du Revard|73230||13l|1j7||dt

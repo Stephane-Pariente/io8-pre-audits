@@ -1,2 +1,5 @@
 @f87024|45.7|1.5|fr|Bujaleuf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping du Lac|cp|2||Route de la Plage|87460||st|10j|m
+Camping du Lac|cp|2||Route de la plage|87460||sj|100||dt
+Hameau de gîtes|ac||||87460||sl|10a||dt

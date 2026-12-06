@@ -1,11 +1,12 @@
 @f2b034|42.4|8.9|fr|Belgodère
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Belambra Clubs Belgodère Golfe de Lozari|rt|3|307|Golfe de Lozari|20226|||
 Résidence les Villas Bel Godère|rt|1|70|Lieu-dit Lozari|20226|||
 Résidence les Hameaux de Capra Scorsa|rt|1|40|Lieu-dit Lozari|20226|||
 Hôtel les Mouettes|h|3|20|Lieu-Dit Lozari|20226|||
-Résidence Oradoro|rt|4|14|Lieu-dit Stollu|20226||1ov|um
+Résidence Oradoro|rt|4|14|Lieu-dit Stollu|20226||1ov|um|
 Hôtel le Niobel|h|3|11|Lieu-Dit Rimessa|20226||1g6|xj
-Residence I Pozzi|rt|4|11|01 CAPRA SCORSA|20226||1te|xj
+Residence I Pozzi|rt|4|11|01 CAPRA SCORSA|20226||1te|xj|
 Les gîtes de Lozari|mh||||20226||1sb|w2|o
 Appartement Dolce Farniente Corse Lozari|ap||1|Les Terrasses de Lozari - Route de Palasca|20226||1tw|xi|mo
 Camping La'bel Balagne|cp|3||Lieu-dit Bonaldello|20226||1r0|uh|m
@@ -21,3 +22,8 @@ Chalet (nom non renseigné)|ch||||20226||1ta|wx|mo
 Chalet (nom non renseigné)|ch||||20226||1t9|wg|mo
 Domaine le Clos des Chênes|cp|3||Hameau de Lozari|20226||||m
 Prl la Listra|pr|2||Route Départementale 363|20226||||m
+Parc Résidentiel La Listra|pr|2||Croisement de Palasca|20226||1sl|xp||dt
+Les Mouettes|h|3||Route de Belgodère Lieu-dit Lozari|20226||1r5|v1||dt
+Le Niobel|h|3||Lieu-dit Aghjola Quartier Rimessa|20226||1g0|xn||dt
+Résidence Capra Scorsa|vv|||Losari|20226||1tc|x8||dt
+Belambra Clubs - Golfe de Lozari|vv|||Golfe de Lozari|20226||1v0|xa||dt

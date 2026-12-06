@@ -1,4 +1,11 @@
 @f46213|44.7|1.6|fr|Padirac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Charmille|h|3|10|Le bourg|46500||13h|16h
 Camping Parc de Roca d'Amour|cp|4||Lieu-dit Trémouliére|46500||14s|14s|m
 Camping les Chênes|cp|4||Lieu-dit Mathieu|46500||16o|157|m
+Aux-Deux-Colombes|mh|||280 Route de Lacoste"|46500||15k|15b||dt
+Camping Parc de Roca d'amour|cp|4||Lieu-dit Mathieu|46500||16b|145||dt
+Hôtel Restaurant Hostellerie La Charmille|h|3||Le bourg|46500||13b|16m||dt
+La Grange de Penot|mh|||Penot|46500||15d|16z||dt
+Les roulottes du petit gouffre de Padirac|pr|||Penot|46500||15f|16u||dt
+Chambre d'Hôtes Latreille|mh|||Latreille|46500||14d|13f||dt

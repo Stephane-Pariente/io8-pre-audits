@@ -1,3 +1,5 @@
 @f68231|47.9|7.4|fr|Neuf-Brisach
-Hôtel Restaurant aux 2 Roses|h|3|42|11 rue de Strasbourg|68600||x1|102
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant aux 2 Roses|h|3|42|11 rue de Strasbourg|68600||x1|102|
 Camping Vauban|cp|2||Porte de Bâle - Route du Camping|68600||w7|109|m
+Camping Onlycamp Vauban|cp|2||Porte de Bâle|68600||wa|11o||dt

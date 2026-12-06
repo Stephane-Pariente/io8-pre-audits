@@ -1,15 +1,16 @@
 @f89024|47.6|3.4|fr|Auxerre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Auxerre Nord|h|2|81|6 rue de Worms|89000||1nr|190
 Hôtel ibis Styles Auxerre Nord|h|3|68|Carrefour de l'Europe|89000|||
-Hôtel ibis Auxerre Centre|h|3|50|1 avenue Jean Jaurès|89000||1ik|1dm
-ibis Budget Auxerre Centre|h|2|49|28 rue etienne dolet|89000||1j5|1dc
-Hôtel The Originals Boutique Auxerre Normandie|h|3|46|41 boulevard Vauban|89000||1jm|1ac
+Hôtel ibis Auxerre Centre|h|3|50|1 avenue Jean Jaurès|89000||1ik|1dm|
+ibis Budget Auxerre Centre|h|2|49|28 rue etienne dolet|89000||1j5|1dc|
+Hôtel The Originals Boutique Auxerre Normandie|h|3|46|41 boulevard Vauban|89000||1jm|1ac|
 Hôtel le Maxime|h|4|27|2 Quai de la Marine|89000||1j7|1cf
-Hôtel les Maréchaux|h|3|25|6 avenue foch|89000||1ig|19c
+Hôtel les Maréchaux|h|3|25|6 avenue foch|89000||1ig|19c|
 Les Clairions (Hotel ibis Styles)|h|3|68||89000||1nr|192|o
 André Donat Dessusbonboire|mh|||Rue de Vallan 19|89290||17c|1g6|o
-AuxR_Etape / la Maison du randonneur|ah|||Rue Germain Benard 5|89000||1hq|1bq|o
-Gîte Le Bacchus|mh||||89000||1i7|1ad|o
+AuxR_Etape / la Maison du randonneur|ac|||Rue Germain Benard 5|89000||1hq|1bq|o
+Gîte Le Bacchus|ap||||89000||1i7|1ad|o
 Hôtel des Deux Gares|h||||89000||1j1|1f7|o
 Hôtel du Cygne|h|2|||89000||1h3|1a8|o
 La Petite Auberge|mh||||89290||16p|1go|o
@@ -23,3 +24,12 @@ Maison des Pilastres|ap|||Rue Capitaine Coignet 4|89000||1i3|1am|mo
 Orgelle|ch|||Rue de Vallan 19|89290||17a|1g6|mo
 Résidence Clos Saint-Julien|ap||||89000||1ha|1ec|mo
 Résidence des Carrieres|ap||||89000||1g1|1ed|mo
+Hôtel Le Maxime,|h|4||2, quai de la Marine|89000||1j1|1ca||dt
+Chez Michel et Martine|mh|||16 rue Pierre Reckel|89000||1fl|1cl||dt
+Hôtel ibis Styles Auxerre Nord|h|3||Carrefour de l'Europe|89000||1o5|18n||dt
+Hôtel Ibis Budget Auxerre Nord|h|2||6 Avenue de Worms|89000||1ms|1bg||dt
+Le Jardin Secret du Jardin Gourmand|mh|||56 Boulevard Vauban|89000||1ji|1ag||dt
+Villa Ribière|mh|||16 Rue Hippolyte Ribière|89000||1hu|1ad||dt
+Le Relais des Saints Pères|mh|||12, rue Belle Pierre|89000||1i5|1ah||dt
+La Tour Saint-Etienne|mh|||6 Place Saint-Étienne|89000||1iz|1bs||dt
+Dessus Bon Boire|mh|||LD Vaux 19 rue de Vallan|89290||17c|1g7||dt

@@ -1,3 +1,7 @@
 @f08362|49.4|4.2|fr|Rethel
-Hôtel le Moderne|h|3|20|2 place Victor Hugo|08300||t3|1av
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Moderne|h|3|20|2 place Victor Hugo|08300||t3|1av|
 Le sanglier des Ardennes|h|||Rue Pierre Curie 1|08300||ue|19v|o
+Aire de services pour camping-cars de Rethel|cp|||Boulevard de la 2e division d'infanterie|08300||t0|1aq||dt
+L'Entrepotes|mh|||3 & 5 rue Louis Jouvet|08300||u6|1cu||dt
+Chez Dany|mh|||11 rue Jean-Jacques-Rousseau|08300||uw|1ci||dt

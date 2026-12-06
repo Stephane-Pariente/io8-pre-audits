@@ -1,4 +1,9 @@
 @f34185|43.7|3.6|fr|Notre-Dame-de-Londres
-Le Repaire du Pic, gite de charme ***|mh|||Rue des Remparts|34380||z2|1da|o
-Mas de Bouvier|ah|||Chemin de la Caumette|34380||zu|1ak|o
-Mas du Grand Bosc de la Boissière|mh||||34380||120|135|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Repaire du Pic, gite de charme ***|ap|||Rue des Remparts|34380||z2|1da|o
+Mas de Bouvier|ap|||Chemin de la Caumette|34380||zu|1ak|o
+Mas du Grand Bosc de la Boissière|ap||||34380||120|135|o
+Le Mas du Grand Bosc|ac|||La Boissière|34380||yx|1dc||dt
+Domaine des Arcs|ac|||Hameau de Masclac Domaine des Arcs|34380||v7|12k||dt
+Gîte de la Caumette|ac|||Chemin de la Caumette|34380||zr|1al||dt
+Bergerie Combe de Montels|ac|||2222 Route de Férrières|34380||123|1ak||dt

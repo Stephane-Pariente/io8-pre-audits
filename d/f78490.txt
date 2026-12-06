@@ -1,5 +1,6 @@
 @f78490|48.6|1.8|fr|Plaisir
-Hôtel Roi Soleil Prestige Plaisir|h|4|76|1277 avenue du Pressoir|78370||1jv|18z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Roi Soleil Prestige Plaisir|h|4|76|1277 avenue du Pressoir|78370||1jv|18z|
 Hôtel le Pavillon des Gâtines|h|3|63|46 ter rue Pierre Curie|78370||1k6|1d9
 Hôtel Campanile Plaisir|h|3|48|ZAC DE STE APOLLINE|78370||1jg|10i
 Hôtel Garabel|h|2|43|78 avenue du 19 mars 1962|78370||1sa|13i
@@ -7,4 +8,5 @@ Hôtel Kyriad Plaisir Saint-Quentin en Yvelines|h|3|40|Avenue du Pressoir|78370|
 Sure Hôtel Best Western Plaisir|h|3|40|Avenue du Pressoir|78370||1jy|18s
 Campanile|h||||78370||1jc|17b|o
 Fasthôtel Paris Ouest Plaisir|h||||78370||1pm|18w|o
-Première Classe|h||||78370||1j8|172|o
+Première Classe|h|1|||78370||1j8|172|o
+Première Classe Plaisir Gâtines|h|||Zi Les Gâtines - Zi - 36 rue Pierre Curie|78370||1ke|1bx||dt

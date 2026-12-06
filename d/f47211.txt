@@ -1,5 +1,6 @@
 @f47211|43.9|0.0|fr|Poudenas
-L'Hoste|ah||||47170||16p|1lm|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+L'Hoste|ap|3|||47170||16p|1lm|o
 Gîte des Suriers|ch|3|||47170||17h|1j0|mo
-La Maison de Simone|ch||||47170||14z|1m7|mo
-Le Bastion du Prince Noir|ch||||47170||14y|1m1|mo
+La Maison de Simone|ch|1|||47170||14z|1m7|mo
+Le Bastion du Prince Noir|ch|1|||47170||14y|1m1|mo

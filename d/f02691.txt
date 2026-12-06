@@ -1,15 +1,20 @@
 @f02691|49.7|3.1|fr|Saint-Quentin
-Hôtel ibis Budget Saint-Quentin Centre Gare|h|2|80|84 rue Michelet|02100||13v|1i4
-Hôtel ibis Saint Quentin Centre Basilique|h|3|76|14 place de la Basilique|02100||14w|1gj
-ibis Styles Saint Quentin|h|3|56|1 avenue Archimède|02100||16m|1ad
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Saint-Quentin Centre Gare|h|2|80|84 rue Michelet|02100||13v|1i4|
+Hôtel ibis Saint Quentin Centre Basilique|h|3|76|14 place de la Basilique|02100||14w|1gj|
+ibis Styles Saint Quentin|h|3|56|1 avenue Archimède|02100||16m|1ad|
 Hôtel B&B Saint-Quentin|h|2|54|Rue Antoine Auguste Parmentier, Zone d'Aménagement Concerté de la Vallée|02100|||
-Hôtel le Florence|h|3|46|42 rue Emile Zola|02100||14k|1fa
+Hôtel le Florence|h|3|46|42 rue Emile Zola|02100||14k|1fa|
 Hôtel Restaurant Campanile Saint-Quentin|h|3|42|ZAC de la Vallée|02100|||
-Hôtel les Coulisses du Thêatre|h|3|32|8 rue de la comédie|02100||14l|1fr
-Hôtel le Picardy|h|4|24|06 rue Dachery|02100||13k|1hs
+Hôtel les Coulisses du Thêatre|h|3|32|8 rue de la comédie|02100||14l|1fr|
+Hôtel le Picardy|h|4|24|06 rue Dachery|02100||13k|1hs|
 Auberge de jeunesse de Saint-Quentin|ah||||02100||174|1m9|o
-Campanile|h|||Rue Charles Naudin|02100||172|18g|o
+Campanile|h|3||Rue Charles Naudin|02100||172|18g|o
 Hôtel des Canonniers|h||||02100||149|1fq|o
 Première Classe|h||||02100||170|18b|o
 Camping Munipal de Saint-Quentin|cp|1||89 Boulevard Jean Bouin|02100||170|1mg|m
-La Filature|ch|||Rue Arthur Gibert 12|02100||14t|1f3|mo
+La Filature|ch|4||Rue Arthur Gibert 12|02100||14t|1f3|mo
+Hôtel B&B Saint-Quentin|h|2||Rue Antoine Auguste Parmentier Zone d'Aménagement Concerté de la Vallé|02100||176|18f||dt
+Camping municipal de Saint-Quentin|cp|1||Boulevard Jean Bouin|02100||17x|1m2||dt
+Chez Adil & Maya|mh|||1 Rue d'Amiens|02100||13g|1bx||dt
+Loft de la Broderie Carrez|mh|||54 Rue Pierre Ramus|02100||15s|1jp||dt

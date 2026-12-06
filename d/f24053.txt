@@ -1,10 +1,18 @@
 @f24053|45.0|0.6|fr|Boulazac Isle Manoire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Périgueux Boulazac|h|1|70|Espace Agora|24750||1eh|196
 Hôtel B&B Périgueux Boulazac|h|2|60|Avenue Marcel Paul|24750||1ex|1c1
 Hôtel Kyriad Perigueux Boulazac|h|3|56|Zone Artisanale Grand Font|24330|||
-Hôtel le Relax|h|2|20|44 Route De Lyon|24750||1dg|117
+Hôtel le Relax|h|2|20|44 Route De Lyon|24750||1dg|117|
 Ibis Budget Perigueux Boulazac|h|2|58||24750||1ep|19h|o
 Campanile|h|3|37||24750||1el|19l|o
 B&B Hôtel|h|||Impasse Denis Diderot 2|24750||1ey|1a2|o
 La Ferme de Grande Maison|mh||||24750||1bj|1gq|o
 Camping Sandaya le Grand Dague|cp|5||Route du Grand Dague|24750||14i|1bp|m
+Hôtel B&B|h|2||Boulazac 2 impasse Denis Diderot|24750||1ex|1a2||dt
+Hôtel Kyriad Périgueux – Boulazac|h|3||ZA Grand Font Saint Laurent sur Manoire|24330||167|1h4||dt
+Maison Blanche|mh|||9 Rue Maison Blanche Saint-Laurent-sur-Manoire|24330||ns|-zd||dt
+Hébergement TEST|mh|||204 Rue Laure Gatet|24750||12l|1lj||dt
+La Maison de Bois Marie|mh|||4 impasse Edgar Allan Poe Atur|24750||10i|1an||dt
+Chicôtel|h|||Parc Hôtelier Agora - Boulazac Rue de Florence|24750||1e4|193||dt
+Le Domaine du Val d'Atur Richard Lequet|mh|||239 route d'atur|24750||19y|12z||dt

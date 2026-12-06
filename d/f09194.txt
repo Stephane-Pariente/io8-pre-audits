@@ -1,5 +1,7 @@
 @f09194|42.9|1.7|fr|Mirepoix
-Hôtel Restaurant les Minotiers|h|3|40|Avenue Maréchal Foch|09500||1fq|1cl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant les Minotiers|h|3|40|Avenue Maréchal Foch|09500||1fq|1cl|
 Hôtel le Commerce|h|2|22|20 cours du docteur Chabaud|09500||1g2|1c8
-Hôtel la Maison des Consuls|h|4|8|6 place du Maréchal Leclerc|09500||1gd|1ci
+Hôtel la Maison des Consuls|h|4|8|6 place du Maréchal Leclerc|09500||1gd|1ci|
 Camping les Nysades|cp|3||Route de Limoux|09500||1fs|1g4|m
+Hôtel du Commerce|h|2||20 Cours Docteur Chabaud|09500||1g2|1cs||dt

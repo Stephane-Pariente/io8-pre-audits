@@ -1,3 +1,5 @@
 @f50579|49.4|-1.7|fr|Sottevast
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Au Jardin d'Étaville|mh||2|Chemin d'Étaville|50260||zy|10d|o
-La demeure du Cotentin|mh||2|Chemin d'Étaville|50260||zz|10g|o
+La demeure du Cotentin|ap|4|2|Chemin d'Étaville|50260||zz|10g|o
+Chambre d'hôte > La Coquierrerie|mh|||68 route de Valognes|50260||wx|z3||dt

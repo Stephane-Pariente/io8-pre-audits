@@ -1,3 +1,5 @@
 @f90032|47.5|6.7|fr|Danjoutin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Belfort Danjoutin|h|3|80|13 rue du Docteur Eugène Jacquot|90400||wl|18r
 Résidence Orfea Belfort|h|||Faubourg De Montbeliard 88|90000||yf|183|o
+Ibis|h|3||13 rue du docteur Jacquot|90400||wc|18u||dt

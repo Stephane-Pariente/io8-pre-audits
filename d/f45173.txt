@@ -1,4 +1,8 @@
 @f45173|47.7|2.0|fr|Jargeau
-Hôtel le Cheval Blanc|h|2|15|1 rue des limousins, 1 rue de Berry|45150||19u|xs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cheval Blanc|h|2|15|1 rue des limousins, 1 rue de Berry|45150||19u|xs|
 Camping de l'Isle aux Moulins|cp|2||Rue du 44e  R.I.|45150||1a5|xl|m
 Le Lagon|ap||||45150||19u|wz|mo
+Camping de L'Isle aux Moulins|cp|2||Rue du 44ème Régiment d'Infanterie|45150||1ay|vy||dt
+Le Clos des Ormes|mh|||1 Le Clos des Ormes|45150||14e|w1||dt
+La Brochardière|mh|||1 rue Octave Piédon (accès voiture, vélo, piéton)|45150||19c|wn||dt

@@ -1,4 +1,5 @@
 @f07126|44.3|4.2|fr|Lagorce
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Chadenède|mh||3||07150||1ce|1p9|o
 Hébergements à Pontet-Fronzèle|mh||||07150||183|1je|o
 Le Cheval Blanc|h||||07150||14s|1oc|o
@@ -10,3 +11,4 @@ Chalet (nom non renseigné)|ch||||07150||1ab|1nd|mo
 Domaine de Chaussy|cp|4||5885 ROUTE DE RUOMS|07150||151|1af|m
 Gite du Tilleul|ap||||07150||1ai|1kz|mo
 Parc Résidentiel de Loisirs Domaine de Sévenier|pr|5||Domaine de Sévenier|07150||114|1nh|m
+Hôtel Domaine de Chaussy|h|3||Quartier le Petit Chaussy|07150||14o|1ax||dt

@@ -1,5 +1,6 @@
 @f67021|48.3|7.3|fr|Barr
-5 Terres Hôtel & Spa MGallery By Sofitel|h|5|27|11 Place de l'Hôtel de ville|67140||ud|15i
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+5 Terres Hôtel & Spa MGallery By Sofitel|h|5|27|11 Place de l'Hôtel de ville|67140||ud|15i|
 Privatzimmer Bachert Noëlle|mh||5||67140||vo|16i|o
 A la Maison Rouge|h||||67140||tr|16n|o
 Hôtel Le Manoir|h|2||Rue Saint-Marc 11|67140||tg|15k|o
@@ -7,3 +8,12 @@ Le Brochet|h|2||Place de l'Hôtel de Ville 9|67140||uc|15p|o
 Le H|h|||Rue du Docteur Sultzer 19|67140||uz|16h|o
 Villa Roteluft|mh||||67140||vm|16e|o
 NeoAppart - Appart meublé|ap||2|Rue de l'Hôpital 8|67140||u0|16s|mo
+Chambre d'hôtes - Emilie BALTESAR|mh|||2 avenue des Vosges|67140||tb|16x||dt
+Camping Les reflets du Mont Sainte Odile|cp|2||137 rue de la Vallée St Ulrich|67140||us|rf||dt
+Camping à la ferme - Domaine Bachert|cp|||35 a rue du Docteur Sultzer|67140||vo|16g||dt
+Chambres d'hôtes HUBER Martine|mh|||11 rue de l'Altenberg|67140||t1|10d||dt
+Chambres d'hôtes WILHELM Claire|mh|||56 rue du Docteur Sultzer|67140||vm|16e||dt
+Chambres d'hôtes les 3 poules|mh|||19 rue du Pfoeller|67140||s6|16q||dt
+Hôtel-restaurant Le Château du Landsberg|h|||133 rue de la Vallée|67140||uc|t3||dt
+Chambre d'hôtes L'Echappée Belle - Luc KASTLER|mh|||58 a rue des Vosges|67140||tf|13k||dt
+Hôtel du Parc|h|||Place de l'église|67140||uc|152||dt

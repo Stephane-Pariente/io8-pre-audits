@@ -1,7 +1,12 @@
 @f27285|48.9|1.4|fr|Giverny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Musardière|h|3|11|123 rue Claude Monet|27620||1cn|11w
 La Dîme|mh|||Rue de la Dime 2|27620||1d2|yh|o
 La Reserve|mh||||27620||1g2|zh|o
 Le Coin Des Artistes|mh|||Rue Claude Monet|27620||1d9|ys|o
 Le Temps des Fleurs|mh|||Chemin du Roy 41|27620||1cl|10a|o
 Maison d'hôtes (nom non renseigné)|mh||||27620||1ea|wl|mo
+Le Jardin des Plumes - Restaurant étoilé|h|||1 rue du Milieu|27620||1cs|yw||dt
+Chambre d'hôtes Le Trou Normand|mh|||1 rue Messire Jean Coulbeaux|27620||1d8|yk||dt
+Chambre d'hôtes B&B La Pluie de Roses|mh|||14 rue Claude Monet|27620||1e6|wp||dt
+Les Terrasses de la Dime|h|||2 rue de la Dime 42 rue Claude Monet|27620||1d8|yq||dt

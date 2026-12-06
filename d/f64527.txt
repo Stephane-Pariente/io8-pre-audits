@@ -1,4 +1,9 @@
 @f64527|43.2|-1.6|fr|Souraïde
-Hôtel Bergara|h|2|24|17 rue principale|64250||13c|z1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Bergara|h|2|24|17 rue principale|64250||13c|z1|
 Camping Alegera|cp|3||209 route d'espelette|64250||12r|103|m
 Camping Urlo Gaina|cp|1||1280 rue Apumai|64250||169|xk|m
+Camping Urlo Gaina Epherra|cp|1||789 route des crêtes|64250||18a|wm||dt
+PINODIETA|mh|||1069 Chemin de Kostatzu|64250||zh|yc||dt
+ELAIA|mh|||1123 Chemin de Kostatzu|64250||zh|ym||dt
+Gîte d'étape Bi Ametz|ac|||Rue principale|64250||13l|ye||dt

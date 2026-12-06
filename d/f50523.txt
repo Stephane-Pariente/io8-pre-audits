@@ -1,9 +1,18 @@
 @f50523|49.3|-1.5|fr|Sainte-Mère-Église
-Hôtel le Sainte Mère|h|3|41|8 rue de Richedoux|50480||st|1ft
-Hôtel du 6 Juin|h|1|9|11 RUE DES CLARONS|50480||ui|1fj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Sainte Mère|h|3|41|8 rue de Richedoux|50480||st|1ft|
+Hôtel du 6 Juin|h|1|9|11 RUE DES CLARONS|50480||ui|1fj|
 Auberge Le John Steele|h||||50480||uc|1el|o
 Gîtes de l'Église|h|||Rue Général Koening 15|50480||u9|1eu|o
 Camping Sainte-Mère-Église|cp|2||6 rue 505 ème Airborne|50480||||m
 Camping des Îles|cp|2||1 avenue de la plage|50480||1cb|1yz|m
 Camping le Cormoran|cp|5||2 le Cormoran|50480||1aa|21k|m
 Camping les Cabanes Antonin|cp|1||Le Petit Hameau|50480||19w|21r|m
+Camping de Sainte-Mère-Eglise|cp|2||6 rue 505ème Airborne|50480||um|1gp||dt
+Camping des Iles|cp|2||RAVENOVILLE 1 Les Isles|50480||1dq|1xf||dt
+Gîtes de France G333120 : La Suite|mh|||29 rue du Général de Gaulle|50480||ty|1et||dt
+Chambres d'hôtes > Ferme de Beauvais|mh|||3 chemin de Beauvais|50480||w7|1f4||dt
+Chambres d'hôtes > Valentine 44|mh|||53 rue du Cap de Laine|50480||uz|1e1||dt
+Chambres d'hôtes|mh|||108 avenue de la Plage RAVENOVILLE|50480||1cv|1yf||dt
+Chambres d'hôtes > 8th Air Force|mh|||6 chemin d'Hiersac|50480||tg|1c9||dt
+Chambres d'hôtes > Château de Franquetot|mh|||Carquebut 38 Rue d'Eturville|50480||l7|1jd||dt

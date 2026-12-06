@@ -1,5 +1,6 @@
 @f05093|44.9|6.5|fr|Névache
-Hôtel l'Échaillon|h|2|19|HAMEAU DU ROUBION|05100||wu|10y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Échaillon|h|2|19|HAMEAU DU ROUBION|05100||wu|10y|
 Hôtel le Chalet d'En Hô|h|3|14|Hameau des Chazals|05100|||
 Auberge du Clot|mh||5|Ville Haute|05100||wh|ti|o
 Au Vialaou|mh|||Rue de Ville Basse|05100||x2|t7|o
@@ -18,3 +19,4 @@ L'eterle de la Clarée|ap||||05100||wz|ve|mo
 Le Petit Randonneur|ch||||05100||sp|18b|mo
 Le Pré Clarée|ap||||05100||wp|zq|mo
 Maison d'hôtes (nom non renseigné)|mh||||05100||wr|116|mo
+Chalet d'En Hô - Hôtel de Charme et Spa|h|3||Roubion Hameau des Chazals|05100||x3|10p||dt

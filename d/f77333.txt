@@ -1,5 +1,7 @@
 @f77333|48.1|2.6|fr|Nemours
-Hôtel F1 Nemours|h|1|74|3 place des Moines|77140||1a7|x0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel F1 Nemours|h|1|74|3 place des Moines|77140||1a7|x0|
 Hôtel ibis Nemours|h|3|58|2 place des Moines|77140||1a1|wy
 Hôtel Kyriad Nemours Est|h|3|50|A6 aire de darvault, route de sens|77140|||
 Pavillon Hugo - Maison Étape|h|||Quai Victor Hugo 1|77140||19e|q6|o
+Kyriad Nemours - Darvault|h|3||Route de Sens - Autoroute A6 - Aire de Darvault|77140||192|yr||dt

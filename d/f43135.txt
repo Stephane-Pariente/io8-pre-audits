@@ -1,12 +1,18 @@
 @f43135|44.8|3.8|fr|Le Monastier-sur-Gazeille
-Hôtel Chèvre et Chou|h|3|4|1 rond point des acacias|43150||10z|1ji
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chèvre et Chou|h|3|4|1 rond point des acacias|43150||10z|1ji|
 Blaisine et Philomène|mh|||Rue Saint-Pierre 50|43150||127|1ib|o
 Gîte d'étape Communal|ah||||43150||11f|1it|o
 Gîte d’étape et table d’hôtes Emmanuel Falgon|ah||||43150||137|1ho|o
 Hôtel Le Moulin de Savin|h||||43150||11l|1f3|o
-L'île au trésor|ah||||43150||12t|1hz|o
+L'île au trésor|ac||||43150||12t|1hz|o
 Le Provence|h||||43150||11m|1iu|o
 Camping l'Estela|cp|3||Route du Moulin de Savin|43150||11x|1fc|m
 Gîte Estaou Treillo|ch||||43150||yo|1d8|mo
 Gîte d'Étape Montcalm|ch||||43150||14x|1bn|mo
 Village de Vacances Ccas le Monastier-Sur-Gazeille|vv|2||3 rue Henri Debard|43150||11u|1hk|m
+Chez la Voisine|ac|||17 rue Langlade|43150||131|1ht||dt
+Gîte d'étape L'aquarium|ac|||22 rue Langlade|43150||135|1hr||dt
+Gite Stevenson|ac|||32 rue Langlade|43150||137|1hk||dt
+Les Gens dorment|ac|||36, rue St Jean|43150||11e|1ip||dt
+Bïn Vendüd Châ Nous|ac|||5 Avenue Laurent Eynac|43150||11m|1iu||dt

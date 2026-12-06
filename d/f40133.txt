@@ -1,8 +1,12 @@
 @f40133|43.4|-1.6|fr|Labenne
-Board'n Breakfast Surf House Chambre d'hôtes|ap|||Allée du Poitou 3|40530||1ie|11j|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Board'n Breakfast Surf House Chambre d'hôtes|ap|3||Allée du Poitou 3|40530||1ie|11j|mo
 Camping Capfun la Mer|cp|4||38 avenue de la plage|40530||1ig|129|m
 Camping Sud Land|cp|4||60 avenue de l'océan|40530||1hi|19z|m
 Camping Sylvamar|cp|5||59 Avenue de l'Océan|40530||1hi|1am|m
 Camping le Boudigau|cp|4||45 avenue de l'Océan|40530||1hi|1am|m
 Camping les Pins Bleus|cp|3||Avenue de l'Océan|40530||1hi|1am|m
 Chalet (nom non renseigné)|ch||||40530||1hb|1c1|mo
+Sylvamar Camping|cp|5||59 Avenue de l'Océan|40530||1ii|13f||dt
+Camping Le Boudigau Vagues océanes|cp|4||45 avenue de la Plage|40530||1il|12l||dt
+Camping Municipal les Pins Bleus|cp|3||Rue des Pins Bleus|40530||1k9|13t||dt

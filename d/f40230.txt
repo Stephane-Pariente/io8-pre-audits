@@ -1,5 +1,7 @@
 @f40230|43.6|-1.1|fr|Pontonx-sur-l'Adour
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel bar des arènes|h|||Place de l’Hôtel de Ville 58|40465||1g2|1cn|o
-La Roseraie|ch||||40465||1fi|1bp|mo
-Les chambres du Petit Pontbiel|ch|||Chemin de Balambits 1368|40465||1ia|11z|mo
-O'dless|ch||||40465||1g2|1bu|mo
+La Roseraie|ch|3|||40465||1fi|1bp|mo
+Les chambres du Petit Pontbiel|ch|3||Chemin de Balambits 1368|40465||1ia|11z|mo
+O'dless|ch|3|||40465||1g2|1bu|mo
+Maison familiale et rurale|ac|||206 avenue du Marensin|40465||1gq|1cv||dt

@@ -1,9 +1,10 @@
 @f68297|47.4|7.4|fr|Saint-Louis
-Résidence Adagio Access Saint Louis Bâle|rt|3|100|92 Avenue de Bâle|68300||1de|1bn
-Hôtel F1 Mulhouse Bâle Aeroport|h|1|71|3 allée des pins|68300||1lh|100
-Hôtel ibis Aéroport Bâle Mulhouse|h|3|65|17 avenue du Général de Gaulle|68300||1fh|192
-Hôtel la Villa K|h|4|41|1 rue Lectoure|68300||1fe|19w
-Hôtel Berlioz|h|3|20|14 rue Henner|68300||1h9|17v
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Adagio Access Saint Louis Bâle|rt|3|100|92 Avenue de Bâle|68300||1de|1bn|
+Hôtel F1 Mulhouse Bâle Aeroport|h|1|71|3 allée des pins|68300||1lh|100|
+Hôtel ibis Aéroport Bâle Mulhouse|h|3|65|17 avenue du Général de Gaulle|68300||1fh|192|
+Hôtel la Villa K|h|4|41|1 rue Lectoure|68300||1fe|19w|
+Hôtel Berlioz|h|3|20|14 rue Henner|68300||1h9|17v|
 Homely Basel Airport|h||5|Rue de Landser 7|68300||1mg|129|o
 Hôtel de l'Europe|h||||68300||1fp|19j|o
 Porte de France|h|||Avenue de Bâle 94|68300||1db|1br|o

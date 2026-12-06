@@ -1,4 +1,5 @@
 @f14365|49.2|-0.5|fr|Lion-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de Lion-sur-Mer|h|2|||14780||s0|1es|o
 Hôtel de la Plage|h|||Boulevard du Calvados 2|14780||sh|1fh|o
 Camping Oasis|cp|2||Boulevard Anatole France|14780||t0|1di|m
@@ -6,3 +7,5 @@ Camping la Ferme|cp|1||19 rue galante|14780||sz|1b1|m
 Camping le Domaine des Roches|cp|1||Avenue Henry de Blagny|14780||su|1ca|m
 La cale aux pêcheurs|ch||||14780||so|1f2|mo
 Maison d'hôtes (nom non renseigné)|mh||||14780||se|1ed|mo
+Centre UNCMT La Petite Falaise|vv|||Rue Galliéni|14780||sa|1fl||dt
+Coliving Les Briques|ac|||8 rue Morel de Than|14780||s3|1cr||dt

@@ -1,27 +1,28 @@
 @f73176|45.5|6.7|fr|Montvalezan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Odalys Residences l'Ecrin Blanc|rt|4|110|836 ROUTE DU GOLF|73700||z9|18e
 Résidence les Balcons de la Rosière|rt|4|89|120 rue de l'Averne|73700||z0|196
-Hôtel l'Ecrin Blanc|h|4|76|836 route du golf|73700||z9|18e
+Hôtel l'Ecrin Blanc|h|4|76|836 route du golf|73700||z9|18e|
 I.l.y Hotels la Rosiere|h|4|69|Les Eucherts|73700||yt|19e
 Hôtel Alparena|h|4|58|Rue de l'Averne|73700||yx|18q
 Résidence le Roc Noir|rt|3|34|Centre station|73700||y7|17p
-Résidence le Sky la Rosière|rt|3|34|806 route du col du petit saint bernard|73700||zg|15j
-Résidence Mgm Alpen Lodge|rt|5|33|Quartier des Eucherts|73700||yt|19e
+Résidence le Sky la Rosière|rt|3|34|806 route du col du petit saint bernard|73700||zg|15j|
+Résidence Mgm Alpen Lodge|rt|5|33|Quartier des Eucherts|73700||yt|19e|
 Résidence la Rosiere Suites|rt|5|31|1400 ROUTE DU GOLF|73700||zz|17c
 Hôtel Mgm Alpen Lodge|h|4|27|Quartier des Eucherts|73700||yt|19e
 Hôtel le Relais du Petit Saint-Bernard|h|2|25|La Rosière 1850|73700|||
 Résidence le Tyrol|rt|3|25|La Rosière|73700|||
 Résidence le Panoramic|rt|3|20|La Rosiere|73700|||
-Hotel l’Accroche Coeur|h|3|15|514 rue de l’Averne|73700||yy|18j
+Hotel l’Accroche Coeur|h|3|15|514 rue de l’Averne|73700||yy|18j|
 Résidence Chalet le Refuge la Rosière|rt|4|11|La Rosière|73700|||
 Résidence le Diamant des Cimes|rt|4|9|Lieu-dit Les chavonnes|73700|||
 Residence le Planica|rt|3|8|170 Impasse Hauts de Manessier|73700||zs|14m
 Hôtel les Zi Suites du Schatzi|h|2|6|1077 route du Col du Petit-St-Bernard|73700||zy|14w
 Chalet L'Aiglon|h||||73700||yw|164|o
 Chalet Matsuzaka|h|||399|73700||yw|183|o
-I.L.Y. Hotels|h|||227|73700||yn|18p|o
+I.L.Y. Hotels|h|4||227|73700||yn|18p|o
 Le Miravidi|h|||528|73700||yw|19q|o
-Le Relais du Petit St Bernard|h||||73700||zz|152|o
+Le Relais du Petit St Bernard|h|2|||73700||zz|152|o
 L'Esquirol|ap||8|Impasse de Manessier 242|73700||zp|14h|mo
 Aiguille Rouge A|ap|||Rue de l'Averne|73700||z7|18t|mo
 Belleface|ap||||73700||yy|169|mo
@@ -94,3 +95,6 @@ Montvalezan B|ap|||Rue de l'Averne|73700||z7|18o|mo
 Papillon|ap|||750|73700||z1|18r|mo
 Roc Noir C|ap|||Rue de l'Averne|73700||z7|18j|mo
 Village de Vacances Club Med la Rosière|vv|4||1400 route du Golf|73700||zz|17c|m
+Chalet Le Planica|vv|||La Rosière Centre 170 Impasse Hauts de Manessier Manessier|73700||zs|14o||dt
+Résidence le Roc Noir|vv|||906 route du col du petit saint bernard|73700||zl|15c||dt
+Lodge des Glaciers|vv|||59 Route du Golf|73700||ze|15p||dt

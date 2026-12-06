@@ -1,4 +1,6 @@
 @f85129|46.7|-1.6|fr|Les Lucs-sur-Boulogne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Maison de la Malnaye|mh||3|327|85170||13z|v5|o
-Chalet du Lac|ch||||85170||14l|ux|mo
+Chalet du Lac|ch|3|||85170||14l|ux|mo
 Maison d'hôtes (nom non renseigné)|mh||||85170||145|vp|mo
+Le Val de Boulogne|cp|||rue du général Charette|85170||14i|un||dt

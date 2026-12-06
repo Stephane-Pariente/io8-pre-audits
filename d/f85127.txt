@@ -1,5 +1,6 @@
 @f85127|46.2|-1.6|fr|Longeville-sur-Mer
-Résidence Goélia le Domaine des Oyats|rt|3|45|938 avenue du docteur Joussemet|85560||1gc|wm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia le Domaine des Oyats|rt|3|45|938 avenue du docteur Joussemet|85560||1gc|wm|
 Les Sports|h||||85560||1q5|ul|o
 Camping Azureva Vendée Océan|cp|2||304 route du Bouil|85560||1nr|jr|m
 Camping Club les Brunelles|cp|5||Les plantes de la Brunelle|85560||1nd|k2|m
@@ -14,3 +15,19 @@ Camping le sous Bois|cp|3||La haute saligotière|85560||1i7|vf|m
 Camping les Aulnettes|cp|2||111 rue de la Mare|85560||1lg|18f|m
 Camping les Ramiers|cp|2||10 chemin des Pins|85560||1f6|10t|m
 Village de Vacances Azureva Vendée Océan|vv|2||304 route du Bouil|85560||1nr|jr|m
+La Forestière|cp|||Rue de la Forestière|85560||1mh|t2||dt
+Les Ramiers|cp|||Les Conches 10 chemin des Pins|85560||1f5|10l||dt
+Centre Temps Jeunes - La Touraine|ac|||970 Rue des Bourbes|85560||1jv|v2||dt
+Zagarella|cp|||Le Rocher Route de la Tranche|85560||1kn|v5||dt
+La Frétille|cp|||La Basse Saligotière Rue des Lumas|85560||1hj|wn||dt
+Azureva Vendée Océan|cp|||304 route du Bouil Le Bouil|85560||1nq|kn||dt
+Le Cottage Boisé|cp|||La Michenotière Route d'Angles|85560||1od|z4||dt
+Azureva Côte de Lumière|vv|||Les Conches Impasse de la Pointe du Fief|85560||1gj|y6||dt
+Centre de vacances Vendéole|ac|||La Casse de la Bonne Femme|85560||1dk|128||dt
+Au Vent des Marais|cp|||RD 70 Route d'Angles|85560||1li|1de||dt
+Flower Camping Les Dunes|cp|||Les Conches Avenue du Docteur Joussemet|85560||1g9|z0||dt
+Manusurf House|ac|||Les Conches 769 avenue du Docteur Joussemet|85560||1g9|x9||dt
+Camping Club Les Brunelles 5* - MS Vacances|cp|||Chemin de la Parée Le Bouil|85560||1nk|m3||dt
+Hôtel du Rocher|h|||Le Rocher 1375 avenue du Docteur Mathevet|85560||1kc|pg||dt
+L'intimiste|mh|||Chemin de la Bordelière|85560||1q7|lw||dt
+Mme Devaux|mh|||6 rue Jeanne d'Arc|85560||1qa|v4||dt

@@ -1,4 +1,5 @@
 @f22222|48.5|-3.1|fr|Plouha
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Jeanine Bourvic|mh|||4|22580||1fp|1i3|o
 Les Gîtes Du Goëlo|mh||||22580||1b2|1h0|o
 Ar baradozic|ch|||Route du Vieux Bréhec 31|22580||1po|15k|mo
@@ -6,3 +7,8 @@ Camping Domaine de Keravel|cp|1||La Trinité|22580||1h1|1i1|m
 Camping le Varquez Sur-Mer|cp|3||5 route de la Corniche|22580||1oz|14p|m
 Camping les Tamaris|cp|2||Vieux Bréhec|22580||1pg|15l|m
 gites de Brehec|ch|||Route de la Corniche 24|22580||1pk|15e|mo
+Camping Les Tamaris|cp|2||26 Route du Vieux Bréhec 26 Route du Vieux Brehec|22580||1pp|168||dt
+Bill et Helen Mc Lachlan|mh|||7 rue des Islandais|22580||1eq|1e6||dt
+Yves et Françoise Disquay|mh|||5 bis rue de Kérivois|22580||1cv|1an||dt
+Aire Naturelle de Kérégal|cp|||8, Kérégal|22580||1ai|1ks||dt
+Chambre d'hôtes "la Ravigote"|mh|||5 place Foch|22580||1d1|1bd||dt

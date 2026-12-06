@@ -1,12 +1,16 @@
 @f84003|43.7|5.2|fr|Apt
-Hôtel Castel Luberon|h|3|97|1526 AVENUE DE VITON|84400||1e6|1nn
-Hôtel First Inn|h|2|60|523 Voie Domitienne|84400||1du|1fn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Castel Luberon|h|3|97|1526 AVENUE DE VITON|84400||1e6|1nn|
+Hôtel First Inn|h|2|60|523 Voie Domitienne|84400||1du|1fn|
 Hôtel le Manoir|h|3|20|Quartier salignan|84400|||
-L'aptois Hôtel|h|2|19|289 cours Lauze de Perret|84400||1ct|1jk
+L'aptois Hôtel|h|2|19|289 cours Lauze de Perret|84400||1ct|1jk|
 Hôtel Restaurant Carina|h|2|13|Quartier Salignan|84400|||
 Luberon l'Hôtel|h|3|13|785 avenue victor hugo|84400||1e3|1fb
-Hôtel Restaurant le Palais|h|2|9|24 Place Gabriel Péri|84400||1cw|1i3
-Hôtel Sainte Anne|h|3|7|62 place du Faubourg du Ballet|84400||1dc|1ht
+Hôtel Restaurant le Palais|h|2|9|24 Place Gabriel Péri|84400||1cw|1i3|
+Hôtel Sainte Anne|h|3|7|62 place du Faubourg du Ballet|84400||1dc|1ht|
 Camping la Clé des Champs|cp|2||1392 chemin des Abayers|84400||1hw|1l0|m
 Camping le Luberon|cp|4||Avenue de saignon|84400||1bx|1l2|m
 Camping les Cèdres|cp|2||63 Impasse de la Fantaisie|84400||1dd|1km|m
+Hôtel Restaurant Le Carina|h|2||398 Quartier Salignan - Le Chêne D201|84400||1f4|170||dt
+Camping Le Luberon|cp|4||D48 2295 A, Avenue de Saignon|84400||1a8|1n3||dt
+Hôtel Restaurant Le Manoir|h|3||Quartier Salignan 530 RD 201|84400||1f2|16q||dt

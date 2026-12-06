@@ -1,3 +1,6 @@
 @f85065|46.7|-1.4|fr|Chavagnes-en-Paillers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Domaine du Bocage|h|2|16|Rue de l'Espérance|85250||1ha|14g
-Gîte des 7 Merlettes|mh||||85250||18g|14e|o
+Gîte des 7 Merlettes|ap||||85250||18g|14e|o
+Chambre d'hôtes Chez Pierre et Guiguitte|mh|||17 Benaston|85250||1e5|10a||dt
+Chambres d'hôtes La Passerelle|mh|||293 rue Jacques Bousseau|85250||1ia|15r||dt

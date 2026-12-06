@@ -1,16 +1,17 @@
 @f33394|44.7|-0.3|fr|Saint-Émilion
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Bordeaux Saint-Émilion|h|3|56|Route de Castillon|33330||1gl|un
 Château Hôtel Grand Barrail|h|5|46|Route de Libourne|33330||1li|wa
 Hôtel au Logis des Remparts|h|3|20|18/22 rue Guadet|33330||1hv|14a
 Auberge de la Commanderie|h|3|17|2 rue porte brunet|33330||1ht|14a
-Hôtel de Pavie|h|5|17|5 place du clocher|33330||1hq|13u
-Hotel Logis de la Cadene|h|4|12|3 PLACE DU MARCHE AU BOIS|33330||1hr|142
+Hôtel de Pavie|h|5|17|5 place du clocher|33330||1hq|13u|
+Hotel Logis de la Cadene|h|4|12|3 PLACE DU MARCHE AU BOIS|33330||1hr|142|
 Hôtel la Villa des Vignes|h|4|11|88 ROUTE DE VILLEMAURINE|33330||1ib|14m
-Badon Boutique Hôtel|h|4|7|8 Rue de la Porte Bouqueyre|33330||1ha|141
+Badon Boutique Hôtel|h|4|7|8 Rue de la Porte Bouqueyre|33330||1ha|141|
 Hôtel Porte Brunet|h|4|6|3 BIS RUE DE LA PORTE BRUNET|33330||1hq|149
 La Maison Colline|mh||3||33330||1hk|148|o
 Château la Roseraie|mh||||33330||1nm|15q|o
-Château • Les Joualles de Cormeil-Figeac|mh|||Cormeil 3|33330||1l7|ui|o
+Château • Les Joualles de Cormeil-Figeac|ah|||Cormeil 3|33330||1l7|ui|o
 Hôtel du palais cardinal|h|3|||33330||1ib|147|o
 La Fleur Picon|mh||||33330||1me|111|o
 La Gomerie|mh||||33330||1km|zf|o
@@ -20,3 +21,6 @@ Pavillon Villemaurine|h||||33330||1ij|14q|o
 Camping Yelloh ! Village Saint-Émilion|cp|4||2 LIEU-DIT LES COMBES|33330||||m
 Hôtel (nom non renseigné)|h||||33330||1hl|13t|mo
 La Maison d'Adèle|ch||||33330||1lc|138|mo
+Camping Yelloh ! Village - Saint-Emilion|cp|4||2 lieu-dit Les Combes|33330||1oa|181||dt
+Chambre d'hôtes du Château Grand Corbin|mh|||2194 Route des Cabanes|33330||1p6|104||dt
+Château Alto Cormeil|mh|||1011 Route de Magnan|33330||1lk|tv||dt

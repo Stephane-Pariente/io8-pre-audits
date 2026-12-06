@@ -1,4 +1,6 @@
 @f18205|47.0|2.2|fr|Saint-Doulchard
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Bourges Nord Saint-Doulchard|h|3|46|Le détour du Pavé|18230||xw|1ai
 The Original Access Hôtel Bourges Nord|h|2|37|Le détour du pavé|18230||xw|1ai
-Anais Hotel|h|3|30|60 rue de malitorne|18230||tb|1e5
+Anais Hotel|h|3|30|60 rue de malitorne|18230||tb|1e5|
+Hôtel Campanile|h|3||Le Détour du Pavé|18230||re|1a2||dt

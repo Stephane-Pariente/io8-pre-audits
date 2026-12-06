@@ -1,17 +1,18 @@
 @f76711|49.9|1.2|fr|Le Tréport
-Résidence Goelia le Phare|rt|4|96|1 QUAI DE LA REPUBLIQUES|76470||18o|1ct
-Hôtel de Calais|h|2|45|1 rue de la Commune de Paris|76470||18j|1bz
-Hôtel Villa Marine|h|3|39|1 place Pierre Semard|76470||193|1cx
-Hôtel le Saint-Yves|h|3|25|7 quai Albert Cauet, place Pierre Semard|76470||194|1d5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goelia le Phare|rt|4|96|1 QUAI DE LA REPUBLIQUES|76470||18o|1ct|
+Hôtel de Calais|h|2|45|1 rue de la Commune de Paris|76470||18j|1bz|
+Hôtel Villa Marine|h|3|39|1 place Pierre Semard|76470||193|1cx|
+Hôtel le Saint-Yves|h|3|25|7 quai Albert Cauet, place Pierre Semard|76470||194|1d5|
 Gite "Notre Rêve"|mh||||76470||17r|1bs|o
 Le Goût du Large|h||||76470||18t|1bg|o
 Le Maritim'|h||||76470||18b|1e9|o
 Le Richelieu|h||||76470||192|1bb|o
-O2 Horizon|h||||76470||17z|1ax|o
+O2 Horizon|ap|3|||76470||17z|1ax|o
 Résidence Cap Cod|mh||||76470||18o|1bs|o
 Résidence seniors Domitys La Palangre|h||||76470||183|1eu|o
 Villa Les hublots|mh||||76470||184|1az|o
-Villa Suzanne|mh||||76470||18k|1bj|o
+Villa Suzanne|ap||||76470||18k|1bj|o
 Voiles et terrasses|mh||||76470||18d|1dr|o
 Appartement touristique (nom non renseigné)|ap||||76470||17n|1fd|mo
 Camping Municipal les Boucaniers|cp|3||4 rue pierre mendès France|76470||17w|1gg|m
@@ -19,3 +20,7 @@ Camping du Golf|cp|2||102 route de dieppe|76470||165|1aj|m
 L'imprévu|ch||||76470||17n|1fe|mo
 Les Ramiers|ch||||76470||18t|1aq|mo
 Maison d'hôtes (nom non renseigné)|mh||||76470||18e|1cz|mo
+Chez Isa et Wul|mh|||100 Route de Dieppe|76470||167|1am||dt
+Au Clos Carnot|mh|||25 Quai Sadi Carnot|76470||18d|1da||dt
+Hôtel O Bout du Quai|h|||1 Avenue des Canadiens|76470||18b|1ea||dt
+Les Lierres|mh|||4 rue saint michel|76470||18a|1br||dt

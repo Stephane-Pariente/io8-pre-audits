@@ -1,4 +1,9 @@
 @f48017|44.3|3.0|fr|Banassac-Canilhac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Calice du Gévaudan|h|3|28|La mothe|48500||13o|1iw
 Hôtel les 2 Rives|h|3|28|La mothe|48500||13o|1iw
-Hôtel Éco Banassac|h|2|28|6 montée de Pissa Lèbre|48500||123|1im
+Hôtel Éco Banassac|h|2|28|6 montée de Pissa Lèbre|48500||123|1im|
+LE CASCADOU|mh|||8 Pratnau - Rives|48500||121|1bd||dt
+LE CALICE DU GEVAUDAN|h|3||2 MONTEE DE PISSA LEBRE A75  SORTIE 40|48500||12b|1ip||dt
+LES 2 RIVES|h|||1 LA MOTHE|48500||131|1iz||dt
+CAMPING LES GALETS|cp|||La Mothe|48500||135|1ik||dt

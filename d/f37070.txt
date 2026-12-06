@@ -1,6 +1,7 @@
 @f37070|47.2|0.9|fr|Chenonceaux
-Auberge du Bon Laboureur|h|5|27|6 rue du Docteur Bretonneau|37150||10q|1a7
-Hôtel la Roseraie|h|3|23|7 rue docteur bretonneau|37150||10m|1ae
-Hôtel le Relais Chenonceaux|h|2|20|10 rue du docteur bretonneau|37150||10l|1af
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge du Bon Laboureur|h|5|27|6 rue du Docteur Bretonneau|37150||10q|1a7|
+Hôtel la Roseraie|h|3|23|7 rue docteur bretonneau|37150||10m|1ae|
+Hôtel le Relais Chenonceaux|h|2|20|10 rue du docteur bretonneau|37150||10l|1af|
 Clos Mony|mh||||37150||110|1b6|o
 Hostel du Roy|h|2|||37150||10j|1ah|o

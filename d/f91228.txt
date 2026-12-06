@@ -1,10 +1,12 @@
 @f91228|48.5|2.3|fr|Évry-Courcouronnes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Évry-Courcouronnes|h|4|177|3 rue de la Mare Neuve|91000||12i|yx
-Résidence Residhome Paris Evry|rt|4|149|1 rue Ambroise Croizat|91000||yr|z8
-Hôtel ibis Styles Évry Cathédrale|h|3|110|52 boulevard des Coquibus|91000||yo|zz
+Résidence Residhome Paris Evry|rt|4|149|1 rue Ambroise Croizat|91000||yr|z8|
+Hôtel ibis Styles Évry Cathédrale|h|3|110|52 boulevard des Coquibus|91000||yo|zz|
 Résidence Montempô Evry|rt|1|93|16 cours Blaise Pascal|91000||zh|109
-Hôtel ibis Évry-Courcouronnes|h|3|90|1 avenue du Lac|91080||x9|xn
+Hôtel ibis Évry-Courcouronnes|h|3|90|1 avenue du Lac|91080||x9|xn|
 Novotel Evry Courcouronnes|h|4|217|Rue de la Mare Neuve 3|91080||wb|ye|o
 Class'Eco|h||||91000||xt|159|o
 Goélia|h||||91080||109|yi|o
 Marquise Barbot|mh|||Avenue de Beauvoir 7|91000||zo|17z|o
+Formule 1 Evry A6|h|1||Rue Alcide de Gaspéri ZAC Le Bois Briard Courcouronnes|91080||w5|yi||dt

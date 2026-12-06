@@ -1,2 +1,5 @@
 @f72336|47.7|-0.5|fr|Solesmes
-Grand Hôtel de Solesmes|h|3|27|16 place Dom Guéranger|72300||162|1is
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel de Solesmes|h|3|27|16 place Dom Guéranger|72300||162|1is|
+Le Fresne|mh|||Le Fresne|72300||157|1uq||dt
+Domaine de SOL'M|ac|||26 route de Beaucé|72300||17c|1mo||dt

@@ -1,7 +1,8 @@
 @f73187|45.4|6.3|fr|La Léchère
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Radiana|h|3|110|Parc Thermal|73260|||
 Hôtel la Cabrière|h|2|40|Château Feuillet|73260|||
-Résidence Rive Droite|rt|3|38|Village 92|73260||wx|1fa
+Résidence Rive Droite|rt|3|38|Village 92|73260||wx|1fa|
 Hôtel la Darentasia|h|2|29|Rue des thermes|73260||w0|1f5
 Résidence le Beauregard|rt|3|29|Station de Doucy|73260||su|18t
 Résidence la Duit|rt|3|27|Station de Doucy|73260||su|18t
@@ -11,7 +12,7 @@ Gîte auberge de la vallée de l'eau rousse|mh||||73260||xx|170|o
 Gîte de la Lauzière|mh||||73260||k8|vt|o
 Hôtel du Grand Pic|h|2|||73260||lu|x5|o
 Petit Coeur - La Léchère les Bains|h||||73260||xk|1f8|o
-Radiana Hotel Restaurant & Spa|h|||Chemin des Marronniers 309|73260||wl|1em|o
+Radiana Hotel Restaurant & Spa|h|3||Chemin des Marronniers 309|73260||wl|1em|o
 Village Club Miléade Valmorel-Doucy|h||||73260||rn|16q|o
 CCAS Doucy|ap||||73260||ra|171|mo
 Chalet Fiu|ch||||73260||qz|164|mo
@@ -24,3 +25,5 @@ Residence Beauregard - Vacancéole|ap||||73260||r6|16z|mo
 Résidence La Duit - Vacancéole|ap||||73260||r3|16x|mo
 Village Club Miléade de Valmorel Doucy|vv|3||L'eau Rousse|73260||wn|16p|m
 Village de Vacances Vtf les Carlines|vv|3||VTF Les Carlines|73260||qr|16j|m
+Hôtel La Darentasia|h|2||600 Rue des thermes|73260||vt|1f7||dt
+Hôtel-restaurant La Cabrière|h|2||Châteaufeuillet|73260||xm|1f7||dt

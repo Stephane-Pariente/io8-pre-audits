@@ -1,12 +1,15 @@
 @f39510|46.2|5.7|fr|Septmoncel les Molunes
-Hôtel le Pré Fillet|h|3|15|Lieu-dit le Pré Fillet|39310||11f|1j7
-Ch’tit Jura|mh||5||39310||12j|1gf|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Pré Fillet|h|3|15|Lieu-dit le Pré Fillet|39310||11f|1j7|
+Ch’tit Jura|ap|2|5||39310||12j|1gf|o
 Au Coeur du Lapidaire|mh||2|Route de Montépile 329|39310||198|1ls|o
 Gîte Agnès Clavières|mh||||39310||1g4|1u9|o
 Gîte La Vie Neuve|ah||||39310||14a|1q3|o
 Hôtel Gruet|h||||39310||1as|1yx|o
 Hôtel Le Trappeur|h||||39310||19r|1wl|o
-Nature à Tret les Crêts|mh|||Le Manon|39310||19q|203|o
+Nature à Tret les Crêts|ac|||Le Manon|39310||19q|203|o
 L'étincelle du Manon|ch|||Route du Manon|39310||1ak|214|mo
 La Trace|ap|||Route du Manon|39310||1am|21f|mo
 Les Étoiles de Bevy|ap||||39310||199|1qo|mo
+Aux Brimbelles|mh|||Lieu-dit le Manon Route de Septmoncel|39310||1b7|1yi||dt
+Auberge Chantemerle|ac|||Chemin de Chantemerle|39310||1d8|1nb||dt

@@ -1,29 +1,47 @@
 @f79191|46.2|-0.6|fr|Niort
-Résidence Appart'city Niort Centre|rt|3|104|13 avenue de Paris|79000||yj|13s
-Hôtel Mercure Niort Marais Poitevin|h|4|99|27 rue de la Terraudière|79000||ye|14o
-B&B Hotel Niort Marais Poitevin|h|2|75|4 rue Jean-Baptiste Berlier|79000||12n|1f6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city Niort Centre|rt|3|104|13 avenue de Paris|79000||yj|13s|
+Hôtel Mercure Niort Marais Poitevin|h|4|99|27 rue de la Terraudière|79000||ye|14o|
+B&B Hotel Niort Marais Poitevin|h|2|75|4 rue Jean-Baptiste Berlier|79000||12n|1f6|
 B&B Hotel Niort Marais Poitevin Sud|h|3|68|260 avenue de La Rochelle|79000||u6|w9
 Hôtel ibis Niort Est Mendes France|h|3|65|600 avenue de Paris|79000||12r|1im
-Hôtel Première Classe Niort|h|1|61|26 rue Condercet|79000||12p|1je
-Hôtel Kyriad Niort Espace Mendès-France|h|3|50|25 rue Condorcet|79000||12p|1jc
-Best Western Hôtel de la Brèche|h|4|49|9 Avenue Jacques Bujault|79000||xz|131
-Hôtel du Parc|h|3|49|96 avenue de Paris|79000||z0|153
+Hôtel Première Classe Niort|h|1|61|26 rue Condercet|79000||12p|1je|
+Hôtel Kyriad Niort Espace Mendès-France|h|3|50|25 rue Condorcet|79000||12p|1jc|
+Best Western Hôtel de la Brèche|h|4|49|9 Avenue Jacques Bujault|79000||xz|131|
+Hôtel du Parc|h|3|49|96 avenue de Paris|79000||z0|153|
 Grand Hôtel Niort Centre|h|3|44|32-34 avenue de Paris|79000||zx|17l
-Résidence Smart Appart Niort|rt|3|39|36 RUE DE LA GARE|79000||xh|137
-Hôtel du Moulin|h|3|36|27 rue de l'Espingole|79000||ye|10p
-Hôtel Moka|h|3|33|84 rue de la Gare|79000||xc|13u
+Résidence Smart Appart Niort|rt|3|39|36 RUE DE LA GARE|79000||xh|137|
+Hôtel du Moulin|h|3|36|27 rue de l'Espingole|79000||ye|10p|
+Hôtel Moka|h|3|33|84 rue de la Gare|79000||xc|13u|
 Hôtel Atoll|h|3|32|447 avenue de Paris|79000||11t|1cz
 Hôtel The Originals Boutique Niort la Grange|h|3|29|113 rue de l'Aérodrome|79000||x4|1g0
-France Hôtel Niort|h|2|22|8 rue des cordeliers|79000||yb|12q
-Hôtel Particulier la Chamoiserie|h|3|16|10 rue de l'Espingole|79000||yd|10t
-Hôtel la Marmotte|h|2|12|106 rue de la gare|79000||x9|143
-Hôtel le Central|h|2|11|38 Rue du 24 Février|79000||xn|129
-Appart à Niort|h|||Venelle du Levant 4|79000||zn|150|o
+France Hôtel Niort|h|2|22|8 rue des cordeliers|79000||yb|12q|
+Hôtel Particulier la Chamoiserie|h|3|16|10 rue de l'Espingole|79000||yd|10t|
+Hôtel la Marmotte|h|2|12|106 rue de la gare|79000||x9|143|
+Hôtel le Central|h|2|11|38 Rue du 24 Février|79000||xn|129|
+Appart à Niort|ap|||Venelle du Levant 4|79000||zn|150|o
 B&B Hotel|h||||79000||u8|w7|o
 B&B Hôtel|h|||Rue Jean Baptiste Berlier 4|79000||12p|1f4|o
 Hôtel de L'Univers|h||||79000||xb|14a|o
-Ibis|h||||79000||12k|1i5|o
+Ibis|h|3|||79000||12k|1i5|o
 La Magnolière|mh||||79000||yu|om|o
 La Maison 19|mh|||Avenue de Limoges 19|79000||xs|14a|o
-Maison la Porte Rouge|mh||||79000||x2|109|o
+Maison la Porte Rouge|ap|3|||79000||x2|109|o
 Vents d'Ouest|mh|||Rue du Rempart 71|79000||z8|13a|o
+Le Citylodge - résidence de tourisme|vv|||19 rue du Galuchet|79000||ym|uz||dt
+B&B Hôtel Niort Sud Venise Verte|h|3||260 avenue de La Rochelle|79000||u8|w9||dt
+L'horizon|mh|||11 quai de Belle-Île|79000||yr|zl||dt
+Hôtel Atoll|h|3||447 avenue de Paris|79000||11z|1d0||dt
+Logis de Sèvres|mh|||9 rue de Fontenay|79000||zi|10t||dt
+Hôtel "La Grange"|h|3||113 rue de l'Aérodrome|79000||xo|1g8||dt
+Chambre d'hôtes (n° 7460)|mh|||12 rue Crémeau|79000||zb|12k||dt
+Mazette ! Le Château|mh|||Surimeau 3 rue du Bas-Surimeau|79000||17q|138||dt
+L'Hôtel Particulier du 12|mh|||12 place Saint-Jean|79000||xo|11h||dt
+Chambre "Au Fil de l'Eau"|mh|||18 bis rue du Comporté|79000||zh|xd||dt
+Restaurant "Boizé"|h|||27 rue de la Terraudière Hôtel Mercure Niort Marais Poitevin|79000||yf|14p||dt
+Chambres d'hôtes à Niort (00171)|mh|||335 avenue de Paris|79000||10h|18r||dt
+Chambre d'hôtes à Niort (517)|mh|||23 rue de la Règle|79000||zr|nu||dt
+Chambres d'hôtes à Niort (00179)|mh|||35 rue Saint-Jean|79000||yg|121||dt
+L'Angély|mh|||26 avenue Saint-Jean d'Angély|79000||xe|11b||dt
+Les Logis d'Eglantine : salle de réception et gîtes|ac|||65 rue du Moulin d'Âne|79000||16a|12w||dt
+Colette Hôtel|h|||22 Rue Mazagran|79000||xa|149||dt

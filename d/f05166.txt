@@ -1,5 +1,7 @@
 @f05166|44.3|5.6|fr|Serres
-Hôtel Fifi Moulin|h|3|9|13 Rue Varanfrain|05700||zm|vx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Fifi Moulin|h|3|9|13 Rue Varanfrain|05700||zm|vx|
 Hôtel des Alpes|h|2|||05700||zz|wo|o
 Hôtel du Nord|h||||05700||103|wn|o
 Camping Domaine des 2 Soleils|cp|4||Chemin du Sacre|05700||xj|yq|m
+Le Cheval Blanc|mh|||La Gineste 1996 route de Laragne|05700||ut|zi||dt

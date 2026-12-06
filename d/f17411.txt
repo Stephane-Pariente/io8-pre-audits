@@ -1,15 +1,16 @@
 @f17411|45.7|-1.4|fr|Saint-Trojan-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Bel Hôtel Oléron Thalasso & Spa – MGallery Collection|h|4|104|Avenue du Débarquement|17180|||
 Hôtel Restaurant Mer et Forêt|h|3|43|16 Boulevard PIERRE WIEHN|17370||11y|1ik
-Hôtel les Cleunes Oléron|h|3|41|25 boulevard de la plage|17370||12l|1ir
-Hôtel le Homard Bleu|h|3|23|10 boulevard Félix Faure|17370||10w|1k2
+Hôtel les Cleunes Oléron|h|3|41|25 boulevard de la plage|17370||12l|1ir|
+Hôtel le Homard Bleu|h|3|23|10 boulevard Félix Faure|17370||10w|1k2|
 Hôtel l'Albatros|h|4|21|Plage du soleil|17370||11h|1jj
 Hôtel le Coureau|h|2|12|88 rue de la République|17370||13m|1h3
 Hôtel le Nautile|h|3|10|21 allée des mimosas|17370||zv|1ix
 Hôtel les Pins|h|3|9|Place du maréchal leclerc|17370||zu|1j7
 Hôtel de la Paix|h||||17370||131|1hr|o
-L'Albatros|h||||17370||zn|1k2|o
-Les pins|h||||17370||12r|1hx|o
+L'Albatros|h|4|||17370||zn|1k2|o
+Les pins|h|3|||17370||12r|1hx|o
 Saint Tro'|h||||17370||13x|1gu|o
 Camping Flower Monplaisir|cp|4||8 rue des Bris|17370||11a|1fz|m
 Camping Huttopia Oléron les Pins|cp|3||11 avenue des Bris|17370||10g|1fo|m
@@ -17,3 +18,5 @@ Camping St-Tro'park|cp|4||36 avenue des bris|17370||zx|1f3|m
 Camping les Bris|cp|3||70 Boulevard de Gatseau|17370||y1|1et|m
 Le Grand Air|vv|3||1 Allée Monplaisir|17370||10x|1f2|m
 Village de Vacances pour Tous International les Bris|vv|3||70 Boulevard de Gatseau|17370||y1|1et|m
+Bel Hôtel Oléron – Thalasso & Spa - MGallery|h|4||Plage de Gatseau 31, Avenue du débarquement|17370||vp|1en||dt
+Flower Camping Monplaisir|cp|4||8 avenue des Bris|17370||10w|1fm||dt

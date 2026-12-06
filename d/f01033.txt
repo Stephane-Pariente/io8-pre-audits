@@ -1,9 +1,11 @@
 @f01033|46.0|5.6|fr|Valserhône
-Hôtel Kyriad Bellegarde Genève|h|3|48|35 Avenue Du Maréchal Leclerc|01200||wh|1md
-Hôtel Hermance|h|2|22|19 rue Joseph Bertola|01200||ua|1qf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Bellegarde Genève|h|3|48|35 Avenue Du Maréchal Leclerc|01200||wh|1md|
+Hôtel Hermance|h|2|22|19 rue Joseph Bertola|01200||ua|1qf|
 Hôtel Marinet|h|2|15|369 rue du Bugey|01200||vw|1ey
 Residence Domaine Pre-Jeantet|rt|3|2|588 CHEMIN DE L'HERMETTE|01200||12m|1e6
 Le Catray|mh||||01200||v5|17n|o
 Le Sorgia|h||||01200||ys|1sh|o
 Touring Hotel|h|||Avenue de la Gare 15|01200||ul|1ql|o
 Chalet de Varambon|ch||||01200||15q|1yi|mo
+Hôtel Marinet|h|2||Vouvray Châtillon-en-Michaille 369 rue du Bugey|01200||w8|1f8||dt

@@ -1,7 +1,15 @@
 @f68329|47.9|6.9|fr|Stosswihr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Chalet|h|2|9|Col de la schlucht|68140||18l|13f
 Auberge de Schantzwasen|mh||||68140||1di|183|o
 Centre de vacances|ah||||68140||12o|1fr|o
 Ferme-Auberge Les Trois Fours|mh||||68140||16l|yl|o
-Le Schallern|mh|||Gaschney|68380||127|12x|o
-Les Sources|ah||||68140||19p|16t|o
+Le Schallern|h|||Gaschney|68380||127|12x|o
+Les Sources|vv||||68140||19p|16t|o
+Chambre d'hôtes "Sattel" de M. Heinrich Paul|mh|||35 Grand Rue|68140||168|1m0||dt
+Chalet refuge des Trois Fours|ac|||Route des Crêtes|68140||165|x5||dt
+Chambres d'hôtes de Mme et M. Heck|mh|||65 Route de la Schlucht|68140||161|1lq||dt
+Centre la Roche|vv|||Huttelbach|68140||16o|1nn||dt
+Refuge du Schupferen|ac|||Le Tanet|68140||1d5|15u||dt
+Hôtel-Restaurant la Maison|h|||Col de la Schlucht|68140||19f|yb||dt
+Refuge du Schantzwasen|ac||||68140||16v|1kt||dt

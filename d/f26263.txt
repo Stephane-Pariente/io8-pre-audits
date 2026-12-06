@@ -1,4 +1,6 @@
 @f26263|44.0|5.3|fr|Reilhanette
-Hôtel l'Oustau de la Font|h|3|6|Le Village|26570||1an|xd
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Oustau de la Font|h|3|6|Le Village|26570||1an|xd|
 Gite d'étape Relais équestre|mh||||26570||1e2|xo|o
 Mas de la Pauze|mh|||Route Vallée du Toulourenc 2075|26570||1c5|tl|o
+Mas de la Pauze|mh|||2075 route de la vallée du Toulourenc|26570||1cl|sx||dt

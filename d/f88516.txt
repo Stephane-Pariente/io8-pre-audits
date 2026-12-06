@@ -1,7 +1,8 @@
 @f88516|48.1|5.8|fr|Vittel
-Hôtel Popinns d'Angleterre|h|3|37|162 rue de Charmey|88800||sh|135
-Hôtel Providence|h|2|35|125 avenue de Châtillon|88800||sw|134
-Hôtel Mercure Vittel|h|4|30|158 avenue Bouloumie|88800||t0|13j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Popinns d'Angleterre|h|3|37|162 rue de Charmey|88800||sh|135|
+Hôtel Providence|h|2|35|125 avenue de Châtillon|88800||sw|134|
+Hôtel Mercure Vittel|h|4|30|158 avenue Bouloumie|88800||t0|13j|
 Club Med Les Curtilles|h|||179|88800||sz|13g|o
 Grand Hôtel|h||||88800||tm|137|o
 Hôtel Bar Restaurant Le Relais des Sources|h|||829|88800||qr|11d|o
@@ -10,3 +11,5 @@ Hôtel Restaurant le Chalet Vitellius|h|2||70|88800||ro|13r|o
 Moyret Michel et Agnès|mh|||58|88800||r8|168|o
 Camping de Vittel|cp|3||270 rue Claude Boissot|88800||tx|175|m
 Village de Vacances Club Med Vittel Ermitage|vv|4||Avenue Gilbert Trigano|88800||us|15c|m
+Vit tel ta nature|pr|||Forêt Parc route de Contrexéville|88800||nu|y8||dt
+Les Villas du Parc|mh|||38 avenue du Casino Les Villas du Parc|88800||t5|13j||dt

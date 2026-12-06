@@ -1,7 +1,8 @@
 @f33203|45.0|-1.2|fr|Hourtin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys du Port|rt|3|112|Place du Port|33990||1a8|zp
 Résidence Odalys du Petit Pont|rt|3|79|Impasse du petit pont|33990||1f6|wt
-Hôtel les Pins|h|2|18|22 rue de Mauricet|33990||1hs|yr
+Hôtel les Pins|h|2|18|22 rue de Mauricet|33990||1hs|yr|
 Hôtel Bar Restaurant d'Hourtin|h|3|16|17 place de l'église|33990||1fl|138
 Camping Domaine la Résinière|cp|4||100 avenue du Lac|33990||1ed|xz|m
 Camping L Oree du Bois|cp|4||120 rue d'Aquitaine|33990||1bx|14s|m
@@ -15,3 +16,6 @@ Camping les Écureuils|cp|3||Route des lacs|33990||||m
 Chalet (nom non renseigné)|ch||||33990||1eu|w8|mo
 Parc Nature et Océan|ch||||33990||1hs|wt|mo
 Résidence-Club Odalys du Port|ap|||Place du Port|33990||1eo|vy|mo
+Camping de la Côte d'Argent|cp|5||134 route de Contaut|33990||1py|9u||dt
+Camping l'Acacia - Aire naturelle|cp|||182 lieu-dit Sainte-Hélène Route de Carcans|33990||11m|11v||dt
+Camping Le Bon Coin|cp|3||52 rue des Coudifles|33990||1ev|16r||dt

@@ -1,31 +1,45 @@
 @f03310|46.0|3.3|fr|Vichy
-Hôtel les Célestins|h|5|129|111 boulevard des Etats-Unis|03200||yz|wk
-Hôtel ibis Vichy|h|3|106|1 avenue Victoria|03200||zi|xe
-Hôtel Mercure Vichy|h|4|78|1 Avenue Thermale|03200||z9|x1
-Hôtel The Originals Boutique Vichy les Nations|h|3|61|13 boulevard de Russie|03200||xv|x3
-Brit Hôtel de Grignan Vichy|h|4|59|7 place Sévigné|03200||xo|xi
-Résidence les Dômes|rt|4|48|130 Boulevard des États-Unis|03200||za|wv
-Hôtel ibis Styles Vichy Centre|h|3|45|11 AVENUE PIERRE COULON|03200||zl|wf
-Residence Callou|rt|3|44|1 Avenue Victoria|03200||zi|xe
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Célestins|h|5|129|111 boulevard des Etats-Unis|03200||yz|wk|
+Hôtel ibis Vichy|h|3|106|1 avenue Victoria|03200||zi|xe|
+Hôtel Mercure Vichy|h|4|78|1 Avenue Thermale|03200||z9|x1|
+Hôtel The Originals Boutique Vichy les Nations|h|3|61|13 boulevard de Russie|03200||xv|x3|
+Brit Hôtel de Grignan Vichy|h|4|59|7 place Sévigné|03200||xo|xi|
+Résidence les Dômes|rt|4|48|130 Boulevard des États-Unis|03200||za|wv|
+Hôtel ibis Styles Vichy Centre|h|3|45|11 AVENUE PIERRE COULON|03200||zl|wf|
+Residence Callou|rt|3|44|1 Avenue Victoria|03200||zi|xe|
 Hôtel Moderne|h|2|37|8 Rue du docteur Max Durand Fardel|03200||z8|xk
-Flore Hôtel & Jardin The Originals Relais|h|3|34|129 boulevard des Etats Unis|03200||zf|wp
-Hotel Kyriad Vichy|h|3|31|6 AVENUE PRESIDENT DOUMER|03200||yb|y8
+Flore Hôtel & Jardin The Originals Relais|h|3|34|129 boulevard des Etats Unis|03200||zf|wp|
+Hotel Kyriad Vichy|h|3|31|6 AVENUE PRESIDENT DOUMER|03200||yb|y8|
 Hôtel de Naples|h|2|28|22 Rue de Paris|03200||z3|yt
-The Originals City Hotel Harys|h|3|28|84 RUE DE PARIS|03200||z5|z5
-Hôtel le Patio Vichy|h|2|25|8 rue de Paris|03200||z1|yh
-Hôtel Arverna|h|3|23|12 rue Desbrest|03200||zb|yk
-Hôtel Trianon|h|2|20|9 rue Desbrest|03200||za|yj
+The Originals City Hotel Harys|h|3|28|84 RUE DE PARIS|03200||z5|z5|
+Hôtel le Patio Vichy|h|2|25|8 rue de Paris|03200||z1|yh|
+Hôtel Arverna|h|3|23|12 rue Desbrest|03200||zb|yk|
+Hôtel Trianon|h|2|20|9 rue Desbrest|03200||za|yj|
 Hôtel de Biarritz|h|3|19|3 rue Grangier|03200||yj|yj
-Hôtel le Pavillon d'Enghien|h|3|19|32 RUE CALLOU|03200||zm|ws
-Hôtel California|h|2|17|27 rue Jean Jaurès|03200||zr|y7
-Sas Hotel Belle Etoile Vichy|h|2|14|11 AVENUE ARISITIDE BRIAND|03200||xo|x7
-Hotel Ariane|h|2|12|46 RUE BEAUPARLANT|03200||zk|yq
-Hôtel la Maison Decoret|h|4|5|15 rue du parc|03200||yl|x3
+Hôtel le Pavillon d'Enghien|h|3|19|32 RUE CALLOU|03200||zm|ws|
+Hôtel California|h|2|17|27 rue Jean Jaurès|03200||zr|y7|
+Sas Hotel Belle Etoile Vichy|h|2|14|11 AVENUE ARISITIDE BRIAND|03200||xo|x7|
+Hotel Ariane|h|2|12|46 RUE BEAUPARLANT|03200||zk|yq|
+Hôtel la Maison Decoret|h|4|5|15 rue du parc|03200||yl|x3|
 Aletti Palace|h|4|||03200||y8|wz|o
 Hôtel Riviera|h|2|||03200||z8|xo|o
 Midland Hotel|h|3|||03200||z7|xp|o
 Tiffany|h|||Avenue du Président Doumer 59|03200||z5|zw|o
 Carlton|ap||||03200||yv|xj|mo
 L'Escale Vichy|ch|3|||03200||ys|11c|mo
-Le Lucerne|ch||||03200||z9|xq|mo
+Le Lucerne|ch|2|||03200||z9|xq|mo
 Les Victoires|ch|4|||03200||xp|ye|mo
+Vichy Résidencia|ac|||5 square Albert 1er|03200||xm|xd||dt
+Villa Prince d'Annam|mh|||14 rue des Sources|03200||zu|wm||dt
+Nice et Bristol - Résidence services Seniors|ac|||10 rue Georges Clémenceau|03200||yi|y1||dt
+Les Sources Callou|ac|||3 rue Louis Blanc|03200||zp|wt||dt
+Le Jardin des Thermes|mh|||10 rue Rambert|03200||zj|wl||dt
+Villa Vichéia|ac|||14-16 rue Chomel|03200||zv|x1||dt
+Résidence Aristide Briand|ac|||8 avenue Aristide Briand|03200||xr|xe||dt
+Nivelon Hôtel-Appart|h|||28-30 rue Germot|03200||10n|xj||dt
+Les Sources Vichy|ac|||17 rue des Sources Les Sources Vichy|03200||zx|wq||dt
+Résidence et Services Séniors L’Orée des Thermes|ac|||49 avenue Thermale|03200||10a|x6||dt
+Résidence Desroziers|ac|||31 avenue Victoria Résidence Desroziers|03200||zh|yc||dt
+Résidence seniors Nohée|ac|||10 rue Jean Jaurès|03200||z6|y5||dt
+Résidence Les Magnolias|ac|||21 rue du Parc des Bourins|03200||x3|117||dt

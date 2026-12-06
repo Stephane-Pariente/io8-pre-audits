@@ -1,2 +1,4 @@
 @f43032|44.9|3.8|fr|Blavozy
-Hôtel l'Abri|h|3|50|30 RUE DE LA SUMENE|43700||17p|18q
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Abri|h|3|50|30 RUE DE LA SUMENE|43700||17p|18q|
+Hôtel-Restaurant le Moulin de Barette|h|||9 rue de Barette|43700||17f|18r||dt

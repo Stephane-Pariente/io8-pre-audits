@@ -1,30 +1,31 @@
 @f66008|42.4|2.9|fr|Argelès-sur-Mer
-Résidence Mer & Golf Port Argelès|rt|3|252|Rue Eric Tabarly, Quai vasco de gama|66700||13j|159
-Résidence Vacancéole les Demeures de la Massane|rt|3|139|5 impasse Edmond Brazes|66700||172|yg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Mer & Golf Port Argelès|rt|3|252|Rue Eric Tabarly, Quai vasco de gama|66700||13j|159|
+Résidence Vacancéole les Demeures de la Massane|rt|3|139|5 impasse Edmond Brazes|66700||172|yg|
 Résidence Goélia Argelès Village Club|rt|3|73|Chemin de Neguebous|66700||18e|x1
-Hôtel le Lido|h|4|71|50 boulevard de la Mer|66700||18v|14e
-Hôtel Acajou|h|1|55|9 impasse des huppes|66700||15w|us
+Hôtel le Lido|h|4|71|50 boulevard de la Mer|66700||18v|14e|
+Hôtel Acajou|h|1|55|9 impasse des huppes|66700||15w|us|
 Hôtel Goélia Argelès Village Club|h|3|46|Chemin de Neguebous|66700||18e|x1
-Hôtel Centre Plage|h|3|38|4 Allée des palmiers|66700||163|14s
+Hôtel Centre Plage|h|3|38|4 Allée des palmiers|66700||163|14s|
 Grand Hôtel du Golfe|h|4|36|Route de Collioure|66700||131|11m
 Hôtel le Cottage|h|4|35|21 rue Arthur Rimbaud|66700||14n|zt
-Hotel Résidence le Maritime|h|3|34|12 Boulevard des Albères|66700||17p|148
+Hotel Résidence le Maritime|h|3|34|12 Boulevard des Albères|66700||17p|148|
 Hôtel les Mouettes|h|4|32|Route de Collioure|66700||131|11m
-Hôtel Acapella|h|3|30|1 chemin de Neguebous, Rond-point Pujols|66700||16v|z0
-Hôtel les Mimosas|h|2|27|51 avenue des mimosas|66700||17q|13p
-Hôtel Beau Rivage|h|3|26|1 allée du Racou|66700||15v|151
-Hôtel Bleu Azur|h|3|22|5 rue André Malraux|66700||13z|11y
+Hôtel Acapella|h|3|30|1 chemin de Neguebous, Rond-point Pujols|66700||16v|z0|
+Hôtel les Mimosas|h|2|27|51 avenue des mimosas|66700||17q|13p|
+Hôtel Beau Rivage|h|3|26|1 allée du Racou|66700||15v|151|
+Hôtel Bleu Azur|h|3|22|5 rue André Malraux|66700||13z|11y|
 Hôtel Auberge du Roua|h|4|20|46 chemin du Roua|66700||13p|ud
 Hotel Clair Logis|h|2|14|78 route nationale|66700||142|yl
 Hôtel le Fanal|h|3|14|50 avenue Torre d'en Sorra|66700||11v|17e
-Résidence le Lido|rt|4|14|50 BD DE LA MER|66700||18v|14e
+Résidence le Lido|rt|4|14|50 BD DE LA MER|66700||18v|14e|
 Hôtel le Nid|h|2|12|10 rue des Grives|66700||158|x6
 Auberge du Bon Vivant|h|2|10|1 route de la Mer|66700||15n|10n
-Hôtel les Charmettes|h|3|10|30 avenue du tech|66700||17c|13l
+Hôtel les Charmettes|h|3|10|30 avenue du tech|66700||17c|13l|
 Hôtel Oasis le Racou|h|1|9|20 avenue torre d'en sorra|66700||127|16y
 Hôtel le Méditerranée Argelès|h|2|8|Chemin du pas de las baques|66700||1c9|yy
-Hôtel & Spa Les Mouettes|h||||66700||114|18x|o
-Plage des Pins|h||||66700||17n|14l|o
+Hôtel & Spa Les Mouettes|h|4|||66700||114|18x|o
+Plage des Pins|h|3|||66700||17n|14l|o
 Villa Côte Vermeille|mh||||66700||10o|16h|o
 Villa les sirènes|h|2|||66700||17u|13x|o
 l'Hostalet|h||||66700||14v|y2|o
@@ -78,11 +79,61 @@ Camping Équinoxe|cp|3||Route du littoral|66700||1bk|12i|m
 Gite Wanakaset|ch||||66700||y0|s8|mo
 Gîte du Roua|ch||||66700||11w|re|mo
 L'Orangeraie|ap||||66700||13m|wo|mo
-Les Pierres de la Massane|ap||||66700||133|s8|mo
-Mas Paret|ap||||66700||10y|oq|mo
+Les Pierres de la Massane|ap|2|||66700||133|s8|mo
+Mas Paret|ap|3|||66700||10y|oq|mo
 Mon Faré|ch||||66700||12o|11h|mo
 Parc Résidentiel de Loisirs le Bois Fleuri|pr|5||Route de Sorède|66700||13k|u9|m
 Prl le Méditerranée Argelès|pr|5||Chemin du pas de las baques|66700||1c9|yy|m
 Villa Capricorne|ap||||66700||118|1br|mo
 Village de Vacances Azureva Argelès-Sur-Mer|vv|2||Chemin de Valmy|66700||111|105|m
 Village de Vacances Fondation Maison de la Gendarmerie Argelès-Sur-Mer|vv|2||Route de Collioure|66700||131|11m|m
+CAMPING L'HIPPOCAMPE|cp|5||Route de Taxo à la Mer, Taxo|66701||1bi|10g||dt
+CAMPING PARADIS LE PEARL|cp|4||Route de Taxo à la Mer, Taxo|66701||1bz|vu||dt
+CAMPING LES GALETS|cp|4||Route de Taxo à la Mer, Taxo|66701||1bh|107||dt
+CAMPING DOMAINE DES MIMOSAS|cp|2||Chemin de la Massane, Valmy|66702||10m|zb||dt
+HOTEL CLAIR LOGIS|h|2||78 Route Nationale, Village|66700||131|zg||dt
+CAMPING SOL Y MAR|cp|3||Chemin de la Salanque, Taxo|66700||1b7|11a||dt
+CAMPING LES CRIQUES DE PORTEILS|cp|5||Route de Collioure, RD 114, Plage-Sud|66701||119|1ao||dt
+CAMPING DOMAINE DE MAEL|cp|5||Chemin de l'Hospitalet, Taxo d'Avall, Taxo|66702||1bg|rj||dt
+HOTEL ET SPA LE COTTAGE|h|4||21 Rue Arthur Rimbaud, Village|66700||14u|zt||dt
+CAMPING REVE DES ILES|cp|3||Route de Taxo à la Mer, Taxo|66702||1bh|107||dt
+CAMPING LA SIRENE|cp|5||Route de Taxo à la Mer, Taxo|66702||1bh|zy||dt
+CAMPING TAXO LES PINS|cp|4||Route de Taxo à la Mer, Taxo|66702||1b0|u4||dt
+GOELIA ARGELES VILLAGE CLUB|vv|3||Village|66700||19x|ux||dt
+LES ABRICOTIERS|vv|||Village|66700||18s|ws||dt
+RESIDENCE DE VACANCES ANTINEA|vv|||Village|66700||1bk|12l||dt
+CAMPING AU FLAMENCO|cp|3||Route de Taxo à la Mer, Chemin de la Gabarre, Taxo|66701||1av|v0||dt
+CAMPING LE BOIS FLEURI|cp|5||Route de Sorède, Les Olivettes, Village|66700||11h|q9||dt
+GRAND HOTEL DU GOLFE|h|4||3638 Route de Collioure, Plage-Sud|66700||116|19o||dt
+CAMPING HOMAIR - LE NEPTUNE|cp|4||Avenue de la Retirada 1939, Taxo|66702||19w|120||dt
+CAMPING LES MARSOUINS-CIELA VILLAGE|cp|5||Avenue de la Retirada 1939, Taxo|66702||19h|11f||dt
+CAMPING PARIS ROUSSILLON|cp|4||Avenue de la Retirada 1939, Taxo|66702||17z|104||dt
+CAMPING AL SOL|cp|4||Route de Taxo d'Amont, Taxo|66700||1eq|oc||dt
+CAMPING CLUB LE LITTORAL - MS VACANCES|cp|5||Route du Littoral, Plage-Nord|66701||1e7|10w||dt
+AUBERGE DU BON VIVANT|h|2||1 Route de la mer, Village|66700||131|zg||dt
+CAMPING DE PUJOL|cp|3||Avenue de la Retirada 1939, Taxo|66700||17o|zv||dt
+CAMPING BOUIX|cp|3||Avenue du Général de Gaulle, Plage-Centre|66700||1j3|j4||dt
+CAMPING LES JARDINS CATALANS - CHADOTEL|cp|4||Chemin de Taxo à la Mer, Taxo|66701||1bn|zk||dt
+AZUREVA ARGELÈS-SUR-MER|vv|2||Village|66702||12s|124||dt
+CAMPING LA MARENDE|cp|5||Allée de la Marende, Plage-Nord|66702||1bw|137||dt
+CAMPING LA MARINADE|cp|3||Chemin de la Salanque, Taxo|66702||1b0|118||dt
+CAMPING LE RANCHO|cp|3||Route de Sorède, KM 4, Village|66702||105|o2||dt
+CAMPING LE DAUPHIN|cp|5||Route de Taxo à la Mer, Taxo|66700||1bx|xv||dt
+CAMPING LE TEXAS|cp|3||11 Rue Bernard Bérenger, Taxo d'Avall, Taxo|66702||1at|sr||dt
+CAMPING SUNELIA LES PINS|cp|4||405 Avenue du Tech, Plage-Centre|66702||17a|13j||dt
+CAMPING LA COSTE ROUGE|cp|3||2556 Route de Collioure, Plage-Racou|66701||10z|168||dt
+CAMPING LE SOLEIL|cp|5||Route du Littoral, Plage-Nord|66702||1cr|13k||dt
+CAMPING LE CLOS DU THYM|cp|3||Chemin de Nèguebous, Taxo|66701||17x|y4||dt
+CAMPING MUNICIPAL LE ROUSSILLONNAIS|cp|3||Boulevard de la Mer, Plage-Nord|66702||1aj|143||dt
+CAMPING LA PINEDE ENCHANTEE|cp|3||Chemin de Saint-André, Taxo|66702||15u|s2||dt
+CAMPING EUROPE|cp|3||Avenue Général de Gaulle, Plage-Centre|66701||15p|13f||dt
+HOTEL LE FANAL|h|3||50 Avenue Torre d'en Sorra, Plage-Racou|66700||12d|179||dt
+HOTEL LE NID|h|2||10 Rue des Grives, Village|66700||131|zg||dt
+AUBERGE DU ROUA|h|4||46 Chemin du Roua, Village|66700||131|zg||dt
+CAMPING LE MEDITERRANEE ARGELES|pr|5||Chemin du Pas de las Baques, Taxo|66700||1b4|za||dt
+CAMPING DEL MAR|cp|4||Route du Littoral, Taxo|66701||1bz|12k||dt
+CAMPING EQUINOXE|cp|3||Route du Littoral, Los Honours, Plage-Nord|66701||1dz|11y||dt
+CAMPING HOMAIR - LA CHAPELLE|cp|5||Avenue du Tech, Plage-Centre|66701||16h|13s||dt
+CAMPING LE BOIS DE VALMARIE|cp|5||Avenue Torre d'en Sorre, Le Racou, Plage-Racou|66701||12g|169||dt
+L'HOTEL LE MEDITERRANEE|h|2||Chemin du Pas de Las Baques, Village|66700||1at|z9||dt
+HOTEL AL PESCADOU|h|||Rue des Aloès, Plage-Centre|66700||16e|14n||dt

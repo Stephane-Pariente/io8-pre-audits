@@ -1,4 +1,11 @@
 @f64062|43.0|-0.6|fr|Arudy
-Hôtel de France|h|2|15|1 place de l'hôtel de ville|64260||td|1bn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de France|h|2|15|1 place de l'hôtel de ville|64260||td|1bn|
 Maison paroissiale|ah|||Rue Baulong 2|64260||tf|1c5|o
-Le Val Eveillé|ch||||64260||rr|158|mo
+Le Val Eveillé|ch|4|||64260||rr|158|mo
+Gaïnaa|mh|||1 Rue Hondaa|64260||tq|1bm||dt
+Les Chambres du Gave d'Ossau|mh|||25 rue Sassoubre|64260||v8|1aq||dt
+Chambres d'Hôtes Le Val Eveillé|mh|||780 chemin Bordedela Lieu-dit Anglas|64260||to|1bc||dt
+Hôtel de France|h|||1 place de la mairie|64260||117|13a||dt
+Aire Naturelle d’Arudy|cp|||Rue Baulong|64260||tb|1d6||dt
+Aire Naturelle de camping du Val Eveillé|cp|||780 chemin bordedela - Lotissement du Touya Lieu-dit Anglas|64260||rd|179||dt

@@ -1,10 +1,11 @@
 @f51108|48.8|4.2|fr|Châlons-en-Champagne
-Hôtel B&B Châlons-En-Champagne|h|2|84|5 rue Michel Ménard|51000||12q|1jr
-Hôtel ibis Styles Chalons en Champagne Centre|h|3|70|26 place de la République|51000||173|193
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Châlons-En-Champagne|h|2|84|5 rue Michel Ménard|51000||12q|1jr|
+Hôtel ibis Styles Chalons en Champagne Centre|h|3|70|26 place de la République|51000||173|193|
 Hotel Akena Chalons en Champagne|h|3|65|2 BIS RUE AUGUSTIN FRESNEL|51000||12y|1j7
 Hôtel ibis Châlons en Champagne|h|3|43|Parc Technologique du Mont Bernard|51000||1ah|1ck
-Hôtel le Renard|h|4|39|24 place de la République|51000||174|193
-Hôtel du Pot d'Étain|h|3|27|18 place de la république|51000||176|191
+Hôtel le Renard|h|4|39|24 place de la République|51000||174|193|
+Hôtel du Pot d'Étain|h|3|27|18 place de la république|51000||176|191|
 Hôtel Pasteur|h|4|25|46 rue Pasteur|51000||17h|1as
 La Maison De Marie Caroline|mh||3|Rue Croix des Teinturiers 4 4|51000||171|19l|o
 Akena|h|||Rue Augustin Fresnel 2b|51000||12p|1kg|o
@@ -16,3 +17,11 @@ Résidence Orfea Chalons en Champagne|h||||51000||17c|14r|o
 Résidence para-hotelière Arbellia|h||||51000||174|184|o
 Camping de Châlons-En-Champagne|cp|4||Rue de Plaisance|51000||11u|1f2|m
 Hôtel (nom non renseigné)|h||||51000||17w|1dn|mo
+Maison Lia|h|4||46 rue Pasteur|51000||17g|1at||dt
+Hôtel-Restaurant "d'Angleterre"|h|||19 place Monseigneur Tissier|51000||17l|19t||dt
+Hôtel-Restaurant "Ibis Châlons-en-Champagne"|h|3||Complexe Agricole D977 Parc Technologique du Mont Bernard|51000||1eg|1ej||dt
+Les Caudalies|mh|||2 rue l'Abbé Lambert|51000||17b|19a||dt
+Cit'Hôtel "Le Montréal"|h|||Avenue du Général Sarrail ZAC du Mont-Héry|51000||1dk|17m||dt
+Chambres d'Hôtes "Le Pavot Bleu"|mh|||20 rue Louis Bablot|51000||18x|1cm||dt
+Auberge de Jeunesse|ac|||2 Avenue du Général Patton|51000||17u|171||dt
+Hôtel-Restaurant Maison Souply|h|||8 rue du Faubourg Saint-Antoine|51000||18u|186||dt

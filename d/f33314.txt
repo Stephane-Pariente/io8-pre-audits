@@ -1,7 +1,14 @@
 @f33314|45.0|-0.9|fr|Pauillac
-Hôtel des Vignes et des Anges|h|4|44|3 quai Albert Pichon|33250||1ix|16x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Vignes et des Anges|h|4|44|3 quai Albert Pichon|33250||1ix|16x|
 Hôtel Como Cordeillan-Bages|h|5|28|Route des Châteaux|33250||1ei|150
 Lou Bercail|mh|3|4|Grande Rue 26|33250||1di|14l|o
-Château Cordeillan-Bages|h||||33250||1gh|154|o
+Château Cordeillan-Bages|h|5|||33250||1gh|154|o
 Hôtel de France et d'Angleterre|h||||33250||1ix|16x|o
 Camping Municipal les Gabarreys|cp|3||Route de la Rivière|33250||1e6|168|m
+Le Coeur des Vignes|mh|||19 chemin du Marronnier|33250||1di|14l||dt
+Camping municipal Les Gabarreys|cp|3||Route de la Rivière|33250||1fh|17s||dt
+Le Cordeillan|h|||Route des Châteaux BP 79|33250||1ge|15d||dt
+Chambre d'hôtes l'Union|mh|||1, rue corneille|33250||1jo|15c||dt
+Les Phoenix|mh|||21 rue Jean Mermoz|33250||1il|157||dt
+Chez Christophe|mh|||9 Quai Antoine Ferchaud|33250||1jw|16m||dt

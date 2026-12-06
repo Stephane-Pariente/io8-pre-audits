@@ -1,15 +1,16 @@
 @f06027|43.5|7.0|fr|Cagnes-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Lido|rt|4|98|132/136 avenue de Nice|06800||181|19h
-Hôtel Indigo|h|4|87|44 avenue Auguste Renoir|06800||19s|16n
+Hôtel Indigo|h|4|87|44 avenue Auguste Renoir|06800||19s|16n|
 Hôtel Royalmar|h|4|41|22-23 Promenade de la Plage|06800||17d|19o
-Hôtel le Château le Cagnard|h|4|30|54 rue sous barri|06800||1aa|147
-Hôtel l'Empreinte|h|3|26|41 Boulevard Maréchal Juin|06800||181|15z
-Hôtel le Val Duchesse|h|3|24|11 rue de paris|06800||173|17a
-Tiercé Beach Hôtel|h|3|23|33 boulevard Kennedy|06800||161|16a
+Hôtel le Château le Cagnard|h|4|30|54 rue sous barri|06800||1aa|147|
+Hôtel l'Empreinte|h|3|26|41 Boulevard Maréchal Juin|06800||181|15z|
+Hôtel le Val Duchesse|h|3|24|11 rue de paris|06800||173|17a|
+Tiercé Beach Hôtel|h|3|23|33 boulevard Kennedy|06800||161|16a|
 Hôtel Restaurant le Vanillé|h|3|21|39 Promenade de la plage|06800||176|18l
 Hôtel Bleu Riviera|h|3|18|31 chemin de la minoterie|06800||16z|154
-Hôtel Brasilia|h|3|18|16 chemin des grands plans|06800||17h|15p
-Hôtel la Villa des Oliviers|h|3|15|13 RUE DES CAPUCINES|06800||179|18a
+Hôtel Brasilia|h|3|18|16 chemin des grands plans|06800||17h|15p|
+Hôtel la Villa des Oliviers|h|3|15|13 RUE DES CAPUCINES|06800||179|18a|
 Motel Ascot|mo||||06800||16s|17a|o
 Studiotel|mo||||06800||16d|168|o
 Camping Green Park|cp|4||159 bis chemin du Vallon des Vaux|06800||1dn|17z|m
@@ -17,3 +18,9 @@ Camping Val Fleuri|cp|3||139 vallon des Vaux|06800||1g1|178|m
 Camping la Rivière|cp|2||168 chemin des Salles|06800||1ie|13q|m
 Camping le Colombier|cp|3||35 chemin Sainte Colombe|06800||1bf|128|m
 Coralia Le Crystal|ch||||06800||19k|16e|mo
+Camping Homair - Green Park|cp|4||136 Chemin du Vallon des Vaux|06800||1h3|17p||dt
+Camping La Rivière|cp|2||Val de Cagnes 168 chemin des Salles|06800||1hk|140||dt
+Hôtel du Bord de Mer Le Vanillé|h|3||39 Promenade de la Plage|06800||177|18l||dt
+Hôtel Royalmar|h|4||22 Promenade de la Plage|06800||16v|17p||dt
+Maison Floribel|mh|||3 Allée des Lauriers Roses|06800||18d|1aa||dt
+Résidence Le Lido|vv|||132-136 av de Nice|06800||18e|1bw||dt

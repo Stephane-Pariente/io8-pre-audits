@@ -1,5 +1,6 @@
 @f60138|49.1|2.5|fr|Chamant
-Hôtel l'Aunette Cottage|h|3|14|11 rue Alain de Rothschild|60300||ws|vb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Aunette Cottage|h|3|14|11 rue Alain de Rothschild|60300||ws|vb|
 Saint-Graal|h||||60300||wp|vk|o
 Gîte rural, Gîte équestre, Brunehaut|ch|||Grande Rue 1|60300||yi|11u|mo
 La Cour Lalouette|ch||||60300||yg|123|mo

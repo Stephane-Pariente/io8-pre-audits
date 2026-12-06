@@ -1,4 +1,5 @@
 @f33214|44.8|-1.4|fr|Lacanau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Vitalparc Lacanau|h|4|58|ROUTE DU BAGANAIS|33680||1iq|1oc
 Hôtel la Baignoire|h|4|51|Domaine de l'Ardilouse|33680||1jt|1rv
 Résidence Bleu Marine|rt|3|47|RUE LOUIS PASTEUR|33680||1ja|1jk
@@ -22,3 +23,10 @@ Les Rives du Lac|ch||||33680||1kr|234|mo
 Résidence Estivel - Les Villas Atlantic Green|ch|||Route du Baganais|33680||1hc|1th|mo
 Village de Vacances Azureva Lacanau|vv|3||Chemin du Vieux Port|33680||||m
 Village de Vacances Vtf la Forestière|vv|3||52 ROUTE DU LION|33680||1i3|1k1|m
+Azureva Lacanau|vv|3||Allée du Vieux Port|33680||1cv|2du||dt
+Yelloh ! Village Les Grands Pins|cp|5||Plage nord|33680||1mv|1l5||dt
+Camping Les Jardins du Littoral|cp|3||Le Huga Allée de Sauviels|33680||1lz|1sr||dt
+Camping Le Tedey|cp|4||11 Les Pellegrins|33680||1fm|1z3||dt
+L'Authentique|h|||Route du Baganais|33680||1hc|1rj||dt
+Vitalparc Hôtel Restaurant & Spa The Originals Collection|h|4||Route du Baganais|33680||1ha|1ta||dt
+Goélia La Marina de Talaris|vv|||Marina de Talaris|33680||1ib|2b2||dt

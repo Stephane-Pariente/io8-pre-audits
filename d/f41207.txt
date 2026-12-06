@@ -1,3 +1,7 @@
 @f41207|47.5|1.3|fr|Saint-Dyé-sur-Loire
-Hôtel le Manoir Bel Air|h|3|39|1 route d'Orléans|41500||180|1i3
-La Boisselée|mh||1|Rue Nationale 114|41500||16u|1f1|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Manoir Bel Air|h|3|39|1 route d'Orléans|41500||180|1i3|
+La Boisselée|ap||1|Rue Nationale 114|41500||16u|1f1|o
+Les Aigrettes|mh|||27 RUE DES PIECEROTS|41500||18s|1kg||dt
+Le Clos Joséphine|mh|||9 rue montagne|41500||17a|1fe||dt
+La Closerie de Chambord|ac|||40 rue Nationale|41500||17d|1gi||dt

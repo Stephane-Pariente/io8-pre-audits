@@ -1,11 +1,13 @@
 @f67447|48.5|7.6|fr|Schiltigheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 ibis Styles Strasbourg Nord Palais des Congrès|h|3|120|6 avenue Pierre Mendès France|67300||t8|187
 B&B Hotel Strasbourg Nord Schiltigheim Lac 4 Étoiles|h|4|85|1 Avenue de Londres|67300||ux|ti
-Hôtel The Originals City Strasbourg Nord le Forum|h|3|85|50 route de Bischviller|67300||s1|147
-Hôtel Holiday Inn Strasbourg Nord Schiltigheim|h|4|66|2 avenue de l'Europe|67300||v2|vk
-B&B Hotel Strasbourg Nord Schiltigheim|h|2|63|1 bis avenue Pierre Mendès France|67300||t9|18g
+Hôtel The Originals City Strasbourg Nord le Forum|h|3|85|50 route de Bischviller|67300||s1|147|
+Hôtel Holiday Inn Strasbourg Nord Schiltigheim|h|4|66|2 avenue de l'Europe|67300||v2|vk|
+B&B Hotel Strasbourg Nord Schiltigheim|h|2|63|1 bis avenue Pierre Mendès France|67300||t9|18g|
 Au Merlenchanteur - famille Jung|mh||||67300||tr|169|o
 B&B Hotel|h||||67300||t0|186|o
 B&B Hotel|h|||Avenue de Londres 1|67300||ut|uf|o
 La cour de J'Anne|mh||||67300||u0|161|o
 Maison d'hôtes (nom non renseigné)|mh||||67300||tt|18f|mo
+Hôtel Holiday Inn Strasbourg Nord|h|4||2 avenue de l'Europe|67300||vf|w7||dt

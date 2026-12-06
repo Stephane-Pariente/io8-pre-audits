@@ -1,10 +1,11 @@
 @f14488|49.1|-0.4|fr|Ouistreham
-Hôtel Thalazur Ouistreham|h|4|89|Avenue du Commandant Kieffer|14150||1gm|129
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Thalazur Ouistreham|h|4|89|Avenue du Commandant Kieffer|14150||1gm|129|
 Hôtel B&B Ouistreham|h|2|66|Rond point du débarquement|14150|||
-Hôtel ibis Styles Ouistreham|h|3|50|37 rue des Dunes|14150||1ev|15f
-Best Western Hôtel la Mare Ô Poissons|h|3|30|68 rue Emile Herbline|14150||1bi|13r
-Hôtel la Villa Andry|h|2|21|51 avenue Andry|14150||1gf|12w
-Hôtel le Phare|h|2|19|6/8/10 PLACE DU GENERAL DE GAULLE|14150||1dn|15i
+Hôtel ibis Styles Ouistreham|h|3|50|37 rue des Dunes|14150||1ev|15f|
+Best Western Hôtel la Mare Ô Poissons|h|3|30|68 rue Emile Herbline|14150||1bi|13r|
+Hôtel la Villa Andry|h|2|21|51 avenue Andry|14150||1gf|12w|
+Hôtel le Phare|h|2|19|6/8/10 PLACE DU GENERAL DE GAULLE|14150||1dn|15i|
 Hôtel de la Plage|h|2|16|39 avenue Pasteur|14150||1g4|131
 Hôtel l’Écailler|h|2|15|Place Général De Gaulle|14150||1dz|15h
 B&B Hotel|h|2|66||14150||1be|14o|o
@@ -15,3 +16,10 @@ Le Cabieu|h|||Avenue Michel Cabieu 100|14150||1dl|155|o
 Camping Domaine les Prairies de la Mer|cp|4||4 Avenue du Colonel Dawson|14150||1e0|106|m
 Camping Riva Bella|cp|4||1 rue de la haie breton|14150||1ay|148|m
 Gîtes Villa Dado|ch|||Boulevard Aristide Briand 65|14150||1h1|10q|mo
+Andry - 1867 - Lounge Bar|h|||51 avenue Andry|14150||1gg|12u||dt
+Camping Riva Bella 4* HOMAIR|cp|4||1 rue de la Haie Breton|14150||1b8|14n||dt
+Les Micha|mh|||16 boulevard Boivin Champeaux|14150||1ft|14e||dt
+Le Riva Bella Restaurant - Thalazur|h|||Boulevard du Commandant Kieffer|14150||1gn|12n||dt
+Camping Mirabel Les Prairies de La Mer|cp|4||4 allée des Prairies de la Mer|14150||1fj|101||dt
+B&B Hôtels Ouistreham|h|2||Rond-Point du Débarquement Quai Charcot|14150||1bd|14b||dt
+Hôtel Le Cosy Riva Bella|h|||74 avenue de la mer|14150||1ft|138||dt

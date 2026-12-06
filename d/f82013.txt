@@ -1,4 +1,7 @@
 @f82013|43.7|0.8|fr|Beaumont-de-Lomagne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Saint Jean|h|2|14|58 rue Maréchal Foch|82500||1ex|1h8
 La Maison des Lumières|h|3||Rue de la Résistance 10|82500||1ej|1gd|o
 Camping le Lomagnol|cp|3||Avenue du Lac|82500||1ev|1hz|m
+Hôtel Le Normandy|h|2||58 rue du Maréchal Foch|82500||1ey|1h8||dt
+Camping le Lomagnol|cp|3||Avenue Du Lac|82500||1f4|1j2||dt

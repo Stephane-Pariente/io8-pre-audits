@@ -1,6 +1,7 @@
 @f56116|47.4|-3.1|fr|Locmariaquer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Voile|h|2|23|Place de l'Eglise|56740||1b7|172
-Hôtel le Relais de Kerpenhir|h|2|16|3 rue Henri Ezan|56740||189|195
+Hôtel le Relais de Kerpenhir|h|2|16|3 rue Henri Ezan|56740||189|195|
 El Reve de Mer|mh||||56740||1en|12e|o
 L'Escale|h|||Place Dariorigum 1|56740||1b8|17f|o
 La Tykoumad|mh|||Impasse de la Ruche|56740||1ak|16d|o
@@ -10,3 +11,5 @@ Camping Lann Brick|cp|3||18 Lieu-dit Lann Brick|56740||1dk|yw|m
 Camping Municipal la Falaise|cp|2||10 rue henri ezan|56740||17e|18i|m
 Camping Saint-Pierre|cp|1||2 route de Saint Pierre|56740||1em|11i|m
 Camping de la Tour de Kerinis|cp|2||2 route de Kerinis|56740||1dr|xk|m
+Camping Saint-Pierre|cp|1||2 route de Saint Pierre|56740||19n|110||dt
+Camping de la Ferme Fleurie|cp|||4 village de Kerlogonan|56740||1by|13y||dt

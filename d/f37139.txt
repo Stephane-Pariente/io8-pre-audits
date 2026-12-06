@@ -1,5 +1,7 @@
 @f37139|47.2|0.4|fr|Luynes
-Hôtel Restaurant le XII Douze de Luynes|h|3|9|12 Rue De La République|37230||1ff|174
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le XII Douze de Luynes|h|3|9|12 Rue De La République|37230||1ff|174|
 Prieuré Saint-Venant|mh||||37230||1fn|186|o
 Camping les Granges|cp|3||Avenue de l'europe|37230||1go|13h|m
-Gîte la Trotinière|ch||||37230||1yt|16w|mo
+Gîte la Trotinière|ch|1|||37230||1yt|16w|mo
+Flower Camping Les Granges|cp|3||2 Avenue de l'Europe|37230||1fd|16v||dt

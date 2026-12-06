@@ -1,6 +1,12 @@
 @f26345|44.1|4.7|fr|Suze-la-Rousse
-Hôtel la Bastide Saint Bach|h|3|11|80 chemin de la bastide|26790||1ev|uq
-Logis du Comte|h||||26790||1fr|10b|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bastide Saint Bach|h|3|11|80 chemin de la bastide|26790||1ev|uq|
+Logis du Comte|mh||||26790||1fr|10b|o
 Camping Suze Luxe Nature|cp|4||110 CHEMIN DU CAMPING|26790||1h7|12u|m
 Le Mas des Aracil 2|ch||||26790||1ce|xl|mo
 Villa neuve|ch||||26790||1fx|12q|mo
+Chambre d'hôtes Domaine des Gravennes|mh|||2933 route de Baume|26790||1ph|14a||dt
+Les Aiguières en Provence|mh|||80 rue de la Fontaine d'Argent|26790||1gr|134||dt
+Le Moulin de Champdurand|mh|||972 Chemin Champdurand|26790||1ip|155||dt
+La Poupaille|mh|||686 Chemin de la Poupaille|26790||1m3|11y||dt
+Lo Rastelié|mh|||211, chemin des Grandes Granges|26790||1dj|102||dt

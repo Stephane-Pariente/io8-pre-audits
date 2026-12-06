@@ -1,2 +1,9 @@
 @f13110|43.3|5.5|fr|Trets
-Hôtel de la Vallée de l'Arc|h|3|20|1 Avenue Jean Jaurès|13530||14z|1fm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Vallée de l'Arc|h|3|20|1 Avenue Jean Jaurès|13530||14z|1fm|
+Le Mas Du Biaou|mh|||543 Chemin du Bout de Nice|13530||11l|1f2||dt
+La suite Sainte Victoire|mh|||Lotissement Cabassude 15 Chemin du Felibre|13530||13c|1hw||dt
+LA TUILIERE|mh|||816 Chemin De Clarisse|13530||10t|1ef||dt
+Le Paradis de Clarisse|mh|||21 Chemin De Clarisse|13530||12n|1do||dt
+Le Deffend Vieux|mh|||Le Deffend Vieux 3282 Route St Maximin|13530||185|1r3||dt
+L'Amistat|mh|||603 Chemin De la Serignane|13530||13h|1an||dt

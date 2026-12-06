@@ -1,16 +1,18 @@
 @f69290|45.5|4.8|fr|Saint-Priest
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Prestige & Spa Lyon Saint-Priest|h|4|149|9 rue Aime Cotton|69800||1lt|18i
-Hôtel Doubletree By Hilton Lyon Eurexpo|h|4|133|160 cours du 3ème Millénaire|69800||1nz|zx
+Hôtel Doubletree By Hilton Lyon Eurexpo|h|4|133|160 cours du 3ème Millénaire|69800||1nz|zx|
 Hôtel Première Classe Lyon Est Saint-Priest Eurexpo|h|2|114|28 rue monseigneur Ancel|69800||1o2|1b2
-Résidence Eastlodge Lyon Est Eurexpo|rt|3|101|17 rue de la Cordière|69800||1hp|15v
+Résidence Eastlodge Lyon Est Eurexpo|rt|3|101|17 rue de la Cordière|69800||1hp|15v|
 Hôtel Campanile Smart Lyon Est Bron Eurexpo Aviatiaton|h|3|77|55 ancienne Route de Grenoble|69800||1ox|15x
 B&B Hotel Lyon Saint-Priest|h|2|72|25 rue Jean Zay|69800||1lx|u5
 Hotelf1 Lyon Saint-Priest|h|1|61|5  rue Jean Zay|69800||1l5|vg
-Hôtel A&h Privilège Lyon Saint-Priest Eurexpo Bron|h|2|57|81 rue des États Unis|69800||1kq|wb
-Best Hôtel Lyon Saint-Priest Bron Eurexpo|h|3|45|3 Rue Jean Zay|69800||1l3|vj
+Hôtel A&h Privilège Lyon Saint-Priest Eurexpo Bron|h|2|57|81 rue des États Unis|69800||1kq|wb|
+Best Hôtel Lyon Saint-Priest Bron Eurexpo|h|3|45|3 Rue Jean Zay|69800||1l3|vj|
 Hôtel Artys|h|3|37|64 route d'Heyrieux|69800||1fx|145
 Hôtel Quick Palace Saint-Priest|h|1|34|Rue du Champ Dolin|69800||1me|1a2
 Campanile|h||||69800||1qj|11x|o
 Hôtel Central|h||||69800||1h4|11o|o
 Lyon Faubourg|mh||||69800||1iu|13g|o
 Relais de la Gare routière|h||||69800||1i9|zm|o
+Quick Palace|h|1||9 Rue du Champ Dolin|69800||1my|1ai||dt

@@ -1,5 +1,22 @@
 @f12119|44.5|2.7|fr|Laguiole
-Best Western Hôtel le Relais de Laguiole|h|3|34|Espace les cayres|12210||1ey|163
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel le Relais de Laguiole|h|3|34|Espace les cayres|12210||1ey|163|
 Hôtel la Maison Brouzes Favier|h|3|29|17 allée de l'Amicale|12210||1f5|155
-Hôtel Restaurant Gilles Moreau|h|3|20|2 allée de l'Amicale|12210||1f6|14y
+Hôtel Restaurant Gilles Moreau|h|3|20|2 allée de l'Amicale|12210||1f6|14y|
 Hôtel le Suquet Maison Sébastien Bras|h|4|13|Route de l'Aubrac|12210||1f1|167
+Hôtel Le Suquet - Maison Sébastien Bras|h|4||Route de l'Aubrac|12210||1e8|1hg||dt
+Résidence Fleurs d'Aubrac|vv|3||Route de Saint Flour|12210||1h0|185||dt
+Hôtel-Restaurant L'Aubrac|h|3||17 allee de l'amicale|12210||1f5|156||dt
+La Ferme de Moulhac|mh|||Moulhac|12210||1hb|1cz||dt
+Aire de camping-cars "La Montagnette"|cp|||Les Clauzades|12210||1kx|134||dt
+Les Granges d'Ucafol|mh|||Ucafol|12210||1j8|r2||dt
+Chalet Marcel Paul|vv|||Le Bouyssou|12210||1bv|1qm||dt
+Chalet du Rouergue|vv|||Piste du Bouyssou|12210||1c8|1rc||dt
+Aux Caprices d'Aubrac|mh|||Le Séguis|12210||1is|1ak||dt
+Gîte Domaine Lou Vayssaïre|ac|||Le Vayssaïre|12210||1bg|1ff||dt
+Auberge du Combaïre|h|||D42, Le combaïre|12210||1bn|w4||dt
+Hôtel Le Bardière|h|||4 Rue Bardière|12210||1f5|14p||dt
+Gîte du Foirail|ac|||12 Allée de l'Amicale|12210||1ex|15p||dt
+La Maison - Gîte|ac|||6 Rue du Couvent|12210||1f6|14f||dt
+Horizon Aubrac|mh|||Borie de Noël|12210||1pb|19v||dt
+Camping Municipal Les Monts d'Aubrac|cp||||12210||1ed|175||dt

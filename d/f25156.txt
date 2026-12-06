@@ -1,4 +1,6 @@
 @f25156|47.2|6.3|fr|Pays-de-Clerval
-Hôtel la Bonne Auberge|h|3|6|2 Route de Besançon|25340||1h1|1i8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bonne Auberge|h|3|6|2 Route de Besançon|25340||1h1|1i8|
 Chambres d'hôtes Corneille|mh||3|Bis Avenue Gaston Renaud 31|25340||1is|1hm|o
 Le Pêcheur|h||||25340||1hm|1hs|o
+Camping Municipal des Îles|cp|||3 bis rue Porte des Noyes|25340||1hn|1io||dt

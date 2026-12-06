@@ -1,3 +1,7 @@
 @f21038|47.0|5.2|fr|Auxonne
-Hôtel Restaurant le Corbeau|h|3|9|1 rue Berbis|21130||1hz|1g8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Corbeau|h|3|9|1 rue Berbis|21130||1hz|1g8|
 Camping de l'Arquebuse|cp|3||D24|21130||1id|1lf|m
+Camping de l'Arquebuse|cp|3||Route d'Athée|21130||1j7|1ey||dt
+Chez  Annie et Jean-Claude|mh|||6 Rue Commandant Garnier|21130||1hn|1h9||dt
+Au Jardin de Curé|mh|||6 Rue Denis Gaillard|21130||1hl|1hk||dt

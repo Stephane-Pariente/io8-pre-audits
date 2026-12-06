@@ -1,4 +1,6 @@
 @f89227|47.7|3.6|fr|Ligny-le-Châtel
-Hôtel Relais Saint Vincent|h|3|15|14 Grande Rue|89144||1jj|17y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Relais Saint Vincent|h|3|15|14 Grande Rue|89144||1jj|17y|
 Les Comtais|mh||||89144||1qy|17d|o
 Camping Municipal de la Noue Marrou|cp|2||La noue marrou|89144||1iy|16r|m
+Camping Municipal de la Noue Marrou|cp|2||Parc de la Noue Marrou|89144||1ia|16g||dt

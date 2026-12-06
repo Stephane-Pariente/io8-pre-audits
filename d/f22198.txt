@@ -1,11 +1,18 @@
 @f22198|48.6|-3.7|fr|Pleumeur-Bodou
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Golf Hôtel de Saint Samson|h|3|50|16 route du Golf|22560||1kv|1dx
-Auberge Centre du Baly|ac||26|12 rue de Molène|22560||1it|wa
+Auberge Centre du Baly|ac||26|12 rue de Molène|22560||1it|wa|
 Chambre d'hôtes Le Penty|mh||||22560||1fb|1ag|o
-La Radôme|mh||||22560||1en|1dn|o
+La Radôme|ap||||22560||1en|1dn|o
 Camping Gcu Landrellec|cp|1||24 Rue Roscane Landrellec|22560||1mr|19w|m
 Camping Liberté Landrellec|cp|4||3 chemin des Douaniers|22560||1mf|189|m
 Camping Municipal de Landrellec|cp|2||2 KARRHENT BRINGWILLER|22560||1ol|193|m
 Camping Municipal le Dourlin de l'Île-grande|cp|2||RUE DE TOUL AR STANG|22560||1ja|wm|m
 Parc Residentiel de Loisirs Village de Gîtes Stereden|pr|3||Route du Radôme|22560||1ek|1ci|m
-Village de Gîtes Stereden|ch|||Chemin des Antennes|22560||1gb|1eb|mo
+Village de Gîtes Stereden|ch|3||Chemin des Antennes|22560||1gb|1eb|mo
+Golfhôtel de Saint-Samson|h|3||Route du Golf|22560||1lf|1e2||dt
+Ty Ma Zen|mh|||Ile Grande 2 rue Joseph Conrad|22560||1je|xx||dt
+Patricia Berrezay|mh|||Penvern 8 Chemin de la Chapelle|22560||1gg|15g||dt
+Tonn'o Loisirs|mh|||1 Park Meur|22560||16k|1kg||dt
+La Bergerie|mh|||Ile Grande 12 Rue de l'Île Canton|22560||1jz|x0||dt
+Base Nautique de l'Ile-Grande|ac||||22560||1la|11l||dt

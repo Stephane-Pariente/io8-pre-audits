@@ -1,5 +1,8 @@
 @f07325|44.5|4.2|fr|Ucel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Pastural|cp|4||Le Pastural|07200||14g|1ft|m
 Camping les Pins d'Ucel|cp|4||35 route de Bréchignac|07200||15c|1gw|m
 Domaine de Gil|cp|4||Route de vals|07200||126|1fn|m
 Le cabanon du Designer|ch|||Calle de l'Olivet|07200||104|1jv|mo
+Camping Domaine de Gil|cp|4||91 Route de Vals|07200||13p|1dw||dt
+Camping le Pastural|cp|4||6 route du moulin|07200||144|1g7||dt

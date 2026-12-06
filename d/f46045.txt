@@ -1,4 +1,5 @@
 @f46045|44.3|1.7|fr|Cajarc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Cajarc Blue Hôtel|h|3|24|380 avenue François Mitterrand|46160||1fm|15a
 Hôtel la Peyrade|h|3|10|52 rue de la Peyrade|46160||1fr|13m
 Chez Evelyne et Roland|mh||||46160||1fv|12n|o
@@ -7,3 +8,10 @@ La Ségalière|h|3||Avenue François Mitterrand 380|46160||1fj|15b|o
 Camping le Terriol|cp|2||Rue du Cuzoul|46160||1fb|12o|m
 Gite d'étape communal|ch|||Rue de la Cascade 1|46160||1fv|13c|mo
 La Maison du Tour de Ville|ch|||Boulevard du Tour-de-Ville 55|46160||1fk|13b|mo
+Gîte D'Étape La Peyrade|ac|||52, Rue Lapeyrade|46160||1fo|12g||dt
+Hôtel Restaurant La Peyrade|h|3||52, rue Lapeyrade|46160||1fp|12f||dt
+DELVIT Michel|mh|||Pech d'Andressac|46160||1cb|12d||dt
+Entre pierres et légendes|mh|||444 route de naudy|46160||1lb|xm||dt
+Les chambres des chats malicieux|mh|||813 Chemin d'Ebral|46160||19u|y6||dt
+Gîte de la Tounisse|ac|||364 chemin de la Tounisse|46160||1pj|18k||dt
+Restaurant La Peyrade|h|||52 rue lapeyrade|46160||1fc|13t||dt

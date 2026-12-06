@@ -1,6 +1,10 @@
 @f73145|45.4|5.6|fr|Lépin-le-Lac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Maison Ronde|h|3|25|Lieu-dit Le Curtelet|73610||134|1dq
 Camping Ferrand|cp|3||LA THUILLERE|73610||||m
 Camping Huttopia Domaine du Lac|cp|3||Camping le curtelet|73610||134|1dq|m
 Camping le Mont Grêle|cp|3||Le Boffard|73610||||m
 Camping les Peupliers|cp|2||La Thuilière|73610||||m
+Camping Les Peupliers|cp|2||3011 route d'Aiguebelette|73610||12h|1jg||dt
+Camping Ferrand|cp|3||La Thuillère|73610||12x|1j6||dt
+Maison d'hôtes La Bageatière|mh|||55 route de la Bageatière|73610||10t|1i1||dt

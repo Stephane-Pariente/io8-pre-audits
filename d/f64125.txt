@@ -1,14 +1,15 @@
 @f64125|43.3|-1.8|fr|Bidart
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Mer & Golf Ilbarritz Bidart|rt|4|79|Avenue de la Roseraie|64210||17r|1r0
 Fasthotel Bidart Cote Basque|h|2|40|1350 AVENUE DE BAYONNE|64210||15n|1u5
 Hôtel la Frégate|h|3|28|355 avenue d'Espagne|64210||zm|1j3
 Hôtel Gochoki|h|3|24|5 rue caricartenea|64210||11o|1ly
-Résidence Izarpean|rt|3|16|Rue Oyhamburua|64210||11l|1ob
+Résidence Izarpean|rt|3|16|Rue Oyhamburua|64210||11l|1ob|
 Hôtel Itsas Mendia|h|4|15|11 avenue de la Grande Plage|64210||12m|1m1
 Hôtel Elissaldia|h|3|13|Place de la Mairie|64210||17r|1r0
-Kaliko|h|3|13|112 rue de la chapelle|64210||117|1la
+Kaliko|h|3|13|112 rue de la chapelle|64210||117|1la|
 Les Frères Ibarboure Table et Hostellerie|h|4|13|Chemin Ttalienea|64210||wi|1jv
-Hôtel Olatua|h|3|12|3 rue Erretegia|64210||12r|1mb
+Hôtel Olatua|h|3|12|3 rue Erretegia|64210||12r|1mb|
 Hôtel Villa l'Arche|h|4|12|2 rue Camboénéa|64210||11i|1kj
 Domaine de Bassilour|h|4|10|1562 rue de Bassilour|64210||11i|1st
 Hôtel Capybara|h|2|9|49 rue de l'Uhabia|64210||10z|1kg
@@ -21,7 +22,7 @@ Elissetche|mh|||Rue Iturri Ondoa|64210||14a|1qj|o
 Etxea and co|mh||||64210||11h|1lq|o
 Goxoki|h|3|||64210||11r|1ly|o
 Irigoian|mh||||64210||17a|1qu|o
-L'Hostellerie des Frères Ibarboure|h||||64210||ww|1kc|o
+L'Hostellerie des Frères Ibarboure|h|4|||64210||ww|1kc|o
 La Ferme de Bassilour|h|3||Rue de Bassilour|64210||11w|1tv|o
 Villa Oz|mh|||Chemin Dorrea|64210||xx|1o1|o
 Camping Erreka|cp|4||370 avenue de Cumba|64210||14r|1p9|m
@@ -31,3 +32,13 @@ Camping Ur Onéa|cp|3||489 rue de la Chapelle|64210||113|1mi|m
 Camping le Pavillon Royal|cp|5||Avenue du Prince de Galles|64210||16x|1qh|m
 Camping le Ruisseau|cp|5||901 Rue Burruntz|64210||12j|1ra|m
 Domaine Koskenia|ap||||64210||yz|1hb|mo
+Camping Le Pavillon Royal|cp|5||Avenue du Prince de Galles|64210||172|1pa||dt
+Camping Harrobia|cp|3||383 rue Maurice Pierre|64210||z6|1ji||dt
+Hôtel Miléade La Frégate|h|3||355 rue d'Espagne Quartier de l'Uhabia|64210||107|1jh||dt
+Hôtel Elissaldia|h|3||Place Sauveur Atchoarena|64210||12m|1mb||dt
+Camping Le Ruisseau|cp|5||Rue Burruntz|64210||11o|1sc||dt
+Domaine de Bassilour|mh|||Rue Burruntz|64210||12d|1tt||dt
+Camping de la Plage|cp|||Rue de la Gare|64210||10g|1ka||dt
+Cabanon de la Villa Manchulas|mh|||2 chemin Manchulas|64210||14h|1qz||dt
+Bi-Izarrak (Centre Izar Perdia)|ac|||Chemin Ithurbidea|64210||xx|1m8||dt
+Bi-Izarrak (Centre Ithurbidea)|vv|||Chemin Ithurbidea|64210||yu|1lu||dt

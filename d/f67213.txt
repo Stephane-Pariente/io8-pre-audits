@@ -1,5 +1,7 @@
 @f67213|48.8|7.8|fr|Hunspach
-Maison Ungerer|mh||||67250||16d|132|o
-Quartier Vert|mh||||67250||16g|13d|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Maison Ungerer|ap|3|||67250||16d|132|o
+Quartier Vert|ap||||67250||16g|13d|o
 Billmann Sabine|ch||||67250||16t|13f|mo
 Meublé Derrendinger Evelyne|ch||||67250||17w|12k|mo
+Chambres d'hôtes de Mme Billmann|mh|||7 rue de l'Ange|67250||14a|p0||dt

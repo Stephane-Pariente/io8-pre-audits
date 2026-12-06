@@ -1,4 +1,7 @@
 @f76178|49.2|0.9|fr|Cléon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Fasthôtel Cleon|h|2|44|586 rue Dulcie September|76410||vs|11o
-Hôtel Campanile Rouen Sud Cléon Elbeuf|h|3|41|Rue de l'église|76410||ve|11a
+Hôtel Campanile Rouen Sud Cléon Elbeuf|h|3|41|Rue de l'église|76410||ve|11a|
 Contact Hôtel le Seino Marin|h|2|31|15 rue Charles Perrault|76410||tm|zn
+Contact Hôtel Le Seino Marin|h|2||15 rue Charles Perrault|76410||tv|10w||dt
+Fasthôtel de Rouen Cléon|h|2||586 rue Dulcie September|76410||un|127||dt

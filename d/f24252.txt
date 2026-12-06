@@ -1,3 +1,8 @@
 @f24252|44.8|1.0|fr|Marcillac-Saint-Quentin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping les Tailladis|cp|3||Les Tailladis|24200||1ci|1gb|m
-Gîte "Les Laurières"|ap|||1012|24200||12o|1kb|mo
+Gîte "Les Laurières"|ap|3||1012|24200||12o|1kb|mo
+Notre Bastide|mh|||Lieu-dit La font du Roc|24200||146|1kn||dt
+Chambres d'hôtes La Veyssière|mh|||La Veyssière|24200||16j|1mi||dt
+Camping la Veyssière|cp|||la veyssière|24200||16k|1mg||dt
+La Sarlamandre|mh|||La Croix de Saint-Quentin 215 route du Plateau|24200||13n|1km||dt

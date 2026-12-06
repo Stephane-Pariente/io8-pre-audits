@@ -1,14 +1,15 @@
 @f44131|47.0|-2.3|fr|Pornic
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Alliance Pornic Hôtel Thalasso & Spa|h|4|120|Plage de la Source|44210||ux|1k4
-Hôtel Westotel Pornic – Côte de Jade|h|4|100|51 rue du Canal|44210||w8|1ld
+Hôtel Westotel Pornic – Côte de Jade|h|4|100|51 rue du Canal|44210||w8|1ld|
 Résidence Westotel Life Pornic Suites|rt|4|87|Rue Jules Ferry|44210||xj|1n5
 Hôtel le Mauritia|h|3|59|12 rue Jean Monnet|44210||z4|1eq
 Hôtel Ecodomaine la Fontaine|h|4|43|Eco Domaine La Fontaine,  Rue des Noelles|44210|||
-Brit Hôtel les Alizés|h|3|29|44 rue du Général De Gaulle|44210||vo|1l4
+Brit Hôtel les Alizés|h|3|29|44 rue du Général De Gaulle|44210||vo|1l4|
 Hôtel Saléa|h|3|29|ZA Les Gentelleries|44210||uy|1rn
 Hôtel Particulier le Rocher des Marais|h|2|25|13 rue des sablons|44210||vg|19y
 Résidence Saint Joseph|rt|3|22|Chemin des Nöelles|44210||s7|1s8
-Hôtel Beau Soleil|h|3|17|70 quai leray|44210||vv|1ig
+Hôtel Beau Soleil|h|3|17|70 quai leray|44210||vv|1ig|
 Golden Tulip Pornic Suites|h|4|87||44210||xp|1nu|o
 La Rêverie|mh||4||44210||x4|1f1|o
 Le Clos de la Fontaine aux Bretons|mh||||44210||ta|1tt|o
@@ -20,3 +21,25 @@ Camping le Domaine de la Madrague|cp|4||Chemin de la Madrague|44210||w8|150|m
 Camping le Port Chéri|cp|3||Rue du Petit Bois|44210||x1|1q4|m
 Camping les Bleuets|cp|2||8 les bleuets|44210||135|1ay|m
 Maison d'hôtes (nom non renseigné)|mh||||44210||t4|1qm|mo
+Hôtel Eco-Domaine la Fontaine|h|4||La Fontaine aux Bretons Rue des Noëlles|44210||sn|1rx||dt
+Camping La Madrague|cp|4||Chemin de la Madrague Sainte-Marie-sur-Mer|44210||w6|143||dt
+Alliance Pornic - Hôtel Thalasso et Spa|h|4||Plage de la Source|44210||tu|1kc||dt
+Hôtel le Mauritia|h|3||12 rue Jean Monnet Zone Commerciale Pornic Ouest|44210||za|1em||dt
+CAP WEST|vv|2||12 rue du Traité de Paris ZAC de l'Europe|44210||zm|1dm||dt
+Hôtel Saléa|h|3||Route de Nantes Les Gentelleries|44210||v2|1r5||dt
+Authentique Pornic|mh|||106 allée des Troènes|44210||u4|1p2||dt
+Westotel Life Appart'hôtels Pornic - Résidence 4*|vv|4||8 rue Jules Ferry|44210||xp|1nr||dt
+Escale et bien être : Agapanthe - Escale et bien-être- Agapanthe - Chambre d'hôtes - Option SPA et massages|mh|||7 les charreaux La lacière|44210||10a|1vx||dt
+Le clos du château . - Le Clos du Château suite de charme en centre-ville Pornic Bretagne sud|mh|||5 petite rue des halles|44210||w4|1i1||dt
+"Zenaïde" Chambre d'hôte chez Saha à Pornic - Saha Pornic - Chambre d'hôte Zénaïde 2 à 3 personnes - Piscine et grands espaces|mh|||La bâte|44210||1dw|1sx||dt
+Chambre d’hôtes à pornic - A la birochère|mh|||16 bis rue du belvédère|44210||u7|1m6||dt
+l'Instant Présent|mh|||14 Rue du Plessis Allais|44210||tu|1ru||dt
+Le Cottage - Chambre d'hôte 2 personnes à Pornic - Option Spa et massages - Le Cottage - Chambre d'hôte 2 personnes à Pornic - Option spa et massages|mh|||La Lacière 7 La Bourrelière|44210||108|1vw||dt
+Chambre CléVacances "Au Blutoir" à Pornic - AU BLUTOIR|mh|||3 Impasse du Blutoir|44210||s9|1tl||dt
+La Terrasse|h|||Plage de la Source Centre de Thalassothérapie|44210||ts|1ka||dt
+Restaurant La Source|h|||Plage de la Source Centre de Thalassothérapie|44210||tr|1ka||dt
+La Belle Verte|mh|||8 et 10 Le Tabier|44210||17x|1k8||dt
+Le Jardin de Retz|mh|||1 chemin des Mousseaux|44210||w2|1hn||dt
+Gîtes à Pornic : Jade et Compagnie|ac|||1 la Prudhommière|44210||zq|108||dt
+PRL du Porteau|pr|||1 chemin de la Madrague Sainte-Marie sur-mer|44210||wa|15z||dt
+Une Escale à Pornic|mh|||2 bis rue des Alisiers|44210||119|1fq||dt

@@ -1,4 +1,8 @@
 @f19274|45.0|1.3|fr|Ussac
-Hôtel B&B Brive-La-Gaillarde|h|3|70|23 Avenue du Griffolet|19270||19g|1eg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Brive-La-Gaillarde|h|3|70|23 Avenue du Griffolet|19270||19g|1eg|
 Hôtel Mercure Brive|h|4|57|Le Griffolet|19270||1ar|1fo
 B&b Hôtel|h|||23|19270||19g|1el|o
+Hôtel Restaurant Mercure Brive|h|4||Le Griffolet ZI Cana Nord|19270||1af|1ex||dt
+Hôtel F1 Brive Ussac|h|||4 impasse de l'Etang du Griffolet Z.A Cana - Ussac - Brive la Gaillarde|19270||1ae|1eo||dt
+Le Clos de Rose|mh|||Pouret|19270||1cj|1jg||dt

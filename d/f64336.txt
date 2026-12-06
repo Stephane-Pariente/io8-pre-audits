@@ -1,6 +1,11 @@
 @f64336|42.8|-0.8|fr|Lescun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chambres d'Hôtes Discazeaux|mh||||64490||11o|1af|o
 Chambres d'Hôtes Les Estives|mh||||64490||10i|18l|o
 Gite Rural|mh||||64490||11d|19s|o
-Gîte Capiroo|mh||||64490||yc|1b0|o
-Maison d'hôtes et refuge du Pic d'Anie|mh||||64490||116|19s|o
+Gîte Capiroo|ap|3|||64490||yc|1b0|o
+Maison d'hôtes et refuge du Pic d'Anie|ac||||64490||116|19s|o
+Camping du Lauzart|cp|||1640 route départementale 340|64490||zj|17t||dt
+Nersac-Pyrénées|ac|||Route d'Ansabère Gite André Soulé, La Borde à Balencie|64490||119|19u||dt
+La Maison de la Montagne|ac|||Le Bourg|64490||11a|19s||dt
+Gîte du Lauzart|ac||||64490||zy|18a||dt

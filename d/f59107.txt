@@ -1,9 +1,14 @@
 @f59107|50.9|2.4|fr|Bray-Dunes
-Résidence Evancy Brise des Dunes|rt|3|44|203 rue Albert 1er|59123||1cu|171
-Résidence Evancy les Margats|rt|3|35|163 rue des Margats|59123||1dl|wr
-Résidence Evancy Etoile des Dunes|rt|3|25|309 rue des Négociants|59123||1ee|ya
-Résidence Evancy Etoile de Mer|rt|3|23|322 rue des Goélands|59123||1ej|y8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Evancy Brise des Dunes|rt|3|44|203 rue Albert 1er|59123||1cu|171|
+Résidence Evancy les Margats|rt|3|35|163 rue des Margats|59123||1dl|wr|
+Résidence Evancy Etoile des Dunes|rt|3|25|309 rue des Négociants|59123||1ee|ya|
+Résidence Evancy Etoile de Mer|rt|3|23|322 rue des Goélands|59123||1ej|y8|
 Maison des marées|mh||4|Digue de Mer 372|59123||1dt|vq|o
 La Ferme aux Hirondelles|mh||||59123||18s|uf|o
 Villa les Hirondelles|h|||Rue des Hirondelles 82|59123||1ef|y8|o
 Camping le Perroquet|cp|4||Rue des dunes|59123||1d0|15q|m
+Camping Le Perroquet|cp|4||Rue Albert 1er|59123||1cf|14e||dt
+Camping Les Pêcheurs|cp|||39 rue des marins|59123||1a0|uq||dt
+Evancy Bray-Dunes - Villa des Peupliers|vv|||15 rue des peupliers|59123||1di|v6||dt
+Camping Municipal Les Dunes|cp|||222 rue de l'église|59123||1dq|xz||dt

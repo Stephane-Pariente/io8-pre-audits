@@ -1,7 +1,13 @@
 @f46173|44.2|1.6|fr|Limogne-en-Quercy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Au Bon Marché|mh||||46260||1j0|1b1|o
 Gîte Communal|mo|||Rue de la Halle|46260||1j2|1bd|o
-La maison en chemin|mh||||46260||1iz|1b0|o
-Mas du cartographe|mh||||46260||1li|1iu|o
+La maison en chemin|ac||||46260||1iz|1b0|o
+Mas du cartographe|ac||||46260||1li|1iu|o
 Camping le Bel Air|cp|2||Rue de la Piscine|46260||1ie|19t|m
 Le Séchoir de Limogne|ap|||Route de l'Aveyron 1690|46260||1h3|1hm|mo
+La Hulotte|mh|||5 route de malecargue|46260||1j7|1k7||dt
+Gîte d'Étape La Halle|ac|||36 rue de la Halle|46260||1j2|1bc||dt
+Dalat' Étape|ac|||Mas de Dalat|46260||1kg|1kr||dt
+Mas d'Aubrac|mh|||219 Chemin d'Aubrac|46260||1fh|19v||dt
+Le Repaire des Étoiles|mh|||22 Rue du Petit Bois|46260||1hn|1dk||dt

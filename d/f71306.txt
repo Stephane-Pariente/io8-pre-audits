@@ -1,6 +1,11 @@
 @f71306|46.5|4.2|fr|Montceau-les-Mines
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Konine|h|3|50|Avenue Maréchal Leclerc|71300||1et|1c0
 Hôtel Nota Bene|h|3|46|70 quai Jules Chagot|71300||1c0|18c
-Hôtel ibis Budget Montceau-Les-Mines|h|2|43|37 Bis Avenue des Alouettes|71300||1fb|187
+Hôtel ibis Budget Montceau-Les-Mines|h|2|43|37 Bis Avenue des Alouettes|71300||1fb|187|
 Hôtel ibis Montceau-Les-Mines|h|3|38|37 bis Avenue des Alouettes|71300||1fb|187
 Restaurant de Lucy|h||||71300||19d|15j|o
+Konine|h|3||Avenue Maréchal Leclerc|71300||1em|1bs||dt
+Hôtel Le France - Restaurant Jérôme Brochot|h|||7 place Beaubernard|71300||1b3|19u||dt
+Havre Fleuri|mh|||55 rue Carnot|71300||1bv|18z||dt
+Maison d'hôtes Le Puits Darcy|mh|||50 rue de Chez Lecuyer|71300||17t|10y||dt

@@ -1,6 +1,7 @@
 @f67544|48.9|7.8|fr|Wissembourg
-Hôtel d'Alsace|h|2|38|16 rue vauban|67160||11b|15x
-Hôtel au Moulin de la Walk|h|3|25|2 rue de la Walk|67160||12c|119
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel d'Alsace|h|2|38|16 rue vauban|67160||11b|15x|
+Hôtel au Moulin de la Walk|h|3|25|2 rue de la Walk|67160||12c|119|
 Hostellerie au Cygne|h|3|16|3 rue du sel|67160||121|149
 Au Rempart|h||||67160||12j|13h|o
 Aux vignes|mh||||67160||149|11z|o
@@ -11,3 +12,11 @@ Mont des Oiseaux|mh||||67160||12v|u1|o
 Villa Magnolia|mh|||Avenue de la gare 6|67160||10y|14r|o
 Hôtel (nom non renseigné)|h||||67160||12b|113|mo
 Mlle Muscat|ap|||Rue Neuve 17|67160||129|14e|mo
+Chambres d'hôtes de l'Europe|mh|||13 avenue de la Gare|67160||10w|15b||dt
+Chambres d'hôtes Au Faucon|mh|||6 rue du Sel|67160||121|14a||dt
+Chambres d'hôtes Aux Vignes|mh|||Rue du Château Saint-Paul|67160||13a|11b||dt
+Chambre à louer de Mme Geoffroy|mh|||16 boulevard Clemenceau|67160||11s|12g||dt
+Chambres d'hôtes de Mme Solange Schneider|mh|||40 rue Nationale|67160||11x|155||dt
+Refuge du Club Vosgien - Refuge du Pigeonnier|ac|||Col du Pigeonnier|67162||zn|qx||dt
+Chambres d'hôtes Du côté des remparts|mh|||10 fossé des Tilleuls|67160||11u|12v||dt
+Chambre d'hôtes de Mme Ellen Walter|mh|||58 rue Principale|67160||10v|1bk||dt

@@ -1,17 +1,39 @@
 @f13022|43.1|5.4|fr|Cassis
-Hôtel les Roches Blanches|h|5|45|9 Avenue des calanques|13260||v1|z8
-Hôtel les Jardins de Cassis|h|3|38|Rue Auguste Favier|13260||xp|13s
-Best Western Hôtel au Coeur de Cassis|h|3|37|2 rue Pierre Eydin|13260||vu|12y
-Hôtel Cassitel|h|3|32|Place Georges Clémenceau|13260||vl|12l
-Hôtel le Liautaud|h|4|30|4 rue Victor Hugo|13260||vq|12j
-Best Western Hôtel la Rade|h|3|29|1 avenue des Dardanelles|13260||vx|114
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Roches Blanches|h|5|45|9 Avenue des calanques|13260||v1|z8|
+Hôtel les Jardins de Cassis|h|3|38|Rue Auguste Favier|13260||xp|13s|
+Best Western Hôtel au Coeur de Cassis|h|3|37|2 rue Pierre Eydin|13260||vu|12y|
+Hôtel Cassitel|h|3|32|Place Georges Clémenceau|13260||vl|12l|
+Hôtel le Liautaud|h|4|30|4 rue Victor Hugo|13260||vq|12j|
+Best Western Hôtel la Rade|h|3|29|1 avenue des Dardanelles|13260||vx|114|
 Hôtel de la Plage Mahogany|h|3|28|19 avenue de l'Amiral Ganteaume|13260||vn|10z
-Hôtel le Golfe|h|2|28|PLACE GRAND CARNOT|13260||vs|11m
-Pamela Hôtel|h|3|25|270 avenue du 11 Novembre 1918|13260||wn|13j
-Hôtel les Volets Rouges|h|2|20|D559 - Route de La Gineste|13260||11g|v3
+Hôtel le Golfe|h|2|28|PLACE GRAND CARNOT|13260||vs|11m|
+Pamela Hôtel|h|3|25|270 avenue du 11 Novembre 1918|13260||wn|13j|
+Hôtel les Volets Rouges|h|2|20|D559 - Route de La Gineste|13260||11g|v3|
 Hôtel Nagomi|h|2|15|8 rue de l'arene|13260||vl|12r
-Résidence Hôtel Particulier Cassis|rt|4|12|10 avenue Augustin Isnard|13260||w9|137
-L’hotel By Reboul|h|2|10|7 avenue victor hugo|13260||vr|12h
+Résidence Hôtel Particulier Cassis|rt|4|12|10 avenue Augustin Isnard|13260||w9|137|
+L’hotel By Reboul|h|2|10|7 avenue victor hugo|13260||vr|12h|
 Hôtel Eden Cassis|h|3|9|Avenue du Revestel|13260||uu|14z
 Hôtel le Jardin d’Émile|h|3|7|23 avenue de l'Amiral Ganteaume|13260||vn|10z
 Camping les Cigales|cp|2||43 avenue de la Marne|13260||yh|13e|m
+Hôtel Restaurant Les Roches Blanches|h|5||9 Avenue Des Calanques|13260||v0|zz||dt
+Hotel de la Plage - Mahogany|h|3||19 Avenue De l'Amiral Ganteaume|13260||vi|10e||dt
+Hôtel des Calanques|h|2||8 Rue De l'Arène|13260||vk|12s||dt
+Le Jardin d'Emile|h|3||23 avenue de l’Amiral Ganteaume|13260||vj|10b||dt
+Hôtel Eden Cassis|h|3||1 Avenue Du Revestel|13260||vk|13l||dt
+La Demeure Insoupçonnée|mh|||21 Montée de la Chapelle|13260||x5|14v||dt
+Entre Calanques et Cap canaille|mh|||9 chemin de Saint-Joseph|13260||vv|15h||dt
+Suites 23|mh|||23 Avenue de Verdun|13260||xj|117||dt
+La maison de Nino|mh|||1 Quai Jean-Jacques Barthélemy|13260||vw|11x||dt
+Le Clos des Arômes|h|||10 Rue Abbé Paul Mouton|13260||w9|12c||dt
+La Romarine|mh|||38 Avenue Des Albizzi|13260||10p|175||dt
+Villa Andrea|mh|||5 Impasse Du Pigeonnier Résidence super Cassis|13260||wx|14r||dt
+Château de Cassis|mh|||Traverse Du Château chemin des lombards|13260||v9|133||dt
+Le Clos des Cigales|mh|||20bis Avenue Des albizzi|13260||108|167||dt
+La Villa Annette|mh|||30 Avenue Jules Ferry|13260||xg|137||dt
+The Dorn|mh|||8 Avenue Jean Jacques Garcin The Dorn|13260||uu|z5||dt
+La Maison Mirabeau / Bellevue|mh|||Place Mirabeau (courrier a envoyer) à 8 r Arène, 13260 Cassis|13260||vv|121||dt
+Astoria Villa|mh|||15 Traverse Du soleil|13260||v4|zo||dt
+Villa Le Sud|mh|||Clos des Olivades 7 bis Des Albizzi|13260||10y|16i||dt
+Maison n° 9|mh|||9 Avenue Du Dr Yves Bourde|13260||ws|15o||dt
+Les Tourterelles - Mme Turblin|mh|||35 Rue Cardalino Le Messuguet|13260||117|13a||dt

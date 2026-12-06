@@ -1,16 +1,28 @@
 @f71137|46.3|4.5|fr|Cluny
-Hôtel Saint Odilon|h|2|36|2 chemin Georges Malère|71250||10z|1a3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Saint Odilon|h|2|36|2 chemin Georges Malère|71250||10z|1a3|
 Hôtel de Bourgogne|h|3|16|Place de l'abbaye|71250|||
-Hostellerie le Potin Gourmand|h|3|15|Place du champ de foire|71250||11p|16g
-Hostellerie d'Heloise|h|3|12|7 route de Mâcon|71250||yq|1a0
-Hotel de l'Abbaye|h|3|10|14 ter avenue charles de Gaulle|71250||zr|18z
-Cluny Séjour|ah|||Rue Porte de Paris 22|71250||112|198|o
+Hostellerie le Potin Gourmand|h|3|15|Place du champ de foire|71250||11p|16g|
+Hostellerie d'Heloise|h|3|12|7 route de Mâcon|71250||yq|1a0|
+Hotel de l'Abbaye|h|3|10|14 ter avenue charles de Gaulle|71250||zr|18z|
+Cluny Séjour|ac|||Rue Porte de Paris 22|71250||112|198|o
 Gîte le clos Fleury|mh||||71250||14h|197|o
 Hôtel du commerce|h|||Place du Commerce 8|71250||10t|18s|o
 La Musardière|mh|||Rue de la Levée 14|71250||10p|192|o
 La Pierre Folle - Chambres d'hotes|mh|||La Pieere Folle|71250||rw|16b|o
 La Porte des Prés|mh|||Rue Porte des Prés 11|71250||126|186|o
-La demeure de l'apothicaire|mh|||Rue du Merle 20|71250||11l|179|o
+La demeure de l'apothicaire|ap|3||Rue du Merle 20|71250||11l|179|o
 Le Clos de l'Abbaye|mh||||71250||11l|17p|o
 Camping Municipal Saint Vital de Cluny|cp|3||Rue des Griottons|71250||zr|1ae|m
 La Tiny Cluny|ch|||Rue des Griottons 30|71250||10d|1aw|mo
+Camping Saint-Vital|cp|3||30 Rue des Griottons|71250||10e|1aw||dt
+La Maison des Gardes - Chambres d'hôtes|mh|||18, avenue Charles de Gaulle|71250||100|190||dt
+Hôtel de Bourgogne|h|3||1 rue Porte des Près|71250||11k|182||dt
+Maison Romane 1136|mh|3||13, rue Notre-Dame|71250||117|17n||dt
+Le Manoir|mh|||Rue Saint-Lazare|71250||14b|194||dt
+Maison Tandem Arts & Design|mh|||21, rue d'Avril|71250||11r|177||dt
+Le Petit Merle|mh|||59 Rue du Merle|71250||11n|16p||dt
+Bell’Accueil Cluny|mh|||27 Rue de la République|71250||11t|17m||dt
+La Terre des Aubes|mh|||17 Rue de la Terre des Aubes|71250||ze|15q||dt
+La Maison du 19|mh|||19 Rue de la République|71250||11q|17l||dt
+Côté Jardin|mh|||12 Chemin des Mulets Colline de la Cras|71250||15a|15b||dt

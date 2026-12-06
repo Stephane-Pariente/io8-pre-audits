@@ -1,4 +1,6 @@
 @f67101|48.4|7.3|fr|Dorlisheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Western Hôtel le Rhenan|h|4|56|1 chemin des Moissons|67120||y2|1kb
-Hôtel le Dormeur|h|3|15|25 grand rue|67120||ym|1fc
+Hôtel le Dormeur|h|3|15|25 grand rue|67120||ym|1fc|
 Le Forum|h||||67120||yj|1hu|o
+Best Western Plus Hôtel le Rhénan|h|4||1 chemin des moissons|67120||yb|1ji||dt

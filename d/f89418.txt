@@ -1,4 +1,5 @@
 @f89418|47.7|3.8|fr|Tonnerre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Caroline’s|mh||5||89700||181|1aw|o
 Gentilhommière des Brions|mh||4||89700||12c|1hq|o
 Le Clos des Herons|mh||4||89700||15t|1ar|o
@@ -10,3 +11,11 @@ Gîtes des Mulots|ch|2|2||89700||v0|18t|mo
 Camping la Cascade|cp|3||Avenue Aristide Briand|89700||18q|1e0|m
 Ferme du Chéron|ch|3|||89700||xv|1gc|mo
 Hôtel (nom non renseigné)|h||||89700||15l|1jg|mo
+Camping La Cascade|cp|3||Allée de la Cascade|89700||18h|1f8||dt
+L'Auberge de Bourgogne|h|3||Route de Dijon|89700||15q|1jh||dt
+La Source de l'Abbaye|mh|||Chemin de Belair|89700||15o|1cv||dt
+Les Etoiles|mh|||8 Rue Saint-Michel|89700||16r|1c5||dt
+L' Ancien Tribunal|mh|||14 T, rue Armand Colin|89700||179|1bv||dt
+Les Jours Heureux|mh|||12 bis Rue du Pont|89700||17r|1cx||dt
+Chambre d'hôtes L'Épiphanie|mh|||3 bis, rue du Pont|89700||17o|1co||dt
+Chambres d'hôtes l'Abbaye|mh|||Chemin de Bel Air|89700||154|1cd||dt

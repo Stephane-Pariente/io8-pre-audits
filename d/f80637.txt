@@ -1,3 +1,5 @@
 @f80637|50.0|1.6|fr|Port-le-Grand
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Château des Tilleuls|cp|3||Rue de la Baie|80132||15t|151|m
-Gîte Ferme Saint-Honoré|ch||||80132||163|159|mo
+Gîte Ferme Saint-Honoré|ch|3|||80132||163|159|mo
+Camping Le Château des Tilleuls|cp|3||Lieu dit Les Tilleuls - RD 40 Rue de la Baie|80132||13a|195||dt

@@ -1,18 +1,19 @@
 @f05061|44.4|5.9|fr|Gap
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Gap|h|2|71|13 rue Belle Aureille|05000||121|16n
 Hôtel Adonis|h|3|69|18 avenue émile didier|05000||19x|1hd
-Hôtel ibis Gap Centre|h|3|63|5/7 boulevard Georges Pompidou|05000||18a|1f7
+Hôtel ibis Gap Centre|h|3|63|5/7 boulevard Georges Pompidou|05000||18a|1f7|
 Hôtel le Pavillon Carina|h|2|50|27 route de chabanas|05000||18t|1a0
-Hôtel Nestor|h|3|42|11 rue belle aureille|05000||11x|16h
+Hôtel Nestor|h|3|42|11 rue belle aureille|05000||11x|16h|
 Havvah Hôtel Gap|h|3|40|8 avenue de provence|05000||11l|16b
-Mon Hôtel à Gap|h|3|30|4 place Frédéric Euzières|05000||17g|1d5
-Hôtel Avantici Gap|h|3|28|5 chemin des matins calmes|05000||133|17s
+Mon Hôtel à Gap|h|3|30|4 place Frédéric Euzières|05000||17g|1d5|
+Hôtel Avantici Gap|h|3|28|5 chemin des matins calmes|05000||133|17s|
 Hôtel Restaurant les Olivades|h|3|19|10 route de la garde|05000||191|11v
 Hôtel le Michelet|h|2|11|4 Avenue De La Gare|05000||19f|1fo
 Centre Oxygénation|h|2|||05000||1pi|1f5|o
 Gaphotel|h|3|||05000||19r|1hb|o
 Gîte du Piolit|mh||||05000||1ig|1q2|o
-Havvah Hôtel|h|||Avenue de Provence 1|05000||14n|19e|o
+Havvah Hôtel|h|3||Avenue de Provence 1|05000||14n|19e|o
 Hôtel F1.COM|h||||05000||1a9|1jw|o
 Hôtel Ma Chaumière|h||||05000||107|14u|o
 Hôtellerie Les Olivades|h|3|||05000||188|140|o
@@ -22,3 +23,6 @@ Chez PyrieCat|ap||||05000||14t|1ah|mo
 Gîte de Chauvet|ch||||05000||1kv|1eg|mo
 Hôtel (nom non renseigné)|h||||05000||18p|1dh|mo
 Lumi-N-Sens|ch|||Chemin des Rouvres 8|05000||18r|144|mo
+Adonis Gapotel|h|3||18 avenue Emile Didier|05000||19p|1h5||dt
+Camping Alpes Dauphiné|cp|4||RN 85 Route Napoléon|05000||1e1|1eo||dt
+Domaine Napoléon|cp|3||Route des Bumats 76 route de grenoble|05000||1eq|1eq||dt

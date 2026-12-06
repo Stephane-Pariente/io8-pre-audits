@@ -1,7 +1,12 @@
 @f44213|47.2|-1.2|fr|Loireauxence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Au Bonheur Du Jour|ap|||Chemin du bout du bois 1085|44370||1rv|zz|mo
 Camping Ecoloire|cp|2||Île Batailleuse|44370||1bd|1k0|m
 La Grande Menuère|ch||||44370||1ii|1cs|mo
 Le Moulin|ch||||44370||1xe|1ru|mo
 Logis des Gabelous|ch||||44370||23p|1sk|mo
-Éco Gîte Bonne Mine|ch||||44370||1rm|1na|mo
+Éco Gîte Bonne Mine|ch|2|||44370||1rm|1na|mo
+Gîte AbriLoire|ac|||Les Landes|44370||1qm|1eg||dt
+Chambres d'hôtes Belliloire|mh|||351 chemin de L'Huissière|44370||23m|1ia||dt
+Grand gîte à la campagne|ac||||44370||1k1|19n||dt
+Gîte Le Maémy|ac||||44370||1k1|19n||dt

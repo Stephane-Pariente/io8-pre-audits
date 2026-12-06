@@ -1,9 +1,11 @@
 @f74123|45.6|6.1|fr|Faverges-Seythenex
-Hôtel de Genève|h|2|30|34 rue de la république|74210||14o|1hx
-Hôtel du Parc|h|3|14|5 route d'Albertville|74210||14v|1ik
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de Genève|h|2|30|34 rue de la république|74210||14o|1hx|
+Hôtel du Parc|h|3|14|5 route d'Albertville|74210||14v|1ik|
 Hôtel au Gay Séjour|h|3|10|58 route du tertenoz|74210||yd|1lz
 Au pas de l'ours|h||||74210||xm|1j5|o
-Gîte Valpeline|ch|||Route des Caillets 317|74210||xl|1ja|mo
+Gîte Valpeline|ch|2||Route des Caillets 317|74210||xl|1ja|mo
 Gîte de l'école de Glaise|ch||||74210||z6|1gr|mo
 Le petit Tavalan|ch||||74210||tv|1ks|mo
 Maison d'hôtes (nom non renseigné)|mh||||74210||131|1gy|mo
+Aire naturelle de camping du Val Tamié - Les Combes|cp|||Les Combes 255 route des Noyers Val de Tamié|74210||vb|1ny||dt

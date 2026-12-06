@@ -1,34 +1,35 @@
 @f44055|47.1|-2.6|fr|La Baule-Escoublac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Barrière l'Hermitage la Baule|h|5|200|5 Esplanade Lucien Barrière|44500||1e0|1gr
-Hôtel Golden Tulip la Baule|h|4|157|10 avenue de la Lieutenante|44500||1id|1me
-Hotel les Cimes Bleues|h|4|101|10bis avenue de la mer|44500||1ec|1p0
-Hôtel Barrière le Royal la Baule|h|5|87|6 avenue Pierre Loti|44500||1el|1if
-Résidence Adonis la Baule|rt|3|86|53 avenue Maréchal Franchet d'Esperey|44500||1ft|1il
-Hôtel Mercure Majestic la Baule|h|4|83|2 avenue de la Noue|44500||1e6|1h7
-Hôtel la Villa Caroline|h|3|69|46 avenue des Lilas|44500||1da|1dv
-Hôtel les Pléïades - la Baule|h|3|50|28 boulevard René Dubois|44500||1e8|1o7
-Hôtel la Concorde|h|3|47|1 bis avenue de la Concorde|44500||1ei|1jj
-Amoria la Baule Hôtel & Spa|h|4|43|26, Boulevard Hennecart|44500||1ei|1m8
-Hôtel le Saint Christophe|h|4|39|1 avenue des Alcyons|44500||1f1|1kk
-Best Western Hôtel Garden And Spa la Baule|h|3|34|30 avenue du Bois d'Amour|44500||1g4|1oi
-Hôtel des Dunes|h|3|32|277 avenue du Maréchal de Lattre de Tassigny|44500||1fr|1l4
-Hôtel Bo & Mia|h|3|31|19 avenue des Pétrels|44500||1ff|1kp
-Hôtel Castel Marie-Louise|h|5|31|1 avenue Andrieu|44500||1ec|1hc
-Hôtel le Bettina|h|3|31|5 avenue Bettine|44500||1dy|1eq
-Hôtel Lutétia & Spa|h|3|25|13 avenue Olivier Guichard|44500||1f0|1l6
-Best Western Hôtel Brittany|h|3|19|7 avenue des Impairs|44500||1eo|1kk
-Hôtel le Saint-Pierre|h|3|18|124 avenue du Maréchal de Lattre de Tassigny|44500||1fa|1j8
-Hôtel Mona Lisa|h|3|16|42 avenue Georges Clémenceau|44500||1g6|1n0
+Hôtel Golden Tulip la Baule|h|4|157|10 avenue de la Lieutenante|44500||1id|1me|
+Hotel les Cimes Bleues|h|4|101|10bis avenue de la mer|44500||1ec|1p0|
+Hôtel Barrière le Royal la Baule|h|5|87|6 avenue Pierre Loti|44500||1el|1if|
+Résidence Adonis la Baule|rt|3|86|53 avenue Maréchal Franchet d'Esperey|44500||1ft|1il|
+Hôtel Mercure Majestic la Baule|h|4|83|2 avenue de la Noue|44500||1e6|1h7|
+Hôtel la Villa Caroline|h|3|69|46 avenue des Lilas|44500||1da|1dv|
+Hôtel les Pléïades - la Baule|h|3|50|28 boulevard René Dubois|44500||1e8|1o7|
+Hôtel la Concorde|h|3|47|1 bis avenue de la Concorde|44500||1ei|1jj|
+Amoria la Baule Hôtel & Spa|h|4|43|26, Boulevard Hennecart|44500||1ei|1m8|
+Hôtel le Saint Christophe|h|4|39|1 avenue des Alcyons|44500||1f1|1kk|
+Best Western Hôtel Garden And Spa la Baule|h|3|34|30 avenue du Bois d'Amour|44500||1g4|1oi|
+Hôtel des Dunes|h|3|32|277 avenue du Maréchal de Lattre de Tassigny|44500||1fr|1l4|
+Hôtel Bo & Mia|h|3|31|19 avenue des Pétrels|44500||1ff|1kp|
+Hôtel Castel Marie-Louise|h|5|31|1 avenue Andrieu|44500||1ec|1hc|
+Hôtel le Bettina|h|3|31|5 avenue Bettine|44500||1dy|1eq|
+Hôtel Lutétia & Spa|h|3|25|13 avenue Olivier Guichard|44500||1f0|1l6|
+Best Western Hôtel Brittany|h|3|19|7 avenue des Impairs|44500||1eo|1kk|
+Hôtel le Saint-Pierre|h|3|18|124 avenue du Maréchal de Lattre de Tassigny|44500||1fa|1j8|
+Hôtel Mona Lisa|h|3|16|42 avenue Georges Clémenceau|44500||1g6|1n0|
 Hôtel Astrolabe|h|2|15|106 avenue De Lattre De Tassigny|44500||1f4|1il
-Hôtel la Closerie|h|4|15|173 avenue du Maréchal de Lattre de Tassigny|44500||1f6|1im
+Hôtel la Closerie|h|4|15|173 avenue du Maréchal de Lattre de Tassigny|44500||1f6|1im|
 Hôtel Ty Gwenn|h|3|14|25 avenue de la Grande Dune|44500||1e2|1sc
-Hôtel Amiraute|h|3|12|138 avenue des ondines|44500||1g9|1me
+Hôtel Amiraute|h|3|12|138 avenue des ondines|44500||1g9|1me|
 Goélia|h|||Boulevard de la Forêt 2|44500||1d2|1vo|o
 Hôtel Les Tennis Men|h|2||Avenue de Lyon 1|44500||1dp|1tn|o
 La Mascotte|h||||44500||1em|1hr|o
 Le Christina|h|3|||44500||1ej|1m8|o
 L’Hermitage|h|5|||44500||1e1|1gq|o
-Saint-Saëns|h||||44500||1ds|1r0|o
+Saint-Saëns|vv|3|||44500||1ds|1r0|o
 Villa Cap d'Ail|h|3|||44500||1f1|1hr|o
 Camping l'Éden|cp|4||13-15 route de Ker Rivaud|44500||1kj|1qj|m
 Camping la Roseraie|cp|4||20 avenue Jean Sohier|44500||1j5|1vc|m
@@ -36,3 +37,21 @@ Camping les Ajoncs d'Or|cp|4||Chemin du Rocher|44500||1i2|1ni|m
 Camping les Ollivaud|cp|3||1099 route de Saint-André des Eaux|44500||1jt|22p|m
 Village de Vacances Club du Soleil la Baule|vv|3||3 avenue Saint Saëns|44500||1dt|1r3|m
 Village de Vacances Epaf les Alizes|vv|3||10 avenue de Rhuys|44500||1cw|1u7|m
+Villa La Ruche|mh|||6 bis avenue du Général Berthelot|44500||1dk|1cq||dt
+Hôtel - Le 106 Hotel et café des sports|h|2||106 avenue du Mal de Lattre de Tassigny|44500||1f4|1il||dt
+La Maison au-dessus des voiles|mh|||42 avenue Henri Bertho|44500||1hz|1uw||dt
+Villa Aigue-Marine|mh|||24 avenue du Pussané|44500||1bw|21w||dt
+Les 4 Vents|mh|||11 Avenue Hector Berlioz|44500||1dp|1s4||dt
+Camping - Ajoncs d'Or|cp|4||Chemin du Rocher|44500||1ht|1pe||dt
+Hôtel Adonis Collection La Baule|h|4||53 avenue Maréchal Foch|44500||1fo|1mh||dt
+Hôtel - La Palmeraie|h|||7 avenue des Cormorans|44500||1es|1k8||dt
+Chez Lilette|mh|||4 bis Avenue de l'Usté|44500||1fq|1ke||dt
+A l'Ombre des pins|mh|||17 avenue Raoul Foy|44500||1dw|1u0||dt
+Centre de stage Jean Maurel|ac|||16 avenue des Ondines|44500||1fh|1ir||dt
+Belle de Dune|mh|||13 avenue de Chambord|44500||1fe|1pb||dt
+La Chouannerie|mh|||8 Avenue René Guy Cadou|44500||1fa|1ox||dt
+Goélia Résidence Royal Park|vv|||2 boulevard de la Forêt Résidence Royal Park|44500||1d4|1vf||dt
+Le Coryphée|vv|||13 avenue des Ibis|44500||1fd|1km||dt
+Résidence Les Alizés|vv|||10 avenue de Rhuys|44500||1cx|1u7||dt
+KAREN'BAULE Chambre d'hôtes|mh|||100B route de la Bosse|44500||1ei|25o||dt
+L'Embellie|mh|||15 route du Meunier|44500||1i9|1sp||dt

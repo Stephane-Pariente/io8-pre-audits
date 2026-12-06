@@ -1,11 +1,12 @@
 @f05177|44.4|6.5|fr|Vars
-Résidence Living Stone Arya|rt|4|101|Allée Pierre Lelong|05560||1by|1et
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Living Stone Arya|rt|4|101|Allée Pierre Lelong|05560||1by|1et|
 Résidence Odalys Pra Sainte-Marie|rt|4|66|Lieu-dit Sainte Marie|05560||1i1|1gr
-Odalys Residences l'Ecrin de Vars|rt|4|63|20 A Allée Journod|05560||1c7|1fd
+Odalys Residences l'Ecrin de Vars|rt|4|63|20 A Allée Journod|05560||1c7|1fd|
 Pierre&vacances l'Albane|rt|3|47|12, cours Guy Séradour|05560||1am|1ez
 Hôtel 16 I 150|h|4|29|Village de Sainte-Marie|05560||1i1|1gr
-Chalet Hôtel l'Écureuil|h|3|20|Allée Journod Monique|05560||1c0|1f5
-Hôtel les Escondus|h|3|20|50 Cours Rohner|05560||1bb|1eq
+Chalet Hôtel l'Écureuil|h|3|20|Allée Journod Monique|05560||1c0|1f5|
+Hôtel les Escondus|h|3|20|50 Cours Rohner|05560||1bb|1eq|
 Hôtel Alpage et Spa|h|3|17|Village de SAINTE-MARIE|05560||1i1|1gr
 Hôtel le Lièvre Blanc|h|2|15|Rue Dominique|05560||1i3|1gk
 Hôtel les Lorès|h|2|10|Les Rochas|05560|||
@@ -13,9 +14,9 @@ Hôtel Névalhaia le Chalet|h|4|5|Vallon de FontBonne|05560||1af|1fs
 16 / 150|h|4|||05560||1ie|1gi|o
 Gîte-Auberge la Mourée|mh||||05560||1ma|1g5|o
 La Mayt|h|||Rue de la Rochette 73|05560||1he|1gn|o
-La Vieille Auberge|h|||Grand-Rue 265|05560||1i3|1gt|o
+La Vieille Auberge|h|1||Grand-Rue 265|05560||1i3|1gt|o
 Le Caribou|h||||05560||1ao|1f9|o
-Le Chal'heureux|h||||05560||1c3|1a0|o
+Le Chal'heureux|h|1|||05560||1c3|1a0|o
 Le Monte Pente|h|||Cours François Bénard 7|05560||1hn|1gq|o
 Le Panestrel|h||||05560||1az|1er|o
 Les Carlines|h|||Rue Jean Commère|05560||1ct|1eu|o
@@ -70,3 +71,4 @@ U. Coulombu|ch||||05560||1be|1f1|mo
 Valjefre|ch||||05560||1cl|1ek|mo
 Village de Vacances Club du Soleil Vars|vv|3||Le Caribou|05560||||m
 refuge de Valbelle|ch||||05560||1h1|10t|mo
+Alpage & Spa|h|3||Sainte Marie 356 Grand Rue|05560||1hw|1gm||dt

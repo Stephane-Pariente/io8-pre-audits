@@ -1,11 +1,15 @@
 @f39434|46.7|5.6|fr|Poligny
-Hôtel de Paris|h|2|22|7 rue Travot|39800||114|u4
-Hôtel les Charmilles|h|2|12|14 avenue de la Gare|39800||14c|s9
-Hôtel la Vallée Heureuse|h|3|10|Route de Genève|39800||10y|uw
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de Paris|h|2|22|7 rue Travot|39800||114|u4|
+Hôtel les Charmilles|h|2|12|14 avenue de la Gare|39800||14c|s9|
+Hôtel la Vallée Heureuse|h|3|10|Route de Genève|39800||10y|uw|
 Chambres d'Hôtes L'École|mh|||Rue du Théâtre 12|39800||120|ur|o
 De passage chez Lili|mh||||39800||13b|td|o
 Hôtel de la Vallée Heureuse|h||||39800||zu|x0|o
-La Verrière|mh||||39800||120|u8|o
+La Verrière|ap|4|||39800||120|u8|o
 Les Jardins sur Glantine|mh||||39800||12c|ub|o
-Les Logis du Théâtre|mh|||Rue du Théâtre 17|39800||11w|ur|o
-Clos Grimont|ap||||39800||11t|ua|mo
+Les Logis du Théâtre|ap|4||Rue du Théâtre 17|39800||11w|ur|o
+Clos Grimont|ap|4|||39800||11t|ua|mo
+La Tulipe de Vigne|cp|||Route de Lons le Saunier|39800||11e|r9||dt
+La Meule|mh|||7 Rue de la Meule|39800||12f|tr||dt
+La Rotonde|mh|||20 Avenue Wladimir Gagneur|39800||136|tq||dt

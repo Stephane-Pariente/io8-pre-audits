@@ -1,49 +1,50 @@
 @f06004|43.4|6.9|fr|Antibes
-Hôtel Ambassadeur Antibes Juan-Les-Pins|h|4|221|50 Chemin des sables|06160||1ar|1o8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Ambassadeur Antibes Juan-Les-Pins|h|4|221|50 Chemin des sables|06160||1ar|1o8|
 Hôtel Thalazur Antibes|h|4|162|770 chemin des moyennes bréguières|06160||1fx|1bp
-Résidence Residéal Antibes|rt|4|131|100 Rue Line Renaud, Loulou Gasté|06600||1gt|1ou
-Résidence Zenitude le Maestria|rt|3|113|664 Rue des Trois Moulins|06600||1ki|1c8
+Résidence Residéal Antibes|rt|4|131|100 Rue Line Renaud, Loulou Gasté|06600||1gt|1ou|
+Résidence Zenitude le Maestria|rt|3|113|664 Rue des Trois Moulins|06600||1ki|1c8|
 Hôtel du Cap-Eden-Roc|h|5|111|Boulevard John Fitzgerald Kennedy|06160||15r|1qf
-Résidence Appart'hôtel Odalys Olympe|rt|3|101|670 1ère avenue|06600||1jm|1hm
+Résidence Appart'hôtel Odalys Olympe|rt|3|101|670 1ère avenue|06600||1jm|1hm|
 Soblue Hôtel|h|3|95|600 avenue Georges Bizet|06160||1al|1np
-Résidence Lagrange Appart'hotel les Jardins d'Olympie|rt|4|94|180 voie Marie Fischer|06600||1jf|1f5
-Hôtel ibis Styles Antibes|h|3|90|2067 chemin de Saint-Claude|06600||1ju|1i0
-Hôtel les Strélitzias|h|3|64|2 rue Pierre Commanay|06160||1by|1lf
-Le 1932 Hôtel & Spa Cap d'Antibes MGallery|h|4|64|4 avenue Notre Dame|06160||1a8|1od
-Résidence Pierre & Vacances Premium Port Prestige|rt|4|61|1 Avenue Frédéric Mistral|06600||1ew|1q0
-Hôtel la Villa Port d'Antibes|h|4|56|6 avenue Frédéric Mistral|06600||1ey|1q2
-Best Western Hôtel Journel Antibes|h|3|55|26 Avenue Gaston Bourgeois|06600||1ck|1oo
-Hôtel Astoria|h|3|49|15 avenue Maréchal Joffre|06160||1b6|1mo
-Hôtel le Collier|h|3|45|19 boulevard Général Vautrin|06600||1g0|1os
-Hôtel Belles Rives|h|5|43|33 boulevard Edouard Baudoin|06160||19t|1nv
+Résidence Lagrange Appart'hotel les Jardins d'Olympie|rt|4|94|180 voie Marie Fischer|06600||1jf|1f5|
+Hôtel ibis Styles Antibes|h|3|90|2067 chemin de Saint-Claude|06600||1ju|1i0|
+Hôtel les Strélitzias|h|3|64|2 rue Pierre Commanay|06160||1by|1lf|
+Le 1932 Hôtel & Spa Cap d'Antibes MGallery|h|4|64|4 avenue Notre Dame|06160||1a8|1od|
+Résidence Pierre & Vacances Premium Port Prestige|rt|4|61|1 Avenue Frédéric Mistral|06600||1ew|1q0|
+Hôtel la Villa Port d'Antibes|h|4|56|6 avenue Frédéric Mistral|06600||1ey|1q2|
+Best Western Hôtel Journel Antibes|h|3|55|26 Avenue Gaston Bourgeois|06600||1ck|1oo|
+Hôtel Astoria|h|3|49|15 avenue Maréchal Joffre|06160||1b6|1mo|
+Hôtel le Collier|h|3|45|19 boulevard Général Vautrin|06600||1g0|1os|
+Hôtel Belles Rives|h|5|43|33 boulevard Edouard Baudoin|06160||19t|1nv|
 Hôtel Royal Antibes|h|4|39|16 boulevard Maréchal Leclerc|06160||178|1pb
-Cap d'Antibes Beach Hôtel|h|5|35|10 boulevard Maréchal Juin|06160||18v|1on
-Hôtel Villa Mirae|h|5|35|770 chemin de la Garoupe|06160||172|1sw
-Hôtel la Garoupe Gardiole|h|3|34|60/74 chemin de la Garoupe|06160||185|1rn
-Résidence Sweett Maison Blanche|rt|4|33|6 Avenue Alexandre 3|06160||1b2|1mb
-Best Western Plus Hôtel Antibes Riviera|h|4|31|41 avenue de Nice, Angle 30 chemin de la Parouquine|06600||1hw|1ol
-Hôtel Beau Site|h|4|30|141 boulevard Kennedy|06160||169|1rl
-Hôtel de l'Étoile|h|3|30|2 avenue Gambetta|06600||1eo|1p5
-Hôtel le Sud|h|3|29|5 rue Marcel Paul|06160||1bi|1n5
+Cap d'Antibes Beach Hôtel|h|5|35|10 boulevard Maréchal Juin|06160||18v|1on|
+Hôtel Villa Mirae|h|5|35|770 chemin de la Garoupe|06160||172|1sw|
+Hôtel la Garoupe Gardiole|h|3|34|60/74 chemin de la Garoupe|06160||185|1rn|
+Résidence Sweett Maison Blanche|rt|4|33|6 Avenue Alexandre 3|06160||1b2|1mb|
+Best Western Plus Hôtel Antibes Riviera|h|4|31|41 avenue de Nice, Angle 30 chemin de la Parouquine|06600||1hw|1ol|
+Hôtel Beau Site|h|4|30|141 boulevard Kennedy|06160||169|1rl|
+Hôtel de l'Étoile|h|3|30|2 avenue Gambetta|06600||1eo|1p5|
+Hôtel le Sud|h|3|29|5 rue Marcel Paul|06160||1bi|1n5|
 Hôtel Josse|h|3|27|8 Boulevard James Wyllie|06160|||
-Hôtel Courbet|h|3|26|33 avenue Amiral Courbet|06160||1b2|1lz
+Hôtel Courbet|h|3|26|33 avenue Amiral Courbet|06160||1b2|1lz|
 Hôtel la Villa Cap d'Antibes|h|4|26|Avenue Saramartel|06160||19z|1om
-Résidence Royal Antibes|rt|4|25|16 boulevard Maréchal Leclerc|06600||1cn|1q9
-Hôtel Castel Mistral|h|3|24|43 rue Bricka|06160||1bo|1kk
-Hôtel Alexandra|h|3|20|15 rue Pauline|06160||1c9|1lm
-Modern Hôtel|h|2|17|1 rue fourmillière|06600||1e5|1pv
-Hôtel le Petit Castel|h|3|16|22 chemin des sables|06160||1b2|1pg
+Résidence Royal Antibes|rt|4|25|16 boulevard Maréchal Leclerc|06600||1cn|1q9|
+Hôtel Castel Mistral|h|3|24|43 rue Bricka|06160||1bo|1kk|
+Hôtel Alexandra|h|3|20|15 rue Pauline|06160||1c9|1lm|
+Modern Hôtel|h|2|17|1 rue fourmillière|06600||1e5|1pv|
+Hôtel le Petit Castel|h|3|16|22 chemin des sables|06160||1b2|1pg|
 Hôtel Relais du Postillon|h|3|16|8 rue championnet|06160|||
-Hôtel la Villa d'Elsa|h|3|15|17 Avenue Docteur Dautheville|06160||1as|1n9
+Hôtel la Villa d'Elsa|h|3|15|17 Avenue Docteur Dautheville|06160||1as|1n9|
 Hôtel Mas Djoliba|h|3|15|29 avenue de Provence|06600||1ct|1p0
-Hôtel la Place|h|3|14|1 avenue du 24 août|06600||1dz|1pu
+Hôtel la Place|h|3|14|1 avenue du 24 août|06600||1dz|1pu|
 Hôtel Miramar|h|3|14|67 chemin de la Plage Armand Jammot|06160||16u|1t9
-Hôtel le Ponteil|h|1|13|11 impasse Jean Mensier|06600||1cn|1pr
-Hôtel Mademoiselle|h|4|13|12 avenue docteur dautheville|06160||1as|1n6
+Hôtel le Ponteil|h|1|13|11 impasse Jean Mensier|06600||1cn|1pr|
+Hôtel Mademoiselle|h|4|13|12 avenue docteur dautheville|06160||1as|1n6|
 Auberge Bohobos|ac||12|33 avenue pasteur|06600||1eu|1ph
-Hôtel Villa Fabulite|h|5|12|150 traverse des Nielles|06160||16a|1q6
+Hôtel Villa Fabulite|h|5|12|150 traverse des Nielles|06160||16a|1q6|
 Hôtel Émeraude|h|3|12|11 avenue Saramartel|06160||1a3|1oh
-Hôtel la Baie Dorée|h|4|11|579 Boulevard De La Garoupe|06160||17g|1t8
+Hôtel la Baie Dorée|h|4|11|579 Boulevard De La Garoupe|06160||17g|1t8|
 Auberge Bohobos Crewhouse|ac||8|1 avenue Saint Roch|06600||1ev|1px
 Hôtel la Jabotte|h|2|6|13 AVENUE MAX MAUREY|06160|||
 Hôtel AC Ambassadeurs|h|5|225|Chemin des Sables 50,52|06160||1at|1o8|o
@@ -74,7 +75,7 @@ Le Caméo|h||||06600||1ed|1qk|o
 Parisiana Hotel|h|1||Avenue de l'Esterel 16|06160||1bb|1m7|o
 Résidence Aragon|h||||06160||1c3|1n6|o
 Résidence Graziella|h||||06160||1b4|1mo|o
-Unique Boutique Hotel Antibes Juan-les-Pins|h||||06160||1aq|1no|o
+Unique Boutique Hotel Antibes Juan-les-Pins|h|4|||06160||1aq|1no|o
 Vogue|h||||06160||18q|1tq|o
 3 Pieces, Vue mer, Sea View on top floor|ap|||Avenue Amiral Courbet 35|06160||1b1|1lz|mo
 Appartement touristique (nom non renseigné)|ap||||06600||1gi|1hr|mo
@@ -86,3 +87,19 @@ Chalet (nom non renseigné)|ch||||06160||1ap|1tn|mo
 Charmant Studio Vieil Antibes|ap||||06600||1du|1qt|mo
 Odalys-Vacances Les Pins Bleus|ap||||06160||1bz|1gt|mo
 Résidence Mandara Beach|ap|3||Vieux Chemin de la Colle 25|06600||1cg|1kf|mo
+Hôtel La Jabotte|h|2||13 avenue Max Maurey Cap d'Antibes|06160||1b5|1r5||dt
+Camping du Pylône|cp|2||La Brague 189 avenue du Pylône|06600||1mo|1p7||dt
+Hôtel des Mimosas|h|3||62 chemin de la Colle Rue Pauline|06160||1ce|1lg||dt
+So Blue Hôtel|h|3||1715 route de Nice|06600||1nl|1r1||dt
+Hôtel Casa Barbara|h|4||770 Chemin Moyennes Bréguières La Fontonne|06600||1m6|1oy||dt
+Hôtel La Villa Sainte Valérie (Adult Only)|h|4||13 Rue de l'Oratoire|06160||1ak|1oi||dt
+Hôtel Lou Juan|h|3||5 rue Sainte-Marguerite|06160||1bp|1k8||dt
+Hôtel Relais du Postillon|h|3||8 Rue Championnet|06600||1ec|1pw||dt
+Hôtel de la Pinède|h|3||7 Avenue Georges Gallice|06160||1an|1nb||dt
+Hôtel Josse|h|3||8 boulevard James Wyllie|06160||1bu|1qp||dt
+Hôtel Cecil|h|3||8 rue Jonnard|06160||1b7|1mb||dt
+Hôtel La Villa Cap d'Antibes|h|4||23 avenue Saramartel|06160||19r|1p7||dt
+Hôtel Hélios|h|4||22 avenue Hochet - 3 avenue Dr Dautheville|06160||1b1|1mr||dt
+Casa Moho Hôtel|h|3||13, Av. l'Estérel|06160||1ba|1mb||dt
+B&B Hôtel Antibes Juan-Les-Pins|h|3||95 boulevard Raymond Poincaré Antibes Juan les Pins|06160||1c3|1jq||dt
+Hôtel  Comfort Aparthotel Antibes Le Maestria|h|3||664 route des 3 Moulins|06600||1kj|1cc||dt

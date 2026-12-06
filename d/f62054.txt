@@ -1,11 +1,23 @@
 @f62054|50.7|1.5|fr|Audinghen
-Hôtel l'Entre-mers|h|2|9|200 route du musée|62179||14j|t6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Entre-mers|h|2|9|200 route du musée|62179||14j|t6|
 Hôtel l'Asterie|h|2|6|98 grand place|62179|||
-Hôtel - Restaurant L’Astérie|h|||Grande place 98|62179||167|vb|o
+Hôtel - Restaurant L’Astérie|h|2||Grande place 98|62179||167|vb|o
 Le Hamel gite|mh||||62179||17e|zh|o
 Pavillon Bel Air|mh||||62179||19u|oz|o
 Camping Municipal du Musée|cp|2||Route du Musée|62179||144|s5|m
 La Clef des Champs|ap|||Rue Principale 6|62179||16p|vk|mo
-Les Migrateurs|ch|||Route du Cap 760|62179||19j|p6|mo
-Les gites de Warincthun|ch||||62179||15n|12f|mo
+Les Migrateurs|ch|2||Route du Cap 760|62179||19j|p6|mo
+Les gites de Warincthun|ch|2|||62179||15n|12f|mo
 Maison d'hôtes (nom non renseigné)|mh|||40|62179||171|ph|mo
+Camping de Warincthun|cp|||Hameau de Warincthun|62179||15u|12v||dt
+Camping du Gris Nez|cp|2||39 rue du Sodit|62179||1aq|p6||dt
+Camping Municipal du Musée|cp|2||Route du musée La Sence|62179||13q|rx||dt
+L'AUBERGE DES 2 CAPS|h|1||98 Grand Place|62179||166|vc||dt
+Hôtel les Mauves|h|||Cap Gris-Nez 926|62179||19c|pd||dt
+Au Rayon de Soleil|mh|||90 rue du Bas - Cap Gris-Nez|62179||19r|pp||dt
+M. Edouard Quenu|mh|||760 ferme de floringzelle|62179||1a6|s1||dt
+Le Bistro|h|||869 route du Cap Hameau de Framezelle|62179||19k|pl||dt
+La Rogeraie|mh|||157 rue Principale|62179||15m|ue||dt
+HOTEL LA MER MONTE|h|||Rte du cap|62179||18n|pl||dt
+La Ferme des 4 Vents|mh|||1300 hameau d'Haringzelle|62179||124|rl||dt

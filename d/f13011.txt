@@ -1,13 +1,19 @@
 @f13011|43.6|4.6|fr|Les Baux-de-Provence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Baumanière les Baux de Provence|h|5|53|Mas de Carita|13520||13u|1fz
 Hôtel Domaine de Manville|h|5|39|Domaine de Manville|13520||10b|1kx
 Hôtel Fabian des Baux|h|3|29|Route départementale 5|13520|||
 Hôtel Benvengudo|h|4|28|Vallon de l'Arcoule|13520||141|1by
 Hôtel Mas de l'Oulivié|h|4|27|Les Arcoules|13520||141|1by
-Hôtel Restaurant le Mas d'Aigret|h|4|19|555, route des Oliviers|13520||149|1ji
+Hôtel Restaurant le Mas d'Aigret|h|4|19|555, route des Oliviers|13520||149|1ji|
 Mas de l'Oulivier|h|4|27||13520||11b|1ds|o
 L'Oustaù de Baumanière|h|5|||13520||12x|1gd|o
 La Guigou|h|5|||13520||140|1h3|o
 La Reine Jeanne|h||||13520||149|1ia|o
 Le Madaleno|h||||13520||zm|183|o
 Maison d'hôtes (nom non renseigné)|mh||||13520||144|1ib|mo
+Baumanière Les Baux-de-Provence|h|5||Mas Baumanière 900, Route d'Arles|13520||12t|1gn||dt
+Domaine de Manville|h|5||Route de la Terre des Baux|13520||10q|1k2||dt
+Fabian des Baux|h|3||Quartier Fréchier Route des Alpilles|13520||10k|1o1||dt
+Benvengudo|h|4||1800 route d'Arles|13520||11k|1en||dt
+Mas de la Fadeto|mh|||Chemin du Mas des Chevriers Mas de la Fadeto|13520||15l|1eo||dt

@@ -1,11 +1,13 @@
 @f2b049|42.3|8.7|fr|Calenzana
-Résidence Pietra Gemina|rt|3|11|Lotissement Pietra|20214||1mx|17n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pietra Gemina|rt|3|11|Lotissement Pietra|20214||1mx|17n|
 Résidence Apa Nera|rt|3|10|2 BOULEVARD FRANÇOIS MARINI|20214||1lu|17q
 Hostal Piaghja|h|4|9|Place Tantaralla|20214||1ll|172
-Hôtel A Flatta|h|4|7|Domaine a Flatta|20214||1ie|1e2
+Hôtel A Flatta|h|4|7|Domaine a Flatta|20214||1ie|1e2|
 Auberge de la Forêt|h|2|5|Forêt De Bonifato|20214||1ai|xf
 Auberge de la Forêt|h||||20214||13i|16u|o
 Gîte d'Étape municipal|ah||||20214||1mf|15y|o
 À l'Ombre du Clocher|mh||||20214||1m0|170|o
 Camping Paradella|cp|3||1461 Route de Paratella|20214||1k9|ph|m
 Le Clos du Mouflon|ap||||20214||1o1|-32|mo
+Bel Horizon|h|1||4 place du Prince Pierre|20214||1lv|171||dt

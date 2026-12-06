@@ -1,3 +1,8 @@
 @f62080|50.0|2.7|fr|Bapaume
-Hôtel de la Paix|h|3|17|11 avenue Abel Guidet|62450||rx|168
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Paix|h|3|17|11 avenue Abel Guidet|62450||rx|168|
 Maison des Pèlerins|ah||||62450||sd|15n|o
+Hôtel le Gourmet|h|2||10 rue de la gare|62450||t4|152||dt
+HOTEL DE LA PAIX|h|3||11 Avenue Abel Guidet|62450||s6|166||dt
+Aire de campings-cars Bapaume|cp|||place Abel Guidet (à proximité de l'église saint Nicolas)|62450||s0|15x||dt
+Memory Somme|mh|||37 route Nationale|62450||ox|1as||dt

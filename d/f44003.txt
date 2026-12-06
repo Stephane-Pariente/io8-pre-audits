@@ -1,6 +1,14 @@
 @f44003|47.2|-1.3|fr|Ancenis-Saint-Géréon
-Hôtel ibis Styles Ancenis Centre|h|3|56|119 boulevard du Docteur Moutel|44150||1bj|y1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Ancenis Centre|h|3|56|119 boulevard du Docteur Moutel|44150||1bj|y1|
 La Toile à Beurre|h||8|82|44150||1a8|yk|o
 Camping de l'Île Mouchet|cp|3||Impasse de l'île mouchet|44150||1au|mj|m
 Les pénates de Loire|ap|3|||44150||1a2|xs|mo
 Maison d'hôtes (nom non renseigné)|mh||||44150||19o|wf|mo
+Camping de l'île Mouchet|cp|3||Impasse de l'Île Mouchet BP 90232|44150||198|vc||dt
+Villa Loire Harmony|ac|||128 Rue Lamoricière|44150||1b0|x7||dt
+Au Gré du Marais|mh|||160 La Gréserie|44150||1ib|ye||dt
+Chambre au gré du marais etage - Chambre d'hôtes           Au Gré du Marais|mh|||160 la gréserie|44150||1ia|z6||dt
+Hôtel Domaine des Lys|h|||Ancenis Château de Guère|44150||1gw|o7||dt
+Résidence les Douves - Appart Hôtel|h|||77 Rue des Douves|44150||19n|xt||dt
+Quai Saint Paul|mh|||99 Rue Saint-Paul|44150||1a0|yj||dt

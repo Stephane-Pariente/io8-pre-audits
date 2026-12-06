@@ -1,4 +1,7 @@
 @f45187|47.7|2.4|fr|Lorris
-Hôtel au Sauvage|h|3|8|2 PLACE DU MARTROI|45260||1gl|vk
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel au Sauvage|h|3|8|2 PLACE DU MARTROI|45260||1gl|vk|
 La Ferme de Lorris|mo||20|Impasse de la Grange des Champs 112|45260||1hl|z3|o
 Camping du Domaine de la Grange des Champs|cp|3||112 ROUTE DE LA GRANGE DES CHAMPS|45260||1hk|z0|m
+Gîte de groupe Le Gîte des Potes|vv|1||La Fosse au Pot|45260||1gt|14i||dt
+Camping du Domaine de la grange des champs|cp|3||112 Route de la Grange des Champs|45260||1hj|zs||dt

@@ -1,23 +1,24 @@
 @f88196|47.9|6.7|fr|Gérardmer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Grand Hôtel et Spa|h|4|76|Place du Tilleul|88400||1av|1cg
-Hôtel Beau Rivage|h|4|52|2 avenue de la Ville de Vichy|88400||1bi|1aq
-Hôtel de la Jamagne|h|3|45|2 boulevard de la Jamagne|88400||1c0|1bc
-Hôtel les Loges du Parc|h|3|38|12/14 avenue de la Ville de Vichy|88400||1aw|1b1
-Hôtel la Réserve|h|3|35|2 avenue du 19 novembre|88400||1bp|1aq
-Hôtel des Bains|h|3|32|16 boulevard Adolphe Garnier|88400||1bd|1bn
-Hôtel Restaurant la Route Verte|h|2|28|61 Boulevard de la Jamagne|88400||1di|1e7
-Hôtel de la Paix|h|2|24|6 avenue de la Ville de Vichy|88400||1b8|1ar
-Hostellerie des Bas-Rupts et Chalet Fleuri|h|4|23|181 route de la bresse|88400||160|19z
-Hôtel Restaurant l'Écho du Lac|h|2|21|4 chemin de sapois|88400||19r|17f
-Hôtel les Reflets du Lac|h|3|20|201 chemin du tour du lac|88400||1bu|12h
+Hôtel Beau Rivage|h|4|52|2 avenue de la Ville de Vichy|88400||1bi|1aq|
+Hôtel de la Jamagne|h|3|45|2 boulevard de la Jamagne|88400||1c0|1bc|
+Hôtel les Loges du Parc|h|3|38|12/14 avenue de la Ville de Vichy|88400||1aw|1b1|
+Hôtel la Réserve|h|3|35|2 avenue du 19 novembre|88400||1bp|1aq|
+Hôtel des Bains|h|3|32|16 boulevard Adolphe Garnier|88400||1bd|1bn|
+Hôtel Restaurant la Route Verte|h|2|28|61 Boulevard de la Jamagne|88400||1di|1e7|
+Hôtel de la Paix|h|2|24|6 avenue de la Ville de Vichy|88400||1b8|1ar|
+Hostellerie des Bas-Rupts et Chalet Fleuri|h|4|23|181 route de la bresse|88400||160|19z|
+Hôtel Restaurant l'Écho du Lac|h|2|21|4 chemin de sapois|88400||19r|17f|
+Hôtel les Reflets du Lac|h|3|20|201 chemin du tour du lac|88400||1bu|12h|
 Hôtel Timgad|h|2|19|57 boulevard kelsch|88400||1cn|1eu
-Hôtel Aubergade|h|3|18|20 place des Déportés|88400||1bw|1bw
+Hôtel Aubergade|h|3|18|20 place des Déportés|88400||1bw|1bw|
 Hôtel l'Echappée Vosgienne|h|3|16|16 CHEMIN JEAN MARIE LEDUC|88400||191|16e
-Hôtel le Manoir au Lac|h|4|16|59 Chemin De La Droite Du Lac|88400||1c4|17i
+Hôtel le Manoir au Lac|h|4|16|59 Chemin De La Droite Du Lac|88400||1c4|17i|
 Hôtel le Lido|h|2|14|138 Chemin du Tour du Lac|88400||1aj|12t
 Hôtel les Sapins|h|2|14|6 rue du 152ème Régiment d'Infanterie|88400|||
 Auberge au Bord du Lac|h|2|12|166 chemin du tour du lac|88400||1b3|12i
-Résidence Tilleul Plaza|rt|3|12|1 Rue des Vosges|88400||1ar|1cc
+Résidence Tilleul Plaza|rt|3|12|1 Rue des Vosges|88400||1ar|1cc|
 L'Escapade Géromoise|mh||3|Chemin des Bas Rupts 51|88400||15w|1bx|o
 Ancienne École du Phény|ah||||88400||15u|128|o
 Auberge de Grouvelin|h||||88400||13f|1n0|o
@@ -43,9 +44,23 @@ Chalet (nom non renseigné)|ch||||88400||1eo|1jr|mo
 Chalet Atlas|ch|||Chemin de la Rayée 118|88400||187|1ew|mo
 Chalet chamois|ch|||Chemin de la Rayée 129|88400||18i|1eu|mo
 Chalet des Épinettes|ch|||Chemin des Épinettes 127|88400||1er|1ew|mo
-Gîte du Belvédère|ch|||Chemin du Belvédère|88400||1aj|1di|mo
+Gîte du Belvédère|ch|3||Chemin du Belvédère|88400||1aj|1di|mo
 Gîtes & Chalets Pima|ch||||88400||1e3|1eo|mo
 Le boro|ch|||52|88400||17g|10f|mo
 Les SPAtules|ap|||Chemin des Bas Rupts 53|88400||15u|1bu|mo
 Village de Vacances Epaf la Fechenotte|vv|3||84 chemin de la pépinière|88400||1d1|18q|m
 Village de Vacances le Herbau|vv|3||136 chemin de la pépinière|88400||1d8|19z|m
+Le Grand Hôtel Spa|h|4||Place du Tilleul|88400||1b0|1ca||dt
+Chambres d'hôtes Chalet L'épinette|mh|||2 chemin des Fauvettes|88400||1f6|1fy||dt
+Appart'hôtel Lido  Gérardmer|h|||138 Chemin du Tour du Lac|88400||1ao|138||dt
+Hôtel Les Sapins|h|2||6 Rue du 152 ème R.I.|88400||1a5|1al||dt
+Chambres d'hôtes Les Grelines|mh|||Coteau des Xettes 137 Chemin de la Pépinière|88400||1d6|19p||dt
+L'Annexe by La Réserve|h|3||4 Route d'Épinal|88400||1bt|1af||dt
+Résidence  Le Herbau|vv|3||136 chemin de la Pépinière|88400||1d5|19q||dt
+Chambres d'hôtes Au nid cosy d'Isa|mh|||11 rue des Sources|88400||1dx|1de||dt
+Chambres d'hôtes - Chalet des Beuquillons|mh|||24 chemin des Beuquillons|88400||1fa|1eq||dt
+Résidence Les Spatules|ac|||53 Chemin des Bas-Rupts|88400||15l|1bx||dt
+Hôtel-Restaurant sportif L'Échappée Vosgienne|h|3||16 chemin Jean-Marie Leduc|88400||18m|16o||dt
+Chambres d'hôtes La ferme du Levant|mh|||21 chemin de Nayemont|88400||1jz|1hx||dt
+Odcvl maison tous séjours La Mauselaine|vv|||25 Chemin du Rond Faing|88400||17o|1ge||dt
+Auberge La Drosera|ac|||Les Bas-Rupts 20 Chemin des Hauts Rupts|88400||15v|1ch||dt

@@ -1,3 +1,5 @@
 @f02643|49.2|3.0|fr|Ressons-le-Long
-Ferme de la Montagne|mh||10||02290||1f9|15e|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Ferme de la Montagne|ap||10||02290||1f9|15e|o
 Camping la Halte de Mainville|cp|3||18 route du Routy|02290||1hl|163|m
+Camping la Halte de Mainville|cp|3||18 rue du Routy|02290||1i7|163||dt

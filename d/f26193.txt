@@ -1,9 +1,17 @@
 @f26193|44.0|5.3|fr|Montbrun-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte de Vergol|mh||||26570||1m7|sr|o
 Hôtel des Voyageurs|h||||26570||1cv|145|o
 Le Bellevue|mh||||26570||1cu|133|o
-Résidence du Château des Gipières|h||||26570||1c0|15c|o
-Studio Walla Confort Centre|ap||1|Rue Notre-Dame 83|26570||1cv|13x|mo
+Résidence du Château des Gipières|ap|2|||26570||1c0|15c|o
+Studio Walla Confort Centre|ap|2|1|Rue Notre-Dame 83|26570||1cv|13x|mo
 Maison d'hôtes (nom non renseigné)|mh||||26570||1cr|12e|mo
 Maison d'hôtes (nom non renseigné)|mh||||26570||1cr|13n|mo
 Village de Vacances Léo Lagrange|vv|3||625 chemin du serre|26570||1b2|13v|m
+La Maison de Marguerite|mh|||2140 route des Alpes|26570||1fs|18z||dt
+Le Mas de Reilhanette-Chambres d'hôtes|mh|||115, La Justice CHAMPAUGIER|26570||1a3|10p||dt
+Salle de réception / Privatisation Gîtes de Moussan|ac|||Moussan|26570||1fh|17o||dt
+L'Abbaye|mh|||Place de l'église|26570||1cr|12h||dt
+Le Deffends de Redon|mh|||Le Deffends de Redon 815 chemin d'entressargue-séramian|26570||1b6|176||dt
+Le Pré des Arbres|cp|||la Cheminade 114 chemin de la piscine|26570||1cy|150||dt
+Ateya - Hameau des Sources|vv|||510 Route des Thermes Résidence le Hameau des Sources|26570||1by|141||dt

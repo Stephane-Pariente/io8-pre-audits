@@ -1,4 +1,6 @@
 @f37225|47.2|0.8|fr|Saint-Martin-le-Beau
-Auberge de la Treille|h|2|8|2 rue d'Amboise|37270||175|uf
-Hôtel le Pigeonnier|h|1|8|3 rue de la vallée des Brunettes|37270||16b|z1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de la Treille|h|2|8|2 rue d'Amboise|37270||175|uf|
+Hôtel le Pigeonnier|h|1|8|3 rue de la vallée des Brunettes|37270||16b|z1|
 Beauregard Bed & Breakfast|mh||||37270||172|um|o
+Domaine Aurore de Beaufort|mh|||Cangé 23 RUE DES CAVES|37270||1a9|qd||dt

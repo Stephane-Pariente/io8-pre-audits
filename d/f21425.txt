@@ -1,3 +1,6 @@
 @f21425|47.5|4.2|fr|Montbard
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Gare|h|2|||21500||x4|11s|o
 Camping Municipal les Treilles|cp|3||Rue Michel Servet|21500||100|11l|m
+Camping Municipal Les Treilles|cp|3||Rue Michel Servet|21500||10e|10t||dt
+Hôtel-Restaurant de l'Ecu Coupat Père et Fils|h|||7 rue Auguste Carré|21500||yu|12t||dt

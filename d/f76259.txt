@@ -1,10 +1,11 @@
 @f76259|49.6|0.2|fr|Fécamp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Fécamp|h|2|75|Boulevard suzanne clément|76400||16z|1is
-Hôtel le Grand Pavois|h|3|36|15 Quai de la Vicomté|76400||18q|1a4
+Hôtel le Grand Pavois|h|3|36|15 Quai de la Vicomté|76400||18q|1a4|
 Hôtel d'Angleterre|h|2|32|91/93 rue d'Angleterre|76400|||
-Hôtel du Commerce|h|2|22|26 Place Bigot|76400||181|1d8
-Hôtel de la Plage|h|2|21|87 rue de la plage|76400||18a|195
-Hôtel Vent d'Ouest|h|2|19|3 avenue Gambetta|76400||182|1cq
+Hôtel du Commerce|h|2|22|26 Place Bigot|76400||181|1d8|
+Hôtel de la Plage|h|2|21|87 rue de la plage|76400||18a|195|
+Hôtel Vent d'Ouest|h|2|19|3 avenue Gambetta|76400||182|1cq|
 Citybreak|mh||||76400||19e|1bb|o
 Clé Vacances|mh||||76400||18f|1al|o
 Ferme de la Chapelle|h|3||Route du Phare|76400||1aj|1bm|o
@@ -16,3 +17,8 @@ Camping Domaine de Renèville|cp|3||Chemin de Nesmonds|76400||17l|18w|m
 La Pause|ap||||76400||19f|1ba|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue Verte Orée 6|76400||16k|1f1|mo
 Palais Justice|ap||||76400||17t|1de|mo
+Ibis Budget Fécamp|h|2||Boulevard Suzanne Clément|76400||16f|1i5||dt
+Gîtes de France® - A La Maison Blanche|mh|||24, Rue de la Plage|76400||18n|19j||dt
+La Maison Alphonse|mh|||36 Rue Leon Degenetais|76400||17k|1c8||dt
+La 813|mh|||3 Rue Jacques Huet|76400||179|1dw||dt
+En Rouge et Blanc|mh|||13 Rue du Petit Moulin|76400||17m|1f7||dt

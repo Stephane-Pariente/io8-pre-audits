@@ -1,23 +1,24 @@
 @f50410|48.4|-1.7|fr|Pontorson
-Hôtel Ariane|h|3|39|50 boulevard Clémenceau|50170||16d|1hr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Ariane|h|3|39|50 boulevard Clémenceau|50170||16d|1hr|
 Hôtel Auberge de la Baie|h|2|33|44 route de la Rive|50170||1my|1ns
-Best Western Hôtel Montgomery|h|3|31|13 rue Couesnon|50170||16h|1gc
-Hôtel la Baie Royale|h|3|12|37 RUE DE LA LIBERATION|50170||16r|1ip
-Hôtel Restaurant Eugenie|h|2|9|59 RUE COUESNON|50170||16k|1h3
+Best Western Hôtel Montgomery|h|3|31|13 rue Couesnon|50170||16h|1gc|
+Hôtel la Baie Royale|h|3|12|37 RUE DE LA LIBERATION|50170||16r|1ip|
+Hôtel Restaurant Eugenie|h|2|9|59 RUE COUESNON|50170||16k|1h3|
 Au Jardin Saint-Michel|h||||50170||16t|1ip|o
 B&B La Rive|mh|||Route de la Rive 7|50170||1mg|1nx|o
 Chez Marilyn|mh||||50170||1k2|1r5|o
 Entre Mont et Merveille|h||||50170||16o|1g0|o
-Gite Saint-Michel|h||||50170||16s|1h3|o
+Gite Saint-Michel|ap||||50170||16s|1h3|o
 Gites Thecel|mh|||Route de la Rive 19|50170||1n6|1nj|o
 Hôtel Le XIV|h|||Rue du Docteur Tizon 14|50170||16h|1hp|o
 Hôtel de France|h||||50170||169|1hv|o
-L'Orée du Mont|h||||50170||172|1g3|o
-L'Âme du Gourmand|h||||50170||169|1g9|o
+L'Orée du Mont|mh||||50170||172|1g3|o
+L'Âme du Gourmand|ap|3|||50170||169|1g9|o
 L'Étape du Mont|ah||||50170||17i|1gg|o
 La Bagatelle|h||||50170||16r|1ib|o
 La Tour Brette|h||||50170||16k|1g2|o
-Le Grenier du Jardin|h||||50170||16r|1ij|o
+Le Grenier du Jardin|mh||||50170||16r|1ij|o
 Le Lithana|h||||50170||16v|1jd|o
 Le Victor Hugo|h|||Rue Couesnon|50170||16j|1hb|o
 Mont B&B|h||||50170||169|1gu|o
@@ -25,7 +26,7 @@ Vent des Grèves|mh||||50170||1nq|1m0|o
 Villa Mons|mh||||50170||16u|1h0|o
 Étoile des Grèves|mh||||50170||1nu|1m1|o
 Camping Haliotis|cp|3||Chemin des soupirs|50170||179|1fr|m
-Gîte de la Martinerie|ap||||50170||191|1sg|mo
+Gîte de la Martinerie|ap|3|||50170||191|1sg|mo
 Gîte du Mont Saint-Michel|ch||||50170||1dz|1eu|mo
 La Villa Saint-Martin|ch||||50170||1dq|1g2|mo
 Le Coin des Hirondelles|ch||||50170||1kc|1qr|mo
@@ -33,3 +34,16 @@ Le Relais de Moidrey|ch||||50170||1d3|1fu|mo
 Maison d'hôtes (nom non renseigné)|mh|||Route de la Rive 29|50170||1nm|1n0|mo
 Maison d'hôtes (nom non renseigné)|mh||||50170||19f|1ht|mo
 Prieuré du Mont St Michel|ch|||Rue du Prieuré Ardevon 2|50170||1k5|1qq|mo
+Gîtes de France G333184 : La Butte|mh|||VESSEY 3 La Butte  VESSEY|50170||t1|23y||dt
+Chambre d'Hôtes  > Au Petit Villeneuve|mh|||2 route de Villeneuve MOIDREY|50170||19i|1hr||dt
+Hôtel Auberge de la Baie|h|2||ARDEVON 44 route de la Rive|50170||1ny|1ms||dt
+Chambres d'Hôtes > La Vieille Foulonnière|mh|||7 rue de la Barre LES PAS|50170||1fp|1pe||dt
+Chambres d'Hôtes > Au P'tit Mont|mh|||ARDEVON 5 route de Saint-Gilles|50170||1h3|1sz||dt
+Hôtel de France|h|||50 boulevard Clémenceau|50170||16c|1hm||dt
+Chambres d'hôtes > Le Clos Saint-Gilles|mh|||2 route de Saint Gilles|50170||1gz|1t0||dt
+Chambre d'Hôtes > La Bastide du Moulin|mh|||MOIDREY 9 route de la Grève|50170||1cy|1fy||dt
+Chambres d'hôtes > Du Clos du Roi|mh|||BOUCEY 13 rue du Clos du Roi|50170||13o|1ji||dt
+Chambres d'hôtes > Maison Mama Neko|mh|||6 rue de la Grenouillère|50170||15s|1gb||dt
+Chambre d'Hôtes > Les Sapins|mh|||12 boulevard du Général de Gaulle|50170||178|1hi||dt
+Mont d'Or Saint Michel|vv|||51 rue de la Libération|50170||16u|1jd||dt
+Chambre d'Hôtes > Domaine de la Pommeraie|mh|||MACEY 6 Demanche|50170||1ae|28b||dt

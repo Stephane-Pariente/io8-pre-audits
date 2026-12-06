@@ -1,7 +1,12 @@
 @f13019|43.3|5.2|fr|Cabriès
-Résidence Terres de France - la Cabre d'Or|rt|3|74|ALLÉE DU GOLF|13480||157|15o
-Kyriad Résidence Cabries|rt|3|70|ROUTE DE CALAS|13480||16z|1g6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Terres de France - la Cabre d'Or|rt|3|74|ALLÉE DU GOLF|13480||157|15o|
+Kyriad Résidence Cabries|rt|3|70|ROUTE DE CALAS|13480||16z|1g6|
 Hôtel F1 Marseille Plan de Campagne N°1|h|1|61|Centre Commercial Barnéoud|13480|||
 Hôtel ibis Styles Cabriès Aix-En-Provence TGV|h|3|58|900 Allée du Golf|13480||167|15x
-Hôtel la Bastide Bourrelly|h|5|20|Place Albert Florens - Calas|13480||18n|16q
+Hôtel la Bastide Bourrelly|h|5|20|Place Albert Florens - Calas|13480||18n|16q|
 Hôtel Victor|h|3|12|Rue du lac|13480||17u|111
+Hôtel F1 Marseille Plan de Campagne N°1|h|1||Centre commercial Barnéoud|13480||wv|19t||dt
+Hôtel Victor|h|3||Rue du Lac Domaine du Lac Bleu|13480||181|10x||dt
+La Milane|mh|||4030 route du pont de Bouc|13480||15z|1fs||dt
+Ibis Styles Cabriès Aix-en-Provence TGV|h|3||900 Allée du Golf Golf de la Cabre d'Or|13480||16n|15o||dt

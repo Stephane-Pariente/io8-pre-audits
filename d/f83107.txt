@@ -1,4 +1,5 @@
 @f83107|43.2|6.5|fr|Roquebrune-sur-Argens
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel F1 Fréjus Roquebrune-Sur-Argens|h|1|95|Rue Pol Fabre|83520||21b|11c
 Hôtel B&B Fréjus Roquebrune|h|2|70|Rue de la Tuilerie, Parc des Garillans|83520||20k|12i
 Résidence Pierre & Vacances les Calanques des Issambres|rt|4|68|BOULEVARD DU MéROU|83380||1bt|1ms
@@ -30,3 +31,7 @@ Village Club Miléade de Roquebrune-Sur-Argens|vv|3||Boulevard Kennedy|83520||1v
 Village Club Miléade des Issambres Gaillarde|vv|3||Les Issambres|83520||205|11e|m
 Village Club Miléade des Issambres Val d'Esquières|vv|3||Boulevard du Val d'Esquières|83380||144|1ez|m
 Village Vacances le Castelet|vv|3||Rue du Château de Vaudois|83520||1mq|1ip|m
+Hôtel B&B Roquebrune|h|2||Rue de la Tuilerie Parc des Garillans|83520||20e|121||dt
+Le Corsaire II|h|2||1273 RD 559|83380||14d|1ke||dt
+Villa Sambro|vv|||RD 559 4042 Corniche des Issambres|83380||146|1kd||dt
+Résidence Sous Le Soleil|vv|||79 avenue des Actinies|83380||13v|1j3||dt

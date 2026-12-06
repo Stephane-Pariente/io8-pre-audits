@@ -1,3 +1,5 @@
 @f50417|49.4|-1.5|fr|Quettehou
-Hôtel la Demeure du Perron|h|3|20|1 rue Flandres Dunkerque|50630||1hi|1jb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Demeure du Perron|h|3|20|1 rue Flandres Dunkerque|50630||1hi|1jb|
 Camping le Rivage|cp|4||75 rue Sainte Marie|50630||1dw|1hg|m
+Camping Le Rivage|cp|4||75 rue Sainte-Marie|50630||1ds|1ir||dt

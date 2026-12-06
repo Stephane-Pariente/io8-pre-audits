@@ -1,10 +1,11 @@
 @f34209|43.1|3.2|fr|Portiragnes
-Hôtel le Mirador|h|3|16|4 boulevard du Front de Mer|34420||1de|19i
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mirador|h|3|16|4 boulevard du Front de Mer|34420||1de|19i|
 Mas de Bellégou|mh||2|Rue des Résistants 6|34420||1kb|11b|o
 Domaine de Roque Haute|mh||||34420||1jl|19v|o
 Goélia|h||||34420||1dh|17a|o
 Le Plaza Hotel|h|1|||34420||1nf|14d|o
-Les chalets de la plage|h||||34420||1dl|19d|o
+Les chalets de la plage|pr||||34420||1dl|19d|o
 Auberge de jeunesse (nom non renseigné)|ah||||34420||1el|197|mo
 Camping Plage du Midi|cp|2||Avenue du Grand Salan|34420||1fz|11t|m
 Camping l'Émeraude|cp|4||Chemin Départemental 37 les Gaillardels|34420||1dl|19l|m
@@ -29,3 +30,8 @@ Les Marines Nr. 88|ch||||34420||1d3|163|mo
 Villa 3 chambres|ch||||34420||1le|120|mo
 Village de Vacances Domaine de la Dragonnière|vv|3||Domaine de l'Espagnac|34420||1lk|ya|m
 Village de Vacances l'Ami Soleil Domaine des Tamaris|vv|3||Avenue des Mûriers|34420||1dq|19l|m
+CAMPING VAT PLAGE DU MIDI|cp|2||Avenue du Grand Salan PORTIRAGNES PLAGE|34420||1dv|16h||dt
+VILLAGE VACANCES DE L'ESPAGNAC|vv|3||RD 612|34420||1n6|18u||dt
+DOMAINES LES TAMARIS L'AMI SOLEIL|vv|3||PORTIRAGNES PLAGE 2 avenue des Mûriers|34420||1em|199||dt
+CAMPING L'EMERAUDE|cp|4||Chemin départemental 37 Les Gaillardels PORTIRAGNES PLAGE|34420||1ge|18q||dt
+RÉSIDENCE GOÉLIA SUN VILLAGE|h|||4 rue du Bosquet PORTIRAGNES PLAGE|34420||1dt|16u||dt

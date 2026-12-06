@@ -1,3 +1,6 @@
 @f46229|44.8|1.6|fr|Puybrun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant des Arts|h|2||Place Grande|46130||wp|1g5|o
 Camping de la Sole|cp|4||La Sole|46130||we|1hq|m
+Camping La Sole|cp|4||360 route de la Sole|46130||vq|1hk||dt
+Hôtel Restaurant Le Rhum' Antik|h|2||Place Grande|46130||wp|1g5||dt

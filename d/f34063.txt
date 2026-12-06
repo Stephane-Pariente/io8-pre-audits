@@ -1,9 +1,10 @@
 @f34063|43.3|3.2|fr|Caux
-Domaine Chartreuse de Mougères|mh||5|Domaine Chartreuse de Mougères|34720||1jc|12f|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Domaine Chartreuse de Mougères|ap|3|5|Domaine Chartreuse de Mougères|34720||1jc|12f|o
 La Maison de Rose|mh||2|Rue Jean Jaurès 6|34720||1lr|1ah|o
 Lou Cantou|mh||2|Rue Jean Jaurès 3|34720||1lp|1ah|o
 15 Grand Rue|mh|||Grand Rue 15|34720||1l9|1am|o
-Domaine Croix-Maro|mh|||Boulevard du Puits-Allier 12|34720||1lq|1b9|o
+Domaine Croix-Maro|ap|||Boulevard du Puits-Allier 12|34720||1lq|1b9|o
 La Place Basse|mh|||Place Basse 4|34720||1la|1ap|o
 Le Chien Fugueur|mh|||Impasse du Jeu de Ballon 9|34720||1lm|1ae|o
 Amarsol|ch|||Route de Fontès 7 bis|34720||1ne|1ac|mo

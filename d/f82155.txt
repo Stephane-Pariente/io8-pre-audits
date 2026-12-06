@@ -1,4 +1,5 @@
 @f82155|44.0|1.5|fr|Saint-Antonin-Noble-Val
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Pélisserie|mh||5|Rue de la Pelisserie 7|82140||16d|1za|o
 Le Jardin Secret|mh||4|Avenue du Docteur Paul Bénet 15|82140||16l|1yz|o
 Grues & ara|mh||3|Chemin de Mazedes 169|82140||1dh|26e|o
@@ -119,7 +120,7 @@ La grange de Nibouzou|ch|||Chemin de la Côte des Ânes 663|82140||17k|21i|mo
 Le Cayre|ch|||Chemin de Tabarly 404|82140||18r|1nm|mo
 Le Petit Grange|ch|||Chemin de Sainte Sabine 1123|82140||10v|2ap|mo
 Le gîte de Paxou|ch||||82140||109|1t8|mo
-Les gorges de l'Aveyron|ch||||82140||169|23y|mo
+Les gorges de l'Aveyron|ch|4|||82140||169|23y|mo
 Lodge « Le Hibou »|ch||||82140||1a1|1gm|mo
 Maison Fontaine|ch|||Chemin de Sainte Sabine 1123|82140||10w|2ap|mo
 Maison de l'amour|ch|||Rue Droite 20|82140||16d|1z1|mo
@@ -127,3 +128,7 @@ Moulin de Roumégous|ch||||82140||162|1wu|mo
 Ostalavanda|ch||||82140||1d6|1u0|mo
 Tente Safari « La Brousse »|ch||||82140||1a1|1gk|mo
 Villa Roumégous|ch|||Chemin de Roumégous 397|82140||164|1wn|mo
+Camping Les Trois Cantons|cp|4||Lieu-Dit Les 3 Cantons 6486 côte de liquieres|82140||1hw|1il||dt
+Camping Municipal Le Ponget|cp|2||Chemin des neuf pierres (Route de Caylus)|82140||189|1z6||dt
+Camping Le Noble Val|cp|3||Route De Marsac Vacances André Trigano|82140||163|233||dt
+Camping à la ferme Domaine Audubert|cp|||153 Chemin d'Audubert|82140||1a0|1gc||dt

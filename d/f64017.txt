@@ -1,2 +1,6 @@
 @f64017|43.0|-1.0|fr|Alos-Sibas-Abense
-Hôtel du Pont d'Abense|h||||64470||ul|11m|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Pont d'Abense|h|2|||64470||ul|11m|o
+Camping du Pont d'Abense|cp|||Abense-de-Haut|64470||uz|11w||dt
+Domaine de Francon|mh|||Quartier Eskieta|64470||sf|zv||dt
+Camping à la ferme Carrique|cp|2|||64470||ub|ww||dt

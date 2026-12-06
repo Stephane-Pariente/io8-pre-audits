@@ -1,6 +1,9 @@
 @f25380|46.6|6.2|fr|Métabief
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Étoiles des Neiges|h|3|22|4 rue du village|25370||1cp|174
-Géraniums et neige fraîche|mh||5|Rue du Village 34|25370||1c2|14s|o
+Géraniums et neige fraîche|ap|5|5|Rue du Village 34|25370||1c2|14s|o
 Les Sapins de l'Amitié|ah||||25370||1c5|16c|o
 Village de Vacances Azureva Métabief|vv|3||15 rue de la Rançonnière|25370||1af|14r|m
 Village de Vacances Vtf le Bief Rouge|vv|2||12 rue du Village|25370||1cb|166|m
+L'Étoile des Neiges|h|3||4 rue du Village|25370||1cp|175||dt
+Gîte de groupe - Le Chalet de Montagne|ac|||Rue des Chalets|25370||1b4|16i||dt

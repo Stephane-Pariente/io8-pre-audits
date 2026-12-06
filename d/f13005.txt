@@ -1,8 +1,16 @@
 @f13005|43.1|5.4|fr|Aubagne
-Best Western Linko Hôtel|h|4|72|4 cours Voltaire|13400||1hz|1av
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Linko Hôtel|h|4|72|4 cours Voltaire|13400||1hz|1av|
 Hôtel Campanile Aubagne Alta Rocca|h|3|70|1120 route de Gémenos|13400||1is|1g0
-Hôtel Relais des Brasseurs|h|3|59|1125 Avenue des Paluds|13400||1h4|1ht
-Hôtel ibis Budget Aubagne les Paluds Agora|h|2|57|Centre de vie Agora|13400||1fv|1kh
+Hôtel Relais des Brasseurs|h|3|59|1125 Avenue des Paluds|13400||1h4|1ht|
+Hôtel ibis Budget Aubagne les Paluds Agora|h|2|57|Centre de vie Agora|13400||1fv|1kh|
 Tulip Hotels & Residences - Marseille Aubagne|h|3|56|235 D8N route de Paris à Toulon|13400||1e8|1l2
 Hôtel Noemys Pont de l'Étoile|h|3|39|Chemin de la Gauthière|13400||1pr|1hv
 Camping Youcamp Village - Marseille Provence|cp|3||1915 chemin de la Thuilière|13400||1j3|11w|m
+Campanile PRIME - Marseille Aubagne|h|3||1120 route de Gemenos Centre d'affaire Alta Rocca|13400||1ip|1g9||dt
+Hôtel Noemys Pont de l'Etoile|h|3||Pont de l'étoile Chemin de la Gauthière|13400||1q6|1i5||dt
+Bastide Beaudinard|mh|||1500 route de Beaudinard|13400||1ls|1ez||dt
+TULIP Hotels & Résidences - Marseille Aubagne|h|3||235 D8N|13400||1fy|1fj||dt
+Domaine Jobert|mh|||Domaine Jobert 595 chemin de la Font de Mai|13400||1my|149||dt
+La Châteaude|mh|||RN 396 14 La Châteaude - Est|13400||1q5|1i5||dt
+La Royante|mh|||340 impasse de La Royante|13400||1in|16b||dt

@@ -1,4 +1,5 @@
 @f88500|47.8|6.7|fr|Ventron
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Domaine de Montagne - Chalet Frere Joseph|h|5|28|5001 Route de Frère Joseph|88310||zr|1eh
 Là haut & spa|mh|||Chemin du Haut du Riant 2|88310||10h|16u|o
 Ferme du Riant|ap||3||88310||zd|175|mo
@@ -6,3 +7,9 @@ Chalet (nom non renseigné)|ch|||Chemin Pré Bornier 2|88310||13c|14q|mo
 La Maison de Cécile|ap|||Sous l'Hermitage 6|88310||ze|19q|mo
 La grange à Henry|ch||||88310||11d|1do|mo
 Le Chalet de Valentine|ap|||Sous l'Hermitage 3|88310||z6|1a1|mo
+Gîte du tilleul|ac|||67 route d'Alsace|88310||107|1fv||dt
+La Ferme|ac|||13 Chemin des Chauds Fours|88310||130|1bf||dt
+La Ferme du douanier|ac|||6 Chemin des chauds Fours|88310||z1|1fv||dt
+Chambres d'hôtes le Balcon de la Zimette|mh|||32 Chemin du Rupt du Moulin|88310||14q|1ds||dt
+Chalet Frère Joseph - Domaine de Montagne|h|5||Ermitage Frère Joseph|88310||yt|19a||dt
+Refuge des amis de la nature "Les falères"|ac|||28 Chemin du Rupt du Moulin|88310||14j|1e6||dt

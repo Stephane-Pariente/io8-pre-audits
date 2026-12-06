@@ -1,10 +1,11 @@
 @f34199|43.3|3.3|fr|Pézenas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Distillerie de Pézenas|rt|4|50|6 rue Calquières Hautes|34120||18w|yw
 Hôtel B&B Pezenas|h|2|49|ZAC les Rodettes|34120|||
-Le Grand Hôtel Molière|h|3|23|40 place du 14 juillet|34120||18l|yw
-Hôtel le Saint Germain|h|3|16|6 avenue Paul Vidal de la blache|34120||182|vx
+Le Grand Hôtel Molière|h|3|23|40 place du 14 juillet|34120||18l|yw|
+Hôtel le Saint Germain|h|3|16|6 avenue Paul Vidal de la blache|34120||182|vx|
 Auberge le Pailler|ac||1|Domaine saint martin de graves|34120|||
-La Comédie de Pézenas|h||4|Rue Denfert Rochereau 18|34120||180|y9|o
+La Comédie de Pézenas|ap|1|4|Rue Denfert Rochereau 18|34120||180|y9|o
 Maison 1634|mh||3||34120||180|xu|o
 Au bout du Pré|mh||||34120||181|zt|o
 B&B Hôtel|h|||Rue des Frères Bouillon|34120||14n|ur|o
@@ -21,3 +22,6 @@ Gîte La Poterie|ap||||34120||18q|xu|mo
 Gîte Le Jardin|ch||||34120||19y|yh|mo
 Le Jardin d'Iris|ch||||34120||16d|xy|mo
 Mes à Moi|ap||||34120||18k|ym|mo
+HÔTEL B&B PÉZENAS|h|2||ZAC des Rodettes 17 rue des Frères Bouillon|34120||14o|ul||dt
+CAMPOTEL DE PÉZENAS - LE CASTELSEC|vv|||Rue Louis Audibert Parc Loisirs de Castelsec|34120||16r|wa||dt
+LA CHAMBRE DU 5|mh|||5 rue Canabasserie|34120||18w|xz||dt

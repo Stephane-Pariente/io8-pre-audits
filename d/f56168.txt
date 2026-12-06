@@ -1,5 +1,6 @@
 @f56168|47.4|-3.3|fr|Plouharnel
-Hôtel Carnac Lodge|h|3|20|Kerhueno|56340||1gu|1j5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Carnac Lodge|h|3|20|Kerhueno|56340||1gu|1j5|
 Hôtel l'Hippocampe|h|3|20|Route de Carnac|56340||1ib|1hx
 Eliane Dreano|mh|||Rue de la baie 2|56340||1ip|1g5|o
 Gîte du Téno Bras|mh||||56340||1ig|1gz|o
@@ -18,3 +19,10 @@ La Maison Porh En Iliz|ch||||56340||1i9|1ev|mo
 Le grain de swell|ch||||56340||1iy|1e6|mo
 Maison d'hôtes (nom non renseigné)|mh||||56340||1k9|1e9|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue Ty Derias 21|56340||1ir|1fo|mo
+Camping de Kersily|cp|3||Sainte-Barbe 8 Kersily|56340||1mq|1aw||dt
+Camping municipal des Sables Blancs|cp|2||Route de Quiberon Sables blancs|56340||1bo|1db||dt
+Hôtel l'Hippocampe SPA|h|3||Route de Carnac 3 Kerhuéno|56340||1h3|1jj||dt
+Camping Les Pirates de Carnac|cp|4||Village de Kerogile|56340||1lp|1lx||dt
+Camping de Loperhet|cp|3||Lieu Dit Loperhet Route Des Plages|56340||1ny|18p||dt
+Imagin'le Morbihan|mh|||6, impasse de Kergazec|56340||1ok|1b2||dt
+Auberge des Dunes - Rêves de Mer|ac||||56340||1j3|1g5||dt

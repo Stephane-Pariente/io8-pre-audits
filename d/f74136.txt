@@ -1,21 +1,22 @@
 @f74136|45.8|6.3|fr|Le Grand-Bornand
-Résidence le Village de Lessy|rt|4|144|1230 route de Samance|74450||1cl|16y
-Residence Mgm Chalets de Joy|rt|5|50|305 Route du Nant Robert|74450||145|126
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Village de Lessy|rt|4|144|1230 route de Samance|74450||1cl|16y|
+Residence Mgm Chalets de Joy|rt|5|50|305 Route du Nant Robert|74450||145|126|
 Best Western Hôtel Chalet les Saytels|h|4|30|33 route de la vallée du bouchet|74450||13m|zp
-Residence Mgm le Roc des Tours|rt|4|30|7030 Route du Chinaillon|74450||1cb|178
-Hôtel le Vermont|h|3|23|607 route de la vallée du Bouchet|74450||13r|11q
-Hotel la Pointe Percee|h|2|21|71 place de la grenette|74450||13m|ze
-Hôtel Restaurant la Croix Saint Maurice|h|3|21|29 place de la Grenette|74450||13k|ze
-Résidence Chalet Valora|rt|3|21|415 route du Nant Robert|74450||141|12d
-Résidence les Aravis|rt|2|20|353 route de la Vallée du Bouchet|74450||13t|10t
-Hôtel le Delta|h|3|19|136 route de la patinoire|74450||130|100
-Hôtel le Rookie Mountain|h|2|18|108 chemin des Télécabines|74450||142|11m
+Residence Mgm le Roc des Tours|rt|4|30|7030 Route du Chinaillon|74450||1cb|178|
+Hôtel le Vermont|h|3|23|607 route de la vallée du Bouchet|74450||13r|11q|
+Hotel la Pointe Percee|h|2|21|71 place de la grenette|74450||13m|ze|
+Hôtel Restaurant la Croix Saint Maurice|h|3|21|29 place de la Grenette|74450||13k|ze|
+Résidence Chalet Valora|rt|3|21|415 route du Nant Robert|74450||141|12d|
+Résidence les Aravis|rt|2|20|353 route de la Vallée du Bouchet|74450||13t|10t|
+Hôtel le Delta|h|3|19|136 route de la patinoire|74450||130|100|
+Hôtel le Rookie Mountain|h|2|18|108 chemin des Télécabines|74450||142|11m|
 Hôtel les Flocons|h|3|18|748 route de l'Envers|74450||150|13s
 Hôtel les Écureuils|h|3|17|431 route de la Vallée du Bouchet|74450||13u|113
 Hôtel l'Alpage|h|3|14|7151 Route du Chinaillon|74450||1ch|17l
-Hôtel la Crémaillère|h|3|14|7134 route de Chinaillon|74450||1cf|17k
-Hôtel et Chalet les Cimes|h|4|8|16 route de la Floria|74450||1c2|16a
-Hôtel les Fermes de Pierre et Anna|h|3|8|4722 Route de la Vallée du Bouchet|74450||11l|1fh
+Hôtel la Crémaillère|h|3|14|7134 route de Chinaillon|74450||1cf|17k|
+Hôtel et Chalet les Cimes|h|4|8|16 route de la Floria|74450||1c2|16a|
+Hôtel les Fermes de Pierre et Anna|h|3|8|4722 Route de la Vallée du Bouchet|74450||11l|1fh|
 Cortina|h||||74450||1cs|185|o
 Crémallière|h||||74450||1cg|17q|o
 L'Isalou|mh||||74450||1bm|14t|o
@@ -24,3 +25,8 @@ Camping le Clos du Pin|cp|3||Le clos du Pin|74450||130|148|m
 Hôtel (nom non renseigné)|h||||74450||13z|11f|mo
 Les Congères - Androsace|ap||||74450||1ba|15e|mo
 Village de Vacances Auberge Nordique|vv|3||115 route de Lormay|74450||13j|1j4|m
+Chalet Les Saytels, BW Signature Collection|h|4||Le Grand-Bornand Village 33 route de la vallée du Bouchet|74450||13n|zp||dt
+Camping L'Escale|cp|3||Le Grand-Bornand Village 33 chemin du Plein Air|74450||12w|zn||dt
+Camping Le Clos du Pin|cp|3||1222 route de la vallée du Bouchet Le Grand-Bornand village Le Clos du Pin|74450||12y|13l||dt
+Hôtel Les Flocons|h|3||Le Grand-Bornand Chinaillon 748 route de l'Envers du Chinaillon|74450||1au|15p||dt
+Village de vacances Auberge Nordique|vv|||1515 route de Lormay Le Grand-Bornand Vallée du Bouchet|74450||13s|1jr||dt

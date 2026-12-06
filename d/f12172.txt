@@ -1,2 +1,7 @@
 @f12172|44.5|2.5|fr|Le Nayrac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Anglade|h|2|13|Route de Laguiole|12190||vo|1az
+Hôtel Anglade|h|2||Route de Laguiole|12190||vk|19o||dt
+Auberge Fleurie|h|||251 Avenue d'Estaing|12190||uw|19f||dt
+Camping La Planque|cp|||La Planque|12190||sz|1au||dt
+Chez Domi|mh|||Gimalac|12190||u4|ys||dt

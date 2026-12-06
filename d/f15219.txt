@@ -1,3 +1,5 @@
 @f15219|45.0|2.3|fr|Salers
-Hôtel le Bailliage|h|3|23|Rue Notre Dame|15140||12l|1i5
-Hôtel des Remparts|h|3|15|Avenue de Barrouze|15140||121|1hs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Bailliage|h|3|23|Rue Notre Dame|15140||12l|1i5|
+Hôtel des Remparts|h|3|15|Avenue de Barrouze|15140||121|1hs|
+La Bastide du Cantal|h|3||9 route du Puy Mary Le Mouriol-bas|15140||14u|1jm||dt

@@ -1,3 +1,6 @@
 @f08480|49.6|4.6|fr|Villers-Semeuse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Charleville Mezières|h|3|68|Rue Louise Michel|08000||11s|13v
 Chalet (nom non renseigné)|ch||||08000||15p|14q|mo
+Hôtel "Ibis Hôtel"|h|3||Rue Louise Michel|08000||10t|12u||dt
+Restaurant "Le Dalang"|h|||Rue Louise Michel|08000||10t|12u||dt

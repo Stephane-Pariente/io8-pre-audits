@@ -1,4 +1,5 @@
 @f73230|45.1|6.1|fr|Saint-Colomban-des-Villards
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia les Chalets de Belledonne|rt|3|40|LIEU-DIT LA PIERRE|73130||1hr|11e
 Residence de la Perriere|rt|3|31|Hameaux de perrière|73130||1h0|xq
 Auberge du Glandon|h||||73130||1ht|yw|o
@@ -10,3 +11,4 @@ Hôtel (nom non renseigné)|h||||73130||1hs|11w|mo
 Hôtel (nom non renseigné)|h||||73130||1hp|11o|mo
 Hôtel (nom non renseigné)|h||||73130||1hu|11j|mo
 Hôtel (nom non renseigné)|h||||73130||1hu|11q|mo
+Résidence Goélia Les Chalets de Belledonne|vv|||La Pierre 1320 route de la Pierre|73130||1hr|11y||dt

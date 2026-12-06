@@ -1,5 +1,16 @@
 @f12270|44.2|2.9|fr|Sévérac d'Aveyron
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Sev'hôtel|h|2|30|Avenue de Paris|12150||zl|19j
-Hôtel la Bergerie|h|2|22|24 Rue du Barry|12150||xs|1c2
+Hôtel la Bergerie|h|2|22|24 Rue du Barry|12150||xs|1c2|
 Camping le Plô Aveyron|cp|3||Route de Lavernhe, recoules-prévinquieres|12150||13q|iw|m
 Camping les Calquières|cp|5||17 avenue Jean Moulin|12150||wq|19h|m
+Chambres d'Hôtes Entre Dolmens et Fontaines|mh|||Buzeins Rue du Puech|12150||1cb|js||dt
+Camping Le Plô Aveyron|cp|3||Recoules-Prévinquières Rue des Coudédiols|12150||12i|kb||dt
+Hôtel Sev'Hôtel|h|2||Sévérac-le-Château 70 avenue de Paris|12150||zl|1b2||dt
+Domaine de Soussuéjouls|ac|||Blayac, Sévérac-le-Château|12150||10v|1qd||dt
+Hôtel-restaurant de la Gare|h|||Sévérac-le-Château 1 avenue Pierre Semard|12150||yp|17t||dt
+Chambres d'hôtes "La Singulière"|mh|||7 rue Emile Zola Sévérac-le-Château|12150||w0|19d||dt
+Chambre d'hôtes Les Noisetiers|mh|||Recoules-Prévinquières Rue Emile Marcorelle|12150||12z|j6||dt
+Les Distinguées - Manoir de Bessodes|mh|||Lapanouse Bessodes le vieux|12150||15d|oy||dt
+Entre Tarn et Causses|mh|||Le Villaret|12150||zf|1vx||dt
+La Suite des Consuls|mh|||Cité Médiévale|12150||y0|1bg||dt

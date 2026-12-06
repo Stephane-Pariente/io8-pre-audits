@@ -1,4 +1,5 @@
 @f82137|44.1|1.7|fr|Parisot
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Couvent de Neuviale|mh||5||82160||1cu|1ep|o
 Le Petit Belvert|mh||3|Chemin de Pech Lamoure 79|82160||1a5|1a0|o
 La rivière|mh||||82160||1b3|155|o
@@ -27,3 +28,4 @@ Rosanne|ch||||82160||16w|17c|mo
 The Cabin|ch||||82160||176|171|mo
 Zen|ch||||82160||1bc|13c|mo
 Zeta|ch||||82160||16y|17h|mo
+Camping du Lac de Parisot|cp|2||Lac de Parisot|82160||1ba|1bv||dt

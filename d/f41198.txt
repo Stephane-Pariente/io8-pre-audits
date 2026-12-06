@@ -1,9 +1,17 @@
 @f41198|47.1|1.2|fr|Saint-Aignan
-Hôtel les Rivages de Beauval|h|3|138|67 RUE ROUGET DE LISLE|41110||1am|1du
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Rivages de Beauval|h|3|138|67 RUE ROUGET DE LISLE|41110||1am|1du|
 Hôtel les Hauts de Beauval|h|3|124|Rue du Paradis|41110||1ag|1c6
 Hotel Beauvillier|h|3|27|1 boulevard valmy|41110||1an|1dk
 Grand Hôtel Saint Aignan|h|2|26|7-9 quai Jean-Jacques Delorme|41110||1b5|1d8
-Les Hameaux de Beauval|rt|3|17|5-9 rue Maurice Berteaux|41110||1aj|1d9
+Les Hameaux de Beauval|rt|3|17|5-9 rue Maurice Berteaux|41110||1aj|1d9|
 La Boulangerie Holiday Accommodation|mh|||Rue de la Paix 5|41110||1aw|1d2|o
 Appartement touristique (nom non renseigné)|ap||||41110||174|188|mo
 Les Gîtes de Charme|ch||||41110||15m|16h|mo
+Les hauts de beauval|h|3||356 Rue du Paradis|41110||18h|176||dt
+Les pagodes de beauval|h|3||Route de Beauval|41110||15o|18t||dt
+Les jardins de beauval|h|3||Route de Beauval|41110||15l|18g||dt
+Chez B et A|mh|||39 AVENUE LEON GAMBETTA|41110||1am|1b5||dt
+Le grand hôtel - hôtels de beauval|h|2||7 Quai Jean-Jacques Delorme|41110||1b3|1dg||dt
+Beauvilliers - hôtels de beauval|h|3||1 Boulevard de Valmy|41110||1am|1dn||dt
+Le Sousmont|mh|||66 rue Maurice Berteaux le SOUSMONT|41110||1an|1c7||dt

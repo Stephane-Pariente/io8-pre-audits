@@ -1,10 +1,11 @@
 @f29058|47.7|-4.2|fr|Fouesnant
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Garrigae Cap Coz|h|3|50|26 Avenue de la Pointe|29170||1fw|1ni
-Résidence Goélia le Domaine des Glénan|rt|3|45|41 rue des Glénan|29170||18u|1nh
+Résidence Goélia le Domaine des Glénan|rt|3|45|41 rue des Glénan|29170||18u|1nh|
 Hôtel de la Pointe de Mousterlin|h|3|43|108 route de la Pointe de Mousterlin|29170||157|188
 Hôtel Belle Vue|h|3|17|Le Cap-Coz|29170||1gl|1lo
 Hôtel de la Pointe du Cap Coz|h|4|14|153 avenue de la Pointe du Cap Coz|29170||1go|1pk
-Hôtel Belle Vue|h||||29170||1ez|1ma|o
+Hôtel Belle Vue|h|3|||29170||1ez|1ma|o
 Hôtel de la Cale|h||||29170||18m|1nh|o
 Hôtel-Relais du Henvez|h||||29170||1ck|13n|o
 L'Orée du Bois|h||||29170||1ic|1gt|o
@@ -34,3 +35,14 @@ Hôtel (nom non renseigné)|h||||29170||14v|17z|mo
 Maison d'hôtes (nom non renseigné)|mh||||29170||1gu|1q2|mo
 Village de Vacances Club du Soleil Beg Meil|vv|3||Hent Ty Nod Beg Meil|29170||17k|1hi|m
 Village vacances CI ORTF|ch||||29170||17g|1ki|mo
+Camping Le Léanou (Bienvenue à la Ferme)|cp|||Hent Kerler|29170||1a2|158||dt
+Hôtel - Restaurant de la Pointe du Cap-Coz|h|4||Cap-Coz 153 Avenue de la Pointe du Cap-Coz|29170||1gv|1q6||dt
+Camping la Plage de Cleut-Rouz|cp|4||Mousterlin Hent Cleut-Rouz|29170||16d|1e5||dt
+Camping Penhoat Côté Plage|cp|3||Mousterlin 15 route du Grand Large|29170||15y|19f||dt
+Camping de la Piscine|cp|4||51 Hent Kerleya|29170||1l4|1gj||dt
+Camping de Kersentic|cp|4||Hent Kersentic|29170||1fe|1jr||dt
+Yelloh! Village l'Atlantique|cp|5||BP 11 Hameau de Kerbader - Mousterlin|29170||17l|1e6||dt
+Flower Camping Le Vorlen|cp|4||Beg-Meil 78 chemin de Kerambigorn|29170||176|1jj||dt
+Camping Kost-Ar-Moor|cp|4||Mousterlin 17 route du Grand Large|29170||165|19w||dt
+Les Villas Riviera|cp|||Mousterlin 113 Hent Cleut Rouz|29170||185|1c1||dt
+Village Club du Soleil Beg-Meil|ac||||29170||182|1hn||dt

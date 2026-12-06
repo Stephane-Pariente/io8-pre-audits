@@ -1,6 +1,7 @@
 @f30258|43.5|4.3|fr|Saint-Gilles
-Hôtel le Cours|h|3|31|10 avenue François Griffeuille|30800||1c5|10q
-Hôtel Logis Héraclée|h|3|20|30 Quai Du Canal|30800||1cg|11l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cours|h|3|31|10 avenue François Griffeuille|30800||1c5|10q|
+Hôtel Logis Héraclée|h|3|20|30 Quai Du Canal|30800||1cg|11l|
 Mas de l'Espérance|mh||6|Rue du Falcon 176|30800||1wv|zt|o
 Château de la Haute Cassagne|mh||||30800||1hi|io|o
 La pause du pèlerin|mh||||30800||1d6|10j|o
@@ -9,3 +10,4 @@ Camping la Chicanette|cp|3||7 rue de la chicanette|30800||1ct|101|m
 Château d'Or et de Gueules|ap|||Route de Générac|30800||1es|m0|mo
 Maison d'hôtes (nom non renseigné)|mh||||30800||1ge|1ca|mo
 Mas Petit Bizerty|ch||||30800||x1|wa|mo
+Domaine de la Fosse|mh|||111  route de Sylveréal|30800||ye|y5||dt

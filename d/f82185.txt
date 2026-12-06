@@ -1,2 +1,6 @@
 @f82185|44.2|0.8|fr|Valeilles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping les Manoques|cp|4||Plaine des Colombies|82150||185|x8|m
+Camping Les Manoques|cp|4||Plaine Colombies|82150||19k|y8||dt
+Glamping de La Bordette|cp|||494 Chemin de La Bordette|82150||18p|yk||dt
+Camping Cote de Fumel|cp|||Cote de Fumel|82150||19q|128||dt

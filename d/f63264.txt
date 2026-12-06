@@ -1,8 +1,10 @@
 @f63264|45.5|2.7|fr|Orcival
-Hotel Auberge le Cantou|h|3|14|Place Notre Dame Le bourg|63210||1eq|13d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Auberge le Cantou|h|3|14|Place Notre Dame Le bourg|63210||1eq|13d|
 Hôtel La Cascade|h|||Rue du Guéry 78|63210||1ej|137|o
 Hôtel Notre-Dame|h|||Place Notre-Dame 66|63210||1eo|13e|o
 Hôtel Roche|h||||63210||1ev|13i|o
 L'Ajasserie d'Orcival|h||||63210||1ey|13g|o
 Relais Motard|mh||||63210||1ey|13k|o
 Gite d'étape du Pont|ch|||Route de Rochefort|63210||1f4|13f|mo
+Gîte du Lac Servières|ac|||Servieres Haut|63210||153|164||dt

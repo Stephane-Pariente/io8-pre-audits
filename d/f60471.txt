@@ -1,5 +1,7 @@
 @f60471|49.4|2.9|fr|Noyon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Noyon|h|2|55|Lieu-dit La Haye|60400|||
-Hôtel le Cèdre|h|3|33|8 rue de l'évêché|60400||1ef|rv
+Hôtel le Cèdre|h|3|33|8 rue de l'évêché|60400||1ef|rv|
 Hôtel Saint-Éloi|h||||60400||1dl|sx|o
 Le gite des cosaques|mh||||60400||1dw|up|o
+Ibis Budget|h|2||Lieu dit La Haye Juda Zone commerciale du Mont Renaud|60400||1eg|os||dt

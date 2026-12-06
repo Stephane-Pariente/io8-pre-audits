@@ -1,5 +1,6 @@
 @f85012|46.7|-2.3|fr|La Barre-de-Monts
-Hôtel l'Embarcadère|h|2|24|27 avenue de l'Estacade|85550||1h9|196
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Embarcadère|h|2|24|27 avenue de l'Estacade|85550||1h9|196|
 Hôtel le Cap d'Ambre|h|2|14|29 rue de l'estacade|85550||1h8|199
 Domaine de l'Opéra|mh|||14|85550||1es|1ep|o
 Camping Sandaya la Grande Côte|cp|4||Route de la grande côte|85550||1fg|1ay|m
@@ -8,3 +9,10 @@ Camping le Grand Corseau|cp|3||Fromentine - route de la grande côte|85550||1fg|
 Camping le Marais|cp|2||55 route du Marais|85550||1ec|1ge|m
 Camping le Marais Neuf|cp|3||Chemin de la sencerie|85550||1ak|1dy|m
 Village de Vacances Ternélia la Caillebotière|vv|2||105 route de la Rive|85550||1b8|1cx|m
+Camping le Grand Corseau|cp|||Route de la Grande Côte|85550||1fq|19o||dt
+Camping Sandaya La Grande Côte|cp|||Route de la Grande Côte|85550||1fm|16r||dt
+Aire naturelle Les Gâts|cp|||Chemin des gâts Route de Beauvoir sur Mer|85550||1gp|1jb||dt
+Camping Aux Portes du Gois|cp|||55 Route du Marais|85550||1ed|1gf||dt
+Camping Le Marais Neuf|cp|||2 Chemin de la Senserie|85550||1a2|1dz||dt
+Camping La Darotte|cp|||13 Chemin de la Darotte|85550||1fp|1dd||dt
+Centre de vacances de Viry Chatillon Jean-Verbeurgt|ac||||85550||1en|1e7||dt

@@ -1,5 +1,9 @@
 @f39047|46.4|5.9|fr|Bellefontaine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Logis-Hôtel La Chaumière|h|||Route des Fontaines 4191|39400||17u|19s|o
-Gîte Le Grand Tétras|ch||||39400||17s|1a2|mo
-La ferme d'Élisa|ch|||Route des Prés 774|39400||198|17y|mo
+Gîte Le Grand Tétras|ch|4|||39400||17s|1a2|mo
+La ferme d'Élisa|ch|4||Route des Prés 774|39400||198|17y|mo
 Les Chevreuils|ch||||39400||17r|1ad|mo
+Centre de vacances Air et Lumiere|vv|||La Chaux Mourant|39400||1af|1ca||dt
+Hôtel-Restaurant la Chaumière|h|||Le Village|39400||17v|19u||dt
+Aire de bivouac privée - Au goût du Risoux|cp|||4606 Route des Fontaines|39400||17q|1b7||dt

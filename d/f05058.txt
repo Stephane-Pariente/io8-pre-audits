@@ -1,6 +1,8 @@
 @f05058|44.6|6.4|fr|Freissinières
-Hôtel les 5 Saisons|h|2|11|208 route de la Grioure|05310||16o|136
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les 5 Saisons|h|2|11|208 route de la Grioure|05310||16o|136|
 Auberge Le Relais des Vaudois|h||11|Les Ribes|05310||16k|111|o
 Gîte de la Cure|h||5||05310||16p|129|o
 L'Ecrin de Violette|mh||2|Impasse des Escleyers 20|05340||128|cp|o
 Chalet Couleurs d'en-haut|mh||||05310||18d|10x|o
+Camping les Allouviers|cp|1||925 Route du Chemin Benjamin Vallotton|05310||13g|18r||dt

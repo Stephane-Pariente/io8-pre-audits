@@ -1,6 +1,9 @@
 @f80688|50.1|1.5|fr|Rue
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Caudron|h||||80120||1bp|1cm|o
 Camping de la Maye|cp|3||32 rue du moulin|80120||1cm|18y|m
 Camping des Oiseaux|cp|4||591 Chemin des oiseaux|80120||16f|1au|m
 Camping la Garenne de Moncourt|cp|4||Rue Siffait de Moncourt|80120||1ch|1cv|m
 Domaine de l'Ermitage|ch|||Route d'Abbeville 390|80120||18v|1i5|mo
+La Garenne de Moncourt|cp|4||Route de Villers sur Authie Rue Siffait de Moncourt|80120||1ff|1fq||dt
+La Fermette du Marais|mh|||360 route d'Abbeville|80120||192|1i2||dt

@@ -1,4 +1,5 @@
 @f40273|43.4|-1.6|fr|Saint-Martin-de-Seignanx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Clairière du Seignanx|mh|||Allée des Chênes 5|40390||z7|1oe|o
 Gîte d'Arvignes|ch||3|Chemin de Lessalle 336|40390||vy|1m1|mo
 Camping Lou P'tit Poun|cp|4||110 avenue du quartier neuf|40390||y5|1gw|m
@@ -7,3 +8,4 @@ Gîte Margot|ch||||40390||153|1mi|mo
 Maison Beaulieu|ch||||40390||15o|1nc|mo
 Maison La Nouvelle|ch||||40390||153|1ml|mo
 Villa Orai Bakea|ch||||40390||yk|1ho|mo
+Camping Lou P'tit Poun|cp|4||110 avenue du Quartier Neuf|40390||yi|1g9||dt

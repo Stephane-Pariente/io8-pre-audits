@@ -1,6 +1,13 @@
 @f67300|48.4|7.3|fr|Molsheim
-Hôtel Diana|h|4|69|14 Rue Sainte Odile|67120||12e|1if
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Diana|h|4|69|14 Rue Sainte Odile|67120||12e|1if|
 Hôtel le Bugatti|h|3|64|3 Route Ecospace|67120||10z|1j9
-Hôtel du Centre|h|3|26|1 rue Saint Martin|67120||13i|1hc
-Villa Diana|h||3||67120||13q|1if|o
+Hôtel du Centre|h|3|26|1 rue Saint Martin|67120||13i|1hc|
+Villa Diana|vv||3||67120||13q|1if|o
 Camping Municipal de Molsheim|cp|2||2 allée du Dr Louis Hickel|67120||||m
+Camping municipal|cp|2||2 allée du docteur Louis Hickel|67120||13p|1jf||dt
+Hôtel Le Bugatti|h|3||3 route Ecospace|67120||10p|1iy||dt
+Chambre d'hôtes Les lilas|mh|||5 rue des lilas|67120||12e|1gr||dt
+Duplex chambre d'hôtes - Muriel et François Kopp|mh|||13 rue Paul Jehl|67120||12a|1g5||dt
+Chambres d'hôtes chez Sophie|mh|||7 rue de Savoie|67120||13x|1n7||dt
+Chambre d'hôtes Aurélie Kessler|mh|||18 a avenue de la Gare|67120||12k|1i9||dt

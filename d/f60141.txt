@@ -1,7 +1,14 @@
 @f60141|49.0|2.3|fr|Chantilly
-Hôtel Auberge du Jeu de Paume Chantilly|h|5|92|4 rue du Connétable|60500||1i1|1du
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge du Jeu de Paume Chantilly|h|5|92|4 rue du Connétable|60500||1i1|1du|
 Hôtel du Parc|h|4|57|36 avenue du maréchal joffre|60500||1gq|190
 Hôtel Campanile Chantilly|h|3|51|Rue des Fougères, Route de Creil|60500||1k5|18i
-Hôtel Kyriad Chantilly|h|2|38|Rue des Fougères|60500||1k5|18i
-Hôtel le Chantilly|h|3|27|9 petite place Omer Vallon|60500||1hx|19x
+Hôtel Kyriad Chantilly|h|2|38|Rue des Fougères|60500||1k5|18i|
+Hôtel le Chantilly|h|3|27|9 petite place Omer Vallon|60500||1hx|19x|
 Le Pied à l'Étrier|mh||||60500||1i8|1bq|o
+Campanile Chantilly|h|3||Rue des Fougères|60500||1kn|18g||dt
+Mercure Chantilly|h|4||Chantilly 4 route d'Apremont|60500||1li|1i2||dt
+Best Western Plus - Hôtel du Parc|h|4||36 Avenue du Maréchal Joffre|60500||1gv|199||dt
+Domaine de Chantilly - Château|h|||7 rue du Connétable|60500||1le|1cw||dt
+Campanile Chantilly|h|||RN 16 Route de Creil Rue des Fougères|60500||1j3|19c||dt
+L'Avenue Chantilly|h|||3 avenue du Maréchal Joffre|60500||1hm|19x||dt

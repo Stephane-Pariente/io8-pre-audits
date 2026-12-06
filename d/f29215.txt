@@ -1,4 +1,8 @@
 @f29215|47.8|-4.6|fr|Plozévet
-Résidence Arts et Vie Plozévet|rt|4|80|39 chemin de la Corniche|29710||1el|1bt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Arts et Vie Plozévet|rt|4|80|39 chemin de la Corniche|29710||1el|1bt|
 Camping la Corniche|cp|3||60 chemin de la Corniche|29710||1e4|1b6|m
 Moulin de Kerzuot|ch||||29710||1cv|1jo|mo
+Camping La Corniche|cp|3||Chemin de la Corniche|29710||1en|1bn||dt
+La Tour du Bois Dormant|mh|||Rue de Queldrec|29710||1b4|1ju||dt
+Chambres d'hôtes Deckerveillant|mh|||26 Allée des Pluviers|29710||1ed|1ae||dt

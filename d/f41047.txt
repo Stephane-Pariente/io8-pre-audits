@@ -1,4 +1,6 @@
 @f41047|47.5|1.2|fr|La Chaussée-Saint-Victor
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Tourhôtel|h|3|34|1 rue de Montprofond|41260||ua|17u
-Château des Basses Roches|h||5||41260||v3|1aa|o
+Château des Basses Roches|mh||5||41260||v3|1aa|o
 Villa Bellagio|h||||41260||te|17n|o
+TourHôtel Blois|h|3||1 rue de Montprofond|41260||u8|17h||dt

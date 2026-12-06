@@ -1,8 +1,15 @@
 @f87161|45.7|1.3|fr|Saint-Léonard-de-Noblat
-Hotel le Relais Saint Jacques|h|3|9|6 boulevard Adrien Pressemane|87400||12n|1gs
-Refuge Saint-Léonard des Pèlerins de Saint-Jacques de Compostelle|ah||10|Rue Daniel Lamaziére 4|87400||123|1gi|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel le Relais Saint Jacques|h|3|9|6 boulevard Adrien Pressemane|87400||12n|1gs|
+Refuge Saint-Léonard des Pèlerins de Saint-Jacques de Compostelle|ac||10|Rue Daniel Lamaziére 4|87400||123|1gi|o
 La Maison Gay-Lussac|mh||3|Bis, Place Gay-Lussac 8|87400||127|1gs|o
 Le Jardin des Lys|mh|||Place de la Collégiale 3|87400||125|1gi|o
 Camping de Beaufort|cp|3||Lieu-dit Beaufort|87400||y3|1hb|m
 Gîte des dâmes|ch||||87400||ut|1a4|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue Jean Jaurès 20|87400||12j|1gp|mo
+Chabant|mh|||Chabant|87400||yp|1n9||dt
+La Route de St Jacques|mh|||20 rue Jean Jaurès|87400||12i|1gp||dt
+Sous le clocher|mh|||1  Rue Roger Salengro|87400||11x|1gu||dt
+La Babinerie|mh|||La Babinerie|87400||15v|1e3||dt
+Domaine de Romefort|ac|||D7 BIS 6 Romefort|87400||x0|1fp||dt
+La longère du cheval noir|mh|||1 Villeneuve|87400||12j|19l||dt

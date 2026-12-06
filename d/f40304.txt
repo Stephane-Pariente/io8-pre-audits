@@ -1,24 +1,32 @@
 @f40304|43.5|-1.6|fr|Soorts-Hossegor
-Hôtel du Parc|h|3|84|911 avenue du Touring Club|40150||194|1c0
-Hôtel Mercedes|h|3|54|63 avenue du Tour du Lac|40150||18w|1ag
-Hôtel Lacotel|h|3|42|3058 avenue du touring club|40150||1ef|1c3
-Residence du Parc|rt|3|35|72 AVENUE DE VAMIREH|40150||18u|1c6
-Résidence Hôtelière les Acanthes|rt|2|30|13 avenue des Écureuils|40150||1el|1c0
-Hôtel le Relais du Lac|h|3|27|1675 AVENUE DU TOURING CLUB DE FRANCE|40150||1ay|1c1
-Hôtel les Fougères - Hossegor|h|3|27|91 avenue de Gaujacq|40150||188|19d
-Hôtel Villa Seren|h|4|27|1111 avenue du Touring Club de France|40150||19m|1c4
-Hôtel les Hortensias du Lac|h|4|25|1578 avenue du Tour du Lac|40150||1cl|1ag
-Auberge Jo And Joe Hossegor|ac||24|458 Avenue de Gaujac|40150||17l|18k
-Hôtel 202|h|3|24|202 avenue du Golf|40150||17w|1c8
-Hôtel le Pavillon Bleu|h|3|20|1053 Avenue du Touring Club|40150||19g|1c3
-Hôtel de la Plage|h|3|12|94 Place des landais|40150||199|17o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Parc|h|3|84|911 avenue du Touring Club|40150||194|1c0|
+Hôtel Mercedes|h|3|54|63 avenue du Tour du Lac|40150||18w|1ag|
+Hôtel Lacotel|h|3|42|3058 avenue du touring club|40150||1ef|1c3|
+Residence du Parc|rt|3|35|72 AVENUE DE VAMIREH|40150||18u|1c6|
+Résidence Hôtelière les Acanthes|rt|2|30|13 avenue des Écureuils|40150||1el|1c0|
+Hôtel le Relais du Lac|h|3|27|1675 AVENUE DU TOURING CLUB DE FRANCE|40150||1ay|1c1|
+Hôtel les Fougères - Hossegor|h|3|27|91 avenue de Gaujacq|40150||188|19d|
+Hôtel Villa Seren|h|4|27|1111 avenue du Touring Club de France|40150||19m|1c4|
+Hôtel les Hortensias du Lac|h|4|25|1578 avenue du Tour du Lac|40150||1cl|1ag|
+Auberge Jo And Joe Hossegor|ac||24|458 Avenue de Gaujac|40150||17l|18k|
+Hôtel 202|h|3|24|202 avenue du Golf|40150||17w|1c8|
+Hôtel le Pavillon Bleu|h|3|20|1053 Avenue du Touring Club|40150||19g|1c3|
+Hôtel de la Plage|h|3|12|94 Place des landais|40150||199|17o|
 Le Louisiane|h||8|Avenue du Centre 72|40150||19n|1kf|o
 Aux Sources d'Hossegor|mh||5|Chemin de Loustaou 52|40150||19p|1l5|o
 Landarra|mh||3|Impasse des Loirs 107|40150||18z|1g3|o
 Hejmo Hostel|h|||Avenue de Pascouaou 619|40150||1b8|1ov|o
 Koala Surf House|ah|||Avenue des Hippocampes 43|40150||19a|17u|o
 L'auberge du Diu Biban|h|||Avenue du Touring Club de France 866|40150||18z|1c3|o
-La paloma|h|||Avenue de la Côte d'Argent 156|40150||19c|1a4|o
+La paloma|h|2||Avenue de la Côte d'Argent 156|40150||19c|1a4|o
 Villa Weekend|h|||Avenue du Tour du Lac 2354|40150||1e8|1ah|o
 Iconic House Les Bords du Lac|ap||7|Avenue du Tour du Lac 802|40150||1as|1am|mo
 Camping  Lo Rey du Lac|cp|1||251 route des Lacs|40150||||m
+Lo Rey du Lac|mh|||251 Route des Lacs|40150||1cc|1d3||dt
+LAKELOFT|mh|||353 avenue des Ecureuils|40150||1el|1cw||dt
+Résidence de la Plage Centrale|vv|||755 Avenue de la Grande Dune|40150||194|185||dt
+Bar-Bistro La Belle Epoque & Restaurant La Rotonde|h|||911 Avenue du Touring Club|40150||194|1c0||dt
+Hôtel du Golf|h|||333 avenue du Golf|40150||18f|1ek||dt
+HEJMO Hostel|h|||619 Avenue de Pascouaou Soorts & Pédebert|40150||1b9|1ol||dt
+Ataula|h|||333 Av. du Golf|40150||1cp|1aj||dt

@@ -1,12 +1,16 @@
 @f48096|44.0|3.3|fr|Meyrueis
-Grand Hôtel de France|h|3|44|10 place Jean Séquier|48150||1dh|zn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel de France|h|3|44|10 place Jean Séquier|48150||1dh|zn|
 Hôtel Family|h|3|42|4 quai de la barrière|48150||1dc|zn
-Hôtel Château d'Ayres|h|4|29|Lieu-dit Ayres|48150||1ej|12l
-Hôtel de l'Europe|h|2|29|2 quai de la Barrière|48150||1dd|zn
-Hôtel Mont Aigoual|h|3|28|34 Quai de la Barrière|48150||1d0|zt
+Hôtel Château d'Ayres|h|4|29|Lieu-dit Ayres|48150||1ej|12l|
+Hôtel de l'Europe|h|2|29|2 quai de la Barrière|48150||1dd|zn|
+Hôtel Mont Aigoual|h|3|28|34 Quai de la Barrière|48150||1d0|zt|
 Hôtel Restaurant le Sully|h|2|17|28 place sully|48150||1dk|zt
 Hôtel Saint Sauveur|h|3|7|2 place Jean Séquier|48150||1dj|zq
 Camping la Cascade|cp|3||Camping la cascade|48150||1id|17f|m
 Camping le Jardin des Cévennes|cp|3||Route de la Brèze|48150||1dr|10t|m
 Camping le Pré de Charlet|cp|2||637 route de Florac|48150||1fm|12b|m
 Village de Vacances Domaine Aigoual Cevennes|vv|3||Ayres|48150||1ej|12l|m
+DOMAINE AIGOUAL CEVENNES|vv|3||250 chemin du Languedoc|48150||1dy|12c||dt
+HOTEL FAMILY & SPA|h|3||Quai de la Barrière|48150||1d6|zq||dt
+RESTAURANT DU CHATEAU D'AYRES|h||||48150||1ez|12u||dt

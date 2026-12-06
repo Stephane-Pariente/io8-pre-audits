@@ -1,2 +1,4 @@
 @f01269|46.0|5.4|fr|Nantua
-L'embarcadère|h|3|47|13 AVENUE DU LAC|01130||16x|1j9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+L'embarcadère|h|3|47|13 AVENUE DU LAC|01130||16x|1j9|
+Camping 'Le Signal'|cp|||3 avenue du camping|01130||170|1jf||dt

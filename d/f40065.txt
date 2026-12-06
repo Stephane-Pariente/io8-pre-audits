@@ -1,12 +1,13 @@
 @f40065|43.5|-1.6|fr|Capbreton
-Baya Hôtel & Spa|h|3|74|85 avenue du Maréchal de Lattre de Tassigny|40130||15n|172
-Residence Goelia l'Estacade|rt|4|52|93 avenue georges Pompidou|40130||16x|17e
-Hôtel du Cap|h|2|26|29 avenue Georges Pompidou|40130||15e|19k
-Hôtel Océan|h|3|24|85 avenue Georges Pompidou|40130||16v|17p
-Hôtel la Baîne|h|3|20|4 RUE DE MADRID|40130||16q|17e
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Baya Hôtel & Spa|h|3|74|85 avenue du Maréchal de Lattre de Tassigny|40130||15n|172|
+Residence Goelia l'Estacade|rt|4|52|93 avenue georges Pompidou|40130||16x|17e|
+Hôtel du Cap|h|2|26|29 avenue Georges Pompidou|40130||15e|19k|
+Hôtel Océan|h|3|24|85 avenue Georges Pompidou|40130||16v|17p|
+Hôtel la Baîne|h|3|20|4 RUE DE MADRID|40130||16q|17e|
 Hôtel la Pergola|h|2|14|1 rue de Poge|40130||12l|19x
-Hotel Bleu Soleil|h|3|7|31 avenue du marechal leclerc|40130||159|1ax
-Hôtel le Balcon|h|3|6|Place de l'hotel de ville|40130||131|1au
+Hotel Bleu Soleil|h|3|7|31 avenue du marechal leclerc|40130||159|1ax|
+Hôtel le Balcon|h|3|6|Place de l'hotel de ville|40130||131|1au|
 Camping Domaine de Fierbois|cp|3||47 Rue des Alouettes|40130||111|16r|m
 Camping Gcu Capbreton|cp|1||RUE DES CAMPEURS|40130||16i|1bl|m
 Camping du Bouret|cp|1||66 Avenue du Maréchal Leclerc|40130||16d|1bc|m
@@ -16,3 +17,17 @@ Maison forestière|ch||||40530||u1|13r|mo
 Ted's Surf House|ap|||Rue de Madrid 7|40130||16e|17a|mo
 Thym|ch|||Allée du Thym 3|40130||136|17u|mo
 Village Vacances Belambra Club Capbreton les Vignes|vv|3||Allée des Ortolans|40130||11o|16q|m
+Camping La Pointe Siblu|cp|4||Départementale 652 Quartier La Pointe|40130||xv|18c||dt
+Camping la Civelle|cp|3||15 rue des Biches|40130||102|1a6||dt
+Camping Vacances André Trigano - Domaine de Fierbois|cp|3||47 Avenue des Alouettes|40130||124|18z||dt
+Hôtel La Pergola|h|2||1 rue de Poge|40130||12z|1bb||dt
+Madan'Hôte|mh|||8 Rue Madan|40130||137|1b6||dt
+Bodygo Surf House|ah|||3 Rue Desjobert|40130||15q|178||dt
+Villa la cahute|mh|||Villa la cahute 10 rue des Marsouins|40130||16c|17v||dt
+Restaurant de l'hôtel du Parc|h|||11 avenue du Maréchal Leclerc|40130||14k|1ap||dt
+Les Pastourelles|vv|||5, rue des Bretons|40130||14w|19g||dt
+Les Acacias|ac|||5 Rue des Bretons|40130||14q|19j||dt
+Aparra Surfcamp|ac|||Avenue des Alouettes Camping Domaine de Fierbois|40130||110|16o||dt
+Centre de vacances - André Garbay|vv|||Avenue Jean Rostand 901|40130||160|1c6||dt
+Capbreton Surf House|ah|||46 Avenue de Verdun|40130||124|1d1||dt
+Le Balcon|h|||Place de l'Hôtel de Ville|40130||12a|1dr||dt

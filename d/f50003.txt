@@ -1,7 +1,8 @@
 @f50003|48.9|-1.7|fr|Agon-Coutainville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Beaurivage|h|3|55|1 & 3 Amiral  Tourville|50230||154|se
-Hôtel la Villa Julia|h|3|10|5 rue du Docteur Viaud|50230||121|sz
-Hôtel les Coutainvillaises|h|3|10|9 rue Amiral Tourville|50230||156|ry
+Hôtel la Villa Julia|h|3|10|5 rue du Docteur Viaud|50230||121|sz|
+Hôtel les Coutainvillaises|h|3|10|9 rue Amiral Tourville|50230||156|ry|
 Le Home du Cotentin|h||||50230||158|rt|o
 Camping Gcu Agon Coutainville|cp|1||Le Passous|50230||12r|uz|m
 Camping Municipal le Marais|cp|2||Boulevard Louis Lebel Jehenne|50230||15q|u2|m
@@ -9,3 +10,10 @@ Camping Municipal le Martinet|cp|2||Boulevard Louis Lebel Jehenne|50230||15q|u2|
 Camping du Sémaphore|cp|2||Route de la pointe d'agon|50230||x1|x1|m
 Camping le Ronquet|cp|2||57 Charrière du commerce|50230||124|w1|m
 Camping les Mouettes|cp|3||7 rue du Docteur Viaud|50230||11x|t2|m
+Chambre d'hôtes|mh|||28 charrière du Commerce|50230||14m|ui||dt
+Gîtes de France G33383 : Villa La Roseraie|mh|||21 rue Amiral Tourville|50230||156|s1||dt
+Hôtel Beaurivage|h|3||1 et 3 rue Amiral Tourville|50230||157|rt||dt
+Camping Le Sémaphore|cp|2||Route de la Pointe d'Agon|50230||10n|un||dt
+Camping Le Casrouge|cp|||77 route de Saint-Malo-de-la-Lande|50230||16a|10n||dt
+Chambres d'hôtes > La Villa Carpe Diem|mh|||75 rue Dramard|50230||13d|rz||dt
+Chambres d'hôtes > Les Mésanges|mh|||9 rue des Mésanges|50230||11r|t2||dt

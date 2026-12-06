@@ -1,7 +1,14 @@
 @f60282|49.0|2.2|fr|Gouvieux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Château de Montvillargenne|h|4|120|6 Avenue François Mathet|60270||1e2|1ss
 Hôtel le Château de la Tour|h|4|47|Chemin du château de la tour|60270||1f0|1pu
-Hostelerie du Pavillon Saint-Hubert|h|2|18|33 avenue de toutevoie|60270||1ki|1j4
+Hostelerie du Pavillon Saint-Hubert|h|2|18|33 avenue de toutevoie|60270||1ki|1j4|
 Le Château de la Tour|h|||Chemin de Chaumont à Chantilly|60270||1hx|1ql|o
 Camping le Mont César|cp|2||10 avenue de Toutevoie|60270||1je|1km|m
 Camping le Pré des Moines|cp|2||1 Le Pont de Saint Leu|60270||1mr|1r8|m
+Le Social Club - Restaurants du Château Jeanne & The Forest|h|||2 avenue François Mathet|60270||1fb|1r3||dt
+Le Château de la Tour|h|4||Chemin du Château de la Tour|60270||1h6|1ro||dt
+Hostellerie du Pavillon Saint Hubert|h|2||33, avenue de Toutevoie|60270||1jy|1k5||dt
+L'Écrin, le restaurant du Château de la Tour|h|||Chemin du château de la Tour|60270||1gs|1rt||dt
+La Causerie, le bar du Château de la Tour|h|||Chemin du château de la Tour|60270||1gs|1rt||dt
+La Ferme de la Canardière|mh|||20 rue du viaduc|60500||1j0|1yy||dt

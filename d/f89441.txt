@@ -1,4 +1,8 @@
 @f89441|47.5|3.6|fr|Vermenton
-Escapade Place Voltaire|mh||||89270||19z|115|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Escapade Place Voltaire|ap||||89270||19z|115|o
 Le Moulinot|mh||||89270||1ak|z6|o
 Camping Municipal les Coullemières|cp|3||Rue de l’Hôtel de Ville|89270||19n|11f|m
+Camping Municipal Les Coullemières|cp|3||Les Coullemières|89270||180|10d||dt
+Logis Saint-François|ac|||4 Rue de l'Hôtel de Ville|89270||19m|11f||dt
+Chambres d'hôtes de l'Abbaye de Reigny|mh|||Lieu-dit Reigny|89270||14j|100||dt

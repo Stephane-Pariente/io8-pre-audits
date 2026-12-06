@@ -1,7 +1,11 @@
 @f87117|45.7|1.6|fr|Peyrat-le-Château
-Hôtel Auberge du Bois de l'Etang Motel les Tilleuls|h|2|10|38 et 55 Avenue de la tour|87470||x0|1bn
-Hôtel le Bellerive|h|2|9|29 Avenue De La Tour|87470||w7|1c1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge du Bois de l'Etang Motel les Tilleuls|h|2|10|38 et 55 Avenue de la tour|87470||x0|1bn|
+Hôtel le Bellerive|h|2|9|29 Avenue De La Tour|87470||w7|1c1|
 Le Caravelle|h||||87470||sc|1w3|o
-Les Ânes de Vassivière|mh|||Champseau|87470||10h|1a2|o
+Les Ânes de Vassivière|ap|3||Champseau|87470||10h|1a2|o
 Camping Paradis les Deux Iles|cp|3||Auphelle|87470||t5|1v7|m
 Gîtes de l'Étang|ch||||87470||wh|1dq|mo
+Hôtel-Restaurant La Caravelle|h|||Chemin de la Caravelle - Auphelle 215 rue de la prise d'eau|87470||s5|1w4||dt
+Chambre d'hôtes La Maison du marchand|mh|||10 Rue des Grammonts|87470||ve|1ck||dt
+L'hirondelle du lac|mh|||26 Avenue de la Tour|87470||wa|1c2||dt

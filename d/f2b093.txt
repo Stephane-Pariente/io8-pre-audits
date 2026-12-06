@@ -1,4 +1,5 @@
 @f2b093|42.5|8.7|fr|Corbara
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 A ChiOsella|mh|||Borgo|20256||w2|1kx|o
 Chez Capo|mh||||20256||vv|1kk|o
 Davia|h||||20220||z6|1ph|o
@@ -6,3 +7,5 @@ La Chambre du Néflier|mh||||20220||uj|1ll|o
 Les paillers de Bodri|h||||20220||yu|1o5|o
 Résidence L'Olivella|ap||||20220||z2|1p4|mo
 Villa Gentil|ch|||Boulevarde des tamaris 160|20256||ys|1fo|mo
+Camping Le Bodri|cp|3||Route Territoriale 30|20220||zq|1o0||dt
+Balanea|cp|1||Route d'Algajola|20256||tw|1g9||dt

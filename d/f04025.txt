@@ -1,3 +1,6 @@
 @f04025|44.0|6.4|fr|Beauvezer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel du Verdon|h|3|9|Les croues|04370||14u|1hb
 Camping les Relarguiers|cp|4||Route de Colmars|04370||15a|1i5|m
+Camping Paradis Les Relarguiers|cp|4||Route de Colmars|04370||12e|1gx||dt
+Hôtel du Verdon|h|3||63 route de Villars-Colmars|04370||14e|1hu||dt

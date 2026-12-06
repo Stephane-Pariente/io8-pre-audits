@@ -1,13 +1,14 @@
 @f38548|44.9|5.4|fr|Villard-de-Lans
-Grand Hôtel de Paris|h|3|60|124 place Pierre Chabert|38250||1bk|16a
-Résidence le Splendid|rt|4|33|129 AVENUE DU PROFESSEUR NOBECOURT|38250||1au|168
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel de Paris|h|3|60|124 place Pierre Chabert|38250||1bk|16a|
+Résidence le Splendid|rt|4|33|129 AVENUE DU PROFESSEUR NOBECOURT|38250||1au|168|
 Hôtel les Playes|h|3|21|Les Pouteils|38250||14q|173
-Hôtel le Christiania|h|2|19|220 avenue du Professeur Nobécourt|38250||1au|16b
+Hôtel le Christiania|h|2|19|220 avenue du Professeur Nobécourt|38250||1au|16b|
 Hôtel le Dauphin|h|3|19|220 Avenue Du Général De Gaulle|38250||1bw|16e
 Auberge des Montauds|h|2|11|Bois barbu|38250||1a9|10w
 Hôtel la Taïga|h|2|10|150 rue des Jeux Olympiques de 1968|38250||180|14u
-Hôtel du Centre|h|1|9|54 RUE GAMBETTA|38250||1b5|15y
-Hôtel à la Ferme du Bois Barbu|h|2|8|Ferme du Bois Barbu|38250||1a9|10w
+Hôtel du Centre|h|1|9|54 RUE GAMBETTA|38250||1b5|15y|
+Hôtel à la Ferme du Bois Barbu|h|2|8|Ferme du Bois Barbu|38250||1a9|10w|
 Hôtel le Val Lachard|h|4|6|Chemin des prés|38250||18e|15w
 JOY Villard de Lans|h||18|Avenue du Professeur Nobécourt 309|38250||1ap|16n|o
 Auberge les 4 Montagnes|h||||38250||1cg|16n|o
@@ -21,3 +22,6 @@ Gîte du Col Vert|ch||||38250||197|17z|mo
 La Croix Margot|ap||||38250||1bq|17h|mo
 Le Refuge du Balcon - meublé 4 étoiles|ap|||Résidence Les Arolles 16k allée des Chamois|38250||14k|18n|mo
 Résidence les tennis|ap|||Rue de la Fleur du Roy|38250||1a6|15c|mo
+Hôtel Les Playes|h|3||Les Pouteils 1850 route de la Cote 2000|38250||154|17h||dt
+Joy Hôtel-Boutique|h|3||309 avenue Professeur Nobécourt|38250||1ao|16l||dt
+L' Etable Gourmande|ac|||Les Cochettes|38250||1ai|19x||dt

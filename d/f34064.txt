@@ -1,6 +1,15 @@
 @f34064|43.7|3.2|fr|Le Caylar
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Rocher|h|2|30|130 route de millau|34520||1b8|vs
-Le Barry du Grand Chemin|mh|||Faubourg Saint-Martin 88|34520||19e|wh|o
+Le Barry du Grand Chemin|ap|||Faubourg Saint-Martin 88|34520||19e|wh|o
 Camping les 4 Templiers|cp|3||Route de Millau, D609|34520||1b8|vr|m
 Chalet (nom non renseigné)|ch||||34520||197|x4|mo
 Co'Gite|ch|||Lotissement Les Rocailles|34520||19t|w5|mo
+HÔTEL DU ROCHER|h|2||130 avenue de Millau|34520||19s|wh||dt
+ANCIEN HÔTEL DU LARZAC - CHAMBRE 3|mh|||116 Avenue de Montpellier|34520||198|x4||dt
+LE ROCKASTEL - TANGER|mh|||7 Avenue de Millau|34520||19k|wo||dt
+LE ROCKASTEL - HERAKLION|mh|||7 Avenue de Millau|34520||19k|wo||dt
+LE ROCKASTEL - PHILADELPHIA|mh|||7 Avenue de Millau|34520||19k|wo||dt
+LE ROCKASTEL - JAIPUR|mh|||7 Avenue de Millau|34520||19k|wo||dt
+ACABA D'ENTRAR - CHAMBRE 2|mh|||170, Chemin du Mas Audran|34520||182|x9||dt
+AU CŒUR DU CAYLAR - CHAMBRE LO CAMPESTRE|mh|||41 rue du Quai|34520||19i|x0||dt

@@ -1,50 +1,51 @@
 @f73296|45.3|6.7|fr|Tignes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Cgh le Kalinda|rt|5|171|Tignes 1800|73320|||
 Inter Residence|rt|2|151|187 AVE DE GRANDE MOTTE|73320||17h|1jc
 Résidence l'Altaviva|rt|4|146|ZAC des Boisses|73320||1ib|1pu
 Hôtel Belambra Clubs le Diva|h|3|121|Route de la grande Motte, Le Val Claret|73320|||
-Résidence du Village Montana|rt|4|106|Les almes|73320||1bu|1lo
+Résidence du Village Montana|rt|4|106|Les almes|73320||1bu|1lo|
 Hôtel Tignes 2100|h|3|87|Lieu-dit le Bec Rouge|73320|||
-Hôtel le Village Montana|h|4|82|Les Almes|73320||1bu|1lo
-Voulezvous Hôtel|h|5|69|56 route du Rosset|73320||1ar|1mh
-Hôtel Diamond Rock|h|5|64|73 rue du Rosset|73320||1ay|1m5
+Hôtel le Village Montana|h|4|82|Les Almes|73320||1bu|1lo|
+Voulezvous Hôtel|h|5|69|56 route du Rosset|73320||1ar|1mh|
+Hôtel Diamond Rock|h|5|64|73 rue du Rosset|73320||1ay|1m5|
 Residence Hameau du Borsat|rt|3|57|Route Val Claret|73320||17c|1js
-Hôtel l'Aiguille Percee|h|3|52|Montée du Rosset|73320||1ay|1m5
+Hôtel l'Aiguille Percee|h|3|52|Montée du Rosset|73320||1ay|1m5|
 Hôtel le Taos|h|4|52|Route du Rosset|73320||1ay|1m5
-Résidence le Nevada|rt|5|50|Rue du Val Claret|73320||17c|1js
+Résidence le Nevada|rt|5|50|Rue du Val Claret|73320||17c|1js|
 Résidence le Télémark|rt|5|48|Lieu-dit Les Côtes|73320|||
 Hôtel le Levanna|h|4|45|Quartier du Rosset|73320||1ay|1m5
-Touristignes Chalet Alpina|rt|3|45|371 Avenue de la Grande Motte|73320||172|1j7
-Résidence la Ferme du Val Claret|rt|4|43|Route de la grande motte|73320||172|1j7
-Hôtel les Campanules|h|4|39|Montée du Rosset|73320||1ay|1m5
+Touristignes Chalet Alpina|rt|3|45|371 Avenue de la Grande Motte|73320||172|1j7|
+Résidence la Ferme du Val Claret|rt|4|43|Route de la grande motte|73320||172|1j7|
+Hôtel les Campanules|h|4|39|Montée du Rosset|73320||1ay|1m5|
 Résidence Cgh le Lodge des Neiges|rt|5|39|Tignes 1800|73320|||
 Hôtel le Refuge|h|3|33|Le Lac de Tignes|73320|||
 Hôtel le Paquis|h|3|31|Le Rosset|73320||1ay|1m5
 Hôtel les Suites Maison Bouvier|h|5|31|Le Val Claret centre|73320||17c|1js
 Résidence Santa Terra|rt|4|31|Les Brevières|73320|||
-Hôtel les Suites du Montana|h|5|28|Les Almes|73320||1bu|1lo
+Hôtel les Suites du Montana|h|5|28|Les Almes|73320||1bu|1lo|
 Hôtel le Rosset Ski Miquel|h|1|27|Boucle du Rosset|73320||1ay|1m5
 Hôtel le Terril Blanc|h|2|25|Tignes Le lac|73320|||
 Hôtel de la Vanoise|h|2|23|Val claret|73320||17c|1js
 Hôtel Tetras Lodge|h|4|23|74 chemin de la Plage|73320||1m8|1oy
 Résidence Denali Apparthotel|rt|3|23|340 Route du Rosset|73320||1b2|1lx
-Hotel Aigle du Montana|h|4|21|318 rue des almes|73320||1bz|1lr
+Hotel Aigle du Montana|h|4|21|318 rue des almes|73320||1bz|1lr|
 Hôtel l'Arbina|h|3|20|Promenade de Tovière|73320||1ar|1m2
-Résidence Ynycio|rt|4|20|560 route de val claret|73320||16m|1jj
+Résidence Ynycio|rt|4|20|560 route de val claret|73320||16m|1jj|
 Chalet Hotel Quartz|h|3|18|Front de neige du Val Claret|73320||17c|1js
-Résidence le Jhana|rt|4|18|Le Val Claret Centre|73320||17c|1js
-Résidence le Chalet Hôtel Yeti|rt|3|14|115 Rue des Almes|73320||1bo|1lr
-Résidence les Almes 1|rt|3|14|Les Almes|73320||1bu|1lo
+Résidence le Jhana|rt|4|18|Le Val Claret Centre|73320||17c|1js|
+Résidence le Chalet Hôtel Yeti|rt|3|14|115 Rue des Almes|73320||1bo|1lr|
+Résidence les Almes 1|rt|3|14|Les Almes|73320||1bu|1lo|
 Hôtel Ynycio|h|4|13|560 Route de Val Claret|73320||16m|1jj
 Résidence Capneige|rt|3|12|Le rosset|73320||1ay|1m5
-Hôtel le Dôme|h|2|10|Les boisses|73320||1ib|1pu
+Hôtel le Dôme|h|2|10|Les boisses|73320||1ib|1pu|
 Résidence Almes 2|rt|3|6|Les Almes Lieu-Dit Les Côtes|73320|||
 Chalet Hotel Les Melezes|h||||73320||1i7|1q5|o
 Hôtel Curling|h||||73320||17h|1jt|o
 Hôtel Restaurant Le Marais|h||||73320||1ie|1q3|o
 Hôtel les Hauts de Tovière|h||||73320||1bo|1nd|o
 L'Écrin du Val Claret|h|4|||73320||17x|1je|o
-Langley Hotel Tignes 2100|h||||73320||1aw|1ku|o
+Langley Hotel Tignes 2100|h|3|||73320||1aw|1ku|o
 Le Diva|h|3|||73320||16v|1j8|o
 Le Grand Pré|h||||73320||1bu|1n3|o
 Le Ski d'Or|h|4|||73320||17b|1ji|o
@@ -68,3 +69,21 @@ Pierre et Vacances - L'Écrin des Neiges|ap|4|||73320||17s|1je|mo
 Village Vacances Club Med Tignes|vv|4||300 Avenue de la Grande Motte|73320||172|1iz|m
 Village de Vacances Belambra Clubs Tignes Val Claret|vv|4||Tignes Val Claret|73320||17c|1js|m
 Village de Vacances Mmv les Brevières|vv|4||Chemin du Barrage|73320||1ig|1sw|m
+Hôtel Le Levanna|h|4||168 Promenade de Tovière le Lac - le Rosset|73320||1at|1lu||dt
+Hôtel les Suites   Maison Bouvier|h|5||39 Rue du Val Claret Val Claret - Centre|73320||17u|1jx||dt
+Hôtel le Refuge|h|3||Promenade de Tovière Tignes Le Lac - Le Rosset 117 Promenade de Tovière|73320||1b0|1ls||dt
+Le Terril Blanc|h|2||BP 62 511 Avenue du Lac Le Lac - Crouze|73320||1ah|1ka||dt
+Hôtel le Paquis***|h|3||Le Lac - Le Rosset 69 Boucle du Rosset|73320||1aq|1me||dt
+Hôtel La Vanoise|h|2||Place de la Vanoise Tignes Val Claret - Centre Rue du Val Claret Immeuble des Tufs|73320||16y|1jp||dt
+Le Taos|h|4||Le Lac - Le Rosset Route du Rosset Boucle du Rosset|73320||1b6|1m9||dt
+Tignes Espace Socioprofessionnels CRASH TEST|h|3||Le lac 10 Place Tignes Semper Vivens lkjkkl|73320||1ay|1ln||dt
+Résidence CGH Kalinda|vv|||Tignes 1800|73320||1if|1qy||dt
+Residence CGH le Lodge des Neiges|vv|||Tignes 1800|73320||1ip|1qj||dt
+Résidence CGH le Télémark|vv|||Tignes Le Lac - Les Almes Les Almes|73320||1c5|1m8||dt
+Village Club MMV les Brévières****|vv|||Les Brévières ZAC Les Brevières, Chem. du Barrage Tignes les Brévières|73320||1m5|1pi||dt
+Inter Residences|vv|||Val Claret Val Claret - Grande Motte 187 Avenue de Grande Motte|73320||17h|1jc||dt
+Résidence Club MMV l'Altaviva****|vv|||Tignes 1800 39 Chemin du Grand Pré Résidence Altaviva|73320||1it|1qm||dt
+Résidence Santa Terra****|vv|||Les Brévières 322 Rue Saint Pierre aux Liens Tignes Les Brévières|73320||1lu|1p3||dt
+Belambra Club val Claret|vv|||Centre Tignes Val Claret 580 Rue du Val Claret|73320||16l|1jq||dt
+Chalet Hôtel cap Neige|vv|||Le Lac - Le Rosset 123 route du Rosset|73320||1au|1m9||dt
+Résidence Freddie|vv|||Tignes 1800 209 Route des Ruines|73320||1ia|1qp||dt

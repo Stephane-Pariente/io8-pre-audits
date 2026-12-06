@@ -1,4 +1,5 @@
 @f84069|44.0|5.0|fr|Malaucène
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Arts et Vie Malaucène|rt|4|94|BOULEVARD DES REMPARTS|84340||1c6|10c
 Garden & City Mont-Ventoux Malaucène|rt|4|83|Chemin rural dit de Ronin et dit de Saint-Raphaël|84340||1bw|102
 Hôtel Domaine des Tilleuls|h|3|24|Route du Mont-Ventoux|84340||1b7|130
@@ -9,3 +10,9 @@ Maison Sule|mh||||84340||1bt|112|o
 27 Le lion d'or|ap||||84340||1bz|115|mo
 Chalet (nom non renseigné)|ch||||84340||1af|11h|mo
 Ferme Saint Quenin|ch||||84340||1h7|w1|mo
+Hôtel Ventoux Provence "Domaine des Tilleuls"|h|3||Route du Mont Ventoux 7 Avenue Pétrarque|84340||1c4|11f||dt
+Les Mazets du Ventoux - Garden City|vv|||412 route de carpentras|84340||1bj|zh||dt
+Le Prieuré La Madelène|mh|||1291 Chemin de la Madeleine Le Prieuré la Madelène|84340||1jl|10v||dt
+Le Gîte de Claire|ac|||1084 Chemin du Grès Haut Quartier des Crottes|84340||1eu|152||dt
+Les Chambres Doubles du Clos St Michel Resort & Spa|mh|||726, Chemin de Clairier|84340||1ay|ws||dt
+Clos Saint Michel Resort & Spa - Suite Deluxe|mh|||726, Chemin de Clairier|84340||1ay|ws||dt

@@ -1,6 +1,12 @@
 @f11203|43.0|2.6|fr|Lézignan-Corbières
-Hôtel Restaurant le Mas de Gaujac|h|3|21|13 RUE GUSTAVE EIFFEL|11200||1ex|155
-Hôtel le Tournedos|h|3|15|Rond-Point de Lattre de Tassigny|11200||1il|17q
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Mas de Gaujac|h|3|21|13 RUE GUSTAVE EIFFEL|11200||1ex|155|
+Hôtel le Tournedos|h|3|15|Rond-Point de Lattre de Tassigny|11200||1il|17q|
 Hôtel le Relais des Corbières|h|2|10|Route de narbonne|11200||1ku|1fw
 Maison Allene|h||||11200||1jy|17s|o
 Camping la Pinède|cp|3||Rue des rousillous|11200||1ky|166|m
+HÔTEL LE RELAIS DES CORBIÈRES|h|2||Route de Narbonne|11200||1ll|1ji||dt
+LA VILLA DALI - CHAMBRE SUPÉRIEURE ETAGE PISCINE|mh|||21 Avenue Léo Lagrange|11200||1hf|17o||dt
+LA VILLA DU CHAI|mh|||67 Avenue Georges Clémenceau|11200||1ju|1b9||dt
+HÉBERGEMENT FLYZONE|ac|||Aérodrome de Lézignan-Corbières Plaine de Conilhac|11200||1c3|12k||dt
+CENTRE INTERNATIONAL DE SÉJOUR DE LÉZIGNAN-CORBIÈRES|ac|||25 rue Marat|11200||1jh|17z||dt

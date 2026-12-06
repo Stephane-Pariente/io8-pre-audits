@@ -1,6 +1,11 @@
 @f64493|43.2|-1.2|fr|Saint-Palais
-Hôtel de la Paix|h|3|27|33 rue du Jeu de Paume|64120||zk|19w
-Hôtel du Midi|h|2|14|12 PLACE DU FOIRAIL|64120||zn|19u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Paix|h|3|27|33 rue du Jeu de Paume|64120||zk|19w|
+Hôtel du Midi|h|2|14|12 PLACE DU FOIRAIL|64120||zn|19u|
 Gîte Soretena|mo||3|Avenue Frédéric de Saint-Jayme 2|64120||zb|1ak|o
 Auberge du Foirail|h||||64120||zl|19u|o
 Refuge Les Franciscains|ah|||Impasse du Prieuré 4|64120||yb|1a3|o
+La Gravouillerie|mh|||Chambres La Gravouillerie 205 route de Gueraçague|64120||xj|192||dt
+Nadège SOCQUARD "ItxarOpen Lekua" Chambres et Spa|mh|||31 Impasse Behoteguy|64120||zy|19i||dt
+Monsieur Ludovic DUPLOYE|mh|||Chambre d'hôtes Soretena 2 avenue Frédéric de Saint-Jayme|64120||zb|1ak||dt
+Gîte d’étape municipal|ac|||2 impasse du Prieuré Ancien couvent des Franciscains|64120||yc|1a3||dt

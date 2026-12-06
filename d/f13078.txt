@@ -1,7 +1,11 @@
 @f13078|43.2|4.7|fr|Port-Saint-Louis-du-Rhône
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant la Plage|h|3|10|Route de Napoléon|13230||1cy|yy
 Hôtel François|h|||Rue Joseph Gallas 1|13230||1ge|ut|o
-Hôtel de la Plage|h||||13230||1e2|vo|o
-Lou Cigalou|mh||||13230||1gt|vj|o
+Hôtel de la Plage|h|3|||13230||1e2|vo|o
+Lou Cigalou|ap|5|||13230||1gt|vj|o
 Hôtel (nom non renseigné)|h||||13230||1ga|u5|mo
 Les Lodges de Camargue - Natura Resort|pr|3||Route de Napoléon|13230||1cy|yy|m
+Lodges de Camargue|vv|3||Route de Napoleon|13230||1dp|zh||dt
+Villa Salamandre|mh|||13 Rue Pierre Semart|13230||1gm|sy||dt
+Mas Du Grand Peloux|mh|||Mas du Grand Peloux - CD 35|13230||1vj|bb||dt

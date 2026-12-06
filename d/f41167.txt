@@ -1,6 +1,11 @@
 @f41167|47.3|1.0|fr|Veuzain-sur-Loire
-Hôtel le Domaine des Hauts de Loire|h|5|31|79 rue Gilbert Navard|41150||1ky|147
-Hôtel Restaurant de la Gare|h|1|8|19 avenue de la République|41150||1hb|1fa
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine des Hauts de Loire|h|5|31|79 rue Gilbert Navard|41150||1ky|147|
+Hôtel Restaurant de la Gare|h|1|8|19 avenue de la République|41150||1hb|1fa|
 Château des Tertres|h|||Rue de Meuves 11|41150||1ik|17j|o
 Camping Municipal d'Onzain|cp|2||Rue des Robiniers|41150||1gx|1gg|m
 Camping le Domaine de Dugny|cp|4||Route de Chambon-sur-Cisse|41150||1m0|1ho|m
+Domaine de Dugny - Siblu|cp|4||Domaine de Dugny|41150||1p4|1e0||dt
+Les Douves|mh|||7 rue de l'écrevissière LES DOUVES|41150||1jv|1ck||dt
+Camping de Veuzain-sur-Loire|cp|2||1, Impasse des Robiniers|41150||1h8|1g7||dt
+La maison voyage|mh|||57 Grande Rue|41150||1jj|1de||dt

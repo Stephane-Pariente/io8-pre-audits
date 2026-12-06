@@ -1,4 +1,7 @@
 @f89015|47.4|3.6|fr|Arcy-sur-Cure
-Centre d'Accueil Loisi-Yonne|ah|||Lac Sauvin 2|89270||17l|13v|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Centre d'Accueil Loisi-Yonne|vv|||Lac Sauvin 2|89270||17l|13v|o
 L'Expatisserie|mh|||7|89270||1kf|184|o
 Camping de l'Isle Saint Jean|cp|2||Rue Tardy|89270||1kr|17t|m
+Camping de l'Isle Saint Jean|cp|2||Rue Tardy|89270||1lb|17e||dt
+La Chaumière|mh|||5 Route Nationale 6|89270||1ki|194||dt

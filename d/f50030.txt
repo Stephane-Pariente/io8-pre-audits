@@ -1,13 +1,15 @@
 @f50030|49.5|-1.4|fr|Barfleur
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Conquérant|h|2|||50760||1b9|11o|o
-Le Mora|mh|||Rue Saint-Nicolas 1|50760||1bl|11x|o
+Le Mora|ap|||Rue Saint-Nicolas 1|50760||1bl|11x|o
 Les Transats|mh|||Quai Henri Chardon 11|50760||1bv|12k|o
 Camping Indiana|cp|3||21 rue de Réville|50760||1bf|10v|m
 Chalet (nom non renseigné)|ch|||Rue Pierre Salley 13|50760||1an|125|mo
 Chalet (nom non renseigné)|ch||||50760||1ax|110|mo
 Gîte des Augustins|ch||||50760||1ay|110|mo
 La Grainetière|ch||||50760||1b7|11l|mo
-Le Bouquet|ch||||50760||1bg|11o|mo
+Le Bouquet|ch|2|||50760||1bg|11o|mo
 Le Chardon Bleu|ch|||Rue des Fours 17|50760||1bd|11f|mo
 L’Anglette|ch||||50760||1bw|12j|mo
-Varengue|ch||||50760||1bg|11q|mo
+Varengue|ch|3|||50760||1bg|11q|mo
+Camping Indiana|cp|3||21 rue de Réville|50760||19y|12w||dt

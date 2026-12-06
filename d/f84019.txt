@@ -1,9 +1,10 @@
 @f84019|44.1|4.6|fr|Bollène
-Hôtel ibis Budget Bollène|h|2|60|2875 avenue Jean Moulin|84500||1gu|168
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Bollène|h|2|60|2875 avenue Jean Moulin|84500||1gu|168|
 Hôtel B&B Bollène|h|2|48|107 avenue Salvador Allende|84500||1gd|16o
 Nature Bollene|h|3|41|Avenue Théodore Aubanel|84500||1iv|16o
 Hôtel du Lez|h|2|16|16 cours de la République|84500||1eg|15x
-Hôtel l'Anvia|h|3|7|231 AVENUE SALVADOR ALLENDE|84500||1gb|170
+Hôtel l'Anvia|h|3|7|231 AVENUE SALVADOR ALLENDE|84500||1gb|170|
 Campanile|h|3|41|Avenue Théodore Aubanel 1164|84500||1i5|16s|o
 Hôtel Le Chêne Vert|h||14|Rue Felix Perge 528|84500||1l4|15y|o
 Hôtel le XVIIIème|h||6|Rue de la Paix 79|84500||1ds|14o|o
@@ -11,3 +12,5 @@ B&B Hotel|h|||Avenue Salvador Allende 107|84500||1gg|16h|o
 F1 Bollène|h||||84500||1fs|13b|o
 Camping la Simioune|cp|3||Quartier guffiage|84500||||m
 Camping la Vallée du Barry|cp|5||462 montée du Barry|84500||1m2|16w|m
+B&B Hôtel**|h|2||Avenue Salvador Allende B&B Hôtel|84500||1gg|16k||dt
+Camping la simioune|cp|3||Quartier Guffiage 2100 chemin de guffiage|84500||1ii|1fv||dt

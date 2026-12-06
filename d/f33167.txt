@@ -1,6 +1,8 @@
 @f33167|44.7|-0.7|fr|Floirac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Greet Hôtel Bordeaux Floirac|h|3|58|2 RUE DE LA GABARRE|33270||wo|1bw
-Hôtel Château la Chèze|h|3|14|27 Avenue Pierre Sémirot|33270||12x|1eh
+Hôtel Château la Chèze|h|3|14|27 Avenue Pierre Sémirot|33270||12x|1eh|
 Altica|h||||33270||xn|1dx|o
 Domaine de Garat|mh|||Chemin des Plateaux 93|33270||11n|1g2|o
 Eespaces temporaires d’insertion (ETI)|ch||||33270||11x|18p|mo
+Greet Hôtel Bordeaux Floirac Arena|h|3||2 rue de la Gabarre|33270||wx|1d8||dt

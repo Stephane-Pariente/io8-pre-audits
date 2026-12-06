@@ -1,4 +1,7 @@
 @f02290|48.9|3.2|fr|Essômes-sur-Marne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Château Thierry|h|3|55|50 avenue Général de Gaulle|02400||10z|1dm
 Hôtel ibis Budget Château-Thierry|h|2|48|60 avenue du Général de Gaulle|02400||10r|1da
-Hôtel le Château de la Marjolaine|h|3|5|27 hameau d'Aulnois|02400||wa|1cw
+Hôtel le Château de la Marjolaine|h|3|5|27 hameau d'Aulnois|02400||wa|1cw|
+Hôtel Ibis Château-Thierry|h|3||50 avenue du Général de Gaulle|02400||11g|1dy||dt
+Bord de Marne|mh|||15 Aulnois AULNOIS|02400||w8|1cx||dt

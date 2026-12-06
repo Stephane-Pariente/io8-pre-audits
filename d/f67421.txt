@@ -1,5 +1,8 @@
 @f67421|48.2|7.0|fr|Saales
-Gîte La Passerelle|mh||||67420||15j|tq|o
-Hébergement Le Sequoïa|mh|||Grand'Rue 10|67420||15a|ty|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte La Passerelle|ap||||67420||15j|tq|o
+Hébergement Le Sequoïa|ap|3||Grand'Rue 10|67420||15a|ty|o
 Hôtel Restaurant L’Orée des Roches|h|3||Rue de l'Église 17|67420||146|u0|o
 Vvf Villages Club Essentiel les Fontaines des Vosges  à Saâles|vv|3||Rue des sénones|67420||15d|sm|m
+VVF Villages - Les Fontaines des Vosges|vv|3||rue de Senones|67420||15n|rn||dt
+Aire Camping-Car Park de Saâles|cp|||Grand rue|67420||15d|rh||dt

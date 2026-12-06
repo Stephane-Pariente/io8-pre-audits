@@ -1,7 +1,11 @@
 @f46003|44.7|1.5|fr|Alvignac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Belambra Clubs les Portes de la Dordogne|rt|3|133|Route départementale 673|46500|||
 Hôtel du Château des 2m|h|2|18|20 place de l'église|46500||z4|1gu
 Hôtel de Famille|mh||||46500||yy|1hv|o
 Le Bout du Roc|mh||||46500||109|1ap|o
 Mazeyrac|mh||||46500||10f|1c4|o
 Belambra Club les Portes de Dordogne|ap||||46500||yj|1es|mo
+Hôtel du Château|h|2||20 place de l'église|46500||129|1fh||dt
+Club Belambra "Les Portes de Dordogne"|vv|3||1 route de Rocamadour|46500||yy|1e3||dt
+Hôtel de Familles|mh|||309 Grand'Rue|46500||yx|1hv||dt

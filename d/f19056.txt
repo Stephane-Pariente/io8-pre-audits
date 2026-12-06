@@ -1,3 +1,6 @@
 @f19056|45.1|1.8|fr|Clergoux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping la Petite Riviere|cp|2||1 LA GANE CHAPOU|19320||1dm|1a2|m
-Gîtes de l'Étang Prévot|ch||||19320||1fx|1cd|mo
+Gîtes de l'Étang Prévot|ch|2|||19320||1fx|1cd|mo
+Camping restaurant La Petite Rivière|cp|2||1 Rue Gane Chapou|19320||1do|1as||dt
+La Ferme de Leix|mh|||8 chemin de Leix Chemin de Leix|19320||1ac|17r||dt

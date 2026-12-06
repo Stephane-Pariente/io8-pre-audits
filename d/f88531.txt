@@ -1,9 +1,10 @@
 @f88531|47.9|6.8|fr|Xonrupt-Longemer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Jardins de Sophie|h|4|35|Route du Valtin|88400||1gt|13p
 Chalet Hôtel le Collet|h|3|33|9937 route de colmar|88400||16v|1kx
 Hôtel Interlaken Lounge Bar & Spa|h|3|19|141 rue de la douane|88400||1eu|yf
-Auberge de la Chaume de Balveurche|h|2|17|Chaume de Balveurche|88400||19y|1i7
-Hôtel Pension de la Vallée|h|2|10|2817 route de colmar|88400||1ex|14w
+Auberge de la Chaume de Balveurche|h|2|17|Chaume de Balveurche|88400||19y|1i7|
+Hôtel Pension de la Vallée|h|2|10|2817 route de colmar|88400||1ex|14w|
 Hôtel Restaurant L'Orée Du Bois|h||18||88400||19d|185|o
 Auberge de Jeunesse de la Roche du page|ah|||Route de la Roche du Page 1085|88400||1gj|11o|o
 Auberge du Saut des Cuves|h|||Route du Saut des Cuves 1111|88400||1ej|us|o
@@ -23,3 +24,11 @@ Gite du lac|ch||||88400||1f2|14z|mo
 Gîte de la Roche du Page|ap|||Route de la Roche du Page 161|88400||1fh|109|mo
 La Couéchotte|ch||||88400||1ee|10n|mo
 Les Balcons de Juliette|ch||||88400||1ca|vr|mo
+Camping Clicochic - L'Ecrin de Longemer|cp|4||4092 Route du Lac|88400||191|1a2||dt
+Hôtel - Restaurant Le Collet|h|3||Le Collet - Col de la Schlucht 9937 Route de Colmar|88400||16t|1ky||dt
+Locatif de plein air - Camping du Domaine de Longemer|pr|4||121 Route de la Plage|88400||1dy|13d||dt
+Le Refuge du Sotré|ac|||Route des Crêtes Chaume du Haut Chitelet|88400||12d|1l7||dt
+Hôtel-Restaurant Les Jardins de Sophie|h|4||Route du Valtin Domaine de la Moineaudière|88400||1h4|15q||dt
+Chambres d'hôtes L'Eden de Floridylle|mh|||1564 Route du Valtin|88400||1hd|14q||dt
+Centre VPT Les Jonquilles|vv|||532 Rue de la Résistance|88400||1dv|xn||dt
+Chalet Saint-Martin Retournemer|ac|||4572 Route de Retournemer|88400||17w|1fj||dt

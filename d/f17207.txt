@@ -1,4 +1,5 @@
 @f17207|46.1|-1.6|fr|Loix
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Fleur de Ré|h|3|24|13 route de Pertuis|17111||xn|18j
 Le Clos des Marais|mh||3|Chemin des Bouquets 10|17111||zb|1am|o
 Le 21|mh||2|Rue de la Violette 21|17111||y0|18c|o
@@ -97,3 +98,4 @@ Appartement touristique (nom non renseigné)|ap||1|Rue du Couvent 10|17111||y7|1
 Appartement touristique (nom non renseigné)|ap||1|Rue de La Haute Taille 19|17111||y4|17f|mo
 Appartement touristique (nom non renseigné)|ap|||Rue des Guichots 28|17111||yp|1b3|mo
 Flower Camping les Ilates|cp|4||Route du Grouin|17111||z3|1b0|m
+Flower Camping - les Ilates|cp|4||Route du Grouin Le Petit Boucheau - Route du Grouin|17111||zi|1c1||dt

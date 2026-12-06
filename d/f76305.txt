@@ -1,5 +1,7 @@
 @f76305|49.4|0.1|fr|Gonfreville-l'Orcher
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel F1 le Havre|h|1|73|1 rue du Château d'eau|76700||ui|zy
-Hôtel Kyriad Direct le Havre Est - Gonfreville|h|2|46|Rue du chateau d'eau|76700||um|zu
+Hôtel Kyriad Direct le Havre Est - Gonfreville|h|2|46|Rue du chateau d'eau|76700||um|zu|
 Le Cormoran|h||21||76700||nt|ui|o
 Le Cordon Bleu|h||||76700||s9|wj|o
+Hôtel F1|h|1||1 rue du Château d'Eau Centre Océane ZAC du Camp Dolent|76700||tp|yk||dt

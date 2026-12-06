@@ -1,5 +1,8 @@
 @f27056|48.9|0.4|fr|Bernay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Acropole Hôtel|h|3|50|10 rue de la Grande Malouve|27300||1ao|1dd
-Hôtel du Lion d'Or|h|2|23|48 rue du général de gaulle|27300||1gk|1i7
+Hôtel du Lion d'Or|h|2|23|48 rue du général de gaulle|27300||1gk|1i7|
 La Glycine|mh||1|Rue Alexandre 22|27300||1h1|1jm|o
 Logis d'Aline|h||||27300||1l9|1fu|o
+Acropole Hôtel the originals city ***|h|3||10, rue Grande Malouve|27300||1ae|1da||dt
+Chambres d'hôte Abbatiale|mh|||13, rue de l'Abbatiale|27300||1gp|1jf||dt

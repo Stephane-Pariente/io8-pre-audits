@@ -1,6 +1,8 @@
 @f77183|48.8|3.0|fr|La Ferté-sous-Jouarre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Hôtel la Ferté sous Jouarre|h|3|44|32 Avenue Franklin Roosevelt|77260||13v|y2
-Hôtel le Château des Bondons|h|3|14|47/49 rue des Bondons|77260||155|15b
+Hôtel le Château des Bondons|h|3|14|47/49 rue des Bondons|77260||155|15b|
 Brit Hotel|h||||77260||13w|y2|o
 Le Faubourg|h||||77260||151|110|o
 Camping Caravaning des Bondons|cp|1||49 Rue des Bondons|77260||155|15b|m
+Hôtel L2R|h|3||32 avenue Franklin Roosevelt|77260||13u|y6||dt

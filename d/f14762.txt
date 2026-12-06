@@ -1,5 +1,12 @@
 @f14762|48.7|-1.0|fr|Vire Normandie
-Hôtel Saint Pierre|h|3|29|20 avenue Général Leclerc|14500||12s|ui
-Hôtel de France|h|3|20|4 rue d'aignaux|14500||12v|u8
-Hôtel Moderne|h|2|17|12 Place de la Gare|14500||14i|wa
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Saint Pierre|h|3|29|20 avenue Général Leclerc|14500||12s|ui|
+Hôtel de France|h|3|20|4 rue d'aignaux|14500||12v|u8|
+Hôtel Moderne|h|2|17|12 Place de la Gare|14500||14i|wa|
 Campanile|h||||14500||1am|106|o
+Hôtel Campanile|h|3||VIRE Route de Caen Lieu dit La Papillonière|14500||1ah|zw||dt
+Chambres d'hôtes l'Echappée belle|mh|||Coulonces 130 impasse de La Groudière|14500||17v|p7||dt
+Camping Municipal de Vire Normandie|cp|||VIRE 140 impasse du camping|14500||zf|x5||dt
+Chambres d'hôtes Le Bouddha du Lac|mh|||Vire Normandie Saint Germain de Tallevende 419 impasse la Ruellenière|14500||tg|eu||dt
+Chambres d'hôtes Chez Isa et Michel|mh|||272 Chemin de l'Errie|14500||18o|zo||dt
+La Baratte sans beurre / aire naturelle de camping|cp||||14500||1ck|wx||dt

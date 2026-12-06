@@ -1,4 +1,6 @@
 @f76312|49.3|1.5|fr|Gournay-en-Bray
-Hôtel Citotel le Saint-Aubin|h|3|57|550 chemin vert|76220||1fv|1ja
-Hôtel le Cygne|h|2|27|20 rue Notre Dame|76220||1ew|1q3
-Hôtel de Normandie|h|2|12|21 place nationale|76220||1ej|1qc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Citotel le Saint-Aubin|h|3|57|550 chemin vert|76220||1fv|1ja|
+Hôtel le Cygne|h|2|27|20 rue Notre Dame|76220||1ew|1q3|
+Hôtel de Normandie|h|2|12|21 place nationale|76220||1ej|1qc|
+La Longère|mh|||Chemin de L'Herbage de la Fontaine|76220||1fz|1ne||dt

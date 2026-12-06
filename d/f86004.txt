@@ -1,4 +1,10 @@
 @f86004|46.5|0.7|fr|Angles-sur-l'Anglin
-La Ligne|mh||||86260||1j3|1pv|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+La Ligne|ap|3|||86260||1j3|1pv|o
 Le Relais du Lyon d'Or|h|||Rue d'Enfer 4|86260||1if|1fb|o
 Montenaut|mh||||86260||1dr|1ks|o
+Les Noyers|mh|||La Ligne|86260||1j4|1pw||dt
+Monplaisir|mh|||7 chemin des Grands Breux|86260||1kk|1gy||dt
+Les Chambres de Lorton|mh|||Les Droux 9 Rue de St Pierre de Maille|86260||1gp|1e4||dt
+La Forge|mh|||4 rue de Tournon|86260||1i9|1fg||dt
+L'Atelier des Sources|mh|||5 route de Vicq-sur-Gartempe|86260||1it|1fa||dt

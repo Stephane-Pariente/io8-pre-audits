@@ -1,2 +1,6 @@
 @f62764|50.2|2.6|fr|Saint-Nicolas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Arras Saint-Nicolas|h|3|42|Zone d'Activités des Alouettes|62223||tv|1e3
+Hôtel-Restaurant Campanile|h|3||ZA les alouettes|62223||tw|1e3||dt
+FERME DES QUATRE VENTS|mh|||Route de roclincourt|62223||v1|1ea||dt
+RESTAURANTS CAMPANILE|h|||ZA les Alouettes|62223||sl|1cp||dt

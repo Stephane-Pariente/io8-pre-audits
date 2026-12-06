@@ -1,10 +1,19 @@
 @f34293|43.4|2.5|fr|La Salvetat-sur-Agout
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence la Salvetat|rt|1|42|2340 route de la Raviège|34330||1kk|1fj
 Auberge la Resse|h|2|9|Route d'angles|34330||1ig|16a
-Gite de Compostelle|mh||||34330||1js|1k9|o
+Gite de Compostelle|ah||||34330||1js|1k9|o
 Camping Goudal|cp|2||Route de Lacaune|34330||1pu|1cn|m
 Camping des Cèpes|cp|3||Lieu-Dit Les Bouldouires|34330||1ke|1en|m
 Camping le Peyral|cp|1||Le Peyral|34330||1q2|1nr|m
 Camping les Bouldouïres|cp|3||Lac de la Raviège|34330||1kj|1g5|m
-Les Chalets du Gua des Brasses|ch|||Gua des Brasses|34330||1ku|19f|mo
+Les Chalets du Gua des Brasses|ch|2||Gua des Brasses|34330||1ku|19f|mo
 Prl les Cabanes d'Hestia|pr|3||La Jasse de Sécun|34330||1i0|1m6|m
+HÔTEL LA PLAGE|h|||Les Bouldouïres|34330||1kd|1e8||dt
+AUBERGE LA RESSE|h|2||390 Route d'Anglès|34330||1iz|1hv||dt
+DOMAINE DE PIQUESTELLE|mh|||Piquestelle|34330||1n6|1i1||dt
+LA SALVETAT BOULDOUÏRES LOCATIONS|h|1||Base de Loisirs des Bouldouïres 2340 Route de la Raviège|34330||1ki|1fg||dt
+CAMPING GOUDAL|cp|2||Route de Lacaune|34330||1qz|1e0||dt
+CAMPING LES BOULDOUÏRES|cp|||Base de Loisirs Les Bouldouïres Lac de La Raviège|34330||1jt|1ff||dt
+LES TABLES AUX VACHES|mh|||Lixirié 2 rond-point du Panorama|34330||1hc|12h||dt
+RANCH DU HAUT-LANGUEDOC|mh|||Vergne Redonde|34330||1bi|205||dt

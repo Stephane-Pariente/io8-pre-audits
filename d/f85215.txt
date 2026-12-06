@@ -1,2 +1,7 @@
 @f85215|46.7|-1.3|fr|Saint-Fulgent
-Hôtel Restaurant les Colonnades|h|2|18|19 RUE NATIONALE|85250||15o|yf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant les Colonnades|h|2|18|19 RUE NATIONALE|85250||15o|yf|
+Maison Familiale Rurale de Saint-Fulgent|ac|||BP 31 42 rue des Mauges|85250||178|ym||dt
+Chambres d'hôtes Le Logis du Parc|mh|||5 rue du Parc|85250||150|xx||dt
+IREO Saint-Fulgent|ac|||4 rue Jules Verne|85250||164|zx||dt
+Chambres d'hôtes Le Relais du Puy - Suite Pierre de Ronsard|mh|||16 Rue Nationale|85250||15r|yb||dt

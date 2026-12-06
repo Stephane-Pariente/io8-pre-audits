@@ -1,5 +1,8 @@
 @f49219|47.1|-0.1|fr|Montsoreau
-Hôtel le Bussy|h|3|12|4 rue Jehanne d'Arc|49730||vw|194
-Hôtel la Marine de Loire|h|4|11|9 avenue de la Loire|49730||wg|17d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Bussy|h|3|12|4 rue Jehanne d'Arc|49730||vw|194|
+Hôtel la Marine de Loire|h|4|11|9 avenue de la Loire|49730||wg|17d|
 Camping Isle Verte|cp|4||Avenue de la Loire|49730||wt|169|m
 Maison d'hôtes (nom non renseigné)|mh||||49730||vr|1a6|mo
+Camping L'Isle Verte|cp|4||Avenue de la Loire|49730||x2|15q||dt
+Chambres d'hôtes Le Relais des Abbesses|mh|||32 rue des Abbesses|49730||v8|16e||dt

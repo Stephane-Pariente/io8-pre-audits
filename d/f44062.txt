@@ -1,2 +1,5 @@
 @f44062|47.4|-1.9|fr|Le Gâvre
-Hôtel Auberge de la Forêt|h|3|8|33 la Maillardais|44130||yy|10t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge de la Forêt|h|3|8|33 la Maillardais|44130||yy|10t|
+CAMPING DE LA FORET **|cp|2||3 rue de l'Etang|44130||xb|15j||dt
+DOMAINE DE LA GENESTRIE|ac|||La Genestrie|44130||z4|16g||dt

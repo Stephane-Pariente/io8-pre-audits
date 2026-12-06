@@ -1,2 +1,5 @@
 @f24296|44.7|0.5|fr|Mouleydier
-Château les Merles|h|4|14|3 CHEMIN DES MERLES|24520||16s|10h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château les Merles|h|4|14|3 CHEMIN DES MERLES|24520||16s|10h|
+La Rebière d'Or|mh|||13 rue de la Rocade|24520||16u|pm||dt
+Les Chambres de Ma'Nous|mh|||3 Rue des Matalys|24520||15i|y7||dt

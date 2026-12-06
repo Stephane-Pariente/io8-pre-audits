@@ -1,4 +1,7 @@
 @f50267|49.1|-1.7|fr|Lessay
-Brit Hôtel la Côte des Havres|h|3|29|12 rue du Ferrage|50430||v2|1dk
-Hôtel le Normandy|h|1|7|3 place Saint Cloud|50430||wz|1ae
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel la Côte des Havres|h|3|29|12 rue du Ferrage|50430||v2|1dk|
+Hôtel le Normandy|h|1|7|3 place Saint Cloud|50430||wz|1ae|
 Gîte de la Pinède - Ville de Lessay|ch|||Rue de l'Hippodrome 30|50430||ud|1dk|mo
+Gîte de groupe G44421 > La Pinède|ac|||30 rue de l'Hippodrome LESSAY|50430||ue|1dh||dt
+Centre Permanent d'Initiatives pour l'Environnement du Cotentin|vv|||BP 42 30 rue de l'Hippodrome Maison de l'Environnement|50430||uf|1e0||dt

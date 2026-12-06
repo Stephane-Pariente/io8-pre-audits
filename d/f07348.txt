@@ -1,7 +1,10 @@
 @f07348|44.4|4.3|fr|Vogüé
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Les Voyageurs|h|||Rue de la Gare 85|07200||12q|wn|o
 Camping Oasis des Garrigues|cp|3||Quartier Brugière|07200||12e|v1|m
 Camping les Chênes Verts|cp|3||665 route de Saint Germain|07200||144|xg|m
 Camping les Roches|cp|1||215 montée des Carriers|07200||13c|vz|m
 Lou Capitelle|ap||||07200||14u|vi|mo
 Prl Domaine Saint Cerice|pr|1||300 Chemin de Saint Cerice|07200||15e|xp|m
+Les Roulottes et Cabanes de Saint Cerice|pr|1||300, Chemin de Saint-Cerisse|07200||15l|xc||dt
+Domaine Lou Capitelle & Spa|vv|||470, Rue du Pigeonnier|07200||155|vv||dt

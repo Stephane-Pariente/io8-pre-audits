@@ -1,4 +1,8 @@
 @f41031|47.4|1.2|fr|Cellettes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Château de la Rozelle|h|4|24|15 bis rue de la Rozelle|41120||xu|1h1
 Auberge du Lion d'Or|h||||41120||z0|1et|o
 Camping Lodg'ing Nature Camp Châteaux de la Loire|cp|2||Rue du conon|41120||ys|1g9|m
+Le Château de La Rozelle|h|4||15 bis rue de la Rozelle|41120||y4|1g5||dt
+Le Clos du Cerf|mh|||12 rue des maçons Lutaine|41120||yq|1cv||dt
+La Chambre des Châteaux|mh|||16 Rue des Ormeaux|41120||yo|1ei||dt

@@ -1,6 +1,10 @@
 @f67227|48.2|7.3|fr|Itterswiller
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Arnold|h|4|37|98 route des Vins|67140||19k|zn
-Hôtel  Maison Kieffer|h|2|14|28 route des vins|67140||19j|111
-Hôtel Restaurant Emmebuckel Faller|h|3|13|26 route des Vins|67140||19i|112
+Hôtel  Maison Kieffer|h|2|14|28 route des vins|67140||19j|111|
+Hôtel Restaurant Emmebuckel Faller|h|3|13|26 route des Vins|67140||19i|112|
 Chalet (nom non renseigné)|ch||||67140||19k|zw|mo
 Maison d'hôtes (nom non renseigné)|mh||||67140||19j|107|mo
+Hôtel-restaurant Arnold|h|4||98 route des Vins|67140||19i|zd||dt
+Chambres d'hôtes SOHLER Nadine|mh|||36 route des Vins|67140||19j|10x||dt
+Chambres d'hôtes Domaine du vieux pressoir|mh|||71 route des Vins|67140||19g|101||dt

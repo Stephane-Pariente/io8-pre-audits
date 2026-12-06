@@ -1,4 +1,5 @@
 @f69135|46.0|4.4|fr|Deux-Grosnes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 CH La Taniere de Louvetaux|h||||69860||1p8|wx|o
 Chambres d'hôtes de la Fuzerie|mh||||69860||1sb|1ih|o
 Gîte de Priangue|mh||||69860||1zf|1lc|o
@@ -13,3 +14,4 @@ Gîtes communaux|ch|||Chemin de Priangue|69860||1ym|1jm|mo
 Gîtes du pré de l'écluse|ch||||69860||1sh|1i2|mo
 L'oreille du pèlerin|ch|||Chemin des Crots 124|69860||1yw|1ix|mo
 La Croix du Py|ch||||69860||1hv|1dp|mo
+Gîte de groupe des 2 Grosnes|ac|||Le Bourg Ouroux 386,Grande Rue|69860||1s5|1i4||dt

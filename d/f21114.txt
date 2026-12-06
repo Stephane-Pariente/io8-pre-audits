@@ -1,5 +1,7 @@
 @f21114|47.5|4.1|fr|Buffon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chambres d'Hôtes des Forges|mh||4|Rue des Forges 5|21500||15i|1c3|o
 Le Prieuré de Buffon|mh||4|Rue du Pont 4|21500||15l|1cm|o
-La Petite Forge de Buffon|mh|||La Petite Forge|21500||149|1co|o
+La Petite Forge de Buffon|ap|3||La Petite Forge|21500||149|1co|o
 Le Marronnier|h|||Rue des Forges 6|21500||159|1cr|o
+Maison des Forges|mh|||5, rue des Forges|21500||15i|1c3||dt

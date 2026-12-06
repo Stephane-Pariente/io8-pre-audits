@@ -1,4 +1,10 @@
 @f79268|46.6|-0.3|fr|Saint-Loup-Lamairé
-Hôtel le Relais du Chapeau Rouge|h|3|7|33 grande rue Theophane Venard|79600||1gc|10y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais du Chapeau Rouge|h|3|7|33 grande rue Theophane Venard|79600||1gc|10y|
 Chez Madame Marcaillou|mh||||79600||1g6|10y|o
 Motel (nom non renseigné)|mo|5|5||79600||1gh|10r|mo
+Aire naturelle de camping du Cébron|cp|||Site du Cébron|79600||1bf|v1||dt
+Auberge Sainte-Catherine|mh|||1 rue Sainte-Catherine|79600||1fx|10w||dt
+MFR Saint-Loup Lamairé|ac|||2 route de la Cape|79600||1dz|x7||dt
+La Braudière|mh|||8 rue de la Braudière Lamairé|79600||17c|1cu||dt
+Château de Saint-Loup|mh||||79600||1go|10p||dt

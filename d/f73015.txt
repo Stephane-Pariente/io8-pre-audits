@@ -1,20 +1,21 @@
 @f73015|45.2|6.4|fr|Les Allues
-Résidence Pierre & Vacancesles Bleuets|rt|3|162|132 Chemin des bleuets|73550||1c7|1dw
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacancesles Bleuets|rt|3|162|132 Chemin des bleuets|73550||1c7|1dw|
 Hôtel le Mottaret|h|3|77|Chemin chardon, Méribel Mottaret|73550|||
-Résidence Pierre & Vacances Premium les Crets|rt|4|73|Route du Châtelet|73550||1bg|1eu
+Résidence Pierre & Vacances Premium les Crets|rt|4|73|Route du Châtelet|73550||1bg|1eu|
 Résidence Pierre & Vacances l'Hévana|rt|5|70|491 ROUTE ALBERT GACON|73550||1i6|1a6
-Hôtel la Chaudanne|h|4|64|88 rue des jeux Olympiques|73550||1hx|1ah
-Hôtel le Coucou Meribel|h|5|57|464 route du Belvédère|73550||1i7|1ca
-Hôtel Alpen Ruitor|h|4|44|200 chemin des Bleuets|73550||1c6|1e5
+Hôtel la Chaudanne|h|4|64|88 rue des jeux Olympiques|73550||1hx|1ah|
+Hôtel le Coucou Meribel|h|5|57|464 route du Belvédère|73550||1i7|1ca|
+Hôtel Alpen Ruitor|h|4|44|200 chemin des Bleuets|73550||1c6|1e5|
 Hôtel les Arolles|h|3|44|ROUTE DU LAITELET|73550||1cg|1ce
 Hôtel la Tarentaise|h|3|43|Route du Laitelet|73550||1cg|1ce
-Hôtel le Kaila|h|5|43|124 rue des jeux Olympiques|73550||1hz|1ag
-Résidence les Ravines|rt|3|43|491 RUE DES JEUX OLYMPIQUES|73550||1ir|1a3
-Hôtel le Grand Coeur & Spa|h|4|38|Route du Grand Coeur|73550||1iu|1ai
+Hôtel le Kaila|h|5|43|124 rue des jeux Olympiques|73550||1hz|1ag|
+Résidence les Ravines|rt|3|43|491 RUE DES JEUX OLYMPIQUES|73550||1ir|1a3|
+Hôtel le Grand Coeur & Spa|h|4|38|Route du Grand Coeur|73550||1iu|1ai|
 Hôtel le Savoy Meribel|h|4|38|Route du centre|73550||1kr|19b
 Résidence les Fermes de Meribel|rt|4|36|136 CHEMIN DE LA DUIS|73550||1o4|1a3
 Hôtel les Grangettes|h|2|28|2 La Chaudanne|73550|||
-Hôtel & Lodge Adray Telebar|h|3|23|2020 ROUTE DE L'ALTIPORT|73550||1ih|1bq
+Hôtel & Lodge Adray Telebar|h|3|23|2020 ROUTE DE L'ALTIPORT|73550||1ih|1bq|
 Hôtel l'Hélios|h|5|18|Route de la Renarde, chemin Durupt|73550||1j2|1av
 Hotel la Croix Jean-Claude|h|3|15|Rue de la Resse|73550||1s3|17c
 Mont Vallon|h|4|85|Route du Châtelet|73550||1bm|1ej|o
@@ -86,3 +87,9 @@ Plan du Lac|ap||||73550||1bb|1eu|mo
 Tuéda|ap||||73550||1bk|1f3|mo
 Village Vacances le Chamois d'Or|vv|3||Chemin Robert Rondi|73550||1ka|1bf|m
 Village de Vacances Atscaf Altitude 1600|vv|1||716 route de l'Altiport|73550||1jr|1b7|m
+Hôtel Le Tremplin|h|4||Méribel - Centre 539 Route Albert Gacon|73550||1hq|1ak||dt
+Hôtel le Mottaret|h|3||Méribel - Mottaret 7 chemin Chardon|73550||1c9|1df||dt
+Hôtel les Grangettes|h|2||La Chaudanne Méribel - Centre 2 Rue des Jeux Olympiques|73550||1hr|1al||dt
+Hôtel & Spa Le Mérilys|h|3||Méribel - Centre 640 impasse les Darbollées|73550||1io|1cx||dt
+ATSCAF Méribel|vv|||Méribel - Centre 716 route de l'Altiport|73550||1jr|1b7||dt
+Antarès Méribel|vv|||Méribel - Centre 514 route du Belvédère|73550||1hw|1cb||dt

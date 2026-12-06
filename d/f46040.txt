@@ -1,9 +1,17 @@
 @f46040|44.4|1.5|fr|Cabrerets
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Grottes du Pech-Merle|h|2|14|Lieu-dit le Bourg|46330||u6|18l
 Chambre d'hôte atypique|mh||||46330||tw|19d|o
-Chantal et Philippe|mh||||46330||11v|g0|o
+Chantal et Philippe|ap||||46330||11v|g0|o
 Hôtel Auberge de la Sagne|h||||46330||uo|15d|o
-Hôtel restaurant des Grottes|h||||46330||tc|17e|o
+Hôtel restaurant des Grottes|h|2|||46330||tc|17e|o
 Le Circaète|mh|||Chemin de Bosc Negre|46330||z3|173|o
 Les jardins sauvages|mh||||46330||tj|178|o
-Un Jardin dans la Falaise|mh||||46330||u7|18o|o
+Un Jardin dans la Falaise|ap||||46330||u7|18o|o
+Camping municipal Le Cantal|cp|||3090 Route du Célé|46330||tv|191||dt
+Le Refuge du Célé|ac|||2351 Route du Célé|46330||tb|17d||dt
+Gîte d'Étape du Barry|ac|||Le bourg|46330||tg|175||dt
+Ferme Equestre du Pech Merle|ac|||Ferme équestre du Pech Merle|46330||tx|115||dt
+Noct'En Bulle|mh|||138 Traverse de Merlan|46330||uj|mg||dt
+Le Balcon de Cabrerets|mh|||45 Chemin du Carrol|46330||u6|18x||dt
+Ô Louise by Gigie|mh|||122 Route de la grotte de Pech Merle|46330||tg|16y||dt

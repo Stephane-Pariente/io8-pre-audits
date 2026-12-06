@@ -1,5 +1,6 @@
 @f48146|44.2|3.2|fr|Gorges du Tarn Causses
-Auberge de la Cascade|h|2|24|Saint chely du tarn|48210||11q|1f7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de la Cascade|h|2|24|Saint chely du tarn|48210||11q|1f7|
 Château de la Caze|h|4|16|Route des Gorges|48210||1m1|1ng
 Hôtel Chante-Perdrix|h|2|13|Route des Gorges du Tarn|48210||1m1|1ng
 Auberge du Moulin|h|3|10|Rue de la combe|48210||1ac|1my
@@ -12,3 +13,10 @@ Camping le Site|cp|2||Castelbouc|48210||130|21d|m
 Camping les Osiers|cp|3||La Chadenède|48210||11b|25w|m
 Gîtes du Tomple|ch||||48320||141|2m5|mo
 Village de Vacances Blajoux|vv|3||Blajoux|48320||122|26r|m
+HOTEL BURLATIS|h|2||Rue de la Combe|48210||1a6|1mz||dt
+LA JASSE|mh|||rue de la Combe|48210||1ab|1my||dt
+CAMPING LE SITE DE CASTELBOUC|cp|2||50 Route de Castelbouc|48210||12m|22p||dt
+CAMPING YELLOH! VILLAGE NATURE ET RIVIERE|cp|3||Route de Millau|48210||14m|1ia||dt
+GITE LES DOLMENS|ac|||Champerboux|48210||1m8|1mh||dt
+RELAIS SAINT PIERRE|h|||Blajoux|48210||125|26q||dt
+CAMPING COUDERC|cp|3||Rte de Millau - Ste-Enimie|48210||16i|1jr||dt

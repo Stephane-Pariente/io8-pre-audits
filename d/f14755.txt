@@ -1,4 +1,7 @@
 @f14755|49.3|0.0|fr|Villerville
-Hôtel Restaurant le Bellevue|h|3|28|7 Allée du Jardin madame|14113||sb|103
-Hôtel le Paquebot|h|4|16|3 rue des bains|14113||sl|105
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Bellevue|h|3|28|7 Allée du Jardin madame|14113||sb|103|
+Hôtel le Paquebot|h|4|16|3 rue des bains|14113||sl|105|
 Camping le Château d'Arvid|cp|4||Route du Val|14113||o7|x0|m
+Camping le Château d'Arvid|cp|4||route du Val|14113||oi|zi||dt
+Domaine du Grand Bec - Chambres d'hôtes|mh|||10 rue Mouillère - Le Grand Bec Le Grand Bec|14113||p5|uj||dt

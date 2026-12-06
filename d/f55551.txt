@@ -1,5 +1,8 @@
 @f55551|48.8|5.6|fr|Vigneulles-lès-Hattonchâtel
-Hôtel du Château|h|3|11|3 rue du château|55210||1hi|tb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Château|h|3|11|3 rue du château|55210||1hi|tb|
 La Bottée|mh||3|Place de Verdun 1|55210||1jy|nz|o
 Maison d'hôtes (nom non renseigné)|mh||1|Rue Raymond Poincaré 17|55210||1ec|sh|mo
-Gîte Vivalâne|ch|||Rue Arnay Le Duc 4|55210||1jy|pv|mo
+Gîte Vivalâne|ch|3||Rue Arnay Le Duc 4|55210||1jy|pv|mo
+Gîte aux étoiles|ac|||8 Place de Verdun Viéville sous les Côtes|55210||1k0|ns||dt
+Château des 4 vents|vv|||Vigneulles Vacances Loisirs 21 Rue du château des 4 vents|55210||1dv|qq||dt

@@ -1,5 +1,8 @@
 @f24392|44.8|1.1|fr|Saint-Crépin-et-Carlucet
-Les Granges Hautes|mh||||24590||19i|1cv|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Les Granges Hautes|ap||||24590||19i|1cv|o
 Camping le Pigeonnier|cp|3||820 route des Châtaigniers|24590||19o|19i|m
 Camping les Péneyrals|cp|5||Le Claud de Beth|24590||18t|1be|m
-Combas|ch||||24590||154|1d9|mo
+Combas|ch|3|||24590||154|1d9|mo
+Camping Les Peneyrals|cp|5||le poujol|24590||17w|1c1||dt
+Les Granges Hautes|mh|||le Poujol|24590||19e|1cb||dt

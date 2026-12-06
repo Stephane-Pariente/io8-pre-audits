@@ -1,9 +1,10 @@
 @f73257|45.1|6.4|fr|Les Belleville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Chamois d'Or|rt|3|174|Rue du Soleil|73440||1ip|1dr
 Résidence Mmv le Coeur des Loges|rt|4|153|Lieu-dit LA VIAZ, Les Ménuires|73440||230|vh
 Résidence Belambra Clubs le Hameau des Airelles|rt|2|151|LES MENUIRES|73440||230|vh
-Résidence Village Montana|rt|4|129|Rue du Soleil|73440||1ip|1dr
-Résidence les Balcons de Val Thorens|rt|4|118|Rue des Balcons|73440||1jj|1e1
+Résidence Village Montana|rt|4|129|Rue du Soleil|73440||1ip|1dr|
+Résidence les Balcons de Val Thorens|rt|4|118|Rue des Balcons|73440||1jj|1e1|
 Higalik Hôtel|h|4|103|135 avenue de la Croisette|73440||1su|11q
 Hôtel Belambra Clubs les Bruyères|h|4|89|Quartier Les Bruyères|73440||1nd|135
 Résidence le Chalet du Mont Vallon Spa Resort|rt|4|85|Quartier les bruyères|73440||1nd|135
@@ -29,10 +30,10 @@ Hôtel M Lodge|h|5|25|520 rue Georges Cumin|73440||252|sy
 Hôtel le Pelvoux|h|3|23|La Croisette|73440||1qv|126
 Hôtel le Cocon des Neiges|h|1|18|705 Les Bruyeres, 73440|73440||1n0|13f
 Résidence les Balcons Platinium Val Thorens|rt|5|18|Rue des Balcons|73440||1jj|1e1
-Résidence Montagnettes Soleil|rt|2|18|Rue du Soleil|73440||1ip|1dr
+Résidence Montagnettes Soleil|rt|2|18|Rue du Soleil|73440||1ip|1dr|
 Hôtel Hillary|h|3|17|Reberty 2000|73440||1og|14b
 Hôtel la Bouitte|h|5|15|Hameau de Saint Marcel|73440||1ts|111
-Résidence le Val Chaviere|rt|3|15|Rue de la Lombarde, Val Thorens, Saint-Martin-De-Belleville|73440||1ik|1f1
+Résidence le Val Chaviere|rt|3|15|Rue de la Lombarde, Val Thorens, Saint-Martin-De-Belleville|73440||1ik|1f1|
 Résidence les Montagnettes Soleil 2|rt|2|11|Rue du Soleil|73440||1ip|1dr
 Résidence le Sabot de Vénus|rt|4|10|Grande Rue|73440||1j1|1eg
 Chalet GIRONIMO|h|||Rue des Bruyères 705|73440||1n3|13f|o
@@ -42,7 +43,7 @@ Ho36|h||||73440||1q4|11y|o
 Hôtel Les Christelles|h||||73440||1r6|11r|o
 La Sapinière|h||||73440||1p7|13p|o
 Le Portillo|h||||73440||1ik|1f6|o
-Le Sherpa|h||||73440||1j1|1fh|o
+Le Sherpa|h|3|||73440||1j1|1fh|o
 Les Chalets du Gypse|h|4|||73440||257|tn|o
 Les Clarines|h||||73440||1rl|11f|o
 Les Montagnettes|h||||73440||1p4|13j|o
@@ -124,3 +125,12 @@ Village de Vacances Club Med Val Thorens Sensations|vv|4||Grande rue|73440||1j1|
 Village de Vacances Club du Soleil les Ménuires|vv|3||Quartier Reberty 2000|73440||1og|14b|m
 interhome|ap||||73440||1qn|12i|mo
 l'Eskival|ap||||73440||1j4|1em|mo
+Hôtel Marielle|h|4||327 Rue du Soleil Quartier Soleil|73440||1il|1e2||dt
+Hôtel Koh-I Nor|h|5||Quartier Plein Sud 550 Rue de Gebroulaz|73440||1jb|1fh||dt
+Hôtel Le Hameau du Kashmir|h|4||Grande Rue Entrée station Quartier Grande Rue|73440||1j9|1cw||dt
+Hôtel 3 Vallées|h|4||Grande Rue Quartier Grande Rue|73440||1in|1f3||dt
+Hôtel Fahrenheit Seven|h|4||Quartier Lombarde 297 rue de la Lombarde|73440||1ia|1f3||dt
+Hôtel Le Fitz Roy|h|5||Place de l'Eglise Quartier Grande Rue|73440||1j4|1ex||dt
+Résidence Le Chamois d'Or|vv|||Quartier Soleil Rue du Soleil|73440||1im|1ef||dt
+Résidence Montana Plein Sud|vv|||Quartier Soleil Rue du Soleil|73440||1it|1cy||dt
+Résidence Pierre et Vacances Le Tikal|vv|||Quartier Soleil Rue du soleil|73440||1ir|1d5||dt

@@ -1,7 +1,10 @@
 @f33108|44.7|-0.2|fr|Castillon-la-Bataille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel|mh||||33350||17f|188|o
 Le Phénix|h||||33350||16q|17q|o
 Restaurant|h||||33350||16f|17d|o
 Camping le Domaine de Castillon|cp|1||2 promenade Aurel Dubourdieu|33350||16n|1a2|m
 Les gîtes|ap|||Place Maréchal de Turenne, 25|33350||16q|1a1|mo
 Maison d'hôtes (nom non renseigné)|mh||||33350||1as|1ah|mo
+Camping Le Domaine de Castillon|cp|1||2 Promenade Aurel Dubourdieu|33350||16l|17k||dt
+La Maison Botanique|mh|||42 Avenue Gambetta|33350||17f|188||dt

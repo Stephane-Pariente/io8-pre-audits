@@ -1,8 +1,15 @@
 @f41059|47.3|1.2|fr|Le Controis-en-Sologne
-Hôtel ibis Styles Contres-Cheverny|h|3|61|3 impasse Vaurobert|41700||10r|1tq
-Hotel de France|h|3|34|37 Rue Pierre-Henri Mauger|41700||xi|1rj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Contres-Cheverny|h|3|61|3 impasse Vaurobert|41700||10r|1tq|
+Hotel de France|h|3|34|37 Rue Pierre-Henri Mauger|41700||xi|1rj|
 Hôtel le Relais des Landes|h|4|25|Lieu-dit Les Landes|41120||1eb|u3
 Hôtel le Manoir de Contres|h|3|9|23 rue des Combattants d'Afrique du Nord|41700||w8|1r9
 Sur La Route Des Châteaux|mh||3|Rue Francis Gauthier 26|41400||np|o8|o
 Camping l'Heureux Hasard|cp|2||Chemin de l'Oudrière|41700||12d|244|m
 Prl le Domaine des Anges|pr|3||33 route de Phages|41400||q0|ry|m
+Le relais des landes|h|4||1 Les Landes|41120||1e7|st||dt
+L'heureux hasard|cp|2||265 Route de la Philippière|41700||xi|1qb||dt
+Le domaine des anges - écolodges|pr|3||33 Route de Phages|41400||pl|rj||dt
+Domaine de la Rabouillère|mh|||Le Petit Marçon 1603, route du petit Marçon|41700||13v|1zi||dt
+Le clos de la Saugeure|ac|3||1241 route de Villardy|41700||127|224||dt
+La serrerie|mh|||12 Chemin de la Fagoterie Lieu-dit La Serrerie|41400||j3|ui||dt

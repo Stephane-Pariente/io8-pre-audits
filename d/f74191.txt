@@ -1,40 +1,41 @@
 @f74191|46.0|6.5|fr|Morzine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Pierre & Vacances Atria-Crozats Avoriaz|rt|4|209|Quartier les Crozats, avoriaz 1800|74110|||
 Résidence Pierre & Vacances Premium l'Amara Avoriaz|rt|5|204|Quartier de l'Amara|74110|||
 Résidence Saskia Falaise|rt|3|150|90 RUE DU DOUCHKA|74110||1h6|234
-Hôtel Restaurant le Cret|h|3|101|905 Route de la Plagne|74110||1g1|1i9
-Résidence Pierre & Vacances Électra Avoriaz|rt|3|75|Montée du Sirius|74110||1hk|24s
+Hôtel Restaurant le Cret|h|3|101|905 Route de la Plagne|74110||1g1|1i9|
+Résidence Pierre & Vacances Électra Avoriaz|rt|3|75|Montée du Sirius|74110||1hk|24s|
 Residence Antares Pierre&vacances|rt|3|73|Quartier Festival|74110|||
-Hôtel le Petit Dru|h|4|69|289 route des Putheys|74110||1dc|1mk
-Hôtel Champs Fleuris|h|4|51|231 route du Téléphérique|74110||1dw|1ka
+Hôtel le Petit Dru|h|4|69|289 route des Putheys|74110||1dc|1mk|
+Hôtel Champs Fleuris|h|4|51|231 route du Téléphérique|74110||1dw|1ka|
 Hôtel Mil8|h|4|42|241 rue des Traîneaux|74110||1hg|240
 Hôtel l'Équipe|h|3|40|733 avenue de Joux Plane|74110||1e2|1ka
-Hôtel le Dahu|h|4|37|293 C Chemin du Mas Metout|74110||1f0|1lo
-Hôtel Restaurant Alté Névé|h|3|37|702 route de la Plagne|74110||1fo|1iw
-Hôtel des Dromonts|h|4|35|40 place des Dromonts|74110||1gk|24v
+Hôtel le Dahu|h|4|37|293 C Chemin du Mas Metout|74110||1f0|1lo|
+Hôtel Restaurant Alté Névé|h|3|37|702 route de la Plagne|74110||1fo|1iw|
+Hôtel des Dromonts|h|4|35|40 place des Dromonts|74110||1gk|24v|
 Hôtel le Tremplin|h|3|33|166 taille de mas du Pleney|74110||1e2|1k3
-Hôtel l'Igloo|h|3|31|270 route de la Combe|74110||1eh|1jj
+Hôtel l'Igloo|h|3|31|270 route de la Combe|74110||1eh|1jj|
 Hôtel Restaurant le Samoyède|h|4|31|9 place de l'office de tourisme|74110||1ec|1ko
-Hôtel la Clef des Champs|h|4|30|40 taille de Mas du Château|74110||1d9|1la
+Hôtel la Clef des Champs|h|4|30|40 taille de Mas du Château|74110||1d9|1la|
 Hôtel les Lans|h|3|30|2394 route des ardoisières|74110||1gk|1wk
-Hôtel Neige et Roc|h|3|30|2953 route des Ardoisières|74110||1gr|1ym
-Hôtel la Bergerie|h|4|29|103 route du téléphérique|74110||1e3|1ko
-Hôtel le Concorde|h|2|28|524 Route de la Combe À Zore|74110||1et|1iq
-Hôtel Sporting|h|3|26|34 route des Nants|74110||1db|1lm
-Hôtel l'Hermine Blanche|h|3|25|414 chemin du Mas Metoud|74110||1es|1m0
-Hôtel la Chaumière|h|3|24|68 taille de mas du pied des nants|74110||1co|1lm
-Hôtel les Côtes|h|3|23|265 chemin de la Salle|74110||1ef|1m5
-Hôtel les Bruyères|h|3|22|205 Taille de Mas des Champs de la Plagne|74110||1eu|1jh
-Hôtel Bel'alpe|h|3|21|239 Taille de mas des Frênes|74110||1eo|1ji
-Hôtel les Fleurs|h|2|21|80 chemin du Pied de la Plagne|74110||1ia|1fo
-Hôtel Alpina|h|3|20|672 Route des Bois Venants|74110||1fl|1kz
-Hôtel le Soly|h|3|19|234 route de la manche|74110||1d1|1m9
-Hôtel Alpen Roc|h|3|18|140 taille des mas des champs de la plagne|74110||1f1|1jh
-Hôtel le Grand Tetras|h|2|18|25 sentier de la salle|74110||1e3|1me
-Hôtel les Prodains|h|3|17|2968 route des ardoisières|74110||1gq|1yn
-Hôtel au Coin du Feu|h|4|14|2740 Route des Ardoisières|74110||1go|1xu
-Résidence Frond'neige|rt|4|11|667 avenue de Joux Plane|74110||1dy|1kf
-Les Mazots des Fées|h|3|9|253 Chemin Impérial|74110||1hc|1fl
+Hôtel Neige et Roc|h|3|30|2953 route des Ardoisières|74110||1gr|1ym|
+Hôtel la Bergerie|h|4|29|103 route du téléphérique|74110||1e3|1ko|
+Hôtel le Concorde|h|2|28|524 Route de la Combe À Zore|74110||1et|1iq|
+Hôtel Sporting|h|3|26|34 route des Nants|74110||1db|1lm|
+Hôtel l'Hermine Blanche|h|3|25|414 chemin du Mas Metoud|74110||1es|1m0|
+Hôtel la Chaumière|h|3|24|68 taille de mas du pied des nants|74110||1co|1lm|
+Hôtel les Côtes|h|3|23|265 chemin de la Salle|74110||1ef|1m5|
+Hôtel les Bruyères|h|3|22|205 Taille de Mas des Champs de la Plagne|74110||1eu|1jh|
+Hôtel Bel'alpe|h|3|21|239 Taille de mas des Frênes|74110||1eo|1ji|
+Hôtel les Fleurs|h|2|21|80 chemin du Pied de la Plagne|74110||1ia|1fo|
+Hôtel Alpina|h|3|20|672 Route des Bois Venants|74110||1fl|1kz|
+Hôtel le Soly|h|3|19|234 route de la manche|74110||1d1|1m9|
+Hôtel Alpen Roc|h|3|18|140 taille des mas des champs de la plagne|74110||1f1|1jh|
+Hôtel le Grand Tetras|h|2|18|25 sentier de la salle|74110||1e3|1me|
+Hôtel les Prodains|h|3|17|2968 route des ardoisières|74110||1gq|1yn|
+Hôtel au Coin du Feu|h|4|14|2740 Route des Ardoisières|74110||1go|1xu|
+Résidence Frond'neige|rt|4|11|667 avenue de Joux Plane|74110||1dy|1kf|
+Les Mazots des Fées|h|3|9|253 Chemin Impérial|74110||1hc|1fl|
 Philibert|h|3|19|Route des Putheys 494|74110||1dm|1ms|o
 Mas de la Coutettaz|mh||11|Chemin de la Coutettaz 429|74110||1dh|1ls|o
 Chalets Perce Neige|mh||7||74110||1hl|24c|o
@@ -60,7 +61,7 @@ Les Airelles|h|4||Taille de Mas du Pleney 25|74110||1ea|1kj|o
 Les Balcons Du Morzine|mh|||Route d'Avoriaz 1780|74110||1f2|1na|o
 Les Fontaines Blanches|h||||74110||1hf|24k|o
 Neige et Soleil|mh|||Route de la Plagne 743|74110||1fq|1ir|o
-Résidence Antares|h|||Montée du Sirius 397|74110||1hb|25h|o
+Résidence Antares|vv|||Montée du Sirius 397|74110||1hb|25h|o
 Résidence Sépia|h|||Promenade du Pas du Lac 273|74110||1g7|24p|o
 Résidence du Téléphérique|ah|||Route des Ardoisières 2819|74110||1gu|1y3|o
 Snow|h||||74110||1h0|25a|o
@@ -173,3 +174,7 @@ ZEMS Lodge|ch|||Route Les Encoches 112|74110||1fi|1lb|mo
 Zormine|ch|||Chemin de la Vieille Plagne 430|74110||1f5|1k5|mo
 Émile|ch|||Route de la Mernaz 273|74110||1c6|1n1|mo
 •	village de Vacances le Chablais|vv|2||315 chemin de la couttetaz|74110||1dn|1lg|m
+Hôtel Les Rhodos|h|2||18 rue du Bourg|74110||1ds|1lv||dt
+Hôtel le MiL8|h|4||241 Rue des Traineaux|74110||1hf|23r||dt
+Villages clubs du Soleil - Le Florimontane|vv|||314 avenue de Joux Plane BP 129|74110||1de|1li||dt
+Résidence Pierre & Vacances Premium L'Amara|vv|||Quartier de l'Amara|74110||1hq|22q||dt

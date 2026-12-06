@@ -1,3 +1,7 @@
 @f71223|46.8|4.0|fr|La Grande-Verrière
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Poste Chez Cécile|h|2|6|Le Bourg|71990||18w|12r
 Logis Hôtel de la poste|h||||71990||19x|12y|o
+Hôtel de la Poste - Chez Cécile|h|2||Le Bourg|71990||19x|130||dt
+Camping La Chauvotte|cp|||7 route de Vautheau La Chauvotte|71990||15l|11d||dt
+Chambre d'hôtes des Dués|mh|||11 chemin des Dués|71990||13f|10j||dt

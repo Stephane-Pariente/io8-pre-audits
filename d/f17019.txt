@@ -1,4 +1,5 @@
 @f17019|46.1|-1.7|fr|Ars-en-Ré
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Thalacap Île de Ré|h|3|90|AVENUE D'ANTIOCHE|17590||t0|1bb
 Hôtel le Parasol|h|3|29|Route de Saint Clément|17590||tq|1ec
 Hôtel le Sénéchal|h|3|20|6 rue Gambetta|17590||tv|1f0
@@ -138,3 +139,5 @@ Camping Essi|cp|3||15 route de la pointe de grignon|17590||sm|1by|m
 Camping Huttopia Ars-En Ré|cp|3||ROUTE DE RADIA|17590||us|1b8|m
 Camping le Cormoran|cp|5||Route de radia|17590||us|1b8|m
 Les Lunas Blanc|ch|||Rue du Peu de Lorit 12|17590||th|1bu|mo
+Camping Huttopia - Ars-en-Ré|cp|3||Route de Radia|17590||uz|197||dt
+Camping Camp du Soleil|cp|4||57 route de la Grange|17590||so|1dv||dt

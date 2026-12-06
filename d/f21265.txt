@@ -1,3 +1,5 @@
 @f21265|47.1|4.8|fr|Fixin
-Hôtel Chez Jeannette|h|2|8|7 rue Noisot|21220||14e|1bv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chez Jeannette|h|2|8|7 rue Noisot|21220||14e|1bv|
 Rente de Chamerey|ah||||21220||17c|u1|o
+La Rente de Chamerey|ac|||1 chemin viscinal n°3|21220||14d|1bv||dt

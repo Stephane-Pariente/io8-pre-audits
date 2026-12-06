@@ -1,8 +1,11 @@
 @f05119|44.5|6.5|fr|Risoul
-Résidence Mmv le Silvana|rt|4|85|735 route de chérine|05600||y3|zr
-Hôtel Snow Chill|h|4|35|Rue Foret Blanche|05600||y0|11c
-Hôtel le Chardon Bleu|h|3|31|Secteur de Chérine|05600||xq|104
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Mmv le Silvana|rt|4|85|735 route de chérine|05600||y3|zr|
+Hôtel Snow Chill|h|4|35|Rue Foret Blanche|05600||y0|11c|
+Hôtel le Chardon Bleu|h|3|31|Secteur de Chérine|05600||xq|104|
 Le Morgan|h||||05600||xx|11a|o
 Le Rochasson|h|||Route du Serre de l'Ort 4|05600||13s|10z|o
-Vacances Léo Lagrange LE 1850|ah||||05600||xu|10r|o
+Vacances Léo Lagrange LE 1850|vv||||05600||xu|10r|o
 Appartement vue panoramique|ap|||Haut Gaudissard|05600||13u|10z|mo
+Résidence Vacancéole|vv|||Résidence Vacancéole Véga Station 1850 - 05600 RISOUL 1045 Route de Cherine|05600||xu|108||dt
+La Bonne Auberge|h|2|||05600||157|120||dt

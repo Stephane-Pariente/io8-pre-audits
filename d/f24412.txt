@@ -1,8 +1,16 @@
 @f24412|44.8|1.1|fr|Saint-Geniès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtellerie la Borie|h|2|8|CROIX DE LA BORIE|24590||1j4|12k
 Bel Estiu|mh||||24590||1j8|zo|o
-La Ferme des Genestes|mh||||24590||1e4|yd|o
+La Ferme des Genestes|h||||24590||1e4|yd|o
 Domaine de Beaugarry|ch||||24590||1cn|1b3|mo
 Eden Villages les Truffières de Dordogne|cp|5||Lieu-dit la Bouquerie|24590||1j3|143|m
 Gîte la Fissandie|ch||||24590||1hy|y5|mo
 Village de Vacances la Peyrière en Périgord|vv|3||La Peyrière|24590||1hn|1ar|m
+Camping Eden Villages Les Truffières de Dordogne - La Bouquerie|cp|5||135 impasse de la truffière|24590||1i0|15u||dt
+Domaine de Pelvezy|vv|||Le Touron|24590||1gn|wn||dt
+Hôtel Restaurant La Borie|h|2||Croix de la Borie|24590||1ix|13e||dt
+Gîtes La Source|vv|||1135 Route de Trémouille|24590||1gm|zo||dt
+Chambres d'hôtes La cense de la Mérélie|mh|||2341 route de la borne 120 la Mérélie|24590||1cn|14k||dt
+Auberge d'hôtes La Table du Chaffour|h|||Le Chaffour|24590||1i0|15u||dt
+La Ferme du Pech|mh|||Le Pech Impasse des noyers|24590||1g9|1f3||dt

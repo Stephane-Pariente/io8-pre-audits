@@ -1,5 +1,11 @@
 @f34142|43.6|3.2|fr|Lodève
-Hôtel Restaurant de la Paix|h|3|20|11 boulevard montalangue|34700||10j|y5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant de la Paix|h|3|20|11 boulevard montalangue|34700||10j|y5|
 Chez Bruno & Lili|mh||2|Chemin des Tines 30|34700||103|ve|o
-Gîte Chez Bruno|h||2|Grand Rue 17|34700||10e|xg|o
+Gîte Chez Bruno|mh||2|Grand Rue 17|34700||10e|xg|o
 Camping les Vals|cp|3||2000 route du puech|34700||v7|xu|m
+L'AMOURIER - LA PANORAMIQUE|mh|||299 chemin de Belbezet|34700||115|vo||dt
+L'AMOURIER - L'AFRICAINE|mh|||Chemin de Belbezet|34700||y8|ue||dt
+LA SOULONDRE|ac|||10 Rue Mégisserie|34700||zz|we||dt
+CHEZ VÉRONIQUE: HÉBERGEMENT PÈLERIN|mh|||149 rue du Huit Mai|34700||127|w2||dt
+CHEZ MARIANNE : HÉBERGEMENT PÈLERIN|mh|||82 Allée des Lilas|34700||11o|xd||dt

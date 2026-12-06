@@ -1,4 +1,5 @@
 @f2b121|42.3|8.5|fr|Galéria
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel E Cinque Arcate|h|3|18|Vallée du fangu|20245||se|1j1
 Hôtel Palazzu|h|4|18|Bord de mer|20245|||
 Hôtel Auberge Ferayola|h|4|17|Lieu-dit Argentella|20245||19q|1e2
@@ -9,8 +10,10 @@ Hôtel Restaurant l'Alivu|h|2|7|Route du bord de mer|20245||vu|1ap
 Hôtel Camparellu|h||9||20245||uw|14u|o
 A Martinella|mh||||20245||v9|140|o
 Fior di Macchia|mh||||20245||ux|15r|o
-Hôtel l'Alivu|h||||20245||v6|147|o
+Hôtel l'Alivu|h|2|||20245||v6|147|o
 U Filipaghju|mh||||20245||uv|15q|o
 Camping Casadiluna|cp|3||Lieu-dit Vaitella|20245||vt|1j6|m
 I Mucchji|ap||||20245||um|14h|mo
 Villa Primavera|ap||||20245||us|15v|mo
+E Cinque Arcate|h|2||Pont des Cinque Arcate|20245||v0|1es||dt
+Casa di Luna|cp|2||Domaine de Vaitella|20245||vc|1h3||dt

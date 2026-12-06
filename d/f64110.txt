@@ -1,4 +1,8 @@
 @f64110|42.8|-0.6|fr|Béost
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Colonie de vacances|ch||||64440||1hr|1e7|mo
 Grange Lou Caillaou|ch||||64440||1h3|1n1|mo
 Grange Lou Caillaou|ap|||Chemin de Lassegue|64440||1h5|1o8|mo
+Camping Au Pied de l'Aubisque|cp|||Quartier Lanepla|64440||1hu|1eb||dt
+Les Amis de Béost|ac|||Pont de Béost|64440||1ho|1e8||dt
+Maison Cap Debat|mh|||25 rue Cap Debat Quartier Pans|64440||1hh|1f1||dt

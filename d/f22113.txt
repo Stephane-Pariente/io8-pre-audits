@@ -1,7 +1,8 @@
 @f22113|48.6|-3.6|fr|Lannion
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Cerise Lannion|rt|3|96|7 avenue du Général de Gaulle|22300||zp|12t
-Hôtel ibis Lannion Côte de Granit Rose|h|3|70|30 avenue du Général de Gaulle|22300||zn|12q
-Hôtel Kyriad Lannion Perros-Guirec|h|3|47|Chemin de Kerzolles|22300||15l|13e
+Hôtel ibis Lannion Côte de Granit Rose|h|3|70|30 avenue du Général de Gaulle|22300||zn|12q|
+Hôtel Kyriad Lannion Perros-Guirec|h|3|47|Chemin de Kerzolles|22300||15l|13e|
 Hôtel Arcadia|h|3|41|Route de perros-guirec|22300|||
 Brit Hôtel  Lannionperros|h|2|19|Route de Perros Guirec|22300|||
 Brit Hotel aux Hortensias|h|||Impasse de Nivern Bihan|22300||1b4|16t|o
@@ -11,3 +12,13 @@ Camping les Deux Rives|cp|3||30 Rue du Moulin du Duc|22300||yi|165|m
 Camping les Plages de Beg Leguer|cp|1||Route de la Côte|22300||12l|h8|m
 L'Appel de la Bretagne|ch|||Chemin de Keryvon 223|22300||15i|1et|mo
 Maison d'hôtes (nom non renseigné)|mh||||22300||137|z2|mo
+Brit Hôtel Confort Lannion vers Perros-Guirec|h|3||Route de Perros-Guirec 3A Impasse Nivern Bihan|22300||1d4|1pw||dt
+Camping Les Deux Rives|cp|3||32 rue du Moulin du Duc|22300||y6|16o||dt
+Hôtel Arcadia|h|3||17 rue de Nivern Bihan|22300||1az|16p||dt
+Camping Maeva Les Alizés|cp|4||Keradrivin Bihan Rue Jean-François Champollion|22300||162|q3||dt
+Brit Hotel Confort Lannion Centre Gare|vv|||7 avenue du Général de Gaulle|22300||zq|12u||dt
+Entre Terre et Mer|mh|||21 rue Georges Pompidou|22300||11j|118||dt
+Jean-Yves Bonniec|mh|||Loguivy 11 bis Pen Ar Voas|22300||zi|xv||dt
+Air Marin|mh|||Beg Léguer 41, Route de la Côte|22300||12e|fc||dt
+Luc Venet - Le Joli Bois|mh|||2 impasse Jeanne d'Arc|22300||zt|15b||dt
+Ti Laouen|mh|||35 Chemin de Penn Ar C'Hra|22300||10j|yl||dt

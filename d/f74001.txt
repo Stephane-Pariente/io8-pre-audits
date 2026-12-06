@@ -1,8 +1,9 @@
 @f74001|46.1|6.6|fr|Abondance
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Ferraillon|h|3|25|Richebourg|74360||1ge|14i
 Hôtel le Mont Jorat|h|1|21|Chef-lieu|74360|||
 Hôtel Restaurant les Touristes|h|2|11|Chef Lieu|74360|||
-Les Touristes|h||11|Route de Charmy l'Adroit 139|74360||1dq|xj|o
+Les Touristes|h|2|11|Route de Charmy l'Adroit 139|74360||1dq|xj|o
 Chalet de Tavaneuse|ah||||74360||19j|zm|o
 La Sereine|mh||||74360||1fc|13a|o
 Le Champlan|ah||||74360||1bh|ye|o
@@ -10,3 +11,5 @@ Chalet (nom non renseigné)|ch||||74360||195|w7|mo
 Chalet des Praz|ch|||Chemin du Fayet 46|74360||1br|yr|mo
 Gîte du Pic de la Corne|ch||||74360||1a0|116|mo
 Les Quatre Chamois|ch||||74360||1fr|13u|mo
+Hôtel Le Ferraillon|h|3||Richebourg 411 route de la Ferrière|74360||1h7|15m||dt
+Hôtel Le Mont Jorat|h|1||364 rue de l'Abbaye d'Abondance|74360||1e5|x9||dt

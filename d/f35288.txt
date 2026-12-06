@@ -1,22 +1,23 @@
 @f35288|48.5|-2.2|fr|Saint-Malo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Grand Hôtel des Thermes|h|5|177|100 boulevard Hébert|35400||17w|1js
 Hôtel Kyriad Prestige Saint-Malo|h|3|100|4 rue de la Guymauvière|35400||11r|1mp
 Auberge Association Ty Al Levenez|ac||96|37 avenue du révérend père Umbricht|35400||181|1ll
 Hôtel B&B Saint-Malo Centre|h|2|92|Avenue du Général de Gaulle|35400||11z|1mj
 Résidence Goelia le Domaine des Mauriers|rt|3|90|Lieu-dit Les Mauriers|35400||zg|1q1
-Hôtel Escale Oceania Saint-Malo|h|3|88|76 chaussée du Sillon|35400||16u|1h5
+Hôtel Escale Oceania Saint-Malo|h|3|88|76 chaussée du Sillon|35400||16u|1h5|
 Hôtel le Nouveau Monde|h|4|83|64 chaussée du Sillon|35400||16n|1gg
 Hôtel France et Chateaubriand|h|3|80|12 place Chateaubriand|35400||161|1cy
 Hôtel Mercure Saint-Malo Balmoral|h|4|77|24 rue Théodore Monod|35400||14p|1ht
-Hôtel Océania Saint-Malo|h|4|76|2 rue Joseph Loth|35400||166|1ef
+Hôtel Océania Saint-Malo|h|4|76|2 rue Joseph Loth|35400||166|1ef|
 Hôtel ibis Saint-Malo la Madeleine|h|3|74|Avenue du Général De Gaulle|35400||11z|1mj
 Résidence Pierre & Vacances Ty Mat|rt|3|72|33 rue George V|35400||12i|1ft
 Hôtel ibis Styles Saint-Malo Port|h|3|71|6-8 quai du val|35400||12r|1fo
-Résidence Reine Marine|rt|4|66|67 avenue Kennedy|35400||1b1|1o4
+Résidence Reine Marine|rt|4|66|67 avenue Kennedy|35400||1b1|1o4|
 Hôtel de l'Univers|h|3|64|12 place Chateaubriand|35400||161|1cy
 Hôtel ibis Budget Saint-Malo Centre|h|2|64|138 Boulevard des Talards|35400||12g|1gx
-Grand Hôtel de Courtoisville|h|4|63|9 RUE MICHELET|35400||17v|1k7
-Hôtel ibis Saint-Malo Plage|h|3|61|58 chaussée du Sillon|35400||16j|1g6
+Grand Hôtel de Courtoisville|h|4|63|9 RUE MICHELET|35400||17v|1k7|
+Hôtel ibis Saint-Malo Plage|h|3|61|58 chaussée du Sillon|35400||16j|1g6|
 Hôtel Kyriad Saint Malo Plage|h|3|56|49 Chaussée du Sillon|35400||177|1i0
 Hôtel Golden Tulip le Grand Bé Saint-Malo|h|4|55|1 Place des Frères Lamennais|35400||15l|1c0
 Brit Hôtel Saint-Malo le Transat|h|3|53|Rue de la Saulaie|35400||y2|1lz
@@ -29,7 +30,7 @@ Hôtel ibis Styles Saint-Malo Centre Historique|h|3|39|4 Place du Poids du Roi|3
 Hôtel Anne de Bretagne|h|4|37|11 rue Saint-Thomas|35400||15u|1cp
 Hôtel Cartier|h|3|35|1 rue Corne de Cerf|35400||15p|1co
 Best Western Hôtel Alexandra|h|4|33|138 boulevard hébert|35400||17p|1j3
-Hôtel la Grassinais|h|3|29|12 Allée de la Grassinais|35400||yh|1my
+Hôtel la Grassinais|h|3|29|12 Allée de la Grassinais|35400||yh|1my|
 Sezam Appart Hotel Saint Malo|h|3|28|42 BOULEVARD DE LA REPUBLIQUE|35400||153|1h6
 Hôtel Bristol Union|h|3|27|4 place de la poissonnerie|35400||15k|1ct
 Hôtel Eden|h|3|26|1 rue de l’Étang|35400||18z|1mg
@@ -47,7 +48,7 @@ Hôtel Aubade|h|3|20|8 Place Duguesclin|35400||16b|1gd
 Hôtel la Rotonde|h|2|19|1 boulevard Chateaubriand|35400||194|1mn
 Hôtel le Jersey|h|3|18|53 chaussée du Sillon|35400||179|1i1
 Hotel Ar Terra Nova|h|2|17|8 rue godard|35400||11x|1fm
-Hôtel la Marinière|h|2|17|2 boulevard des Talards|35400||14v|1h6
+Hôtel la Marinière|h|2|17|2 boulevard des Talards|35400||14v|1h6|
 Hôtel Maison Vauban|h|2|17|8 rue Toullier|35400||15p|1c3
 Hôtel Terminus|h|2|17|8 boulevard des talards|35400||14r|1h6
 Hôtel Élizabeth|h|3|17|2 rue des Cordiers|35400||151|1cs
@@ -101,3 +102,11 @@ Camping les Ilots|cp|1||Avenue de la guimorais|35400||1e9|1ty|m
 Hôtel (nom non renseigné)|h||||35400||ua|1l8|mo
 Le Roc Fleuri|ap||||35400||18n|1lr|mo
 Maison d'hôtes (nom non renseigné)|mh||||35400||180|1nh|mo
+La Demeure de Corsaire|mh|||Intra-Muros 5 rue d'Asfeld|35400||14t|1cu||dt
+Les Iles Vagabondes|mh|||Paramé 19 rue Pierre Legavre|35400||175|1oy||dt
+Les Chambres de Julie, Côte d'Émeraude|mh|||14 impasse de la Ville Menée|35400||wu|1j7||dt
+Résidence Neptunia|vv|||100 boulevard Hébert|35400||17p|1jf||dt
+Goelia Le Domaine des Mauriers|vv|||Rue des Mauriers|35400||z5|1pl||dt
+Villa Albizia|mh|||33 rue Roger Salengro 27 rue Emile Brindjonc|35400||14v|1ll||dt
+La Petite Ville Mallet|mh|||Le Gué La Petite Ville Mallet|35400||18t|1va||dt
+Ty Al Levenez Ethic Etapes, séjours Groupes et séminaires|ac||||35400||182|1lk||dt

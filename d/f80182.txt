@@ -1,10 +1,16 @@
 @f80182|50.0|1.3|fr|Cayeux-sur-Mer
-Résidence les Terrasses de la Plage|rt|3|61|760 boulevard du Général Sizaire|80410||1eo|1he
-Hôtel le Neptune|h|2|13|204 avenue du maréchal foch|80410||1eu|1i4
-Hôtel Restaurant les Galets Bleus|h|3|12|982 boulevard du Général Sizaire|80410||1f2|1hv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Terrasses de la Plage|rt|3|61|760 boulevard du Général Sizaire|80410||1eo|1he|
+Hôtel le Neptune|h|2|13|204 avenue du maréchal foch|80410||1eu|1i4|
+Hôtel Restaurant les Galets Bleus|h|3|12|982 boulevard du Général Sizaire|80410||1f2|1hv|
 Chambre d'hôte Les Pins|mh||||80410||1i7|1of|o
 Camping de la Vieille Église|cp|3||1 Route des Canadiens|80410||1b5|1i5|m
 Camping le Bois de Pins|cp|3||Rue Guillaume le Conquérant|80410||1id|1nd|m
 Camping les Galets de la Mollière|cp|3||Rue Faidherbe|80410||1ka|1sg|m
 La Villa des Dunes|ap||||80410||1i5|1oe|mo
 Meublé de tourisme SCI Respire|ch|||Rue Florent Triquet 44 Ter|80410||1db|1gt|mo
+Le Neptune|h|2||204, avenue du Maréchal Foch|80410||1d7|1hu||dt
+Camping Paradis Les Galets de la Mollière|cp|3||Rue Faidherbe la Mollière|80410||1kd|1rc||dt
+Le Bois des Pins|cp|3||Rue Guillaume le Conquérant|80410||1iq|1nv||dt
+Hidden Bay Hotel|h|||192, rue du Maréchal Foch|80410||1ep|1i3||dt
+Le Parc aux Huîtres|h|||Le Hourdel|80410||1np|21u||dt

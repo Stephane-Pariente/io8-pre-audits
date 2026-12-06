@@ -1,2 +1,4 @@
 @f84096|44.1|4.8|fr|Rasteau
-Hôtel Bellerive|h|3|20|420 chemin de la Motte|84110||y6|1hn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Bellerive|h|3|20|420 chemin de la Motte|84110||y6|1hn|
+Maison d'hôtes Côté Cour|mh|||1 rue de la République|84110||10g|1fm||dt

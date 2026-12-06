@@ -1,4 +1,11 @@
 @f33229|44.6|-1.2|fr|Lanton
-Hôtel l'Océana|h|2|25|7 avenue Guy Célérier|33138||x9|zs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Océana|h|2|25|7 avenue Guy Célérier|33138||x9|zs|
 Camping le Coq Hardi|cp|3||3 Avenue de la République|33138||vh|132|m
 Chalet (nom non renseigné)|ch||||33138||rt|1a1|mo
+Chambres d'hôtes Les Callunes|mh|||Cassy 8 Route de Bordeaux|33138||wf|14v||dt
+Centre de Vacances ALEB|vv|||Taussat 3 allée du Bois|33138||vf|11l||dt
+Chambre d'hôtes l'Hirondelle|mh|||16 Résidence le Hameau de la Renardière|33138||sx|19f||dt
+Villa La Tosca|mh|||10 allée du Bassin|33138||x7|z3||dt
+Camping Le Roumingue|cp|||61 avenue de la Libération|33138||ti|16z||dt
+La Villa Glen-Tara|mh|||Taussat-les-Bains 1 place de la Chapelle|33138||xo|zd||dt

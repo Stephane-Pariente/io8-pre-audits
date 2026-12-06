@@ -1,2 +1,4 @@
 @f35210|48.0|-1.9|fr|Pacé
-Greet Hôtel Rennes Pacé|h|3|73|11 avenue des Touches|35740||13n|111
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Greet Hôtel Rennes Pacé|h|3|73|11 avenue des Touches|35740||13n|111|
+Les Demeures de Marie|mh|||Méault|35740||107|12s||dt

@@ -1,5 +1,8 @@
 @f02305|49.1|3.4|fr|Fère-en-Tardenois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hostellerie du Château de Fère|h|5|35|Route de Fismes|02130||tj|rz
 Château de Fère|h|5|||02130||xu|114|o
 Résidence Clairbois|mh||||02130||wk|ya|o
 Camping le Nid Dans les Bruyères|cp|2||37 rue du Château|02130||ua|wj|m
+Chambre d'hôte : La Porte d'Arcy|mh|||Lieu dit Porte d'Arcy|02130||z8|10b||dt
+Le Nid dans les Bruyères|cp|2||37 rue du Château|02130||tr|we||dt

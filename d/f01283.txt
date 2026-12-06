@@ -1,5 +1,7 @@
 @f01283|46.1|5.5|fr|Oyonnax
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Central Parc Hôtel|h|3|53|3 rue bichat|01100||186|17c
 Nouvel Hôtel|h|3|31|31 rue rené nicod|01100||18t|17b
 Auberge Bon Accueil|h||||01100||11x|1bg|o
-Logis Hôtel du Haut-Bugey|h|||Rue Bichat 3|01100||186|17d|o
+Logis Hôtel du Haut-Bugey|h|3||Rue Bichat 3|01100||186|17d|o
+Nouvel Hôtel & Appartements|h|3||31 rue René Nicod|01100||17r|17a||dt

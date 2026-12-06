@@ -1,10 +1,19 @@
 @f60612|49.1|2.4|fr|Senlis
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Senlis|h|3|95|72 Avenue Du Général De Gaulle|60300||u5|1jx
-Hôtel Campanile Senlis|h|3|81|Rue Eugène Gazeau|60300||tt|1ks
+Hôtel Campanile Senlis|h|3|81|Rue Eugène Gazeau|60300||tt|1ks|
 Hôtel ibis Budget Senlis|h|2|79|72 Avenue du Général de Gaulle|60300||u5|1jx
 Hôtel Escapade Senlis|h|4|74|1 avenue Alain Boucher|60300||ul|1pu
-Hostellerie la Porte Bellon|h|3|18|51 rue Bellon|60300||t7|1gt
-Hôtel le Petit Bellon|h|3|15|110 rue de la République|60300||tg|1gj
+Hostellerie la Porte Bellon|h|3|18|51 rue Bellon|60300||t7|1gt|
+Hôtel le Petit Bellon|h|3|15|110 rue de la République|60300||tg|1gj|
 Ibis|h||||60300||u3|1ky|o
 La bohème restaurant & chambres d'hôtes|mh|||Place Henri IV 9-11|60300||t9|1eu|o
 Maison d'hôtes (nom non renseigné)|mh|||Rue du Clos du Chapitre 21|60300||tp|1im|mo
+Ibis Senlis|h|3||72 avenue du Général de Gaulle|60300||tj|1jn||dt
+Ibis Budget Senlis|h|2||72, avenue du Général de Gaulle|60300||tw|1l5||dt
+Fab House - Les Maisons Fabuleuses|mh|1||6 rue du Périer|60300||sm|1fq||dt
+Best Western Plus - Hôtel Escapade|h|4||1 avenue Alain Boucher|60300||uk|1pt||dt
+Ibis Senlis|h|||72 Avenue du Général de Gaulle|60300||tu|1kj||dt
+Le Castel Écossais|mh|||1 rue de Beauvais|60300||t8|1ew||dt
+La Table d'Escapade - Hôtel Best Western Plus|h|||1 Avenue Alain Boucher|60300||ro|1ga||dt
+Chez Claire|mh||||60300||t8|1f1||dt

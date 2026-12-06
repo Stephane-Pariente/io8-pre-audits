@@ -1,17 +1,18 @@
 @f13096|43.3|4.2|fr|Saintes-Maries-de-la-Mer
-Hôtel Thalacap Camargue|h|3|70|Rue Jacques-Yves Cousteau|13460||16t|1tj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Thalacap Camargue|h|3|70|Rue Jacques-Yves Cousteau|13460||16t|1tj|
 Auberge Cavalière du Pont des Bannes|h|4|67|Route d'Arles|13460||1ce|1ng
 Hôtel le Sauvage|h|3|40|Domaine le Sauvage|13460||1sg|1ap
 Hôtel le Mas de Calabrun|h|4|34|Route de Cacharel|13460||1mo|1os
 Hôtel Camille|h|2|32|13 avenue de la Plage|13460||16d|1ss
-Hôtel Vila de la Mar & Spa|h|4|32|1 bis rue Camille Pelletan|13460||16e|1sd
-Hôtel les Palmiers en Camargue|h|2|31|16 RUE ALPHONSE DAUDET|13460||15z|1qj
+Hôtel Vila de la Mar & Spa|h|4|32|1 bis rue Camille Pelletan|13460||16e|1sd|
+Hôtel les Palmiers en Camargue|h|2|31|16 RUE ALPHONSE DAUDET|13460||15z|1qj|
 Hôtel Clamador|h|3|29|Route d'Aigues-Mortes|13460||1f8|1gb
 Hôtel les Rizières|h|3|27|ROUTE D'ARLES|13460||1ce|1ng
 Hôtel Mas des Lys|h|3|27|Route d’Arles|13460||1ce|1ng
-Hôtel le Bleu Marine|h|2|26|15 avenue du docteur cambon|13460||16y|1ss
-Hôtel le Mirage|h|3|26|14 rue Camille Peletan|13460||16i|1s3
-Hôtel la Tramontane|h|3|25|94 chemin Bas de Dromar|13460||1bx|1me
+Hôtel le Bleu Marine|h|2|26|15 avenue du docteur cambon|13460||16y|1ss|
+Hôtel le Mirage|h|3|26|14 rue Camille Peletan|13460||16i|1s3|
+Hôtel la Tramontane|h|3|25|94 chemin Bas de Dromar|13460||1bx|1me|
 Hôtel le Mas des Salicornes|h|3|25|Route d'Arles|13460||1ce|1ng
 Hôtel le Fangassier|h|2|24|12 route de Cacharel|13460||1mo|1os
 Hôtel Mas de la Fouque|h|5|24|ROUTE DU PETIT RHONE|13460||1ru|1au
@@ -19,32 +20,32 @@ Hôtel Mangio Fango|h|4|23|Route d'Arles D570|13460||1ce|1ng
 Hôtel Auberge Camarguaise|h|3|22|Départementale 570|13460||1pw|1fe
 Hôtel le Galoubet|h|3|21|Route de Cacharel|13460||1mo|1os
 Hôtel l'Estelle en Camargue|h|5|20|Route du Petit Rhône|13460||1ru|1au
-Hôtel Restaurant le Dauphin Bleu|h|3|20|31 avenue Gilbert Leroy|13460||16c|1sw
-Hôtel Casa Marina|h|3|19|1 avenue Gilbert Leroy|13460||15y|1s6
+Hôtel Restaurant le Dauphin Bleu|h|3|20|31 avenue Gilbert Leroy|13460||16c|1sw|
+Hôtel Casa Marina|h|3|19|1 avenue Gilbert Leroy|13460||15y|1s6|
 Hôtel le Mas de Cocagne|h|4|19|Route d'Arles|13460||1ce|1ng
-Hôtel les Arcades|h|3|19|5 rue Paul Hermann|13460||16e|1s3
+Hôtel les Arcades|h|3|19|5 rue Paul Hermann|13460||16e|1s3|
 Hôtel le Mas des Barres|h|3|18|Route d'Arlès|13460||1ce|1ng
-Hôtel le Mas de la Grenouillère|h|3|17|571 chemin Haut des Launes|13460||1bo|1k3
+Hôtel le Mas de la Grenouillère|h|3|17|571 chemin Haut des Launes|13460||1bo|1k3|
 Hôtel les Arnelles|h|4|17|Route d'arles|13460||1ce|1ng
 Hôtel de Cacharel|h|3|16|Route de Cacharel|13460||1mo|1os
 Hôtel du Pont Blanc|h|3|15|137 chemin du Pont Blanc|13460||17m|1qa
-Hôtel le Castelet|h|2|14|10 rue des launes|13460||161|1qj
-Hôtel Lou Marques|h|2|14|6 rue du vibre|13460||173|1rk
-Hôtel le Méditerranée|h|2|12|4 RUE FRÉDÉRIC MISTRAL|13460||160|1qy
+Hôtel le Castelet|h|2|14|10 rue des launes|13460||161|1qj|
+Hôtel Lou Marques|h|2|14|6 rue du vibre|13460||173|1rk|
+Hôtel le Méditerranée|h|2|12|4 RUE FRÉDÉRIC MISTRAL|13460||160|1qy|
 L'oustau des Palunettes|h|2|12|Route d'Arles RD570|13460||1ce|1ng
 Hôtel le Maset|h|2|11|13 chemin du Pont Blanc|13460||17m|1qa
 Hôtel le Nid du Pont de Gau|h|3|7|Route d'Arles, Route Départementale 570|13460|||
 Arlequin|mh||||13460||1c0|1js|o
-Auberge de la Fadaise|mh||||13460||1fu|1ki|o
-Chez Mireille|mh|3|||13460||16o|1ru|o
+Auberge de la Fadaise|h||||13460||1fu|1ki|o
+Chez Mireille|ap|3|||13460||16o|1ru|o
 Gîtes Armieux|mh|||Chemin Bas de Dromar|13460||1c0|1jt|o
-Hotel Camille|h||||13460||15s|1rv|o
+Hotel Camille|h|2|||13460||15s|1rv|o
 L'Abrivado|h||||13460||15s|1qu|o
 La Brise|h||||13460||16b|1su|o
 Les Bains Gardians|h|||RD 570|13460||1a2|1p4|o
 Les Hérons|mh||||13460||1c0|1ju|o
 Les Vagues|h||||13460||15s|1qj|o
-Mas De Lys|h||||13460||1ci|1m6|o
+Mas De Lys|h|3|||13460||1ci|1m6|o
 Mas des Rièges|h||||13460||18w|1rl|o
 Camping la Brise de Camargue|cp|3||Rue Marcel Carrière|13460||179|1ta|m
 Camping le Clos du Rhône|cp|4||Route d'Aigues Mortes|13460||1f8|1gb|m
@@ -52,3 +53,48 @@ Hôtel (nom non renseigné)|h||||13460||15u|1s2|mo
 Hôtel (nom non renseigné)|h|3|||13460||16l|1t8|mo
 Hôtel (nom non renseigné)|h||||13460||18c|1pl|mo
 Mas de Pioch|ap|3|||13460||1sb|1h4|mo
+Hôtel Les Rizières|h|3||Route d'Arles - RD 570|13460||1bk|1mf||dt
+Mas de Cocagne|h|4||Route d'Arles - RD 570|13460||180|1qh||dt
+Le Mangio Fango|h|4||Route d'Arles - RD 570|13460||18f|1q2||dt
+Les Bains Gardians|h|4||Route d'Arles - RD 570|13460||19n|1p6||dt
+Les Arnelles|h|4||Route d'Arles - RD 570|13460||193|1pz||dt
+Mas de Layalle|h|||Route d'Arles - RD 570|13460||1lq|1ho||dt
+Le Maset|h|2||13 Chemin du Pont Blanc|13460||17j|1qv||dt
+Mas Saint Georges|ac|||Mas Saint Geoges - 78 quartier d'Astouin|13460||1s6|1as||dt
+Mas de la Fouque|h|5||630 Chemin du Mas de la Fouque - D38|13460||1ad|1kr||dt
+Camping le Clos du Rhône|cp|4||Route d'Aigues-Mortes|13460||15g|1k1||dt
+Hôtel du Pont Blanc|h|3||137 Chemin du Pont Blanc|13460||17h|1qs||dt
+Cacharel Hôtel|h|3||4075 Route de Cacharel|13460||1hn|1vx||dt
+L'Oustau des Palunettes|h|2||RD 570 - Route d'Arles|13460||192|1p7||dt
+L'Auberge Camarguaise|h|3||RD 570 - Route d'Arles|13460||1bv|1ms||dt
+Le Mas des Barres|h|3||Pioch Badet - Route d'Arles - RD 570|13460||1oy|1j1||dt
+Le Fangassier|h|2||12 Avenue Roland Chassain|13460||171|1s5||dt
+Lodge Sainte Hélène - "Adult only"|h|||RD 570 273 Chemin Bas des Launes|13460||19w|1nf||dt
+Mas de Calabrun|h|4||Route de Cacharel - RD 85a|13460||1jc|1ri||dt
+Le Galoubet|h|3||26 Avenue Roland Chassain|13460||17g|1sg||dt
+Le Nid du Pont de Gau|h|3||4240 Route d'Arles - RD 570|13460||1gl|1kq||dt
+Manade des Baumelles|mh|||Manade des Baumelles Cabanes de Cambon - RD38|13460||1ob|1am||dt
+Chez Cathy et Léo|mh|||10 rue Biou Provenco|13460||16g|1rv||dt
+L'Estelle en Camargue|h|5||Route du Petit Rhône - RD38 - Lieu dit Dromar|13460||1bd|1i9||dt
+Mas des Salicornes|h|3||38 chemin du Pont Blanc|13460||17m|1qm||dt
+Mas de Pioch - Manade Cavallini|mh|||Mas de Pioch - Route d'Arles - RD 570|13460||1rh|1jf||dt
+Clamador|h|3||RD 38 - Route d'Aigues-Mortes|13460||191|1iy||dt
+Les Geckos|mh|||94 bis Chemin Bas de Dromar|13460||1c8|1mb||dt
+Mas de l'Esquirou|mh|||712 Chemin Bas des Launes|13460||1ah|1nf||dt
+Mas du Couvin|mh|||Route de Cacharel - Lieu-dit Clarousset|13460||1jt|1r5||dt
+Domaine Le Sauvage par La Sauvageonne|h|3||Hameau de Pin Fourcat Domaine Le Sauvage|13460||1mt|17j||dt
+Lou Mas Doù Juge|h|||Mas du Juge Route de Pin Foucat|13460||1pf|171||dt
+La Régie de Frigoulès|h|||RD 85a - Route de Cacharel - Pioch Badet|13460||1pn|1l1||dt
+Mas des Colverts|mh|||Route D'Arles - RD 570|13460||1a6|1ow||dt
+Mas du Ménage|mh|||Mas du Ménage Route d'Arles - RD 570|13460||1y2|1ow||dt
+Guiraud Pierre|mh|||1 Rue Jean Jaurès|13460||15t|1qm||dt
+Le Mas de Mon Père|mh|||Route de Cacharel|13460||1pa|1m8||dt
+Le Cocardier|mh|||5, rue Joseph Roumanille|13460||16a|1r7||dt
+Mas Saint Georges|mh|||78 quartier d'Astouin|13460||1rv|1ba||dt
+Villa Camaria|mh|||25 Rue Roger Delagnes|13460||16t|1sr||dt
+Mas d'Icard|mh|||Route d'Aigues Mortes - D38|13460||1je|1db||dt
+M. Denis Boisset|mh|||Route de Cacharel Chemin Ginès Mas de l'Etang|13460||1n8|1uc||dt
+Le Bord de mer|h|||19 Avenue De la Plage|13460||160|1s8||dt
+Le Delta|h|||1 Place Mireille|13460||16c|1rf||dt
+Le Clos de la fleur de lys|mh|||11 Rue Jean Jaurès|13460||163|1qm||dt
+Le Mazet du Maréchal Ferrant|mh|||Route du Bac Camargue D85|13460||1lx|17t||dt

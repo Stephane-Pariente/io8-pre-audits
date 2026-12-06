@@ -1,6 +1,10 @@
 @f13077|43.3|4.8|fr|Port-de-Bouc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Martigues Port-De-Bouc|h|3|71|Port de Renaissance|13110||t0|1ex
-Hôtel les Aiguades|h|2|59|1 rue Gabriel Péri|13110||t0|1dv
+Hôtel les Aiguades|h|2|59|1 rue Gabriel Péri|13110||t0|1dv|
 B&B Hôtel|h|2|||13110||t5|1f6|o
 La Poste|h|||Rue Gambetta 12|13110||tl|1fh|o
 Camping Bottai|cp|3||Avenue frederic mistral|13110||vl|1ch|m
+Hotel B&B|h|3||Avenue De la Mer|13110||t3|1f5||dt
+Camping de Bottai|cp|3||30 av Fréderic Mistral 30 Avenue Frédéric Mistral|13110||wc|1ce||dt
+Camping Municipal de la Mérindole|cp|||Avenue Des Pins|13110||y5|1du||dt

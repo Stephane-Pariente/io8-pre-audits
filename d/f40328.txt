@@ -1,8 +1,9 @@
 @f40328|43.6|-1.5|fr|Vieux-Boucau-les-Bains
-Lumaa Boutique Hôtel|h|2|15|15 grand rue|40480||1fo|ru
-Villa Tiki - Vieux Boucau Surflodge|mh||4|Avenue des Dunes 5|40480||1h7|po|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Lumaa Boutique Hôtel|h|2|15|15 grand rue|40480||1fo|ru|
+Villa Tiki - Vieux Boucau Surflodge|ah||4|Avenue des Dunes 5|40480||1h7|po|o
 Un air de repos|mh||2|Rue Pierre Benoit 24|40480||1gk|v2|o
-La villa Tamaris|mh|||Avenue de la Plage 7|40480||1fv|pr|o
+La villa Tamaris|ac|||Avenue de la Plage 7|40480||1fv|pr|o
 Le relais de Port d'Albret|h||||40480||1gh|qp|o
 Lou Cout Locations Meublées|mh|||Avenue de la Plage 36|40480||1g5|ov|o
 Maysoe|mh||||40480||1h7|qg|o
@@ -12,3 +13,13 @@ Camping Municipal les Sablères|cp|3||Boulevard du marensin|40480||1ht|qt|m
 Camping les Chênes|cp|2||13 rue des chênes|40480||1et|t1|m
 Chalet (nom non renseigné)|ch||||40480||1id|q3|mo
 Village de Vacances le Junka|vv|3||Avenue de la plage|40480||1g1|p2|m
+Camping Municipal Les Sablères|cp|3||Boulevard du Marensin BP47|40480||1hn|q2||dt
+Artes le Junka|vv|3||Avenue de la plage BP 57 Le Mail - Port d'Albret|40480||1fp|qw||dt
+Le Hameau des Ecureuils|vv|||4 bis Impasse Georges Brassens Sarl TI'CAF ET MAMSEL|40480||1fx|ts||dt
+Atlantic Surf Lodge|ah|||7 rue du Pignadar|40480||1gm|tz||dt
+Résidence Le Boucanier - Mer et Golf|vv|||Rue du belvédère|40480||1f0|pp||dt
+Nouvel Horizon Guest Center Landes|vv|||1 impasse du couchant|40480||1ed|rw||dt
+Centre de vacances l'Abri-Côtier|ac|||7, rue de l'Abri-Côtier|40480||1ex|ri||dt
+Le Pignadar|vv|||21 rue des Artisans|40480||1gy|uo||dt
+Résidence Lagocéan|vv||||40480||1g1|os||dt
+Résidence Les Sables d'Or|vv||||40480||1ha|ph||dt

@@ -1,3 +1,6 @@
 @f43216|45.0|3.7|fr|Saint-Paulien
-Hôtel des Voyageurs|h|2|15|9 avenue de la rochelambert|43350||118|v7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Voyageurs|h|2|15|9 avenue de la rochelambert|43350||118|v7|
 Centre s‘ Hebergements|ah|||Rue des Écoles 3|43350||10y|va|o
+Camping La Rochelambert|cp|4||3 via Bolena|43350||xf|pz||dt
+Centre d'Accueil "Le Ruessio"|ac|||rue des écoles|43350||111|vc||dt

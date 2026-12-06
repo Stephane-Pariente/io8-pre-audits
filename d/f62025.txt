@@ -1,6 +1,14 @@
 @f62025|50.7|1.5|fr|Ambleteuse
-Hôtel des Argousiers|h|3|16|28 rue Clémenceau|62164||v2|v4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Argousiers|h|3|16|28 rue Clémenceau|62164||v2|v4|
 Appart'hotel des 2 caps|h||||62164||uo|u6|o
 Camping l'Eglantier|cp|3||22 RUE DE MARQUISE|62164||v3|t1|m
 Camping le Beaucamp|cp|3||56 Rue de L'Aérodrome|62164||wb|10w|m
 Village de Vacances le Cap d'Opale|vv|3||Rue des garennes|62164||vk|u5|m
+Artes Le Cap d'Opale|vv|3||40 rue des Garennes|62164||w3|u4||dt
+Camping le Beaucamp|cp|3||56 rue de l'Aérodrome|62164||ww|10h||dt
+La Coccinelle des Caps|mh|||2 rue d'Anvers|62164||u2|sj||dt
+Chambres 2 caps|mh|||2 G rue des Garennes|62164||vn|tw||dt
+Chambres d'hôtes de la Baie de Slack|mh|||47 rue nationale Chemin de l'Estuaire|62164||th|vp||dt
+Le Pharanou|mh|||42 rue Nationale|62164||u4|v8||dt
+Villa Le Figuier|mh|||40 rue de l'Ecluse|62164||t2|vg||dt

@@ -1,4 +1,5 @@
 @f60175|49.1|2.3|fr|Creil
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Creil Chantilly|h|2|83|ZAC du Bois des Fenêtres|60100|||
 Hôtel Kyriad Chantilly Nord Saint-Maximin|h|3|44|91 rue Henry Bessemer|60100||13i|1a7
 Auberge de jeunesse|ah||||60100||174|1bu|o
@@ -8,3 +9,4 @@ Hôtel de France|h||||60100||13i|1a4|o
 Hôtel de la Gare|h||||60100||19i|1b8|o
 Hôtel du Nord|h||||60100||19l|1bc|o
 La Ferme de Vaux|h|||Route de Vaux 11-19|60100||19f|1gm|o
+B&B Hôtel Creil Chantilly|h|2||Zac du Bois des Fenêtres 53 rue Rouget de Lisle|60100||144|1c9||dt

@@ -1,2 +1,6 @@
 @f87020|45.8|1.1|fr|Bonnac-la-Côte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping du Château de Leychoisier|cp|4||1 route de Leychoisier|87270||112|1go|m
+La Ferme de Leychoisier|mh|||24 Allée de Leychoisier|87270||10n|1f1||dt
+La Ferme de la Roche|mh|||4 Allée de la Roche|87270||15y|1nf||dt
+Chambre d'hôtes Château de Saint Antoine|mh|||22 avenue de Maison Rouge Chateau de Saint Antoine|87270||12r|1mi||dt

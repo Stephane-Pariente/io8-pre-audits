@@ -1,6 +1,10 @@
 @f14258|48.8|-0.4|fr|Falaise
-Hôtel ibis Falaise Coeur de Normandie|h|3|53|Rue des Frères Michaut|14700||td|1hj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Falaise Coeur de Normandie|h|3|53|Rue des Frères Michaut|14700||td|1hj|
 Hôtel de la Poste|h|2|||14700||qs|1km|o
 Camping Municipal du Château|cp|3||Rue du Val d'Ante|14700||qm|1i5|m
 Chambr'Appart|ap||||14700||qs|1jw|mo
 Maison d'hôtes (nom non renseigné)|mh||||14700||ue|1j2|mo
+Ibis Restaurant|h|||Rue des Frères Michaut|14700||ti|1hm||dt
+Castel Saint-Léonard|mh|||12 rue Victor Hugo hôtel Saint-Léonard,|14700||r4|1ka||dt
+La Maison des Buis|mh|||8 route de Trun|14700||pm|1ne||dt

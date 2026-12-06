@@ -1,11 +1,12 @@
 @f66196|42.4|2.8|fr|Sorède
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Saint Jacques|h|2|17|45 Rue Saint Jacques|66690||zv|16s
-Appartement Lola|ap||||66690||v3|17u|mo
+Appartement Lola|ap|2|||66690||v3|17u|mo
 Camping la Coscolleda|cp|3||27 rue de la Coscolleda|66690||11k|18g|m
 Camping les Micocouliers|cp|3||Route de palau del vidre|66690||11n|17g|m
 Casa Dany|ap|||Domaine des Albères 20|66690||101|19a|mo
 Frenchselfcatering.net|ch|||Rue dels Castanyers 7|66690||uo|18i|mo
 Gîtes du Soleil|ch||||66690||107|1a1|mo
 La Picholine|ap|||Rue d'Argelès 41|66690||10g|18h|mo
-Le Mas Del Ca|ap||||66690||wj|16u|mo
+Le Mas Del Ca|ap|4|||66690||wj|16u|mo
 Residence de la Rasclose|ap||||66690||tv|1aa|mo

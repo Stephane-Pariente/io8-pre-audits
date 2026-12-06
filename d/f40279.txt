@@ -1,20 +1,28 @@
 @f40279|43.6|-1.2|fr|Saint-Paul-lès-Dax
-Hôtel du Lac|h|2|212|266 Allée de Christus|40990||zt|11p
-Best Western Hôtel Sourceo|h|3|195|355 rue du centre aéré|40990||zm|125
-Hôtel ibis Budget Dax Saint-Paul-Lès-Dax|h|2|74|2128 avenue de la résistance|40990||z7|xy
-Hôtel Kyriad Dax - Saint Paul Lès Dax|h|3|60|276 Av du Maréchal Foch|40990||z2|15n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Lac|h|2|212|266 Allée de Christus|40990||zt|11p|
+Best Western Hôtel Sourceo|h|3|195|355 rue du centre aéré|40990||zm|125|
+Hôtel ibis Budget Dax Saint-Paul-Lès-Dax|h|2|74|2128 avenue de la résistance|40990||z7|xy|
+Hôtel Kyriad Dax - Saint Paul Lès Dax|h|3|60|276 Av du Maréchal Foch|40990||z2|15n|
 Résidence les Jardins du Lac|rt|3|50|728 allée de christus|40990||10e|10z
 Hôtel Campanile Saint-Paul-Lès-Dax|h|2|46|1255 avenue de la Résistance|40990||yt|116
-Résidence Amarena|rt|3|45|Rue du 19 mars|40990||103|15i
+Résidence Amarena|rt|3|45|Rue du 19 mars|40990||103|15i|
 Hôtel By Joa|h|3|42|Allée de Christus|40990||zz|111
 Résidence les Acanthes|rt|2|29|900 allée de Christus|40990||108|10n
-Hôtel Restaurant le Relais des Plages|h|2|8|158 Avenue de l'Océan|40990||zh|vl
+Hôtel Restaurant le Relais des Plages|h|2|8|158 Avenue de l'Océan|40990||zh|vl|
 L'Hôtel by Joa|h|3|42||40990||zc|11s|o
 Studios-hôtel Les Acacias|h||20|Allée du Plumet 155|40990||zb|10e|o
 Parc de l'Aiguade|mh|||Route de la Bretonnière 1301|40990||16q|18i|o
-Refuge de Pèlerins|ah||||40990||xv|14h|o
+Refuge de Pèlerins|ac||||40990||xv|14h|o
 Résidence Orfea Dax|h|||Avenue de la Liberté|40990||xs|15k|o
 Camping des Abesses|cp|2||782 Allée du Château|40990||13i|sm|m
 Camping l'Étang d'Ardy|cp|3||2564 Allée d'Ardy|40990||z4|lh|m
 Camping les Pins du Soleil|cp|4||Route des Minières|40990||wp|wd|m
 Résidence des Chênes|ap||||40990||10a|11j|mo
+Le 355|h|||Lac de Christus 355 rue du centre aéré|40990||zi|121||dt
+Résidence Cerise - Les Jardins du Lac ***|vv|3||Lac de Christus 728 allée de Christus|40990||10q|10m||dt
+Camping des Abesses|cp|2||782 allée du château|40990||13r|rl||dt
+Gîte La Bergerie|ac|||Domaine LeLanne Route du Berceau Landes Escapade Animation|40990||13j|1c2||dt
+Camping Les Pins du Soleil|cp|4||Route des minières|40990||xl|tm||dt
+L'Arc en Ciel|h|||Brit Hôtel du Lac 266 allée de Christus|40990||zu|11o||dt
+Domaine des sylènes|mh|||812 rue Emile Despax|40990||14e|172||dt

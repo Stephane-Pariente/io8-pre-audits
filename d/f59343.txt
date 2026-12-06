@@ -1,4 +1,7 @@
 @f59343|50.4|2.9|fr|Lesquin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercure Lille Aéroport|h|4|215|110 rue Jean Jaurès|59810||1fo|1l9
-Hôtel Novotel Lille Aéroport|h|4|90|55 Route de Douai|59810||1f3|1ge
+Hôtel Novotel Lille Aéroport|h|4|90|55 Route de Douai|59810||1f3|1ge|
 Hôtel ibis Styles Lille Aéroport|h|3|73|Impasse Jean Jaurès|59810||1e7|1h3
+Mercure Lille Convention & Events|h|4||110 Rue Jean Jaurès|59810||1er|1hw||dt
+La Flamme - Brasserie Maison|h|||110 Rue Jean Jaurès|59810||1ey|1ho||dt

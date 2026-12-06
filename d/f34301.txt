@@ -1,23 +1,33 @@
 @f34301|43.2|3.5|fr|Sète
-Résidence Odalys Terra Gaïa Sète|rt|4|130|361 boulevard Cerf Lurie|34200||1j0|17k
-Hôtel ibis Budget Sète Centre|h|2|83|162 avenue du Maréchal Juin|34200||1ld|1kj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys Terra Gaïa Sète|rt|4|130|361 boulevard Cerf Lurie|34200||1j0|17k|
+Hôtel ibis Budget Sète Centre|h|2|83|162 avenue du Maréchal Juin|34200||1ld|1kj|
 Hôtel Port Marine|h|3|67|30 promenade Jean-Baptiste Marty|34200||1io|1ic
-Hôtel B&B Sète Centre Gare|h|2|44|60 quai de bosc|34200||1mk|1hj
-Hôtel Impérial|h|3|44|84 place Edouard Herriot|34200||1i4|1d6
-Le Grand Hôtel|h|3|43|17 Quai marechal de lattre de tassigny|34200||1l2|1ik
-Hôtel de Paris|h|3|36|2 rue Frédéric Mistral|34200||1k9|1ip
-Hôtel l'Orque Bleue|h|3|30|10 quai Aspirant Herber|34200||1jr|1iz
-Hôtel Sables d'Or|h|2|30|339 place Edouard Herriot|34200||1hx|1d8
-Hôtel le National|h|2|22|2 rue Pons de l'Hérault|34200||1m7|1j4
-Hôtel au Valery|h|2|20|20 rue Denfert Rochereau|34200||1mg|1iz
-Hôtel Venezia|h|2|18|20 rue Corniche de Neuburg|34200||1hn|1cq
-Hôtel de la Plage|h|2|16|64 Route De La Corniche De Neuburg|34200||1hw|1a1
-Hôtel Regina|h|2|16|6 Boulevard Danielle Casanova|34200||1l7|1i0
+Hôtel B&B Sète Centre Gare|h|2|44|60 quai de bosc|34200||1mk|1hj|
+Hôtel Impérial|h|3|44|84 place Edouard Herriot|34200||1i4|1d6|
+Le Grand Hôtel|h|3|43|17 Quai marechal de lattre de tassigny|34200||1l2|1ik|
+Hôtel de Paris|h|3|36|2 rue Frédéric Mistral|34200||1k9|1ip|
+Hôtel l'Orque Bleue|h|3|30|10 quai Aspirant Herber|34200||1jr|1iz|
+Hôtel Sables d'Or|h|2|30|339 place Edouard Herriot|34200||1hx|1d8|
+Hôtel le National|h|2|22|2 rue Pons de l'Hérault|34200||1m7|1j4|
+Hôtel au Valery|h|2|20|20 rue Denfert Rochereau|34200||1mg|1iz|
+Hôtel Venezia|h|2|18|20 rue Corniche de Neuburg|34200||1hn|1cq|
+Hôtel de la Plage|h|2|16|64 Route De La Corniche De Neuburg|34200||1hw|1a1|
+Hôtel Regina|h|2|16|6 Boulevard Danielle Casanova|34200||1l7|1i0|
 Auberge de Jeunesse|ah|||Rue Général Revest 7|34200||1ke|1go|o
 Bienvenue|h||||34200||1mj|1iv|o
 Chambre d'hote “le quartier haut”|mh||||34200||1il|1hy|o
-Georges Hostel & Café|ah||||34200||1l1|1id|o
+Georges Hostel & Café|ac||||34200||1l1|1id|o
 Les Tritons|h|||Boulevard Joliot Curie 8|34200||1if|1bv|o
 Camping le Castellas|cp|4||Route Nationale 112|34200||||m
 Maison d'hôtes (nom non renseigné)|mh||||34200||1lb|1e8|mo
 Village de Vacances le Lazaret|vv|3||Rue du Pasteur Benoit|34200||1hz|1cr|m
+DOMAINE DU LAZARET|vv|3||223 rue du Pasteur Lucien Benoît|34200||1hw|1cc||dt
+CAMPING HOMAIR - LE CASTELLAS|cp|4||Route d'Agde N112|34200||131|mn||dt
+HÔTEL PORT MARINE|h|3||30 promenade Jean-Baptiste Marty|34200||1ia|1i1||dt
+LES TERRASSES DE SAINT CLAIR|mh|||242 chemin du glacis|34200||1l5|1ez||dt
+DU VENT DANS LES HAUBANS|h|||Port de Plaisance Môle Saint Louis|34200||1ic|1it||dt
+REMORQUEUR MONFALCONE - CHAMBRE V.I.P|mh|||Halte Nautique Quai du Pavois d'Or|34200||1mn|1ip||dt
+MAISON D'HÔTES L'ESCALE TRANQUILLE - CHAMBRE "MER"|mh|||213 avenue du tennis|34200||1ib|1cs||dt
+LA MAISON DE VILLE - BÉGURE|mh|||9 rue Daniel|34200||1lt|1hc||dt
+ANNA MARIA 4|h|||Quai de la République|34200||1kx|1ju||dt

@@ -1,4 +1,13 @@
 @f71106|46.3|4.1|fr|Charolles
-Hôtel Maison Doucet|h|5|15|2 avenue de la Libération|71120||112|1cn
-Hôtel le Téméraire|h|2|10|3 avenue joanny furtin|71120||11u|1dx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Maison Doucet|h|5|15|2 avenue de la Libération|71120||112|1cn|
+Hôtel le Téméraire|h|2|10|3 avenue joanny furtin|71120||11u|1dx|
 Camping Municipal de Charolles|cp|3||3 route de Viry|71120||12s|1ej|m
+La Venise Charolaise|cp|3||3 Route de Viry|71120||12q|1e8||dt
+Les Myrelingues|mh|||28 Rue Baudinot|71120||11i|1cv||dt
+Chambres d'Hôtes "Clos de l'Argolay"|mh|||21, quai de la Poterne|71120||111|1ch||dt
+La Berjotine|mh|||13 Rue du Calvaire|71120||11d|1c2||dt
+Hôtel du Lion d'Or|h|||6 rue Champagny|71120||11g|1ca||dt
+La Grenette|mh|||3 Rue Grenette|71120||11s|1ch||dt
+La Maison d'après...|mh|||12 Route de Mâcon|71120||123|1ei||dt
+Chez Marine et Justine|ac|||14 Place Charles le Téméraire|71120||11x|1dw||dt

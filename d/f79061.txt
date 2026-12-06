@@ -1,3 +1,7 @@
 @f79061|46.1|-0.4|fr|Celles-sur-Belle
-Hostellerie de l'Abbaye|h|2|23|1 Place des Epoux Laurant|79370||18y|1gp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de l'Abbaye|h|2|23|1 Place des Epoux Laurant|79370||18y|1gp|
 Vieux Logis|h|||56 Rue Émile Verdon|79370||19c|1fy|o
+Maison d'hôtes de la Groie l'Abbé|mh|||4, La Groie l'Abbé|79370||1cc|1bd||dt
+Abbaye Royale de Celles-sur-Belle - hébergement de groupe|ac|||12 rue des Halles|79370||18w|1h5||dt
+Le Logis de l'Hostellerie de l'Abbaye|ac|||56 Rue Émile Verdon|79370||19e|1fz||dt

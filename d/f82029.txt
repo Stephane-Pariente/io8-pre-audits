@@ -1,7 +1,8 @@
 @f82029|44.1|1.8|fr|Castanet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Champ des murmures|mh|||Route de Sautou 1|82160||1d3|145|o
 Cambayrac|ch||8|Route du Château 1|82160||1bf|x0|mo
-Château de Cambayrac|ch||6|Route du château 14|82160||1bi|vu|mo
+Château de Cambayrac|ch|4|6|Route du château 14|82160||1bi|vu|mo
 Laurette Vergnes|ch||4|Place de la Fontaine 11|82160||19t|165|mo
 Chalet (nom non renseigné)|ch||3|Route de la Meune 2|82160||175|v3|mo
 Chalet (nom non renseigné)|ch||3|Route du Château 7|82160||1bd|wq|mo
@@ -13,3 +14,5 @@ Chalet Vallée de l'Aveyron|ch||2|Chemin de la Carrièrasse 4|82160||1ab|160|mo
 Chez Rosalie|ch||1|Route du Mas de Bringou 11|82160||161|t2|mo
 La Bergerie|ch||1|Route des Imbarts 3|82160||145|t5|mo
 Chalet (nom non renseigné)|ch||||82160||1b2|15k|mo
+Chambres d'hôtes "Ma maison est la vôtre"|mh|||56 rue du Lavoir|12240||1df|3s9||dt
+La Grange du Contourès|mh|||835 route du Contourès|12240||1di|3s8||dt

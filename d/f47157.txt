@@ -1,8 +1,16 @@
 @f47157|44.3|0.0|fr|Marmande
-Hôtel ibis Budget Marmande|h|2|66|47 avenue François Mitterrand|47200||1mj|11j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Marmande|h|2|66|47 avenue François Mitterrand|47200||1mj|11j|
 Hôtel Campanile Marmande|h|3|49|Route de bordeaux|47200||1bk|13h
 Hôtel le Capricorne|h|3|34|26 Avenue Hubert Ruffe|47200||1gk|1dj
 Hôtel le Lion d'Or|h|3|33|1 rue de la République|47200||1iq|1ae
-Hôtel la Couronne|h|2|20|2 place de la couronne|47200||1jy|1az
-Campanile|h||||47200||1mn|11l|o
+Hôtel la Couronne|h|2|20|2 place de la couronne|47200||1jy|1az|
+Campanile|h|3|||47200||1mn|11l|o
 Gîte Grand Jean|ch|||Grand Jean de coussan|47200||1ei|15x|mo
+Hôtel Le Capricorne|h|3||26 avenue Hubert Ruffe - D813|47200||1h4|1cy||dt
+Camping à la ferme Coussoulat|cp|||Coussoulat|47200||190|10r||dt
+Domaine de Plétéjac|mh|||670 Impasse de Plétéjac|47200||1dt|120||dt
+L'Alcôve d'Aliénor|mh|||615 Route du Vieux Avançot|47200||1as|11k||dt
+Le Jardin caché|mh|||17 avenue du Maréchal Joffre|47200||1ik|1c7||dt
+Dar Aminya|mh|||2 Bis Chemin de Ronde du Caillou|47200||1io|19r||dt
+La Porte Safran|mh|||39 Avenue du Maréchal Joffre|47200||1iq|1bq||dt

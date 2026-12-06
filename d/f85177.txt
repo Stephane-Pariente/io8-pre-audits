@@ -1,2 +1,6 @@
 @f85177|46.3|-1.0|fr|Les Velluire-sur-Vendée
-Hôtel Auberge de la Rivière|h|3|11|2 RUE DU PORT DE LA FOUARNE|85770||tj|tp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge de la Rivière|h|3|11|2 RUE DU PORT DE LA FOUARNE|85770||tj|tp|
+LE PETIT MASSIGNY|mh|||2 Massigny|85770||wg|zb||dt
+LES TILLEULS|mh|||20 rue de Lattre de Tassigny LE POIRE SUR VELLUIRE|85770||v8|t7||dt
+Chambres d'hôtes "La Maison du Marais"|mh|||Le Poiré-sur-Velluire 23 Rue Jean Moulin|85770||v4|sq||dt

@@ -1,9 +1,17 @@
 @f14515|49.2|-0.9|fr|Port-en-Bessin-Huppain
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Pierre & Vacances le Green Beach|rt|4|132|6 rue Abbé Lemazurier|14520||12k|zc
-Hôtel Mercure Omaha Beach|h|4|74|Chemin du Colombier|14520||13a|10g
+Hôtel Mercure Omaha Beach|h|4|74|Chemin du Colombier|14520||13a|10g|
 Hôtel ibis Bayeux Port-En-Bessin|h|3|62|12 Quai Baron Gérard|14520||14k|153
 Grand Hotel de la Marine|h|3|16|5 quai Letourneur|14520||15g|13x
 Le 6.3 RestoHome|h||||14520||13j|146|o
 Camping Portland|cp|5||Chemin du Castel|14520||14n|zm|m
 Camping de la Prairie|cp|2||9 rue du maréchal de tourville|14520||13w|13v|m
 La Maison du Postier|ch||||14520||14s|149|mo
+Camping de La Prairie|cp|2||9 avenue du Maréchal De Tourville|14520||13e|13o||dt
+A l'Epicerie Port-en-Bessin|h|||Chemin du Colombier|14520||13j|10w||dt
+Hôtel-Restaurant La Marine|h|3||5 quai Letourneur|14520||15h|13r||dt
+Résidence Pierre & Vacances Le Green Beach|vv|4||6 rue Abbé Le Mazurier|14520||12x|zl||dt
+Le Botaniste|h|||Commes|14520||10r|148||dt
+Hôtel Ibis Port-en-Bessin|h|3||12 quai Baron Gérard|14520||151|14j||dt
+Eisenhower Hôtel|h|||20 rue du Nord|14520||159|13s||dt

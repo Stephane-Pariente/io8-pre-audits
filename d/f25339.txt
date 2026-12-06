@@ -1,4 +1,9 @@
 @f25339|46.9|6.1|fr|Lods
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de France|h|1|7|1 Place Robert Pézard|25930||13x|15o
-Au Fil de Lods|h||||25930||13z|157|o
+Au Fil de Lods|mh||||25930||13z|157|o
 Évasion Loue|mh||||25930||136|184|o
+Hôtel de France|h|1||1 Place Pézard|25930||14a|14z||dt
+Le Champaloux|cp|2||31 route de Besançon|25930||14h|12n||dt
+Gîte de groupe La Truite d'Or|ac|4||40 Route de Besançon|25930||14l|12y||dt
+Chez Nous|mh|||16 sur la Place|25930||13w|15p||dt

@@ -1,8 +1,9 @@
 @f50031|49.2|-1.9|fr|Barneville-Carteret
-Hôtel la Marine|h|4|26|11 rue de Paris|50270||1da|vn
-Hôtel de Paris|h|2|23|8 place de l'Eglise|50270||1ec|157
-Hôtel Jersey|h|2|15|4 RUE DE LA SABLIERE|50270||1b5|10n
-Hôtel le Cap|h|3|15|6 rue du port|50270||1c2|uh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Marine|h|4|26|11 rue de Paris|50270||1da|vn|
+Hôtel de Paris|h|2|23|8 place de l'Eglise|50270||1ec|157|
+Hôtel Jersey|h|2|15|4 RUE DE LA SABLIERE|50270||1b5|10n|
+Hôtel le Cap|h|3|15|6 rue du port|50270||1c2|uh|
 Hôtel des Isles|h||||50270||1aa|109|o
 L'Hermitage|h||||50270||1cd|uj|o
 Le Carteret|h||||50270||1dp|vo|o
@@ -13,3 +14,7 @@ Pascal Vacances - Bambou|ap||||50270||19n|11m|mo
 Pascal Vacances - Les Dauphins|ap||||50270||192|133|mo
 Pascal Vacances - Les Dunes|ap||||50270||1a3|11v|mo
 Pascal Vacances - Les Oiseaux|ap||||50270||1ab|10y|mo
+Centre Eugène Godey|vv|||18 avenue des Douits|50270||1e8|uz||dt
+Restaurant Marnage|h|||11 rue de Paris|50270||1d9|vo||dt
+Gîtes de France G33333 : L'Etoile du Kap|mh|||106 Avenue de la République|50270||1f4|10y||dt
+Chambre d'hôtes > Le Club du Valnotte|mh|||4 rue du Valnotte|50270||1ec|xd||dt

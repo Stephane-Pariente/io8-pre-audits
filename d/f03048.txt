@@ -1,2 +1,4 @@
 @f03048|46.5|2.7|fr|Cérilly
-Hôtel Restaurant Chez Chaumat|h|3|8|Place Péron|03350||wo|xj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Chez Chaumat|h|3|8|Place Péron|03350||wo|xj|
+Camping municipal|cp|||21, Avenue du 11 Novembre|03350||wq|uu||dt

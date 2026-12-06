@@ -1,5 +1,6 @@
 @f56161|47.5|-3.3|fr|Ploemel
-Hôtel du Golf de Saint-Laurent|h|3|42|Lieu-dit Golf de Saint-Laurent|56400||176|1ht
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Golf de Saint-Laurent|h|3|42|Lieu-dit Golf de Saint-Laurent|56400||176|1ht|
 Gîte Keriker|mh||2||56400||14k|1wf|o
 Chambres d'Hôtes de Kerimel|mh||||56400||14i|1mt|o
 Gîte Les Acacias|mh||||56400||14s|1t3|o
@@ -7,3 +8,6 @@ Camping de Kergo|cp|3||Lieu-Dit Kergo|56400||14a|1wl|m
 Camping le Saint Laurent|cp|3||Kergonvo|56400||187|1ja|m
 Dihan Evasion|ch||||56400||14p|1pw|mo
 cottage du golf St Laurent|ap|||14|56400||186|1hz|mo
+Camping Le Saint-Laurent|cp|3||Kergonvo|56400||19j|1jk||dt
+Camping de Kergo|cp|3||13 Lieu-dit Kergo|56400||13u|1wo||dt
+Les chaumières de Kerimel|mh|||9 lieu-dit Kerimel|56400||14j|1mv||dt

@@ -1,9 +1,11 @@
 @f06012|43.6|7.3|fr|Beausoleil
-Résidence Adagio Monte Cristo|rt|3|76|2A rue des Martyrs de la Résistance|06240||12q|x7
-Résidence Odalys les Hauts de la Principauté|rt|3|74|31 boulevard du Général Leclerc|06240||14a|zl
-Alfred Hotels 06.05 Monaco|h|3|39|16 Avenue d'alsace|06240||12f|wp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Adagio Monte Cristo|rt|3|76|2A rue des Martyrs de la Résistance|06240||12q|x7|
+Résidence Odalys les Hauts de la Principauté|rt|3|74|31 boulevard du Général Leclerc|06240||14a|zl|
+Alfred Hotels 06.05 Monaco|h|3|39|16 Avenue d'alsace|06240||12f|wp|
 Hôtel Olympia|h|3|33|17 bis boulevard du Général Leclerc|06240||13s|z9
-Azur Hôtel|h|3|30|12 Boulevard de la République|06240||13l|yo
-Hôtel Villa Boeri|h|2|30|29 boulevard du général Leclerc|06240||140|zk
-Hôtel Capitole|h|3|19|19 boulevard du Général Leclerc|06240||13t|za
+Azur Hôtel|h|3|30|12 Boulevard de la République|06240||13l|yo|
+Hôtel Villa Boeri|h|2|30|29 boulevard du général Leclerc|06240||140|zk|
+Hôtel Capitole|h|3|19|19 boulevard du Général Leclerc|06240||13t|za|
 Adagio Aparthotel|h||||06240||13n|yw|o
+Hôtel la Tonkine|h|3||17 bis Boulevard du Général Leclerc|06240||13s|z9||dt

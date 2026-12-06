@@ -1,4 +1,7 @@
 @f49161|47.6|-0.8|fr|La Jaille-Yvon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Closerie de la Hérissière|mh||3||49220||wd|z3|o
-Mara Rivière|mh||||49220||s5|10a|o
+Mara Rivière|ap||||49220||s5|10a|o
 Camping le Port Ribouet|cp|2||Route de Mayenne|49220||x6|zf|m
+Camping Le Port Ribouet|cp|2||Route de la Mayenne|49220||x0|114||dt
+Chambres d'hôtes au Château du Plessis-Anjou|mh|||Château Le Plessis Château du Plessis-Anjou|49220||wg|wt||dt

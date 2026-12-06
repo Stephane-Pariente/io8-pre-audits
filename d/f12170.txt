@@ -1,3 +1,7 @@
 @f12170|44.3|2.0|fr|Naussac
-Hôtel la Bastie d'Urfé|h|3|9|La Bouriatte|12700||1j8|s1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bastie d'Urfé|h|3|9|La Bouriatte|12700||1j8|s1|
 Prl les Chalets de la Colline|pr|2||La gouffie|12700||||m
+Les Chalets de la Colline|vv|2||La Gouffie|12700||1nx|qg||dt
+La Cabane dans les bois du Moulin de Cavaillac - Tiny House|mh|||524 route de Cavaillac|12700||1q9|sn||dt
+Chambre d'hôtes du Mares|mh|||Pomels|12700||1l1|rw||dt

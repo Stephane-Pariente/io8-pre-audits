@@ -1,16 +1,24 @@
 @f68269|48.0|7.2|fr|Ribeauvillé
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Barrière Ribeauvillé Resort|h|4|56|Route Départementale 106|68150||1gi|15s
-L'hôtel & Spa Ribeauvillé|h|4|37|2 Grand Rue|68150||1ho|yf
-Hôtel de la Tour|h|3|31|1 Rue de la Mairie|68150||1i5|x5
-Hôtel le Ménestrel|h|3|29|27 avenue du Général de Gaulle|68150||1g0|yt
-Hôtel Restaurant au Cheval Blanc|h|3|19|122 grand rue|68150||1il|vj
-Hôtel aux Trois Chateaux|h|3|14|2 ROUTE SAINTE MARIE AUX MINE|68150||1iq|v8
-Hôtel Restaurant du Mouton|h|3|13|5 place de la Sinne|68150||1ih|we
+L'hôtel & Spa Ribeauvillé|h|4|37|2 Grand Rue|68150||1ho|yf|
+Hôtel de la Tour|h|3|31|1 Rue de la Mairie|68150||1i5|x5|
+Hôtel le Ménestrel|h|3|29|27 avenue du Général de Gaulle|68150||1g0|yt|
+Hôtel Restaurant au Cheval Blanc|h|3|19|122 grand rue|68150||1il|vj|
+Hôtel aux Trois Chateaux|h|3|14|2 ROUTE SAINTE MARIE AUX MINE|68150||1iq|v8|
+Hôtel Restaurant du Mouton|h|3|13|5 place de la Sinne|68150||1ih|we|
 Au Zahnacker|h|||Avenue du Général de Gaulle 8|68150||1he|yj|o
 Gite Meyer-Liss|mh||||68150||1ht|xe|o
 Hôtel Le Clos Saint-Vincent|h|4|||68150||1jf|ys|o
 Hôtel au Lion|h|2|||68150||1ig|wg|o
 Hôtel de la Pépinière - Restaurant le Valet de Coeur|h||||68150||1ki|l0|o
-La Clausmatt|ah||||68150||1ha|nq|o
+La Clausmatt|ac||||68150||1ha|nq|o
 Camping Municipal Pierre de Coubertin|cp|4||23 rue de Landau|68150||1i4|120|m
 Ferme Saxermatt|ch||||68150||1op|gv|mo
+Maison d'hôtes de Mme SIGRIST Colette|mh|||3 rue des Cigognes|68150||1hd|yh||dt
+Resort Barrière Ribeauvillé|h|4||Route Départementale 106|68150||1g3|15c||dt
+Maison d'hôtes Mirabelle - Mme PAULETTO|mh|||9 rue Flesch|68150||1ho|y2||dt
+Maison d'hôtes - Hostellerie des Seigneurs de Ribeaupierre|mh|||11 rue du Château|68150||1im|wb||dt
+Maison d'hôtes du Domaine Jean Sipp|mh|||60 rue de la Fraternité|68150||1ie|w6||dt
+Hôtel Caveau de l'Ami Fritz|h|||1 place de l'Ancien Hôpital|68150||1hw|xa||dt
+Maison d'hôtes La grange du couvent|mh|||2 rue du Lutzelbach|68150||1ih|x3||dt

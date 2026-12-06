@@ -1,17 +1,103 @@
 @f97415|-21.3|55.1|fr|Saint-Paul
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Lux Saint-Gilles Île de la Réunion|h|5|174|28 rue du Lagon|97434||1ws|zb
 Hôtel & Spa Akoya|h|5|104|6 impasse des Goélands|97460||1y8|xh
 Résidence Ness By D-Ocean|rt|4|84|26 chemin de trou d'eau|97434||1ku|126
-Hôtel Alamanda|h|2|70|81 avenue de Bourbon|97434||1rk|y8
-Hôtel & Spa le Saint Alexis|h|4|58|44 rue du Boucan Canot|97434||22v|yp
-Hôtel le Boucan Canot|h|4|47|32 rue du Boucan Canot|97434||23t|z7
-Résidence Tropic Appart' Hôtel|rt|3|40|102 avenue de Bourbon|97434||1qg|xz
+Hôtel Alamanda|h|2|70|81 avenue de Bourbon|97434||1rk|y8|
+Hôtel & Spa le Saint Alexis|h|4|58|44 rue du Boucan Canot|97434||22v|yp|
+Hôtel le Boucan Canot|h|4|47|32 rue du Boucan Canot|97434||23t|z7|
+Résidence Tropic Appart' Hôtel|rt|3|40|102 avenue de Bourbon|97434||1qg|xz|
 Doudou Hotel|h|4|38|9 RUE DES SALINES|97434||1lf|12h
 Ermitage Boutik Hôtel|h|3|37|40 avenue de la mer|97434||1ua|za
 Hôtel Swalibo|h|3|30|9 rue des Salines|97434||1ws|zb
-Hôtel Tama|h|3|30|77 rue des Navigateurs|97434||1v5|114
-Hôtel Coco Island|h|2|22|21 avenue de la Mer|97460||1q7|yo
+Hôtel Tama|h|3|30|77 rue des Navigateurs|97434||1v5|114|
+Hôtel Coco Island|h|2|22|21 avenue de la Mer|97460||1q7|yo|
 Le 2a Boutik Hôtel|h|4|19|54 route de Boucan Canot|97460|||
 Résidence la Saline les Bains|rt|1|13|14 Rue des Nautiles|97434||1hu|15i
 Hôtel L Ilot Bleu|h|3|11|6 ALLEE DES PAILLES EN QUEUES|97434||23h|zs
 Village Vacances des Ieg|vv|1||98 rue des sables|97434||1le|12n|m
+Ness By D-Océan|h|4||26, route du Trou d'Eau|97434||1ky|124||dt
+Poz Lagon|mh|||89, rue des Scalaires|97434||1k5|14j||dt
+Case Passion (La)|mh|||37, avenue des Moutardiers - Plateau Caillou|97460||24q|1b6||dt
+Relais de l'Hermitage (Le)|h|3||123, avenue Leconte de Lisle|97434||1pu|y5||dt
+Jacaranda du Guillaume (Le)|mh|||1 rue des Jacarandas|97423||20v|1i7||dt
+Latitude 21|h|3||196, chemin Summer|97434||1yg|zn||dt
+Appart Hôtel Marina|h|2||6, allée des Pailles-en-Queue - Boucan Canot|97434||23h|zp||dt
+Villa Garriga|mh|||133 A rue de l'Eglise Saint-Thomas|97411||2ha|1w0||dt
+Auberge du Pavé (L')|mh|||164 ter, chemin Pavé Lougnon - Bellemène|97460||270|1hc||dt
+Lux Saint-Gilles Ile de La Réunion|h|5||28, rue du Lagon - Ermitage|97434||1mx|104||dt
+Hôtel Le Récif|h|3||50, avenue de Bourbon|97434||1sq|y3||dt
+Hôtel les Aigrettes|h|2||30, rue Bottard|97434||1x4|10r||dt
+Swalibo (Le)|h|3||9, rue des Salines|97434||1l9|122||dt
+Citron Galet (Le)|mh|||680, rue Bernardin|97423||24g|1fz||dt
+Dina Morgabine|h|3||80 bis, rue des Engagés - Bruniquel|97434||1n3|12f||dt
+Villa de la Plage (La)|mh|||52, route du Trou d'Eau|97434||1k4|12x||dt
+D&D Guest Case|mh|||14 chemin de  Ligne - CD 4|97422||1my|1eo||dt
+Palmes (Les)|h|2||205, rue du Général de Gaulle|97434||1ur|yc||dt
+Ermitage Boutik Hôtel|h|3||40, avenue de la Mer - Les Filaos|97434||1q8|y6||dt
+Côté Cannelle|mh|||63, route de Fatima - Le Bernica|97435||1xb|1eu||dt
+Tamarinier de l'Inde (Le)|mh|||12, rue Poivre Vert|97435||1zc|16q||dt
+Hôtel Les Créoles|h|3||43, avenue de Bourbon - l'Ermitage|97434||1su|y8||dt
+Bois de Couleur (Le)|mh|||Marla - Mafate|97460||1jw|2k0||dt
+Gîte Ti Piton|ac|||Marla - Mafate|97460||1i4|2ka||dt
+Gite Mafate A Pat|ac|||Marla - Mafate|97460||2ke|1q3||dt
+Gîte Hoareau Expedit|ac|||Marla - Mafate|97460||1iu|2ko||dt
+Gîte Giroday|ac|||Marla - Mafate|97460||1id|2kp||dt
+Gîte Maison Laclos|ac|||Marla - Mafate|97460||1kz|2ls||dt
+Gîte Hoareau Yolande|ac|||Marla - Mafate|97460||1ir|2kx||dt
+Gîte des Trois Roches|ac|||Marla - Mafate|97460||1ir|2k3||dt
+Fanélie César (Gîte)|ac|||Marla - Mafate|97460||1i6|2k2||dt
+Archipel (L')|h|3||9, rue de la Cheminée - Grand Fond|97434||206|x7||dt
+Aux Sources des Dragons|mh|||100, chemin Cryptomérias - Route Hubert Delisle - Tan Rouge|97435||1qn|1nv||dt
+2A Boutik Hôtel|h|4||54 route de Boucan Canot|97434||22k|yg||dt
+Akoya Hôtel & Spa|h|5||6, impasse des Goélands|97434||1jb|147||dt
+Hôtel les Bougainvilliers|h|2||27, ruelle des Bougainvilliers|97434||1on|zy||dt
+Vieux Canon de Saint-Paul (Le)|mh|||18, chemin Bosse|97435||1wn|1ek||dt
+Ruisseau (Le)|ac|||220, chemin des Barrières - Bel Air|97411||26h|1r9||dt
+Nautile (Le)|h|3||60, rue Lacaussade|97434||1m6|10r||dt
+Maison du Lagon (La)|h|||72, rue Auguste Lacaussade|97434||1lx|10r||dt
+Villa Maïdo|mh|||18, Rue de l’Ile Rousse – Hameau de Corbara|97460||23d|1cw||dt
+Géraniums (Les)|mh|||141, chemin des Barrières - Bel Air|97411||26v|1t3||dt
+Hôtel de la Plage|h|||20, rue de la Poste|97434||1x0|yu||dt
+Magdeleine Dominique et Rose|mh|||13, chemin de l'Ecole - Petite-France|97423||1zj|1ql||dt
+Grand Bleu (Le)|h|3||46 rue Roland Garros|97434||1wl|yp||dt
+Kerveguen (Le)|h|3||84, avenue de la Croix du Sud - Mont Roquefeuil|97434||1ue|103||dt
+Ylang Ylang Hôtel|h|3||28 A, rue Eugène Dayot|97434||1z2|xo||dt
+Chez Juliette|ac|||Roche Plate - Mafate|97460||1si|2bd||dt
+Gîte Lavitra|ac|||Roche Plate - Mafate|97460||1rk|2ar||dt
+Ti Kaz' Bleu|ac|||Roche Plate - Mafate|97460||1s6|2ca||dt
+Gîte du Gros Piton|ac|||Roche Plate - Mafate|97460||1s0|2ch||dt
+Chez Merlin|ac|||Roche Plate - Mafate|97460||1sc|2cg||dt
+Gîte Vivette Thiburce|ac|||Roche Plate - Mafate|97460||1s9|2b1||dt
+Table d'hôte Thomas|mh|||Roche Plate - Mafate|97460||1ss|2b1||dt
+Es-sens-ciel (L')|mh|||237, route du Maido|97423||1yx|1sa||dt
+Cadet des Iles|mh|||58, route du Trou d'Eau|97434||1k2|137||dt
+Louise Yoland|ac|||Ilet aux Orangers - Mafate|97460||1zb|28v||dt
+Table Paysanne Agni (La)|mh|||33, rue Romély - Route Hubert Delisle|97422||1r2|1jn||dt
+Ramassamy Anthony|mh|||100, chemin des Roses - Villèle|97435||1tt|19d||dt
+Filaos (Les)|h|||101, avenue de Bourbon|97434||1ql|y9||dt
+Kaz Nana Sakifo (La)|mh|||12, rue Arégno - Plateau Caillou|97460||23k|1ct||dt
+Refuge Cernot Jean-Paul|ac|||Ilet des Lataniers - Mafate|97460||21b|2b9||dt
+Gîte Le Jacquier|ac|||Ilet des Lataniers - Mafate|97460||217|2bc||dt
+Camping les Lataniers|cp|||Ilet des Lataniers - Mafate|97460||215|2bh||dt
+Chez Gaya et Suzie|mh|||197, route Hubert Delisle - Bellemène Canot|97460||23f|1mx||dt
+Clé des Champs (La)|mh|||154, chemin des Barrières - Bellemène-les-Hauts|97460||22y|1p1||dt
+Case au Camélia (La)|mh|||63, route Notre Dame de Fatima|97435||1xb|1eu||dt
+Cas'Aline (La)|mh|||16 rue des Salines|97434||1lc|12g||dt
+Permalnaïck Josette et Roger|mh|||10, rue Virapin|97422||1mx|1df||dt
+Chez Aliette et Paris|mh|||75, chemin des Anthuriums - Villèle|97435||1ui|1bu||dt
+Villa Laurina|mh|||154 chemin des Barrières - Bellemène Canot|97460||26u|1t7||dt
+Christophine (La)|mh|||21, route Hubert Delisle|97435||1ut|1lv||dt
+Villa Casanou|mh|||2, boulevard Leconte de Lisle - Ermitage|97434||1pc|y7||dt
+Camping Ermitage Lagon|cp|||60, avenue de Bourbon - Ermitage|97434||1s7|xx||dt
+Alisis|mh|||55, rue Corne de Cerf - Bellemène|97460||27g|1ke||dt
+Ferme de l'Eau de Coco (La)|mh|||157 chemin des Barrières - Bel Air|97411||26w|1ta||dt
+Au Ti Séjour|mh|||176 bis, chemin des Combavas|97411||2dt|1r0||dt
+Ilot (L')|mh|||12, rue des Maldives - L'Ermitage|97434||1qq|yz||dt
+Bangalodge|mh|||176, chemin des Combavas|97411||2d9|1qq||dt
+Villa Manaaki|mh|||23 chemin de la Piscine|97411||2bo|1rp||dt
+Roz'Ali|mh|||205, chemin Romely|97422||1qc|1j8||dt
+Villa Zen (La)|mh|||125 bis, chemin Macé|97411||2br|1p3||dt
+Caz des Orangers (La)|mh|||Chemin des Orangers - 24, impasse Cernot - Sans-Souci|97411||2hh|1vh||dt
+Miellerie de Marla|ac|||Ilet de Marla|97460||1j9|2jr||dt
+Kiaora|mh|||204, rue Saint-Louis|97460||2a9|1ds||dt

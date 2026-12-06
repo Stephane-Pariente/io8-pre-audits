@@ -1,64 +1,65 @@
 @f64122|43.3|-1.7|fr|Biarritz
-Le Talaia Hotel & Spa|h|4|149|1 carrefour d’Hélianthe|64200||1dj|11m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Talaia Hotel & Spa|h|4|149|1 carrefour d’Hélianthe|64200||1dj|11m|
 Hôtel du Palais Biarritz|h|5|142|1 avenue de l’Impératrice|64200||1fw|149
-Hôtel Sofitel Biarritz le Miramar Thalassa Sea & Spa|h|5|126|13 rue Louison Bobet|64200||1g7|14g
+Hôtel Sofitel Biarritz le Miramar Thalassa Sea & Spa|h|5|126|13 rue Louison Bobet|64200||1g7|14g|
 Nemea Appart'hotel Biarritz les Hauts de Milady|rt|4|121|24 avenue de la Milady|64200||1b9|10s
-Résidence le Grand Large|rt|3|118|1 rue Dalbarade|64200||1e7|11g
-Résidence Pierre & Vacances Premium Biarritz Haguna|rt|4|93|17 avenue de la Reine Victoria|64200||1fh|14y
+Résidence le Grand Large|rt|3|118|1 rue Dalbarade|64200||1e7|11g|
+Résidence Pierre & Vacances Premium Biarritz Haguna|rt|4|93|17 avenue de la Reine Victoria|64200||1fh|14y|
 Hôtel Campanile Biarritz|h|3|80|43 boulevard Marcel Dassault|64200||19e|177
 Résidence Mer & Golf Eugénie Biarritz|rt|4|79|54/56 Rue de Madrid|64200||1b4|109
-Hôtel  Jules Verne|h|4|78|2 rue Guy Petit|64200||1dj|140
+Hôtel  Jules Verne|h|4|78|2 rue Guy Petit|64200||1dj|140|
 Sure Hotel By Best Western Biarritz Aéroport|h|3|75|Boulevard Marcel Dassault|64200||18m|16d
-Hôtel Regina Experimental Biarritz|h|5|72|52 avenue de l'Impératrice|64200||1h0|155
+Hôtel Regina Experimental Biarritz|h|5|72|52 avenue de l'Impératrice|64200||1h0|155|
 Hôtel Mercure Biarritz Centre Plaza|h|4|69|10 avenue Edouard VII|64200||1f5|13i
-Hôtel Mercure Président Biarritz Plage|h|4|69|18 Place Georges Clémenceau|64200||1ej|12z
-Grand Tonic Hôtel|h|4|65|58 avenue Edouard VII|64200||1f5|13i
+Hôtel Mercure Président Biarritz Plage|h|4|69|18 Place Georges Clémenceau|64200||1ej|12z|
+Grand Tonic Hôtel|h|4|65|58 avenue Edouard VII|64200||1f5|13i|
 Résidence les Patios d’Eugénie|rt|4|60|30/32 Avenue Reine Victoria|64200||1fg|157
-Best Western Hôtel Kemaris|h|3|49|34/35 avenue du Maréchal Joffre|64200||1d2|129
-Hotel ibis Styles Biarritz Plage|h|3|49|30 AVENUE DE LA MILADY|64200||1ax|10i
+Best Western Hôtel Kemaris|h|3|49|34/35 avenue du Maréchal Joffre|64200||1d2|129|
+Hotel ibis Styles Biarritz Plage|h|3|49|30 AVENUE DE LA MILADY|64200||1ax|10i|
 Hôtel Windsor|h|4|48|11 avenue Édouard VII|64200||1f5|13i
-Surf Club Hotel|h|3|44|19 avenue de la Reine Victoria|64200||1fi|14z
+Surf Club Hotel|h|3|44|19 avenue de la Reine Victoria|64200||1fi|14z|
 Hôtel Florida|h|4|41|3 place Sainte-Eugénie|64200||1em|11r
 Igesa  Hotel Beausejour|h|1|37|8 RUE GASTON LARRE|64200||1ei|11a
-Alfred Hotels 64.03 Biarritz les Halles|h|3|35|18 rue Gambetta|64200||1eg|122
+Alfred Hotels 64.03 Biarritz les Halles|h|3|35|18 rue Gambetta|64200||1eg|122|
 Résidence Biarritz Océan|rt|4|29|10 rue Saint Etienne Ardoin|64200||1e4|13h
-Hôtel de Silhouette|h|4|27|30 rue Gambetta|64200||1eb|120
-Hôtel le Garage Biarritz|h|4|27|50 avenue de l'Impératrice|64200||1gz|156
+Hôtel de Silhouette|h|4|27|30 rue Gambetta|64200||1eb|120|
+Hôtel le Garage Biarritz|h|4|27|50 avenue de l'Impératrice|64200||1gz|156|
 Hôtel Marbella|h|3|27|11 Rue du port vieux|64200||1el|117
-Hôtel Cosmopolitain|h|3|25|1 rue Gambetta|64200||1el|12d
-Hôtel de l'Océan|h|3|25|9 PLACE SAINTE-EUGéNIE|64200||1ep|11q
-Alfred Hotels 64.02 Biarritz Port Vieux|h|3|21|10 rue du Port Vieux|64200||1em|115
-Hôtel la Maison du Lierre|h|3|21|3 avenue du Jardin Public|64200||1e1|12q
-Hotel de la Plage|h|4|20|3 ESPLANADE DU PORT VIEUX|64200||1el|10s
+Hôtel Cosmopolitain|h|3|25|1 rue Gambetta|64200||1el|12d|
+Hôtel de l'Océan|h|3|25|9 PLACE SAINTE-EUGéNIE|64200||1ep|11q|
+Alfred Hotels 64.02 Biarritz Port Vieux|h|3|21|10 rue du Port Vieux|64200||1em|115|
+Hôtel la Maison du Lierre|h|3|21|3 avenue du Jardin Public|64200||1e1|12q|
+Hotel de la Plage|h|4|20|3 ESPLANADE DU PORT VIEUX|64200||1el|10s|
 Hôtel Oxo|h|3|20|38 AVENUE DE VERDUN|64200||1ef|15p
-Hôtel Saint-Julien|h|3|20|20 avenue Carnot|64200||1dr|129
-Hôtel le Café de Paris|h|4|19|5 place Bellevue|64200||1et|12j
+Hôtel Saint-Julien|h|3|20|20 avenue Carnot|64200||1dr|129|
+Hôtel le Café de Paris|h|4|19|5 place Bellevue|64200||1et|12j|
 La Suite Biarritz|h|4|19|5 avenue Edouard VII|64200||1f5|13i
-Maison Atalaye|h|3|19|6 rue des Goélands|64200||1em|11m
-Hôtel Château du Clair de Lune|h|4|18|48 avenue Alan Seeger|64200||15q|176
-Hôtel Edouard Vii|h|3|18|21 avenue Carnot|64200||1ds|128
-Hôtel Palmito|h|3|18|7 Rue du Port Vieux|64200||1ek|11b
-Hôtel Val Flores|h|2|17|48 avenue de la marne|64200||1f2|162
-Hôtel au Bon Coin Biarritz|h|3|16|5 rue de la cité|64200||1em|14h
-Hôtel Parc Mazon|h|2|16|13 avenue du Maréchal JOFFRE|64200||1dd|12a
-Ama Hôtel|h|3|15|8 Rue de la Maison Suisse|64200||1ed|13l
-Hôtel Barnea|h|3|15|13 RUE PEYROLOUBILH|64200||1e7|11p
-Hôtel Barnetche|h|3|15|5 avenue charles floquet|64200||1dz|13z
+Maison Atalaye|h|3|19|6 rue des Goélands|64200||1em|11m|
+Hôtel Château du Clair de Lune|h|4|18|48 avenue Alan Seeger|64200||15q|176|
+Hôtel Edouard Vii|h|3|18|21 avenue Carnot|64200||1ds|128|
+Hôtel Palmito|h|3|18|7 Rue du Port Vieux|64200||1ek|11b|
+Hôtel Val Flores|h|2|17|48 avenue de la marne|64200||1f2|162|
+Hôtel au Bon Coin Biarritz|h|3|16|5 rue de la cité|64200||1em|14h|
+Hôtel Parc Mazon|h|2|16|13 avenue du Maréchal JOFFRE|64200||1dd|12a|
+Ama Hôtel|h|3|15|8 Rue de la Maison Suisse|64200||1ed|13l|
+Hôtel Barnea|h|3|15|13 RUE PEYROLOUBILH|64200||1e7|11p|
+Hôtel Barnetche|h|3|15|5 avenue charles floquet|64200||1dz|13z|
 Hôtel le Saphir|h|2|15|3 rue Gaston Larre|64200||1ei|11e
-Hôtel Maitagaria|h|3|15|34 avenue Carnot|64200||1dq|12q
-Hôtel Villa Koegui Biarritz|h|4|15|7 rue de Gascogne|64200||1e7|13f
-Hôtel les Alizés|h|2|14|13 RUE DU PORT VIEUX|64200||1el|116
+Hôtel Maitagaria|h|3|15|34 avenue Carnot|64200||1dq|12q|
+Hôtel Villa Koegui Biarritz|h|4|15|7 rue de Gascogne|64200||1e7|13f|
+Hôtel les Alizés|h|2|14|13 RUE DU PORT VIEUX|64200||1el|116|
 Hôtel Txutxu-Mutxu|h|3|14|44 avenue de la Marne|64200||1f3|15y
-Hôtel le Saint Charles|h|3|13|47 Avenue de la reine Victoria|64200||1fi|15x
-Hôtel Saint James|h|2|13|1 Rue des Halles|64200||1ed|124
-Hôtel le Gamaritz|h|3|12|5 rue perspective côte des Basques|64200||1eh|115
-Hôtel Biarritz Atlantique|h|3|10|2 rue Francis Jammes|64200||194|150
-Hôtel Mirano|h|3|9|11 avenue Pasteur|64200||1cg|14x
-Hôtel Roc Seven Biarritz|h|4|9|14 rue du Port Vieux|64200||1em|112
-Beaumanoir Small Luxury Boutique Hotel|h|5|8|10 avenue de Tamamès|64200||1dg|188
+Hôtel le Saint Charles|h|3|13|47 Avenue de la reine Victoria|64200||1fi|15x|
+Hôtel Saint James|h|2|13|1 Rue des Halles|64200||1ed|124|
+Hôtel le Gamaritz|h|3|12|5 rue perspective côte des Basques|64200||1eh|115|
+Hôtel Biarritz Atlantique|h|3|10|2 rue Francis Jammes|64200||194|150|
+Hôtel Mirano|h|3|9|11 avenue Pasteur|64200||1cg|14x|
+Hôtel Roc Seven Biarritz|h|4|9|14 rue du Port Vieux|64200||1em|112|
+Beaumanoir Small Luxury Boutique Hotel|h|5|8|10 avenue de Tamamès|64200||1dg|188|
 Hôtel Maison Resaurie|h|2|8|46 Avenue de l'Imperatrice|64200||1gu|151
 Hôtel Maison Garnier|h|3|7|29 rue Gambetta|64200||1e4|11y
-Sure Hotel|h||75||64200||1br|19x|o
+Sure Hotel|h|3|75||64200||1br|19x|o
 Les Baigneuses|h||12||64200||1em|112|o
 Agri Eder|h|||Rue Peyroloubilh 13|64200||1e7|11q|o
 Campanile|h|3|||64200||1ad|18f|o
@@ -76,3 +77,24 @@ Biarritz Camping|cp|4||28 rue d'Harcet|64200||191|10y|m
 Odalys les Villas Milady|ap|||Avenue de Bidart|64200||19e|zs|mo
 Sisi|ap||||64200||1fd|166|mo
 Village de Vacances Vtf le Domaine de Françon|vv|3||81 rue de Salon|64200||197|130|m
+Hôtel Windsor|h|4||Grande Plage|64200||1fh|13s||dt
+Résidence le Carlina Lodge|vv|||Boulevard du Prince de Galles|64200||1dq|113||dt
+La Rotonde|h|||1 avenue de l'Impératrice|64200||1fw|13y||dt
+Hôtel du Palais part of the Unbound Collection by Hyatt|h|5||1 avenue de l'Impératrice|64200||1fw|140||dt
+Le Sunset|h|||1 avenue de l'Impératrice|64200||1fw|13y||dt
+La Terrasse|h|||1 avenue de l'Impératrice|64200||1fw|13y||dt
+Le Salon|h|||1 avenue de l'Impératrice|64200||1fw|13y||dt
+Hôtel la Suite|h|4||5 avenue Édouard VII|64200||1f0|139||dt
+Résidence Biarritz Océan|vv|4||10 rue Etienne Ardoin|64200||1dj|13m||dt
+Urban Style Hôtel le Relais|h|3||44 avenue de la Marne|64200||1f3|15x||dt
+Restaurant Le Ponton|h|||30 avenue de la Milady|64200||1b2|10c||dt
+Hôtel-Restaurant Campanile Biarritz|h|3||43 rue Chapelet - Bld Marcel Dassault|64200||18j|16c||dt
+Haritzaga|mh|||3 Rue de Mérin|64200||16t|16g||dt
+Biarritz Surf Lodge|mh|||102 Rue Pierre de Chevigné|64200||1aj|10k||dt
+LMB Restaurant|h|||La Maison Biarrote 58 avenue edouard VII|64200||1fd|13r||dt
+La Petite Plage|h|||1 Carrefour Hélianthe|64200||1di|11o||dt
+Résidence Victoria Surf / Victoria Location|vv|||21 ter avenue Edouard VII|64200||1fb|13n||dt
+Villa Sanchis|mh|||18 Rue Ambroise Paré|64200||1dv|14w||dt
+Café de la Place|h|||9 place Sainte Eugénie|64200||1ep|11o||dt
+Hôtel Première Classe Biarritz|h|||Boulevard Marcel Dassault - RN10|64200||19y|18n||dt
+Le Restaurant du Garage|h|||50 Avenue de l'Impératrice|64200||1gy|153||dt

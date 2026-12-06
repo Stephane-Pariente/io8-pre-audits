@@ -1,3 +1,10 @@
 @f71149|46.7|4.4|fr|Couches
-Hôtel des Trois Maures|h|3|36|4 place de la république|71490||1aw|1c4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Trois Maures|h|3|36|4 place de la république|71490||1aw|1c4|
 Domaine Park & Grill|cp|1||39 rue de la Varenne|71490||1d0|18a|m
+Château de Couches|mh|||Château de Couches, RD 978|71490||190|1fh||dt
+La Maison 1680|mh|||19 Rue des Gobillots|71490||1d1|1b9||dt
+Chambres d'hôtes du Domaine Les Bertrands|mh|||6 Route de Chalencey|71490||1a2|1dt||dt
+La Maison des Templiers|mh|||24 Rue Saint-Nicolas|71490||1aj|1dc||dt
+Maison d'hôtes "Tourenne"|mh|||8 rue du Clos du Lavoir - Origny|71490||16x|1cp||dt
+Chambre d'Hôtes "Au cœur d'Origny"|mh|||Origny 2 Rue du Champ Dessus|71490||16y|1bp||dt

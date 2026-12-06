@@ -1,8 +1,12 @@
 @f77307|48.7|2.6|fr|Montévrain
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Moxy Paris Val d'Europe|h|3|238|2 avenue de l'Europe|77144||175|1b0
-Résidence Residhome Val d'Europe|rt|4|188|3 place Jean Monnet|77144||172|1bg
+Résidence Residhome Val d'Europe|rt|4|188|3 place Jean Monnet|77144||172|1bg|
 Résidence du Parc - Espace 2 Vacances|rt|3|153|2 rue Edouard Buffard|77144||1aa|18o
-Hôtel ibis Marne la Vallée Val d'Europe|h|3|100|2 place Jean Monnet|77144||16x|1bh
+Hôtel ibis Marne la Vallée Val d'Europe|h|3|100|2 place Jean Monnet|77144||16x|1bh|
 Hôtel ibis Budget Marne la Vallée Val d'Europe|h|2|70|6 rue de la Gare|77144||16w|1bj
 Hôtel la Coudraie|h|3|20|Chemin de Quincangrogne|77144||1ej|11n
 My Suite Village|mh||||77144||1a1|17t|o
+Moxy Paris Val d'Europe|h|3||2 avenue de l'Europe|77144||16s|1aa||dt
+La Coudraie|h|3||Chemin de Quincangrogne|77144||1ed|12u||dt
+Résidence du Parc Val d'Europe|vv|||2 rue Edouard Buffard|77144||1a8|18l||dt

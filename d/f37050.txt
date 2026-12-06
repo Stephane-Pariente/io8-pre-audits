@@ -1,16 +1,19 @@
 @f37050|47.2|0.5|fr|Chambray-lès-Tours
-Hôtel Première Classe Tours Sud Chambray les Tours|h|1|83|36 rue de Joué|37170||12k|1l9
-Hôtel ibis Styles Tours Sud|h|3|81|18 rue Michael Faraday|37170||11m|1j7
-Hôtel ibis Tours Sud|h|3|77|10 rue Mickael Faraday|37170||11l|1je
-Hôtel Kyriad Direct Tours Sud Chambray Lès Tours|h|2|61|137 avenue du Grand Sud|37170||11q|1l2
-Hôtel Mister Bed Tours|h|1|57|25 Etienne Cosson|37170||zr|1ju
-Hôtel Kyriad Tours Sud Chambray Lès Tours|h|3|54|38 rue de la Berchottière|37170||12c|1li
-Hôtel Campanile Tours Sud Chambray les Tours|h|3|53|38 Rue de la berchottière|37170||12c|1li
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Tours Sud Chambray les Tours|h|1|83|36 rue de Joué|37170||12k|1l9|
+Hôtel ibis Styles Tours Sud|h|3|81|18 rue Michael Faraday|37170||11m|1j7|
+Hôtel ibis Tours Sud|h|3|77|10 rue Mickael Faraday|37170||11l|1je|
+Hôtel Kyriad Direct Tours Sud Chambray Lès Tours|h|2|61|137 avenue du Grand Sud|37170||11q|1l2|
+Hôtel Mister Bed Tours|h|1|57|25 Etienne Cosson|37170||zr|1ju|
+Hôtel Kyriad Tours Sud Chambray Lès Tours|h|3|54|38 rue de la Berchottière|37170||12c|1li|
+Hôtel Campanile Tours Sud Chambray les Tours|h|3|53|38 Rue de la berchottière|37170||12c|1li|
 Sure Hotel Tours Sud By Best Western.|h|3|50|2 mail de la Papoterie|37170||124|1tr
-Hôtel ibis Budget Tours Sud|h|2|46|18 Rue Michael Faraday|37170||11m|1j7
+Hôtel ibis Budget Tours Sud|h|2|46|18 Rue Michael Faraday|37170||11m|1j7|
 Brit Hotel Essentiel|h|2|44|254 Avenue du Grand Sud|37170||ze|1lj
 The Originals Hôtel City Le Garden Tours Sud|h|3|51||37170||124|1tp|o
 Fasthôtel Tours Sud|h|||Rue Etienne Cosson 27|37170||zr|1jp|o
 Hôtel Balladins|h||||37170||ze|1li|o
 Résidence « Les studios bleus »|h|||48|37170||zo|1jd|o
 Val de Loire Tourisme|h||||37170||131|1qp|o
+Sure Hotel by Best Western Tours Sud|h|3||2 mail La Papoterie|37170||119|1oz||dt
+Brit Hôtel Essentiel Tours Sud|h|2||254 avenue du Grand Sud|37170||119|1oz||dt

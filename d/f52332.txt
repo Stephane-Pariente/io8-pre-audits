@@ -1,3 +1,6 @@
 @f52332|47.8|5.3|fr|Val-de-Meuse
-Hotel Arcombelle|h|2|23|25 Avenue de Lierneux|52140||1ju|1gh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Arcombelle|h|2|23|25 Avenue de Lierneux|52140||1ju|1gh|
 Hotel Maas|h|3|12|18 Route d’Avrecourt|52140||1hn|1nw
+Hôtel Maas|h|3||18, route d'Avrecourt|52140||1h4|1n2||dt
+Camping de mon village de Val-de-Meuse, le Château|cp|||24, Rue Hubert Collot|52140||1jr|1ih||dt

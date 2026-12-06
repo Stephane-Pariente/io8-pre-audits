@@ -1,9 +1,12 @@
 @f01173|46.2|5.9|fr|Gex
-Résidence Séjours & Affaires les Rives du Leman|rt|2|98|125 avenue de la Belle Ferme|01170||10p|19s
-Hôtel du Grand Parc|h|3|40|333 avenue de la gare|01170||10t|18m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Séjours & Affaires les Rives du Leman|rt|2|98|125 avenue de la Belle Ferme|01170||10p|19s|
+Hôtel du Grand Parc|h|3|40|333 avenue de la gare|01170||10t|18m|
 Hôtel la Petite Chaumière|h|2|31|La Vieille Faucille, Mijoux|01170|||
 Hôtel la Mainaz|h|4|21|Route du col de la Faucille|01170||1ar|wp
 Fasthotel Genève Gex|h||||01170||x3|18o|o
 La Couronne|h||||01170||1aw|x9|o
 Pré Richard|mh||||01170||15p|1cd|o
 Camping des Genêts|cp|3||400 avenue des Alpes|01170||11d|1am|m
+Hôtel la Petite Chaumière|h|2||Col de la Faucille|01170||1aj|vy||dt
+Hôtel La Mainaz - Col de la Faucille|h|4||Route de la Faucille D1005|01170||19b|yq||dt

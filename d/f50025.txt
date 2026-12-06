@@ -1,9 +1,17 @@
 @f50025|48.5|-1.5|fr|Avranches
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Altos Hôtel & Spa|h|3|29|37 Boulevard du Luxembourg|50300||1cw|14c
-Hôtel de la Croix d'Or|h|3|27|83 Rue de la Constitution|50300||1er|13r
+Hôtel de la Croix d'Or|h|3|27|83 Rue de la Constitution|50300||1er|13r|
 Hotel Patton|h|2|22|93 RUE DE LA CONSTITUTION|50300||1er|13q
 Chambre Granville|mh||||50300||1ey|16y|o
 Domaine de la Pivette|h||||50300||1ey|16z|o
 Hotel de Normandie|mh||||50300||1g7|11a|o
 Kota Saint-Malo|mh||||50300||1ex|171|o
 Pod Avranches|mh||||50300||1ew|170|o
+Gîtes de France G333189 : Le Quesnoy|mh|3||4 le Quesnoy|50300||1b9|14o||dt
+Hôtel Patton|h|2||93 rue de la Constitution|50300||1en|13x||dt
+Chambres d'hôtes > Le Nid du Franc|mh|||13 rue du Franc|50300||1ec|11n||dt
+Chambre d'hôtes|mh|||SAINT-MARTIN-DES-CHAMPS 33 boulevard du Luxembourg|50300||1d0|14b||dt
+Hébergement de groupe > Pavillon Elie|ac|||9 rue Bremesnil|50300||1fp|13o||dt
+Chambres d'hôtes > Aquarelle|mh|||3 bis rue Paul Primaux|50300||1ey|11t||dt
+Chambres d'hôtes > La Sée|mh|||7 rue Saint-Étienne|50300||1j2|16s||dt

@@ -1,35 +1,36 @@
 @f73227|45.2|6.4|fr|Courchevel
-Lake Hotel Courchevel 1850|h|4|127|410 rue du jardin alpin|73120||1lu|1s9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Lake Hotel Courchevel 1850|h|4|127|410 rue du jardin alpin|73120||1lu|1s9|
 Hôtel Fahrenheit Seven Courchevel|h|4|86|Rue du Marquis|73120||1oh|1y8
 Hôtel le Lana|h|5|85|Route de Bellecôte|73120||1mu|1tw
 Hôtel le Courcheneige|h|4|84|775 rue de Nogentil|73120||1l8|1tk
 Hôtel le Palace des Neiges|h|5|81|Le Jardin Alpin|73120||1lx|1sy
 Hôtel Spa le Montana|h|3|70|Télécabines de La Tania|73120||1sj|1lt
 New Solarium|h|4|68|Quartier Jardin Alpin|73120||1lx|1sy
-Hôtel Annapurna|h|5|67|734 Route de l’Altiport|73120||1jy|1tz
+Hôtel Annapurna|h|5|67|734 Route de l’Altiport|73120||1jy|1tz|
 Résidence Écrin Blanc|rt|4|67|1380 route des Eaux Vives|73120||1ny|1wf
 Hôtel Alpes Hotel du Pralong|h|5|64|Route de l'Altiport|73120||1jr|1to
-Hôtel le Carlina|h|5|61|180 rue de Bellecote|73120||1na|1td
-Hôtel Écrin Blanc Courchevel|h|4|60|1380 route des Eaux Vives|73120||1ny|1wf
+Hôtel le Carlina|h|5|61|180 rue de Bellecote|73120||1na|1td|
+Hôtel Écrin Blanc Courchevel|h|4|60|1380 route des Eaux Vives|73120||1ny|1wf|
 L'apogée Courchevel|h|5|56|Rue du jardin alpin|73120||1lx|1sy
 Hôtel Rosewood Courchevel le Jardin Alpin|h|5|51|38 sentier du jardin alpin|73120||1mi|1t8
 Hôtel les Airelles|h|5|48|Jardin Alpin|73120||1lx|1sy
 Crystal Hôtel Courchevel|h|3|44|ROUTE DE L'ALTIPORT|73120||1jr|1to
 Hôtel le Portetta|h|4|44|Rue des Marquis|73120||1of|1yc
-Hôtel Fouquet's Courchevel|h|5|42|422 rue de Bellecôte|73120||1my|1tt
+Hôtel Fouquet's Courchevel|h|5|42|422 rue de Bellecôte|73120||1my|1tt|
 Hôtel le Chabichou|h|5|41|RUE DES CHENUS|73120||1o2|1rj
 Hôtel les Sherpas|h|4|39|779 rue du jardin alpin|73120||1ln|1sz
-Le K2 Palace|h|5|39|238 rue des Clarines|73120||1my|1uc
+Le K2 Palace|h|5|39|238 rue des Clarines|73120||1my|1uc|
 Résidence Pierre & Vacances Premium les Chalets du Forum|rt|4|38|1 rue du Plantret|73120||1nt|1se
-Cheval Blanc Courchevel|h|5|36|Le Jardin Alpin|73120||1lx|1sy
-Hôtel la Sivolière|h|5|35|444 rue des Chenus|73120||1o6|1rc
+Cheval Blanc Courchevel|h|5|36|Le Jardin Alpin|73120||1lx|1sy|
+Hôtel la Sivolière|h|5|35|444 rue des Chenus|73120||1o6|1rc|
 Le Grand Hôtel de Courchevel|h|5|34|Rue Park City|73120||1ns|1sa
 Hôtel Blanche Neige|h|3|33|Lieu-Dit 1650|73120|||
 Le K2 Altitude|h|5|32|356 Route de l'Altiport|73120||1kb|1u4
 Hôtel des Trois Vallées|h|4|31|286 rue Park city|73120||1ns|1s4
-Hôtel les Peupliers|h|4|31|119 RUE DU LAC|73120||1sg|1po
+Hôtel les Peupliers|h|4|31|119 RUE DU LAC|73120||1sg|1po|
 Hôtel les Flocons|h|3|30|Rue des Rois|73120||1pt|1v9
-Hôtel de la Loze|h|4|29|112 Rue Park City|73120||1no|1sc
+Hôtel de la Loze|h|4|29|112 Rue Park City|73120||1no|1sc|
 Hôtel Aman le Mélézin|h|5|28|310 rue de Bellecôte|73120||1n5|1tn
 Hôtel Courchevel Olympic|h|2|27|Rue des tovets|73120||1nv|1tm
 Hôtel Edelweiss|h|3|27|Place du Marquis|73120||1oh|1y8
@@ -39,7 +40,7 @@ Hôtel le K2 Djola|h|4|24|79 Rue de Plantret|73120||1o0|1sc
 Hôtel le Saint Roch|h|5|24|Route de Bellecote|73120||1mu|1tw
 Hôtel les Monts Charvin|h|3|19|94 rue des Verdons, Courchevel 1850|73120||1ih|1p6
 Snow Lodge Hôtel|h|5|19|269 rue de Bellecôte|73120||1na|1to
-Hôtel Manali Lodge|h|5|18|234 rue de la Rosière|73120||1ob|1yt
+Hôtel Manali Lodge|h|5|18|234 rue de la Rosière|73120||1ob|1yt|
 Hôtel les Suites de la Potinière|h|5|17|Rue de Plantret|73120||1oa|1se
 Résidence le Britania|rt|3|17|59 esplanade, des tornets|73120||1sg|1i0
 Hôtel le Saint-Joseph|h|5|16|Rue Park City|73120||1ns|1sa
@@ -63,3 +64,10 @@ Les 3 Vaches - Mise au Green|ap|||Rue de l'Aiguille du Fruit|73120||1o6|1xr|mo
 Pyramides|ch||||73120||1oz|1y1|mo
 Village Club Miléade de Courchevel|vv|3||Route du belvédère|73120||1mn|1zs|m
 Village de Vacances Lorraine Savoie|vv|2||245 rue des Gravelles|73120||1ou|1w5|m
+Airelles Courchevel - Les Airelles|h|5||Courchevel 1850 Le Jardin Alpin|73120||1m8|1sx||dt
+Les Suites de la Potiniere|h|5||Courchevel 1850 31 rue du Plantret|73120||1nu|1sf||dt
+Les Monts Charvin|h|3||Courchevel 1850 94, rue des Verdons|73120||1nv|1tb||dt
+Hôtel Le Chabichou|h|5||Courchevel 1850 90 Route des Chenus Quartier les Chenus|73120||1o0|1rz||dt
+Le Montana|h|3||Centre station Courchevel La Tania|73120||1sf|1ii||dt
+Bourbon Hôtel|h|5||286 R de Park-City|73120||1ns|1s4||dt
+Village club*** Miléade à Courchevel|vv|||Courchevel Moriond 951 Route du Belvédère|73120||1n6|1zp||dt

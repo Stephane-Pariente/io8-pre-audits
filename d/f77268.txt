@@ -1,11 +1,14 @@
 @f77268|48.7|2.7|fr|Magny-le-Hongre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Disneyland Paris|h|2|400|60 avenue de la Fosse des Pressoirs|77700||1d7|ti
-Hôtel Dream Castle|h|4|399|40 avenue de la Fosse des Pressoirs|77700||1cf|t2
+Hôtel Dream Castle|h|4|399|40 avenue de la Fosse des Pressoirs|77700||1cf|t2|
 Hôtel Magic Circus Paris II|h|4|396|20 avenue de la Fosse des Pressoirs|77700||1bl|tl
 Hôtel Explorers|h|3|390|50 avenue de la fosse des pressoirs|77700||1cy|tc
-Hôtel Campanile Val de France|h|3|300|10 Avenue De la fosse des pressoirs|77700||1bb|u8
-Hôtel Crowne Plaza Paris Marne la Vallée|h|4|250|40 allée de la Mare Houleuse|77700||177|u1
-Grand Magic Hotel|h||396|Avenue de la Fosse des Pressoirs 20|77703||1bs|u2|o
+Hôtel Campanile Val de France|h|3|300|10 Avenue De la fosse des pressoirs|77700||1bb|u8|
+Hôtel Crowne Plaza Paris Marne la Vallée|h|4|250|40 allée de la Mare Houleuse|77700||177|u1|
+Grand Magic Hotel|h|4|396|Avenue de la Fosse des Pressoirs 20|77703||1bs|u2|o
 B&B Hôtel Val de France|h|||Avenue de la Fosse des Pressoirs 60|77700||1d6|uj|o
 Hôtel Adagio Access Marne-la-Vallée Magny Le Hongre|h|||Rue de la Clé des Champs 5|77700||1aj|wb|o
 Radisson Blu Golf Hotel|h|||Allée de La Mare Houleuse 40|77700||171|u1|o
+Hôtel Explorers|h|3||50 avenue de la Fosse des Pressoirs|77700||1cw|tx||dt
+B&B HOTEL|h|2||60 avenue de la Fosse des Pressoirs|77700||1d9|ua||dt

@@ -1,6 +1,11 @@
 @f29225|47.8|-4.5|fr|Pouldreuzic
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Breiz Armor|h|3|30|Plage de Penhors|29710||13h|rx
-Le Capricorne|h|2|10|15 rue de Pont L'Abbé|29710||16s|131
+Le Capricorne|h|2|10|15 rue de Pont L'Abbé|29710||16s|131|
 keruguel|mh||||29710||19k|x4|o
 Camping du Littoral|cp|3||Penhors|29710||12q|sm|m
 Camping les Peupliers|cp|3||Lieu-dit Logan|29710||19u|10t|m
+Camping Les Peupliers|cp|3||5 chemin de Logan|29710||1ak|110||dt
+Hôtel - Restaurant Breiz Armor|h|3||D40 25 Rue du Port|29710||12j|rr||dt
+Camping du Littoral|cp|3||Penhors|29710||131|t5||dt
+MAISON D'HÔTES LES BULLES BLEUES|mh|||Lababan 7 Rue de Ty Corn|29710||185|wu||dt

@@ -1,7 +1,13 @@
 @f46251|44.7|1.7|fr|Saint-Céré
-Hôtel du Touring|h|2|28|10 Place de la République|46400||183|1ha
-Hôtel le Victor Hugo|h|2|16|7 avenue des maquis|46400||17w|1ht
-Grand Hôtel Maury|h|2|11|9 Place de la République|46400||185|1ha
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Touring|h|2|28|10 Place de la République|46400||183|1ha|
+Hôtel le Victor Hugo|h|2|16|7 avenue des maquis|46400||17w|1ht|
+Grand Hôtel Maury|h|2|11|9 Place de la République|46400||185|1ha|
 Hôtel de France|h|||Avenue François de Maynard 135|46400||18a|1hy|o
 Camping le Soulhol|cp|3||Quai Auguste Salesses|46400||17s|1iq|m
 Gîte de Trezagou|ch||||46400||173|1nn|mo
+Restaurant Le Murmure|h|||7, Avenue des Maquis|46400||17w|1ht||dt
+Villa Ric|mh|||1042 route de Leyme|46400||149|1kp||dt
+Les Deux Angelots|mh|||105, avenue Canet Mazet|46400||169|1hu||dt
+SEBERA BISSERBE Anne-Marie|mh|||20 Avenue du Docteur Roux|46400||197|1gj||dt
+L'Olié|mh|||20 Avenue du Docteur Roux|46400||196|1gk||dt

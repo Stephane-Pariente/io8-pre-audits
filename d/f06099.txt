@@ -1,5 +1,8 @@
 @f06099|43.8|6.7|fr|Puget-Théniers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Alizes|h|3|16|11 avenue Alexandre Barety|06260||16v|1g7
 Appartement meublé - 3 pièces|ap||3|Rue Papon 11|06260||17e|1hs|mo
 Studio meublé location saisonière|ap||1|Rue Papon 11|06260||17e|1hs|mo
 Camping Lou Gourdan|cp|3||Avenue Bischoffsheim|06260||16i|1jz|m
+Hôtel Les Alizés|h|3||11 rue Alexandre Barety RD 6202|06260||172|1h0||dt
+Camping Lou Gourdan|cp|3||Avenue Bischoffsheim|06260||17f|1ie||dt

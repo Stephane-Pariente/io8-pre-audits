@@ -1,4 +1,7 @@
 @f71392|46.5|4.5|fr|Saint-Boil
-Hôtel du Cheval Blanc|h||||71390||17b|1f2|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Cheval Blanc|h|3|||71390||17b|1f2|o
 Camping du Moulin de Collonge|cp|4||Moulin de Collonge|71390||14m|1hx|m
 Gîte Céladon|ch|2|||71390||173|1ji|mo
+Les Vignes Derrière|mh|||Etiveau - 4 Rue des Valles|71390||11w|1gv||dt
+Le Chaumois|mh|||6 Quartier Mata|71390||13j|1l4||dt

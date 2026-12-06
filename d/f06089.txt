@@ -1,4 +1,7 @@
 @f06089|43.5|6.9|fr|Opio
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Château de la Bégude|h|4|39|Route de Roquefort les Pins|06650||18u|11c
 Camping l'Orée d'Azur|cp|4||18 route de Cannes|06650||18h|pd|m
 Village de Vacances Club Med Opio en Provence|vv|4||21 CHEMIN DE TOURREVISTE DOMAINE DE LA TOUR|06650||16h|q5|m
+Camping L'Orée d’Azur|cp|4||18 Route de Cannes|06650||181|pe||dt
+Château de la Bégude|h|4||Route de Roquefort les Pins|06650||16j|zp||dt

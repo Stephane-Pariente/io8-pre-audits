@@ -1,3 +1,6 @@
 @f64085|42.9|-0.7|fr|Aydius
-Auberge des Isards|h|3|6|3 chemin de l'Auberge|64490||sa|17l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge des Isards|h|3|6|3 chemin de l'Auberge|64490||sa|17l|
 Gîte de Lanset|mh||||64490||rn|18u|o
+Gacyto|mh|||Village|64490||se|17s||dt
+La chambre d'hôte du Bergon|mh|||Chemin de Lalanne|64490||ro|18t||dt

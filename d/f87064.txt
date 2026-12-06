@@ -1,3 +1,9 @@
 @f87064|45.6|1.6|fr|Eymoutiers
-Hôtel le Relais du Haut Limousin|h|2|9|2 boulevard Karl Marx|87120||12q|13j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais du Haut Limousin|h|2|9|2 boulevard Karl Marx|87120||12q|13j|
 Camping Junora|cp|1||Route de la gare de la Varache 1|87120||15l|pj|m
+TERRE INDIGO|mh|||Peyrassou|87120||vc|18u||dt
+Chambre d’hôtes Référence Le Petit Papillon|mh|||Bussy-Varache 20 route de la Vienne|87120||14c|s1||dt
+Les Cerisiers|mh|||14 rue Pierre et Marie Curie|87120||122|13x||dt
+Camping municipal|cp|||Château Saint Pierre|87120||10j|16g||dt
+Chambre d'hôtes la Tour d'Ayen|mh|||8 rue du Puy d'Ayen|87120||121|13p||dt

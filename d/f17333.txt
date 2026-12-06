@@ -1,8 +1,9 @@
 @f17333|45.4|-1.2|fr|Saint-Georges-de-Didonne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Océan Vacances|h|2|25|63 allée des Bruyères|17110||1f0|1pa
-Hôtel le Printemps|h|2|22|7 avenue Eugène Pelletan|17110||1jw|1ix
+Hôtel le Printemps|h|2|22|7 avenue Eugène Pelletan|17110||1jw|1ix|
 Hôtel Colinette|h|2|17|16 avenue de la Grande Plage|17110||1mt|1ho
-Hôtel le Crist'al|h|3|11|11 place Michelet|17110||1k2|1jq
+Hôtel le Crist'al|h|3|11|11 place Michelet|17110||1k2|1jq|
 Auberge le Chata|h||||17110||1kq|1n8|o
 Les Bégonias|h|||Place Michelet 11|17110||1k2|1jq|o
 Villa Louizanne|mh||||17110||1kv|1lh|o
@@ -36,3 +37,4 @@ Village Vacances du Cce Air France|vv|3||25 rue des cottages|17110||1mq|1l0|m
 Village de Vaacances Igesa Saint-Georges-De-Didonne|vv|3||39 AV PAUL ROULLET|17110||1dq|1n9|m
 Village de Vacances Océan Vacances le Domaine de la Forêt de Suzac|vv|2||63 allée des Bruyères|17110||1f0|1pa|m
 Village de Vacances les Buissonnets|vv|3||43/44 avenue de Suzac|17110||1gf|1ni|m
+Hôtel Océan Vacances|h|2||63 allée des Bruyères|17110||1ev|1pz||dt

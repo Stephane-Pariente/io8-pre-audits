@@ -1,4 +1,5 @@
 @f17161|46.0|-1.5|fr|La Flotte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Richelieu|h|5|38|44 avenue de la Plage|17630||1fw|1ep
 Hôtel la Galiote|h|3|21|7 rue du 8 mai 1945|17630||1f4|1bu
 Hôtel le Français|h|3|21|1 cours félix faure|17630||1g6|1ct
@@ -360,3 +361,6 @@ Le Moulin|ch|||Cours Eugène Chauffour 17|17630||1gw|1bj|mo
 Le Pavillon|ch|||Cours Eugène Chauffour 13|17630||1gu|1bk|mo
 Le Phare|ch|||Cours Eugène Chauffour 13|17630||1gv|1bl|mo
 Églantine|ch|||Clos de l'Airmorin 15a|17630||1fe|1cf|mo
+Camping L'Île Blanche|cp|4||9 chemin des Bardonnières|17630||1go|15q||dt
+Camping Homair - La Grainetière|cp|5||Chemin des Essarts Route de Saint-Martin|17630||1g7|174||dt
+Camping Les Peupliers|cp|4||Route de Rivedoux|17630||1f2|1hb||dt

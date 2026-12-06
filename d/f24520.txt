@@ -1,25 +1,26 @@
 @f24520|44.7|1.1|fr|Sarlat-la-Canéda
-Résidence Odalys les Côteaux de Sarlat|rt|4|101|462 chemin La Vigne du Foussat|24200||1ij|zy
-Hôtel ibis Sarlat Centre|h|3|69|8 rue Gabriel Tarde|24200||1ec|w3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys les Côteaux de Sarlat|rt|4|101|462 chemin La Vigne du Foussat|24200||1ij|zy|
+Hôtel ibis Sarlat Centre|h|3|69|8 rue Gabriel Tarde|24200||1ec|w3|
 Au Grand Hôtel de Sarlat|h|4|48|95 avenue de Selves|24200||1io|vk
-Sure Hôtel By Best Western Sarlat|h|3|46|Avenue de la Dordogne|24200||1cl|v6
+Sure Hôtel By Best Western Sarlat|h|3|46|Avenue de la Dordogne|24200||1cl|v6|
 Hôtel Albizia|h|2|45|Prentegarde Nord|24200||1dt|wy
 Hôtel la Hoirie|h|3|43|RUE JACQUES ANQUETIL|24200||1b2|zx
-Hôtel Plaza Madeleine|h|4|42|1 place Petite Rigaudie|24200||1h6|vy
-Hôtel le Renoir|h|3|36|2 rue Abbé SURGIER|24200||1ff|wi
+Hôtel Plaza Madeleine|h|4|42|1 place Petite Rigaudie|24200||1h6|vy|
+Hôtel le Renoir|h|3|36|2 rue Abbé SURGIER|24200||1ff|wi|
 Hôtel Restaurant le Meysset|h|3|30|62 Route D'Argentouleau|24200||1ix|ss
-Hôtel Montaigne|h|3|28|2 place Pasteur|24200||1fp|wk
-Hôtel la Couleuvrine|h|3|26|1 place de la Bouquerie|24200||1gx|wv
+Hôtel Montaigne|h|3|28|2 place Pasteur|24200||1fp|wk|
+Hôtel la Couleuvrine|h|3|26|1 place de la Bouquerie|24200||1gx|wv|
 Hôtel Saint-Albert|h|3|26|Place pasteur|24200||1fr|wj
 Hôtel la Verperie|h|3|24|14 allée des acacias|24200||1ip|uj
-Hôtel le Mas de Castel|h|3|19|Route de Sudalissant|24200||191|z1
-Hôtel le Mas Del Pechs|h|3|18|10 Route des Pechs|24200||1fi|104
-Hôtel des Récollets|h|2|16|4 rue Jean-Jacques Rousseau|24200||1gr|w0
+Hôtel le Mas de Castel|h|3|19|Route de Sudalissant|24200||191|z1|
+Hôtel le Mas Del Pechs|h|3|18|10 Route des Pechs|24200||1fi|104|
+Hôtel des Récollets|h|2|16|4 rue Jean-Jacques Rousseau|24200||1gr|w0|
 Hötel Bon Encontre|h|3|13|22 CHEMIN DE CANTELAURIOL|24200||1h3|ym
 Hôtel la Pagézie|h|3|11|Route de Temniac|24200||1la|xv
 Hôtel la Maison des Peyrat|h|3|10|270 chemin Marcel Deviers|24200||1gx|yw
-Hôtel le Madrigal|h|2|9|50 avenue de Selves|24200||1ia|vr
-Hôtel le Petit Manoir|h|4|9|3 passage Emmanuel Payen|24200||1gu|w7
+Hôtel le Madrigal|h|2|9|50 avenue de Selves|24200||1ia|vr|
+Hôtel le Petit Manoir|h|4|9|3 passage Emmanuel Payen|24200||1gu|w7|
 La Pivoine|mh||1|Rue Montaigne 1|24200||1gj|wi|o
 Hôtel Meysset|h||||24200||1jq|sn|o
 Hôtel altica Sarlat|h|2||24|24200||1ct|v5|o
@@ -31,7 +32,7 @@ Le Casse Noix|mh||||24200||1ff|vi|o
 Les bories in thé city|mh||||24200||1fq|wb|o
 M.C Caminade|mh|||Coste Vert|24200||1aj|16v|o
 Sarlat|h|3||10|24200||1fk|103|o
-Villa des consuls|h|||3|24200||1gt|w2|o
+Villa des consuls|ap|||3|24200||1gt|w2|o
 Camping Domaine de Loisirs le Montant|cp|4||Le Montant|24200||1hx|yj|m
 Camping Huttopia Sarlat|cp|4||Route de la croix d'Allon|24200||1ii|zo|m
 Camping le Caminel|cp|3||Route de Caminel|24200||1o7|yr|m
@@ -41,3 +42,54 @@ Loft Montaigne|ap|||1|24200||1gk|wp|mo
 Prl les Chalets d'Argentouleau|pr|3||2 route d'Argentouleau|24200||1ix|ss|m
 Prl les Chalets du Perigord|pr|3||150 allée de la Chenaie|24200||1ei|zo|m
 Sarlat Catalina|ap|||Rue d'Albusse 1|24200||1gp|wp|mo
+Hôtel-restaurant La Hoirie|h|3||Rue Jacques Anquetil|24200||1ar|zm||dt
+Abbys hôtel|h|2||Lieu-dit Vialard ZAE du Périgord Noir|24200||19p|16p||dt
+Hôtel Bon Encontre|h|3||22 chemin de CANTELAURIOL|24200||1h1|wl||dt
+Au Grand Hôtel de Sarlat|h|4||93 avenue de Selves|24200||1i7|vw||dt
+Hôtel NAÂD|h|3||48 avenue Gambetta|24200||1ha|w0||dt
+Hôtel Le Compostelle|h|3||66 avenue de Selves|24200||1i3|vu||dt
+Huttopia Sarlat|cp|4||Rue Jean Gabin|24200||1hs|zj||dt
+Hostellerie La Verperie|h|3||15 Allée des Acacias|24200||1hw|uj||dt
+Domaine de Loisirs Le Montant|cp|4||Négrelat|24200||19s|oi||dt
+Chambres d'hôtes Chalet des Contries|mh|||Temniac Chemin des Contries|24200||1o7|we||dt
+Au Clos de Mathilde|mh|||263 Impasse de la Source|24200||1eu|10j||dt
+Les chalets d'Argentouleau|pr|3||2 route d'Argentouleau|24200||1hz|t6||dt
+Chambres d'hôtes O'Myosotis|mh|||5 avenue Brossard|24200||1i8|w5||dt
+Le Cantelauriol|mh|||87 Chemin de Cantelauriol|24200||1h9|ym||dt
+Chambres d'hôtes Le Clos Vallis|mh|||66 Impasse du Clos|24200||1ju|14i||dt
+Les Ocelles de Sarlat|mh|||171 Route de Bourre|24200||1hu|13f||dt
+Domaine du Grézal|mh|||252 Avenue du Périgord|24200||1ca|11d||dt
+Domaine de Ravat|mh|||28 Côte de Ravat|24200||1h1|wl||dt
+Le Pub|h|||13 place de la Liberté|24200||1gt|wf||dt
+Les Peyrouses|mh|||Les Peyrouses 237 Route des Rhodes|24200||1h0|rf||dt
+Font Margout|mh|||Font Margout 196 Impasse Paul Préboist|24200||1r8|st||dt
+Le Petit Mas|mh|||22 rue Gabriel Tarde|24200||1ds|w9||dt
+Chambres d'hôtes Le Breuil|mh|||7 rue du Tunnel|24200||1gd|v5||dt
+Les Bambous|mh|||10 rue Paul Emile Victor|24200||1jz|vb||dt
+La Belle Plane|mh|||409 Chemin Simone Signoret|24200||1go|zv||dt
+La Clef des Songes|mh|||Impasse Elias Cairel|24200||1gj|vm||dt
+Les Arcades|h|||Route de Souillac|24200||1ad|15a||dt
+Plaza Bar|h|||1 Place de la Petite Rigaudie|24200||1h6|vx||dt
+La Colline Chambre d'Hôtes|mh|||103 IMPASSE DU TROTTEUR|24200||1l9|u8||dt
+Noreli B&B|mh|||9 Place de la Liberté|24200||1go|wg||dt
+Aux Trois Sources|mh|||345 Chemin de pech Lafaille|24200||1it|12h||dt
+L'Olivianne|mh|||52, Chemin du Plantier|24200||1fe|zp||dt
+Au Soleil Levant|mh|||3 rue du Tunnel|24200||1gf|v7||dt
+La Maison du Notaire Royal|mh|||4 rue Magnanat|24200||1gx|wf||dt
+La Terrasse Fleurie|mh|||4 rue Emile Séroux|24200||1fa|w7||dt
+La Bayardine|mh|||Roc Bayard 186, chemin des Méandres|24200||1bu|wh||dt
+L'Etape des Peupliers|mh|||25 ter, rue de Cahors|24200||1f8|wa||dt
+Les Mésanges|mh|||10 avenue de la Canéda|24200||1cg|yk||dt
+Au coteau des Pechs|mh|||31 rue Frédéric Mistral|24200||1dm|xz||dt
+Domaine des Ecureuils|mh|||8 avenue de la canéda|24200||1cd|yh||dt
+Rêveries en Périgord|mh|||37 Impasse des Vignerons|24200||1h1|wl||dt
+COME CHEZ NOUS|mh|||46 route de Vigneras Montplaisir|24200||1cp|ts||dt
+Le Temps Retrouvé|mh|||1 avenue de la Gare|24200||1ee|ws||dt
+La Maison du Moulin à Vent|mh|||22 rue Paul Eluard|24200||1fn|vu||dt
+Les Prés de la Vigne Basse|mh|||Les Prés de la Vigne Basse 10, rue Xavier Vial|24200||1g4|yy||dt
+Les Charmes de Sarlat|mh|||47 Route des Pechs|24200||1ep|z7||dt
+Centre de Bien-Être ValAuréa|ac|||9023 Rue Fontaine de l'Amour|24200||1e2|wv||dt
+Maison Lou Piade|mh|||658 Route du Moulin de Campagnac|24200||1xq|cw||dt
+Les Cordeliers|mh|||51 rue des Cordeliers|24200||1h7|w5||dt
+Les Mas du peintre|mh|||17/19 rue Marc Delbreil|24200||1e6|uu||dt
+Chambre d'hôtes Les Iris|mh|||5 Rue Lino Ventura Le Roc-Mol|24200||1gu|tf||dt

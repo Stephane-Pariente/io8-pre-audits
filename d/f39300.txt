@@ -1,16 +1,21 @@
 @f39300|46.5|5.4|fr|Lons-le-Saunier
-Hôtel ibis Budget Lons le Saunier|h|2|58|40 rue en Bercaille|39000||1hx|17v
-Résidence des Thermes|rt|3|42|6 rue de Pavigny|39000||1bk|18r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Lons le Saunier|h|2|58|40 rue en Bercaille|39000||1hx|17v|
+Résidence des Thermes|rt|3|42|6 rue de Pavigny|39000||1bk|18r|
 Hotel du Beryl|h|3|40|805 Boulevard de l'Europe|39000||1fd|1a4
-Logis Hôtel Restaurant le Grill|h|3|40|1055 boulevard de l'Europe|39000||1fr|19s
+Logis Hôtel Restaurant le Grill|h|3|40|1055 boulevard de l'Europe|39000||1fr|19s|
 Hôtel du Parc Restaurant Rouget de Lisle|h|3|34|9 avenue Jean Moulin|39000||1c2|17q
-Nouvel Hôtel Lons-Le-Saunier|h|2|25|50 rue Lecourbe|39000||1ck|15g
+Nouvel Hôtel Lons-Le-Saunier|h|2|25|50 rue Lecourbe|39000||1ck|15g|
 Hôtel Gambetta|h|||Boulevard Gambetta 4|39000||1b1|16m|o
 Hôtel Terminus|h|||Avenue Aristide Briand 37|39000||1az|163|o
 Évasion secrète|ap||2||39000||1b9|128|mo
 Appart cocooning terrasse|ap|||72 B|39000||1c8|13c|mo
 Appartement touristique (nom non renseigné)|ap||||39000||1ch|16t|mo
 Camping de la Marjorie|cp|4||640 boulevard de l'Europe|39000||1fa|1au|m
-La Maison de la Douce Heure|ap||||39000||1bx|17f|mo
+La Maison de la Douce Heure|ap|3|||39000||1bx|17f|mo
 Le 16|ap||||39000||1cn|17h|mo
 Les Gîtes d'Élytine|ap||||39000||1az|12f|mo
+Hôtel du Parc ***|h|3||282 avenue de la Marseillaise|39000||1c1|17y||dt
+Le Béryl|h|3||805 boulevard de l'Europe|39000||1fe|19w||dt
+Le Gambetta|h|||4 boulevard Gambetta|39000||1ay|15w||dt
+La Maison de Suzanne|mh|||6 Place de l'Ancien Collège|39000||1co|17m||dt

@@ -1,5 +1,9 @@
 @f72334|48.0|-0.3|fr|Sillé-le-Guillaume
-Hôtel le Bretagne|h|2|15|1 place de la Croix d'or|72140||1er|1b5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Bretagne|h|2|15|1 place de la Croix d'or|72140||1er|1b5|
 Camping Huttopia Lac de Sillé|cp|3||Sillé Plage|72140||1jg|1b6|m
 Camping la Forêt|cp|3||1926 route de Sillé Plage|72140||1m8|19x|m
 Gîte du Lac|ch|||Route de Sillé-Plage|72140||1jv|1ab|mo
+Camping Huttopia Lac de Sillé|cp|3||Sillé plage|72140||1kp|1c4||dt
+Camping à la ferme la Groie|cp|||Chemin de la Baverie Lieu-dit La Groie|72140||1hy|1c4||dt
+La chambre d'hôtes de Marie|mh|||486 route de Fresnay|72140||1es|1bx||dt

@@ -1,134 +1,135 @@
 @lyo|45.6|4.7|fr|Lyon
-Radisson Blu Hôtel Lyon|h|4|245|129 rue Servient|69003|a3|18p|16r
-Hôtel ibis Lyon la Part-Dieu les Halles|h|3|216|78 rue de Bonnel|69003|a3|18y|161
-Hôtel Marriott Lyon Cité Internationale|h|4|204|70 quai Charles De Gaulle|69006|a6|1fd|16h
-Hôtel Novotel Lyon Gerland Musée des Confluences|h|4|186|70 avenue Leclerc|69007|a7|110|y8
-Hôtel Lyon Métropole|h|4|174|85 quai Joseph Gillet|69004|a4|1gf|xb
-Hôtel Campanile Prime Lyon Centre - Gare Part Dieu|h|3|173|31 rue Maurice Flandin|69003|a3|18j|19j
-Hôtel Pullman Lyon|h|4|168|14, Place Charles Béraudier|69003|a3|18d|182
-Hôtel Sofitel Lyon Bellecour|h|5|164|20 quai Gailleton|69002|a2|16w|11c
-Hôtel Crowne Plaza Cité Internationale|h|4|156|22 Quai Charles de Gaulle|69006|a6|1fi|17m
-Hôtel Mama Shelter Lyon|h|4|156|13 rue Domer|69007|a7|14t|14b
-Hôtel Mercure Lyon Centre Saxe Lafayette|h|4|156|29 Rue de Bonnel|69003|a3|18x|14i
-Hôtel Novotel Lyon Confluence|h|4|150|3 Rue Paul Montrochet|69002|a2|137|w2
-Hôtel Première Classe Lyon Centre Gare Part Dieu|h|2|148|75 BOULEVARD VIVIER MERLE|69003|a3|17c|187
-Hôtel Bikube Lyon|h|4|146|9 rue Saint Théodore|69003|a3|15c|19h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Radisson Blu Hôtel Lyon|h|4|245|129 rue Servient|69003|a3|18p|16r|
+Hôtel ibis Lyon la Part-Dieu les Halles|h|3|216|78 rue de Bonnel|69003|a3|18y|161|
+Hôtel Marriott Lyon Cité Internationale|h|4|204|70 quai Charles De Gaulle|69006|a6|1fd|16h|
+Hôtel Novotel Lyon Gerland Musée des Confluences|h|4|186|70 avenue Leclerc|69007|a7|110|y8|
+Hôtel Lyon Métropole|h|4|174|85 quai Joseph Gillet|69004|a4|1gf|xb|
+Hôtel Campanile Prime Lyon Centre - Gare Part Dieu|h|3|173|31 rue Maurice Flandin|69003|a3|18j|19j|
+Hôtel Pullman Lyon|h|4|168|14, Place Charles Béraudier|69003|a3|18d|182|
+Hôtel Sofitel Lyon Bellecour|h|5|164|20 quai Gailleton|69002|a2|16w|11c|
+Hôtel Crowne Plaza Cité Internationale|h|4|156|22 Quai Charles de Gaulle|69006|a6|1fi|17m|
+Hôtel Mama Shelter Lyon|h|4|156|13 rue Domer|69007|a7|14t|14b|
+Hôtel Mercure Lyon Centre Saxe Lafayette|h|4|156|29 Rue de Bonnel|69003|a3|18x|14i|
+Hôtel Novotel Lyon Confluence|h|4|150|3 Rue Paul Montrochet|69002|a2|137|w2|
+Hôtel Première Classe Lyon Centre Gare Part Dieu|h|2|148|75 BOULEVARD VIVIER MERLE|69003|a3|17c|187|
+Hôtel Bikube Lyon|h|4|146|9 rue Saint Théodore|69003|a3|15c|19h|
 Résidence Bikube Lyon|rt|4|146|9 rue Saint Théodore|69003|a3|15c|19h
-Hôtel ibis Lyon Gare la Part-Dieu|h|3|144|2 place renaudel|69003|a3|17q|17p
-Hôtel Intercontinental Lyon Hôtel Dieu|h|5|144|20 quai Jules Courmont|69002|a2|184|123
+Hôtel ibis Lyon Gare la Part-Dieu|h|3|144|2 place renaudel|69003|a3|17q|17p|
+Hôtel Intercontinental Lyon Hôtel Dieu|h|5|144|20 quai Jules Courmont|69002|a2|184|123|
 Résidence Staycity Lyon Rue Garibaldi|rt|3|144|365 rue Garibaldi|69007|a7|154|166
 Hôtel ibis Budget Aéroport Lyon Saint-Exupéry|h|2|141|60 rue du Royaume Uni|69125|||
-Hôtel Campanile Lyon Centre Berges du Rhône|h|3|134|4/6 rue Mortier|69003|a3|17f|13h
-The Ruck Hotel|h|4|134|345 avenue Jean Jaurès|69007|a7|yy|109
-Résidence Appart'city Lyon Part Dieu Villette|rt|3|133|6 Avenue Lacassagne|69003|a3|17h|19b
-Résidence Odalys City Lyon Bioparc|rt|4|133|60 avenue Rockefeller|69008|a8|12x|1ga
+Hôtel Campanile Lyon Centre Berges du Rhône|h|3|134|4/6 rue Mortier|69003|a3|17f|13h|
+The Ruck Hotel|h|4|134|345 avenue Jean Jaurès|69007|a7|yy|109|
+Résidence Appart'city Lyon Part Dieu Villette|rt|3|133|6 Avenue Lacassagne|69003|a3|17h|19b|
+Résidence Odalys City Lyon Bioparc|rt|4|133|60 avenue Rockefeller|69008|a8|12x|1ga|
 Hôtel Boscolo Lyon|h|5|132|11 quai Jules Courmont|69002|a2|18q|129
 Hôtel Axotel Lyon Perrache|h|3|130|12 rue Marc Antoine Petit|69002|a2|147|yy
 Résidence Aparthôtel Lagrange City Lyon Lumière|rt|4|130|81/85 Cours Albert Thomas|69003|a3|14o|1az
-Hôtel ibis Lyon Gerland Musée des Confluences|h|3|129|68 avenue Leclerc|69007|a7|112|y4
-Résidence Appart'city Lyon Vaise Saint Cyr|rt|2|127|51 bis Rue de St Cyr|69009|a9|1eo|tr
-Hôtel ibis Lyon Centre Perrache|h|3|123|28 cours de Verdun Perrache|69002|a2|157|zr
-Résidence Appart'city Confort Lyon Gerland|rt|3|123|175 avenue jean jaurès|69007|a7|12b|129
-Hôtel Mercure Lyon Centre Château Perrache|h|4|120|12 cours de Verdun Rambaud|69002|a2|15j|yo
-Résidence Appart'city Lyon Part Dieu Garibaldi|rt|2|118|40 Rue de l'Abondance|69003|a3|16q|170
+Hôtel ibis Lyon Gerland Musée des Confluences|h|3|129|68 avenue Leclerc|69007|a7|112|y4|
+Résidence Appart'city Lyon Vaise Saint Cyr|rt|2|127|51 bis Rue de St Cyr|69009|a9|1eo|tr|
+Hôtel ibis Lyon Centre Perrache|h|3|123|28 cours de Verdun Perrache|69002|a2|157|zr|
+Résidence Appart'city Confort Lyon Gerland|rt|3|123|175 avenue jean jaurès|69007|a7|12b|129|
+Hôtel Mercure Lyon Centre Château Perrache|h|4|120|12 cours de Verdun Rambaud|69002|a2|15j|yo|
+Résidence Appart'city Lyon Part Dieu Garibaldi|rt|2|118|40 Rue de l'Abondance|69003|a3|16q|170|
 Hôtel Charlemagne|h|4|117|23 cours Charlemagne|69002|a2|14k|yf
-Hôtel B&B Lyon Centre Part-Dieu Gambetta|h|3|116|93 COURS GAMBETTA|69003|a3|161|171
-Résidence Citadines Presqu'île Lyon|rt|3|116|2 rue Thomassin|69002|a2|18w|10v
-Résidence les Privilodges Lyon Lumière|rt|3|116|14 rue Jacqueline Auriol|69008|a8|11l|1cn
-Hôtel B&B Lyon Centre Perrache Berthelot|h|3|113|43 Rue Raulin|69007|a7|153|11m
-Hôtel Saphir Lyon|h|3|110|18 Rue Louis Loucheur|69009|a9|1aq|ss
-Hôtel ibis Budget Lyon Centre Gare Part-Dieu|h|2|108|52 rue de la Villette|69003|a3|18b|18v
-Hôtel Mercure Lyon Centre Gare Part-Dieu|h|4|108|50 rue de la Villette|69003|a3|18c|18v
+Hôtel B&B Lyon Centre Part-Dieu Gambetta|h|3|116|93 COURS GAMBETTA|69003|a3|161|171|
+Résidence Citadines Presqu'île Lyon|rt|3|116|2 rue Thomassin|69002|a2|18w|10v|
+Résidence les Privilodges Lyon Lumière|rt|3|116|14 rue Jacqueline Auriol|69008|a8|11l|1cn|
+Hôtel B&B Lyon Centre Perrache Berthelot|h|3|113|43 Rue Raulin|69007|a7|153|11m|
+Hôtel Saphir Lyon|h|3|110|18 Rue Louis Loucheur|69009|a9|1aq|ss|
+Hôtel ibis Budget Lyon Centre Gare Part-Dieu|h|2|108|52 rue de la Villette|69003|a3|18b|18v|
+Hôtel Mercure Lyon Centre Gare Part-Dieu|h|4|108|50 rue de la Villette|69003|a3|18c|18v|
 Hôtel ibis Budget Lyon Gerland|h|2|105|1 Boulevard Jules Carteret|69007|a7|z0|133
 Montempo+ Lyon Cite Internationale|rt|3|104|35 quai Charles de Gaulle|69006|a6|1fg|17f
-Résidence Adagio Lyon Patio Confluence|rt|4|103|50 cours Charlemagne|69002|a2|14d|y4
-Hôtel Lyon Ouest|h|3|102|50 quai Paul Sedallian|69009|a9|1gd|w0
+Résidence Adagio Lyon Patio Confluence|rt|4|103|50 cours Charlemagne|69002|a2|14d|y4|
+Hôtel Lyon Ouest|h|3|102|50 quai Paul Sedallian|69009|a9|1gd|w0|
 Hôtel Parksaône|h|3|100|26 rue Félix Mangini|69009|a9|1hh|x4
-Hôtel ibis Styles Lyon Centre Gare Part-Dieu|h|3|99|54 rue de la Villette|69003|a3|18a|18v
-Keystone Hotel|h|4|99|17 rue Casimir Périer|69002|a2|13k|xq
-Mob Hôtel Lyon Confluences|h|3|99|55 Quai Rambaud|69002|a2|11b|w8
+Hôtel ibis Styles Lyon Centre Gare Part-Dieu|h|3|99|54 rue de la Villette|69003|a3|18a|18v|
+Keystone Hotel|h|4|99|17 rue Casimir Périer|69002|a2|13k|xq|
+Mob Hôtel Lyon Confluences|h|3|99|55 Quai Rambaud|69002|a2|11b|w8|
 Hôtel du Helder|h|2|98|38 rue de Marseille|69007|a7|168|12z
-Résidence Citadines Part-Dieu Lyon|rt|3|98|91/95 rue Moncey|69003|a3|18u|15n
+Résidence Citadines Part-Dieu Lyon|rt|3|98|91/95 rue Moncey|69003|a3|18u|15n|
 Résidence Q7 Lodge|rt|4|97|7 rue Félix Brun|69007|a7|133|116
-B&B Hôtel Lyon Monplaisir|h|2|95|9 Rue Antoine Lumière|69008|a8|13s|1b9
-Hôtel ibis Styles Lyon Confluence|h|3|95|24 QUAI PERRACHE|69002|a2|13x|z0
-Résidence Belambra Clubs Lyon Villemanzy|rt|3|88|21 Montée Saint-Sébastien|69001|a1|1br|11n
+B&B Hôtel Lyon Monplaisir|h|2|95|9 Rue Antoine Lumière|69008|a8|13s|1b9|
+Hôtel ibis Styles Lyon Confluence|h|3|95|24 QUAI PERRACHE|69002|a2|13x|z0|
+Résidence Belambra Clubs Lyon Villemanzy|rt|3|88|21 Montée Saint-Sébastien|69001|a1|1br|11n|
 Résidence Séjours & Affaires Park Lane|rt|2|88|43 rue du sergent michel berthet|69009|a9|1az|te
-Résidence Warwick Reine Astrid Lyon|rt|4|88|24-26 Boulevard des Belges|69006|a6|1ci|153
+Résidence Warwick Reine Astrid Lyon|rt|4|88|24-26 Boulevard des Belges|69006|a6|1ci|153|
 Prime Hotel Campanile Lyon Centre Perrache|h|3|86|17 place Carnot|69002|a2|15n|zo
-OKKO Hotels Lyon Centre|h|4|85|14 bis Quai du Général Sarrail|69006|a6|19q|13e
+OKKO Hotels Lyon Centre|h|4|85|14 bis Quai du Général Sarrail|69006|a6|19q|13e|
 Hôtel ibis Budget Lyon Confluence|h|2|84|24 QUAI PERRACHE|69002|a2|13x|z0
-Residence Residhome Lyon Gerland|rt|3|84|2 rue Marie Madeleine Fourcade|69007|a7|123|126
-Hôtel Mercure Lyon Centre Plaza République|h|4|82|5 rue Stella|69002|a2|18n|11z
+Residence Residhome Lyon Gerland|rt|3|84|2 rue Marie Madeleine Fourcade|69007|a7|123|126|
+Hôtel Mercure Lyon Centre Plaza République|h|4|82|5 rue Stella|69002|a2|18n|11z|
 Résidence So Cloud|rt|4|81|53 rue Desaix|69003|a3|17t|17r
-Hôtel Carlton Lyon MGallery By Sofitel|h|4|80|4 rue jussieu|69002|a2|18q|11z
+Hôtel Carlton Lyon MGallery By Sofitel|h|4|80|4 rue jussieu|69002|a2|18q|11z|
 Hôtel ibis Lyon Gerland Mérieux|h|3|80|246 rue Marcel Mérieux|69007|a7|zt|105
-Greet Hotel Lyon Confluence|h|3|79|26 cours de Verdun perrache|69002|a2|15a|zi
-Hôtel Mercure Lyon Centre Lumière|h|4|78|69 cours Albert Thomas|69003|a3|14u|1ah
-Résidence Adagio Access Lyon Centre Universite|rt|3|77|31 rue Chevreul|69007|a7|15f|12k
-Hôtel Mercure Lyon Centre Beaux Arts|h|4|76|73-75 rue Président édouard Herriot|69002|a2|18o|119
+Greet Hotel Lyon Confluence|h|3|79|26 cours de Verdun perrache|69002|a2|15a|zi|
+Hôtel Mercure Lyon Centre Lumière|h|4|78|69 cours Albert Thomas|69003|a3|14u|1ah|
+Résidence Adagio Access Lyon Centre Universite|rt|3|77|31 rue Chevreul|69007|a7|15f|12k|
+Hôtel Mercure Lyon Centre Beaux Arts|h|4|76|73-75 rue Président édouard Herriot|69002|a2|18o|119|
 Résidence Montempo+ Lyon Part Dieu|rt|3|76|30 avenue Georges Pompidou|69003|a3|187|19v
 Hôtel Fourvière Lyon|h|4|75|21/23 rue Roger Radisson|69005|a5|18c|wa
-Résidence Residhotel Lyon Part Dieu|rt|3|75|79 Boulevard Marius Vivier Merle|69003|a3|178|188
-Hôtel le Royal Lyon MGallery By Sofitel|h|5|72|20 place Bellecour|69002|a2|17g|10z
-Hôtel Oceania Lyon|h|3|72|2 - 4 Ter rue du Professeur Calmette|69008|a8|13k|1d5
-Best Western Hôtel Créqui Lyon Part-Dieu|h|4|65|37 rue de Bonnel|69003|a3|18y|14t
-Hôtel la Résidence|h|3|65|18 rue Victor Hugo|69002|a2|175|109
-Radisson Collection Hôtel Cour des Loges Lyon|h|5|60|6 rue du Boeuf|69005|a5|19d|ze
-Hôtel Globe et Cecil|h|4|59|21 rue Gasparin|69002|a2|185|112
+Résidence Residhotel Lyon Part Dieu|rt|3|75|79 Boulevard Marius Vivier Merle|69003|a3|178|188|
+Hôtel le Royal Lyon MGallery By Sofitel|h|5|72|20 place Bellecour|69002|a2|17g|10z|
+Hôtel Oceania Lyon|h|3|72|2 - 4 Ter rue du Professeur Calmette|69008|a8|13k|1d5|
+Best Western Hôtel Créqui Lyon Part-Dieu|h|4|65|37 rue de Bonnel|69003|a3|18y|14t|
+Hôtel la Résidence|h|3|65|18 rue Victor Hugo|69002|a2|175|109|
+Radisson Collection Hôtel Cour des Loges Lyon|h|5|60|6 rue du Boeuf|69005|a5|19d|ze|
+Hôtel Globe et Cecil|h|4|59|21 rue Gasparin|69002|a2|185|112|
 Hôtel Mercure Lyon Centre Brotteaux|h|4|59|112-114 boulevard des Belges|69006|a6|1ar|183
-Hôtel ibis Styles Lyon Croix Rousse|h|3|55|48 rue Hénon|69004|a4|1dw|z6
-Hôtel le Lacassagne|h|4|55|245 Avenue Lacassagne|69003|a3|144|1hh
-Best Western Hôtel du Pont Wilson|h|4|54|6 rue Mazenod|69003|a3|180|13b
-Hôtel ibis Lyon Centre|h|3|54|51 rue de l'Université|69007|a7|15b|13r
-Grand Hôtel des Terreaux|h|4|53|16 rue Lanterne|69001|a1|1a7|10m
-Hôtel des Remparts|h|3|52|19 place Carnot|69002|a2|15t|z4
+Hôtel ibis Styles Lyon Croix Rousse|h|3|55|48 rue Hénon|69004|a4|1dw|z6|
+Hôtel le Lacassagne|h|4|55|245 Avenue Lacassagne|69003|a3|144|1hh|
+Best Western Hôtel du Pont Wilson|h|4|54|6 rue Mazenod|69003|a3|180|13b|
+Hôtel ibis Lyon Centre|h|3|54|51 rue de l'Université|69007|a7|15b|13r|
+Grand Hôtel des Terreaux|h|4|53|16 rue Lanterne|69001|a1|1a7|10m|
+Hôtel des Remparts|h|3|52|19 place Carnot|69002|a2|15t|z4|
 Hôtel Victoria|h|2|50|3 Rue Delandine|69002|a2|156|zq
-Hôtel le Roosevelt|h|4|48|48 rue de Sèze|69006|a6|1ar|156
-Hôtel Silky|h|4|46|2 place Francisque Régaud|69002|a2|19b|11d
-Hôtel des Artistes|h|3|45|8 rue Gaspard André|69002|a2|18d|10g
-Hôtel Maison Nô|h|4|45|11 rue du Bât d'Argent|69001|a1|1a6|11o
-Hôtel des Savoies|h|3|44|80 rue de la Charité|69002|a2|15l|102
-Hôtel Villa Berlioz|h|3|43|12 Cours Charlemagne|69002|a2|14x|ym
-Résidence Adonis Lyon Dock Ouest|rt|3|43|39 RUE DES DOCKS|69009|a9|1fs|ux
+Hôtel le Roosevelt|h|4|48|48 rue de Sèze|69006|a6|1ar|156|
+Hôtel Silky|h|4|46|2 place Francisque Régaud|69002|a2|19b|11d|
+Hôtel des Artistes|h|3|45|8 rue Gaspard André|69002|a2|18d|10g|
+Hôtel Maison Nô|h|4|45|11 rue du Bât d'Argent|69001|a1|1a6|11o|
+Hôtel des Savoies|h|3|44|80 rue de la Charité|69002|a2|15l|102|
+Hôtel Villa Berlioz|h|3|43|12 Cours Charlemagne|69002|a2|14x|ym|
+Résidence Adonis Lyon Dock Ouest|rt|3|43|39 RUE DES DOCKS|69009|a9|1fs|ux|
 Hôtel le Lumière|h|3|41|26 rue Villon|69008|a8|148|1a4
-Collège Hôtel Lyon|h|4|40|5 place Saint-Paul|69005|a5|1a2|zh
-Hôtel de Normandie|h|2|39|3 rue du bélier|69002|a2|157|zd
+Collège Hôtel Lyon|h|4|40|5 place Saint-Paul|69005|a5|1a2|zh|
+Hôtel de Normandie|h|2|39|3 rue du bélier|69002|a2|157|zd|
 Hôtel Hotelo Lyon Ainay|h|3|38|19 cours de Verdun|69002|a2|15s|z0
-Hôtel Boutique le Richelieu Lyon Gare Part-Dieu|h|3|37|25 rue Lalande|69006|a6|19n|18d
-Hôtel du Simplon|h|3|37|11 rue Duhamel|69002|a2|15q|104
-Hôtel & Spa Fort Saint Laurent - Handwritten Collection|h|4|35|1B Place Bellevue|69001|a1|1cg|11x
+Hôtel Boutique le Richelieu Lyon Gare Part-Dieu|h|3|37|25 rue Lalande|69006|a6|19n|18d|
+Hôtel du Simplon|h|3|37|11 rue Duhamel|69002|a2|15q|104|
+Hôtel & Spa Fort Saint Laurent - Handwritten Collection|h|4|35|1B Place Bellevue|69001|a1|1cg|11x|
 Hôtel Best Western Saint Antoine|h|3|35|4 rue de l'Ancienne Préfecture|69002|a2|18r|10o
-Republik Hôtel|h|3|35|18 rue Bellecordière|69002|a2|180|11p
-Hôtel Alexandra|h|4|34|49 rue Victor Hugo|69002|a2|16g|zv
-Hôtel Villa Florentine|h|5|34|25 montée Saint Barthélémy|69005|a5|19a|yx
-Hôtel Villa Maia|h|5|34|8 rue Professeur Pierre Marion|69005|a5|188|y8
-Hôtel d'Azur|h|2|33|64 rue Victor Hugo|69002|a2|168|zo
-Hôtel Taggât|h|2|33|110 rue Vendome|69006|a6|1af|14c
-Le Phénix Hôtel|h|4|33|7 quai de Bondy|69005|a5|1aa|zl
-Hôtel Edmond W. Lyon la Part-Dieu|h|4|32|17 Rue Professeur Weill|69006|a6|1au|17g
-Hôtel au Patio Morand|h|3|31|99 rue de Créqui|69006|a6|1as|14m
-Hôtel du Dauphiné Lyon|h|2|31|3 rue Duhamel|69002|a2|15t|zu
+Republik Hôtel|h|3|35|18 rue Bellecordière|69002|a2|180|11p|
+Hôtel Alexandra|h|4|34|49 rue Victor Hugo|69002|a2|16g|zv|
+Hôtel Villa Florentine|h|5|34|25 montée Saint Barthélémy|69005|a5|19a|yx|
+Hôtel Villa Maia|h|5|34|8 rue Professeur Pierre Marion|69005|a5|188|y8|
+Hôtel d'Azur|h|2|33|64 rue Victor Hugo|69002|a2|168|zo|
+Hôtel Taggât|h|2|33|110 rue Vendome|69006|a6|1af|14c|
+Le Phénix Hôtel|h|4|33|7 quai de Bondy|69005|a5|1aa|zl|
+Hôtel Edmond W. Lyon la Part-Dieu|h|4|32|17 Rue Professeur Weill|69006|a6|1au|17g|
+Hôtel au Patio Morand|h|3|31|99 rue de Créqui|69006|a6|1as|14m|
+Hôtel du Dauphiné Lyon|h|2|31|3 rue Duhamel|69002|a2|15t|zu|
 Best Western Hôtel de Verdun|h|4|30|82 rue de la Charité|69002|a2|15k|102
-Hôtel de  Paris|h|3|30|16 rue de la Platière|69001|a1|1a4|10q
-Hôtel Élysée|h|2|29|92 rue président édouard herriot|69002|a2|18d|117
-Hôtel de Noailles|h|3|27|30 cours Gambetta|69007|a7|16z|145
-Hôtel Bayard Bellecour|h|4|26|23 place Bellecour|69002|a2|17h|10u
-Hôtel des Célestins|h|3|24|4 rue des Archers|69002|a2|18b|10t
-Hôtel du Théâtre|h|2|24|10 rue de Savoie|69002|a2|18i|10n
-Hôtel Saint-Vincent|h|3|23|9 rue Pareille|69001|a1|1au|zj
-Hôtel Tête d'Or|h|2|23|62 rue Garibaldi|69006|a6|1b5|15q
+Hôtel de  Paris|h|3|30|16 rue de la Platière|69001|a1|1a4|10q|
+Hôtel Élysée|h|2|29|92 rue président édouard herriot|69002|a2|18d|117|
+Hôtel de Noailles|h|3|27|30 cours Gambetta|69007|a7|16z|145|
+Hôtel Bayard Bellecour|h|4|26|23 place Bellecour|69002|a2|17h|10u|
+Hôtel des Célestins|h|3|24|4 rue des Archers|69002|a2|18b|10t|
+Hôtel du Théâtre|h|2|24|10 rue de Savoie|69002|a2|18i|10n|
+Hôtel Saint-Vincent|h|3|23|9 rue Pareille|69001|a1|1au|zj|
+Hôtel Tête d'Or|h|2|23|62 rue Garibaldi|69006|a6|1b5|15q|
 Hôtel de la Marne|h|2|22|78 rue de la Charité|69002|a2|15n|103
-Hôtel du Parc|h|3|22|16 boulevard des Brotteaux|69006|a6|1ax|17l
-Hôtel de l'Abbaye|h|4|21|20 rue de l'Abbaye d'Ainay|69002|a2|16o|z9
-Hôtel Hotelo|h|3|17|37 cours de verdun recamier|69002|a2|15h|zz
+Hôtel du Parc|h|3|22|16 boulevard des Brotteaux|69006|a6|1ax|17l|
+Hôtel de l'Abbaye|h|4|21|20 rue de l'Abbaye d'Ainay|69002|a2|16o|z9|
+Hôtel Hotelo|h|3|17|37 cours de verdun recamier|69002|a2|15h|zz|
 Hôtel Foch|h|3|16|59 avenue Maréchal Foch|69006|a6|1b6|13y
-Hotel Vaubecour|h|2|15|28/30 rue Vaubecour|69002|a2|16n|yy
-Hôtel le Boulevardier|h|2|14|5 rue de la fromagerie|69001|a1|19u|115
-Hôtel du Dauphin|h|2|13|9 rue Victor Hugo|69002|a2|17b|10f
-Académie Hôtel|h|4|12|6 rue Lainerie|69005|a5|19x|zj
+Hotel Vaubecour|h|2|15|28/30 rue Vaubecour|69002|a2|16n|yy|
+Hôtel le Boulevardier|h|2|14|5 rue de la fromagerie|69001|a1|19u|115|
+Hôtel du Dauphin|h|2|13|9 rue Victor Hugo|69002|a2|17b|10f|
+Académie Hôtel|h|4|12|6 rue Lainerie|69005|a5|19x|zj|
 Hôtel Lyon Mon Amour|h|1|9|34 rue Albert Falsan|69009|a9|1ko|119
-Staycity|h||154|Rue Camille Roy 40|69007|a7|14f|15m|o
+Staycity|vv||154|Rue Camille Roy 40|69007|a7|14f|15m|o
 The People Lyon Hostel|ah||45|Montée des Carmélites 10|69001|a1|1bo|ze|o
 Maison Léon Bérard|h||22|Rue des Artisans 5|69008|a8|124|1f9|o
 Auberge de Jeunesse Lyon Centre|ah||20||69005|a5|187|yi|o
@@ -148,7 +149,7 @@ Hôtel Ampère|h||||69002|a2|16d|zx|o
 Hôtel Chromatics|h|3|||69002|a2|146|yy|o
 Hôtel Iris|h||||69001|a1|1ab|124|o
 Hôtel Le Laennec|h||||69008|a8|12i|1e5|o
-Hôtel Le Saint-Pierre des Terreaux|h||||69001|a1|1a9|10w|o
+Hôtel Le Saint-Pierre des Terreaux|h|2|||69001|a1|1a9|10w|o
 Hôtel Meininger Centre Berthelot|h||||69007|a7|14k|124|o
 Hôtel Orsi|h||||69006|a6|1b3|15f|o
 Hôtel Saint-Michel|h||||69007|a7|15s|14z|o
@@ -166,9 +167,9 @@ Le Flâneur|ah|||Rue Sébastien Gryphe 56|69007|a7|161|13n|o
 Le Gourguillon|mh||||69005|a5|17u|y4|o
 Le Jardin de Beauvoir|mh||||69005|a5|17e|wy|o
 Le Lys Bleu|h||||69002|a2|161|10b|o
-Lyo Hôtel|h||||69002|a2|15n|103|o
+Lyo Hôtel|h|2|||69002|a2|15n|103|o
 Modern' Hôtel|h|2|||69002|a2|19j|118|o
-Nemea|h||||69003|a3|17u|17s|o
+Nemea|vv||||69003|a3|17u|17s|o
 Neptune|h||||69003|a3|178|142|o
 Peniche l oiseau bleu|mh|||Quai Rambaud 11|69002|a2|15a|x3|o
 Résidence Orfea|h|||Rue du Bélier 13|69002|a2|154|zp|o
@@ -180,3 +181,6 @@ Villa 216|mh||||69003|a3|174|1c5|o
 Yasi Hostel|h||||69003|a3|183|1am|o
 Appartement des subsistances|ap||||69001|a1|1ap|x3|mo
 Appartement touristique (nom non renseigné)|ap||||69005|a5|17k|yk|mo
+Ibis Budget Saint-Exupéry|h|2||60 rue du Royaume Uni|69125||vm|2v9||dt
+NH Lyon Airport|h|4||915 rue d'Espagne|69125||ya|300||dt
+Hampton by Hilton Lyon Airport|h|3||335 rue de Finlande|69125||xh|2x9||dt

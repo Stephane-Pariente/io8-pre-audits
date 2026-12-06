@@ -1,5 +1,10 @@
 @f13039|43.3|4.8|fr|Fos-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Ariane Fos sur Mer|h|3|99|Chemin du Plan d'Arenc|13270||16x|153
 Hôtel Allotel|h|2|60|CHEMIN DU PLAN D'ARENC|13270||16x|153
-The Originals Hotels City Hôtel Azur|h|3|19|20 avenue Jean Moulin|13270||10w|14t
+The Originals Hotels City Hôtel Azur|h|3|19|20 avenue Jean Moulin|13270||10w|14t|
 Résid'Artel|h||||13270||16y|14m|o
+Allotel|h|2||Chemin Du Plan d'Arenc|13270||177|14b||dt
+Ariane|h|3||Chemin Du Plan d'Arenc Route d'Istres|13270||175|14l||dt
+Calypso|h|||235 Avenue Du Sable d'Or|13270||104|148||dt
+Méditerranée|h|||20 Impasse Du Phare|13270||1ch|vr||dt

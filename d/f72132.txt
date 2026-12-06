@@ -1,6 +1,8 @@
 @f72132|48.0|0.5|fr|La Ferté-Bernard
-Brit Hôtel la Ferté Bernard|h|3|49|43 avenue du Général de Gaulle|72400||1dy|16x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel la Ferté Bernard|h|3|49|43 avenue du Général de Gaulle|72400||1dy|16x|
 Hôtel du Lac|h|3|39|Rue Robert Schumann|72400||1cv|169
 Campanile|h||||72400||1d1|16f|o
 Le stade|h||||72400||1g9|16m|o
 Camping la Venise de l'Ouest|cp|3||14 allée du Valmer|72400||1cr|14u|m
+Camping La Venise de l'Ouest|cp|3||Rue / Allée du Valmer|72400||1d0|15b||dt

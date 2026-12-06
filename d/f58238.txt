@@ -1,5 +1,6 @@
 @f58238|46.8|3.1|fr|Saint-Éloi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Domaine d'Harlot|mh||||58000||19b|z5|o
-Domaine de Trangy|mh|||Route de Trangy|58000||1kv|v4|o
+Domaine de Trangy|ap|3||Route de Trangy|58000||1kv|v4|o
 Domaine des Briottes|mh|||Chemin des Briottes|58000||1in|11c|o
-Gîte - La Ferme de Gondières|mh||||58000||1gs|ws|o
+Gîte - La Ferme de Gondières|ap|3|||58000||1gs|ws|o

@@ -1,4 +1,6 @@
 @f72269|47.8|0.6|fr|Saint-Calais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Pressoir Hôtel|h|3|24|12 rue du Champ de la Croix|72120||x0|1a4
-Hôtel d'Angleterre|h|3|11|9 Rue du Guichet|72120||xv|13u
+Hôtel d'Angleterre|h|3|11|9 Rue du Guichet|72120||xv|13u|
 Hôtel de France|h|||Place de l'Hôtel de Ville 5|72120||xb|13w|o
+Le Pressoir Hôtel|h|3||12 rue du champ de la croix Zone artisanale du Pressoir|72120||ws|1a1||dt

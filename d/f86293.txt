@@ -1,3 +1,6 @@
 @f86293|46.3|0.1|fr|Vivonne
-Hôtel le Saint Georges|h|2|29|12 grand rue|86370||yz|18o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Saint Georges|h|2|29|12 grand rue|86370||yz|18o|
 Camping Municipal de Vivonne|cp|3||3 chemin de praire|86370||yq|19m|m
+Chambres d'hôtes La Salle|mh|||La Salle|86370||om|14j||dt
+Le Moulin de Bois Coutant - Les chambres d'hôtes|mh|||Le Moulin Bois Coutant|86370||u2|147||dt

@@ -1,29 +1,30 @@
 @f73008|45.5|5.7|fr|Aix-les-Bains
-Kosy Appart'hôtels - Résidence du Lac|rt|3|112|428 Allée Promenade du Bord du Lac|73100||1jf|1g3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Kosy Appart'hôtels - Résidence du Lac|rt|3|112|428 Allée Promenade du Bord du Lac|73100||1jf|1g3|
 Hôtel Riviera|h|4|101|Avenue Charles de Gaulle|73100||1g7|1n0
 Hôtel ibis Styles Aix-Les-Bains Domaine de Marlioz|h|4|100|111 avenue de Marlioz|73100||1cw|1m7
-Hôtel la Villa Marlioz|h|3|80|15 Montée de Marlioz|73100||1bv|1mt
-Résidence les Loges du Park|rt|3|71|70 rue Jean Louis Victor Bias|73100||1gi|1mh
-Hôtel Marina Adelphia|h|4|70|215 boulevard Barrier|73100||1k2|1fv
-Urban Hôtel|h|4|62|1 avenue de marlioz|73100||1fo|1nb
-Résidence Hometimes Azuréa|rt|3|61|159 avenue du Petit Port|73100||1hx|1hv
+Hôtel la Villa Marlioz|h|3|80|15 Montée de Marlioz|73100||1bv|1mt|
+Résidence les Loges du Park|rt|3|71|70 rue Jean Louis Victor Bias|73100||1gi|1mh|
+Hôtel Marina Adelphia|h|4|70|215 boulevard Barrier|73100||1k2|1fv|
+Urban Hôtel|h|4|62|1 avenue de marlioz|73100||1fo|1nb|
+Résidence Hometimes Azuréa|rt|3|61|159 avenue du Petit Port|73100||1hx|1hv|
 Gih Marlioz / Mercure|h|4|60|111 avenue de Marlioz|73100||1cw|1m7
 Nature Hotel Campanile Aix-Les-Bains|h|3|59|34 Avenue du Golf|73100||1a4|1lu
-Hôtel Best Western Aquakub|h|3|50|173, avenue du Petit Port|73100||1hs|1hd
-Hôtel des Eaux|h|3|42|6 boulevard des côtes|73100||1h9|1nw
-Hôtel Gallia|h|3|36|24 boulevard Berthollet|73100||1gu|1od
-Hôtel des Alpes|h|2|31|11 rue de Chambéry|73100||1ft|1nd
-Grand Hôtel du Parc|h|4|28|28 rue de chambéry|73100||1fq|1na
-Auberge Saint Simond|h|3|24|130 avenue de Saint-Simond|73100||1kx|1nb
-Hôtel l'Iroko|h|3|23|Place Président Édouard Herriot|73100||1kw|1fs
+Hôtel Best Western Aquakub|h|3|50|173, avenue du Petit Port|73100||1hs|1hd|
+Hôtel des Eaux|h|3|42|6 boulevard des côtes|73100||1h9|1nw|
+Hôtel Gallia|h|3|36|24 boulevard Berthollet|73100||1gu|1od|
+Hôtel des Alpes|h|2|31|11 rue de Chambéry|73100||1ft|1nd|
+Grand Hôtel du Parc|h|4|28|28 rue de chambéry|73100||1fq|1na|
+Auberge Saint Simond|h|3|24|130 avenue de Saint-Simond|73100||1kx|1nb|
+Hôtel l'Iroko|h|3|23|Place Président Édouard Herriot|73100||1kw|1fs|
 Hôtel des 4 Soleils|h|2|20|430 Rue de Geneve|73100||1ho|1mv
-Hôtel de la Couronne|h|2|19|7 rue Albert 1er|73100||1gg|1ni
-Hôtel des Bains|h|2|19|2 Rue Georges 1er|73100||1g2|1o6
+Hôtel de la Couronne|h|2|19|7 rue Albert 1er|73100||1gg|1ni|
+Hôtel des Bains|h|2|19|2 Rue Georges 1er|73100||1g2|1o6|
 Hôtel Annapolis|h|2|18|60 avenue Marie de Solms|73100||1gl|1mc
-Hôtel le Colibri|h|2|18|20 Avenue Victoria|73100||1gs|1mp
-Hôtel Beau Rivage|h|3|12|7 Place Président Edouard Herriot|73100||1kx|1fn
+Hôtel le Colibri|h|2|18|20 Avenue Victoria|73100||1gs|1mp|
+Hôtel Beau Rivage|h|3|12|7 Place Président Edouard Herriot|73100||1kx|1fn|
 Hôtel le Petit Quinquin|h|2|10|2 et 4 rue du Bain Henri IV|73100||1gk|1oc
-Hôtel de la Grotte|h|2|9|6 boulevard Berthollet|73100||1gh|1ob
+Hôtel de la Grotte|h|2|9|6 boulevard Berthollet|73100||1gh|1ob|
 Le Petit Hôtel|h|2|7|7 rue du Bain Henri IV|73100||1gm|1og
 Broisin|h||||73100||1gp|1ns|o
 Golden Tulip Hotel|h|||Avenue Charles de Gaulle|73100||1gf|1mq|o
@@ -35,6 +36,12 @@ L'Auberge de la Baye - Hôtel Restaurant Cacher|h||||73100||1k5|1ql|o
 Le Genève|h||||73100||1ho|1mv|o
 Le Manoir|mh||||73100||1fo|1oy|o
 Le carré d'Aix|h|2|||73100||1gp|1n8|o
-Mercure Aix-les-Bains Domaine de Marlioz|h|||Avenue de Marlioz 111|73100||1c1|1m7|o
+Mercure Aix-les-Bains Domaine de Marlioz|h|4||Avenue de Marlioz 111|73100||1c1|1m7|o
 Camping International du Sierroz|cp|3||Boulevard Barrier|73100||1jr|1fz|m
 Camping le Pêcheur|cp|2||160 avenue du Petit Port|73100||1i3|1iq|m
+Camping Le Pêcheur|cp|2||160 avenue du Petit Port|73100||1hv|1hg||dt
+Ibis Styles Domaine de Marlioz|h|4||111 avenue de Marlioz|73100||1cc|1m9||dt
+Campanile Hôtel|h|3||34 Avenue du Golf|73100||19c|1lv||dt
+Le Riviera|h|4||16 avenue Charles de Gaulle|73100||1gf|1mq||dt
+Hôtel Belle époque|h|4||7 rue Davat|73100||1gs|1nw||dt
+Les Suites du Lac|h|4||81 route de St Innocent|73100||1mr|1ho||dt

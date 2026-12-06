@@ -1,4 +1,37 @@
 @f12218|44.4|2.2|fr|Conques-en-Rouergue
-Hôtel Sainte Foy|h|3|17|Rue Gonzague Florens|12320||1jc|1in
-Auberge aux Portes de Conques|h|2|10|5 route du Moulin|12320||14s|1md
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Sainte Foy|h|3|17|Rue Gonzague Florens|12320||1jc|1in|
+Auberge aux Portes de Conques|h|2|10|5 route du Moulin|12320||14s|1md|
 Parc Résidentiel de Loisirs la Ferme du Duzou|pr|3||La Salle|12320||133|1r7|m
+Auberge Saint Jacques - Conques Village|h|2||Conques 8 rue Gonzague Florens|12320||1jc|1ir||dt
+La Maison des Sources - Conques|mh|||Cambelong, Conques|12320||1hh|1iq||dt
+Grand Vabre Nature Village de Gîtes|vv|||Grand-Vabre|12320||1q4|192||dt
+Hôtel Solomiac|h|||Grand-Vabre|12320||1rt|17y||dt
+Au Castellou - Conques Faubourg|mh|||Faubourg de Conques, Conques|12320||1j0|1hn||dt
+Camping Le Temps d'une Pause (groupes)|cp|3||Faubourg de Conques, Conques|12320||1jg|1hb||dt
+Le Ponsonnet - St Cyprien|mh|||St Cyprien sur Dourdou|12320||14m|1iv||dt
+Les Chambres de Montignac|mh|||Montignac, Conques|12320||1gy|1kp||dt
+La Maison de Conques|vv|||Conques 16 Rue Henri Parayre|12320||1jc|1jw||dt
+Les Grangettes|mh|||2 chemin des Grangettes|12320||1hd|1s3||dt
+Gite d'étape Communal de Noailhac|ac|||Noailhac|12320||1a5|1d2||dt
+Chez François - Gîte d'Etape|ac|||Conques|12320||1je|1k7||dt
+Le Manoir des Pélies - Grand Vabre|mh|||Les Pélies, Grand-Vabre|12320||1th|14h||dt
+Le Moulin de Cambelong - Conques|h|4||Conques|12320||1hk|1ih||dt
+Chez Alice et Charles - Conques Village|mh|||Conques|12320||1jh|1j1||dt
+L'Alcôve - Conques Village|mh|||Conques|12320||1jh|1j4||dt
+La Ferme du Duzou|cp|3||La Salle, St-Cyprien-sur-Dourdou|12320||135|1qj||dt
+La Ferme du Duzou|cp|3||La Salle, St-Cyprien-sur-Dourdou|12320||13h|1qb||dt
+Camping municipal la Citarelle|cp|||St-Cyprien-sur-Dourdou|12320||15g|1mb||dt
+Ma cabanes en Aveyron - Cabanes insolites|mh|||St-Cyprien-sur-Dourdou|12320||139|1qk||dt
+La Roquette - Grand-Vabre|mh|||Grand-Vabre 3 chemin des Pinquiès|12320||1w0|1c0||dt
+Domaine du Mas Naut - Chambres d'Hôtes|mh|||1, Route de Saint-Julien-de-Malmont|12320||yb|1b8||dt
+La grange ô tisanes - Calvignac|mh|||Conques route de Calvignac|12320||1h9|1sv||dt
+Les Pieds dans l'Eau - Conques Faubourg|ac|||Conques faubourg|12320||1iz|1hk||dt
+Les Chambres de Grandval|mh|||Grandval, St-Cyprien-sur-Dourdou|12320||15p|1ug||dt
+La Bessayrie - La Grange des Pèlerins - Noailhac|ac|||2 Chemin de la Besseyrie|12320||1g1|1gy||dt
+Chambres d'hôtes à La Bessayrie|mh|||Noailhac 2 Chemin de la Besseyrie|12320||1g1|1gy||dt
+Hôtel aux Gorges du Dourdou - Grand Vabre|h|||Grand-Vabre 29 route de la Vallée|12320||1rq|17u||dt
+Aire  municipale de service pour camping-car de Saint-Cyprien|cp|||Route de Conques|12320||16b|1mc||dt
+La Bonne Etoile|ac|||29 Rue Charlemagne|12320||1j1|1hp||dt
+Manoir de Salleviale|mh|||2 Chemin de Salleviale|12320||146|1px||dt
+Les Noyers de Saint Roch - Chambre d'hôtes|mh|||16 bis route de firmi Les noyers de saint roch|12320||1a7|1c9||dt

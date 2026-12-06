@@ -1,4 +1,9 @@
 @f56055|47.5|-3.3|fr|Étel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Trianon|h|2|18|14 rue du général Leclerc|56410||17q|rt
 La Bulle d'Etel, chambres & Spa|h|||Place de l'Entrepôt 9|56410||17q|q1|o
 Camping Municipal Étel|cp|2||RUE DE LA BARRE|56410||165|ra|m
+Camping municipal d'Etel|cp|2||Rue de la Barre|56410||15r|r6||dt
+Escale de la Ria|mh|||9 rue Amiral Schwerer|56410||17g|s7||dt
+Château de la Garenne - Rêves de mer|ac|||5003 D Rue Colbert|56410||19b|r2||dt
+Les Pierres Bleues - Rêves de Mer|ac||||56410||196|sc||dt

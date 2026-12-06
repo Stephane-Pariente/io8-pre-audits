@@ -1,4 +1,5 @@
 @f59526|50.3|3.3|fr|Saint-Amand-les-Eaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Pasino Saint-Amand-Les-Eaux|h|4|62|Rocade du nord|59230||124|130
 Sure Hotel By Best Western St-Amand-Les-Eaux|h|3|47|Monts des Bruyères|59230||125|139
 Sure Hotel|h||47||59230||10w|133|o
@@ -6,3 +7,8 @@ Gîtes du Moulin Blanc|mh||8|Rue Anatole France 1035|59230||173|ps|o
 Au Château des Thermes|h||||59230||14k|wp|o
 Hôtel du Pasino|h||||59230||13j|12n|o
 Camping le Mont des Bruyères|cp|4||806 rue émile basly|59230||11q|18t|m
+Hôtel du Pasino|h|4||B.P. 60079 Chemin de l'Empire - Rocade Nord|59732||13y|130||dt
+Sure Hotel by Best Western|h|3||Mont des Bruyères Zone commerciale Rocade Nord|59230||13p|13c||dt
+Bistrot de Paris|vv|||33 Grand'Place|59230||15b|zd||dt
+La Maison des Augustines|h|||837 route de Roubaix|59230||16l|ur||dt
+Gîtes La Mare aux Loups|mh|||158 Rue de la Louvière|59230||14v|19b||dt

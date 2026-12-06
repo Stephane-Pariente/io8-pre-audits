@@ -1,2 +1,7 @@
 @f34245|43.3|2.8|fr|Saint-Chinian
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping les Terrasses|cp|3||555 route de Saint Pons|34360||y0|11o|m
+CAMPING LES TERRASSES|cp|3||65 chemin des Cigales|34360||xo|117||dt
+LOGIS HÔTEL LE PRESSOIR|h|||75 avenue de l'Europe Zone Industrielle le Baraille|34360||wy|14b||dt
+LA SOUCHE - MAISON D'HÔTES|mh|||Hameau de Castelbouze|34360||tz|ye||dt
+CHÂTEAU DU PRIEURÉ DES MOURGUES - PRIEURÉ|mh|||Château du Prieuré des Mourgue|34360||10d|17s||dt

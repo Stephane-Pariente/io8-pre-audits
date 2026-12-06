@@ -1,13 +1,17 @@
 @f30351|43.8|4.6|fr|Villeneuve-lès-Avignon
-Ymca Gard Pont d'Avignon|ac||42|7 bis chemin de la Justice|30400||16p|1gh
-Hôtel le Prieuré|h|5|36|7 place du Chapitre|30400||19d|1ij
-Najeti Hôtel la Magnaneraie|h|4|32|37 rue de camp de bataille|30400||1a7|1ga
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Ymca Gard Pont d'Avignon|ac||42|7 bis chemin de la Justice|30400||16p|1gh|
+Hôtel le Prieuré|h|5|36|7 place du Chapitre|30400||19d|1ij|
+Najeti Hôtel la Magnaneraie|h|4|32|37 rue de camp de bataille|30400||1a7|1ga|
 O'cub Hôtel|h|2|23|10 impasse du Rhône|30400||16o|1h3
-Hôtel de l'Atelier|h|3|21|5 rue de la Foire|30400||19b|1iz
-Hôtel les Cèdres|h|3|20|39 Avenue Pasteur|30400||18l|1e3
+Hôtel de l'Atelier|h|3|21|5 rue de la Foire|30400||19b|1iz|
+Hôtel les Cèdres|h|3|20|39 Avenue Pasteur|30400||18l|1e3|
 Chateau de l'Insolas|rt|4|16|63 route départementale 980|30400||1dr|1k7
-Hôtel la Suite|h|4|9|65 rue de la république|30400||1a6|1ih
+Hôtel la Suite|h|4|9|65 rue de la république|30400||1a6|1ih|
 Carré Cardinal|mh||||30400||1a2|1ii|o
 Les Jardins de la livrée|mh||||30400||19o|1ie|o
 Camping Sandaya Ile des Papes|cp|4||1497 route du barrage de villeneuve|30400||1i9|1oq|m
 Camping Vivacamp la Laune|cp|3||Chemin de saint honoré|30400||1bz|1iv|m
+Cit’Hotel L’Oasis d’Avignon|h|2||10 Impasse du Rhône|30400||16p|1h2||dt
+Camping Les Avignon - Vivacamp La Laune|cp|3||Chemin Saint-Honoré|30400||1bg|1j2||dt
+Château de L'insolas|vv|||1 Château de L’Insolas ou des Lions 63, route départementale 980|30400||1dv|1ks||dt

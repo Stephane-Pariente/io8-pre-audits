@@ -1,9 +1,10 @@
 @f74085|45.7|6.6|fr|Les Contamines-Montjoie
-Chalet Hôtel la Chemenaz|h|4|40|Les Hameaux Du Lay|74170||uw|yy
-Résidence Mgm Chalets Laska|rt|4|38|297 chemin des Drets|74170||wc|10g
-Residence Goelia le Nevez|rt|3|30|184 impasse de bonnard|74170||uh|z5
-Hôtel Gai Soleil|h|3|19|288 chemin des Loyers|74170||xh|102
-Hôtel le Christiania|h|2|12|593 Route De Notre-Dame De La Gorge|74170||wp|zn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Chalet Hôtel la Chemenaz|h|4|40|Les Hameaux Du Lay|74170||uw|yy|
+Résidence Mgm Chalets Laska|rt|4|38|297 chemin des Drets|74170||wc|10g|
+Residence Goelia le Nevez|rt|3|30|184 impasse de bonnard|74170||uh|z5|
+Hôtel Gai Soleil|h|3|19|288 chemin des Loyers|74170||xh|102|
+Hôtel le Christiania|h|2|12|593 Route De Notre-Dame De La Gorge|74170||wp|zn|
 Hotel Mgm Chalets Laska|h|4|11|297 Chemin des Drets|74170||wc|10g
 Chalet Nant Rouge|h|||Chemin du Baptieux 132|74170||vh|xu|o
 Gîte les Mélèzes|h|||Chemin du Cugnon 220|74170||v7|zl|o
@@ -11,3 +12,4 @@ La Ferme à Piron|h|||Chemin de la Vy 110|74170||w5|yu|o
 Le Hameau du Ptou|h|||Chemin du P'Tou 41|74170||xp|zg|o
 Camping le Pontet|cp|3||2481 Route De Notre Dame de La Gorge|74170||sm|xt|m
 L'Écrin de Montjoie|ap||||74170||uj|yz|mo
+Centre de Vacances UCPA Contamines|vv|||152 chemin du Nivorin d'en Bas|74170||ww|z2||dt

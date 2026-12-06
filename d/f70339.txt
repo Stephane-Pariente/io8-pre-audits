@@ -1,6 +1,9 @@
 @f70339|47.6|6.4|fr|Mélisey
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel - Restaurant du Lion d'Or|h|||Place du Marché 2|70270||16o|1e9|o
-Moulin Begeot|mh|||Les Granges Baverey 11|70270||1do|1bu|o
+Moulin Begeot|ap|2||Les Granges Baverey 11|70270||1do|1bu|o
 Camping la Pierre|cp|2||10 Les Granges Baverey|70270||1eq|1do|m
 Chalet (nom non renseigné)|ch||||70270||1db|1dx|mo
-Domaine de la Patte d'oie|ch||||70270||1b3|15f|mo
+Domaine de la Patte d'oie|ch|3|||70270||1b3|15f|mo
+Camping la pierre|cp|2||14 Les granges Baverey|70270||1cs|1e7||dt
+Les Chambres Noires|mh|||17 rue du Moulin|70270||16m|1es||dt

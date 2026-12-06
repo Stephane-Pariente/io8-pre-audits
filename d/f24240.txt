@@ -1,5 +1,9 @@
 @f24240|44.7|0.7|fr|Limeuil
-Hôtel les Balcons de l'Espérance|h|3|10|854 route de Beauregard|24510||1f7|1dw
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Balcons de l'Espérance|h|3|10|854 route de Beauregard|24510||1f7|1dw|
 La Rolandie Haute|mh||||24510||1hj|1cs|o
 Camping la Ferme de Perdigat|cp|4||Perdigat|24510||||m
 Camping les Poutiroux|cp|4||Les Poutiroux|24510||1hi|1dw|m
+Chambre d'hôte La Béquie|mh|||60 route de Saut|24510||1fo|1gz||dt
+La Ferme de Perdigat|cp|4||Perdigat 1590 route de la Vézère|24510||1hm|1np||dt
+Le Domaine de la Vitrolle|vv|||La Vitrolle 414 route de la Vitrolle|24510||1gx|1kp||dt

@@ -1,12 +1,16 @@
 @f2b010|42.5|8.7|fr|Algajola
-Hôtel Restaurant l'Ondine|h|2|53|7 A Rue A Marina|20220||u1|19h
-Résidence Dolce Paese|rt|5|46|Vigna al Porto 17|20220||ts|19w
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant l'Ondine|h|2|53|7 A Rue A Marina|20220||u1|19h|
+Résidence Dolce Paese|rt|5|46|Vigna al Porto 17|20220||ts|19w|
 Hôtel le Beau Rivage|h|3|20|Rue A Marina|20220||u1|19h
 Hôtel Saint Joseph|h|2|20|1 chemin de Ronde|20220|||
 Hôtel Serenada|h|3|18|Rue de la Marine|20220||u1|19h
 Hôtel de la Plage les Arcades|h|2|17|15 route nationale|20220|||
 Hôtel Stella Mare|h|3|16|Chemin Santa Lucia|20220||u1|186
-Hôtel de la Plage Santa Vittoria|h|2|15|A Marina|20220||u1|19h
+Hôtel de la Plage Santa Vittoria|h|2|15|A Marina|20220||u1|19h|
 Hôtel Les Arcades|h||||20220||tx|19t|o
 Appartement touristique (nom non renseigné)|ap||||20220||tp|19p|mo
 Camping de la Plage|cp|3||Route Nationale 197|20220||||m
+Pascal Paoli|h|3||RT 30|20220||u5|1cm||dt
+Camping de la Plage|cp|3||Route territoriale 30|20220||u5|1ca||dt
+Casa Orfea|h|2||1 Rue A Marina|20220||u0|19h||dt

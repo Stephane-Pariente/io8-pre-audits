@@ -1,14 +1,23 @@
 @f79202|46.5|-0.4|fr|Parthenay
-Hôtel Saint-Jacques|h|3|45|13 avenue du 114ème Régiment d'Infanterie|79200||147|15j
-Hôtel Restaurant au Relais des Lilas|h|3|40|197 avenue Aristide Briand|79200||14u|1ea
-Hôtel Restaurant Alysa|h|3|13|15 rue Sadi Carnot|79200||14b|17z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Saint-Jacques|h|3|45|13 avenue du 114ème Régiment d'Infanterie|79200||147|15j|
+Hôtel Restaurant au Relais des Lilas|h|3|40|197 avenue Aristide Briand|79200||14u|1ea|
+Hôtel Restaurant Alysa|h|3|13|15 rue Sadi Carnot|79200||14b|17z|
 Hôtel La Meilleraye|h||7|93|79200||15d|16c|o
 La Cressonnière|mh||2|Place du Vauvert 10|79200||15e|15m|o
 M. et Mme Giboury|mh||2|Place du Vauvert 10|79200||15e|15m|o
-Auberge de La Boucholière|ah||||79200||168|1hi|o
+Auberge de La Boucholière|mh||||79200||168|1hi|o
 Hôtel Le Castille|h|2||6|79200||148|15o|o
 Hôtel Restaurant du Nord|h|2||Avenue du Général de Gaulle 86|79200||154|185|o
 M. et Mme Russeil|h|||57|79200||14o|189|o
 Mme Caillaud (Gîtes de France (3 épis))|mh|||51|79200||14r|15e|o
 Mme David|mh|1||4|79200||15t|16t|o
-gîte Saint-Nicolas|mh|||Rue de la Vau Saint-Jacques 73|79200||15q|15o|o
+gîte Saint-Nicolas|ap|||Rue de la Vau Saint-Jacques 73|79200||15q|15o|o
+Le Commerce|h|||30 Boulevard Edgar Quinet|79200||156|18t||dt
+Clo Hujobe|mh|||12 rue de Bellefontaine|79200||11n|16e||dt
+La chambre des amis|mh|||9 rue Jean Giono|79200||11p|157||dt
+Halte Jacquaire|ac|||8 Rue de la Vau Saint Jacques|79200||167|15s||dt
+Un dimanche chez Julie|mh|||36 Rue Louis Aguillon|79200||14t|15h||dt
+LEKKER SLAP|mh|||18 rue des vaux|79200||15c|15m||dt
+Les terrasses du Thouet14|mh|||14 Rue du Sépulcre 14 rue du sépulcre|79200||14n|14v||dt
+Résidence le Château des Plans - Appartement 1 ou 2 chambres|vv|||11 Route de Brossard|79200||16h|1dc||dt

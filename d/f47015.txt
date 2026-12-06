@@ -1,2 +1,7 @@
 @f47015|43.9|0.5|fr|Astaffort
-Hôtel l'Accent|h|2|6|3 avenue d'Agen|47220||19s|15m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Accent|h|2|6|3 avenue d'Agen|47220||19s|15m|
+Chambres d'hôtes de Barbonvielle|mh|||Hameau de Barbonvielle|47220||114|1ar||dt
+Camping Le Pont du Gers|cp|||RN21|47220||1a2|158||dt
+Chambres d'hôtes Fondragon Les Cèdres|mh|||Fondragon Les Cèdres 121 route de Lectoure|47220||17o|168||dt
+Art'home chambres d'hôtes|mh|||13 faubourg Corné|47220||18z|15u||dt

@@ -1,4 +1,5 @@
 @f44136|47.0|-2.4|fr|Préfailles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Calluna|h|3|23|Pointe saint-gildas|44770||10u|1av
 Auberge de jeunesse (nom non renseigné)|ah||||44770||ys|1j8|mo
 Camping Eléovic|cp|4||Route de la Pointe Saint Gildas|44770||10u|1av|m
@@ -8,3 +9,9 @@ Camping le Port Meleu|cp|3||Corniche de Port Meleu|44770||ys|1hr|m
 Maison d'hôtes (nom non renseigné)|mh||||44770||119|17q|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue du Sémaphore 11|44770||112|17g|mo
 Village de Vacances Soleil de Jade|vv|3||187 route de la Pointe Saint Gildas|44770||11f|181|m
+Hôtel le Calluna|h|3||Pointe Saint-Gildas|44770||11o|171||dt
+Camping Eden Villages La Pointe Saint-Gildas|cp|3||Chemin du Port aux ânes|44770||12b|1de||dt
+Les Amis de la Nature|cp|2||36 rue du Port aux Goths|44770||ym|1kr||dt
+Camping le Port Meleu|cp|3||Corniche de Port-Meleu|44770||yv|1im||dt
+Gîte d'étape au Soleil de Jade|ac|||La Pointe St-Gildas|44770||11f|17x||dt
+Les Moussaillons|ac|||Rue du Bazar|44770||zg|1ec||dt

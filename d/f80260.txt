@@ -1,3 +1,5 @@
 @f80260|50.0|1.7|fr|Drucat
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Bois Fontaine|ch|||Rue Le Sueur 410|80132||16t|18i|mo
-Le Plein Sud|ch|||Rue Le Sueur 410|80132||16r|18j|mo
+Le Plein Sud|ch|3||Rue Le Sueur 410|80132||16r|18j|mo
+Le jardin d'Adèle|mh|||506 rue du Bois Boulon|80132||13g|1bl||dt

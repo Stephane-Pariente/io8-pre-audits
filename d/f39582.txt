@@ -1,9 +1,13 @@
 @f39582|46.6|5.5|fr|Voiteur
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Appartement touristique (nom non renseigné)|ap||||39210||17n|ug|mo
-Chez Henriette|ch||||39210||16x|vf|mo
+Chez Henriette|ch|3|||39210||16x|vf|mo
 Gîte des Roches|ch||||39210||16a|w1|mo
 L'Acacia du Japon|ch||||39210||17j|ue|mo
 Le Parc de Jeanne|ch||||39210||16x|uk|mo
 Les Arpents verts|ch||||39210||17v|wa|mo
-Les Isles|ch||||39210||18o|v8|mo
-Les cépages|ch||||39210||15p|vp|mo
+Les Isles|ch|3|||39210||18o|v8|mo
+Les cépages|ch|3|||39210||15p|vp|mo
+Gîte D'line|ac|4||8 Rue du Chalet|39210||16m|v0||dt
+Chambres d'hôtes - auberge de la seille|mh|||22 Grande Rue|39210||17g|vg||dt
+Chambres d'hôtes - la maison dans la vigne|mh|||2 rue du Haut de Courbeau|39210||12a|su||dt

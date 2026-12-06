@@ -1,6 +1,11 @@
 @f11379|42.9|2.8|fr|Sigean
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Seasonova Ensoya|cp|3||54 avenue de Perpignan|11130||ym|1d6|m
 Camping la Grange Neuve|cp|3||17 La Grange Neuve Nord|11130||1ae|132|m
 Les 3 Anges|ch|||Rue du Commerce 1|11130||zu|1dn|mo
 Parc Résidentiel de Loisirs Azureva Sigean|pr|2||1 rue de la Clauze|11130||10n|1cn|m
 Vvf Villages Club Essentiel le Parc des Salines|vv|3||59 rue de la barbacane|11130||zs|1f5|m
+CAMPING SEASONOVA ENSOYA|cp|3||54 avenue de Perpignan|11130||y5|1cs||dt
+VILLA ARTÉMIA - BAROQUE|mh|||30 chemin de la Palme|11130||z3|1eb||dt
+LES ANGES DE SIGEAN - GABRIEL|mh|||1 Rue du Commerce|11130||zu|1dn||dt
+LA CASA DEL ARTI|mh|||80 avenue de Port la Nouvelle|11130||zd|1fh||dt

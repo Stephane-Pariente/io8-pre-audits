@@ -1,6 +1,7 @@
 @f76192|49.9|1.2|fr|Criel-sur-Mer
-Hostellerie de la Vieille Ferme|h|3|31|23 rue de la mer|76910||13g|10z
-Hôtel les Galets|h|3|29|24 rue du 11 Novembre|76910||106|wi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de la Vieille Ferme|h|3|31|23 rue de la mer|76910||13g|10z|
+Hôtel les Galets|h|3|29|24 rue du 11 Novembre|76910||106|wi|
 Chantereine|ah||||76910||xz|wm|o
 Royal Albion Hôtel|h||||76910||13x|108|o
 Villa Les Papillons|mh|||Avenue des Cottages|76910||140|10m|o
@@ -9,3 +10,9 @@ Camping Parc Val d'Albion|cp|1||1 rue de la mer|76910||148|zx|m
 Camping le Mont Joli Bois|cp|3||29 rue de la plage|76910||yw|u5|m
 Camping les Mouettes|cp|3||43 rue de la plage|76910||10a|u0|m
 Résidence du Mas|ap||||76910||146|10e|mo
+Camping Parc Val d'Albion|cp|1||1 rue de la Mer Mesnil-Val-Plage|76910||13w|109||dt
+Le Clos Fleuri|mh|||32, Rue du Quesnay Hameau Les Quesnets|76910||yn|172||dt
+Château de Chantereine|vv|||45 Rue du parc|76910||x9|wy||dt
+La Villa|mh|||Mesnil Val 12 rue de la Mer|76910||13v|10i||dt
+BERNARD Colette|mh|||Mesnil-Val 8 rue Raymond Lemoine|76910||149|10v||dt
+Mme FOVET Luce|mh|||7 Bis Rue de la Plage|76910||wd|vu||dt

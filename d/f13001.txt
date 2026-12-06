@@ -1,16 +1,17 @@
 @f13001|43.3|5.2|fr|Aix-en-Provence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 The Originals Residence Aix Schuman|rt|3|172|1 avenue Robert Schuman|13100||1q8|1y6
 Résidence Odalys City Aix Centre Palais des Congrès|rt|3|142|15 Cours Gambetta|13090|||
 Grand Hotel Roi René Aix en Provence Centre MGallery|h|4|134|24 Boulevard du Roi René|13080|||
-Hôtel Renaissance Aix-En-Provence|h|5|133|320 av Wolfgang Amadeus Mozart|13100||1qu|1u5
+Hôtel Renaissance Aix-En-Provence|h|5|133|320 av Wolfgang Amadeus Mozart|13100||1qu|1u5|
 Hôtel ibis Aix en Provence|h|3|124|CHEMIN DES INFIRMERIES|13100||20y|1va
 Résidence Appart'city la Duranne|rt|3|124|300 avenue du Grand Vallat|13080||1gl|1on
 Hôtel Gril d’Aix Beauvalle|h|3|119|1 rue Jean Andréani|13090||1mz|1tq
-Hôtel Aquabella et Spa|h|4|112|2 rue des étuves|13100||1s8|1w3
+Hôtel Aquabella et Spa|h|4|112|2 rue des étuves|13100||1s8|1w3|
 Hôtel Novotel Aix-En-Provence Beaumanoir les 3 Sautets|h|4|102|Rue Marcel Arnaud|13100||1nb|21f
-Hôtel Birdy|h|4|95|775 avenue Jean René Guillibert de la Lauzière|13290||1ec|1a2
+Hôtel Birdy|h|4|95|775 avenue Jean René Guillibert de la Lauzière|13290||1ec|1a2|
 Residence Garden City Puyricard - le Logis des Clercs|rt|3|95|380 Chemin de la Quille|13540||27q|1qs
-Hôtel Escale Océania Aix-En-Provence|h|3|90|12 avenue de la Cible|13100||1n6|20m
+Hôtel Escale Océania Aix-En-Provence|h|3|90|12 avenue de la Cible|13100||1n6|20m|
 Hôtel le Galice|h|4|90|5 route de Galice|13090||1rh|1tc
 Résidence Adagio Aix en Provence Centre|rt|4|89|3-5 Rue des Chartreux|13100||1rl|1uw
 Hôtel Golden Tulip Aix en Provence|h|4|83|42 route de galice|13080||1fm|1o9
@@ -21,34 +22,67 @@ Hôtel Novotel Aix-En-Provence Pont-De-L'arc Fenouillères|h|4|80|Avenue Arc de 
 Hôtel le Néliö|h|3|75|155 rue Charles Duchesne|13080|||
 Hôtel le Set|h|4|71|1335 Chemin de Granet|13090||1wc|1gz
 Hôtel Campanile Aix en Provence Ouest|h|3|67|80 route de valcros|13090||1qu|1rl
-City Résidence Aix-En-Provence|rt|2|64|42 route de Galice|13090||1ri|1qo
-Hotel Saint Christophe|h|4|61|2 AVENUE VICTOR HUGO|13100||1qn|1wb
-Thecamp Hôtel & Lodges|h|3|60|550 rue Denis Papin|13100||1ij|13g
+City Résidence Aix-En-Provence|rt|2|64|42 route de Galice|13090||1ri|1qo|
+Hotel Saint Christophe|h|4|61|2 AVENUE VICTOR HUGO|13100||1qn|1wb|
+Thecamp Hôtel & Lodges|h|3|60|550 rue Denis Papin|13100||1ij|13g|
 Résidence Odalys City les Floridianes|rt|4|57|24 boulevard Albert Charrier|13080||1fg|1o2
-Hôtel Mercure Aix en Provence la Duranne Gare TGV|h|4|56|97 rue du Docteur Albert Aynaud|13100||1gz|163
-Hôtel Cézanne|h|4|55|40 avenue Victor Hugo|13100||1q3|1wb
+Hôtel Mercure Aix en Provence la Duranne Gare TGV|h|4|56|97 rue du Docteur Albert Aynaud|13100||1gz|163|
+Hôtel Cézanne|h|4|55|40 avenue Victor Hugo|13100||1q3|1wb|
 Hôtel le Concorde|h|3|50|66/68 boulevard du Roi René|13080|||
-Hôtel le Mozart|h|3|48|49 ter cours Gambetta|13100||1pm|1zn
+Hôtel le Mozart|h|3|48|49 ter cours Gambetta|13100||1pm|1zn|
 Hôtel le Pigonnet|h|5|48|5 avenue du Pigonnet|13090||1ot|1v6
-Hôtel l'Escaletto|h|3|44|74 Cours Sextius|13100||1ry|1vt
-Hôtel Rotonde|h|4|41|15 avenue des Belges|13100||1q7|1vd
-Adonis Arc Hôtel Aix|h|3|40|40 Avenue Henri Malacrida|13100||1nc|233
-Aix Hôtel|h|2|37|115 rue charles duchesne|13290||1h9|1bo
+Hôtel l'Escaletto|h|3|44|74 Cours Sextius|13100||1ry|1vt|
+Hôtel Rotonde|h|4|41|15 avenue des Belges|13100||1q7|1vd|
+Adonis Arc Hôtel Aix|h|3|40|40 Avenue Henri Malacrida|13100||1nc|233|
+Aix Hôtel|h|2|37|115 rue charles duchesne|13290||1h9|1bo|
 Hôtel Nègre-Coste|h|4|35|33 cours Mirabeau|13080|||
-Hôtel la Villa Saint Ange|h|5|34|7 traverse Saint Pierre|13100||1pw|1zt
-Hôtel la Caravelle|h|3|30|29 Boulevard du Roy René|13100||1qh|1yh
+Hôtel la Villa Saint Ange|h|5|34|7 traverse Saint Pierre|13100||1pw|1zt|
+Hôtel la Caravelle|h|3|30|29 Boulevard du Roy René|13100||1qh|1yh|
 Hôtel Olympe|h|2|30|2 Chemin des granges|13090||21d|1rd
-Hôtel Cardinal|h|2|29|24 rue cardinale|13100||1qn|1xy
-Hôtel des Augustins|h|3|29|3 rue de la Masse|13100||1r1|1wp
-Hôtel de France|h|3|27|63 rue Espariat|13100||1r2|1wf
+Hôtel Cardinal|h|2|29|24 rue cardinale|13100||1qn|1xy|
+Hôtel des Augustins|h|3|29|3 rue de la Masse|13100||1r1|1wp|
+Hôtel de France|h|3|27|63 rue Espariat|13100||1r2|1wf|
 Le Domaine de l'Oustalia|h|3|24|1170 petite route des Milles|13090||1lz|1rl
 Hôtel Villa Gallici|h|5|23|18 avenue de la Violette|13080||1g7|1pc
 Hôtel Château de la Gaude|h|5|21|3913 route des Pinchinats|13090||1lz|1rl
 Hôtel Restaurant le Mas d'Entremont|h|4|20|315 route d'Avignon|13090|||
-Hôtel Domaine Gao|h|3|18|1075 chemin du Mont Robert|13290||1ib|1if
-Hôtel des Arts|h|2|16|3 rue de la fonderie|13100||1rp|1yf
-Hôtel Vendôme|h|2|16|10 cours des Minimes|13100||1rl|1u8
+Hôtel Domaine Gao|h|3|18|1075 chemin du Mont Robert|13290||1ib|1if|
+Hôtel des Arts|h|2|16|3 rue de la fonderie|13100||1rp|1yf|
+Hôtel Vendôme|h|2|16|10 cours des Minimes|13100||1rl|1u8|
 Hôtel des Quatre Dauphins|h|3|13|54 rue Roux Alphéran|13080|||
-Hôtel Bellegarde By Viktor|h|3|11|2 Place Bellegarde|13100||1sh|1xu
+Hôtel Bellegarde By Viktor|h|3|11|2 Place Bellegarde|13100||1sh|1xu|
 Camping Arc-En-Ciel|cp|3||50 avenue Henri Malacrida|13100||1n3|23k|m
 City Kamp Aix en Provence|cp|4||41 Avenue du Val Saint André|13100||1nw|248|m
+Negrecoste Hotel & Spa|h|4||33 cours Mirabeau|13100||1r0|1x6||dt
+Mercure Aix-en-Provence Beaumanoir|h|4||Rue Marcel Arnaud|13100||1nb|221||dt
+Le Domaine de L'Oustalia|h|3||1170 petite route des Milles|13290||1mo|1gw||dt
+Appart'hôtel Odalys City Aix-en-Provence Centre Rotonde|vv|4||24 boulevard Albert Charrier|13100||1pj|1w0||dt
+L'hôtel du Château de la Gaude|h|5||3959 route des Pinchinats|13100||22o|25d||dt
+Appart'hôtel Odalys City Aix-en-Provence Ouest|vv|3||42 route de Galice|13090||1rw|1qr||dt
+Aparthotel Adagio|vv|4||3-5 rue des Chartreux|13100||1ro|1uw||dt
+Novotel Aix-en-Provence Pont de l'Arc Fenouillères|h|4||Avenue de l'Arc de Meyran|13100||1mu|1yk||dt
+Ibis Aix en Provence|h|3||Chemin des Infirmeries|13100||1mq|21l||dt
+Appart'City Aix-en-Provence - La Duranne|vv|3||300 avenue du Grand Vallat|13290||1hh|164||dt
+Le Néliö|h|3||Les Milles 155 rue Charles Duchesne|13290||1hf|1bn||dt
+Hôtel Le Galice Aix-en-Provence|h|4||5-7 route de Galice|13090||1rf|1t4||dt
+Campanile Aix-en-Provence Sud - Pont de l'Arc|h|3||Pont de l'Arc 1 rue Jean Andréani|13090||1mx|1to||dt
+Hôtel le Pigonnet|h|5||5 avenue du Pigonnet|13090||1oj|1v9||dt
+Villa Gallici|h|5||18 avenue de la Violette|13100||1to|1x2||dt
+Hôtel Restaurant Olympe - association A.D.I.J.H|h|2||Pont de l'Arc 2 chemin des Granges|13090||1ls|1ui||dt
+Ibis Budget Aix en Provence Les Milles|h|2||Pôle d'Activités Les Milles 10 rue du Lieutenant Parayre|13290||1i4|1au||dt
+Hôtel Le Concorde|h|3||66-68 boulevard du Roi René|13100||1qg|1yj||dt
+Appart'hôtel Odalys City Aix-en-Provence Centre Palais des Congrès|vv|3||Espace Forbin 15 cours Gambetta|13100||1qa|1yu||dt
+Hôtel des Quatre Dauphins|h|3||54 rue Roux Alpheran|13100||1qi|1xj||dt
+B&B Hôtel Aix-en-Provence Pont de l'Arc|h|2||4 avenue de l'Arc de Meyran|13100||1mm|1wi||dt
+Grand Hotel Roi René Aix-en-Provence - MGallery|h|4||24 boulevard du Roi René|13100||1q7|1xb||dt
+Les Figuiers|mh|||942 chemin de Fontfiguière|13090||1vk|1my||dt
+Garden & City Aix-en-Provence Puyricard|vv|3||Puyricard 380 chemin de la Quille|13540||27o|1qs||dt
+Villa des Félibres|mh|||4 avenue Saint-Michel du Pigonnet|13090||1o5|1v5||dt
+Le set Hôtel & Spa|h|4||1335 chemin de Granet|13090||1wr|1g1||dt
+Villa Hélène|mh|||920 Chemin Du Vallon De Bagnol|13090||1vw|1t2||dt
+La petite Mazarine|mh|||1135 ch du vallon des lauriers|13080||1w8|23g||dt
+Aparthotel Adagio Access Aix-en-Provence Université|vv|3||1 avenue Robert Schuman|13090||1p6|1wp||dt
+Hôtel Paul|h|||10 avenue Pasteur|13100||1st|1wd||dt
+La Maison d'Aix|h|||25 rue du 4 Septembre|13090||1qe|1xk||dt
+Gîte d'étape des Amis de la Nature|ac|||27 avenue Jean et Marcel Fontenaille Pont de Beraud|13100||1t8|20i||dt
+La Bastide de Paula|h|||43 cours Mirabeau|13100||1r4|1xb||dt

@@ -1,4 +1,5 @@
 @f59260|50.9|2.3|fr|Ghyvelde
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Caravaning du Lac|cp|2||15 rue du Meul'houck|59254||15q|1ke|m
 Camping Ma Campagne|cp|4||71 route d'Uxem|59254||133|1lp|m
 Camping de la Forge|cp|1||148 Route de Zuydcoote|59254||15b|1i2|m
@@ -9,3 +10,10 @@ Camping la Plaine|cp|2||74 rue de la Frontière|59254||16s|1tu|m
 Camping le Cap Vert|cp|2||11 rue du nord|59122||11h|22k|m
 Camping les Palmiers|pr|1||Route de Zuydcoote|59254||15q|1ie|m
 Camping les Sources de la Hooghe Moote|cp|2||188 route d'uxem|59254||10m|1j3|m
+Camping Le Meul-Houck|cp|2||149 rue du Meul-Houck|59254||158|1i9||dt
+Camping Caravaning du Lac|cp|2||15 rue du Meul-Houck|59254||15y|1n1||dt
+Camping de la Forge|cp|1||BP 5 148 route de Zuydcoote|59254||14x|1hr||dt
+Camping La Plaine|cp|3||74 rue de la frontière|59254||16o|1t9||dt
+Camping résidentiel Les Palmiers|cp|1||Route de Zuydcoote|59254||14s|1gw||dt
+Camping Polder et Vacances|cp|||14 rue Saint Antoine Les Moëres|59122||xv|23v||dt
+Camping de la Distillerie|cp|||15 Rue du Nord|59122||11j|22u||dt

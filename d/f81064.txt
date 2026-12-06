@@ -1,8 +1,11 @@
 @f81064|43.8|1.7|fr|Castelnau-de-Montmiral
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Domaine de la Durantie|rt|4|19|La Durantie|81140||19w|wi
 Gîte Les Pierres du Sud|mh|||Guillarmou|81140||17d|uw|o
 Gîte Villa Magarre 4*|mh|||Magarre|81140||14z|pd|o
-Hôtel des Consuls|h||||81140||1a1|xe|o
+Hôtel des Consuls|h|3|||81140||1a1|xe|o
 Camping du Chêne Vert|cp|4||Travers du rieutort|81140||1h6|nv|m
 Les gîtes de Crabet|ch||||81140||1ba|kh|mo
 Parc Residentiel de Loisirs du Chêne Vert|pr|4||Travers du rieutort|81140||1h6|nv|m
+Camping Domaine du Chêne Vert|cp|4||Travers De Rieutort Camping du Chêne Vert 342 Grande route de grésigne|81140||1d5|ox||dt
+Domaine de la Durantie|vv|||81140 La Durantié, 401 - 405 Grande route de Gresigne|81140||1d4|og||dt

@@ -1,8 +1,10 @@
 @f66020|42.4|1.9|fr|Bolquère
-Résidence Vacancéole Appart Vacances Pyrénées 2000|rt|3|148|4 bis avenue du Serrat de l'Ours|66210||wj|18j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Vacancéole Appart Vacances Pyrénées 2000|rt|3|148|4 bis avenue du Serrat de l'Ours|66210||wj|18j|
 Résidence Pierre & Vacances le Séquoia|rt|3|40|22 Avenue du Serrat de l'Ours|66210||xa|18c
-Hôtel l'Ancienne Auberge|h|3|14|10 rue de l’évêque|66210||sa|1da
+Hôtel l'Ancienne Auberge|h|3|14|10 rue de l’évêque|66210||sa|1da|
 Hôtel Restaurant le Lassus|h|2|14|14 place Pierre Patau|66210||sg|1de
 Maison d'hôtes - Gîte d'étape "Les Ramiers"|mh||||66210||ul|197|o
 Maison d'hôtes (nom non renseigné)|mh||||66210||x7|18g|mo
 Village de Vacances le Chalet du Ticou|vv|2||Avenue de la Coume|66210||ub|1c4|m
+LES CHALETS SECRETS|vv|||Hameau des Granges Chemin de Font-Romeu|66210||t4|1bi||dt

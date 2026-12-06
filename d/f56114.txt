@@ -1,7 +1,13 @@
 @f56114|47.2|-3.3|fr|Locmaria
-Résidence les Maisons de Kerdavid Ile|rt|2|9|Village de Kerdavid|56360||tw|1ii
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Maisons de Kerdavid Ile|rt|2|9|Village de Kerdavid|56360||tw|1ii|
 Gîte Guillotte|mh||||56360||rd|1lh|o
-Lannivrec|ah||||56360||q9|1m8|o
+Lannivrec|ap||||56360||q9|1m8|o
 Meublé de tourisme|mh||||56360||uq|1p2|o
 Camping Municipal de Port-Andro|cp|1||Port-Andro|56360||u1|1tu|m
 Camping les Grands Sables Belle Île|cp|3||Les Grands Sables|56360||wg|1gz|m
+Camping Municipal Port Andro|cp|1||2601 Port Andro|56360||u6|1sx||dt
+Les Grands Sables - Camping|cp|3||479 les hauts de grands sables|56360||vu|1hx||dt
+Desk, Bed & Breakfast|mh|||1712 Arnaud|56360||wh|1fm||dt
+Un été à la mer|mh|||Chemin de Port Maria Résidence Marie Galante 48 chemin de Port Maria|56360||q2|1os||dt
+La Maison de Pilote - Chambre d'hôtes|mh|||25 Route de Port Blanc|56360||pt|1nl||dt

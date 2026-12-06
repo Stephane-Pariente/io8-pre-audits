@@ -1,31 +1,32 @@
 @f22168|48.7|-3.6|fr|Perros-Guirec
-Hôtel Roz Marine Thalasso Resort|h|4|91|58 Boulevard Thalassa|22700||w4|12t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Roz Marine Thalasso Resort|h|4|91|58 Boulevard Thalassa|22700||w4|12t|
 Résidence Goélia les 7 Îles|rt|3|74|92 avenue du Casino|22700||vp|12x
 Residence l'Archipel|rt|3|62|64 boulevard Thalassa|22700||w4|12k
 Grand Hôtel Perros Guirec|h|4|57|45 Boulevard Joseph Le Bihan|22700||w9|136
-Best Western Hôtel les Bains|h|3|52|100 avenue du Casino|22700||vy|139
-Hôtel Spa l'Agapa|h|5|45|12 rue des Bons Enfants|22700||vp|15l
+Best Western Hôtel les Bains|h|3|52|100 avenue du Casino|22700||vy|139|
+Hôtel Spa l'Agapa|h|5|45|12 rue des Bons Enfants|22700||vp|15l|
 Hôtel Castel Beau Site|h|4|33|Plage de Saint Guirec|22700||10m|w5
-Hôtel Ker Mor|h|3|28|38 rue du Maréchal Foch|22700||vy|14q
-Hôtel les Costans|h|3|28|14 rue Rouzic|22700||wn|17m
-Hôtel les Bassans|h|4|25|67 Chemin De La Messe|22700||xa|19h
-Hôtel de l'Europe|h|2|24|158 rue Saint-Guirec|22700||10n|vo
-Hôtel le Nautica|h|3|24|87 rue Ernest Renan|22700||sp|17i
+Hôtel Ker Mor|h|3|28|38 rue du Maréchal Foch|22700||vy|14q|
+Hôtel les Costans|h|3|28|14 rue Rouzic|22700||wn|17m|
+Hôtel les Bassans|h|4|25|67 Chemin De La Messe|22700||xa|19h|
+Hôtel de l'Europe|h|2|24|158 rue Saint-Guirec|22700||10n|vo|
+Hôtel le Nautica|h|3|24|87 rue Ernest Renan|22700||sp|17i|
 Hôtel Saint Guirec et de la Plage|h|2|24|Plage saint guirec|22700||10m|w5
-Hôtel Restaurant le Phare|h|2|23|39 rue Saint-Guirec|22700||za|wj
+Hôtel Restaurant le Phare|h|2|23|39 rue Saint-Guirec|22700||za|wj|
 Hôtel les Sternes|h|2|20|Rond point de Perros|22700||ul|18q
 Hôtel au Bon Accueil|h|2|17|11 rue de Landerval|22700||t1|17e
-Hôtel de Perros|h|3|17|28 place de l'Hôtel de Ville|22700||w7|17c
-Hôtel Villa les Hydrangéas|h|3|17|53 boulevard Georges Clémenceau|22700||wx|18r
-Hôtel des Rochers|h|3|16|70 chemin de la Pointe|22700||105|v2
-Hôtel Hermitage|h|2|11|20 rue des frères Le Montréer|22700||vn|16v
+Hôtel de Perros|h|3|17|28 place de l'Hôtel de Ville|22700||w7|17c|
+Hôtel Villa les Hydrangéas|h|3|17|53 boulevard Georges Clémenceau|22700||wx|18r|
+Hôtel des Rochers|h|3|16|70 chemin de la Pointe|22700||105|v2|
+Hôtel Hermitage|h|2|11|20 rue des frères Le Montréer|22700||vn|16v|
 Hôtel du Parc|h|3|10|174 rue Saint Guirec|22700||10l|vw
 Hôtel Restaurant le Suroit|h|3|7|81 rue ernest renan|22700||sk|17i
 Hôtel du Port|h||||22700||sn|17h|o
 La Maison de Marie|mh||||22700||xd|yo|o
 Le Survoit|h||||22700||sj|17h|o
 Mer & Landes|mh|||Chemin de Kernon|22700||vg|10f|o
-Pierre & Vacances|h||||22700||w6|12j|o
+Pierre & Vacances|vv||||22700||w6|12j|o
 Camping Sandaya le Ranolien|cp|5||Chemin du Skevel|22700||11m|wk|m
 Camping Village Perrosien|cp|4||26 rue de Toul Al Lann|22700||ti|11f|m
 Camping du Domaine de Trestraou|cp|3||89 avenue du Casino|22700||vo|12r|m
@@ -35,3 +36,19 @@ Maison d'hôtes (nom non renseigné)|mh|||Route de Randreus|22700||yj|v6|mo
 Villa Gulf Stream|ap||||22700||wc|16i|mo
 West Camping|cp|3||105 rue Gabriel Vicaire|22700||y7|wx|m
 perros guirec 2023|ap||||22700||tt|15s|mo
+Camping Sandaya Le Ranolien|cp|5||Ploumanac'h Boulevard du Sémaphore|22700||ys|xc||dt
+Domaine de Trestraou|cp|3||Plage de Trestraou 89, avenue du Casino|22700||wc|14g||dt
+Hôtel Restaurant Le Castel Beau Site|h|4||Plage de Saint-Guirec Ploumanac'h 137, rue de Saint-Guirec|22700||10n|vd||dt
+Hôtel Saint-Guirec & Coste Mor|h|2||Ploumanac'h 162, rue Saint-Guirec|22700||10v|vn||dt
+Hôtel Les Sternes|h|2||Rond-point de Perros/Louannec|22700||r4|18a||dt
+Grand Hôtel de Perros-Guirec|h|4||Plage de Trestraou 45, boulevard Joseph le Bihan|22700||wc|14g||dt
+Ker Peoc'h|mh|||Port de plaisance 65 Boulevard Yvon Bonnot|22700||um|18v||dt
+Le Bon Repos|mh|||Centre-ville 138 rue du Maréchal Joffre|22700||m0|1fb||dt
+Ty Aganisia|mh|||Centre-ville 14 Rue du Pré|22700||vy|17r||dt
+Ma Ripoz|mh|||Port de plaisance 52 Rue de Landerval|22700||u1|172||dt
+Mer et Landes|mh|||La Clarté 3 chemin de Kernon|22700||uu|104||dt
+La Passerelle|mh|||Perros intérieur 448 Route de Pleumeur Bodou|22700||rw|xp||dt
+Clos des Sentiles - Chambre et Table d'hôtes|mh|||Perros intérieur 61 Route de Kervélégan|22700||pu|zt||dt
+Goélia - Résidence les 7 Îles|vv|||Plage de Trestraou 92, avenue du Casino|22700||wc|14g||dt
+Au Point de Vue|mh|||Sur la corniche 60 boulevard Clémenceau|22700||x0|19l||dt
+Centre de Découvertes Le Hédraou|ac||||22700||w1|1al||dt

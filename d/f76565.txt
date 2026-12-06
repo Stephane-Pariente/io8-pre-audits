@@ -1,7 +1,10 @@
 @f76565|49.7|0.9|fr|Saint-Aubin-sur-Scie
-Hôtel B&B Dieppe Saint-Aubin|h|2|72|500 rue de la Providence|76550||1jj|1cv
-Hôtel Balladins Dieppe|h|2|49|113 impasse de la maison blanche, les vertus|76550||1j3|1dg
-Hôtel Golden Tulip Dieppe|h|4|48|300 Rue de la Providence|76550||1j6|1cy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Dieppe Saint-Aubin|h|2|72|500 rue de la Providence|76550||1jj|1cv|
+Hôtel Balladins Dieppe|h|2|49|113 impasse de la maison blanche, les vertus|76550||1j3|1dg|
+Hôtel Golden Tulip Dieppe|h|4|48|300 Rue de la Providence|76550||1j6|1cy|
 Hôtel Kyriad Dieppe Saint-Aubin sur Scie|h|3|39|382 rue providence|76550||1jb|1cy
 B&B Hôtel|h|||Rue de la Providence 500|76550||1jj|1d0|o
 Crocus|h||||76550||1jh|1ci|o
+Flower Camping Vitamin'|cp|4||865 rue des Vertus|76550||1jn|1cb||dt
+Aux Jolies Sources|mh|||207 rue du Gouffre|76550||1bs|1a5||dt

@@ -1,3 +1,5 @@
 @f67049|48.4|7.5|fr|Blaesheim
-Hôtel Restaurant au Boeuf|h|3|24|32 rue Maréchal Foch|67113||t5|tn
-A l'Arc en Ciel|mh||||67113||tb|ty|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant au Boeuf|h|3|24|32 rue Maréchal Foch|67113||t5|tn|
+A l'Arc en Ciel|ap|3|||67113||tb|ty|o
+Camp CGU|cp|||rue de la tour|67113||uf|tb||dt

@@ -1,3 +1,6 @@
 @f95306|48.8|2.0|fr|Herblay-sur-Seine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Herblay|h|1|82|4 rue René Coty|95220||1js|1gd
-Hôtel B&B Herblay|h|2|48|255 boulevard du 8 mai 1945|95220||1ja|1ee
+Hôtel B&B Herblay|h|2|48|255 boulevard du 8 mai 1945|95220||1ja|1ee|
+Le Clos d'Herblay|mh|||4 rue du Moulin à Pommes|95220||1ht|12o||dt
+Première Classe Herblay|h|1||Rue René Coty|95220||1k1|1fe||dt

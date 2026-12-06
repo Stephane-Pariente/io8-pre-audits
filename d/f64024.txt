@@ -1,19 +1,20 @@
 @f64024|43.3|-1.7|fr|Anglet
-Hôtel Novotel Resort & Spa Biarritz Anglet|h|4|104|68 Avenue d'Espagne|64600||1d6|1cb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Resort & Spa Biarritz Anglet|h|4|104|68 Avenue d'Espagne|64600||1d6|1cb|
 Hôtel Atlanthal|h|4|99|153 boulevard des Plages|64600||1pd|1de
-Hôtel ibis Budget Biarritz Anglet|h|2|84|70 avenue d'Espagne|64600||1d2|1c3
-Hôtel ibis Biarritz Anglet Aéroport|h|3|83|64 avenue d'Espagne|64600||1db|1cr
-Hotel Maison Chiberta|h|4|58|104 boulevard des Plages|64600||1nc|1cf
-Hôtel Kyriad Anglet-Biarritz|h|3|48|10 rue du Cadran|64600||1ek|1i3
+Hôtel ibis Budget Biarritz Anglet|h|2|84|70 avenue d'Espagne|64600||1d2|1c3|
+Hôtel ibis Biarritz Anglet Aéroport|h|3|83|64 avenue d'Espagne|64600||1db|1cr|
+Hotel Maison Chiberta|h|4|58|104 boulevard des Plages|64600||1nc|1cf|
+Hôtel Kyriad Anglet-Biarritz|h|3|48|10 rue du Cadran|64600||1ek|1i3|
 Hôtel les Terrasses d'Atlanthal|h|3|48|153 boulevard des Plages|64600||1pd|1de
 Brindos Lac et Château|h|5|39|1 allée du Château|64600||19c|1aq
-Résidence Villa Clara|rt|4|23|149 Boulevard des Plages|64600||1op|1cw
-Hôtel Bistrot Fine|h|2|10|46 avenue Montbrun|64600||1kl|1ii
-Auberge Nami House|ac||4|14 rue de Tartillon|64600||1hm|1am
+Résidence Villa Clara|rt|4|23|149 Boulevard des Plages|64600||1op|1cw|
+Hôtel Bistrot Fine|h|2|10|46 avenue Montbrun|64600||1kl|1ii|
+Auberge Nami House|ac||4|14 rue de Tartillon|64600||1hm|1am|
 Hôtel Arguia|h||||64600||1me|1c8|o
 Hôtel Résidence Anglet Biarritz Parme|h|||Route de Maignon 28|64600||1cy|1ia|o
-Matsya Hostel|h||||64600||1mj|1ji|o
-Résidence Mer et Golf|h||||64600||1hs|174|o
+Matsya Hostel|ac||||64600||1mj|1ji|o
+Résidence Mer et Golf|vv||||64600||1hs|174|o
 Spot Sleeping|ah||||64600||1ig|18x|o
 Camping Eden Villages Bela Basque|cp|4||2 allée Etchécopar|64600||19o|1am|m
 Chalet (nom non renseigné)|ch||||64600||1f1|1h6|mo
@@ -22,3 +23,11 @@ Odalys Les Villas d'Anadara|ap|||Allée du Cout|64600||1j9|1ak|mo
 Village Vacances Ccas Anglet|vv|2||16-18 rue de Bouney|64600||1j3|19e|m
 Village de Vacances Azureva Anglet|vv|2||48 Promenade des Sables|64600||1jz|1a9|m
 Village de Vacances Belambra Clubs Chambre d'Amour|vv|4||2 Promenade des Sources|64600||1io|17i|m
+Hôtel Brindos, Lac & Château|h|5||1 allée du Château|64600||197|1b8||dt
+Hôtel Kyriad Eco Anglet|h|2||2 bis avenue de Cambo|64600||18h|1k8||dt
+Hôtel Les Terrasses d'Atlanthal|h|3||153 boulevard des Plages|64600||1pk|1cw||dt
+Hôtel Atlanthal|h|4||153 boulevard des Plages|64600||1pg|1d2||dt
+Domaine du Pignada|vv|||1 allée de l'Empereur|64600||1lx|1ir||dt
+Chambre d'hôtes EtcheBri|mh|||9 avenue de la Forêt|64600||1lz|1cy||dt
+Chez Beñat|h|||Adour - Blancpignon 87 avenue de l’Adour|64600||1mj|1jj||dt
+Résidence Océan et Forêt|vv|||11 avenue de la Forêt|64600||1lu|1cl||dt

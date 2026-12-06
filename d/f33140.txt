@@ -1,4 +1,5 @@
 @f33140|44.6|-0.5|fr|Créon
-Hôtel Atena|h|2|46|55 avenue de l'Entre Deux Mers|33670||1bk|19n
-Gîte de la Bastide|ch||||33670||1c4|162|mo
-Le clos de Royon|ch||||33670||1d0|17f|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Atena|h|2|46|55 avenue de l'Entre Deux Mers|33670||1bk|19n|
+Gîte de la Bastide|ch|3|||33670||1c4|162|mo
+Le clos de Royon|ch|3|||33670||1d0|17f|mo

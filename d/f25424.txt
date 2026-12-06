@@ -1,5 +1,10 @@
 @f25424|46.9|6.1|fr|Les Premiers Sapins
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Vallée des Rêves|mh|4|3|Rue de la Vallée 4|25580||1is|1tq|o
-Au pas du comtois|ah||||25580||1ct|1lc|o
+Au pas du comtois|ap|3|||25580||1ct|1lc|o
 Chalet (nom non renseigné)|ch||||25580||158|1hp|mo
 Gîte du Sapey|ch||||25580||19v|1td|mo
+Gîte de Haute Pierre|ac|3||1 rue du Murot|25580||158|1ho||dt
+La Ferme de l'Olivier|mh|||Chemin de l'Olivier|25580||1hp|1px||dt
+Les Gites du Sapey|ac|||1 Le Sapey|25580||1a3|1tm||dt
+Le Chalet de la rando|ac|||1 Chemin de la Grosse-Aige|25580||1gs|1wg||dt

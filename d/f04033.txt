@@ -1,4 +1,5 @@
 @f04033|44.3|6.2|fr|Ubaye-Serre-Ponçon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chambres d'hôtes du Villaret|mh||||04340||14w|1e6|o
 La Haute Combe|mh|||Route de la Haute-Combe La Haute Combe|04340||11y|1b5|o
 Camping Huttopia Lac de Serre Ponçon|cp|3||Lieu-Dit LE FEIN|04340||135|1a1|m
@@ -6,3 +7,6 @@ Camping Lou Pibou|cp|3||2630 route d'Ubaye|04340||17z|16w|m
 Camping la Pierre de l'Aigle|cp|3||La rouvière basse|04340||125|u0|m
 Centre de Vacances de la Ville d'Aubagne|ch||||04340||143|1ch|mo
 Pension Roland|ch||||04340||13p|182|mo
+Camping La Pierre de l'Aigle|cp|3||La Bréole 1020 route du Col des Fillys|04340||13w|t4||dt
+Village Club Rechastel|vv|||La Bréole 8-10 rue Laurent Pascal|04340||185|qa||dt
+Camping Huttopia Lac de Serre-Ponçon|cp|3||Saint-Vincent-les-Forts 3440 route d'Ubaye|04340||17q|1a9||dt

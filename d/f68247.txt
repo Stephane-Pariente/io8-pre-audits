@@ -1,7 +1,10 @@
 @f68247|47.8|6.9|fr|Oderen
-Auberge du Steinlebach|mh||||68830||11v|107|o
-Chalet Refuge des Amis des Vosges de Wittelsheim Graffenwald|ah||||68830||y7|zb|o
-Chalet Saint-Antoine|ah||||68830||xo|12i|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge du Steinlebach|h||||68830||11v|107|o
+Chalet Refuge des Amis des Vosges de Wittelsheim Graffenwald|ac||||68830||y7|zb|o
+Chalet Saint-Antoine|ac||||68830||xo|12i|o
 Chalet du Treh|ah||||68830||yr|ti|o
 Hôtel Wolf|h||||68610||zb|zs|o
 Chalet des Vosges Trotters|ch||||68830||zb|12w|mo
+Camping Le Wagga|cp||||68830||s3|mo||dt
+Gîte d'étape et de séjour du Bergenbach|ac||||68830||v3|f4||dt

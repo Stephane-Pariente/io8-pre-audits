@@ -1,3 +1,16 @@
 @f12096|44.4|2.6|fr|Espalion
-Hôtel de France|h|2|22|36 Boulevard Joseph Poulenc|12500||xn|18v
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de France|h|2|22|36 Boulevard Joseph Poulenc|12500||xn|18v|
 Village de Vacances aux Portes des Monts d'Aubrac|vv|3||66 avenue de saint-pierre|12500||xv|17b|m
+Gîte d'étape A la Halte St Jacques|ac|||8, rue du Docteur Trémolières|12500||y4|19n||dt
+Village de Vacances Aux Portes des Monts d'Aubrac|vv|3||66, route de St-Pierre|12500||yw|14o||dt
+La maison au toit vert|mh|||16, avenue d'Estaing 16 Avenue d'Estaing|12500||yp|19i||dt
+Gîte d'étape du Pont-Vieux|ac|||7, rue Arthur Canel|12500||xv|19f||dt
+Le Temple|mh|||14, avenue de St-Côme|12500||yf|1am||dt
+Camping Roc de l'Arche|cp|||Le Foirail|12500||xw|1bn||dt
+Gîte d'étape Au fil de l'eau|ac|||5, rue Saint Joseph|12500||xp|19k||dt
+Le Relais de Boralde|h|||76 route de Saint-Côme-d'Olt|12500||x6|1eo||dt
+Au jardin des sens|mh|||15, avenue Saint Pierre|12500||y1|174||dt
+Guy et Roselyne Sudres|mh|||19 bis, rue Eugène Salettes|12500||yv|173||dt
+Gîte d'étape|ac|||19 bis, rue Eugène Salettes|12500||yu|173||dt
+Hôtel Egide|h|||9, avenue de Saint-Pierre|12500||xr|17p||dt

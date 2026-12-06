@@ -1,10 +1,15 @@
 @f14536|49.3|0.1|fr|La Rivière-Saint-Sauveur
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Antarès|h|3|78|Rue Saint Clair|14600||u5|187
 Hôtel Première Classe Honfleur|h|1|69|Rue des 4 francs|14600||uy|16a
 Hôtel B&B Honfleur|h|2|59|828 Route du banc|14600||ur|189
 Hôtel Campanile Honfleur la Rivière-Saint-Sauveur|h|3|47|823 Rue Saint-clair|14600||um|16o
-Motel les Bleuets|h|3|27|11 rue desseaux|14600||v0|16x
+Motel les Bleuets|h|3|27|11 rue desseaux|14600||v0|16x|
 Hôtel la Fraîchette|h|3|10|Chemin de Crémanville|14600||s3|1bp
 B&B Hôtel|h|||Chemin du banc|14600||ur|18f|o
 Les Chambres de l'Estuaire|mh||||14600||ud|17h|o
 Chalet (nom non renseigné)|ch||||14600||ua|16o|mo
+Hôtel  Spa La Fraîchette|h|3||229, Chemin de Crémanville|14600||sj|1by||dt
+Antares et Spa Honfleur|h|3||867 Rue Saint-Clair 867 RUE SAINT CLAIR|14600||ue|16f||dt
+Hôtel Kyriad Honfleur|h|3||823 rue Saint-Clair|14600||uk|16n||dt
+Antarès et spa|h|||Rue Saint Clair 867 RUE SAINT CLAIR|14600||u8|17a||dt

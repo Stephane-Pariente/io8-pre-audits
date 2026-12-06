@@ -1,6 +1,9 @@
 @f66178|42.4|2.6|fr|Saint-Jean-Pla-de-Corts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping de la Vallée|cp|3||Route de maureillas|66490||sj|1ib|m
 Camping les Casteillets|cp|3||Les Casteillets|66490||ub|1ej|m
 Che Villargeil|ap||||66490||s0|1hd|mo
-La Fadrina|ap||||66490||s9|1hr|mo
+La Fadrina|ap|3|||66490||s9|1hr|mo
 Maison des Cèdres|ch||||66490||v8|1f6|mo
+CAMPING DE LA VALLEE|cp|3||253 Route de Maureillas|66490||ti|1hr||dt
+CAMPING LES CASTEILLETS|cp|3||5 Chemin de l'Ille|66490||up|1ew||dt

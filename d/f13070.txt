@@ -1,4 +1,6 @@
 @f13070|43.1|5.4|fr|La Penne-sur-Huveaune
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Kyriad Direct Marseille la Valentine|h|3|47|Chemin de saint-lambert|13821||1fe|x5
-Contact Hotel Marseille Aubagne - Gm Hotel|h|2|44|32 Boulevard Claude Antonetti|13821||1fv|wd
-Apparthôtel la Girafe Marseille Est|h|3|18|25-43 boulevard de la Gare|13821||1f2|vu
+Contact Hotel Marseille Aubagne - Gm Hotel|h|2|44|32 Boulevard Claude Antonetti|13821||1fv|wd|
+Apparthôtel la Girafe Marseille Est|h|3|18|25-43 boulevard de la Gare|13821||1f2|vu|
+Hôtel Kyriad Direct Marseille Est - La Penne - Aubagne|h|3||Chemin Saint Lambert Zone Actiparc 2|13821||1fi|w9||dt

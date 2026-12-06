@@ -1,7 +1,8 @@
 @f64065|43.2|-1.8|fr|Ascain
-Hôtel de la Rhune|h|3|31|2 place Berria|64310||14a|1dt
-Hôtel du Pont|h|2|27|55 Route de Saint Jean de Luz|64310||161|1cd
-Hôtel Résidence Alaïa|h|3|25|40 route d'Arraioa|64310||14i|1e8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Rhune|h|3|31|2 place Berria|64310||14a|1dt|
+Hôtel du Pont|h|2|27|55 Route de Saint Jean de Luz|64310||161|1cd|
+Hôtel Résidence Alaïa|h|3|25|40 route d'Arraioa|64310||14i|1e8|
 Hôtel Achafla Baïta|h|2|11|Chemin Morzelay|64310||12r|19l
 Axafla Baïta|h||11|Lotissement Maldatxoa 20|64310||12n|19j|o
 Bidegutzia|mh||5|Quartier Portua|64310||15f|1ci|o
@@ -13,3 +14,9 @@ Gîte Belchenia|ch|||Rue Oletako Bidea 37|64310||146|1dn|mo
 Maison d'hôtes (nom non renseigné)|mh||||64310||14i|1ft|mo
 Village de Vacances Club le Saint-Ignace|vv|3||53 Chemin Harranederrea|64310||12w|1e4|m
 Zelaia|ch|4||Rue Oletako Bidea 2604|64310||12n|15j|mo
+Maison Iratzean|mh|||485 chemin de Teilleria Maison Iratzean|64310||170|1bq||dt
+Cabane et Spa Marosenia Ttiki|mh|||Maison Marosenia Ttiki 1320, Route de Saint Jean de Luz|64310||18f|1a0||dt
+Chambre d'hôte Irrintzi|mh|||291 Chemin d'Errebirako Soroa Ferme Irrintzi|64310||18j|1aw||dt
+Hôtel-Restaurant Trabenia|h|||3404 route d'Olhette|64310||120|12s||dt
+Chambre d'hôtes Haitz-Teya|mh|||86 Chemin de Teilleria Maison Haitz-Teya|64310||16x|1b9||dt
+Hôtel Ilargi|h|||ZA Lanzelai 150 chemin de la Cidrerie|64310||19m|192||dt

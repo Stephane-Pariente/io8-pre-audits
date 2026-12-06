@@ -1,6 +1,9 @@
 @f14437|49.0|-0.5|fr|Mondeville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Caen Est Mondeville|h|1|70|Rue Aristide Boucicaut|14120||19g|1je
 Hôtel ibis Budget Caen Mondeville|h|2|64|1 RUE JOSEPH JACQUARD|14120||18x|1jb
-Hôtel Campanile Caen Est Mondeville|h|3|49|13 rue de Bruxelles|14120||1b9|1i2
+Hôtel Campanile Caen Est Mondeville|h|3|49|13 rue de Bruxelles|14120||1b9|1i2|
 B Hôtel Caen Mondeville|h|1|46|Rue des frères Lumières|14120||17y|1h3
 B Hôtel Caen Est|h||||14120||17r|1gs|o
+Campanile Caen Est - Mondeville|h|||13 rue de Bruxelles ZAC de la Vallée Barrey|14120||1d6|1e2||dt
+Ibis Budget Caen Mondeville|h|2||1 rue Jacquard|14120||1ac|1fo||dt

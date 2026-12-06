@@ -1,4 +1,8 @@
 @f21492|46.9|4.6|fr|Pommard
-Château la Commaraine Hôtel, Spa & Cuverie|h|5|37|24 Grande Rue|21630||ul|1i1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château la Commaraine Hôtel, Spa & Cuverie|h|5|37|24 Grande Rue|21630||ul|1i1|
 Café du Pont|h|2|||21630||u1|1ir|o
 Maison d'hôtes (nom non renseigné)|mh||||21630||v3|1hi|mo
+Les Nuits de Saint-Jean|mh|||9 Rue Sainte-Marguerite|21630||u4|1i4||dt
+Le Clos du Colombier|h|||1, route d'Ivry|21630||v3|1hk||dt
+La Maison de Pommard|mh|||9 Place de l'Église|21630||u7|1i1||dt

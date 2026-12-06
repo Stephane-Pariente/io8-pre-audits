@@ -1,10 +1,17 @@
 @f71176|46.3|3.8|fr|Digoin
-Hôtel des Docks|h|2|19|24 place de la grève|71160||1ec|1bv
-Hôtel le Relais du Canalou|h|2|15|76 Avenue du Général de Gaulle|71160||1f7|1g3
-Hôtel Restaurant le Merle Blanc|h|3|15|36 route de Gueugnon|71160||1jj|1n5
-Hôtel Villa Pona|h|4|8|14 rue nationale|71160||1e2|1d1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Docks|h|2|19|24 place de la grève|71160||1ec|1bv|
+Hôtel le Relais du Canalou|h|2|15|76 Avenue du Général de Gaulle|71160||1f7|1g3|
+Hôtel Restaurant le Merle Blanc|h|3|15|36 route de Gueugnon|71160||1jj|1n5|
+Hôtel Villa Pona|h|4|8|14 rue nationale|71160||1e2|1d1|
 Hôtel Epona|h|||Rue Nationale 14|71160||1e2|1d0|o
 Hôtel de la Gare|h|||Avenue du Général de Gaulle 79|71160||1f7|1g0|o
 Scala & co|h|||Rue Titus Bartoli 41|71160||1e0|1ei|o
 Camping de la Chevrette|cp|3||41 rue de la chevrette|71160||1ds|1a7|m
 Chalet (nom non renseigné)|ch||||71160||1lf|1if|mo
+O' Rives du Canal|mh|||13 Levée du Canal Latéral|71160||1e4|1en||dt
+La Toue Cabanée SPA|mh|||Chassenard 11 Rue du Port|71160||1cu|1cc||dt
+Le Rosier Mignon|mh|||765 Chemin de la  Salle|71160||1mw|1id||dt
+Le Bois Bouillet|ac|||Le Bois Bouillet|71160||1jq|1zv||dt
+Le Refuge du Verdier|mh|||5 impasse Le Garochet|71160||1kt|1hq||dt
+Gîte de groupe La Colline|ac|||333 Chemin de Bel-Air|71160||1ls|1hw||dt

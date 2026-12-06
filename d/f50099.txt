@@ -1,4 +1,5 @@
 @f50099|49.2|-1.4|fr|Carentan-les-Marais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Carentan|h|3|39|Rue du mesnil|50500||s8|1fr
 B&B Domaine St. Hilaire|mh||4||50500||tu|1ch|o
 101e Airborne|mh||||50500||t2|15m|o
@@ -12,3 +13,17 @@ Camping le Haut Dick|cp|4||30 chemin du grand bas pays|50500||ui|18p|m
 Chambre d’hôtes Les Chapelles|ch|||Rue des Chapelles 2|50480||172|1bu|mo
 Kyle Lodge Nomandy HQ|ch|||La Pierre 2|50480||17g|vx|mo
 Maison d'hôtes (nom non renseigné)|mh||||50480||157|14p|mo
+Hébergement groupe > Utah|ac|2||LES VEYS 23 rue d'Auville|50500||ql|1w4||dt
+Gîtes de France G333310 : Domaine du D Day|mh|||St Côme du Mont 3 rue de Barentin|50500||107|zx||dt
+Contact Hôtel Utah Beach Carentan|h|3||SAINT-HILAIRE-PETITVILLE Route d'Isigny 179 rue du Mesnil|50500||sk|1dh||dt
+Chambres d'hôtes > Château Le Colombier|mh|||BREVANDS 2 rue du Colombier|50500||10d|1pl||dt
+L'Auberge Normande|h|||11C boulevard de Verdun|50500||si|17l||dt
+Chambres d'hôtes > Le Marais|mh|||SAINT-HILAIRE-PETITVILLE 22 résidence des Marais|50500||s2|1dx||dt
+Chambres d'hôtes > Manoir de Beaucron|mh|||BRUCHEVILLE 1 Impasse Beaucron|50480||1c3|1k7||dt
+Hôtel Le Vauban|h|||7 rue Sébline|50500||t0|16u||dt
+Chambres d'hôtes > La Ferme Delaunay|mh|||SAINT-COME-DU-MONT 8 village de la Haute Addeville|50500||13g|12z||dt
+Chambre chez l'habitant > Maison avec balcon|mh|||SAINT-HILAIRE-PETITVILLE 2 place du Vert Mesnil|50500||sf|1de||dt
+Chambres d'hôtes > Farmhouse - Le Parisien|mh|||BREVANDS 1390 route de l'Etelan|50500||yy|1p5||dt
+Chambre d'hôtes > Chez Jeanne|mh|||26 rue du Château|50500||sw|17t||dt
+Chambres d'hôtes > Bed & Jeep|mh|||HOUESVILLE 147 route de Carquebut|50480||158|v0||dt
+Chambres d'hôtes > Maison Galop Marin|mh|||SAINT-COME-DU-MONT 2065 route de Carquebut|50500||12f|yq||dt

@@ -1,5 +1,10 @@
 @f57003|48.5|6.9|fr|Abreschviller
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Restaurant Spa Domaine de l’Eclaircie|h|4|24|276 RUE DES VERRIERS LETTENBACH|57560||106|1le
 Hôtel les Cigognes|h|3|18|74 rue du général jordy|57560||122|1id
 Hôtel-Restaurant du Donon|h||5||57560||11v|1j0|o
 Gite communal|mh|||Rue du Moulin 11|57560||11o|1hu|o
+Gîte de groupe le Kysithal|ac|||279 Route du Donon|57560||yz|1rl||dt
+Chambres d'hôtes Les Écureuils|mh|||12 Vallée des Loups|57560||11v|1li||dt
+Camping de la Sarre|cp|||8 rue du Moulin|57560||11o|1hp||dt
+Hôtel Relais du Moulin - Bed & Breakfast|h|||11 Rue du Moulin|57560||11o|1hs||dt

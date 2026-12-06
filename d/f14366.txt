@@ -1,17 +1,25 @@
 @f14366|49.0|0.1|fr|Lisieux
-Auberge Ermitage Sainte Thérese|ac||92|23  RUE DU CARMEL|14100||13l|zr
-Le Grand Hôtel de l’Espérance|h|3|86|16 boulevard Sainte-Anne|14100||13v|zk
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge Ermitage Sainte Thérese|ac||92|23  RUE DU CARMEL|14100||13l|zr|
+Le Grand Hôtel de l’Espérance|h|3|86|16 boulevard Sainte-Anne|14100||13v|zk|
 Hôtel Mercure Lisieux Normandie|h|3|71|177 rue Roger Aini|14100||14b|18l
-B&B Hotel Lisieux Parc des Expositions|h|2|70|112 chemin de la galoterie|14100||13v|199
+B&B Hotel Lisieux Parc des Expositions|h|2|70|112 chemin de la galoterie|14100||13v|199|
 Hôtel ibis Budget Lisieux|h|2|60|1028 avenue Georges Duval|14100||14e|1b0
-Auberge Foyer Louis et Zelie Martin|ac||50|15 AVENUE SAINTE THERESE|14100||13l|10h
-Hôtel Kyriad Lisieux|h|4|48|984 AVENUE GEORGES DUVAL|14100||14e|1ae
-Comfort Hôtel Cathédrale Lisieux|h|3|30|67 RUE HENRY CHERON|14100||14g|yt
-Brit Hotel la Villa des Arts|h|4|17|2 avenue victor hugo|14100||14j|zc
-La Coupe D Or|h|3|15|49 rue Pont Mortain|14100||13z|z8
-Hôtel Saint Louis|h|3|12|4 rue saint- jacques|14100||149|zu
-Ibis Styles|h||331|Rue Roger Aini 177|14100||14f|18f|o
-Manoir de l'Évêché|h||21||14100||158|yw|o
+Auberge Foyer Louis et Zelie Martin|ac||50|15 AVENUE SAINTE THERESE|14100||13l|10h|
+Hôtel Kyriad Lisieux|h|4|48|984 AVENUE GEORGES DUVAL|14100||14e|1ae|
+Comfort Hôtel Cathédrale Lisieux|h|3|30|67 RUE HENRY CHERON|14100||14g|yt|
+Brit Hotel la Villa des Arts|h|4|17|2 avenue victor hugo|14100||14j|zc|
+La Coupe D Or|h|3|15|49 rue Pont Mortain|14100||13z|z8|
+Hôtel Saint Louis|h|3|12|4 rue saint- jacques|14100||149|zu|
+Ibis Styles|h|3|331|Rue Roger Aini 177|14100||14f|18f|o
+Manoir de l'Évêché|vv||21||14100||158|yw|o
 B&B Hotel|h|2|||14100||13t|197|o
 Hôtel de L'Europe|h||||14100||132|zh|o
 Zenao Apparthotel|ap||||14100||172|101|o
+Ibis Budget Lisieux|h|2||1028 Avenue G. Duval D 613|14100||14f|1ac||dt
+Le Garden's - Ibis Styles Lisieux|h|||177 rue Roger Aini|14100||14q|105||dt
+Camping de La Vallée|cp|2||9 rue de la Vallée|14100||19x|xi||dt
+Chocolaterie Mérimée "La Route du Cacao"|ac|||5-7 rue Aristide Briand|14100||14o|zq||dt
+LECONTE Brigitte|mh|||5 chemin du moulin|14100||16f|xk||dt
+Hôtel Le Bellevue|h|||46 rue de Paris 46 Rue de Paris|14100||14b|138||dt
+Chez Dogan Idare|mh|||6 Allée Joseph Mauger|14100||13r|164||dt

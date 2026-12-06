@@ -1,12 +1,13 @@
 @f29046|47.9|-4.5|fr|Douarnenez
-Residence le Coteau et la Mer|rt|4|63|16 route des Roches Blanches|29100||1k8|14n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Residence le Coteau et la Mer|rt|4|63|16 route des Roches Blanches|29100||1k8|14n|
 Hôtel Ternelia Entre Littoral et Montagnes|h|3|59|36 rue des sables blancs|29100||1jx|14z
-Hôtel Spa Valdys – la Baie|h|4|51|42 rue des Professeurs Curie|29100||1jv|15l
-Hôtel Spa Valdys – l’Escale Marine|h|3|50|42 Rue des Professeurs Curie|29100||1jv|15l
-Hôtel de France|h|3|22|4 rue jean jaurès|29100||1hl|1bk
-Hôtel le Bretagne|h|2|22|23 rue Duguay Trouin|29100||1hd|1az
-Hôtel Ty Mad|h|3|15|3 rue Saint-Jean|29100||1jp|16g
-Hôtel du Port Rhu|h|2|13|99 avenue de la Gare|29100||1h8|19j
+Hôtel Spa Valdys – la Baie|h|4|51|42 rue des Professeurs Curie|29100||1jv|15l|
+Hôtel Spa Valdys – l’Escale Marine|h|3|50|42 Rue des Professeurs Curie|29100||1jv|15l|
+Hôtel de France|h|3|22|4 rue jean jaurès|29100||1hl|1bk|
+Hôtel le Bretagne|h|2|22|23 rue Duguay Trouin|29100||1hd|1az|
+Hôtel Ty Mad|h|3|15|3 rue Saint-Jean|29100||1jp|16g|
+Hôtel du Port Rhu|h|2|13|99 avenue de la Gare|29100||1h8|19j|
 Auberge de Kerveoch|h|2|10|42 route de Kerveoch|29100||1cc|1md
 Hôtel le Kériolet|h|2|8|29 rue Croas Talud|29100||1ge|1dc
 Au-dessus du Port|mh||||29100||1io|171|o
@@ -24,3 +25,13 @@ Ferme de Trezulien|ch||||29100||1gk|15e|mo
 Flower Camping de Kerleyou|cp|3||15 chemin de Kerleyou|29100||1j9|12c|m
 Gîte Municipal Les Plomarc'h|ch||||29100||1hb|1du|mo
 Residence Lochmer|ap||||29100||1jq|16s|mo
+Auberge de Kerveoc'h|h|2||42 route de Kerveoc'h|29100||1cd|1mc||dt
+Camping Huttopia Douarnenez|cp|3||Tréboul 69 avenue du Bois d'Isis|29100||1jv|14f||dt
+Ternélia Les Résidences d'Armor|h|3||36 rue des Sables Blancs|29100||1jx|14z||dt
+LA MAISON DU NEVET Chambre Izella|mh|||1 Impasse du Nevet|29100||1h6|1ke||dt
+Résidence DOMITYS Les Gréements d'Or|h|||Voie Florence Arthaud Rue Monte au Ciel|29100||1ha|1ce||dt
+Résidence DOMITYS Les Gréements d'Or|vv|||Voie Florence Arthaud -Rue Monte au ciel|29100||1ho|1bm||dt
+TROCME Malou|mh|||10 bis rue de la Marine|29100||1i4|1c9||dt
+AU BON COIN|mh|||1 rue des Sables Blancs|29100||1in|15c||dt
+Maison Chancerelle|mh|||11 Rue Duquesne|29100||1hz|1an||dt
+Maison tous séjours / Odcvl - Le Steredenn|ac||||29100||1jb|17g||dt

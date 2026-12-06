@@ -1,4 +1,10 @@
 @f40281|43.7|-0.6|fr|Saint-Pierre-du-Mont
-Abor Hotel|h|3|68|112 chemin de lubet|40280||1an|vc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Abor Hotel|h|3|68|112 chemin de lubet|40280||1an|vc|
 Sure Hôtel Mont de Marsan|h|3|48|222 Chemin du Lubet|40280||1am|vj
 Eco Chic|h||||40280||1aq|vo|o
+Sure Hotel by BestWestern|h|3||Rocade Sud Mont de Marsan 222, chemin de Lubet|40280||1ao|vq||dt
+Restaurant L'Airial|h|||112, chemin de Lubet|40280||1aq|vd||dt
+Le clos des Palombes|mh|||1790, avenue Kennedy|40280||14v|pv||dt
+L'Hacienda|mh|||131, impasse du Bosquet|40280||1ei|mf||dt
+Le Clos des Palombes|mh|||1790, av kennedy|40280||1ei|mf||dt

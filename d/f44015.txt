@@ -1,4 +1,9 @@
 @f44015|47.3|-1.9|fr|Blain
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Escale Canal|mh||||44130||18z|19u|o
-Gîte d'étape|mh||||44130||1a3|114|o
+Gîte d'étape|ac||||44130||1a3|114|o
 Camping du Canal|cp|3||Rue Henri II de Rohan|44130||1ak|10u|m
+Le Nid d'Omer|mh|||Saint Omer de Blain 40 La Rouaudais|44130||1as|ap||dt
+Chambre "nantes" -|mh|||37 cohignac|44130||18z|19u||dt
+Chambre brest -|mh|||37 cohignac|44130||18z|19u||dt
+CHAMBRE D'HÔTES ÉCLUSE DU TERRIER|mh|||Lieu-dit L Écluse du Terrier|44130||1bd|1eh||dt

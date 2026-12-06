@@ -1,13 +1,14 @@
 @f73197|45.4|6.6|fr|Peisey-Nancroix
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence l'Orée des Cimes|rt|4|115|Route des Espagnols|73210||164|16o
 Hôtel la Vanoise|h|3|30|Lieu-dit Plan Peisey|73210||15k|19i
-Résidence l'Arollaie|rt|4|30|Plan Peisey|73210||15k|19i
+Résidence l'Arollaie|rt|4|30|Plan Peisey|73210||15k|19i|
 Résidence l'Orée des Neiges|rt|4|23|ZAC des Michailles|73210||12v|187
 Chalet Hôtel la Tarine|h|3|20|Rue des Monts D'Argent|73210||14v|177
 Hôtel Chalet du Bon Air|h|1|17|Route de bovereche|73210||10h|1dc
 La Cour aux Écureuils|h||51||73210||152|1a9|o
 ChaletArc Riders Hostel|ah||||73210||11j|1bk|o
-Club Med Peisey-Vallandry|h||||73210||16j|19g|o
+Club Med Peisey-Vallandry|vv||||73210||16j|19g|o
 Gîte communal des Glières|mh||||73210||zr|1ez|o
 Balcon du Paradis|ch||||73210||169|171|mo
 Camping les Lanchettes|cp|3||Route de boverêche|73210||10h|1dc|m
@@ -33,3 +34,4 @@ Pierra Menta|ch||||73210||15f|19r|mo
 The Goat Shed|ch||||73210||12v|18b|mo
 Village de Vacances Chalet la Vigogne|vv|2||Rue des Monts d'Argent|73210||14v|177|m
 Village de Vacances Club Med Peisey Vallandry|vv|4||Lieu-dit Plan Peisey|73210||15k|19i|m
+CGH Résidences & Spas L'Orée des Neiges|vv|||Vallandry Les Michailles Lieu dit Les Roches|73210||17y|19m||dt

@@ -1,10 +1,12 @@
 @f95018|48.8|2.1|fr|Argenteuil
-Hôtel B&B Argenteuil|h|3|120|114 Quai de Bezons|95100||10w|12l
-Prime Hotel Campanile Argenteuil|h|3|104|1 rue Ary Scheffer|95100||11i|13l
-Hôtel Kyriad Argenteuil|h|3|65|35 boulevard du Général Leclerc|95100||13r|106
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Argenteuil|h|3|120|114 Quai de Bezons|95100||10w|12l|
+Prime Hotel Campanile Argenteuil|h|3|104|1 rue Ary Scheffer|95100||11i|13l|
+Hôtel Kyriad Argenteuil|h|3|65|35 boulevard du Général Leclerc|95100||13r|106|
 Hôtel le Moulin d'Orgemont|h|2|4|2 rue du clos des moines|95100||16r|1bf
 Confotel Hôtel Résidence|h|||Avenue de Stalingrad 52|95100||15r|19a|o
 Hôtel de l'Europe|h||||95100||154|17b|o
 Hôtel du Progrès|h|||Rue Ambroise Thomas 9|95100||123|123|o
 Le Carrfour|h|||Rue Henri Barbusse 134|95100||11s|12b|o
 Le Triage|h||||95100||16s|13t|o
+Hôtel Le Moulin d'Orgemont|h|2||2 Rue du Clos des Moines|95100||17r|1am||dt

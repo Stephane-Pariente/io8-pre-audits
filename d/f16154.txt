@@ -1,3 +1,5 @@
 @f16154|45.5|0.0|fr|Gond-Pontouvre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Angoulême|h|2|61|4 Rue de la croix blanche|16160||1fd|1cx
 B&B Hôtel|h|2|||16160||1f2|1d3|o
+B&B Hôtel Angoulême|h|2||4 rue de la Croix Blanche|16160||1f3|1d3||dt

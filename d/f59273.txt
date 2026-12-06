@@ -1,6 +1,9 @@
 @f59273|50.8|2.0|fr|Gravelines
-The Originals City - Hotel du Paarc|h|3|48|731 RUE EDGARD|59820||1bz|11x
-Hôtel du Beffroi|h|3|40|2 place Albert Denvers|59820||1fw|z1
-Brit Hôtel le Polder Gravelines|h|3|39|9 rue Rubens|59820||1iv|yu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+The Originals City - Hotel du Paarc|h|3|48|731 RUE EDGARD|59820||1bz|11x|
+Hôtel du Beffroi|h|3|40|2 place Albert Denvers|59820||1fw|z1|
+Brit Hôtel le Polder Gravelines|h|3|39|9 rue Rubens|59820||1iv|yu|
 S'evaderTM|h||||59820||1in|12v|o
 Camping des Dunes|cp|4||Rue Victor Hugo|59820||1l8|vw|m
+Bistrot Gourmet|h|||2 Place Albert Denvers|59820||1fx|z2||dt
+Hôtel Face à la mer|h|||14 avenue de la mer|59820||1kt|uh||dt

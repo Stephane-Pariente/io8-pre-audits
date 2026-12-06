@@ -1,5 +1,9 @@
 @f10317|47.8|4.2|fr|Les Riceys
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel le Magny|h|3|12|38 rue du general leclerc|10340||1f8|18m
 Hôtel le Marius|h|3|11|2 Place de l'église|10340||1kt|1at
 Le Clos des Cadoles|h||||10340||1ic|1av|o
 Les Riceys|ah|||Rue du Général de Gaulle 35|10340||1hc|1a1|o
+Gîte communal - Les Riceys|ac|||Mairie|10340||1hu|1b8||dt
+Le Magny|h|3||15 rue de la voie Pouche|10340||1f1|18a||dt
+Le Marius|h|3||2 place de l'église|10340||1l0|1ay||dt

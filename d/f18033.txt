@@ -1,22 +1,23 @@
 @f18033|46.9|2.2|fr|Bourges
-Hôtel ibis Bourges|h|3|86|Rue Vladimir Jankelevitch|18000||1eg|1g8
-Hôtel B&B Bourges 1|h|2|70|2 allée Charles Pathé|18000||14u|13i
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Bourges|h|3|86|Rue Vladimir Jankelevitch|18000||1eg|1g8|
+Hôtel B&B Bourges 1|h|2|70|2 allée Charles Pathé|18000||14u|13i|
 Hôtel Première Classe Bourges|h|1|70|1 allée Charles Pathé Zone|18000||14q|13f
 Hôtel ibis Styles Bourges|h|3|66|ZAC de l'Echangeur|18000|||
 Ace Hôtel Bourges|h|3|65|ZAC de l'échangeur|18000|||
-Hôtel The Originals City le Berry|h|3|65|3 place du Général Leclerc|18000||1hr|1ht
-Hôtel le Christina|h|3|64|5 rue de la halle|18000||1ew|1h0
+Hôtel The Originals City le Berry|h|3|65|3 place du Général Leclerc|18000||1hr|1ht|
+Hôtel le Christina|h|3|64|5 rue de la halle|18000||1ew|1h0|
 Hôtel de Bourbon Mercure Bourges|h|4|58|60/62 avenue Jean Jaurès|18000||1g9|1hm
-Hotel & Spa des Beaux Arts A Member Of Radisson Individuals|h|4|52|1 RUE MOYENNE|18000||1fi|1i0
-Hôtel B&B Bourges 2|h|2|46|4 allée Charles Pathé|18000||14v|13d
+Hotel & Spa des Beaux Arts A Member Of Radisson Individuals|h|4|52|1 RUE MOYENNE|18000||1fi|1i0|
+Hôtel B&B Bourges 2|h|2|46|4 allée Charles Pathé|18000||14v|13d|
 Hôtel Inn Design Bourges|h|2|43|7 avenue Robinson|18000||1em|1i4
 Hôtel Bhoma Bourges Olympia|h|3|41|66 AVENUE D'ORLEANS|18000||1h3|1f6
 Hôtel Kyriad Bourges Sud|h|2|41|15 allée Icare|18000||19v|1as
-Hôtel les Tilleuls|h|3|38|7 Place de la pyrotechnie|18000||1d3|1oi
-Hôtel The Originals Access Bourges Gare|h|2|33|2 place du Général Leclerc|18000||1hp|1hy
-Best Western Hôtel d'Angleterre|h|4|31|1 place des Quatre Piliers|18000||1ew|1i7
-Hôtel Villa C|h|4|21|20 avenue Henri Laudier|18000||1hl|1hx
-Résidence Château de Lazenay|rt|2|20|Rue de la Vernusse|18000||169|1l8
+Hôtel les Tilleuls|h|3|38|7 Place de la pyrotechnie|18000||1d3|1oi|
+Hôtel The Originals Access Bourges Gare|h|2|33|2 place du Général Leclerc|18000||1hp|1hy|
+Best Western Hôtel d'Angleterre|h|4|31|1 place des Quatre Piliers|18000||1ew|1i7|
+Hôtel Villa C|h|4|21|20 avenue Henri Laudier|18000||1hl|1hx|
+Résidence Château de Lazenay|rt|2|20|Rue de la Vernusse|18000||169|1l8|
 L'Amantine|mh||3|Rue Henri Ducrot 7|18000||1eb|1im|o
 Arcane|h|2|||18000||1hp|1hz|o
 Auberge de jeunesse de Bourges|ah||||18000||1d6|1i4|o
@@ -24,3 +25,13 @@ L'Oustal|mh|||Rue Félix Chédin 7|18000||1iq|1i2|o
 La Dame Blanche|mh||||18000||1ft|1he|o
 Camping de Bourges|cp|3||26 boulevard de l'Industrie|18000||1bu|1i3|m
 Hôtel (nom non renseigné)|h||||18000||1ad|1i9|mo
+Hôtel de Bourbon Mercure Bourges|h|4||60/62 avenue Jean Jaurès|18000||1gw|1hu||dt
+Ibis Styles|h|3||Zac de l'Echangeur|18000||156|14g||dt
+Ace Hôtel|h|3||Zac de l'Echangeur|18000||14u|14p||dt
+"Les Bonnets Rouges"|mh|3||3 rue de la Thaumassière|18000||1f1|1jk||dt
+Chambres d'hôtes "Cœur de Bourges"|mh|||10 rue Hôtel Lallemant|18000||1f8|1j3||dt
+HOMA Bourges|h|3||66 avenue d'Orléans|18000||1h4|1fa||dt
+Hôtel Première Classe|h|1||Allée Charles Pathé|18000||1hi|12x||dt
+"La Mozaïc"|mh|||3 Rue Bertin|18000||1cs|1k9||dt
+Kyriad CVDL|h|2||15 allée Icare|18000||19u|1as||dt
+L'Hôtel de Panette|mh|||1 Rue Henri Ducrot|18000||1eh|1ij||dt

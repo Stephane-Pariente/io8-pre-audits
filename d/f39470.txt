@@ -1,17 +1,25 @@
 @f39470|46.3|5.9|fr|Les Rousses
-Hôtel Restaurant la Redoute|h|3|25|357 route blanche|39220||1fl|184
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Redoute|h|3|25|357 route blanche|39220||1fl|184|
 Hôtel le Yeti|h|3|19|Route blanche|39220||1cb|1a5
-Hôtel Domaine du Mont-Saint-Jean|h|3|10|286 route du Mont-Saint-Jean|39220||1f2|1cu
-Hôtel l'Arbézie Franco Suisse|h|2|10|601 rue de la frontière, La cure|39220||19n|1c0
-Hôtel le Lodge|h|3|9|309 rue pasteur|39220||1fb|18l
-Hôtel la Ferme du Père François|h|3|7|214 rue Pasteur|39220||1fe|18h
+Hôtel Domaine du Mont-Saint-Jean|h|3|10|286 route du Mont-Saint-Jean|39220||1f2|1cu|
+Hôtel l'Arbézie Franco Suisse|h|2|10|601 rue de la frontière, La cure|39220||19n|1c0|
+Hôtel le Lodge|h|3|9|309 rue pasteur|39220||1fb|18l|
+Hôtel la Ferme du Père François|h|3|7|214 rue Pasteur|39220||1fe|18h|
 Au Gai Pinson|h|||Route Blanche 1465|39220||1d4|19w|o
 Hôtel Club Côté Dôle|h|3|||39220||14r|1ei|o
-La loge à Ponard|mh||||39220||1hy|176|o
-Le Grand Tétras|mh||||39220||1hr|1a7|o
+La loge à Ponard|ap||||39220||1hy|176|o
+Le Grand Tétras|vv||||39220||1hr|1a7|o
 Lamesnie|ap||2|Impasse des Sorbiers 12|39220||1ed|19d|mo
 B&B Les Belluis Les Rousses|ap|||Rue Traversière 16|39220||1fl|18n|mo
 Chagny aux Rousses|ch||||39220||1dr|1fa|mo
-Gîte de Gouland|ch||||39220||1i3|11k|mo
+Gîte de Gouland|ch|1|||39220||1i3|11k|mo
 Village de Vacances Hôtel Club Côté Dole, Ussim Vacances les Rousses|vv|3||La Pile Dessus|39220||18h|1bc|m
 Village de Vacances Odésia le Chalet du Grépillon|vv|3||368 rue du Grépillon|39220||1gu|17q|m
+Odesia Vacances Le Grépillon - Village de vacances|vv|3||381 route du Grépillon|39220||1h7|17x||dt
+Le Grenier des Rousses|mh|||La Bourbe|39220||1mz|1n1||dt
+Chalet des Tuffes|ac|||Route du Col de la Faucille|39220||15u|1cr||dt
+Hotel Restaurant LE YETI|h|3||1465 Route Blanche|39220||1d4|19w||dt
+Le Joyeux Logis - Centre de vacances|vv|||350 Route des Rousses d'Amont|39220||1gy|198||dt
+Maison d'hôtes - Les Bellui's|mh|||16 rue Traversière|39220||1fl|18l||dt
+Chambres d'hôtes Garcia Ballester|mh|||41 Impasse des Écureuils|39220||1ge|19p||dt

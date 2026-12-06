@@ -1,3 +1,5 @@
 @f82184|43.9|1.4|fr|Vaïssac
-Hôtel Chez Terrassier|h|2|18|205 rue du village|82800||110|1b1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chez Terrassier|h|2|18|205 rue du village|82800||110|1b1|
 Camping Aici Sèm Pla|cp|2||2855 route de Montricoux Labadio|82800||15h|1h8|m
+Camping Aïci Sem Pla|cp|2||2855 route de Montricoux Labadio|82800||155|1ho||dt

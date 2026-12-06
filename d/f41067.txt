@@ -1,6 +1,11 @@
 @f41067|47.4|1.3|fr|Cour-Cheverny
-Hôtel le Relais des Trois Châteaux|h|4|36|1 place Victor Hugo|41700||ua|171
-Hôtel Restaurant le Saint Hubert|h|3|20|122 rue nationale|41700||tu|17q
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais des Trois Châteaux|h|4|36|1 place Victor Hugo|41700||ua|171|
+Hôtel Restaurant le Saint Hubert|h|3|20|122 rue nationale|41700||tu|17q|
 La Bijouerie|mh||||41700||xh|12w|o
 Camping les Cabanes du Tertre|cp|3||35 Voie du Tertre|41700||y4|14b|m
 La Maison de Bois Vert|ch||||41700||ui|1gt|mo
+La Cardabelle|mh|||16 rue Denet|41700||u9|15x||dt
+Le Béguinage|mh|||14 rue nationale Le Béguinage rue denet|41700||up|164||dt
+Les cabanes du Tertre|cp|3||35 Voie du Tertre|41700||y5|13k||dt
+Villa l'arbre bleu|mh|||1 Chemin des Roncinières|41700||vm|1ck||dt

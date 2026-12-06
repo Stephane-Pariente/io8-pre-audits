@@ -1,3 +1,5 @@
 @f47310|44.2|0.2|fr|Tonneins
-Hôtel Côte Garonne|h|3|8|36 Cours de l'Yser|47400||1g9|ug
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Côte Garonne|h|3|8|36 Cours de l'Yser|47400||1g9|ug|
 Hôtel Quai 36|h||||47400||1g9|uf|o
+La Maison DUFFOUR|mh|||21 cours de la Marne|47400||1gm|tn||dt

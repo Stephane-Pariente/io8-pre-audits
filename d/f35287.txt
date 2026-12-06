@@ -1,6 +1,7 @@
 @f35287|48.5|-2.3|fr|Saint-Lunaire
-Hôtel Kan Avel|h|1|12|15 Place de l'Eglise|35800||11f|1hi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kan Avel|h|1|12|15 Place de l'Eglise|35800||11f|1hi|
 Gite Vent de Sud|mh|||Lieu-dit Launay|35800||uv|1kc|o
-La Pensée|mh||||35800||11x|1gi|o
+La Pensée|ap||||35800||11x|1gi|o
 Camping Longchamp|cp|4||773 boulevard de Saint Cast|35800||115|1dr|m
 Camping la Touesse|cp|4||171 rue de la Ville Géhan|35800||10b|1ny|m

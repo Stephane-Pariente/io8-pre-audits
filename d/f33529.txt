@@ -1,13 +1,14 @@
 @f33529|44.5|-1.4|fr|La Teste-de-Buch
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence All Suites Appart Hôtel la Teste-De-Buch|rt|3|210|Landes des deux crastes|33260||vj|26b
-All Suites Hostel Bassin d’Arcachon – la Teste-De-Buch|h|3|78|280 rue Eugène Chevreul|33260||tt|25u
-Hôtel Holiday Inn Express Arcachon la Teste|h|3|77|9 AVENUE DE BINGHAMTON|33260||wc|21r
-Hôtel ibis Arcachon la Teste|h|3|75|1 impasse du Bosquet|33260||wf|204
-Greet Hotel la Teste Bassin d'Arcachon|h|3|47|75 avenue du général Leclerc|33260||15l|1x7
-ibis Budget la Teste Bassin d'Arcachon|h|2|46|7 avenue de Binghamton|33260||we|21l
-Hôtel Ha(a)ïtza|h|5|38|1 place Louis Gaume|33115||tg|1hp
+All Suites Hostel Bassin d’Arcachon – la Teste-De-Buch|h|3|78|280 rue Eugène Chevreul|33260||tt|25u|
+Hôtel Holiday Inn Express Arcachon la Teste|h|3|77|9 AVENUE DE BINGHAMTON|33260||wc|21r|
+Hôtel ibis Arcachon la Teste|h|3|75|1 impasse du Bosquet|33260||wf|204|
+Greet Hotel la Teste Bassin d'Arcachon|h|3|47|75 avenue du général Leclerc|33260||15l|1x7|
+ibis Budget la Teste Bassin d'Arcachon|h|2|46|7 avenue de Binghamton|33260||we|21l|
+Hôtel Ha(a)ïtza|h|5|38|1 place Louis Gaume|33115||tg|1hp|
 Hôtel Ttiki-Etchea|h|2|27|2 place Louis Gaume|33115||ti|1hl
-Hôtel la Guitoune|h|4|24|95 boulevard de l'Océan|33115||104|1iv
+Hôtel la Guitoune|h|4|24|95 boulevard de l'Océan|33115||104|1iv|
 Hôtel de France|h|2|13|35 bis rue du Port|33260||11t|1yx
 La Co(o)rniche|h|5|29||33115||s8|1gs|o
 All Suites Appart Hôtel|h|3|||33260||uc|269|o
@@ -22,3 +23,15 @@ Camping de la Dune|cp|3||Route de Biscarosse|33115||m4|1fz|m
 Camping les Bonnes Vacances|cp|2||121 rue André Lesca|33260||12r|25c|m
 Gilou|ap||||33260||11c|1zy|mo
 Prl le Domaine de la Forge|pr|4||Route de Sanguinet|33260||r1|22l|m
+Camping de la Dune|cp|3||Route de Biscarrosse|33115||ml|1g1||dt
+Camping MS Le Pyla|cp|4||Route de Biscarrosse|33115||ll|1fv||dt
+Camping Panorama du Pyla|cp|4||Route de Biscarrosse|33115||k7|1dz||dt
+Camping Le Petit Nice|cp|||Route de Biscarrosse|33115||k1|1df||dt
+Camping La Pinèda|cp|4||Route de Cazaux Lieu-dit Jaumard|33260||fi|1wq||dt
+Parc résidentiel de loisirs Le Domaine de La Forge|pr|4||Route de Sanguinet|33260||t2|2ad||dt
+Villa du Pyla|vv|||4 Avenue du Figuier|33115||10t|1ij||dt
+La Canopée du Bassin|vv|||Parc d'activités 170 Avenue Vulcain|33260||vy|24d||dt
+Les Chambres du Mourillat - M. et Mme FABRE|mh|||10 bis chemin de Mourillat|33260||11c|1xb||dt
+Hôtel Etche-Ona|h|||255 boulevard de l'Océan|33115||v8|1iw||dt
+Le Temps des Pins|mh|||24 Rue des Prunus|33260||101|23c||dt
+Les Pins Verts|mh|||3 Rue des Pins Verts|33260||wy|1yn||dt

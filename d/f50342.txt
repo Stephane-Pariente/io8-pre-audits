@@ -1,4 +1,5 @@
 @f50342|49.5|-1.4|fr|Montfarville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Fleur & Mer|mh|||Rue de la Grand'Ville 49|50760||16w|13b|o
 Les Hougues|mh||||50760||196|138|o
 Chalet (nom non renseigné)|ch||||50760||192|14t|mo
@@ -6,3 +7,5 @@ Gîte de Mer|ch|||Rue du Maire 5a|50760||173|144|mo
 Les Granites|ch||||50760||17a|12n|mo
 Maison d'hôtes (nom non renseigné)|mh||||50760||16z|13w|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue de la Croix Muette 8|50760||17s|zz|mo
+Gîtes de France G333151 : Entre Terre et Mer|mh|||8 rue de la Croix Muette|50760||17u|zz||dt
+Chambre d'Hôtes > Entre Roches et Marées|mh|||29 rue des Roches|50760||18y|102||dt

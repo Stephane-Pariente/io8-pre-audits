@@ -1,10 +1,23 @@
 @f47323|44.3|0.5|fr|Villeneuve-sur-Lot
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Villeneuve-Sur-Lot|h|3|48|ZAC Brignols|47300||12n|1ou
 Hôtel Mercure Villeneuve sur Lot Moulin de Madame|h|4|30|Route de Casseneuil|47300||z4|1jk
-Hôtel des Remparts|h|2|9|1 rue Étienne Marcel|47300||u6|1kl
+Hôtel des Remparts|h|2|9|1 rue Étienne Marcel|47300||u6|1kl|
 Moulin de Madame|h|4|30||47300||y9|1jl|o
-Ibis|h||||47300||tv|1vi|o
+Ibis|h|3|||47300||tv|1vi|o
 L'Épicurien|h||||47300||sa|1kb|o
 La Résidence|h||||47300||se|1kf|o
-Le Glacier|h||||47300||u2|1ld|o
+Le Glacier|h|3|||47300||u2|1ld|o
 Le Terminus|h||||47300||se|1k8|o
+Mercure Villeneuve-sur-Lot Le Moulin de Madame|h|4||Route Casseneuil|47300||103|1hl||dt
+Hôtel Les Platanes|h|||40 boulevard de la Marine|47300||ua|1kw||dt
+La Maison de Velours|mh|||21 rue de Velours|47300||t6|1mf||dt
+La Reinette|mh|||2483 route de Savignac-sur-Leyze|47300||102|26i||dt
+Poney-Club de la Marsale|vv|||La Marsale|47300||x4|201||dt
+Manoir Blanche Haut|mh|||2533 Route de Lacaussade|47300||10x|1zy||dt
+Les Chambres d'hôtes du Domaine de Dolly|mh|||707 route du Pech d'Espagne|47300||yw|1t5||dt
+L'écluse|h|||Le Moulin de Madame Route de Casseneuil|47300||y5|1jj||dt
+Ô'Régal|h|||31 avenue du Marechal Leclerc|47300||sh|1l0||dt
+Le Campanile|h|||La Lande RN21 - Route d'Agen|47300||oi|1n9||dt
+Aux Trois Mûriers|mh|||137, Impasse de Las Piétat|47300||u3|1ll||dt
+Le Manoir du Moulin de Madame|mh|||722 Route du Moulin de Madame|47300||yj|1io||dt

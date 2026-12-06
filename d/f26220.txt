@@ -1,13 +1,32 @@
 @f26220|44.2|5.0|fr|Nyons
-Hôtel Restaurant Colombet|h|3|21|53 place de la Libération|26110||18p|12u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Colombet|h|3|21|53 place de la Libération|26110||18p|12u|
 Hotel la Picholine|h|3|16|1277 Promenade de la Perriere|26110||1a0|115
-Hôtel la Caravelle|h|3|12|8 rue des Antignans|26110||17g|10x
-Hôtel la Bastide des Monges|h|3|10|Route d´Orange|26110||13r|t6
+Hôtel la Caravelle|h|3|12|8 rue des Antignans|26110||17g|10x|
+Hôtel la Bastide des Monges|h|3|10|Route d´Orange|26110||13r|t6|
 Hôtel les Oliviers|h|2|10|2 rue André Escoffier|26110||19o|131
-Bulles d'Olive - Maison d'hôtes insolite|mh||3|Chemin des Hautes Gothières 46|26110||16s|13y|o
-Le Clos du Papoune|mh||3|Rue Pierre Bonnet 4|26110||18r|10e|o
-Gîte Les Ecureuils|mh||||26110||16g|15p|o
+Bulles d'Olive - Maison d'hôtes insolite|ap||3|Chemin des Hautes Gothières 46|26110||16s|13y|o
+Le Clos du Papoune|ap||3|Rue Pierre Bonnet 4|26110||18r|10e|o
+Gîte Les Ecureuils|ac||||26110||16g|15p|o
 Le Clos des Ruynes|mh|||Avenue Paul Laurens 56|26110||18q|10y|o
 Le Petit Nice|h||||26110||18j|128|o
 Le Pontias|ap||1|Impasse des Récollets 9|26110||18c|12e|mo
 Camping les Clos|cp|4||Route de Gap|26110||1aw|16b|m
+La Maison d'Antaram|mh|||40, Rue Camille Bréchet|26110||176|10h||dt
+Les Clos|cp|4||1354 route de Gap|26110||19o|16w||dt
+La Villa des Poètes|mh|||531 chemin de Bellevue|26110||153|sz||dt
+Hôtel La Picholine|h|3||1277, promenade de la Perrière|26110||19u|11k||dt
+Hôtel Les Oliviers|h|2||2  rue André Escoffier|26110||194|12v||dt
+Pause-provençale|mh|||31 rue des Souchères|26110||18r|z7||dt
+Les Cigales|mh|||Route de Mirabel 375 Impasse des Hortz|26110||16z|12h||dt
+Chambres d'hôtes de Fongaro|mh|||46 route de Montélimar Quartier Fongaro|26110||19v|ze||dt
+Le Mas du Grand Chêne|mh|||171 Chemin du Buisson des Combes|26110||18p|wp||dt
+Côté jardin|mh|||15 route de Montélimar|26110||18z|10f||dt
+La Pastorale|mh|||138 Promenade de la Digue Maison individuelle au portail gris au bout de la voie privée|26110||17m|119||dt
+Le Clos des Laurons – Chambre d’hôtes|mh|||131 avenue Frédéric Mistral|26110||16v|x6||dt
+Maison de Vacances Perce Neige|ac|||chemin Saint Martin|26111||16f|vm||dt
+Au Pays de Cocagne|pr|||160 chemin de la rochette|26110||16p|vd||dt
+Hôtel Coco Marco|h|||4 avenue Paul Laurens|26110||18i|128||dt
+Foyer de Jeunes Travailleurs Constantin|ac|||36 avenue Paul Laurens|26110||18k|11h||dt
+Domaine Nyons Saint Rimbert|ac|||Quartier Saint Rimbert|26110||158|12y||dt
+Le Mas de César|mh|||3 ème maison à droite après l' 870 route de Rieux Les haut Rieux|26110||170|15n||dt

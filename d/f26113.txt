@@ -1,12 +1,13 @@
 @f26113|44.6|5.2|fr|Die
-Hôtel des Alpes|h|2|24|87 rue Camille Buffardel|26150||16p|1bu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Alpes|h|2|24|87 rue Camille Buffardel|26150||16p|1bu|
 Hôtel Restaurant le Carnot|h|2|11|13 avenue sadi carnot|26150||184|19e
 Hôtel l'Escale de Die|h|3|9|Avenue de la Clairette|26150||18p|17e
-Hôtel Restaurant le Viaduc|h|2|3|15 RUE DU VIADUC|26150||16c|1ch
+Hôtel Restaurant le Viaduc|h|2|3|15 RUE DU VIADUC|26150||16c|1ch|
 Abbaye de Valcroissant|ah||||26150||14l|1sh|o
 Chambre d'hôtes Laurent Besset|mh||||26150||16j|1b8|o
-Gîte d'étape d'Ourouses|mh|||Chemin de Piscigne 630|26150||1a8|1ax|o
-Gîte de Beauregard|mh||||26150||141|1gu|o
+Gîte d'étape d'Ourouses|ac|||Chemin de Piscigne 630|26150||1a8|1ax|o
+Gîte de Beauregard|ap|2|||26150||141|1gu|o
 Le Chamois Dort|mh|||Chemin des Combes 985|26150||19i|1cb|o
 Camping Municipal de Justin|cp|2||Quartier du Pont Rompu|26150||15u|1an|m
 Camping de Charmarges|cp|2||1 route de Valence|26150||195|158|m
@@ -20,3 +21,11 @@ La parenthèse|ch|||Rue des Barrys 9B|26150||16e|1c2|mo
 Libr'Escale|ch||||26150||168|1cj|mo
 Un air de Die|ch||||26150||z7|1fe|mo
 Vvf  Essentiel Sud Vercors à Die|vv|3||Hameau de Plas|26150||||m
+Hôtel-Restaurant l'Escale de Die|h|3||6 impasse de la Clairette|26150||18y|16g||dt
+Hôtel-Restaurant La Petite Auberge|h|2||13 avenue Sadi Carnot|26150||183|19j||dt
+Chambre d'Hôtes - Le Glandasse|mh|||905 Route du Col de Rousset|26150||1ar|18t||dt
+Centre d'accueil Le Martouret|vv|||340 Route d'Ausson - BP 36|26150||13p|1dm||dt
+VVF Villages Sud Vercors - Die|vv|||Hameau de Plas Les Voconces|26150||19n|1c1||dt
+Gîte d'Etape Alvéoles à la Miellerie|ac|||Gîte d'étape Alvéoles 8 chemin de l’Aube|26150||15o|1au||dt
+Chambre d'hôtes la Presqu'île|mh|||101 rue Camille Buffardel|26150||16n|1c0||dt
+Chambre d'hôtes ~ Sous le paulownia|mh|||67 avenue Sadi Carnot|26150||17m|1ah||dt

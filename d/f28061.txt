@@ -1,4 +1,6 @@
 @f28061|48.1|1.0|fr|Brou
-Hôtel le Plat d'Etain|h|3|16|15, place des Halles|28160||uc|1ap
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Plat d'Etain|h|3|16|15, place des Halles|28160||uc|1ap|
 Domaine de la Tremblaye|mh||||28160||qq|13t|o
 Camping Municipal de Brou|cp|2||Route des Moulins|28160||u5|17i|m
+Camping de Brou|cp|2||27 Route des Moulins|28160||u6|16v||dt

@@ -1,3 +1,8 @@
 @f46191|44.3|1.2|fr|Mercuès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Château de Mercuès|h|4|30|Route du Château|46090||1j8|1gm
 Le Clos Fleuri|mh||||46090||1j0|1ff|o
+Hôtel Restaurant Château de Mercuès|h|4||Route du Château|46090||1in|1ig||dt
+La Table de Mercuès|h|||Route du Château|46090||1in|1if||dt
+Le Mas Azémar|mh|||629 Rue du Mas de Vinssou|46090||1jf|1eo||dt
+Le Relais des Anges|mh|||498 Grand Rue|46090||1ix|1fh||dt

@@ -1,7 +1,13 @@
 @f22166|48.7|-3.5|fr|Penvénan
-Grand Hôtel de Port-Blanc|h|2|21|1 boulevard de la Mer|22710||11u|1g1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel de Port-Blanc|h|2|21|1 boulevard de la Mer|22710||11u|1g1|
 Invitation au Rivage|mh|||Rue des Ajoncs d'Or 18 bis|22710||11h|1qc|o
 Le Crustacé|h||||22710||v4|1ku|o
-centre vacances|ah||||22710||114|1df|o
+centre vacances|ac||||22710||114|1df|o
 Camping des Dunes|cp|2||Rue des dunes|22710||10l|1cq|m
 Camping les Hauts de Port Blanc|cp|3||12 bis rue de Keranscoualc'h|22710||wu|1j3|m
+Camping des Dunes|cp|2||Port-Blanc Rue des Dunes|22710||112|1bn||dt
+Ti Brao|mh|||6 Rue de la Poste|22710||v7|1kw||dt
+Chambre d'hôtes les Hortensias|mh|||24 Rue du Docteur Pichouron|22710||y2|1jf||dt
+Valérie Le Tynevez|mh|||Port-Blanc 10 bis rue Crec'h Morvan|22710||111|1e3||dt
+Ty ar Bleuenn|mh|||Résidence de Kérilis - Voie D n°5|22710||ub|1kh||dt

@@ -1,5 +1,6 @@
 @f66009|42.3|2.5|fr|Arles-sur-Tech
-Résidence Appart'hôtel Castel Émeraude|rt|3|51|Route de la Corniche|66150||1bq|189
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'hôtel Castel Émeraude|rt|3|51|Route de la Corniche|66150||1bq|189|
 Hôtel les Glycines|h|3|15|7 rue du jeu de Paume|66150||17n|11f
 Can Rigall|h|4|11||66150||12w|11p|o
 La Corrent Sana|mh||3|Route du Mas Draguine|66150||185|13z|o
@@ -7,3 +8,4 @@ Camping du Riuferrer|cp|3||572 Lieu Dit Can LLarg|66150||183|yv|m
 Camping le Vallespir|cp|3||Avenue Alzine Rodone|66150||1ag|170|m
 Centre de Pleine Nature Sud Canigó|ch||||66150||18j|13i|mo
 Mas Clot d'en Guardia|ap||||66150||13d|tw|mo
+HOTEL-RESTAURANT LES GLYCINES|h|3||7 Baills Joc de Pilota|66150||17p|11p||dt

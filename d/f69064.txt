@@ -1,6 +1,8 @@
 @f69064|45.3|4.6|fr|Condrieu
-Hotel le Beau Rivage|h|4|29|2 rue du Beau Rivage|69420||17s|18f
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel le Beau Rivage|h|4|29|2 rue du Beau Rivage|69420||17s|18f|
 La Tour des Perchés|mh||||69420||197|1af|o
 Camping l'Île des Pêcheurs|cp|3||16 chemin du camping|69420||18l|1db|m
 Camping les Rives de Condrieu|cp|4||12 chemin du Camping|69420||18j|1d6|m
 Chalet (nom non renseigné)|ch||||69420||17j|1da|mo
+M.T 1937|mh|||1 Place du Marché aux Fruits|69420||18o|19q||dt

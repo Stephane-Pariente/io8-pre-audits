@@ -1,6 +1,14 @@
 @f41045|47.3|1.0|fr|Chaumont-sur-Loire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hostellerie du Château|h|3|15|2 Rue du Maréchal de Lattre de Tassigny|41150||1ef|1gi
 Le Patio|mh||2|8|41150||1eh|1gm|o
 Hôtel de la Loire|h|2||71|41150||1e2|1f0|o
 Le Bois Des Chambres|h|||Route de Queneau|41150||1c3|1eu|o
 Camping de Chaumont-Sur-Loire|cp|2||La Grosse Grève|41150||||m
+Le domaine des châteaux|h|3||2 rue du Maréchal de Lattre de Tassigny|41150||1eh|1gh||dt
+Hôtel Le Bois des Chambres|h|||327 Queneau|41150||1ed|1g8||dt
+Les Hauts de Chaumont|mh|||2 rue des Argillons|41150||1d0|1gm||dt
+Camping Grève de Loire|cp|2||Les Varennes|41150||1fi|1i3||dt
+La Jacquière|mh|||2 BIS RUE DE LA JAQUIERE|41150||1ct|1hf||dt
+Toue cabanée de Chaumont-sur-Loire|ac|||Rue du Maréchal Leclerc|41150||1ep|1hx||dt
+La Maison du Pêcheur|mh|||121 rue du Maréchal de Lattre de Tassigny|41150||1dw|1ea||dt

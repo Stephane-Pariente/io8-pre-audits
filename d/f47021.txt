@@ -1,5 +1,6 @@
 @f47021|44.0|0.1|fr|Barbaste
-Résidence le Domaine du Golf d'Albret|rt|3|160|Lieu-dit Le Pusocq|47230||1bj|18y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Domaine du Golf d'Albret|rt|3|160|Lieu-dit Le Pusocq|47230||1bj|18y|
 Résidence les Bastides du Golf d'Albret|rt|3|50|Lieu-dit Le Pusocq|47230||1bj|18y
 Cap Cauderoue|ah||||47230||12c|1gx|o
 Le Clos Lauran|mh|2|||47230||1jg|ws|o
@@ -11,7 +12,10 @@ La Datcha du Broustet|ch|3|||47230||1ci|1d8|mo
 Le Domaine du Golf d'Albret|ch|3|||47230||1cc|19q|mo
 Le Relais du Moulin Neuf|ap|4|||47230||1dc|19m|mo
 Les Gîtes du Puch|ch||||47230||13n|1ho|mo
-Moulin de Lausseignan|ch||||47230||1e1|16u|mo
+Moulin de Lausseignan|ch|2|||47230||1e1|16u|mo
 Pot de Lèbe|ch|4|||47230||17l|1cq|mo
 Sacot|ch|2|||47230||1br|ym|mo
 Village de Vacances le Relais du Moulin Neuf|vv|4||Route de Bordeaux|47230||1d6|17q|m
+Terra Gasconha|vv|3||179 Le Pusocq|47230||1bi|192||dt
+Sowell Family Les Landes de Gascogne|vv|3||Le Pusocq|47230||1ch|19u||dt
+La Maison 64|mh|||64 Rue de la République|47230||1bf|1ew||dt

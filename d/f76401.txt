@@ -1,4 +1,8 @@
 @f76401|49.3|0.6|fr|Arelaune-en-Seine
-Le Bûcher|ch|||Chemin du Pas Grillant 227|76940||1ec|17v|mo
-Le Pas Grillant|ch|||Chemin du Pas Grillant 131|76940||1ec|17s|mo
-Le Puits|ch|||Chemin du Pas Grillant 131|76940||1ef|17s|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Bûcher|ch|2||Chemin du Pas Grillant 227|76940||1ec|17v|mo
+Le Pas Grillant|ch|3||Chemin du Pas Grillant 131|76940||1ec|17s|mo
+Le Puits|ch|3||Chemin du Pas Grillant 131|76940||1ef|17s|mo
+Domaine de la Renardière - Les Tilleuls|mh|||350 Impasse de la Renardière|76940||1a9|1b7||dt
+Domaine de la Renardière - Le pressoir|mh|||350 Impasse de la Renardière|76940||1ah|1ak||dt
+Camping Le Parc|cp|||Rue Victor Hugo|76940||1f7|1bd||dt

@@ -1,4 +1,5 @@
 @f63077|45.4|2.8|fr|Chambon-sur-Lac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Bellevue|h|2|25|Route du Lac Chambon|63790||1cb|wq
 Hôtel le Grillon|h|2|20|Lac Chambon|63790||1cb|wq
 Hôtel Beau Site|h|2|14|7 rue de la Dent du Marais|63790||1cp|wt
@@ -17,3 +18,8 @@ Gîte Chez Henry|ch||||63790||1cv|vt|mo
 Gîte La Cabane à l'Heleine|ch||||63790||1cw|vn|mo
 Le Grand Panorama|ch||||63790||1bw|yl|mo
 Maison d'hôtes (nom non renseigné)|mh||||63790||1cr|wg|mo
+Camping de Voissières|cp|1||Voissières|63790||181|nu||dt
+Hôtel Restaurant Le Grillon|h|2||95 route du Chambon|63790||1ca|y4||dt
+Résidence Sancy Resort|ac|||Moneaux|63790||17q|ia||dt
+La Bonne Hôtesse|h|3||240 Lac Chambon|63790||1c9|y4||dt
+O'Chambon|ac|||Lac Chambon 8 impasse des Rives|63790||1bz|yi||dt

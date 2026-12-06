@@ -1,4 +1,5 @@
 @f06148|43.6|6.9|fr|Tourrettes-sur-Loup
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Belles Terrasses|h|2|17|1315 route de vence|06140||wx|1c0
 Hôtel les Rives du Loup|h|2|9|2666 bis route de la colle|06140||tl|s3
 Auberge des gorges du Loup|h||10|Route de Grasse 4|06140||ww|pr|o
@@ -7,3 +8,7 @@ Le Mas de la Source|mh||3|Route du Caire|06140||11n|16k|o
 Beauvallon du Loup|mh|||Route des Valettes 1520|06140||ub|s1|o
 Camping la Camassade|cp|3||523 route de Pie Lombard|06140||t8|15u|m
 Camping les Rives du Loup|cp|3||2666 bis route  de la colle|06140||tl|s3|m
+Camping Les Rives du Loup|cp|3||2666 bis Route de la Colle|06140||rk|u2||dt
+La Résidence du Moulin|ac|||419 Chemin du Moulin à Farine|06140||t3|16s||dt
+Hôtel Restaurant Les Belles Terrasses|h|2||1315 Route de Vence|06140||y6|1dp||dt
+Hôtel Les Rives du Loup|h|2||2666 Bis Route de la Colle Pont du Loup|06140||s2|111||dt

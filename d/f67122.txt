@@ -1,4 +1,15 @@
 @f67122|48.5|7.2|fr|Wangenbourg-Engenthal
-Parc Hôtel Alsace Restaurant & Spa|h|3|27|39 rue du général de gaulle|67710||y1|ud
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Parc Hôtel Alsace Restaurant & Spa|h|3|27|39 rue du général de gaulle|67710||y1|ud|
 Au Vieux Hêtre|mh||||67710||t0|uj|o
 Camping les Huttes|cp|2||Route du Nideck|67710||v3|tz|m
+Hôtel-restaurant Le Freudeneck|h|||3 route de Wangenbourg|67710||107|11h||dt
+Refuge du Grand Tétras|ac|||2 Impasse des papillons|67710||10x|p5||dt
+Camping municipal Les Huttes|cp|2||Route du Nideck|67710||w6|ts||dt
+Chambres d'hôtes Au Chant des Sources|mh|||3a route de Windsbourg|67710||11e|sw||dt
+Abri de la Schleif|ac|||Route de la Schleif|67710||10a|gv||dt
+Maison de vacances Les Terrasses|ac|||rue du château|67710||xp|v6||dt
+Chambre d'hôte l'Hippocampe|mh|||14 Rue du Schneeberg|67710||wy|sn||dt
+Refuge du Schneeberg|ac||||67710||ro|pg||dt
+Abri barbecue du Wolfsthal|ac||||67710||s3|wf||dt
+Abri Flöhhutte|ac||||67710||v9|ol||dt

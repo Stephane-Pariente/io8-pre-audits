@@ -1,13 +1,18 @@
 @f25462|46.8|6.2|fr|Pontarlier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Pontarlier|h|3|70|8 rue Jean Petite|25300||s6|10g
-Hôtel ibis Pontarlier|h|3|66|68 rue des salins|25300||ug|11p
-Hôtel ibis Budget Pontarlier|h|2|49|29 rue Denis Papin|25300||uo|11q
-Hôtel Campanile Pontarlier|h|3|46|4 rue Donnet Zedel|25300||u2|10y
+Hôtel ibis Pontarlier|h|3|66|68 rue des salins|25300||ug|11p|
+Hôtel ibis Budget Pontarlier|h|2|49|29 rue Denis Papin|25300||uo|11q|
+Hôtel Campanile Pontarlier|h|3|46|4 rue Donnet Zedel|25300||u2|10y|
 Auberge Hi Pontarlier|ac||23|21, rue Marpaud|25300||sl|16k
-Hôtel Saint-Pierre|h|3|15|3 place saint-pierre|25300||ta|15y
+Hôtel Saint-Pierre|h|3|15|3 place saint-pierre|25300||ta|15y|
 Chambre d'hôtes Anne et Pierre Jouille|mh||||25300||sr|17z|o
 Gîte La Cahute|mh||||25300||rx|14j|o
 La Maison d’à Côté|mh||||25300||sm|17p|o
-Ô Rives du Doubs|ap||2||25300||vp|14m|mo
+Ô Rives du Doubs|ap|4|2||25300||vp|14m|mo
 Camping le Larmont|cp|3||7 rue Edwige Feuillère|25300||ry|1cj|m
 Lynx|ap||||25300||uu|18i|mo
+Kyriad|h|3||Zone commerciale 8 rue Jean Petite|25300||tw|112||dt
+Auberge de Jeunesse FUAJ|ac|||21 rue Marpaud|25300||sl|16k||dt
+Maison Familiale Rurale|ac|||20 rue des Granges|25300||r5|145||dt
+F1|h|||Zone commerciale 12 Rue Gustave Eiffel|25300||vl|11a||dt

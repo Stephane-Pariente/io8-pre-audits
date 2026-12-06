@@ -1,4 +1,5 @@
 @f63010|45.3|3.6|fr|Arlanc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château de Coisse|mh||||63220||10g|11k|o
 Le Vieux Moulin|mh||||63220||z6|15p|o
 Chalet (nom non renseigné)|ch||||63220||uz|w7|mo
@@ -6,3 +7,6 @@ Chalet (nom non renseigné)|ch||||63220||uv|w8|mo
 Chalet (nom non renseigné)|ch||||63220||uu|w2|mo
 Chalet (nom non renseigné)|ch||||63220||v2|wa|mo
 Chalet (nom non renseigné)|ch||||63220||v3|w5|mo
+Camping Le Metz|cp|2||Loumas|63220||vk|wu||dt
+Hôtel-Restaurant La Renaissance|h|2||64 route Nationale|63220||wu|yj||dt
+Chalets 6 personnes - camping le village pour la terre|cp|2||41 Rue Jean Marotte|63220||v3|w6||dt

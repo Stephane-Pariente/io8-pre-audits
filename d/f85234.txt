@@ -1,11 +1,12 @@
 @f85234|46.6|-2.2|fr|Saint-Jean-de-Monts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Belambra Clubs les Grands Espaces|rt|2|255|Avenue de l'Estacade|85160||1gg|w8
-Hôtel le Robinson|h|3|58|28 boulevard du Maréchal Leclerc|85160||1gy|12o
-Hôtel Valdys Thalasso & Spa les Pins|h|4|47|16 Avenue des Pays de Monts|85160||1hx|vz
-Hôtel la Cote Oceane|h|2|29|32 rue neuve|85160||1g0|zd
-Hôtel Restaurant l'Espadon|h|3|27|8 avenue de la Forêt|85160||1ex|112
+Hôtel le Robinson|h|3|58|28 boulevard du Maréchal Leclerc|85160||1gy|12o|
+Hôtel Valdys Thalasso & Spa les Pins|h|4|47|16 Avenue des Pays de Monts|85160||1hx|vz|
+Hôtel la Cote Oceane|h|2|29|32 rue neuve|85160||1g0|zd|
+Hôtel Restaurant l'Espadon|h|3|27|8 avenue de la Forêt|85160||1ex|112|
 Hôtel Casita Del Mar|h|3|12|13 rue Pouvreau|85160||1ga|11c
-Hôtel l'Atlantique|h|2|7|42 place de la paix|85160||1gz|12a
+Hôtel l'Atlantique|h|2|7|42 place de la paix|85160||1gz|12a|
 Villa Mignon|mh||3|Rue des Sports 9|86516||1fy|yw|o
 Auberge BonBeauJoli|ah||||85160||1nd|1bv|o
 Babord & Tribord|h|2||32|85160||1fz|ze|o
@@ -58,3 +59,26 @@ Camping les Samaras|cp|3||53 chemin du champ de bataille|85160||174|1pg|m
 Camping les Sirènes|cp|4||71 avenue des Demoiselles|85160||1e0|146|m
 Résidence Pamplemousse|ap|||Avenue des Pays de la Loire|85160||1hp|u8|mo
 Village Vacances la Rivière|vv|3||48 rue de la Chesselière|85160||1hh|160|m
+Camping Bontempo La Yole|cp|||13 chemin des bosses Orouet|85160||186|1h5||dt
+Camping Homair Le Zagarella|cp|||Chemin de la Belle Etoile|85160||1ei|1eh||dt
+Camping Les Places Dorées|cp|||Route de Notre Dame de Monts|85160||1mq|ns||dt
+Camping La Roussière|cp|||27 rue de la Foudrière|85160||1h8|18c||dt
+Camping L'Orée du Bois|cp|||Chemin de la Parée du Jonc|85160||1l9|nv||dt
+Centre de vacances Association Bayard|ac|||Chemin de la Parée du Jonc|85160||1le|on||dt
+Camping La Parée du Jonc|cp|||Chemin de la Parée du Jonc|85160||1ky|o1||dt
+Camping Le Chenal|cp|||78 avenue des épines Orouët|85160||17n|1g3||dt
+Camping Le Bois Verdon|cp|||62 rue du Moulin Cassé|85160||1k5|uz||dt
+Belambra Club Les Grands Espaces|vv|||Avenue de l'estacade|85160||1h3|vz||dt
+Camping Le Tropicana|cp|||Chemin des bosses|85160||17j|1h7||dt
+Camping Les Aventuriers de La Calypso|cp|||Les Tonnelles route de Notre Dame de Monts|85160||1mz|ng||dt
+Camping Les Genêts|cp|||55 avenue des Epines|85160||17d|1g4||dt
+Restaurant La Chaumière|h|||103 Avenue d'Orouet|85160||18v|1l9||dt
+Camping Le California|cp|||82 Chemin de la Parée verte|85160||17s|1p8||dt
+Hôtel Le Bercail|h|||13, rue Pouvreau|85160||1ga|11g||dt
+Centre de vacances Le Chenal Saint Denis|ac|||Route du Chenal Chemin de la Caillauderie|85160||18b|1ej||dt
+Camping Le Bois Joly|cp|||46 route de Notre Dame|85160||1j1|zp||dt
+Camping Acapulco|cp|||63 avenue des Epines|85160||16y|1fw||dt
+Camping Le Sable Fin|cp|||84 route de Notre Dame de Monts|85160||1ji|yi||dt
+Camping Le Both d'Orouët|cp|||77 avenue d'Orouet|85160||19v|1jt||dt
+Camping Les Samaras|cp|||53 chemin du Champ de Bataille Orouet|85160||16y|1ob||dt
+Centre de vacances Le Chenal des Dunes|ac|||44 Chemin du Chenal des Dunes Avenue des épines Orouët|85160||18u|1g6||dt

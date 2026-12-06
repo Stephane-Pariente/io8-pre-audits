@@ -1,9 +1,12 @@
 @f32208|43.8|0.5|fr|Lectoure
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Collège des Doctrinaires|h|4|44|Place du Général de Gaulle|32700||116|y9
-Hôtel de Bastard|h|3|26|Rue Lagrange|32700||11f|yd
+Hôtel de Bastard|h|3|26|Rue Lagrange|32700||11f|yd|
 A2pas|mh|||Rue Nationale 58|32700||11a|xz|o
 Gîte Le Boudoir|mh|||Rue du 14 Juillet 17|32700||11a|xc|o
 L'Étoile Occitane|ah||||32700||11k|wu|o
 La Mouline de Belin|mh|||Chemin de Gayon 379|32700||12q|10t|o
 Camping Yelloh ! Village Lac des 3 Vallées|cp|5||Lac des 3 Vallées|32700||||m
 Maison d'hôtes (nom non renseigné)|mh||||32700||sr|1l7|mo
+Hôtel Collège des Doctrinaires|h|4||148 rue nationale|32700||11p|wj||dt
+Le Lac des 3 Vallees|cp|5||2181 Route d'Aurenque|32700||v8|159||dt

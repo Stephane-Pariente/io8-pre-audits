@@ -1,3 +1,8 @@
 @f12254|44.3|2.3|fr|Salles-la-Source
-L'hôtel des Bains|h|3|32|2890 route de Conques|12330||14u|1f6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+L'hôtel des Bains|h|3|32|2890 route de Conques|12330||14u|1f6|
 Village de Vacances l'Oustal Pont les Bains|vv|3||RUE DES BAINS|12330||uz|1od|m
+Caroline Angélard : La Source du Vallon|mh|||Quartier du Faubourg|12330||11z|1nf||dt
+La Grange de Magdeleine|mh|||500 route de saunhac|12330||112|1g7||dt
+La Désirade|mh|||Côte de Jumels|12330||10v|1ms||dt
+La Gorge du Loup|mh|||47 route de Conques|12330||11q|1nl||dt

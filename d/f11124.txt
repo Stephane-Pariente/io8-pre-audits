@@ -1,4 +1,5 @@
 @f11124|42.8|2.7|fr|Durban-Corbières
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Maison Du Magistrat|mh||4|Avenue des Corbières 107|11360||1hp|v7|o
 Chez Lola|mh|||Rue de l'Égalité 3|11360||1ii|wl|o
 Clos des Rosalines|mh||||11360||1hj|up|o
@@ -7,3 +8,4 @@ Gîte d'Étape An Nou Ay Durban|ch|||Avenue des Corbières 93|11360||1ht|ve|mo
 L'Amoré|ch|||Rue de l'Ancien Comté 7|11360||1it|y4|mo
 La Bulle D'Amour|ch|||Rue de l'Ancien Comté 7|11360||1it|ya|mo
 Le Secret des Cigales|ch||||11360||1iy|ya|mo
+GÎTE D'ÉTAPE - HABITATION OCCITANIA|ac|||93 avenue des Corbières|11360||1hs|ve||dt

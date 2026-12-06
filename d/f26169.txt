@@ -1,3 +1,7 @@
 @f26169|44.3|4.6|fr|Malataverne
-Hôtel le Domaine du Colombier|h|5|25|270 CHEMIN DE MALOMBRE|26780||1az|13y
-Hôtel le Trésor des Templiers|h|4|5|245 Route De Donzère|26780||1f7|13f
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine du Colombier|h|5|25|270 CHEMIN DE MALOMBRE|26780||1az|13y|
+Hôtel le Trésor des Templiers|h|4|5|245 Route De Donzère|26780||1f7|13f|
+La Bergerie des Amandiers|mh|||545 Chemin de la Riaille|26780||1g5|17x||dt
+La Bastide de Montchamp|mh|||730 chemin de Montchamp|26780||1du|15l||dt
+Les Vignes|mh|||90 rue des Vignes|26780||1ev|15l||dt

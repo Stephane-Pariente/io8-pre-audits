@@ -1,8 +1,15 @@
 @f56258|47.4|-3.2|fr|La Trinité-sur-Mer
-Hôtel le Lodge Kerisper|h|4|20|4 Rue du latz|56470||1hp|1ba
-Le Trinité Hôtel|h|3|15|4 rue de Carnac|56470||1gp|1bb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Lodge Kerisper|h|4|20|4 Rue du latz|56470||1hp|1ba|
+Le Trinité Hôtel|h|3|15|4 rue de Carnac|56470||1gp|1bb|
 Camping Plijadur|cp|4||94 route de carnac|56470||1g8|17g|m
 Camping de Kermarquer|cp|3||Kermarquer|56470||1in|18k|m
 Camping de Kervilor|cp|4||Kervilor|56470||1k1|1av|m
 Camping de la Baie|cp|4||Plage de Kervillen|56470||1d1|1bz|m
 Camping de la Plage|cp|4||40 bis rue de Kervourden|56470||1cs|1bj|m
+Camping de la Baie|cp|4||Plage de Kervillen 45 Rue de Kervillen|56470||1c6|1bi||dt
+Camping de Kermarquer|cp|3||12 Kermarquer|56470||1iq|195||dt
+Camping de la Plage|cp|4||40 bis rue de Kervourden|56470||1cc|1b2||dt
+Camping de Kervilor|cp|4||21 Kervilor Route du Latz|56470||1k6|19c||dt
+LORCY Annie|mh|||10 Kerdeneven|56470||1jb|17o||dt
+Le Petit Hôtel des Hortensias|h|||4 place Yvonne Sarcey|56470||1fa|1by||dt

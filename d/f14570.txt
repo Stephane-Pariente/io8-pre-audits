@@ -1,4 +1,6 @@
 @f14570|48.9|0.2|fr|Valorbiquet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte Les Mares|mh||||14290||17h|19v|o
 La Moque Souris|mh||||14290||1b7|sh|o
-Le Point de vie|ch|||Route de Saint-Pierre 443|14290||1cc|y2|mo
+Le Point de vie|ch|3||Route de Saint-Pierre 443|14290||1cc|y2|mo
+Domaine de la Cressonnière|mh|||1 route des rocs Saint-Martin-de-Bienfaite-La-Cressonnièr|14290||yn|184||dt

@@ -1,7 +1,8 @@
 @f26281|44.9|4.9|fr|Romans-sur-Isère
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Clos des Tanneurs|h|3|35|Avenue Adolphe Figuet|26100||13y|18y
-Hôtel l'Orée du Parc|h|4|16|6 avenue gambetta|26100||14e|19r
-Hotel Magdeleine|h|3|14|31 RUE PIERRE SEMARD|26100||14w|15m
+Hôtel l'Orée du Parc|h|4|16|6 avenue gambetta|26100||14e|19r|
+Hotel Magdeleine|h|3|14|31 RUE PIERRE SEMARD|26100||14w|15m|
 La Bergerie des Collines|mh||4|Chemin de Poucheron 644|26100||1da|ud|o
 La ferme de Chaleyre|mh||3|Chemin de Chaleyre 291|26100||19l|11l|o
 Au Thé à la Menthe|mh||||26100||130|111|o
@@ -10,9 +11,14 @@ Gîte du Hameau des Balmes|mh||||26100||18r|v2|o
 Hôtel de la gare|h||||26100||158|15i|o
 Hôtel restaurant des Ors|h|||Avenue Salvador Allende 4|26100||110|130|o
 La Passerelle|mh||||26100||13m|175|o
-La Villa De Lise|mh||||26100||12x|1cz|o
+La Villa De Lise|ap||||26100||12x|1cz|o
 Les Mûriers|mh||||26100||14x|141|o
 Les Zins & les Hôtes|mh||||26100||14k|1a1|o
 l'Hermitage|h||||26100||1eu|n5|o
 La lavandière|ap||||26100||13t|15n|mo
 Le Bouquiniste|ap||||26100||13t|15j|mo
+Hôtel-Restaurant le Clos des Tanneurs|h|3||Avenue Adolphe Figuet Clos des Tanneurs|26100||13m|185||dt
+Chambres d'Hôtes de Charme La Tour Yveline|mh|||2 montée du Lieutenant Louis Sauvajon|26100||143|15v||dt
+Foyer des Jeunes Travailleurs Yves Perron|ac|||87, avenue Adolphe Figuet|26100||140|196||dt
+Résidence Charlotte Chaze, Logement Jeunes|ac|||4, rue Etienne Dolet|26100||13w|18o||dt
+La Villa Kara|h|||9 rue Ampère|26100||142|18h||dt

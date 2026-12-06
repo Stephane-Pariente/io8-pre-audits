@@ -1,4 +1,5 @@
 @f05012|44.4|6.3|fr|Baratier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Peupliers|h|3|23|Chemin de lesdier|05200||11z|1h8
 Logis Hotels|h|3||Chemin de Lesdier|05200||11s|1ha|o
 Camping le Petit Liou|cp|3||Ancienne route de Baratier|05200||150|1gj|m
@@ -9,3 +10,5 @@ Camping les Deux Bois|cp|3||Route de Pra Fouran|05200||12n|1hl|m
 Chalet (nom non renseigné)|ch||||05200||14j|1hu|mo
 Chalet (nom non renseigné)|ch||||05200||14g|1hq|mo
 Chalet (nom non renseigné)|ch||||05200||14d|1hn|mo
+Camping Les Airelles|cp|4||602 Chemin de la Serbie|05200||10d|1ju||dt
+Camping Le Petit Liou Sites & Paysages|cp|3||27 ancienne route de Baratier|05200||14u|1h9||dt

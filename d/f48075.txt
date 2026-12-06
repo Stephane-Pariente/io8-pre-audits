@@ -1,4 +1,5 @@
 @f48075|44.2|3.4|fr|Ispagnac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Vallon|h|2|23|21 Rue neuve|48320||1bs|110
 Auberge Maison Saury B&B|ac||8|6 CHEMIN ROYAL Maison Saury Maison Saury|48320|||
 Les Vignes Rouges|h||10|Chemin Royal 4|48320||1be|11p|o
@@ -6,3 +7,8 @@ Camping de l'Aiguebelle|cp|3||Lieu-dit le Cantonnet Bas|48320||1d4|16t|m
 Camping du Vieux Moulin|cp|2||3 rue du vieux moulin|48320||1ct|yj|m
 Camping le Pré Morjal|cp|3||4 chemin du beldou|48320||1bu|109|m
 Camping les Cerisiers|cp|2||Chemin des rivières|48320||1ar|11s|m
+CAMPING DE L'AIGUEBELLE|cp|3||Lieu-dit le Cantonnet Bas|48320||1d5|14m||dt
+LA FERME DU VIGOS|mh|||Le Vigos Lieu-dit Le Vigos|48320||1i3|v0||dt
+YOURTE - L'ANTRE PARENTHESE|mh|||Le Vigos|48320||1i4|v0||dt
+YOURTE - L'ESPRIT DU VENT|mh|||Le Vigos|48320||1i2|v2||dt
+MAISON SAURY : GITE D'ÉTAPE|ac|||6 Chemin Royal 6 chemin royal|48320||1bc|11t||dt

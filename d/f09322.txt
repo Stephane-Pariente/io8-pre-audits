@@ -1,8 +1,10 @@
 @f09322|42.6|1.1|fr|Ustou
-Gite l'Escolan|mh||||09140||1er|1b2|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gite l'Escolan|ac||||09140||1er|1b2|o
 Résidence Le Valier|h||||09140||1dw|1jq|o
 Résidence du Haut Couserans|h||||09140||1dw|1k1|o
 Camping Municipal d'Ustou|cp|2||Saint lizier d'ustou|09140||1jd|19f|m
 Camping le Montagnou|cp|3||Route de Guzet|09140||1m2|18p|m
 Chalets de Guzet|ch||||09140||1fy|1js|mo
 La Colline Verte|ch|||Route de Cagateille|09140||1jf|19f|mo
+Camping Municipal d'Ustou|cp|2||Place du Marterat Village de Saint-Lizier|09140||1iw|19d||dt

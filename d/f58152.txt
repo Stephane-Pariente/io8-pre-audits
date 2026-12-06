@@ -1,4 +1,9 @@
 @f58152|46.7|3.0|fr|Magny-Cours
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Paddock|h|4|70|Ferme du Bardonnay|58470||1cj|19y
 Hôtel du Circuit|h|2|32|1 rue du lavoir|58470||1ef|173
-Hôtel Absolue|h|3|9|2 RUE DE PARIS|58470||1fd|15z
+Hôtel Absolue|h|3|9|2 RUE DE PARIS|58470||1fd|15z|
+Hôtel du Circuit|h|2||Route Nationale 7 1, rue du Lavoir|58470||1ea|16x||dt
+Hôtel le Paddock|h|4||Ferme du Domaine de Bardonnay|58470||1bd|1a2||dt
+Domaine de Fonsegré - Chambres d'hôtes|mh|||Fonsegré|58470||1gq|1io||dt
+Chambres au Château de Planchevienne|mh|||Lieu-dit Planchevienne|58470||1f4|17y||dt

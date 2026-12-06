@@ -1,7 +1,8 @@
 @f84137|44.1|4.9|fr|Vaison-la-Romaine
-Hôtel Burrhus|h|3|37|2 place Montfort|84110||134|1cq
-Hostellerie le Beffroi|h|3|22|2 rue de l'Évêché|84110||12i|1c1
-Hôtel la Bastide de Vaison|h|2|14|850 Route d'Avignon|84110||13n|132
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Burrhus|h|3|37|2 place Montfort|84110||134|1cq|
+Hostellerie le Beffroi|h|3|22|2 rue de l'Évêché|84110||12i|1c1|
+Hôtel la Bastide de Vaison|h|2|14|850 Route d'Avignon|84110||13n|132|
 Le Logis du Château|h|3|50|Impasse de Grand Alizier|84110||11w|1ag|o
 L'Évêché|mh||||84110||12i|1bt|o
 La Fête en Provence|h||||84110||12g|1bg|o
@@ -16,3 +17,6 @@ Le Moulin de César − À Cœur Joie|ap||||84110||11s|1fa|mo
 Le Point Sublime|ap||||84110||12i|1ej|mo
 Village Vacances Léo Lagrange le Hameau des Oliviers|vv|3||1212 chemin de Saume Longue|84110||174|1c7|m
 Village de Vacances le Moulin de César|vv|2||Avenue César Geoffray|84110||127|1e4|m
+Domaine Carpe Diem Capfun|cp|4||Avenue Marcel Corneloup Route de Saint-Marcellin|84110||11c|1gu||dt
+Camping Domaine la Cambuse|cp|1||1660 route de Villedieu|84110||19m|16o||dt
+Résidence de Vacances Escapade - Le Moulin de César|vv|||970 avenue César Geoffray|84110||11w|1fg||dt

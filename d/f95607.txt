@@ -1,6 +1,9 @@
 @f95607|48.9|2.0|fr|Taverny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Westotel Taverny Paris Val d'Oise|h|4|92|1 Rue Marie Sklodowska-Curie|95150||zg|1in
 Nature Hotel Campanile Taverny|h|3|77|Les Portes de Taverny|95150||z8|1ld
 Campanile|h||||95150||w4|1ow|o
-Cap West|h|||Boulevard Chaptal|95150||yv|1jf|o
+Cap West|vv|||Boulevard Chaptal|95150||yv|1jf|o
 pani|h|||Rue des Charmilles 29|95150||vn|1lw|o
+Westotel Taverny - Paris Val d'Oise|h|4||1 rue Marie Sklodowska-Curie|95150||z2|1jd||dt
+Campanile Taverny|h|3||Centre Commercial Les Portes de Taverny - A 115|95158||vp|1pc||dt

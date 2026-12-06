@@ -1,29 +1,33 @@
 @f66124|42.3|1.9|fr|Font-Romeu-Odeillo-Via
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia le Domaine de Castella|rt|3|92|9/11 Avenue Jean Paul|66120||1le|12t
 Résidence Odalys Mille Soleils|rt|3|81|Rue des Cytises|66120||1kw|112
 Résidence Nemea les Chalets du Belvédère|rt|1|71|Boulevard du Cambre d'Aze|66120||1jl|134
-Résidence Pierre & Vacances le Pédrou|rt|3|69|20 rue du docteur Capelle|66120||1ko|12c
-Résidence le Pic de l'Ours|rt|4|65|55 avenue Emmanuel Brousse|66120||1ky|13l
+Résidence Pierre & Vacances le Pédrou|rt|3|69|20 rue du docteur Capelle|66120||1ko|12c|
+Résidence le Pic de l'Ours|rt|4|65|55 avenue Emmanuel Brousse|66120||1ky|13l|
 Hotel Carlit|h|3|55|8 AVENUE D'ESPAGNE|66120||1kq|12h
-Grand Hotel l'Ermitage|h|4|44|7 RUE DE L'ERMITAGE|66120||1n0|14p
-Hôtel le Grand Tetras|h|4|30|14 avenue Emmanuel Brousse|66120||1kr|12n
-Résidence Catalogne|rt|3|27|9 avenue d'Espagne|66120||1ku|125
-Hôtel l'Oustalet|h|2|26|Avenue du Maréchal Leclerc|66120||1gk|12u
+Grand Hotel l'Ermitage|h|4|44|7 RUE DE L'ERMITAGE|66120||1n0|14p|
+Hôtel le Grand Tetras|h|4|30|14 avenue Emmanuel Brousse|66120||1kr|12n|
+Résidence Catalogne|rt|3|27|9 avenue d'Espagne|66120||1ku|125|
+Hôtel l'Oustalet|h|2|26|Avenue du Maréchal Leclerc|66120||1gk|12u|
 Cal Marès|mh||||66120||1j1|10r|o
 Casa Sobra|mh||||66120||1j5|11j|o
-Chalet l'Indalo|mh||||66120||1ij|11l|o
+Chalet l'Indalo|ap|3|||66120||1ij|11l|o
 L'Orée du Bois|h||||66120||1l1|144|o
 Le Romarin|h||||66120||1jd|10q|o
-Le chalet des petit buis|mh|||Rue du Home Catalan 32|66120||1kh|15g|o
+Le chalet des petit buis|ap|3||Rue du Home Catalan 32|66120||1kh|15g|o
 Les Cariolettes|mh||||66120||1jb|11a|o
-Les Rosiers|mh||||66120||1im|11c|o
+Les Rosiers|ap|3|||66120||1im|11c|o
 Pyrénées Hôtel|h||||66120||1ki|12j|o
 Camping Huttopia Font-Romeu|cp|3||Route de Mont Louis|66120||1hg|120|m
-L'Orée du Bois|ap||||66120||1lm|10f|mo
+L'Orée du Bois|ap|3|||66120||1lm|10f|mo
 Le clos de Marie|ch||||66120||1km|12i|mo
 Le logis catalan|ch||||66120||1k0|14p|mo
 Les Balcons du Soleil|ch||||66120||1ko|128|mo
-Résidence Goélia Les Chalets du Belvédère|ap||||66120||1jr|11o|mo
+Résidence Goélia Les Chalets du Belvédère|ap|1|||66120||1jr|11o|mo
 Résidence Le Grizzli|ch||||66120||1ky|13a|mo
 Résidence Torremagne|ch||||66120||1kh|13w|mo
 Village de Vacances les Écureuils|vv|3||1 rue Jean Moulin|66120||1lb|16s|m
+CAMPING HUTTOPIA FONT-ROMEU|cp|3||Route de Mont-Louis|66120||1lb|152||dt
+RESIDENCE GOELIA - LE DOMAINE DE CASTELLA|vv|3||9-11 avenue Jean Paul|66120||1le|11m||dt
+RESIDENCE LES CIMES|vv|||9 rue des Écureuils|66120||1l9|11h||dt

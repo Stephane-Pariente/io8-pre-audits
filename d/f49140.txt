@@ -1,7 +1,13 @@
 @f49140|47.0|-0.1|fr|Fontevraud-l'Abbaye
-Hôtel Fontevraud l'Ermitage|h|4|54|Rue Saint-jean de l'habit|49590||1eg|16g
-Hostellerie la Croix Blanche|h|3|24|5 place Plantagenêt|49590||1ej|15n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Fontevraud l'Ermitage|h|4|54|Rue Saint-jean de l'habit|49590||1eg|16g|
+Hostellerie la Croix Blanche|h|3|24|5 place Plantagenêt|49590||1ej|15n|
 Hôtel The Originals Relais le Domaine de Mestré|h|3|18|Le Domaine de Mestré|49590||1ix|166
-Fontevraud L’Hôtel|h||||49590||1dw|16a|o
+Fontevraud L’Hôtel|h|4|||49590||1dw|16a|o
 Le Domaine de Mestré|h||||49590||1jv|14t|o
 Loire Luxury Holiday Cottages|ch||||49590||1en|15o|mo
+Hôtel Le Domaine de Mestré|h|3||Hôtel Le Domaine de Mestré|49590||1fe|106||dt
+Restaurant La Table de Mestré|h|||Lieu dit Mestré|49590||1jv|14x||dt
+Jallanges|mh|||68 Avenue des Roches|49590||1gj|157||dt
+Chambres d'hôtes Chez Mimie|mh|||2 rue Robert d'Arbrissel|49590||1ej|15l||dt
+Chambres d'hôtes L’Hostellerie de la Licorne|mh|||24 allée Sainte-Catherine|49590||1ef|151||dt

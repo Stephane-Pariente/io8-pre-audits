@@ -1,17 +1,18 @@
 @f55545|49.0|5.2|fr|Verdun
-Hôtel ibis Budget Verdun|h|2|70|Rue Jean Norton Cru ZAC Actipôle sud|55100||151|1mc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Verdun|h|2|70|Rue Jean Norton Cru ZAC Actipôle sud|55100||151|1mc|
 Hôtel B&B Verdun|h|2|54|48 avenue de Metz|55100||15g|1jk
-Hôtel du Tigre|h|2|44|22 avenue de Paris|55100||17h|18x
-Hôtel les Jardins du Mess|h|4|40|22 Quai de la République|55100||18q|1g1
+Hôtel du Tigre|h|2|44|22 avenue de Paris|55100||17h|18x|
+Hôtel les Jardins du Mess|h|4|40|22 Quai de la République|55100||18q|1g1|
 Hôtel Orchidées|h|3|40|Rue Robert Schuman, Zone Industrielle De Tavannes|55100|||
-Hôtel la Cloche d'Or|h|2|12|10 place saint-paul|55100||19b|1f9
-Hôtel de Montaulbain|h|3|10|4 rue de la Vieille Prison|55100||18f|1f3
+Hôtel la Cloche d'Or|h|2|12|10 place saint-paul|55100||19b|1f9|
+Hôtel de Montaulbain|h|3|10|4 rue de la Vieille Prison|55100||18f|1f3|
 Savy Hôtel|h|3|8|2 rue des frères Boulhaut|55100||19c|1fo
 Logis Hôtel Les Orchidées|h|3|40|Rue Robert Schuman|55100||19v|1p0|o
-Auberge de jeunesse|h||30|Avenue Garibaldi 9|55100||19q|1eu|o
+Auberge de jeunesse|ac||30|Avenue Garibaldi 9|55100||19q|1eu|o
 Hôtel Saint-Paul|h|2|24|Rue du Général Sarrail 12|55100||19f|1fd|o
 La Dragée Hôte|mh||5|Rue Jacques Brel 16|55100||17y|1jd|o
-Chez Thomas et John|mh||3|Les Gros Degrés 10|55100||18c|1ez|o
+Chez Thomas et John|ap|3|3|Les Gros Degrés 10|55100||18c|1ez|o
 La Maison Mirabeau|mh||3|Avenue de Troyon 15|55100||18i|1hv|o
 Villa Chantal|mh||2|Avenue du Général Boichut 9|55100||178|1b5|o
 Chambres d'hôtes des 3 Rois|mh|||Cour des Trois Rois 9|55100||19q|1ip|o
@@ -22,3 +23,11 @@ Gîte Le Temple Verdun|ch||2|Rue Victor Schleiter 21|55100||17v|1f9|mo
 Gîte Madiba|ch|4|2|Rond-Point du Maréchal de Lattre de Tassigny 1|55100||18t|1gn|mo
 Appartement de la Cour des Rois|ch|1||Cour des Trois Rois 1|55100||19m|1ie|mo
 Le Fifties|ap|||Rue de la Charronière 9|55100||1a6|1gw|mo
+Hôtel-restaurant les Orchidées|h|3||368 Rue Robert Schuman|55100||19v|1p0||dt
+Hôtel B&B|h|2||48 Avenue de Metz|55100||15f|1ji||dt
+Savy Hôtel flottant|h|3||2 Quai des Frères Boulhaut|55100||195|1fw||dt
+Camping les Breuils|cp|||7 Allée des Breuils|55100||16e|1a0||dt
+Pôle hébergement collectif|ac|||Place Monseigneur Ginisty Centre Mondial de la Paix|55100||18e|1ei||dt
+Chambres d'hôtes La Maison de l'Artiste|mh|||22 Rue Ozomont|55100||16v|1hp||dt
+Chambre d'hôtes Les Quartiers d'Annelise|mh|||3 Avenue Jules Ferry|55100||14e|1h2||dt
+Chambres d'hôtes - Adrian|mh|||5 Impasse sous Cendrousse|55100||15x|172||dt

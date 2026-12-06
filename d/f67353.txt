@@ -1,6 +1,7 @@
 @f67353|48.9|7.5|fr|Obersteinbach
-Hôtel Alsace Village|h|2|11|49 rue principale|67510||11z|1ex
-Petit Arnsbourg|h||1||67510||11s|1gp|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Alsace Village|h|2|11|49 rue principale|67510||11z|1ex|
+Petit Arnsbourg|mh||1||67510||11s|1gp|o
 Anthon|h|||Rue Principale 40|67510||11u|1g4|o
 Au Wachtfels|h||||67510||122|1ex|o
 Gîte d'étape|mh||||67510||11p|1gb|o
@@ -8,3 +9,5 @@ Gîte du Schlossberg|mh||||67510||11t|1fo|o
 La Ferme du Heubuhl|mh||||67510||11s|1h7|o
 La Grange|mh||||67510||124|1en|o
 Chalet du Liestal|ch||||67510||12i|1c0|mo
+Chambre d'hôtes L'Auberge de la Taverne|mh|||14 rue Principale|67510||11q|1hk||dt
+Maison d'hôtes Au Numéro 6|mh|||6 rue du Wittberg|67510||117|1hd||dt

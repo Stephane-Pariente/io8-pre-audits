@@ -1,9 +1,14 @@
 @f26315|44.9|5.3|fr|Saint-Martin-en-Vercors
-Restaurant Hotel du Vercors|h|2|8|6 Place Du Tilleul|26420||xv|13o
-Hôtel des Grands Goulets|h||||26420||se|xv|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Restaurant Hotel du Vercors|h|2|8|6 Place Du Tilleul|26420||xv|13o|
+Hôtel des Grands Goulets|h|2|||26420||se|xv|o
 Residences Les Cigales|mh|||Place du Lavoir 7|26420||xs|13k|o
 Camping la Porte Saint-Martin|cp|3||435 route de saint-julien|26420||yy|13y|m
 La Batteuse|ch||||26420||y6|16j|mo
 La Fleur de Vie|ch||||26420||t4|161|mo
 La Morandière|ap||||26420||yz|zw|mo
 Le Fenil|ch||||26420||y4|16l|mo
+Le Préfolet|ac|||122 impasse de la Bouilloune|26420||y7|13y||dt
+La Pépite du Vercors|ac|||80 chemin de l'Adouin|26420||t5|161||dt
+Auberge-refuge de Roybon|ac|||515 chemin de Roybon|26420||up|1cu||dt
+Gîte Le Moulin|ac|||Le Moulin|26420||yy|146||dt

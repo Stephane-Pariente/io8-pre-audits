@@ -1,50 +1,74 @@
 @f72181|47.8|0.0|fr|Le Mans
-Résidence Appart'city le Mans Centre|rt|3|163|34 Passage Du 8 Mai 1945|72000||1ib|1hv
-Résidence Odalys City Centre Congres|rt|3|101|7 RUE BARBIER|72000||1kq|1ht
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city le Mans Centre|rt|3|163|34 Passage Du 8 Mai 1945|72000||1ib|1hv|
+Résidence Odalys City Centre Congres|rt|3|101|7 RUE BARBIER|72000||1kq|1ht|
 Résidence Zenitude le Mans Novaxis|rt|3|101|7 Boulevard Marie et Alexandre Oyon|72100||1i7|1g2
-Hôtel B&B le Mans Centre|h|3|95|40 rue du Vert Galant|72000||1kn|1hc
+Hôtel B&B le Mans Centre|h|3|95|40 rue du Vert Galant|72000||1kn|1hc|
 Hôtel Novotel le Mans|h|4|94|Bords de L'huisne|72100|||
-Hôtel ibis le Mans Centre Gare Nord|h|3|90|39 BOULEVARD ROBERT JARRY|72000||1ig|1ho
+Hôtel ibis le Mans Centre Gare Nord|h|3|90|39 BOULEVARD ROBERT JARRY|72000||1ig|1ho|
 Hôtel Campanile le Mans Centre Gare|h|3|88|4 boulevard Robert Jarry|72100||1gz|1sp
 B&B Hotel le Mans Centre Cathédrale|h|3|85|Quartier Ledru Rollin|72000||1mb|1i1
-Hôtel ibis Styles le Mans Centre Gare|h|3|76|79 BOULEVARD ALEXANDRE OYON|72100||1i3|1h5
-Hôtel le Circuit|h|3|74|447 avenue Georges Durand|72100||19z|1pa
+Hôtel ibis Styles le Mans Centre Gare|h|3|76|79 BOULEVARD ALEXANDRE OYON|72100||1i3|1h5|
+Hôtel le Circuit|h|3|74|447 avenue Georges Durand|72100||19z|1pa|
 Nature le Mans Est|h|3|74|345 avenue Bollée|72100|||
 Hôtel Mercure le Mans Centre|h|4|73|19/21 RUE CHANZY|72000||1jc|1kd
-Hôtel Campanile le Mans Centre|h|3|70|23 boulevard Pablo Neruda|72000||1j0|1pz
+Hôtel Campanile le Mans Centre|h|3|70|23 boulevard Pablo Neruda|72000||1j0|1pz|
 Hôtel Première Classe le Mans Ouest Université|h|2|69|Avenue Olivier Messiaen, Zac du Ribay-Pavillon|72000||1ns|17n
-Hôtel Mercure le Mans Batignolles|h|4|66|17 rue de la pointe|72100||1f6|1gj
-Hôtel ibis Budget le Mans Université|h|2|64|Rue Héraclite|72000||1o7|16k
-Hôtel ibis Budget le Mans Centre|h|2|62|18 rue Saint-Bertrand|72000||1k3|1ki
-Hôtel ibis le Mans Est Pontlieue|h|3|59|Rue Clément Marot|72100||1ec|1oy
+Hôtel Mercure le Mans Batignolles|h|4|66|17 rue de la pointe|72100||1f6|1gj|
+Hôtel ibis Budget le Mans Université|h|2|64|Rue Héraclite|72000||1o7|16k|
+Hôtel ibis Budget le Mans Centre|h|2|62|18 rue Saint-Bertrand|72000||1k3|1ki|
+Hôtel ibis le Mans Est Pontlieue|h|3|59|Rue Clément Marot|72100||1ec|1oy|
 Hôtel Concordia le Mans Centre|h|4|58|16 avenue du Général Leclerc|72100|||
-Hôtel Chantecler|h|3|40|50 rue de la pelouse|72000||1j5|1ho
+Hôtel Chantecler|h|3|40|50 rue de la pelouse|72000||1j5|1ho|
 Leprince Hotel-Spa|h|4|38|5 allée Leprince d'ardenay, Hotel Leprince|72000||1kj|1hz
-Ashley Hôtel|h|3|31|27 Boulevard Robert Jarry|72000||1ii|1hh
-Hôtel le Charleston|h|3|31|18-20 rue Gastelier|72000||1ii|1i2
-Hôtel de la Pommeraie|h|3|23|314 rue de l'eventail|72000||1l0|1st
-Leclerc Hôtel|h|3|16|97 avenue du Général Leclerc|72000||1ii|1hp
+Ashley Hôtel|h|3|31|27 Boulevard Robert Jarry|72000||1ii|1hh|
+Hôtel le Charleston|h|3|31|18-20 rue Gastelier|72000||1ii|1i2|
+Hôtel de la Pommeraie|h|3|23|314 rue de l'eventail|72000||1l0|1st|
+Leclerc Hôtel|h|3|16|97 avenue du Général Leclerc|72000||1ii|1hp|
 Hôtel de Rennes|h|2|24|Boulevard Robert Jarry 43|72000||1ig|1ht|o
-9Wagram|ah||||72000||1jn|1i9|o
+9Wagram|h||||72000||1jn|1i9|o
 Apart'city|h|||Boulevard Robert Jarry 34|72000||1i7|1i0|o
 Aquatique Soleil|h|||Boulevard Anatole France 15|72000||1jt|1fv|o
 Artyster|h|2||Boulevard René Levasseur|72000||1kf|1iz|o
 B&B Hotel|h|||Quai Ledru Rollin|72000||1lk|1h9|o
 B&B Hotel|h|||Rue du Vert Galant 40|72000||1ko|1he|o
 Campanile Centre / gare Nord|h|3||Boulevard Robert Jarry 4|72000||1il|1gx|o
-Concordia Hotel|h|||Avenue du Général Leclerc 16|72100||1jp|1il|o
+Concordia Hotel|h|4||Avenue du Général Leclerc 16|72100||1jp|1il|o
 Eklo Hotel|h||||72000||1oi|14c|o
 H24 Hôtel|h||||72100||19q|1pa|o
 Hôtel Normandie|h|||Avenue du Général Leclerc|72000||1ik|1hn|o
-Hôtel Première Classe|h||||72000||1nf|19z|o
+Hôtel Première Classe|h|2|||72000||1nf|19z|o
 Hôtel Select|h||||72000||1j2|1hs|o
 Jour et Nuit|h||||72000||1ix|1hs|o
 Le Flore Habitat Jeunes|ah|||Rue Maupertuis 23|72000||1ko|1ld|o
 Le clos d'Hauteville|mh|||Rue d'Hauteville 2|72000||1kg|1k8|o
-Novotel|h||||72100||1gx|1s4|o
+Novotel|h|4|||72100||1gx|1s4|o
 Twenty Business Flats - Résidence Hôtelière|h||||72000||1nn|1ca|o
 Le Patio de Loiseau|ap||6|Rue Loiseau 3|72100||1h9|1ho|mo
 Gotoor|ap|||86|72000||1iq|1ht|mo
 La Maison Saint-Pierre|ap|||Rue des Chanoines 25|72000||1m9|1iw|mo
 La Maison des Écrivains|ap|||Rue du Doyenné 8|72000||1ly|1j4|mo
 Logis de la Contrescarpe|ch||||72000||1lo|1hy|mo
+La Demeure de Laclais|mh|3||4 bis place du Cardinal Grente|72000||1mb|1j2||dt
+Mercure Le Mans Centre - hôtel restaurant Le Shalimar|h|4||19-21 Rue Chanzy|72000||1k5|1ka||dt
+Kyriad Le Mans Est - hôtel restaurant Le Karnet de Voyage|h|3||345 Avenue Léon Bollée|72000||1iz|1q7||dt
+Zenitude Hôtel Résidences Le Mans Novaxis|h|3||7 Boulevard Marie et Alexandre Oyon|72100||1h2|1is||dt
+Maison Célène|h|||17 rue de la Pointe|72100||1f1|1gb||dt
+Auberge de jeunesse Le Flore|ac|||23 rue Maupertuis|72000||1kl|1lb||dt
+Leprince Hôtel-Spa|h|4||5 Allée Leprince d'Ardenay Site de La Visitation|72000||1kl|1i9||dt
+Villa Seyal|mh|5||2 Rue de Cyrus|72000||1l0|1nc||dt
+B&B Hotel Le Mans Centre Cathédrale|h|3||Quai Ledru Rollin|72000||1lk|1h8||dt
+Demeure Jousset des Berries|mh|4||51 Rue Lionel Royer|72000||1mx|1jr||dt
+5 rue du Dr E. Vaillant|mh|||5 rue du Dr E. Vaillant|72000||1c9|1rt||dt
+Le Sporting Le Mans - hôtel restaurant Asgard|h|||1 Avenue Henri Lefeuvre|72100||1hr|1i8||dt
+Résidence sportive  - Le Mans|ac|||126 Rue Henri Champion|72100||1eo|1rd||dt
+Centre du Gué Bernisson|ac|||102 rue de l'Estérel|72000||1h6|1u2||dt
+Les Cabanes de Do|mh|||2 rue St Pavace|72000||1nk|1jk||dt
+Les Lamartine|mh|||27 Boulevard Lamartine|72000||1ji|1gx||dt
+Le Logis Saint-Flaceau|mh|||3 rue Saint-Flaceau|72000||1lj|1ii||dt
+La Résidence K-méléon|vv|||27 Rue du Port|72100||1k7|1hc||dt
+Manoir Auvray|mh|||15 Rue Auvray|72000||1jt|1ij||dt
+Bords de Sarthe|mh|||49 Rue de Saint-Pavace|72000||1o3|1jj||dt
+Le calme si proche du centre ville|mh|||22 Rue du Colonel Bockler|72100||1nw|1oc||dt
+Chambre d’hôtes de Verdigné|mh|||22 Rue du Colonel Bockler|72100||1nw|1oe||dt
+Unisotel Le Mans|h|||34 Rue Louis de Broglie|72000||1oi|14c||dt

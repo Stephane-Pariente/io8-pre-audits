@@ -1,4 +1,5 @@
 @f47221|43.9|0.0|fr|Réaup-Lisse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Domaine du Grué|mh|3|||47170||1op|1sl|o
 La Maison des Landes|mh|3|||47170||1hk|1h4|o
 Camping du Lac de Lislebonne|cp|2||3224 route de Mézin|47170||1bx|1nv|m
@@ -9,3 +10,5 @@ Gîte à l'Orée des bois|ch||||47170||1op|1yg|mo
 La Gare de Réaup|ch|2|||47170||1he|1f1|mo
 La Résinière|ch|3|||47170||1np|1p8|mo
 Le Presbytère du Bourraillon|ch|3|||47170||1lg|1us|mo
+Chambres d'hôtes du Grué|mh|||Le Grué 552 impasse du grué|47170||1ox|1si||dt
+Camping naturiste du Lac de Lislebonne|cp|2||3224 route de Mézin|47170||1c6|1m0||dt

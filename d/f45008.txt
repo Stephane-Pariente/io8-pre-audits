@@ -1,3 +1,5 @@
 @f45008|47.9|1.7|fr|Artenay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 As Hôtel Orléans Nord Artenay|h|3|34|29 rue du Chartres|45410||1er|1cp
-Fasthôtel Orléans Nord Artenay|h|2|32|29 rue de chartres|45410||1er|1cp
+Fasthôtel Orléans Nord Artenay|h|2|32|29 rue de chartres|45410||1er|1cp|
+As'Hôtel|h|3||29 rue de Chartres|45410||1el|1co||dt

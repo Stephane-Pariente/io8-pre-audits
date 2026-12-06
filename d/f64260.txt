@@ -1,15 +1,16 @@
 @f64260|43.2|-1.9|fr|Hendaye
-Hôtel Ibaïa|h|4|61|76 avenue des Mimosas|64700||1bj|wt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Ibaïa|h|4|61|76 avenue des Mimosas|64700||1bj|wt|
 Résidence Mer & Golf Sokoburu|rt|3|60|Boulevard de la Mer|64700||1c2|yj
-Hôtel Orhoitza|h|3|52|1 rue des Oliviers|64700||1bj|x6
-Hôtel Campanile Hendaye|h|3|46|102 route de Béhobie|64700||157|10t
+Hôtel Orhoitza|h|3|52|1 rue des Oliviers|64700||1bj|x6|
+Hôtel Campanile Hendaye|h|3|46|102 route de Béhobie|64700||157|10t|
 Résidence Ibaïa|rt|4|29|76 Avenue des Mimosas|64700||1bj|wt
 Philippe Berra|h|3|25|15-17 rue Santiago|64700||163|xq
-Hôtel Valencia|h|3|20|29 boulevard de la Mer|64700||1ci|10y
-Hôtel Bellevue|h|2|16|36 boulevard du général leclerc|64700||1aq|zw
-Hôtel Bergeret Sport|h|3|14|4 rue des Clématites|64700||1bm|zi
-Hôtel Lafon|h|2|14|99 Boulevard de la mer|64700||1bv|x6
-Hôtel Uhainak|h|3|14|3 boulevard de la mer|64700||1cr|121
+Hôtel Valencia|h|3|20|29 boulevard de la Mer|64700||1ci|10y|
+Hôtel Bellevue|h|2|16|36 boulevard du général leclerc|64700||1aq|zw|
+Hôtel Bergeret Sport|h|3|14|4 rue des Clématites|64700||1bm|zi|
+Hôtel Lafon|h|2|14|99 Boulevard de la mer|64700||1bv|x6|
+Hôtel Uhainak|h|3|14|3 boulevard de la mer|64700||1cr|121|
 Azureva Hendaye|h||||64700||1ca|13p|o
 Chambres d'hôtes Hor Dago|mh|||Erotacillo 1|64700||15f|y6|o
 Demain c'est loin|ah|||Rue de Santiago 29|64700||15z|xk|o
@@ -18,7 +19,7 @@ Hôtel Serge Blanco|h||||64700||1bk|vs|o
 La Palombe bleue|h||||64700||16e|wz|o
 Résidence Orfea Hendaye|h|||Boulevard du Général de Gaulle 62|64700||171|xl|o
 Santiago|h||||64700||163|xw|o
-Sokoburu|mh||||64700||1be|vv|o
+Sokoburu|vv|3|||64700||1be|vv|o
 Camping Abaya|cp|3||Chemin Escoubé-Fagady|64700||1c7|17n|m
 Camping Alturan|cp|3||Chemin de la côte|64700||1ca|122|m
 Camping Ametza|cp|4||156 Boulevard de l'Empereur|64700||1c0|13z|m
@@ -34,3 +35,15 @@ Le Chistera|ch||||64700||1co|17q|mo
 Txoko Camping les 2 Jumeaux|cp|3||Route de la Corniche|64700||1ct|15f|m
 Village de Vacances Azureva Galbarreta|vv|3||175 boulevard de l'Empereur|64700||1c6|13w|m
 Village de Vacances Ccgpf Haïzabia|vv|2||Route de la Corniche|64700||1ct|15f|m
+Txoko les 2 Jumeaux|cp|3||Route de la Corniche|64700||1c7|131||dt
+Camping Eskualduna|cp|4||Route de la Corniche|64700||1d5|18p||dt
+Camping Domaine Seres|cp|4||Rue d'Armatonde|64700||1cj|150||dt
+Camping Dorrondeguy|cp|3||Route de la Glacière|64700||1at|16e||dt
+Bella Vista Guest Center Pays Basque|vv|||Rue Goyara|64700||1ay|12m||dt
+Hôtel-Restaurant Santiago|h|3||15-17 rue Santiago|64700||15z|xk||dt
+VILLA GOXOA / chambres d'hôtes|mh|||32 Avenue des Magnolias|64700||1bh|xs||dt
+Chambres d'hôtes "Aguerria" 2 à 4 personnes|mh|||23 rue de la Glacière|64700||1by|16b||dt
+Chambre d'hôtes "La Panti"|mh|||1, rue des Basques|64700||170|xy||dt
+B&B Renty|mh|||15 rue Raphaël Lassallette|64700||18a|117||dt
+Aparra Surfcamp|cp|||14 Chemin d'Ascoube Fagady|64700||1c0|17q||dt
+Restaurant Balea|h|||78 Avenue des Mimosas|64700||1bi|wo||dt

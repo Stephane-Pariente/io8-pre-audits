@@ -1,2 +1,7 @@
 @f67061|48.7|7.3|fr|Bouxwiller
-Hôtel la Cour du Tonnelier|h|3|24|84 A grand rue|67330||z9|1dm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Cour du Tonnelier|h|3|24|84 A grand rue|67330||z9|1dm|
+Les chambres d'hôtes Au Fil du Temps|mh|||45 rue de l'école|67330||sh|16e||dt
+Chambres d'Hôtes Marché aux Grains|mh|||14 Place du marché aux grains|67330||z0|1ed||dt
+Chambres d'hôtes La Chambre de Marie|mh|||3 rue du Bastberg|67330||ye|1d2||dt
+Chambres d'hôtes Domaine des Trois Sorciers|mh|||2a rue d'Ingwiller|67330||zv|1dc||dt

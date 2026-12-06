@@ -1,6 +1,10 @@
 @f05001|44.6|6.8|fr|Abriès-Ristolas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Ristolas|h|2|8|Le village|05460||1cj|16o
 7 Degrés Est|mh||||05460||18g|1hs|o
 La Barma|mh||||05460||1bx|16n|o
 Le Villard Di Marco|ah||||05460||1i5|z1|o
 Les Agnelets|mh||||05460||1hm|zs|o
+Le Ristolas|h|2||Ristolas 58 chemin des Chabrières|05460||1ca|17k||dt
+Camping Queyras Caravaneige|cp|2||Famille Sabatier 4 Avenue du Mont Viso|05460||1h0|zv||dt
+Le Chalet de Lanza|h|2||5 rue centrale|05460||1hw|ze||dt

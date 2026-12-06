@@ -1,5 +1,7 @@
 @f01451|46.1|5.1|fr|Viriat
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hôtel Bourg-En-Bresse Viriat|h|2|79|1075 Route de Paris|01440||ya|tw
 Hôtel Campanile Bourg en Bresse Viriat|h|3|42|694 bis rue des vareys|01440||x8|tk
 Balladins|h||||01440||xr|te|o
-Campanile|h||||01440||xz|tc|o
+Campanile|h|3|||01440||xz|tc|o
+B&B Hôtel|h|2||1075 route de Paris|01440||ya|tw||dt

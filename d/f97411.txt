@@ -1,9 +1,25 @@
 @f97411|-21.1|55.3|fr|Saint-Denis
-Hôtel Radisson Saint Denis|h|4|124|2 RUE DORET|97400||1qu|14x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Radisson Saint Denis|h|4|124|2 RUE DORET|97400||1qu|14x|
 Hôtel Exsel Créolia  Saint-Denis la Réunion|h|4|108|14 Rue du Stade|97400||1j9|1ao
-Hôtel Dina Morgabine Saint-Denis|h|3|80|1 rue Issop Ravate|97400||1q4|173
-Hôtel Tulip Inn Sainte-Clotilde|h|3|65|31 avenue Leconte de Lisle|97490||1ls|1en
-Hôtel Central|h|2|54|37 rue de la compagnie|97400||1pp|15s
-Hôtel Austral|h|3|50|20 rue Charles Gounod|97400||1qa|16k
+Hôtel Dina Morgabine Saint-Denis|h|3|80|1 rue Issop Ravate|97400||1q4|173|
+Hôtel Tulip Inn Sainte-Clotilde|h|3|65|31 avenue Leconte de Lisle|97490||1ls|1en|
+Hôtel Central|h|2|54|37 rue de la compagnie|97400||1pp|15s|
+Hôtel Austral|h|3|50|20 rue Charles Gounod|97400||1qa|16k|
 Hôtel Bellepierre|h|4|43|91 Bis Allée des Topazes|97400||1kr|14t
-Hôtel le Juliette Dodu|h|3|43|31 rue Juliette Dodu|97400||1qm|15r
+Hôtel le Juliette Dodu|h|3|43|31 rue Juliette Dodu|97400||1qm|15r|
+Hôtel Bellepierre|h|4||91 bis, allée des Topazes - Bellepierre|97400||1kl|14w||dt
+Mercure Créolia (Le)|h|4||14, rue du Stade - Montgaillard|97400||1j8|1ao||dt
+Villa Angélique (La)|h|4||39, rue Paris|97400||1oa|15p||dt
+Maison d'Edith (La)|mh|||59, chemin Commins|97417||1md|tr||dt
+Auberges de Jeunesse de l'Océan Indien|ac|||2, place Etienne Regnault|97400||1qg|16r||dt
+Domaine de Beaubassin|mh|||71 chemin Alfred Mazérieux|97400||1cc|17c||dt
+Bel Azur|mh|||10, chemin Neuf|97417||1oc|zd||dt
+Select (Le)|h|||1 bis, rue des Lataniers|97400||1nb|194||dt
+Refuge de la Roche Ecrite (Le)|ac|||Plaine des Chicots|97400||v6|149||dt
+Case d'Aymline (La) - Flamboyant|mh|||45, rue des 2 Canons|97490||1n4|1cj||dt
+Escapade Bellepierre (L')|mh|||192 allée des Topazes - 8 lot les Horizons|97400||1jf|146||dt
+Pension Touristique Aissa|h|||24, rue Saint-Jacques|97400||1o6|184||dt
+Auberge de Jeunesse du Pic Adam|ac|||24 chemin des Papayes - Bois Nèfles|97490||1e0|1cw||dt
+Hôtel du Centre|h|||272, rue Maréchal Leclerc|97400||1oc|18v||dt
+Loges du Park (Les)|h|||34, rue Voltaire|97400||1nw|18k||dt

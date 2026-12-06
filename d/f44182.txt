@@ -1,6 +1,7 @@
 @f44182|47.0|-2.3|fr|Saint-Michel-Chef-Chef
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel l'Empreinte|h|2|13|119 boulevard de l’océan|44730||1aq|115
-Gîte de l'océan|mh|||Boulevard de l'Océan|44730||1au|119|o
+Gîte de l'océan|ap|2||Boulevard de l'Océan|44730||1au|119|o
 Camping  la Riviera|cp|4||3 rue des Gatineaux|44730||19t|15i|m
 Camping Bel Essor|cp|2||Rue de Tharon|44730||1cr|14i|m
 Camping Clos Mer et Nature|cp|3||103 rue de tharon|44730||1c2|13f|m
@@ -11,3 +12,13 @@ Camping le Haut Village|cp|3||4 route de l'Étang|44730||1bf|19p|m
 Camping le Soleya|cp|3||43 avenue du Cormier|44730||18i|10g|m
 Gîte Clos de la Viauderie|ch|||Impasse du Clos de la Viauderie 8|44730||1fd|14w|mo
 La Brise de Mer|ch|||Rue du Redois 97|44730||1eg|13c|mo
+La Lande Malbrais|cp|2||La Lande Malbrais|44730||1gn|184||dt
+Au retour de plage|mh|||40 route de Chauvé|44730||1ds|18z||dt
+Camping du Vieux Château|cp|3||Tharon-Plage 54 avenue d'Anjou|44730||18e|123||dt
+Camping la Riviera|cp|4||Route des Gâtineaux|44730||19n|168||dt
+Le Chant des vagues|mh|||78 Avenue des Sports|44730||1c6|137||dt
+Au cocon de douceur - Au cocon de douceur|mh|||3 bis place des bars|44730||1i0|13b||dt
+Maison des Genêts d'Or|mh|||25 bis Avenue des Genêts d'Or|44730||1de|14f||dt
+Entre mer et campagne|mh|||La Boulinière|44730||1c3|1bo||dt
+Chez Karine et Nicolas|mh|||26 Avenue des Garennes|44730||1by|124||dt
+Château Chevreuil - Gîtes et Maison de vacances|ac|||La Salle|44580||2f|3e1||dt

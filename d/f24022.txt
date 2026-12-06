@@ -1,3 +1,7 @@
 @f24022|44.7|0.6|fr|Badefols-sur-Dordogne
-Hôtel Coté Rivage|h|3|7|190 rue du passeur|24150||13z|1h2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Coté Rivage|h|3|7|190 rue du passeur|24150||13z|1h2|
 Camping les Bö-Bains|cp|4||Le bourg|24150||137|1jg|m
+Camping Les Bö-Bains|cp|4||Le Bourg|24150||138|1fk||dt
+Les Cerisiers|mh|||Les Cerisiers Le Bourg Sud 25 route des Etoîles|24150||13j|1go||dt
+Le Chopin Gourmand|h|||190 rue du Passeur|24150||13z|1h4||dt

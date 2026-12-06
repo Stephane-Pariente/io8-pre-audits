@@ -1,19 +1,20 @@
 @f34023|43.3|3.5|fr|Balaruc-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys les Hauts de Balaruc|rt|2|92|3 impasse des fauvettes|34540||152|1fe
-Résidence Goélia  Arcadius|rt|2|86|5 avenue de la pinède|34540||152|1fs
-Résidence Odalys Aqualia|rt|3|85|225 avenue des Hespérides|34540||147|1de
-Hôtel ibis Sète Balaruc-Les-Bains|h|3|58|3 avenue de la pinède|34540||14x|1fk
+Résidence Goélia  Arcadius|rt|2|86|5 avenue de la pinède|34540||152|1fs|
+Résidence Odalys Aqualia|rt|3|85|225 avenue des Hespérides|34540||147|1de|
+Hôtel ibis Sète Balaruc-Les-Bains|h|3|58|3 avenue de la pinède|34540||14x|1fk|
 Hôtel des Thermes|h|3|43|Rue du Lamparo|34540||13q|1du
-Hôtel les Pins|h|3|43|24 avenue Pasteur|34540||12f|1cn
-Hôtel Neptune|h|3|34|3 rue Montgolfier|34540||134|1e3
-Hôtel Bel Air|h|2|29|32 avenue de Montpellier|34540||13u|1e1
-Hôtel Restaurant Martinez|h|3|25|2 rue Maurice Clavel|34540||13b|1da
+Hôtel les Pins|h|3|43|24 avenue Pasteur|34540||12f|1cn|
+Hôtel Neptune|h|3|34|3 rue Montgolfier|34540||134|1e3|
+Hôtel Bel Air|h|2|29|32 avenue de Montpellier|34540||13u|1e1|
+Hôtel Restaurant Martinez|h|3|25|2 rue Maurice Clavel|34540||13b|1da|
 Azur Hôtel|h|2|19|2 avenue du port|34540||13c|1dv
 Hôtel du Golfe|h|2|11|7 Avenue de Montpellier|34540||13g|1dt
-Le Central Hôtel Bar Restaurant|h|2|10|1 avenue des Thermes Romains|34540||13e|1ds
+Le Central Hôtel Bar Restaurant|h|2|10|1 avenue des Thermes Romains|34540||13e|1ds|
 Best Western Hôtel des Thermes|h|3|43|Rue du Lamparo|34540||12e|1d5|o
 Villa Balāo - Gay Guesthouse|mh||3|Avenue des Hespérides 1220|34540||16j|1e9|o
-Belambra Clubs "Les Rives de Thau"|h||||34540||12j|1c4|o
+Belambra Clubs "Les Rives de Thau"|vv|3|||34540||12j|1c4|o
 Les Gîtes de la Pinède|mh|||Avenue de la Pinède 2|34540||14h|1fm|o
 Camping Chemin des Bains|cp|2||Avenue de Montpellier|34540||13q|1dz|m
 Camping Municipal Pech d'Ay|cp|2||Avenue du port|34540||136|1e9|m
@@ -21,3 +22,7 @@ Camping des Vignes|cp|3||1 chemin des Vignes|34540||16m|1g9|m
 Camping le Mas du Padre|cp|4||4 chemin du mas du padre|34540||16a|1hg|m
 Village Club Mileade de Balaruc les Bains|vv|3||Rue du Mont Saint Clair|34540||124|1co|m
 Village de Vacances Belambra Clubs Balaruc les Bains les Rives de Thau|vv|3||Rue du stade|34540||13c|1cd|m
+HOTEL ARCHIPEL|h|2||7 avenue de Montpellier|34540||13g|1dt||dt
+CAMPING MUNICIPAL PECH D'AY|cp|2||45 Avenue de la Gare|34540||136|1ev||dt
+RÉSIDENCE DE TOURISME LA BOUGAINVILLÉE|h|||2 et 4 impasse Paganini|34540||13e|1e9||dt
+VILLA MAIMONA - LES FLAMANTS ROSES - LES FLAMANTS ROSES|mh|||3 rue de la Tintaine - Villa M|34540||15a|1ec||dt

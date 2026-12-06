@@ -1,10 +1,11 @@
 @f34324|43.1|3.1|fr|Valras-Plage
-Hôtel Albizzia|h|3|28|12 cami Founjut|34350||13t|1eb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Albizzia|h|3|28|12 cami Founjut|34350||13t|1eb|
 Hôtel Mira-Mar|h|3|27|Boulevard Jean Moulin|34350||13v|1gd
 Résidence Créole|rt|2|21|19, Boulevard Gambetta|34350||14r|1hq
-Hôtel de la Mer|h|2|18|23 boulevard Michelet|34350||146|1h0
-Hôtel Alcyon|h|2|14|11 ter boulevard Michelet|34350||14e|1gu
-Résidence Moderne|rt|3|14|13 Allée Charles de Gaulle|34350||14s|1ht
+Hôtel de la Mer|h|2|18|23 boulevard Michelet|34350||146|1h0|
+Hôtel Alcyon|h|2|14|11 ter boulevard Michelet|34350||14e|1gu|
+Résidence Moderne|rt|3|14|13 Allée Charles de Gaulle|34350||14s|1ht|
 Bâtiment "Dune"|h||60|Chemin des Orpellières|34350||15s|1jw|o
 Bâtiment Bellevue|h||60|Chemin des Orpellières|34350||15m|1jd|o
 Bâtiment "Phare"|h||32|Chemin des Orpellières|34350||15i|1jf|o
@@ -14,3 +15,9 @@ Camping Parc Bellevue|cp|4||Chemin des Pêcheurs|34350||11r|1b1|m
 Camping l'Hermitage|cp|4||1263 avenue Edgar Faure|34350||||m
 Camping le Central|cp|2||23 Avenue Charles Cauquil|34350||15r|1h0|m
 Camping le Méditerranée|cp|2||30 route de Vendres|34350||11t|1bm|m
+HÔTEL MIRA -MAR|h|3||Boulevard Jean Moulin|34350||14m|1hz||dt
+CAMPING LE BELLEVUE|cp|4||Chemin des Pêcheurs|34350||132|18o||dt
+LA MAISON DU POTIER - CHAMBRE MISTRAL|mh|||4 rue Joseph Castillon|34350||15l|1gy||dt
+VACANCÉOLE – RÉSIDENCE ALIZÉA BEACH|h|||32 avenue des Elysées|34350||121|1c9||dt
+HÔTEL DE LA PLAGE|h|||3 Boulevard Saint-Saëns|34350||14p|1hu||dt
+HÔTEL LE CHALET|h|||Boulevard Front de Mer 36 boulevard Jean Moulin|34350||13c|1f2||dt

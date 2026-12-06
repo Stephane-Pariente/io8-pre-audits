@@ -1,4 +1,10 @@
 @f37232|47.1|0.2|fr|Coteaux-sur-Loire
-Hôtel Château de Rochecotte|h|4|37|43 rue Dorothée de Dino|37130||1g1|tk
-Auberge de la Bonde|h|3|17|La Bonde|37130||1jv|15l
-Gite Valami|ch|||39|37130||1i3|it|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château de Rochecotte|h|4|37|43 rue Dorothée de Dino|37130||1g1|tk|
+Auberge de la Bonde|h|3|17|La Bonde|37130||1jv|15l|
+Gite Valami|ch|4||39|37130||1i3|it|mo
+Château de Minière|ac|||25 rue de Minière|37140||1fq|tn||dt
+Le Clos des Bérengeries|mh|||Saint Patrice 95 Rue Dorothée de Dino|37130||1f0|qj||dt
+Domaine de Planchoury|mh|||4 Route de Planchoury|37130||1mk|18h||dt
+Le Moulin de la Guerche|ac|3||10 route de la Guerche|37130||1tf|zm||dt
+Gîtes des Forges **|ac|||105 rue Dorothée de Dino|37130||1eq|pd||dt

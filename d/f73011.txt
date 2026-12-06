@@ -1,12 +1,14 @@
 @f73011|45.5|6.2|fr|Albertville
-Hôtel Base Camp Lodge Albertville|h|3|75|85 chemin du pont Albertin|73200||180|1da
-Hôtel ibis Styles Albertville|h|3|68|23 avenue des Chasseurs Alpins|73200||19r|1gs
-Fasthôtel Albertville|h|2|48|780 chemin des 3 poiriers|73200||19c|1cw
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Base Camp Lodge Albertville|h|3|75|85 chemin du pont Albertin|73200||180|1da|
+Hôtel ibis Styles Albertville|h|3|68|23 avenue des Chasseurs Alpins|73200||19r|1gs|
+Fasthôtel Albertville|h|2|48|780 chemin des 3 poiriers|73200||19c|1cw|
 Hôtel la Citadelle de Conflans|h|3|33|16 place de Conflans|73200||1bg|1iu
 Hôtel le Savoie|h|2|29|23 Avenue rue Jean Jaurès|73200||1bo|1fn
-Hôtel Million|h|3|26|8 Place de la Liberté|73200||1dj|1hm
+Hôtel Million|h|3|26|8 Place de la Liberté|73200||1dj|1hm|
 Hôtel Auberge de Costaroche|h|2|23|1 CHEMIN DE LA PIERRE DU ROY|73200||1am|1i0
 Auberge Collective Base Camp Lodge Albertville|ac||14|85 chemin du Pont Albertin|73200||180|1da
 Albert Ier|h||||73200||1c3|1f4|o
 Hôtel Millon|h||||73200||1dk|1hn|o
 Camping des Adoubes|cp|2||24 avenue du camping|73200||1dy|1ij|m
+Camping des Adoubes|cp|2||24 rue du Camping|73200||1dd|1ia||dt

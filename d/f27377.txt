@@ -1,6 +1,8 @@
 @f27377|49.2|1.3|fr|Lyons-la-Forêt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Domaine St Paul|h||||27480||1lu|1ee|o
-Hôtel du Grand Cerf|h||||27480||1j8|1d7|o
+Hôtel du Grand Cerf|h|3|||27480||1j8|1d7|o
 L'Escapade de Marijac|mh|||Chemin de la Fontaineresse 4|27480||1j2|1a8|o
 Les Lions de Beauclerc|h||||27480||1j3|1cs|o
 Camping Saint-Paul|cp|3||2 route Saint-Paul|27480||1kj|1dy|m
+La Licorne|h|||27 place Isaac Benserade|27480||1j4|1d1||dt

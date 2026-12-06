@@ -1,6 +1,7 @@
 @f62688|50.3|1.5|fr|Rang-du-Fliers
-Best Western Hôtel le Sémaphore|h|3|47|142 chemin du petit bois|62180||w9|18k
-Hôtel l'Envie des Mets|h|2|10|15, route de Montreuil|62180||ws|156
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel le Sémaphore|h|3|47|142 chemin du petit bois|62180||w9|18k|
+Hôtel l'Envie des Mets|h|2|10|15, route de Montreuil|62180||ws|156|
 Le Pic-Vert Hotel garni|h||5|Rue des Blart 570|62180||wv|yp|o
 Chambres d'hôtes Les Mandalas|mh||2|Route de Merlimont 1165|62180||ys|112|o
 Mister Bed|h||||62180||vs|ts|o
@@ -9,3 +10,12 @@ Camping Caravaning le Paradis|cp|2||66 impasse du paradis|62180||vo|vu|m
 Camping Caravaning les Garennes & Domaine le Fliers|cp|4||Chemin Blanc|62180||wo|w2|m
 Camping la Gaieté|cp|3||1968 route de Berck|62180||vr|xp|m
 Camping les Tourterelles|cp|4||500 rue des Robert|62180||101|11d|m
+Le Restaurant du Sémaphore|h|||142 chemin du Petit Bois|62180||w8|18k||dt
+L'Orée du Bois|cp|4||Chemin Blanc|62180||wz|111||dt
+Le Paradis|cp|2||Impasse du paradis|62180||vw|xy||dt
+Camping Le Saint-Hubert|cp|2||RD940 Lieu dit route de Bagatelle Merlimont|62180||106|t6||dt
+Les Bécassines|mh|||429 rue Léon Triplet|62180||u9|zm||dt
+Comme à la Maison|mh|||140 rue du Marin|62180||xg|109||dt
+Les Hortensias|mh|||240 rue Poulet|62180||we|11c||dt
+Leroy Frédéric et Muriel|mh|||11 rue Pierrot Norel|62180||zu|zr||dt
+B&B Hôtel Berck Rang-du-Fliers|h|||av. des Villes Jumelées|62180||wy|11i||dt

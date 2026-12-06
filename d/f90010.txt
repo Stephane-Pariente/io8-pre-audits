@@ -1,19 +1,25 @@
 @f90010|47.5|6.7|fr|Belfort
-Hôtel Novotel Belfort Centre Atria|h|4|79|1 avenue de l'Espérance|90000||13f|18z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Belfort Centre Atria|h|4|79|1 avenue de l'Espérance|90000||13f|18z|
 Hôtel B&B Belfort|h|2|78|Parc d'Activités des Hauts de Belfort, 20 rue Xavier Bichat|90000|||
 Hôtel Mercure Belfort Centre|h|4|76|2A avenue Jean Moulin|90000||14s|198
 Hôtel Première Classe Belfort|h|1|68|16 rue Xavier Bichat|90000||13o|1fz
-Hôtel Kyriad Belfort Centre|h|3|59|55 Faubourg de Montbéliard|90000||zu|17l
+Hôtel Kyriad Belfort Centre|h|3|59|55 Faubourg de Montbéliard|90000||zu|17l|
 Hôtel ibis Budget Belfort Centre|h|2|55|23 avenue du Capitaine de la Laurencie|90000||12o|1ci
-Brit Hôtel Belfort Centre|h|4|52|2 rue comte de la Suze|90000||11l|17p
-Grand Hôtel du Tonneau d'Or|h|4|52|1 rue du Général Reiset|90000||12j|18i
-Hôtel ibis Styles Belfort Centre|h|3|51|Rue Gaston Defferre|90000||12o|16o
+Brit Hôtel Belfort Centre|h|4|52|2 rue comte de la Suze|90000||11l|17p|
+Grand Hôtel du Tonneau d'Or|h|4|52|1 rue du Général Reiset|90000||12j|18i|
+Hôtel ibis Styles Belfort Centre|h|3|51|Rue Gaston Defferre|90000||12o|16o|
 Best Western Hôtel Belfort|h|4|42|9 rue Wilson|90000|||
-Hôtel les Capucins|h|3|36|20 Faubourg de Montbéliard|90000||11p|17r
-Hôtel Saint Christophe|h|3|23|Place d'Armes|90000||12h|19a
-Hôtel Vauban|h|3|14|4 rue du Magasin|90000||13n|18l
+Hôtel les Capucins|h|3|36|20 Faubourg de Montbéliard|90000||11p|17r|
+Hôtel Saint Christophe|h|3|23|Place d'Armes|90000||12h|19a|
+Hôtel Vauban|h|3|14|4 rue du Magasin|90000||13n|18l|
 B&B Hôtel|h|||Rue Xavier Bichat 20|90000||13s|1ga|o
-Best Western Plus Hôtel Belfort|h||||90000||113|16y|o
+Best Western Plus Hôtel Belfort|h|4|||90000||113|16y|o
 Foyer des Jeunes Travailleurs|ah|||6|90000||11j|14e|o
 Résidence Madrid|ah||||90000||11i|14f|o
 Camping l'Étang des Forges|cp|3||4 rue Béthouart|90000||16o|19s|m
+Mercure Belfort Centre|h|4||2A avenue Jean Moulin|90000||147|19b||dt
+B&B|h|2||20 rue Xavier Bichat Parc d'Activités des Hauts de Belfort|90000||13l|1fz||dt
+Première Classe|h|1||Rue Xavier Bichat|90000||13g|1ev||dt
+Auberge de jeunesse|ac|||6 rue de Madrid|90000||119|142||dt
+Espace détente|ac|||11 Rue François Bardot|90000||17x|14o||dt

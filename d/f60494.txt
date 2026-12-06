@@ -1,4 +1,9 @@
 @f60494|49.0|2.4|fr|Plailly
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Trois Hiboux|h|3|150|Parc Astérix|60128||10z|1by
 Hôtel la Cité Suspendue|h|3|150|Autoroute A1, Boîte postale 8|60128|||
 Hôtel les Quais de Lutèce|h|4|149|Parc Astérix|60128||10z|1by
+La Cité Suspendue|h|3||Parc Astérix|60128||11a|1bk||dt
+Les Quais de Lutèce|h|4||Parc Asterix|60128||11p|1bm||dt
+Hôtel des Trois Hiboux|h|3||BP 8|60128||q6|1el||dt
+Hôtel des Trois Hiboux - Parc Astérix|h|||BP 8 Hôtel des Trois Hiboux|60128||11j|1bf||dt

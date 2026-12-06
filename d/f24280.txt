@@ -1,3 +1,8 @@
 @f24280|44.5|0.7|fr|Monpazier
-Hôtel Edward 1er|h|4|17|5 Rue Saint Pierre|24540||1dr|1hr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Edward 1er|h|4|17|5 Rue Saint Pierre|24540||1dr|1hr|
 Hôtel De France|h||||24540||1dy|1hv|o
+Les Fleurs|mh|||13 rue Saint Joseph|24540||1eb|1i8||dt
+PEREIRA Edèll|mh|||19 Rue Notre Dame|24540||1do|1i5||dt
+Chez Janou|mh|||Moulin à Vent Goulpas Nicole Florentin route de Belvès - Capdrot|24540||1f2|1i0||dt
+Hôtel Le Chevalier Bleu|h|||21, rue Saint-Jacques|24540||1ei|1i0||dt

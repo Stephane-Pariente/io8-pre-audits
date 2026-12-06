@@ -1,11 +1,16 @@
 @f37132|47.0|0.8|fr|Loches
-Résidence Pierre & Vacances le Moulin des Cordeliers|rt|3|89|Le moulin des Cordeliers|37600||102|1jj
-Best Western Premier Hôtel de la Cité Royale|h|4|45|12 place de Verdun|37600||zu|1i2
-Brit Hôtel Loches|h|3|45|33 rue des Lézards|37600||10g|1f0
-The Originals Boutique Hotel le George|h|3|17|39 RUE QUINTEFOL|37600||za|1jj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances le Moulin des Cordeliers|rt|3|89|Le moulin des Cordeliers|37600||102|1jj|
+Best Western Premier Hôtel de la Cité Royale|h|4|45|12 place de Verdun|37600||zu|1i2|
+Brit Hôtel Loches|h|3|45|33 rue des Lézards|37600||10g|1f0|
+The Originals Boutique Hotel le George|h|3|17|39 RUE QUINTEFOL|37600||za|1jj|
 La Maison de l'Argentier du Roy|mh||4|Rue Saint-Ours 21|37600||zb|1je|o
 Hôtel de France|h|2|||37600||zq|1is|o
 La little Maison|mh||||37600||zc|1it|o
 Manoir de la Rousselière|mh|||Lieu-dit La Roussellière|37600||s2|134|o
 Camping la Citadelle|cp|4||Avenue Aristide Briand|37600||wy|1k4|m
 Le Gîte du Chevalier|ch|4||Rue Saint-Ours 21 bis|37600||z9|1jd|mo
+Camping La Citadelle|cp|4||1 Avenue Aristide Briand|37600||y5|1ka||dt
+La Closerie Saint Jacques|mh|||37 rue Balzac|37600||za|1ik||dt
+Centre d'hébergement municipal Maurice Aquilon|vv|||13 rue du Docteur Martinais|37600||zw|1lk||dt
+Maison Familiale Rurale du Lochois|vv|||49 rue Henry Lhéritier de Chezelle|37600||10i|1ed||dt

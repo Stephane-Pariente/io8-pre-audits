@@ -1,9 +1,20 @@
 @f50218|48.7|-1.7|fr|Granville
-Hôtel ibis Budget Granville|h|2|75|1167 route de Villedieu|50400||129|174
-Hôtel Mercure Granville le Grand Large|h|4|66|5 RUE DE LA FALAISE|50400||12t|sq
-Hôtel ibis Granville Port de Plaisance|h|3|59|Promenade du docteur Lavat|50400||11g|rt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Granville|h|2|75|1167 route de Villedieu|50400||129|174|
+Hôtel Mercure Granville le Grand Large|h|4|66|5 RUE DE LA FALAISE|50400||12t|sq|
+Hôtel ibis Granville Port de Plaisance|h|3|59|Promenade du docteur Lavat|50400||11g|rt|
 Hôtel des Bains|h|3|54|19 rue Georges Clémenceau|50400||12l|sb
-Brit Hôtel Granville|h|2|44|57 avenue des Matignon|50400||12d|wu
-Hôtel du Musée|h|3|21|110 avenue de la libération|50400||12w|td
+Brit Hôtel Granville|h|2|44|57 avenue des Matignon|50400||12d|wu|
+Hôtel du Musée|h|3|21|110 avenue de la libération|50400||12w|td|
 Les Oiseaux du Cap|ap||3|Rue de la fontaine saint martin 49|50400||11w|u6|mo
 Camping la Vague|cp|3||126 route de Vaudroulin|50400||xu|zo|m
+Restaurant "Le 110"|h|||110 avenue de la Libération|50400||12w|td||dt
+Gîtes de France G333134 : Le Logis du Roc|mh|||13 rue Saint-Michel|50400||124|qv||dt
+Base nautique de Granville / 8 Milles Nautic|vv|||260 boulevard des Amiraux Granvillais|50400||11i|sz||dt
+Chambre d'Hôtes|mh|||Bâtiment B - 6ème étage Chemin de Choisel Résidence Le Clos du Lude|50400||13f|v1||dt
+Chambres d'hôtes > La Maison des Matignon|mh|||3 rue Cambernon|50400||126|qv||dt
+Hôtel Au Bout du Quai|h|||5 place Pierre Sémard|50400||12e|uu||dt
+Chambres d'hôtes > Chez Béa|mh|||42 chemin de la Grosserie|50400||11e|16d||dt
+Chambre d'hôtes > Camélia rouge|mh|||734 rue Clément Marot|50400||11l|14o||dt
+Le Hérel (Ibis)|h|||Port de plaisance|50400||119|rm||dt
+Chambre d'hôtes - Chez Geneviève, Emile & Co|mh|||125 route de Vaudroulin|50400||xv|zn||dt

@@ -1,4 +1,5 @@
 @f68171|47.8|6.8|fr|Kruth
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge de France|h||||68820||yy|1at|o
 Auberge du Lac|h||||68820||16p|18j|o
 Ferme Auberge du Felsach|mh|||Lieu dit le Felsach|68470||zg|z1|o
@@ -6,3 +7,13 @@ Les Arts Verts|mh||||68820||10m|19v|o
 Camping le Schlossberg|cp|3||19 rue du Bourbach|68820||13s|16e|m
 Hôtel (nom non renseigné)|h||||68820||yy|15u|mo
 Villa Werschmatt|ap||||68820||x9|14q|mo
+Camping Le Schlossberg|cp|3||Rue du Bourbach|68820||13v|16y||dt
+Hôtel-restaurant Les Quatre Saisons|h|||3 route du Frenz|68820||yy|15u||dt
+Gîte d'étape et de séjour du Grieb|ac|||Auberge du Grieb|68820||14y|1dx||dt
+Chambres d'hôtes La Moraine du lac|mh|||Annexe du Hof|68820||16o|18i||dt
+Maison d’hôtes des Cascades Saint-Nicolas|mh|||Route du Ventron|68820||wu|15n||dt
+Refuge du Grieb|ac||||68820||14o|1dw||dt
+Centre de vacances Claire Vie|vv||||68820||17c|19p||dt
+Refuge du Ski Club Kruth-Frenz|ac||||68820||zo|12u||dt
+Refuge du Hus|ac||||68820||1cy|1ez||dt
+Refuge Lionel Terray - Ski Club Wesserling|ac||||68820||yy|14c||dt

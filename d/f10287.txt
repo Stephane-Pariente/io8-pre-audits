@@ -1,3 +1,5 @@
 @f10287|48.2|4.2|fr|Piney
-Hôtel le Tadorne|h|3|25|Place de la halle|10220||19d|10x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Tadorne|h|3|25|Place de la halle|10220||19d|10x|
 Château de Brantigny|h||||10220||1c9|184|o
+CHATEAU DE BRANTIGNY|mh|||Hameau de Brantigny|10220||1ck|18g||dt

@@ -1,71 +1,72 @@
 @f44109|47.0|-1.7|fr|Nantes
-Sure Hotel By Best Western Nantes Beaujoire|rt|3|236|27 rue du Chemin Rouge|44300||1xn|1h4
-Hôtel Mercure Nantes Centre|h|4|162|4 rue du Couedic|44000||1nh|13o
-Résidence Residhome les Berges de la Loire|rt|4|144|3 allée Jacques Berque|44000||1my|191
-Radisson Blu Hôtel Nantes|h|4|142|6 Place Aristide Briand|44000||1of|120
-Hôtel ibis Nantes Centre Tour Bretagne|h|3|140|19 rue Jean Jaurès|44000||1ov|12s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Sure Hotel By Best Western Nantes Beaujoire|rt|3|236|27 rue du Chemin Rouge|44300||1xn|1h4|
+Hôtel Mercure Nantes Centre|h|4|162|4 rue du Couedic|44000||1nh|13o|
+Résidence Residhome les Berges de la Loire|rt|4|144|3 allée Jacques Berque|44000||1my|191|
+Radisson Blu Hôtel Nantes|h|4|142|6 Place Aristide Briand|44000||1of|120|
+Hôtel ibis Nantes Centre Tour Bretagne|h|3|140|19 rue Jean Jaurès|44000||1ov|12s|
 Résidence Appart'city Nantes Centre|rt|3|126|4 rue des Petites Écuries|44300||1sy|1cz
-Résidence Appart'city Nantes Quai de Loire|rt|3|124|2 Impasse du Sanitat|44100||1m9|10s
-Résidence Adagio Nantes Centre|rt|4|120|19 Allée du Commandant Charcot|44000||1o9|16q
-Hôtel Mercure Nantes Centre Gare|h|4|117|50-51 quai Malakoff|44000||1o2|17h
-Résidence Adagio Access Nantes Viarme|rt|3|113|42 Rue Russeil|44000||1py|124
-Hôtel Novotel Nantes Centre Bord de Loire|h|4|108|1 boulevard des Martyrs Nantais de la résistance|44200||1lg|167
-Hôtel Campanile Nantes Centre Saint-Jacques|h|3|107|16 boulevard Emile Gabory|44200||1ii|1az
+Résidence Appart'city Nantes Quai de Loire|rt|3|124|2 Impasse du Sanitat|44100||1m9|10s|
+Résidence Adagio Nantes Centre|rt|4|120|19 Allée du Commandant Charcot|44000||1o9|16q|
+Hôtel Mercure Nantes Centre Gare|h|4|117|50-51 quai Malakoff|44000||1o2|17h|
+Résidence Adagio Access Nantes Viarme|rt|3|113|42 Rue Russeil|44000||1py|124|
+Hôtel Novotel Nantes Centre Bord de Loire|h|4|108|1 boulevard des Martyrs Nantais de la résistance|44200||1lg|167|
+Hôtel Campanile Nantes Centre Saint-Jacques|h|3|107|16 boulevard Emile Gabory|44200||1ii|1az|
 Résidence Seven Urban Suites|rt|4|107|10 rue Konrad Adenauer|44300|||
 Résidence Zenitude Nantes la Beaujoire|rt|3|107|2 rue des Citrines|44300||208|1k2
 Hôtel Novotel Nantes Centre Gare|h|4|105|3 rue de Valmy|44000||1nc|17d
-Hôtel ibis Nantes Centre Gare Sud|h|3|104|3 allée Baco|44000||1nq|16f
-Hôtel de la Cité|h|3|97|9 rue de Rieux|44000||1mp|179
-Résidence Cerise Nantes la Beaujoire|rt|3|94|50 rue de l'Ouche Buron|44300||1yf|1bn
-Hôtel ibis Styles Nantes Centre Gare|h|3|93|8 allée du commandant Charcot|44000||1og|178
-Eklo Nantes|ac||86|63bis bld Prairie au Duc|44200||1kp|11k
+Hôtel ibis Nantes Centre Gare Sud|h|3|104|3 allée Baco|44000||1nq|16f|
+Hôtel de la Cité|h|3|97|9 rue de Rieux|44000||1mp|179|
+Résidence Cerise Nantes la Beaujoire|rt|3|94|50 rue de l'Ouche Buron|44300||1yf|1bn|
+Hôtel ibis Styles Nantes Centre Gare|h|3|93|8 allée du commandant Charcot|44000||1og|178|
+Eklo Nantes|ac||86|63bis bld Prairie au Duc|44200||1kp|11k|
 Résidence Appart'city Nantes Cité des Congrès|rt|3|82|2 rue Emile Masson|44000||1nh|16n
-Hôtel ibis Nantes la Beaujoire Parc Expo|h|3|81|5 rue du Moulin de la Halveque|44300||1yk|1f2
-OKKO Hôtels Nantes Château|h|4|80|15 bis rue de Strasbourg|44000||1o6|155
+Hôtel ibis Nantes la Beaujoire Parc Expo|h|3|81|5 rue du Moulin de la Halveque|44300||1yk|1f2|
+OKKO Hôtels Nantes Château|h|4|80|15 bis rue de Strasbourg|44000||1o6|155|
 Hôtel de France Nantes Océania|h|4|72|24 rue Crébillon|44300|||
-Résidence Citadines Confluent Nantes|rt|4|71|2 avenue Anne Cazeneuve|44200||1i1|16j
-Hôtel ibis Styles Nantes Centre Place Royale|h|3|65|3 rue du Couedic|44000||1ni|13m
-Brit Hôtel Nantes la Beaujoire - l'Amandine|h|4|64|45 boulevard des Batignolles|44300||1yp|1bo
-Résidence Appart'city Nantes Viarme|rt|2|64|3 rue Frédureau|44000||1ph|12g
-Hôtel F1 Nantes Est la Beaujoire|h|1|62|345 Route de Ste Luce|44300||1wg|1j2
+Résidence Citadines Confluent Nantes|rt|4|71|2 avenue Anne Cazeneuve|44200||1i1|16j|
+Hôtel ibis Styles Nantes Centre Place Royale|h|3|65|3 rue du Couedic|44000||1ni|13m|
+Brit Hôtel Nantes la Beaujoire - l'Amandine|h|4|64|45 boulevard des Batignolles|44300||1yp|1bo|
+Résidence Appart'city Nantes Viarme|rt|2|64|3 rue Frédureau|44000||1ph|12g|
+Hôtel F1 Nantes Est la Beaujoire|h|1|62|345 Route de Ste Luce|44300||1wg|1j2|
 Chachacha Hotel|h|3|60|9 Allée du Commandant Charcot|44000||1og|176
 Hôtel B&B Nantes Centre|h|2|60|10 place Viarme|44300|||
 Hôtel B&B Nantes Parc Expos la Beaujoire|h|2|60|82 route de Paris|44300||1xv|1eq
-Hôtel Mercure Nantes Centre Passage Pommeraye|h|4|60|2 rue boileau|44000||1nh|12s
-Auberge Cisn le Spot|ac||59|2B rue de Madrid|44000||1nc|1ad
-Résidence Zenitude Nantes Métropole|rt|3|53|23 rue du Chemin Rouge|44300||1xr|1gw
-Demain Hôtel & Conciergerie|h|2|50|9 rue du Maréchal de Lattre de Tassigny|44000||1mu|12n
+Hôtel Mercure Nantes Centre Passage Pommeraye|h|4|60|2 rue boileau|44000||1nh|12s|
+Auberge Cisn le Spot|ac||59|2B rue de Madrid|44000||1nc|1ad|
+Résidence Zenitude Nantes Métropole|rt|3|53|23 rue du Chemin Rouge|44300||1xr|1gw|
+Demain Hôtel & Conciergerie|h|2|50|9 rue du Maréchal de Lattre de Tassigny|44000||1mu|12n|
 Hôtel Billie|h|3|49|26 Bis rue Scribe|44000||1ng|122
-Hôtel Beaujoire|h|3|47|15 rue des Pays de la Loire|44300||1zn|1bf
-Hôtel Best Western Hôtel Graslin Nantes|h|3|47|1 rue Piron|44000||1mz|12d
-Maisons du Monde Hôtel & Suites Nantes|h|4|47|2 bis rue de Santeuil|44000||1n2|12u
-Hôtel la Pérouse|h|4|46|3 allée Duquesne|44000||1o9|13u
-Hôtel Oldegar|h|3|45|11 rue Richebourg|44000||1ol|17c
-Best Western Plus Hôtel de la Régate|h|4|42|155 route de Gachet|44300||29l|1ca
-Hôtel Novella Nantes Centre Gare|h|2|40|38 rue Richebourg|44000||1od|16n
-Hôtel ibis Styles Nantes Centre Place Graslin|h|3|38|5 rue du chapeau rouge|44000||1nq|12t
-Hôtel Terminus|h|2|38|3 ALLÉE DU COMMANDANT CHARCOT|44000||1oh|17e
-Hôtel Voltaire Opéra|h|3|37|10 rue Gresset|44000||1mw|11o
-Hôtel Quick Palace Nantes la Beaujoire|h|1|35|6 rue du Chemin Rouge|44300||1ya|1fz
-L’hôtel|h|3|33|6 rue Henri IV|44000||1of|16b
+Hôtel Beaujoire|h|3|47|15 rue des Pays de la Loire|44300||1zn|1bf|
+Hôtel Best Western Hôtel Graslin Nantes|h|3|47|1 rue Piron|44000||1mz|12d|
+Maisons du Monde Hôtel & Suites Nantes|h|4|47|2 bis rue de Santeuil|44000||1n2|12u|
+Hôtel la Pérouse|h|4|46|3 allée Duquesne|44000||1o9|13u|
+Hôtel Oldegar|h|3|45|11 rue Richebourg|44000||1ol|17c|
+Best Western Plus Hôtel de la Régate|h|4|42|155 route de Gachet|44300||29l|1ca|
+Hôtel Novella Nantes Centre Gare|h|2|40|38 rue Richebourg|44000||1od|16n|
+Hôtel ibis Styles Nantes Centre Place Graslin|h|3|38|5 rue du chapeau rouge|44000||1nq|12t|
+Hôtel Terminus|h|2|38|3 ALLÉE DU COMMANDANT CHARCOT|44000||1oh|17e|
+Hôtel Voltaire Opéra|h|3|37|10 rue Gresset|44000||1mw|11o|
+Hôtel Quick Palace Nantes la Beaujoire|h|1|35|6 rue du Chemin Rouge|44300||1ya|1fz|
+L’hôtel|h|3|33|6 rue Henri IV|44000||1of|16b|
 Hôtel le Lieu Dit|h|1|31|78 route de Vannes|44100|||
-Hôtel The Originals City Grand Monarque|h|2|29|36 rue du Maréchal Joffre|44000||1pk|16b
+Hôtel The Originals City Grand Monarque|h|2|29|36 rue du Maréchal Joffre|44000||1pk|16b|
 Hôtel de la Gare|h|2|28|5 Allée Commandant Charcot|44000||1oh|17c
-Hôtel Duquesne|h|2|25|12 allée Duquesne|44000||1or|13t
-Hôtel Saint-Patrick|h|1|24|7 Rue Saint-Nicolas|44000||1nq|13q
-Sozo Hôtel|h|4|24|16 rue Frédéric Cailliaud|44000||1p3|184
-Hôtel Abat-Jour|h|2|19|17 rue Geoffroy Drouet|44000||1pm|162
-Hôtel le Cambronne|h|2|19|11 rue fourcroy|44000||1mu|12g
-Hôtel le Petit Duquesne|h|1|19|5 allée Duquesne|44000||1od|13t
+Hôtel Duquesne|h|2|25|12 allée Duquesne|44000||1or|13t|
+Hôtel Saint-Patrick|h|1|24|7 Rue Saint-Nicolas|44000||1nq|13q|
+Sozo Hôtel|h|4|24|16 rue Frédéric Cailliaud|44000||1p3|184|
+Hôtel Abat-Jour|h|2|19|17 rue Geoffroy Drouet|44000||1pm|162|
+Hôtel le Cambronne|h|2|19|11 rue fourcroy|44000||1mu|12g|
+Hôtel le Petit Duquesne|h|1|19|5 allée Duquesne|44000||1od|13t|
 Hôtel Chateaubriand|h|2|18|2 bis rue de Chateaubriand|44300|||
-Hôtel Coeur de Loire|h|2|15|3 rue Anatole Le Braz|44000||1rj|125
+Hôtel Coeur de Loire|h|2|15|3 rue Anatole Le Braz|44000||1rj|125|
 Hôtel Maison Maubreuil|h|5|13|6 RUE DU ROI ALBERT|44000||1ov|15a
 Hôtel du Château|h|2|12|5 place de la duchesse Anne|44000||1o8|16h
 Hôtel Saint-Yves|h|2|9|154 rue du Général Buat|44000||1r0|17m
-Seven Urban Suites Nantes|h|4|107||44200||1lr|18k|o
+Seven Urban Suites Nantes|vv|4|107||44200||1lr|18k|o
 Gîtes des carmélites|mh||1|Rue des carmélites 12|44000||1o8|15b|o
-Appart'City Confort Nantes Centre|h|3|||44000||1nr|152|o
-Auberge les Bains Douches|ah||||44100||1km|xz|o
+Appart'City Confort Nantes Centre|vv|3|||44000||1nr|152|o
+Auberge les Bains Douches|ac||||44100||1km|xz|o
 B&B Hôtel|h|2|||44000||1pc|12e|o
 B&B Hôtel|h|2|||44300||1ye|1fp|o
 Cardinal Hôtel|h||||44000||1oc|16p|o
@@ -86,10 +87,23 @@ Adelis HAJA - résidence port beaulieu|ap||||44200||1l8|17o|mo
 Appartement touristique (nom non renseigné)|ap||||44300||1zo|120|mo
 Appartement touristique (nom non renseigné)|ap||||44300||1zx|116|mo
 Camping Nantes|cp|5||21 boulevard du Petit Port|44300||1vf|13t|m
-Gîte urbain Happy Nantes|ch|||Avenue des Chalâtres 12|44000||1rb|1a1|mo
+Gîte urbain Happy Nantes|ch|3||Avenue des Chalâtres 12|44000||1rb|1a1|mo
 Le D'Ô|ch||||44000||1q7|14v|mo
 Odalys Campus Île de Nantes|ap||||44200||1ln|17p|mo
-Odalys Cité des congrés|ap||||44200||1lq|17k|mo
+Odalys Cité des congrés|ap|2|||44200||1lq|17k|mo
 Péniche Nemo|ch||||44000||1qb|14r|mo
 Résidence Stud'art Île de Nantes|ap||||44200||1l6|12o|mo
 Studéa Yléo|ap||||44200||1lt|18p|mo
+HOTEL AMIRAL|h|3||26 Bis Rue Scribe|44000||1nh|123||dt
+HÔTEL KYRIAD NANTES CENTRE GRASLIN|h|3||9, rue du Maréchal de Lattre de Tassigny|44000||1mu|12n||dt
+LOGIS HÔTEL CHATEAUBRIAND|h|2||2 bis, rue Chateaubriand|44000||1pi|14a||dt
+HÔTEL B&B NANTES CENTRE|h|2||10 Place Viarme|44000||1pb|12f||dt
+OLDEGAR Hôtel-Bar-Musique|h|3||11 rue de Richebourg|44000||1of|16y||dt
+Comfort Aparthotel Nantes – La Beaujoire|vv|3||2 rue des Citrines|44300||209|1k2||dt
+HÔTEL SAINT YVES|h|2||154 rue du Général Buat|44000||1qh|178||dt
+APPART'CITY NANTES CITÉ DES CONGRÈS|vv|3||2 rue Emile Masson|44100||1ne|15r||dt
+HÔTEL LE LIEU DIT|h|1||78 Route de Vannes|44100||1td|wl||dt
+HOTEL DU CHATEAU|h|2||5 PLACE DE LA DUCHESSE ANNE|44000||1oe|16d||dt
+Une Chambre Perchée|mh|||16 Rue des Prés|44000||1ro|10p||dt
+Carré Mercure|h|||4 Rue du Couëdic|44000||1nh|13p||dt
+LA BRASSERIE DE LA GARE|h|||50/51 Quai de Malakoff|44000||1o1|17p||dt

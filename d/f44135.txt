@@ -1,7 +1,8 @@
 @f44135|47.1|-2.6|fr|Le Pouliguen
-Westotel le Pouliguen la Baule|h|4|124|6 boulevard de la Libération|44510||1eo|1bs
-Résidence Pierre & Vacances Premium le Domaine de Cramphore|rt|4|58|74 Boulevard de l'Atlantique|44510||19m|17d
-Hôtel Casa Cosy|h|2|7|2 rue du Croisic|44510||1dm|1b0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Westotel le Pouliguen la Baule|h|4|124|6 boulevard de la Libération|44510||1eo|1bs|
+Résidence Pierre & Vacances Premium le Domaine de Cramphore|rt|4|58|74 Boulevard de l'Atlantique|44510||19m|17d|
+Hôtel Casa Cosy|h|2|7|2 rue du Croisic|44510||1dm|1b0|
 L'écrin de l'océan|mh||2|Allée de Roch Loued 5|44510||18i|1ba|o
 L'Albatros|h||||44510||1da|1bj|o
 Le Mondès|h||||44510||1d4|1bi|o
@@ -9,3 +10,6 @@ Le Neptune|h|||Quai Jules Sandeau 17|44510||1d4|1bs|o
 Camping le Clein|cp|2||22 AVENUE DE KERDUN|44510||1bk|1b4|m
 Camping les Mouettes|cp|2||45 BOULEVARD DE L'ATLANTIQUE|44510||1ap|17o|m
 Le Pouliguen|ap||||44510||1b5|1cr|mo
+Camping Municipal - Les Mouettes|cp|2||45 boulevard de l'Atlantique|44510||19i|15x||dt
+Les PEP PARIS - Centre permanent "Mon Abri"|ac|||9 rue André Antoine|44510||1ar|1bx||dt
+Résidence Lagrange Vacances "Les Maisonnettes"|vv|||Accueil : Galerie des marais Rue de Cornen|44510||1co|18b||dt

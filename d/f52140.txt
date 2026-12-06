@@ -1,7 +1,9 @@
 @f52140|48.1|4.7|fr|Colombey les Deux Églises
-Hostellerie la Montagne|h|4|9|10 rue Pisseloup|52330||y2|1g3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie la Montagne|h|4|9|10 rue Pisseloup|52330||y2|1g3|
 Les Dhuits|h|3|42||52330||yz|1gc|o
 La Grange du Relais|h|||Route Nationale 19 26|52330||ys|1go|o
 Hôtel (nom non renseigné)|h||||52330||yo|1g2|mo
 L'aventurine gîte|ch||||52330||yh|1fl|mo
 L'étape du général|ch||||52330||z4|1fg|mo
+La Fromagerie|mh|||87 Rue du Général de Gaulle|52330||yt|1g4||dt

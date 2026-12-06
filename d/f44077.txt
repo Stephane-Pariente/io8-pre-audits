@@ -1,3 +1,7 @@
 @f44077|47.4|-1.6|fr|Joué-sur-Erdre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte du Lac de Vioreau|mh||3||44440||10j|198|o
-Moulin de Bel-Air|mh||2|4|44440||w1|1oz|o
+Moulin de Bel-Air|ap|3|2|4|44440||w1|1oz|o
+Gîte de l'Erdre au Moulin|ac|||1 Lieu-dit le moulin du Château|44440||qa|1iw||dt
+Aire naturelle de camping de Vioreau|cp|||Lac de Vioreau|44440||yp|1dx||dt
+Hébergement de groupe la Romeraie|ac|||La Romeraie|44440||wq|1c9||dt

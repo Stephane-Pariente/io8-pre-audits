@@ -1,3 +1,8 @@
 @f25318|46.6|6.2|fr|Jougne
-Hôtel de la Couronne|h|3|10|6 rue de l'église|25370||18l|1gr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Couronne|h|3|10|6 rue de l'église|25370||18l|1gr|
 Hôtel-Restaurant de la Poste|h||7||25370||18i|1ge|o
+La Poste - Le 1900|h|2||9 route des Alpes|25370||18h|1ge||dt
+Gîte de groupe - Le Chalet Saônois|ac|||Place du Centre|25370||19e|1gg||dt
+Le Logis d'en Haut|vv|||7 rue du Mont Ramey|25370||19d|1g6||dt
+Accueil pèlerins et randonneurs|mh|||6 Rue de la Loge|25370||198|1hl||dt

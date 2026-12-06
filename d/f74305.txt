@@ -1,3 +1,5 @@
 @f74305|46.1|6.1|fr|Ville-la-Grand
-Hôtel Première Classe Annemasse Ville-La-Grand|h|2|80|3 rue Chantemerle|74100||sn|1b9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Annemasse Ville-La-Grand|h|2|80|3 rue Chantemerle|74100||sn|1b9|
 Ace Hôtel Annemasse Genève|h|3|64|RUE DES BICHES|74100||sw|1au
+ACE Hôtel Annemasse|h|3||7 Rue des Biches|74100||t9|1be||dt

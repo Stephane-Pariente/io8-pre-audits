@@ -1,8 +1,9 @@
 @f63047|45.4|2.6|fr|La Bourboule
-Hôtel de l'Aviation|h|3|41|32 rue de Metz|63150||1fy|138
-Hôtel au Val Doré|h|2|32|129 rue de la Belgique|63150||1gt|145
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de l'Aviation|h|3|41|32 rue de Metz|63150||1fy|138|
+Hôtel au Val Doré|h|2|32|129 rue de la Belgique|63150||1gt|145|
 Hotel Chezjeanne|h|2|19|46 avenue Agis Ledru|63150||1fy|12g
-Hôtel Régina|h|3|18|48 avenue Alsace Lorraine|63150||1gi|140
+Hôtel Régina|h|3|18|48 avenue Alsace Lorraine|63150||1gi|140|
 Au Fil de l'Eau|mh||||63150||1gq|14w|o
 Cleotel|h|3|||63150||1fy|12f|o
 François et Suzon|mh||||63150||1fe|12f|o
@@ -42,3 +43,5 @@ Les Princes|ap||||63150||1g5|11j|mo
 Tza-Nou / UGECAM|ch||||63150||1f9|11i|mo
 Villa Rocheclaire|ap||||63150||1ga|112|mo
 Villa des Familles|ap||||63150||1fu|129|mo
+Hôtel Chez Jeanne|h|2||46 avenue Agis Ledru|63150||1fy|12f||dt
+Camping G.C.U.|cp|1||307 chemin du Limanger|63150||1h6|16z||dt

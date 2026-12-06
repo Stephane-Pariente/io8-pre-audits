@@ -1,6 +1,7 @@
 @f19136|45.4|2.0|fr|Meymac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Club Correze - France|ac||20|Les Gardes|19250||yv|19n
-Hôtel le Millesime|h|2|14|76 Avenue Limousine|19250||11e|14z
+Hôtel le Millesime|h|2|14|76 Avenue Limousine|19250||11e|14z|
 Gîte Rural du Maschevalier|mh||||19250||1a7|pn|o
 Hôtel Chez Françoise|h||||19250||121|14d|o
 Le Moulin des Farges|mh|||Le moulin des farges|19250||150|vc|o
@@ -8,5 +9,9 @@ At Home|ch|||Côté de la Couaille 8|19250||12a|12k|mo
 Au gîte fleuri 1|ch||||19250||zs|12d|mo
 GdF La Garenne|ch||||19250||123|15p|mo
 Gîte Laborde|ch|||3 Laborde, 19250 Meymac, France|19250||u8|1g3|mo
-La Forge|ch||||19250||127|149|mo
+La Forge|ch|3|||19250||127|149|mo
 Villa Glynns At Club Corrèze|ap|||Les Gardes|19250||z7|19b|mo
+Les Pipistrelles 19|mh|||38 rue d'Audy|19250||10u|13p||dt
+La Charlanne|mh|||Lontrade|19250||12z|16u||dt
+Chez Françoise|h|||24 Rue Fontaine du Rat|19250||12z|16u||dt
+Club Corrèze|ah|||Les gardes|19250||12z|16u||dt

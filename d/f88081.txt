@@ -1,7 +1,8 @@
 @f88081|47.7|6.7|fr|Bussang
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Chevalier des Vosges|mh||7|Place de la Gare 5|88540||1f5|16u|o
 Auberge de la Petite Moselle|h|||Rue du 3ème RTA 46|88540||1cq|13b|o
-Ferme Auberge du Drumont|mh|||Route du Drumont 7|88540||1k5|1nk|o
+Ferme Auberge du Drumont|ac|||Route du Drumont 7|88540||1k5|1nk|o
 Gîte du Batschinamatten|mh||||88540||1js|1tq|o
 L'Auberge Alsacienne|h|||Rue d'Alsace 27|88540||1gh|19i|o
 La Ferme des 4 Vents|mh||||88540||1h0|16a|o
@@ -13,3 +14,11 @@ Camping Sunêlia Domaine de Champé|cp|5||14 rue des champs Naves|88540||1gg|17q
 Chalet du Séchenat|ch||||88540||1dp|1i1|mo
 Les deux clefs|ch|||Rue du 3ème RTA 1|88540||1fa|16m|mo
 Village de Vacances Azureva Bussang Massif des Vosges|vv|3||2 rue larcenaire|88540||1jt|19x|m
+Camping Sunélia Domaine de Champé|cp|5||14 rue des Champs Navés|88540||1gm|18d||dt
+Azureva village à thème Bussang|vv|3||direction domaine skiable de Larcenaire 2 rue de Larcenaire|88540||1jt|194||dt
+Gîtes les Sources|ac|||12 ROUTE DES SOURCES|88540||1jg|1ak||dt
+Gîte ATC Routes du Monde|ac|||20 Route des champs colnot|88540||1ck|11e||dt
+Gîte l'Évasion|ac|||31 Route de la hutte|88540||1l8|1hf||dt
+Maison Familiale les Myrtilles|vv|||6 Route des champs colnots|88540||1dw|137||dt
+Chalet de Damelevières|ac|||2 Route du col du page|88540||1kn|1fa||dt
+Gîte de groupe - la Bouloie|ac|||2 route de la Bouloie|88540||1cr|192||dt

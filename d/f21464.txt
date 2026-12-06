@@ -1,11 +1,18 @@
 @f21464|47.0|4.8|fr|Nuits-Saint-Georges
-Hôtel ibis Budget Nuits Saint Georges|h|2|64|Rue Charles André Rémi Arnoult|21700||10y|1aq
-Hôtel ibis Nuits-Saint-Georges|h|3|56|1 avenue de Chamboland|21700||10l|14x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Nuits Saint Georges|h|2|64|Rue Charles André Rémi Arnoult|21700||10y|1aq|
+Hôtel ibis Nuits-Saint-Georges|h|3|56|1 avenue de Chamboland|21700||10l|14x|
 Hôtel Kyriad Nuits Saint Georges|h|3|48|Rond-point de l’Europe|21700|||
 Hôtel la Gentilhommière|h|3|31|13 route de la Serrée|21700||14o|yz
-Hostellerie Saint Vincent|h|3|23|23 Rue du Général De Gaulle|21700||10o|154
-Hôtel Bar de l'Étoile|h|1|7|5 place des climats de Bourgogne|21700||11k|154
+Hostellerie Saint Vincent|h|3|23|23 Rue du Général De Gaulle|21700||10o|154|
+Hôtel Bar de l'Étoile|h|1|7|5 place des climats de Bourgogne|21700||11k|154|
 Domaine C.M. de Loisy|mh||||21700||116|14z|o
-Le Val de Vergy|mh|||Rue des forges de Pellerey|21700||1a5|ly|o
+Le Val de Vergy|ap|3||Rue des forges de Pellerey|21700||1a5|ly|o
 Côté Nuits|ap|||Place de la République 16|21700||121|15e|mo
 Les Charmottes|ap||||21700||12c|15i|mo
+Hôtel La Gentilhommière|h|3||13, route de la Serrée|21700||14f|zh||dt
+La Petite Biquette|mh|||36 Rue de la Berchère|21700||123|17o||dt
+Kyriad Nuits-Saint-Georges|h|||7 rue Saint Joseph|21700||110|19o||dt
+Nuits et Jardin|mh|||27 Avenue de Concoeur|21700||146|11z||dt
+Douce Nuits|mh|||6 Rue Porte Fermerot|21700||127|150||dt
+Maison et Florescence|mh|||8 Rue Albert Lalle|21700||11z|17y||dt

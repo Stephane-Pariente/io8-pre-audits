@@ -1,6 +1,15 @@
 @f49307|47.4|-0.5|fr|Loire-Authion
-Hôtel Château de Briançon|h|3|14|846 route de Briançon|49140||se|154
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château de Briançon|h|3|14|846 route de Briançon|49140||se|154|
 L'Escale|h||||49800||cx|oq|o
 Camping Port la Vallée|cp|2||14 Rue des Gabares Saint-Mathurin-sur-Loire|49250||2s|1eo|m
 Camping du Port Caroline|cp|3||Rue du pont caroline|49800||ci|or|m
 Maison d'hôtes (nom non renseigné)|mh||||49800||5c|gs|mo
+Camping du Port Caroline|cp|3||Brain-sur-l'Authion Rue du pont Caroline|49800||bu|pl||dt
+Le Logis|mh|||Andard Les Champs 25 imp. des 4 vents|49800||rg|m5||dt
+Les Genêts|mh|||Les Genêts 63, route de Bauné|49630||mf|184||dt
+Casa Sorriso|mh|||La Daguenière 23 chemin des Layards|49800||6o|k9||dt
+Chambre d'hôtes La Bohal'Loire|mh|||La Bohalle 1 Rue du Coureau|49800||58|107||dt
+Chambres d'hôtes Domaine Jeanne de Laval|mh|||32, Levée Jeanne de Laval Entrée parking client rue Trouillard en face de l'|49800||5m|sp||dt
+La Roche d'Anjou|mh|||Saint Mathurin sur Loire 80 Levée du Roi René|49250||2v|1cc||dt
+Casa Mila & Spa - Chambres d'hôtes|mh|||118, Levée du Roi René|49250||31|1ao||dt

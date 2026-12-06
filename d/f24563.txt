@@ -1,5 +1,8 @@
 @f24563|44.9|1.0|fr|Valojoulx
-Moulin de la Mailleraie|mh||3|Route des Moulins 538|24290||wz|11m|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Moulin de la Mailleraie|ap||3|Route des Moulins 538|24290||wz|11m|o
 Gîtes Les Nogalies|mh|||Rue de la Geneste 83|24290||110|11a|o
 L'Etang|ch||||24290||x0|11p|mo
 La Carderie|ch||||24290||x0|11l|mo
+Moulin de la Mailleraie|mh|||538 route des moulins|24290||x1|16z||dt
+Maison d'hôtes Les Grands Chênes|mh|||226 route de la Poularie|24290||xa|12w||dt

@@ -1,7 +1,14 @@
 @f23008|45.8|2.0|fr|Aubusson
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de France|h|3|21|6 RUE DES DÉPORTéS|23200||17a|1ai
 Hôtel la Beauze|h|3|10|14 Avenue de la République|23200||16v|19s
 Château Sallandrouze|h||||23200||16f|1b8|o
-Le Colbert|h|4|||23200||17n|1be|o
+Le Colbert|mh|4|||23200||17n|1be|o
 Le chapitre|h||||23200||17l|1bd|o
 Les Maisons du Pont|h|4|||23200||17p|1ac|o
+Hôtel "Le France"|h|3||6 rue des Déportés Politiques|23200||17g|1aj||dt
+Hôtel "La Beauze"|h|3||14 avenue de la République|23200||15m|182||dt
+Maison d'Hôtes "La P'tite Maison"|mh|||19, rue Jean Jaurès|23200||170|1ah||dt
+Chambres d'Hôtes "La Chambre sur Jardin"|mh|||21, rue Jean Jaurès|23200||170|1ah||dt
+Chambres d'Hôtes "L'entresort"|mh|||13 A rue Alfred Assolant|23200||17m|1a9||dt
+Chambre d'hôtes "La Villa Louana 23"|mh|||Rue des Îles|23200||17i|1ah||dt

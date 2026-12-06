@@ -1,6 +1,7 @@
 @f17140|45.7|-1.4|fr|Dolus-d'Oléron
-Hôtel le Grand Large|h|5|31|2 avenue de l'Océan|17550||1i7|vo
-Hôtel le Vert Bois|h|3|23|104 chemin Saint-James|17550||1em|13u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Grand Large|h|5|31|2 avenue de l'Océan|17550||1i7|vo|
+Hôtel le Vert Bois|h|3|23|104 chemin Saint-James|17550||1em|13u|
 Camping Huttopia Oléron les Chênes Verts|cp|3||9 impasse de l'Ecuissière|17550||1gi|yu|m
 Camping Ostréa|cp|4||Route des huîtres|17550||1sh|14z|m
 Camping Ostréa|cp|4||Route des huîtres|17550||1sh|14z|m
@@ -16,3 +17,6 @@ Chalet (nom non renseigné)|ch||||17550||1n5|y3|mo
 Chalet (nom non renseigné)|ch||||17550||1mm|w0|mo
 Chalet (nom non renseigné)|ch||||17550||1mf|vk|mo
 Maison d'hôtes (nom non renseigné)|mh||||17550||1rn|13n|mo
+Camping Ostrea|cp|4||Route des Huîtres|17550||1n6|1cu||dt
+Camping Huttopia - Oléron Les Chênes Verts|cp|3||9 Passe de l'Ecuissière|17550||1fy|yk||dt
+Camping L'Océan|cp|3||La Perroche 50 avenue Grande Baie La Perroche|17550||1k9|ti||dt

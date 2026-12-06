@@ -1,5 +1,12 @@
 @f72264|47.7|-0.5|fr|Sablé-sur-Sarthe
-Hôtel Inn Design Resto Novo Sablé-Sur-Sarthe|h|3|41|9 Avenue Charles de Gaulle|72300||13p|1ax
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Inn Design Resto Novo Sablé-Sur-Sarthe|h|3|41|9 Avenue Charles de Gaulle|72300||13p|1ax|
 Hôtel Campanile Sablé-Sur-Sarthe Vion|h|3|39|Route de la Flèche|72300||103|1g8
 Hôtel Le Saint-Martin|h|||Rue d'Erve 33|72300||13g|1aw|o
 Camping de l'Hippodrome|cp|3||Allée du Québec|72300||10x|1bc|m
+Camping de l'Hippodrome|cp|3||Allée du Québec|72300||10f|1al||dt
+Hôtel Campanile|h|3||Route de la Flèche|72300||xf|1kf||dt
+Les Rives de Sablé : Association CFSR|ac|||Rue du Moulin|72300||11z|1av||dt
+Restaurant Resto Novo|h|||9, avenue Charles de Gaulle|72300||xl|1mn||dt
+Restaurant Campanile|h|||Route de La Flèche|72300||104|1g5||dt
+Chambres d'hôtes Pause Tranquille|mh|||8 Allée Jacques Prévert|72300||13n|17h||dt

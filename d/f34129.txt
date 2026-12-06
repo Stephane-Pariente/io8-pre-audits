@@ -1,4 +1,5 @@
 @f34129|43.4|3.7|fr|Lattes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel F1 Montpellier Sud|h|1|96|Chemin Saint-Hubert|34970||1f6|1it
 Hôtel Hotelio|h|3|60|1 chemin Saint Hubert|34970||1f6|1it
 Hôtel Kyriad Montpellier Sud|h|3|49|25 rue du Puech Radier|34970||1dl|1dy
@@ -10,10 +11,16 @@ Halt Hôtel|h|2||Rue de la Première Écluse 97|34970||1g0|1ii|o
 Hôtel Première Classe Montpellier|h||||34970||1fv|1iv|o
 Hôtel Stars|h||||34970||1fx|1ik|o
 Le lodge|h|3|||34970||1dv|1iq|o
-Résidence coliving UXCO Kabane|ah|||Chemin du Floréal 285|34970||1g2|1j5|o
+Résidence coliving UXCO Kabane|vv|||Chemin du Floréal 285|34970||1g2|1j5|o
 Camping l'Oasis Palavasienne|cp|4||Route De Palavas|34970||1cd|1il|m
 Camping le Camarguais|cp|4||Route de Palavas|34970||1cd|1il|m
 Camping le Lac des Rêves|cp|4||Route de Pérols|34970||19m|1p5|m
 Camping le Parc|cp|3||Chemin Départementale 172|34970||1cx|1sz|m
 Eden Camping|cp|4||Route de Palavas|34970||1cd|1il|m
 Mas du Cheval|ch||||34970||1e4|1md|mo
+BESTWESTERN HOTELIO MONTPELLIER SUD|h|3||1 chemin de Saint-Hubert|34970||1fx|1ik||dt
+CAMPING LE LAC DES REVES|cp|4||Chemin Départemental 132|34970||17j|1u9||dt
+CAMPING LE PARC|cp|3||CD 172 Chemin de l'Estagnol|34970||1d8|1r2||dt
+CAMPING OASIS PALAVASIENNE|cp|4||Allée de Tournefort|34970||16c|1hr||dt
+CAMPING LE CAMARGUAIS|cp|4||Route de Palavas|34970||150|1i7||dt
+CAMPING DOMAINE DE L'ESTANEL|cp|||Route de Carnon Départementale 172|34970||1dh|1ri||dt

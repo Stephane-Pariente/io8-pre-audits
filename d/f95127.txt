@@ -1,12 +1,13 @@
 @f95127|48.9|1.9|fr|Cergy
-B&B Hôtel Cergy Port|h|4|191|3 avenue du Parc|95000||11h|1bq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+B&B Hôtel Cergy Port|h|4|191|3 avenue du Parc|95000||11h|1bq|
 Hôtel F1 Cergy Pontoise|h|1|136|3 avenue des trois fontaines|95000||123|1cu
 B&B Hotel Cergy Saint-Christophe Gare|h|3|100|2 rue des Cyclades|95800||13x|y5
 Hôtel B&B Cergy Saint-Christophe|h|3|84|Avenue de la Plaine des Sports|95800|||
-Hôtel ibis Cergy Pontoise le Port|h|3|81|28 avenue des Grouettes|95000||10g|1b0
+Hôtel ibis Cergy Pontoise le Port|h|3|81|28 avenue des Grouettes|95000||10g|1b0|
 Hôtel ibis Budget Cergy Saint-Christophe|h|2|66|1 rue du Promenoir|95800||14u|xo
 Hôtel Première Classe Cergy Saint-Christophe|h|1|63|14 rue de la Pompe|95800||16q|xz
-Hôtel Mercure Cergy-Pontoise Centre|h|4|57|3 rue des Chênes Émeraude|95000||136|1c1
+Hôtel Mercure Cergy-Pontoise Centre|h|4|57|3 rue des Chênes Émeraude|95000||136|1c1|
 Hôtel Campanile Nature Cergy Saint-Christophe|h|3|49|12 rue du petit albi, parc d'activités de cergy|95800|||
 B&B Hôtel|h||||95000||16d|179|o
 Domaine de Mona|mh|||Rue de Neuville 14|95000||zd|17i|o
@@ -16,3 +17,8 @@ Hôtel et Résidence|h||||95800||16l|12e|o
 Hôtel (nom non renseigné)|h||||95800||16t|x1|mo
 Kley Fontaine|ap|||Avenue des Trois Fontaines 7|95000||12e|1d2|mo
 Kley chêne|ap|||Rue des Marjoberts 25|95000||13o|1by|mo
+B&B Hôtel Cergy Saint-Christophe Gare|h|3||2 rue des Cyclades Accès via 10 Avenue du Centaure ou 4 Boulevard de la Paix|95800||15w|13d||dt
+Hôtel F1 Cergy|h|1||3 Avenue Des Trois Fontaines Centre Commercial Les 3 Fontaines|95000||12m|1eb||dt
+Hôtel Ibis Budget Cergy Saint-Christophe|h|2||1 allée  du Promenoir PA d'Horloge BP 68289 Rue du Petit Albi|95800||17e|12e||dt
+Hôtel Première Classe Cergy Saint-Christophe|h|1||14 rue de la pompe RN|95000||16u|x0||dt
+B&B Hôtel Cergy Saint-Christophe|h|3||21 Avenue de la Plaine des Sports|958000||16d|179||dt

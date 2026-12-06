@@ -1,11 +1,15 @@
 @f14754|49.2|-0.2|fr|Villers-sur-Mer
-Hôtel ibis Styles Deauville Villers Plage|h|3|57|86 avenue de la République|14640||zu|1lv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Deauville Villers Plage|h|3|57|86 avenue de la République|14640||zu|1lv|
 Hôtel Domaine de Villers|h|4|18|Chemin du Belvédère|14640||tm|1l0
 Hôtel Outre-Mer|h|3|11|1 rue du Maréchal Leclerc|14640||yc|1i6
-Hôtel des Falaises|h|2|10|15 rue du Maréchal Foch|14640||y1|1hu
+Hôtel des Falaises|h|2|10|15 rue du Maréchal Foch|14640||y1|1hu|
 Hôtel la Piscine|h|2|6|38 avenue brigade piron|14640||x4|1k3
 La Ferme du Lieu Bill|mh||5||14640||vg|1qv|o
 Castellamare|h||||14640||y1|1h6|o
 La Commanderie|mh||||14640||xa|1i3|o
 Camping Odyssee|cp|4||Route de Dives|14640||vl|1g7|m
 Deauville Plage 2|ap|||Avenue Jean Moulin|14640||zy|1my|mo
+Domaine de Villers & Spa|h|4||910 chemin du Belvédère|14640||v2|1f0||dt
+Villa René|mh|||27 rue de Strasbourg|14640||xx|1ic||dt
+Maisons Delphine - Le Cottage|h|||44 rue du Maréchal Foch|14640||xp|1hj||dt

@@ -1,10 +1,16 @@
 @f29040|48.2|-4.9|fr|Le Conquet
-Sainte-Barbe Hôtel & Spa le Conquet MGallery By Sofitel|h|4|34|Pointe Sainte-Barbe|29217||182|xd
-Hôtel au Bout du Monde|h|2|20|Place de Llandeilo|29217||18b|z2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Sainte-Barbe Hôtel & Spa le Conquet MGallery By Sofitel|h|4|34|Pointe Sainte-Barbe|29217||182|xd|
+Hôtel au Bout du Monde|h|2|20|Place de Llandeilo|29217||18b|z2|
 Ferme insulaire de Quéménès|mh||3||29259||1c8|-1b|o
 Ferme de Keringar|mh||||29217||14j|12z|o
-Keraël|mh||||29217||149|12b|o
-La vinotière|h||||29217||18h|z5|o
-Le Relais du Vieux Port|h|||Quai du Drellach 1|29217||18s|yw|o
+Keraël|ap||||29217||149|12b|o
+La vinotière|mh||||29217||18h|z5|o
+Le Relais du Vieux Port|mh|||Quai du Drellach 1|29217||18s|yw|o
 Camping les Blancs Sablons|cp|2||Route de Kermorvan|29217||1as|12y|m
 La Grève Bleue|ch||||29217||12s|10m|mo
+Les Roses|mh|||3 route de quemenes|29217||16x|ys||dt
+Chambres d'hôtes du Neuilly|mh|||1 Rue Aristide Lucas|29217||183|yu||dt
+Les Galets Blancs - Suite du Loft Solenn|mh|||6 et 8 Impasse des Galets|29217||19j|10z||dt
+Rêves de Mer - Village Beauséjour|vv|||Parc Beauséjour|29217||182|106||dt
+Auberge de Keringar|mh|||15 route de Keringar|29217||14m|12u||dt

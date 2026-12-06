@@ -1,5 +1,11 @@
 @f67239|48.1|7.3|fr|Kintzheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant au Parc des Cigognes|h|2|38|Route de Sélestat|67600||173|ud
 Hôtel Cigoland|h|3|24|Route de Sélestat|67600||173|ud
 Hôtel Au Parc des Cigognes|h|2||Route de Sélestat|67600||17e|wp|o
 Hôtel (nom non renseigné)|h||||67600||177|qb|mo
+Hôtel Cigoland|h|3||Route de Sélestat|67600||17o|x2||dt
+Chambres d'hôtes Au Coeur d'Alsace|mh|||11 rue du Général de Gaulle|67600||16s|qz||dt
+Chambres d'hôtes Chez Sabine et Jean-Marc|mh|||4 allée du Stadtpfad|67600||175|s6||dt
+Chambres d'hôtes Mme Pereira|mh|||59 rue de la Liberté|67600||16r|qa||dt
+Chambres d'hôtes Les Bougainvilliers|mh|||19 chemin Vieux|67600||168|r4||dt

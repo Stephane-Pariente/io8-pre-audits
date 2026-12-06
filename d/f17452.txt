@@ -1,8 +1,9 @@
 @f17452|45.6|-1.3|fr|La Tremblade
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Plage|h|3|53|18 AVENUE GABRIELLE|17390||1jl|12r
-Hotel le Grand Chalet|h|3|25|2, Avenue de la Cèpe|17390||1ik|10a
-Hôtel le Héron Cendré|h|2|17|71 AVENUE DU GÉNÉRAL DE GAULLE|17390||1e0|14r
-Hôtel Restaurant la Belle Époque|h|2|7|29 rue Foran|17390||1at|18u
+Hotel le Grand Chalet|h|3|25|2, Avenue de la Cèpe|17390||1ik|10a|
+Hôtel le Héron Cendré|h|2|17|71 AVENUE DU GÉNÉRAL DE GAULLE|17390||1e0|14r|
+Hôtel Restaurant la Belle Époque|h|2|7|29 rue Foran|17390||1at|18u|
 Hôtel Phoebus|h|2|||17390||1ax|18d|o
 La Côte d'Argent|h||||17390||1je|129|o
 La coccinelle|mh|||Avenue de Saint-Martin 9|17390||1i7|10p|o
@@ -15,3 +16,4 @@ Camping le Pacha|cp|2||Route des Goumoines|17390||189|104|m
 Camping les Ombrages|cp|2||12 avenue côte de beauté|17390||1g1|13g|m
 Prl sous les Pins|pr|4||17 avenue de la Côte de Beauté|17390||1gg|135|m
 Village de Vacances Club du Soleil Ronce les Bains|vv|3||17 avenue de l'Océan|17390||1ht|126|m
+Camping Les Genêts|cp|2||Ronce-les-Bains Allée de la Ferme|17390||1hk|13p||dt

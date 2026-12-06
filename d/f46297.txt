@@ -1,4 +1,5 @@
 @f46297|44.5|1.1|fr|Salviac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Maison de Fortitude Chambres d'hôtes|mh||5||46340||1eg|19h|o
 46g1855|mh||||46340||1jb|1ft|o
 Bleuet|ch||||46340||1da|1c1|mo
@@ -8,3 +9,9 @@ Gariotte|ch||||46340||1d8|1c0|mo
 Maison d'hôtes (nom non renseigné)|mh||||46340||1em|1be|mo
 Prunerie|ch||||46340||1de|1c8|mo
 Quercynoise|ch||||46340||1da|1c4|mo
+Camping de Salviac|cp|2||La Réquillou|46340||1f1|1bt||dt
+La Flânerie Au Maine|mh|||Le Maine|46340||1f5|1ew||dt
+Le Hameau des Cardenals|ac|||Village de Gites des Cardenals 408 Route des Taillardas route des Taillardas|46340||1de|1c8||dt
+Hôtel de la Poste|h|||17 rue Haute|46340||1e8|19z||dt
+Au fil du Lot et Dordogne|mh|||241 route de Jardel Bas|46340||1l2|1e7||dt
+La Colombière|mh|||505 Route de Prat|46340||1fl|12n||dt

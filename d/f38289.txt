@@ -1,4 +1,5 @@
 @f38289|45.0|5.9|fr|Oz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Capfun Couleurs Soleil|rt|1|135|Rue de la Giette|38114||zv|1bq
 Moontain hostel|ah||||38114||zz|1b4|o
 Village Club du Soleil|h||||38114||zv|1c7|o
@@ -10,3 +11,5 @@ Gîte La CUCHE|ch||||38114||10f|1cg|mo
 Les Chalets Roche Noir : 1-16|ch||||38114||10f|1c9|mo
 Les Chalets de Pré Genty|ch||||38114||10i|1cd|mo
 Village de Vacances Club du Soleil d'Oz en Oisans|vv|4||L'Alpette|38114||10f|1c7|m
+Villages Clubs du Soleil|vv|||Oz Station Télécabine de l'Alpette 38114 Oz station|38114||zt|1c1||dt
+Hôtel Le Timberlodge|h|3|||38114||zt|1bl||dt

@@ -1,4 +1,8 @@
 @f24130|44.9|1.1|fr|Condat-sur-Vézère
-Gîte La Goudeline|ch||||24570||1ii|tj|mo
-Gîte Le Clos du Bief|ch||||24570||1o2|zy|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte La Goudeline|ch|3|||24570||1ii|tj|mo
+Gîte Le Clos du Bief|ch|3|||24570||1o2|zy|mo
 Hôtel (nom non renseigné)|h||||24570||1ht|xw|mo
+Château La Fleunie|h|||Rue d'Aubas|24570||1om|10n||dt
+Les Ambiances du Coly|mh|||15 Rue des Barris|24570||1oi|101||dt
+Hostellerie de la Commanderie|h|||1 Place du Verdier|24570||1oc|zm||dt

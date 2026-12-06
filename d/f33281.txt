@@ -1,11 +1,12 @@
 @f33281|44.7|-0.8|fr|Mérignac
-Résidence Zénitude Bordeaux Aéroport Mérignac|rt|3|179|25 avenue Neil Armstrong|33700||12u|ud
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Zénitude Bordeaux Aéroport Mérignac|rt|3|179|25 avenue Neil Armstrong|33700||12u|ud|
 Hôtel Sheraton Bordeaux Airport|h|4|177|33 rue Caroline Aigle|33700||10y|tj
 Hampton By Hilton Bordeaux Mérignac|h|4|160|5 allée Neil Armstrong|33700||12d|to
 Hôtel Mercure Bordeaux Aéroport|h|4|149|1 AVENUE CHARLES LINDBERGH|33700||11r|u2
 Résidence le M & Spa|rt|4|142|83 Avenue John Fitzgerald Kennedy|33700||11q|w4
 Hôtel Novotel Bordeaux Merignac|h|4|137|80 avenue John Fitzgerald Kennedy|33700||11n|wy
-Résidence Ténéo Apparthôtel Mérignac|rt|2|127|Impasse Rudolf Diesel|33700||124|vu
+Résidence Ténéo Apparthôtel Mérignac|rt|2|127|Impasse Rudolf Diesel|33700||124|vu|
 Hôtel ibis Budget Bordeaux Aéroport|h|2|117|2 avenue Charles Lindbergh|33700||11n|u3
 Holiday Inn Bordeaux Merignac|h|4|102|Zone Aeroparc, chemin du Phare|33700||16f|u1
 Résidence Nemea Europole Stadium|rt|3|90|3 rue Georges Negrevergne|33700||wm|xg
@@ -14,14 +15,14 @@ Greet Hotel Bordeaux Aéroport|h|2|86|99 avenue John Fitzgerald Kennedy|33700||1
 Hôtel Première Classe Bordeaux Ouest - Mérignac Aéroport|h|2|84|71 AVENUE DU Président JOHN FITZGERALD KENNEDY|33700||11r|xg
 Hôtel ibis Styles Bordeaux Aéroport|h|3|81|95 Avenue J.F Kennedy|33700||11m|uu
 Hôtel Wood Inn|h|2|79|1 rue EUler|33700||10w|zf
-Hôtel Kyriad Prestige Bordeaux Ouest Mérignac|h|4|75|116 avenue de Magudas|33700||17w|11j
+Hôtel Kyriad Prestige Bordeaux Ouest Mérignac|h|4|75|116 avenue de Magudas|33700||17w|11j|
 Hôtel B&B Bordeaux Mérignac Hôtel de Ville|h|2|72|45 rue Jacques Prévert|33700||149|10a
 Hôtel The Originals Access Bordeaux Aéroport|h|2|70|91 avenue du Président John Fitzgerald Kennedy|33700||11p|v6
 B&B Hotel Bordeaux Mérignac Cadera Aéroport|h|3|62|1 avenue Apollo|33700||11k|x9
-Brit Hôtel Bordeaux Aéroport le Soretel|h|3|60|97 avenue du président kennedy|33700||11l|un
+Brit Hôtel Bordeaux Aéroport le Soretel|h|3|60|97 avenue du président kennedy|33700||11l|un|
 Hôtel B&B  Bordeaux  Mérignac Aéroport|h|2|58|Rue Hipparque|33700||106|xv
 Best Western Hôtel du Phare|h|3|50|3 rue des Châtaigniers|33700||13d|zr
-Hôtel Kyriad Bordeaux Mérignac Aéroport|h|3|47|3 Rue Euler|33700||10u|zz
+Hôtel Kyriad Bordeaux Mérignac Aéroport|h|3|47|3 Rue Euler|33700||10u|zz|
 Hôtel Escale Kennedy|h|1|45|101 avenue JF Kennedy|33700||11i|uc
 Clos Bamboo|mh||1|Avenue du Maréchal Gallieni 183|33700||zq|1ei|o
 Formule 1|h||||33700||121|vm|o
@@ -29,3 +30,8 @@ Hôtel Balladins|h||||33700||10y|100|o
 L'Étoile Bleue|h|||Rue Miguel de Cervantes 1|33700||yc|z3|o
 Résidence Girotel|h||||33700||144|125|o
 Ténéo Suites|h||||33700||124|vl|o
+Holiday Inn Bordeaux Mérignac|h|4||5 impasse Amelia Earhart|33700||168|th||dt
+Restaurant Hippopotamus|h|||80 Avenue John Fitzgerald Kennedy Beutre Novotel Bordeaux Mérignac Aéroport|33700||11n|wy||dt
+Restaurant le Soretel Bordeaux Mérignac|h|||Beutre Brit Hôtel Bordeaux Aéroport 97 Avenue John Fitzgerald Kennedy|33700||11l|un||dt
+La Rose des Vents|h|||116 Avenue de Magudas Hôtel Kyriad Prestige Bordeaux Aéroport|33700||17n|11m||dt
+Le Transat|h|||80 Avenue John Fitzgerald Kennedy Beutre Hôtel Novotel Bordeaux Mérignac Aéroport|33700||11n|wy||dt

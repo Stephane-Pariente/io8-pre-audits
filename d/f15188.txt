@@ -1,3 +1,6 @@
 @f15188|44.9|3.0|fr|Saint-Georges
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Cantal Cottages|h|2|30|Le Crozatier|15100||10i|11c
 Hôtel le Bout du Monde|h|3|13|Moulin de Saint-Michel|15100||w5|10m
+Hôtel Cantal Cottages|h|2||40, Le Crozatier|15100||10b|12p||dt
+Hôtel et Spa Le Bout du Monde|h|3||Le Bout du Monde 3, Rue du Moulin de Saint-Michel|15100||u3|11l||dt

@@ -1,4 +1,7 @@
 @f50033|49.3|-2.0|fr|Baubigny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Bel Sito|cp|2||Village de l’Église|50270||zx|1iv|m
 Chalet (nom non renseigné)|ch||||50270||vw|1jv|mo
-Gîte Le Pressoir|ch|||La Vallée 35|50270||vw|1jw|mo
+Gîte Le Pressoir|ch|2||La Vallée 35|50270||vw|1jw|mo
+Gîtes de France G333110 : La Hurette|mh|||22 La Hurette|50270||yq|1h0||dt
+Camping Bel Sito|cp|2||13 Village de l'église|50270||102|1i8||dt

@@ -1,8 +1,11 @@
 @f42187|45.9|3.9|fr|Roanne
-Hôtel ibis Budget Roanne|h|2|65|60 rue de Matel|42300||15f|1g7
-Hôtel Restaurant Kyriad Direct Roanne|h|3|60|38 rue de Matel|42300||154|1fk
-Hôtel ibis Styles Roanne Centre Gare|h|3|57|46 cours de la République|42300||12k|19l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Roanne|h|2|65|60 rue de Matel|42300||15f|1g7|
+Hôtel Restaurant Kyriad Direct Roanne|h|3|60|38 rue de Matel|42300||154|1fk|
+Hôtel ibis Styles Roanne Centre Gare|h|3|57|46 cours de la République|42300||12k|19l|
 Brit Hôtel Roanne|h|3|31|54 cours de la République|42300||12n|19k
-Hôtel de la Grenette|h|3|15|12 place de Lattre de Tassigny|42300||12y|1bo
+Hôtel de la Grenette|h|3|15|12 place de Lattre de Tassigny|42300||12y|1bo|
 Appart Hôtel|h|||Rue Georges Ducarre 17|42300||117|1cb|o
 Résidence Orfea Roanne|h||||42300||134|199|o
+Le Grand Hôtel - Brithotel|h|3||54 cours de la République|42300||12p|19j||dt
+Château de Matel|mh|||19 allée du Château de Matel|42300||17x|1jc||dt

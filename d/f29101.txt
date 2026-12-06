@@ -1,5 +1,6 @@
 @f29101|48.4|-4.7|fr|Landéda
-Hôtel Spa la Baie des Anges|h|4|22|350 route des Anges|29870||1iw|10l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Spa la Baie des Anges|h|4|22|350 route des Anges|29870||1iw|10l|
 Centre de Vacances Marthe Omont|ah||||29870||1hz|108|o
 Le Libenter|h|||Ar Palud 200|29870||1io|12e|o
 Résidence des Dauphins|h|||Ar Palud 380|29870||1j0|11v|o
@@ -11,3 +12,9 @@ Chalet (nom non renseigné)|ch||||29870||1h3|131|mo
 Chalet (nom non renseigné)|ch||||29870||1hx|12e|mo
 Gîte Cap à l'Ouest|ch||||29870||1hi|vs|mo
 Maison d'hôtes (nom non renseigné)|mh|||Route de Kerargevet 33|29870||1hw|w7|mo
+Camping de Penn-Enez|cp|1||551 lieu-dit Ar Vourc'h|29870||1ky|sx||dt
+BAGUELIN René|mh|||501 Lieu-dit Kerhuelgwenn|29870||1et|ww||dt
+Chambre d'hôtes "Enez vihan"|mh|||33 Lieu-dit Kerargevet|29870||1hu|w3||dt
+Les chambres d'Amis|mh|||360 Lieu-dit Kameuleud Florence Morize|29870||1it|17c||dt
+M. Lostis François|mh|||655 Route des Anges|29870||1ib|107||dt
+LE ROY Edith|mh|||106 Lieu-dit Kroaz Ar Barz|29870||1f0|wq||dt

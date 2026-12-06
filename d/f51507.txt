@@ -1,3 +1,6 @@
 @f51507|48.9|4.7|fr|Sainte-Menehould
-Hôtel le Cheval Rouge|h|3|42|1 Rue Chanzy|51800||1hg|1ir
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cheval Rouge|h|3|42|1 Rue Chanzy|51800||1hg|1ir|
 Villa les Roses|mh|||Rue du centre RN 3 1|51800||1lh|28p|o
+Domaine de la Grelette|cp|||BP 90 Chemin de l'Alleval|51800||1gg|1me||dt
+Chambres d'hôtes le Lavoir des Capucins|mh|||10 Rempart des Capucins|51800||1h9|1he||dt

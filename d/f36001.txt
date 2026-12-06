@@ -1,8 +1,9 @@
 @f36001|46.3|1.7|fr|Aigurande
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Berry|h||||36140||11w|10j|o
 Appartement touristique (nom non renseigné)|ap||||36140||110|114|mo
 Aux Frontières du Berry et de la Creude|ap||||36140||13w|wm|mo
 Domaine le Pré de la Barrière|ap||||36140||13w|13w|mo
 Gîtes Ruraux|ap||||36140||11t|10v|mo
 La Caurière|ap||||36140||1a8|164|mo
-Maison Violette|ap||||36140||11e|108|mo
+Maison Violette|ap|3|||36140||11e|108|mo

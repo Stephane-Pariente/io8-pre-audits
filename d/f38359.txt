@@ -1,5 +1,7 @@
 @f38359|45.0|5.1|fr|Saint Antoine l'Abbaye
-Hôtel les Tanins|h|2|7|411 rue du commandant Hector Garaud|38160||1cg|wb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Tanins|h|2|7|411 rue du commandant Hector Garaud|38160||1cg|wb|
 Chambres d'hôtes l'Antonin|h||||38160||1cf|wg|o
 Chez Camille|h||||38160||1cg|wb|o
 La Miellerie|h||||38160||1cw|w0|o
+Graine de Tilia|mh|||265 C route de Chabeaudière|38160||1ce|z0||dt

@@ -1,10 +1,12 @@
 @f06121|43.5|7.2|fr|Saint-Jean-Cap-Ferrat
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Delcloy|h|3|102|3 avenue Jean Monnet|06230||1gf|119
 Hôtel Royal Riviera|h|5|94|3 avenue Jean Monnet|06230||1gf|119
 Grand-Hôtel du Cap-Ferrat Four Seasons|h|5|74|71 Boulevard Du Général De Gaulle|06230||1f1|yw
 Hôtel la Villa Cap Ferrat|h|4|22|49 avenue denis semeria|06230||1h7|106
-Hôtel Brise Marine|h|3|16|58 avenue jean mermoz|06230||1g2|12j
+Hôtel Brise Marine|h|3|16|58 avenue jean mermoz|06230||1g2|12j|
 Grand Hôtel du Cap Ferrat|h|5|49||06230||1d6|10i|o
 La Voile d’Or|h|5|45||06230||1g9|122|o
 La Frégate|h||||06230||1gw|10y|o
 Villa CVIEW|ch||||06230||1ep|107|mo
+Hôtel Delcloy|h|3||3 av Jean Monnet|06230||1k3|zq||dt

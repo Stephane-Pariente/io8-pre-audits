@@ -1,8 +1,10 @@
 @f19222|45.0|1.8|fr|Saint-Martin-la-Méanne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Creuset|mh||||19320||1av|1gg|o
-Les Voyageurs|mh||||19320||1bj|1g0|o
+Les Voyageurs|ap||||19320||1bj|1g0|o
 Chalet (nom non renseigné)|ch||||19320||14j|1b3|mo
 Chez Amandine et Romain|ch||||19320||12e|1ep|mo
 Chez Murat|ch||||19320||1bc|1fx|mo
-L'Embellie Corrézienne|ch||||19320||1eh|1ds|mo
-La Moustie|ch||||19320||1dp|1du|mo
+L'Embellie Corrézienne|ch|3|||19320||1eh|1ds|mo
+La Moustie|ch|3|||19320||1dp|1du|mo
+Camping Le Vert-Bois|cp|2||15 Route de Freygnac|19320||1a2|1dm||dt

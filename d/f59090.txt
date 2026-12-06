@@ -1,3 +1,5 @@
 @f59090|50.5|2.9|fr|Bondues
-Najeti Hôtel Lille Nord|h|3|82|57 parc de l'aérodrome|59910||1fj|1f3
-Sure Hotel By Best Western Lille Tourcoing|h|3|53|3 avenue Henri Becquerel|59910||1pr|1rx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Najeti Hôtel Lille Nord|h|3|82|57 parc de l'aérodrome|59910||1fj|1f3|
+Sure Hotel By Best Western Lille Tourcoing|h|3|53|3 avenue Henri Becquerel|59910||1pr|1rx|
+Bar-restaurant Sure Hotel by BestWestern|h|||3 rue Henry Becquerel Parc d'activités de Ravennes les Francs|59910||1pt|1rw||dt

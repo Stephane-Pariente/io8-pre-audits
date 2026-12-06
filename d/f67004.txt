@@ -1,4 +1,5 @@
 @f67004|48.5|7.2|fr|Sommerau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Spa et Restaurant au Chasseur|h|3|21|7 rue de l'église|67440||16h|1al
-Hôtel Restaurant des Vosges|h|3|10|15 rue du général Leclerc|67440||183|149
-Au chasseur|h|||Rue de l'Église 7|67440||18b|145|o
+Hôtel Restaurant des Vosges|h|3|10|15 rue du général Leclerc|67440||183|149|
+Au chasseur|h|3||Rue de l'Église 7|67440||18b|145|o

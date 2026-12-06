@@ -1,7 +1,8 @@
 @f40181|43.7|-1.5|fr|Messanges
-Résidence de Messanges Arts et Vie|rt|3|100|20 route de la Vallée|40660||va|wo
-Hôtel la Maison de la Prade|h|3|16|16 avenue de l'Océan|40660||wm|wf
-La Grange aux Pierres|mh||3||40660||sf|yb|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence de Messanges Arts et Vie|rt|3|100|20 route de la Vallée|40660||va|wo|
+Hôtel la Maison de la Prade|h|3|16|16 avenue de l'Océan|40660||wm|wf|
+La Grange aux Pierres|mh|2|3||40660||sf|yb|o
 Camping Albret|cp|3||375 route de la Plage Sud|40660||qu|t4|m
 Camping Albret Plage|cp|3||100 chemin du Junca|40660||qu|rl|m
 Camping Lou Pignada|cp|5||Route d'Azur|40660||qn|1df|m
@@ -12,6 +13,15 @@ Camping le Moussaillon|cp|3||6 route des Lacs|40660||v1|xq|m
 Camping le Vieux Port|cp|5||Route de la Plage Sud|40660||r2|sa|m
 Camping les Acacias|cp|3||101 chemin du Houdin|40660||rc|yi|m
 Domaine de la Prade|ap|3||Route de la Côte d'Argent|40660||105|zx|mo
-Hacienda Messanges|ch|||Chemin de la Gravière 20|40660||101|106|mo
+Hacienda Messanges|ch|3||Chemin de la Gravière 20|40660||101|106|mo
 Le Tuc lodge|ap|||Chemni de camentron 781|40660||si|yj|mo
 Village Nature et Océan|ap|||Route de la Vallée 2|40660||vu|wk|mo
+Camping de La Côte|cp|4||361 chemin de la Côte|40660||rn|tu||dt
+Camping Club Famille Lou Pignada|cp|5||460 route du Quartier Caliot|40660||qv|xb||dt
+Camping Albret Plage|cp|3||100 chemin du Junca|40660||r1|qu||dt
+Camping Village Resort & Spa Le Vieux Port|cp|5||850 route de la Plage Sud|40660||r8|rg||dt
+Camping Résidentiel Loisirs Domaine de la Marina|cp|4||400 Route de la plage Sud|40660||qw|t4||dt
+Nature Surf Camp|ah|||1060 Chemin de Camentron|40660||sd|z0||dt
+Vent d'Ouest|mh|||19 rue des Palombes|40660||wj|vt||dt
+Camping à la ferme Chez Cazou|cp|||1900 route de la Côte d'Argent|40660||10b|11c||dt
+Brume Surf House|ah|||5 Avenue de la Forêt|40660||w2|yt||dt

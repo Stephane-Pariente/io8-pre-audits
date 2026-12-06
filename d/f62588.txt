@@ -1,13 +1,21 @@
 @f62588|50.3|1.6|fr|Montreuil-sur-Mer
-Best Western Hôtel Hermitage|h|4|57|Place Gambetta|62170||19l|19a
-Hôtel les Hauts de Montreuil|h|3|25|19-23 rue Pierre Ledent|62170||19j|18o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel Hermitage|h|4|57|Place Gambetta|62170||19l|19a|
+Hôtel les Hauts de Montreuil|h|3|25|19-23 rue Pierre Ledent|62170||19j|18o|
 Coq Hôtel|h|3|19|7 rue du Petit Cocquempot|62170||19f|18n
-Hôtel Château de Montreuil|h|4|17|4 chaussée des Capucins|62170||1a4|18x
-Hôtel Loysel le Gaucher|h|3|16|15 rue Victor Dubourg|62170||19x|18s
-Hôtel aux Temps d'Em|h|3|11|32 place du Général de Gaulle|62170||18q|18j
-Hôtel les Remparts|h|1|6|5 porte de France|62170||18p|183
-Auberge de Jeunesse "La Hulotte"|h||||62170||1aj|18j|o
+Hôtel Château de Montreuil|h|4|17|4 chaussée des Capucins|62170||1a4|18x|
+Hôtel Loysel le Gaucher|h|3|16|15 rue Victor Dubourg|62170||19x|18s|
+Hôtel aux Temps d'Em|h|3|11|32 place du Général de Gaulle|62170||18q|18j|
+Hôtel les Remparts|h|1|6|5 porte de France|62170||18p|183|
+Auberge de Jeunesse "La Hulotte"|ac||||62170||1aj|18j|o
 Gambetta|h||||62170||19j|194|o
 Le Clos des Capucins|h||||62170||192|18l|o
 Le Darnétal|h||||62170||19j|18x|o
 Camping la Fontaine des Clercs|cp|3||Rue de l'Eglise|62170||1al|19y|m
+La Tannerie de Montreuil|mh|||7 rue de l'église|62170||1an|19q||dt
+La Fontaine des Clercs|cp|3||1, rue de l'Eglise|62170||1ar|19b||dt
+Le Patio|h|||19-23 Rue Pierre Ledent|62170||19a|18g||dt
+Maison 76|mh|||76 Rue Pierre Ledent|62170||19p|18x||dt
+Montreuil Appart Holidays|h|||3 rue de la Chaîne|62170||19g|192||dt
+SKL Terre|mh|||77, rue Pierre Ledent|62170||19q|18t||dt
+Aux Remparts de Montreuil|mh|||15 rue Carnot|62170||19x|18l||dt

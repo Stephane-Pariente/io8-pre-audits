@@ -1,4 +1,8 @@
 @f90065|47.6|6.7|fr|Lepuix
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel-Restaurant du Saut de la Truite|h||||90200||1jh|10p|o
 Ferme du Mont Jean|ch|||13|90200||1a5|11n|mo
-Les Etelles|ch|||Rue de Chauveroche 1|90200||18y|ur|mo
+Les Etelles|ch|3||Rue de Chauveroche 1|90200||18y|ur|mo
+Foyer communautaire jean devillers|ac|||Ballon d'Alsace Route de Sewen|90200||15a|ze||dt
+Refuge sports réunis belfortains|ac|||Ballon d'Alsace|90200||1a8|ys||dt
+Les amis de la nature|ac|||Le Quand Même Ballon d'Alsace - Plain de la Gentiane|90200||1k6|159||dt

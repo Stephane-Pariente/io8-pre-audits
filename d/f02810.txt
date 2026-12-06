@@ -1,4 +1,6 @@
 @f02810|49.1|2.9|fr|Villers-Cotterêts
-Hôtel Bonanite|h|3|48|41 route de Vivières|02600||19f|1j7
-Hôtel le Régent|h|3|30|26 rue du Général Mangin|02600||16r|1hi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Bonanite|h|3|48|41 route de Vivières|02600||19f|1j7|
+Hôtel le Régent|h|3|30|26 rue du Général Mangin|02600||16r|1hi|
 Hôtel du Parc|h||||02600||16y|1hl|o
+L'Ordonnance|h|||41, Route de Vivières|02600||19g|1j2||dt

@@ -1,7 +1,8 @@
 @f85288|46.3|-1.8|fr|Talmont-Saint-Hilaire
-Résidence Pierre & Vacances le Domaine de Bourgenay|rt|3|128|306 rue du Vieux Moulin|85440||150|10g
-Hôtel les Jardins de l'Atlantique|h|3|121|300 rue du Large|85440||135|zm
-Résidence le Village de la Mer|rt|3|67|Lieu-dit le fradin|85440||1br|sz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances le Domaine de Bourgenay|rt|3|128|306 rue du Vieux Moulin|85440||150|10g|
+Hôtel les Jardins de l'Atlantique|h|3|121|300 rue du Large|85440||135|zm|
+Résidence le Village de la Mer|rt|3|67|Lieu-dit le fradin|85440||1br|sz|
 les clayères|h|||Rue des Parcs 226|85440||10t|19r|o
 Camping Club les Dinosaures|cp|4||226 avenue de la Plage|85440||13r|10u|m
 Camping Esperance Bourgenay|cp|1||451, avenue Notre Dame|85440||13k|yr|m
@@ -17,3 +18,20 @@ Les Gîtes de l'École|ch||||85440||1be|1ie|mo
 Parc Résidentiel de Loisirs Vert Océan|ch|5|||85440||192|v1|mo
 Village de Vacances Centre du Porteau Pep 85|vv|1||210 impasse du Porteau|85440||15u|qi|m
 Vitaly-Odalys Domaine Saint-Martin|ch|||Rue du Porteau|85440||16a|rc|mo
+Les Dunes|cp|||539 rue du Mazeau Le Port de la Guittière|85440||121|1a4||dt
+Le Paradis|cp|||Rue de la Source|85440||19m|146||dt
+Les Dinosaures|cp|||360 avenue de la Plage|85440||13a|115||dt
+Ilaude & Mer|mh|||28 Rue de la Vinière|85440||138|1fr||dt
+En Kate d'une Pause|mh|||327 Rue de la Vallée du Rosais|85440||1g4|1hc||dt
+La petite borderie|mh|||2511 rue du Port de la Guittière|85440||15u|1d0||dt
+La Sornière|mh|||784 Rue de la Sornière|85440||17j|1s4||dt
+La Pinière|mh|||La Pinière|85440||182|179||dt
+Les Vagues Bleues|vv|||650 chemin du Fradin|85440||1bn|tl||dt
+Maison Familiale Rurale|ac|||412 avenue Notre-Dame de Bourgenay|85440||13o|yv||dt
+Papon Annie|mh|||Les Touillères|85440||18d|1rw||dt
+L'École de la Guittière|mh|||202 Rue de la Caserne|85440||13m|1cb||dt
+Aubel Gisèle|mh|||314 rue de Saint-Martin|85440||1ap|1as||dt
+A la villa rosa|mh|||38 avenue de Luçon|85440||1a0|1gc||dt
+SCI Labijo|mh|||314 Chemin de la République|85440||129|11j||dt
+Le jardin fleuri|mh|||Le Moulin des Landes 66 chemin du Milieu|85440||1ky|1q7||dt
+La petite Girardière|mh|||85 chemin de la Petite Girardière|85440||18u|tp||dt

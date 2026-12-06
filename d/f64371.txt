@@ -1,6 +1,8 @@
 @f64371|43.1|-1.0|fr|Mauléon-Licharre
-Hôtel Domaine Agerria|h|3|25|3 rue du Frère Alban|64130||z3|sv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine Agerria|h|3|25|3 rue du Frère Alban|64130||z3|sv|
 Chemin de Saint-Jacques de Compostelle - Refuge|ah||8|Rue des Frères Barenne 7|64130||xx|un|o
 Chez Mme Ellisalt Michèle|ah|||Lotissement Gorre 8|64130||z6|ur|o
 Le Pigeonnier des Arbailles|ap||3||64130||wv|tb|mo
-Maison Tchaparro|ch||||64130||xn|sm|mo
+Maison Tchaparro|ch|2|||64130||xn|sm|mo
+Gîte communal - Accueil des pèlerins de Mauléon|ac|||7 rue des frères Barenne|64130||xz|uk||dt

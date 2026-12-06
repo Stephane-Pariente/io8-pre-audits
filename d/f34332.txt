@@ -1,6 +1,7 @@
 @f34332|43.1|3.3|fr|Vias
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Myriam|h|2|41|1245 avenue de la Méditerranée|34450||1h5|wb
-Hôtel le Gambetta|h|2|18|36 boulevard gambetta|34450||1ml|x0
+Hôtel le Gambetta|h|2|18|36 boulevard gambetta|34450||1ml|x0|
 Camping Beach Farret / les Tamaris|cp|4||Chemin des Rosses|34450||1he|ww|m
 Camping Californie Plage|cp|4||Côte ouest|34450||||m
 Camping Cayola|cp|4||Côte Ouest|34450||||m
@@ -44,3 +45,26 @@ Chalet (nom non renseigné)|ch||||34450||1mr|gu|mo
 Chalet (nom non renseigné)|ch||||34450||1mo|gl|mo
 Chalet (nom non renseigné)|ch||||34450||1mn|gq|mo
 Chalet (nom non renseigné)|ch||||34450||1mi|h7|mo
+HÔTEL MYRIAM|h|2||1245 avenue de la Méditerranée Vias - VIAS PLAGE|34450||1hb|vw||dt
+SANDAYA DOMAINE DE LA DRAGONNIÈRE|cp|5||RD 612|34450||1nb|gv||dt
+CAMPING LES SALISSES|cp|4||Avenue de la Méditerranée Vias - VIAS PLAGE|34450||1j3|wl||dt
+CAMPING LA CARABASSE|cp|4||Avenue de la Méditerranée Vias - VIAS PLAGE|34450||1ig|wq||dt
+CAMPING HÉLIOS|cp|4||Vias - VIAS PLAGE 196 chemin du Poste|34450||1h3|tv||dt
+CAMPING MÉDITERRANÉE PLAGE|cp|4||Côte Ouest Chemin de la Kabylie 1 chemin de la redoute de portiragnes|34450||1el|jt||dt
+CAMPING HOMAIR - LE PETIT MOUSSE|cp|4||Chemin de la Grande Cosse Côte Ouest - VIAS PLAGE Chemin des Poregals|34450||1f4|mi||dt
+CAMPING CAYOLA|cp|4||Côte Ouest Lieu dit La Kabylie Vias - VIAS PLAGE|34450||1fq|kq||dt
+LE MAS DE LA PLAGE|cp|5||Avenue de la Plage Farinette Vias - VIAS PLAGE|34450||1h5|vf||dt
+CAMPING LES FLOTS BLEUS|cp|4||Côte Ouest Vias - VIAS PLAGE|34450||1gk|ti||dt
+CAMPING CLUB CALIFORNIE PLAGE|cp|4||Côte Ouest Vias - VIAS PLAGE|34450||1gv|rc||dt
+CAMPING ROUCAN WEST|cp|3||Côte Ouest Chemin de Sainte Geneviève Vias - VIAS PLAGE|34450||1fw|ql||dt
+CAMPING GCU LA KABYLIE|cp|1||Côte Ouest Chemin de la Kabylie Vias - VIAS PLAGE|34450||1eu|ka||dt
+LA DUNE|cp|3||Côte Ouest Chemin de la Kabylie Vias - VIAS PLAGE|34450||1en|l7||dt
+CAMPING LES JARDINS D'ELSA|cp|3||Chemin des Oeillets Vias - VIAS PLAGE|34450||1id|yo||dt
+CAMPING LE NAVARRE|cp|3||Vias - VIAS PLAGE 534 avenue de la Méditerranée|34450||1j0|xf||dt
+CAMPING L'AIR MARIN|cp|4||Bord du Canal du Midi Chemin des Oeillets Vias - VIAS PLAGE|34450||1k6|y2||dt
+CAMPING YELLOH! VILLAGE BEACH FARRET|cp|4||Avenue du clôt Vias - VIAS PLAGE|34450||1hz|wv||dt
+CAMPING YELLOH! VILLAGE DOMAINE SAINTE CECILE|cp|4||Avenue des Pêcheurs Vias - VIAS PLAGE|34450||1i5|u0||dt
+CAMPING LES AMANDIERS|cp|4||4 rue du Canal ZAE la Source|34450||1ne|mw||dt
+REV'HÔTEL|h|||14 rue des Tilleuls|34450||1n7|yc||dt
+DOMAINE LA GARDIE - LA MARINE|mh|||150 chemin du Bosc Domaine La Gardie|34450||1q1|w1||dt
+VILLA PESONA|mh|||2 Chemin de la Pue|34450||1jk|wf||dt

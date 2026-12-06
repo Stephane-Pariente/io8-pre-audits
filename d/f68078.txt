@@ -1,12 +1,24 @@
 @f68078|47.9|7.2|fr|Eguisheim
-Résidence Pierre & Vacances le Clos d'Eguisheim|rt|3|97|1 Rue du 1er R.E.C|68420||149|v3
-Brit Hôtel la Ferme du Pape|h|3|53|10 Grand Rue|68420||13j|ug
-James Vignoble Hôtel|h|4|43|6 rue des Trois Pierres|68420||149|sc
-Auberge Alsacienne|h|3|19|12 grand rue|68420||13j|uc
-Hôtel Colmar Vignes|h|2|17|2 rue des trois châteaux|68420||13s|sw
-Auberge des Trois Châteaux|h|2|10|26 grand rue|68420||13r|te
-Hostellerie du Château|h|3|10|2 rue du Château|68420||13k|ti
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances le Clos d'Eguisheim|rt|3|97|1 Rue du 1er R.E.C|68420||149|v3|
+Brit Hôtel la Ferme du Pape|h|3|53|10 Grand Rue|68420||13j|ug|
+James Vignoble Hôtel|h|4|43|6 rue des Trois Pierres|68420||149|sc|
+Auberge Alsacienne|h|3|19|12 grand rue|68420||13j|uc|
+Hôtel Colmar Vignes|h|2|17|2 rue des trois châteaux|68420||13s|sw|
+Auberge des Trois Châteaux|h|2|10|26 grand rue|68420||13r|te|
+Hostellerie du Château|h|3|10|2 rue du Château|68420||13k|ti|
 Auberge du Rempart|h||10|Rue du Rempart Sud 3|68420||13j|tv|o
 Belle-Vue|h||||68420||12v|xo|o
 Cour Unterlinden|mh||||68420||13q|tp|o
 Camping les Trois Châteaux|cp|3||10 rue du bassin|68420||13o|ro|m
+Chambres d'hôtes - Jean-Pierre BOMBENGER|mh|||8 rue du Bassin|68420||13t|rv||dt
+Chambres d'hôtes - Relais du Vigneron - Sophie MEYER|mh|||4 rue des 3 Châteaux|68420||13n|sp||dt
+Le Hameau d'Eguisheim - Domaine GINGLINGER|mh|||33 Grand'Rue|68420||13k|ts||dt
+Chambres d'hôtes - Domaine FREUDENREICH Joseph|mh|||4 Cour Unterlinden|68420||13q|tq||dt
+Chambres d'hôtes - Christiane ZINCK|mh|||13 rue du Vignoble|68420||134|sl||dt
+Chambres d'hôtes - Christiane GASCHY|mh|||3 rue des Fleurs|68420||141|tw||dt
+Chambres d'hôtes - Jean-Marie HEIMBURGER|mh|||19 rue Porte Haute|68420||143|ru||dt
+Chambres d'hôtes - Albert HERTZ|mh|||3 rue du Riesling|68420||13t|u0||dt
+Chambres d'hôtes - Elisabeth BANNWARTH|mh|||10 rue de Hautvillers|68420||13u|s1||dt
+Chambres d'hôtes - Albert et Marie-Thérèse BOMBENGER|mh|||3 rue des 3 Pierres|68420||14l|s9||dt
+Hôtel la Grange du Pape|h|||13 rue du rempart Nord|68420||13w|t6||dt

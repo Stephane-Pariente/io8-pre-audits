@@ -1,5 +1,6 @@
 @f66231|42.7|2.6|fr|Vingrau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gites ruraux|ah||||66600||15m|1d4|o
-Gîte Le Canigou|mh||||66600||162|1kd|o
+Gîte Le Canigou|ap|3|||66600||162|1kd|o
 Vents du Sud|mh||||66600||14w|1dd|o
-Villa Kéona|mh||||66600||15n|1jr|o
+Villa Kéona|ap|5|||66600||15n|1jr|o

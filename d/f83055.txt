@@ -1,7 +1,11 @@
 @f83055|43.5|6.5|fr|Fayence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Domaine de Fayence|rt|4|85|566 Boulevard des Claux|83440||s4|1i5
-Hôtel les Oliviers|h|3|22|18 avenue Saint Christophe|83440||xl|1hd
+Hôtel les Oliviers|h|3|22|18 avenue Saint Christophe|83440||xl|1hd|
 Hôtel le Moulin de la Camandoule|h|3|10|159 chemin Notre Dame|83440||y2|1fe
 Albatros|ch|||Ancienne Route de Draguignan 1434|83440||pe|1d0|mo
 Camping Lou Cantaire|cp|3||Route Départementale 562|83440||lv|169|m
 Camping la Tuquette|cp|4||477 Chemin des suanes hautes|83440||nk|1a6|m
+Camping  Lou Cantaire***-Clico Chic|cp|3||Les Suanes Hautes 2830 RD 562 Route de Draguignan|83440||nl|1b3||dt
+Chambre d'hôtes Mas des Romarins, Fayence|mh|||Mas des Romarins 372D Chemin du Puits de la Grette|83440||ws|1c0||dt
+Résidence Domaine de la Bégude|vv|||Route de Draguignan RD 562 - N°4876 83440|83440||ni|165||dt

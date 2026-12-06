@@ -1,4 +1,8 @@
 @f71354|46.2|4.0|fr|Poisson
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Reconce & Restaurant de la Poste|h|3|7|Le Bourg|71600||1f9|zf
-Gîte de Sermaize|ch||||71600||1ap|1a4|mo
+Gîte de Sermaize|ch|3|||71600||1ap|1a4|mo
 Maison d'hôtes (nom non renseigné)|mh||||71600||1kg|10u|mo
+Hôtel La Reconce|h|3||25 route des Michelets|71600||1ff|zi||dt
+Château de Martigny|mh|||1429 Route du val d'arconce Lieu-dit martigny|71600||1ce|14n||dt
+Gîte du Val d'Arconce|ac|||161 Route de Tolcy|71600||19b|12h||dt

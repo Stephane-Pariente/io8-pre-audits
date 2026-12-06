@@ -1,8 +1,14 @@
 @f49215|47.0|-0.3|fr|Montreuil-Bellay
-Hôtel le Relais du Bellay|h|3|22|96 rue Nationale|49260||10r|150
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais du Bellay|h|3|22|96 rue Nationale|49260||10r|150|
 Au Lys|mh||||49260||106|14a|o
 Les murets de Trézé|mh||||49260||vb|1q3|o
 Splendid’Hôtel|h|||Rue du Docteur Gaudrez 139|49260||10k|143|o
 Camping les Nobis d'Anjou|cp|4||Rue Georges Girouy|49260||10f|12z|m
 Gîtes des Nobis|ch||||49260||zz|12m|mo
 Le Flamboyant|ch||||49260||108|14a|mo
+Maison Familiale Rurale La Rousselière|ac|||300 rue des Meuniers|49260||142|170||dt
+Chambres d'hôtes Les Remparts|mh|||450 avenue du Pont Napoléon|49260||118|14x||dt
+Chambres d'hôtes L'Arcane du Bellay|mh|||65 impasse Paul Painlevé|49260||121|13u||dt
+Chambre d'hôtes Saumur-Champigny|mh|||118 rue de la Porte Saint-Jean|49260||zo|13h||dt
+Chambre d'hôtes Caveau de la Prévôté|mh|||55 rue du Cohu|49260||11i|1gg||dt

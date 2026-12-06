@@ -1,5 +1,7 @@
 @f69021|45.6|4.4|fr|Bessenay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge de La Brévenne|h|3|24||69690||1ch|1as|o
-Chambres d'hôtes des 2 Chênes|mh||||69690||1er|178|o
+Chambres d'hôtes des 2 Chênes|ah||||69690||1er|178|o
 Camping de Ripan|cp|1||74 Chemin des Varennes|69690||1fo|17w|m
 Gîte des deux chênes|ch||||69690||1et|179|mo
+Chambres d'hôtes des 2 Chênes|mh|||60 chemin de Ripan|69690||1e1|17d||dt

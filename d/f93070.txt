@@ -1,22 +1,24 @@
 @f93070|48.8|2.2|fr|Saint-Ouen-sur-Seine
-Hôtel Mercure Paris Saint-Ouen|h|4|140|115 avenue Gabriel Péri|93400||sk|10d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Paris Saint-Ouen|h|4|140|115 avenue Gabriel Péri|93400||sk|10d|
 Hôtel Hampton By Hilton Paris Saint Ouen|h|4|137|1-2-3 rue Rosa Parks|93400||tg|y6
-B&B Hotel Paris Mairie de Saint-Ouen|h|3|129|65 rue du Docteur Bauer|93400||ug|12j
+B&B Hotel Paris Mairie de Saint-Ouen|h|3|129|65 rue du Docteur Bauer|93400||ug|12j|
 Hôtel Kyriad Paris Nord Porte de Saint-Ouen|h|3|117|9 rue La Fontaine|93400||sm|11n
-Tribe Hôtel Paris Saint Ouen|h|4|112|33/35 boulevard Jean Jaures|93400||vd|11k
-Hôtel Mob House|h|4|100|70 rue des Rosiers|93400||t5|129
-Résidence Residhome Saint-Ouen|rt|3|98|33 rue Ardoin|93400||vk|yg
-Mob Hôtel Paris les Puces|h|3|92|4/6 rue Gambetta|93400||tb|11q
+Tribe Hôtel Paris Saint Ouen|h|4|112|33/35 boulevard Jean Jaures|93400||vd|11k|
+Hôtel Mob House|h|4|100|70 rue des Rosiers|93400||t5|129|
+Résidence Residhome Saint-Ouen|rt|3|98|33 rue Ardoin|93400||vk|yg|
+Mob Hôtel Paris les Puces|h|3|92|4/6 rue Gambetta|93400||tb|11q|
 Hotel Bauer|h|3|29|11 rue du docteur Bauer|93400||v5|11w
-Hôtel de l'Avenir|h|2|25|1 rue charles schmidt|93400||th|10s
+Hôtel de l'Avenir|h|2|25|1 rue charles schmidt|93400||th|10s|
 Hotel Cocoon|h|3|17|60 RUE DES ENTREPOTS|93400||s8|14b
-Hôtel le Charmant|h|1|8|53 rue du Landy|93400||w3|125
+Hôtel le Charmant|h|1|8|53 rue du Landy|93400||w3|125|
 B&B Home|h|3|||93400||ug|12k|o
-Best Western|h||||93400||v5|11w|o
-HotelF1 Porte de Montmartre|h||||93400||s3|10u|o
+Best Western|h|3|||93400||v5|11w|o
+HotelF1 Porte de Montmartre|h|2|||93400||s3|10u|o
 Hôtel Meublé Belle Étoile|h||||93400||sk|za|o
 Hôtel de France|h||||93400||ua|10u|o
 Le Victor Hugo|h||||93400||tk|yk|o
 Chalet (nom non renseigné)|ch||||93400||t2|11t|mo
 Hôtel (nom non renseigné)|h||||93400||so|11w|mo
 Les Puces de Saint-Ouen|ch||||93400||tv|11x|mo
+Kyriad Paris Nord Porte de Saint-Ouen|h|3||9 rue La Fontaine|93400||s8|zt||dt

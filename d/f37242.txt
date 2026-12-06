@@ -1,6 +1,10 @@
 @f37242|47.1|0.0|fr|Savigny-en-Véron
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge du Bocage|h|1|5|36 rue du bourg|37420||rz|140
 Cheviré|mh|||Rue Basse 11|37420||so|10x|o
 En Passant|mh|||Rue de la Berthelonnière 3|37420||tn|134|o
-Le Pas des Vignes|mh||||37420||s2|14e|o
+Le Pas des Vignes|ac||||37420||s2|14e|o
 Camping la Fritillaire|cp|3||Rue basse|37420||t5|10f|m
+Camping La Fritillaire|cp|3||6 rue du camping|37420||ru|12x||dt
+Chambres d'hôtes "La Magnanerie en Touraine"|mh|||13 rue Basse|37420||sq|10t||dt
+A l'Orée du Bocage|mh|||9 rue de la Herpinière|37420||r2|17p||dt

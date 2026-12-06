@@ -1,3 +1,7 @@
 @f61293|48.4|0.4|fr|Mortagne-au-Perche
-Hôtel du Tribunal|h|3|22|4 place du palais|61400||y0|14u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Tribunal|h|3|22|4 place du palais|61400||y0|14u|
 Le Genty Home|h||||61400||xo|146|o
+Chambres d'hôtes Le Gros Chêne|mh|||Le Gros Chêne|61400||102|19u||dt
+MFR - avenue de la Gare|ac|||avenue de la Gare|61400||vt|15k||dt
+Trama en Perche|mh|||19 Rue des Déportés|61400||x7|156||dt

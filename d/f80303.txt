@@ -1,4 +1,8 @@
 @f80303|50.1|1.5|fr|Favières
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Sas les Saules|h|3|21|1075 rue des forges|80120||128|1aq
 La Vieille Forge|mh||||80120||125|1a7|o
 Parc Résidentiel de Loisirs les Prairies de la Mer|pr|3||1260 rue de Mazurettes|80120||12t|1df|m
+Domaine Les Saules|h|3||1075, rue des Forges|80120||12e|1at||dt
+La Table de Flo|h|||1075 Rue des Forges Domaine Les Saules|80120||12f|1aw||dt
+Les Prairies de la Mer|cp|3||1260 rue de Mazurette|80120||13x|1de||dt

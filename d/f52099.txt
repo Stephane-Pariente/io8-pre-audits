@@ -1,3 +1,6 @@
 @f52099|48.5|4.9|fr|Chamouilley
-Auberge du Cheval Blanc|h|2|14|11 place de la mairie|52410||ta|140
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge du Cheval Blanc|h|2|14|11 place de la mairie|52410||ta|140|
 Maison d'hôtes (nom non renseigné)|mh||||52410||v0|13g|mo
+Les Lilas Roses|mh|||4, rue Pierre-Marie Fache|52410||sr|145||dt
+Chambres d'hôtes "Le Moulin de Chamouilley"|mh|||Prés des Roches|52410||v1|13f||dt

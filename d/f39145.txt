@@ -1,2 +1,5 @@
 @f39145|46.5|5.4|fr|Chille
-Hôtel Restaurant & Spa Parenthèse|h|3|33|186 chemin du pin|39570||1id|1c3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant & Spa Parenthèse|h|3|33|186 chemin du pin|39570||1id|1c3|
+Gîte Le Clos des Grives 1|ac|||204 Grande Rue|39570||1hy|1ct||dt
+Gîte Le Clos des Grives 2|ac|||218 Grande Rue|39570||1ha|1cn||dt

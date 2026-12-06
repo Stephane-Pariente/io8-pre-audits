@@ -1,5 +1,7 @@
 @f39059|46.4|6.0|fr|Bois-d'Amont
-Hôtel Club le Risoux|h|3|55|675 rue du crêtet|39220||155|14d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Club le Risoux|h|3|55|675 rue du crêtet|39220||155|14d|
 Les Villages Clubs du Soleil - Bois d'Amont - Les Rousses|h|||Montée du Val d'Orbe 167|39220||12r|11x|o
-Le Moulin des Scies Neuves|ap|||Rue des Scies Neuves 452|39220||14i|14y|mo
+Le Moulin des Scies Neuves|ap|4||Rue des Scies Neuves 452|39220||14i|14y|mo
 Village de Vacances Ceveo de Bois d'Amont|vv|3||167 montée du Val d'Orbe|39220||12t|11w|m
+Chalet Gaillard - Gîte d'étape|ac|||Forêt du Risoux|39220||19d|xt||dt

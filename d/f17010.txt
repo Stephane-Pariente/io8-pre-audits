@@ -1,7 +1,10 @@
 @f17010|46.0|-1.3|fr|Angoulins
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 F1 la Rochelle Angoulins|h|1|78|RN 137 ZAC les fourneaux|17690||t7|1i1
 Hôtel Première Classe la Rochelle Sud Angoulins|h|1|69|LIEU-DIT LES CADELIS EST|17690||sw|1l5
 Hôtel B&B la Rochelle Angoulins|h|2|59|12 avenue Les Fourneaux|17690||tj|1jv
 B&B Hotel|h|2||Avenue des Fourneaux 12|17690||tf|1k4|o
 Côté Océan|h|4||Avenue de Châtelaillon|17690||qn|1kb|o
 Camping à la Corniche|cp|5||Route de la Platère|17690||rb|1kn|m
+Camping Paradis À la Corniche|cp|5||Chemin de la Platere|17690||tu|18r||dt
+Hôtel F1|h|2||RN 137, Les Fourneaux|17690||tf|1k0||dt

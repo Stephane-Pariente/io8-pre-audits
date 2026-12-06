@@ -1,4 +1,5 @@
 @f05036|44.5|6.3|fr|Châteauroux-les-Alpes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte de la Pinée|mh||||05380||xz|1jq|o
 Camping New Rabioux|cp|3||Saint James|05380||v4|1ri|m
 Camping les Cariamas|cp|3||Fontmolines|05380||t0|1q5|m
@@ -8,3 +9,6 @@ Chalet (nom non renseigné)|ch||||05380||v7|1g7|mo
 Gite Ecrins|ch||||05380||w5|1op|mo
 Le Clos Jaunier|ch||||05380||vi|1g1|mo
 Maison d'hôtes (nom non renseigné)|mh||||05380||11k|1za|mo
+Camping Hôtel de plein air Les Cariamas|cp|3||Fontmolines 999 chemin des traverses|05380||sh|1q8||dt
+Camping New Rabioux|cp|3||Saint-James 1500 route de la vague|05380||xj|1we||dt
+Camping Les Pins|cp|3||les pins|05380||w9|1oc||dt

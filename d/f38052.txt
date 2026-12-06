@@ -1,7 +1,8 @@
 @f38052|44.9|5.9|fr|Le Bourg-d'Oisans
-Hôtel Oberland|h|3|28|155 avenue de la Gare|38520||180|zm
-Hôtel des Alpes|h|2|20|21 rue Général de Gaulle|38520||16x|10c
-Hôtel de Milan|h||||38520||16w|10j|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Oberland|h|3|28|155 avenue de la Gare|38520||180|zm|
+Hôtel des Alpes|h|2|20|21 rue Général de Gaulle|38520||16x|10c|
+Hôtel de Milan|h|3|||38520||16w|10j|o
 Hôtel le Terminus|h||||38520||183|zk|o
 Le Petit Catelan|mh||||38520||1hu|uy|o
 Les Petites Sources|mh||||38520||132|12o|o
@@ -14,3 +15,5 @@ Camping le Colporteur|cp|4||Rue des Colporteurs le mas du plan|38520||16i|11u|m
 Camping à la Rencontre du Soleil|cp|4||Route de l'Alpe d'Huez|38520||19a|12b|m
 Gîte Le Grand Renaud|ch|||Route du Stade 46|38520||196|zd|mo
 La marmotte de la Meije|ap||||38520||12u|131|mo
+Camping RCN Belledonne|cp|4||340 Rochetaillée RD 526|38520||1nd|u3||dt
+A la rencontre du soleil|cp|4||Route de l'alpe d'huez bp 33|38520||1a0|12t||dt

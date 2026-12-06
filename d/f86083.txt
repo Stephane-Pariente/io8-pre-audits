@@ -1,2 +1,4 @@
 @f86083|46.3|0.0|fr|Coulombiers
-Hôtel Auberge du Centre Poitou|h|3|13|39 Route nationale|86600||1fg|1fe
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge du Centre Poitou|h|3|13|39 Route nationale|86600||1fg|1fe|
+La Verrerie|mh|||Lieu-dit La Verrerie|86600||1cx|17d||dt

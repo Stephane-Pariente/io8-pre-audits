@@ -1,8 +1,10 @@
 @f25415|46.9|6.1|fr|Mouthier-Haute-Pierre
-Hôtel la Cascade|h|3|19|4 route des gorges de nouailles|25920||12l|1cg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Cascade|h|3|19|4 route des gorges de nouailles|25920||12l|1cg|
 Auberge du Moine|mh||||25920||z4|1ac|o
 Villa Meyriem|mh|||Rue Ernest Reyer 10|25920||12h|1dc|o
 Gîtes du Miaboulet|ch|||Chemin des Carres 8|25920||13h|1bd|mo
 Le P'tit Guilloux|ch|||Rue Robert Dame 29A|25920||138|1bt|mo
-Le Petit Chari - La Vigneronne|ch||||25920||12t|1cg|mo
+Le Petit Chari - La Vigneronne|ch|3|||25920||12t|1cg|mo
 Maison de Leonie|ch||||25920||12l|1cw|mo
+La charrière du moine|mh|||4 Rue de Charrière|25920||12k|1cf||dt

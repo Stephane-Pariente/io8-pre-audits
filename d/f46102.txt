@@ -1,6 +1,27 @@
 @f46102|44.4|1.8|fr|Figeac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Comfort Hôtel Figeac|h|3|42|Lieu-dit Le drauzou, ceint d'eau|46100||1hv|1fu
-Best Western Hôtel le Pont d'Or|h|3|35|2 avenue Jean Jaurès|46100||1le|1sy
-Hôtel Mercure Figeac Viguier du Roy|h|4|33|52 RUE EMILE ZOLA|46100||1m1|1to
-Hôtel des Bains|h|2|19|1 rue du Griffoul|46100||1lf|1t7
-Hôtel le Quatorze|h|3|14|14 place de l'Estang|46100||1lt|1tn
+Best Western Hôtel le Pont d'Or|h|3|35|2 avenue Jean Jaurès|46100||1le|1sy|
+Hôtel Mercure Figeac Viguier du Roy|h|4|33|52 RUE EMILE ZOLA|46100||1m1|1to|
+Hôtel des Bains|h|2|19|1 rue du Griffoul|46100||1lf|1t7|
+Hôtel le Quatorze|h|3|14|14 place de l'Estang|46100||1lt|1tn|
+Camping du Domaine du Surgié|cp|3||Domaine du Surgié|46100||1nf|1x3||dt
+Chambre D'Hôtes Les Pratges|mh|||Les Pratges - 6 av. Jean Jaurès|46100||1le|1rq||dt
+The Originals Access Figeac|h|2||1 - 3 Allées Victor Hugo|46100||1li|1vb||dt
+Gîte D'Étape Du Gua|ac|||14 bis Avenue du Maréchal Joffre|46100||1lt|1qs||dt
+Hôtel Champollion|h|2||3 place Champollion|46100||1m6|1t6||dt
+Brit Hôtel Privilège Figeac|h|3||174 Chemin du Drauzou|46100||1im|1co||dt
+Hôtel Restaurant Le Foirail|h|1||1 Avenue Julien Bailly|46100||1mt|1tm||dt
+Le Soleilho|mh|||8 rue Prat|46100||1m0|1tc||dt
+Hôtel du Faubourg|h|||59 avenue du Faubourg du Pin|46100||1lv|1v6||dt
+Chemin Des Anges|mh|||30 Allées Victor Hugo|46100||1le|1te||dt
+Lilas Rose|mh|||6, escalier du Calvaire|46100||1me|1sf||dt
+Le Metge|mh|||1581 route de metge|46100||1oj|21d||dt
+Chambre d'Hôtes "L'Ecrin du Quercy"|mh|||858 Route de Paris|46100||1qm|1qz||dt
+La Tour du Laurensou|mh|||1 Bis Rue Gilbert Foucaud|46100||1ow|1td||dt
+Chambre d'hôtes Roussilhe|mh|||1212 Route de Roussilhe|46100||1mk|1zc||dt
+Les Cabrioles de Balajou|ac|||130 chemin de balajou|46100||1hv|1o5||dt
+Chambre d'hôtes "Les 2 Tilleuls"|mh|||3 Rue de la Brasserie|46100||1l7|1tc||dt
+La Chapellenie|mh|||7 Rue du Consulat|46100||1m2|1t5||dt
+BB Maison du Saint Cirgue|mh|||542 Impasse de Saint-Cirgue|46100||1h9|1hg||dt
+Restaurant le Drauzou|h|||174 CHEMIN DU DRAUZOU|46100||1lx|1sa||dt

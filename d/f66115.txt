@@ -1,4 +1,5 @@
 @f66115|42.4|2.7|fr|Montesquieu-des-Albères
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Belle-Vue|ap|||Rue des Albères 6|66740||w8|1dc|mo
-Le Mas des Albères|ap|||Rue Saint-Christophe 7|66740||wg|1em|mo
-Le Micocoulier|ap|||Rue Saint-Christophe 5|66740||wh|1ek|mo
+Le Mas des Albères|ap|4||Rue Saint-Christophe 7|66740||wg|1em|mo
+Le Micocoulier|ap|4||Rue Saint-Christophe 5|66740||wh|1ek|mo

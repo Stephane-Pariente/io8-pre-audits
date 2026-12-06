@@ -1,2 +1,6 @@
 @f12138|44.3|2.3|fr|Marcillac-Vallon
-Hôtel Aupres d'Angele|h|3|6|28 AVENUE DES PRADES|12330||1cc|19y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Aupres d'Angele|h|3|6|28 AVENUE DES PRADES|12330||1cc|19y|
+Les Petits Jardins - Chambre d'Hôtes|mh|||260, rue des Coteaux|12330||1cq|19r||dt
+Bellevue Les Carlines|mh|||Lotissement "Les Plancats"|12330||1dk|18z||dt
+Le Mas de Labro|mh|||Bramarigues 2421 route de Bramarigues|12330||1gq|1ex||dt

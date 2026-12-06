@@ -1,5 +1,6 @@
 @f22353|48.7|-3.7|fr|Trégastel
-Résidence Belambra Clubs le Castel Sainte-Anne|rt|3|81|Rue des Calculots|22730||101|1fl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Belambra Clubs le Castel Sainte-Anne|rt|3|81|Rue des Calculots|22730||101|1fl|
 Park Hôtel Belle-Vue|h|3|31|20 RUE DES CALCULOTS|22730||zw|1ff
 Hôtel de la Mer et de la Plage|h||||22730||10v|1fd|o
 Le Beau Séjour|h||||22730||10y|1fg|o
@@ -8,3 +9,9 @@ Camping les Ajoncs d'Or|cp|3||Route des traouiero|22730||wi|1l3|m
 Scorfel Lodge|ap||||22730||vw|1lf|mo
 The Black House|ch||||22730||wg|1jk|mo
 À L'Accostage|ch||||22730||ww|1jl|mo
+L'Escale Hôtel Bellevue|h|3||20 rue des Calculots|22730||zw|1fh||dt
+Camping Les Ajoncs d'Or - Vacances André Trigano|cp|3||104-106, Route des Traouïéro|22730||xf|1ll||dt
+Ty Glaz ar Feunteun|mh|||10 route du Bourg|22730||un|1jd||dt
+Le Chardon Bleu|mh|||34 Rue Charles Le Goffic|22730||zf|1fc||dt
+Chez Nade et JP|mh|||102 Route des Traouiero|22730||x4|1ln||dt
+Equicentre de vacances de Rulan|ac||||22730||s6|1jy||dt

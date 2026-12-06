@@ -1,4 +1,5 @@
 @f39063|46.5|5.7|fr|Bonlieu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Alpages|h|3|8|1 Chemin de la Madone|39130||ru|183
 Au moulin des Fées|mh||5||39130||v2|1er|o
 La Poutre|h|||Grande Rue 25|39130||rx|170|o
@@ -8,3 +9,6 @@ Le Basivier|ch|||Chemin du Pré Basivier 1|39130||sa|16r|mo
 Le Cabanon|ch|||Chemin du Pré Basivier 5|39130||si|16v|mo
 Le Hérisson|ch|||Chemin du Pré Basivier|39130||sc|16r|mo
 Le Lison|ch|||Chemin du Pré Basivier|39130||sg|16v|mo
+8 chalets - Les Lodges du Hérisson|ac|||Chemin de la Combette|39130||tu|17j||dt
+Le Jura en toutes saisons|mh|||46 Grande Rue|39130||rv|17b||dt
+Cottages du hérisson|pr|||22 route des cascades|39130||tj|17g||dt

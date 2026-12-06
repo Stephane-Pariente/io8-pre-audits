@@ -1,10 +1,18 @@
 @f64256|43.2|-1.5|fr|Hasparren
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Berria|h|4|19|68 rue Francis Jammes|64240||1fm|1i8
-Hôtel Argia|h|3|19|32 rue Jean Lissar|64240||1f0|1hn
+Hôtel Argia|h|3|19|32 rue Jean Lissar|64240||1f0|1hn|
 Hôtel Restaurant le Relais des Tilleuls|h|2|15|10 rue Pierre Broussain|64240||1f1|1ia
-Hôtel les Tilleuls|h|2|10|1 place de Verdun|64240||1f2|1i1
+Hôtel les Tilleuls|h|2|10|1 place de Verdun|64240||1f2|1i1|
 Chilbendea|h||||64240||1gb|1lv|o
 Gîte de M. et Mme Luberriaga Jean-Marie|h||||64240||1gp|1lg|o
 Cabane d'Annie|ch||||64240||19e|1fe|mo
 Le poulailler|ch||||64240||19c|1fd|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue de Navarre|64240||1fv|1ig|mo
+Gîte de séjour Ferme Urkodea|ac|||55 chemin d'Urkodea|64240||1cw|1gx||dt
+Camping Les terrasses de Xapitalia|cp|3||Route de Cambo Les Bains 115 chemin Xixtartegia|64240||1e7|1fo||dt
+Hôtel Berria|h|4||68 rue Francis Jammes|64240||1fx|1if||dt
+Hôtel-Restaurant Le Relais des Tilleuls|h|2||Rue Pierre Broussain|64240||1ex|1jt||dt
+Gîte IPARLA - Maison Iriberria|ac|||Quartier Celhay Maison Iriberria 105 chemin Xuhiberria|64240||1co|1hq||dt
+Maison Attienia|mh|||4 Rue des Duranguiers|64240||1ev|1i1||dt
+Madame Sandrine BRUNET|mh|||27 chemin Olasogaraya|64240||1f4|1i3||dt

@@ -1,8 +1,10 @@
 @f30212|43.8|4.4|fr|Remoulins
-Residhotel Pont du Gard|rt|3|60|47 Avenue du pont du Gard|30210||13x|15s
-Soko Hotels|h|4|20|24 Avenue du Pont du Gard|30210||14m|157
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Residhotel Pont du Gard|rt|3|60|47 Avenue du pont du Gard|30210||13x|15s|
+Soko Hotels|h|4|20|24 Avenue du Pont du Gard|30210||14m|157|
 Hôtel les Glycines|h|2|16|8 avenue Geoffroy Perret|30210||12j|18h
 Bize de la Tour|mh||4|Place du Portail 2|30210||12u|18d|o
 Le Colombier|h|||Avenue du Pont du Gard 24|30210||14m|15b|o
 Les Acanthes|h||||30210||12m|1b9|o
 Camping la Sousta|cp|4||28 avenue du Pont du Gard|30210||15m|14p|m
+Camping La Sousta|cp|4||28 avenue du Pont du Gard|30210||157|14l||dt

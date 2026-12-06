@@ -1,12 +1,19 @@
 @f40217|44.2|-1.3|fr|Parentis-en-Born
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Apart'é Résidence les Cottages du Lac|rt|3|148|190 chemin des Cottages|40160||15n|1j9
-Résidence le Domaine des Grands Lacs|rt|3|92|380 route Théophile Gautier|40160||15s|1js
+Résidence le Domaine des Grands Lacs|rt|3|92|380 route Théophile Gautier|40160||15s|1js|
 Résidence Laouchet le Hameau des Grands Lacs|rt|3|30|74 route du Lac|40160||14s|1mv
-Hotel Lakeside|h|3|16|1482 route du lac|40160||13x|1k9
-Hôtel Chez Flo|h|3|9|Rue Saint-Barthélémy|40160||15i|1rg
+Hotel Lakeside|h|3|16|1482 route du lac|40160||13x|1k9|
+Hôtel Chez Flo|h|3|9|Rue Saint-Barthélémy|40160||15i|1rg|
 Camping Calède|cp|2||Route de Calède|40160||164|1gv|m
 Camping Pipiou|cp|4||382 route des campings|40160||14j|1jb|m
 Camping au Lac de Parentis Biscarrosse|cp|5||Route de Lahitte|40160||16m|1kx|m
 Camping l'Arbre d'Or|cp|4||75 route du Lac|40160||14s|1mv|m
 Camping la Forêt Lahitte|cp|3||Route des campings|40160||154|1id|m
 Maison d'hôtes (nom non renseigné)|mh||||40160||15z|1gn|mo
+Laouchet Le Hameau Des Grands Lacs|vv|3||380 Route Théophile Gautier|40160||15r|1jq||dt
+Camping La Forêt Lahitte|cp|3||Route des Campings|40160||15s|1he||dt
+La Résinière de Pirique|mh|||2908 Route de Luë|40160||yr|1yy||dt
+Camping Au Lac de Biscarrosse|cp|5||Route Théophile Gauthier|40160||162|1jl||dt
+Camping l'Arbre d'Or|cp|4||1037 route du lac|40160||14m|1lj||dt
+Villas Floryanne|mh|||380 Route du Bidouse|40160||17v|1tr||dt

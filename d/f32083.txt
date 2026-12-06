@@ -1,4 +1,6 @@
 @f32083|43.7|0.3|fr|Castéra-Verduzan
-Hôtel Restaurant des Thermes|h|3|36|Aux Fontaines|32410||sx|10j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant des Thermes|h|3|36|Aux Fontaines|32410||sx|10j|
 Résidences les Fontaines|rt|3|22|RUE DES FONTAINES|32410||sx|10j
 Camping la Plage de Verduzan|cp|3||Rue du lac|32410||tj|10q|m
+Résidence des Fontaines|vv|||2 Rue des fontaines|32410||sx|10j||dt

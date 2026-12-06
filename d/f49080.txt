@@ -1,5 +1,10 @@
 @f49080|47.5|-0.7|fr|Les Hauts-d'Anjou
-Hôtel le Château des Briottières|h|4|14|Les briottières|49330||1g9|ur
-Gîte de l'Élevage du Lattay|mh||4||49330||1ez|1bd|o
-Logis Saint-Barnabé|mh||||49330||1u4|1ua|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Château des Briottières|h|4|14|Les briottières|49330||1g9|ur|
+Gîte de l'Élevage du Lattay|ap||4||49330||1ez|1bd|o
+Logis Saint-Barnabé|ap||||49330||1u4|1ua|o
 La douce vie|ch||||49330||1hl|1fx|mo
+Les Cottages de l'Anjou Golf|ac|||Rue Normandie Niémen Route de Cheffes, Champigné Garden Golf d'Anjou|49330||13i|14n||dt
+Domaine de la douce vie|ac|||Teuvais, Châteauneuf-sur-Sarthe|49330||1i4|1g3||dt
+Chambres d'hôtes le Fruitier des Briottières|mh|||Champigné Les Briottières|49330||1ga|un||dt
+Chambres d'hôtes la Pinstrie|mh|||Soeurdres 6 Rue Eugène Forget|49330||1us|yq||dt

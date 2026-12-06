@@ -1,4 +1,8 @@
 @f29254|48.4|-4.0|fr|Saint-Martin-des-Champs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Morlaix|h|2|61|Rue Ar Brug|29600||1dc|143
-Brit Hotel Confort Morlaix|h|3|48|Rue Ar Brug|29600||1dc|143
-Ostal Morlaix|ah|||Voie d'Accès au Port 1|29600||1fb|19a|o
+Brit Hotel Confort Morlaix|h|3|48|Rue Ar Brug|29600||1dc|143|
+Ostal Morlaix|ac|||Voie d'Accès au Port 1|29600||1fb|19a|o
+B&B Hôtel Morlaix|h|2||Rue Ar Brug|29600||1dj|14d||dt
+Le Verger de Morlaix|cp|||641 L'Hermitage|29600||1gq|16b||dt
+Les Hortensias|mh|||661 L'Hermitage|29600||1gy|165||dt

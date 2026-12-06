@@ -1,11 +1,16 @@
 @f71047|46.5|3.6|fr|Bourbon-Lancy
-Hôtel ibis Styles Bourbon-Lancy|h|3|34|17 rue du Breuil|71140||y4|16p
-Grand Hôtel de Bourbon-Lancy|h|3|26|1 Parc Thermal|71140||ws|1au
-Hôtel la Tourelle du Beffroi|h|3|8|17 place de la mairie|71140||x1|1c2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Bourbon-Lancy|h|3|34|17 rue du Breuil|71140||y4|16p|
+Grand Hôtel de Bourbon-Lancy|h|3|26|1 Parc Thermal|71140||ws|1au|
+Hôtel la Tourelle du Beffroi|h|3|8|17 place de la mairie|71140||x1|1c2|
 La Grignotte du Vieux Bourbon|h|||Rue de l'Horloge 12|71140||wx|1c3|o
-Le Pont de la Loire|mh||||71140||10e|xq|o
-Villa du Vieux Puits|h||||71140||wn|1bk|o
+Le Pont de la Loire|ap|3|||71140||10e|xq|o
+Villa du Vieux Puits|ap||||71140||wn|1bk|o
 Camping Borvo Naturiste|cp|1||Moulin de l'étang|71140||yy|16x|m
 Camping de Bourbon-Lancy|cp|3||11 rue des Eurimants|71140||x6|16q|m
 Les meublés du Rocher|ch|||Rue des Sources 1|71140||ws|1bh|mo
 moulin du Roy|ch||||71140||sa|1ii|mo
+La Forge|ac|||3 Avenue de la République|71140||xg|1b7||dt
+La Basse-Cour|ac|2||3 Avenue de la République|71140||x3|1bk||dt
+Chambre d'hôtes "Il était une fois" dans La Maison Sévigné|mh|||3 Rue de l'Horloge Maison Sévigné|71140||wz|1c1||dt
+La Michaudière|mh|||9 Rue Pasteur|71140||yk|19f||dt

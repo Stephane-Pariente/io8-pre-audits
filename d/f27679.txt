@@ -1,5 +1,8 @@
 @f27679|48.6|0.8|fr|Verneuil d'Avre et d'Iton
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Motel Saint Martin|h|2|37|203 rue du petit Versailles|27130||118|10p
-Hôtel du Saumon|h|2|28|9 place de la Madeleine|27130||12m|zt
-Hôtel Verneuil la Douce|h|4|16|98 Rue de la ferté|27130||11j|za
+Hôtel du Saumon|h|2|28|9 place de la Madeleine|27130||12m|zt|
+Hôtel Verneuil la Douce|h|4|16|98 Rue de la ferté|27130||11j|za|
 Manoir des Tuileries du Buisson|ch||||27130||yt|yy|mo
+Center Parcs Domaine des Bois-Francs|vv|3||Domaine Les Bois-Francs LES BARILS|27130||zl|b6||dt
+Le Grill Saint-Martin|h|||Verneuil-sur-Avre 203, rue du Petit Versailles|27130||112|100||dt

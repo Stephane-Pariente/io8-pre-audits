@@ -1,10 +1,11 @@
 @f43051|44.9|4.1|fr|Le Chambon-sur-Lignon
-Hôtel Restaurant Bel Horizon|h|3|28|24 chemin de molle|43400||18h|1mu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Bel Horizon|h|3|28|24 chemin de molle|43400||18h|1mu|
 Hôtel Clair Matin|h|3|25|Les barandons|43400||190|1rr
-Résidence Val du Rio|rt|2|21|85 route de La Bourghea|43400||17c|1h6
-Hôtel de la Plage|h|3|12|Rue de la Grande Fontaine|43400||18f|1kr
+Résidence Val du Rio|rt|2|21|85 route de La Bourghea|43400||17c|1h6|
+Hôtel de la Plage|h|3|12|Rue de la Grande Fontaine|43400||18f|1kr|
 Bel'ô|h||||43400||18l|1m0|o
-Centre de vacances Coteau Fleuri|mh||||43400||16h|1uu|o
+Centre de vacances Coteau Fleuri|ac||||43400||16h|1uu|o
 Chez Léon|mh||||43400||14o|1r3|o
 Hôtel Restaurant du Velay|h||||43400||18k|1kb|o
 Le Relai de l'Ancibé|mh||||43400||yj|1ja|o
@@ -25,3 +26,11 @@ Camping le Lignon|cp|3||370 route du stade|43400||18b|1ip|m
 Camping les Hirondelles|cp|2||ROUTE DE LA SUCHERE|43400||158|1iz|m
 Chalet (nom non renseigné)|ch|||7|43400||19a|1nq|mo
 Le gîte des mots au fil de l'eau|ch||||43400||17q|1ka|mo
+Clair Matin resort & spa|h|3||Les Barandons RD 185|43400||1ad|1s6||dt
+Hôtel Le Relais du Bois Vialotte|h|3||La Suchère 400 chemin de Bois Vialotte|43400||14i|1k9||dt
+Camping les Hirondelles|cp|2||562 Route de la Suchère|43400||16r|1j4||dt
+Hôtel-Restaurant La Maison du Chambon|h|||2, Route de Saint-Agrève|43400||18k|1ka||dt
+Centre Charles Marchisio|vv|||Les Eyres|43400||xf|1i2||dt
+Camp Joubert des UCJG - YMCA|vv|||500 chemin de Joubert|43400||1a9|1gb||dt
+Gîte La Vigne|ac|||La Vigne 443 Route des Saliques|43400||122|1v0||dt
+Teen Ranch|vv|||559, Chemin de l'Hermon|43400||12s|1xq||dt

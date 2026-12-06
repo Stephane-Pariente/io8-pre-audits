@@ -1,8 +1,10 @@
 @f38449|45.5|5.0|fr|Saint-Quentin-Fallavier
-Hôtel B&B Lyon Est Saint-Quentin-Fallavier Aéroport|h|2|92|RUE DE MADRID|38070||182|so
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Lyon Est Saint-Quentin-Fallavier Aéroport|h|2|92|RUE DE MADRID|38070||182|so|
 Hôtel ibis Budget Lyon l'Isle d'Abeau|h|2|85|ZAC de Chesnes-la-Noirée|38070||12x|ug
-Hôtel Kyriad St Quentin Fallavier|h|3|50|100 Boucle de la ramée|38070||161|s2
-Hôtel la Roselière|h|3|42|20 Boucle de la Ramée|38070||15p|ry
+Hôtel Kyriad St Quentin Fallavier|h|3|50|100 Boucle de la ramée|38070||161|s2|
+Hôtel la Roselière|h|3|42|20 Boucle de la Ramée|38070||15p|ry|
 Formule 1|h||||38070||18h|s4|o
 Ibis Budget Lyon L'Isle d’Abeau|h||||38070||137|101|o
 Kyriad Lyon Est|h||||38070||161|rx|o
+Hôtel Ibis Budget Lyon Est Saint Quentin Fallavier|h|2||2 Avenue Artois ZAC de Chesnes-la-Noirée|38070||137|zz||dt

@@ -1,9 +1,12 @@
 @f49246|47.3|-0.7|fr|Les Ponts-de-Cé
-Hôtel Première Classe Angers les Ponts de Cé|h|1|63|22 Rue Pau Pousset|49130||11m|1hk
-Hôtel Kyriad Angers Sud les Ponts de Cé|h|3|51|1 Allée de la Bergerie|49130||11h|1g4
-Sure Hotel By Best Western Angers Sud|h|3|43|20 rue Paul Pousset|49130||11q|1hi
-Hôtel les 3 Lieux|h|3|28|10 Port des Noues|49130||y8|1c5
-Hôtel le Bosquet|h|2|10|2 rue Maurice Berne|49130||uj|1cq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Angers les Ponts de Cé|h|1|63|22 Rue Pau Pousset|49130||11m|1hk|
+Hôtel Kyriad Angers Sud les Ponts de Cé|h|3|51|1 Allée de la Bergerie|49130||11h|1g4|
+Sure Hotel By Best Western Angers Sud|h|3|43|20 rue Paul Pousset|49130||11q|1hi|
+Hôtel les 3 Lieux|h|3|28|10 Port des Noues|49130||y8|1c5|
+Hôtel le Bosquet|h|2|10|2 rue Maurice Berne|49130||uj|1cq|
 Château de Belle Poule|ch|||Levée de Belle Poule|49130||y4|1kz|mo
 Maison d'hôtes (nom non renseigné)|mh||||49130||xf|1jg|mo
 Slow Village les Ponts de Cé|cp|3||Avenue de la boire-salée|49130||yn|1cc|m
+Camping Slow Village Les Ponts-de-Cé|cp|3||Avenue de la Boire Salée|49130||ym|1bg||dt
+La Demoiselle - Maison d'Hotes|mh|||37, Port du Grand Large|49130||ww|1br||dt

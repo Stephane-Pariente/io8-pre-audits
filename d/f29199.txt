@@ -1,5 +1,10 @@
 @f29199|48.4|-3.9|fr|Plouigneau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Cozy Hôtel|h|3|30|Prat al lann|29610||1cv|w2
 Gîte LE FER|mh||4||29610||19w|1y6|o
 Camping la Ferme de Croas Men|cp|2||Croas Men|29610||1ks|187|m
 Manoir de Kerellou|ch||||29610||14c|1jt|mo
+Cozy Hôtel|h|3||881 route de la Croix Rouge|29610||1dd|x2||dt
+La Ferme de Croas Men|cp|2||932 route de Croas Men|29610||18k|1qo||dt
+Chambres d'Hôtes de la Voie Romaine|mh|||La Chapelle du Mur 170 voie Romaine|29610||1cu|113||dt
+Rêve de Clarté|mh|||29 Route de la Clarté Saint-Didy|29610||1cb|q5||dt

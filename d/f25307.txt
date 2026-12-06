@@ -1,5 +1,8 @@
 @f25307|46.6|6.2|fr|Les Hôpitaux-Neufs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Sommet|rt|3|13|27 Route de la Poste|25370||1c9|1ah
 Hôtel Robbe|h||||25370||1cy|1bx|o
 Camping le Miroir|cp|3||25 route de la poste|25370||1c8|1al|m
-Un dimanche à la montagne|ch|||Route du Miroir 1|25370||1d8|1bq|mo
+Un dimanche à la montagne|ch|4||Route du Miroir 1|25370||1d8|1bq|mo
+Alpage La Champagne Gîte de groupes|ah|||via les Hôpitaux Vieux Route du Mont de l'Herba|25370||1hn|1iy||dt
+Résidence Le Sommet|ac|3||27 Route des Alpes|25370||19r|1fz||dt

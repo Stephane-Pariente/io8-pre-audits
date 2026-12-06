@@ -1,15 +1,16 @@
 @f44069|47.2|-2.6|fr|Guérande
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Éco Nuit|h|3|70|1 rue du Milan Noir|44350||12d|1d9
 Best Western Hôtel de la Cité|h|3|60|2 place Dolgellau|44350||yy|1ew
-Hôtel des Quatre Saisons|h|2|16|12 boulevard de l'Abreuvoir|44350||103|1b9
+Hôtel des Quatre Saisons|h|2|16|12 boulevard de l'Abreuvoir|44350||103|1b9|
 Hôtel des Remp'arts|h|2|8|14 Boulevard du nord|44350||zn|1c3
 Eurocéan|h|2||Place de Kerhillier 7|44350||z9|1ff|o
 La Guérandière|mh||||44350||zx|1bd|o
 La Maison Bizienne|mh||||44350||zd|1a4|o
 Le P'tit Bouz|mh|||Route de la Gruche 2|44350||1ag|1o9|o
-Le Roc Maria|h||||44350||zf|1bf|o
+Le Roc Maria|h|2|||44350||zf|1bf|o
 Le petit Château|h|||Rue de la Courte Baille 18|44350||qj|1a0|o
-Les Copains d'Amour|h||||44350||zm|1c3|o
+Les Copains d'Amour|h|3|||44350||zm|1c3|o
 Les Sœurs Grises|mh||||44350||zr|1bh|o
 Camping de l'Etang du Pays Blanc|cp|4||47 rue des chênes|44350||14t|1zf|m
 Camping la Fontaine|cp|3||Route de Saint Molf|44350||16w|1ak|m
@@ -17,3 +18,15 @@ Camping le Domaine de Bréhadour|cp|4||Route de Bréhadour|44350||13s|1fd|m
 Camping le Domaine de Lévéno|cp|4||Route de Sandun|44350||1b2|1qk|m
 Camping le Panorama|cp|3||41 route de la Turballe|44350||12v|zf|m
 Chalet (nom non renseigné)|ch||||44350||z0|1az|mo
+Ferme Lait Prés Verts - Chambres d'hôtes|mh|||Cannevé|44350||w8|1qy||dt
+Camping - Eden Villages - Domaine de Bréhadour|cp|4||Route de Bréhadour|44350||13v|1e7||dt
+Camping - l'Etang du Pays Blanc|cp|4||Sandun 47 rue des Chênes|44350||14h|1yc||dt
+Le Pavillon|mh|||37 rue Jean Baptiste Legeay|44350||xj|1ap||dt
+Camping - La Fontaine|cp|3||Route de Saint-Molf Kersavary|44350||15d|1a1||dt
+Camping - Le Domaine de Léveno|cp|4||Lieu dit Léveno route de Sandun|44350||10v|1m3||dt
+La Saillotine|mh|||11 rue François Thuard|44350||q9|1b3||dt
+Chambres d'hôtes du Domaine de Kerrobert|mh|||4 impasse de Kerrobert|44350||131|1za||dt
+Sure Hotel by Best Western|h|3||1 rue du Milan Noir|44350||12q|1cs||dt
+Nature & Résidence Village|vv|||48 rue du Château Careil Les Cottages de la Baule|44350||2in|1r9||dt
+Le Moulin de Beaulieu|mh|||30 rue du Meny|44350||10j|1dn||dt
+Chambres d'hôtes à Careil|mh|||Careil 5 rue de la Thebaudais|44350||qx|1ji||dt

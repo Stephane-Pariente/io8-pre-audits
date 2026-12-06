@@ -1,2 +1,5 @@
 @f49378|47.2|-0.2|fr|Vivy
-Hostellerie Saint Paul|h|2|24|30 rue Nationale|49680||yt|145
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie Saint Paul|h|2|24|30 rue Nationale|49680||yt|145|
+Chambres d'hôtes Château de la Ronde|mh|||216 route de Saumur|49680||tm|194||dt
+Chambres d'hôtes du Château de Nazé|mh|||30 rue du Pont Grison|49680||w8|181||dt

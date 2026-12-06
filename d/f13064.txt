@@ -1,4 +1,5 @@
 @f13064|43.7|4.8|fr|Mollégès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Clos Dou Capoun|h|||Avenue des Paluds 27|13940||tm|150|o
 Clos de la Font|mh|||Route de Saint-Andiol 253|13940||u7|15i|o
 La Maison Bleue|h|||Avenue du Comtat 35|13940||tn|15o|o
@@ -7,3 +8,6 @@ Clos du Curé|ch|||Route des Paluds|13940||uj|y9|mo
 Le Moulin De Silvan|ch|||Route des Paluds 2121|13940||sx|yl|mo
 Le clos de Calas|ch|||Chemin du Mas Crema 66|13940||sp|15g|mo
 Villa Degli Angeli|ch|||Chemin des Carrairades 29|13940||t0|z8|mo
+Domaine des Eucalyptus|mh|||390, Chemin du Maire|13940||uk|y8||dt
+Lou Mas di Chivau|mh|||835 Chemin des Tors|13940||rc|118||dt
+L'Olivier|mh|||336 Chemin du Lauron|13940||sr|14u||dt

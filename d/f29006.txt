@@ -1,12 +1,13 @@
 @f29006|47.7|-4.3|fr|Bénodet
-Résidence les Jardins d'Arvor|rt|4|134|3 avenue de la mer|29950||1bx|1i9
-Résidence la Corniche de la Plage|rt|2|54|La Corniche de la Plage|29950||1ba|1j7
-Armoric Hôtel|h|3|30|3 rue de Penfoul|29950||1dg|1hn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Jardins d'Arvor|rt|4|134|3 avenue de la mer|29950||1bx|1i9|
+Résidence la Corniche de la Plage|rt|2|54|La Corniche de la Plage|29950||1ba|1j7|
+Armoric Hôtel|h|3|30|3 rue de Penfoul|29950||1dg|1hn|
 Hôtel Kastel|h|3|25|Corniche de la Plage|29950||1ba|1j7
-Hôtel le Cornouaille|h|3|22|62 avenue de la Plage|29950||1cd|1gs
-Hôtel Ker Vennaik|h|2|16|45 Avenue de la Plage|29950||1cr|1fz
+Hôtel le Cornouaille|h|3|22|62 avenue de la Plage|29950||1cd|1gs|
+Hôtel Ker Vennaik|h|2|16|45 Avenue de la Plage|29950||1cr|1fz|
 Hôtel le Château les Garennes|h|4|15|Lieu dit les garennes|29950|||
-Hôtel Bateau Libre|h|3|12|17 rue de l'église|29950||1d3|1fu
+Hôtel Bateau Libre|h|3|12|17 rue de l'église|29950||1d3|1fu|
 Abbatiale Hotel|h|4|||29950||1d3|1f9|o
 Amoric Hotel|h||||29950||1dg|1hm|o
 Hôtel Glénans|h||||29950||1d4|1fy|o
@@ -20,3 +21,12 @@ Camping du Letty|cp|5||Chemin de Creisanguer|29950||1a1|1mb|m
 Camping du Poulquer|cp|4||23 rue du Poulquer|29950||1an|1jz|m
 Camping le Poulmic|cp|3||24 rue de Canvez|29950||1ai|1md|m
 Gîtes de Bénodet|ch||||29950||1fr|1wd|mo
+Camping du Trez|cp|3||9, rue des peupliers|29950||1c1|1jv||dt
+Camping Sandaya l'Escale Saint-Gilles|cp|5||Corniche de la Mer|29950||196|1kr||dt
+Hôtel - Restaurant Kastel|h|3||1, Corniche de la plage|29950||1bo|1ii||dt
+Camping de Bénodet|cp|||26 Route de Kerangales|29950||1g1|20v||dt
+Villa Ti an Amiral|vv|||23, rue de Kerguelen|29950||1d6|1fr||dt
+Villa Leca-Lerouge|mh|||26 Rue du Trez|29950||1bj|1k6||dt
+Chambre d'hôtes : Les Sauges|mh|||77 Route du Letty|29950||1cn|1mx||dt
+La Suite|mh|||11 Rue des Lilas|29950||1cv|1kt||dt
+UCPA Bénodet|ac||||29950||1ai|1o3||dt

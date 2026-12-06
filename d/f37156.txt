@@ -1,6 +1,11 @@
 @f37156|47.2|0.7|fr|Montlouis-sur-Loire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Château de la Bourdaisière|h|3|26|25 Rue de la Bourdaisière|37270||1av|11x
 Hôtel le Montloire|h|2|23|4 place François Mitterrand|37270||1g9|z9
 Camping de Montlouis-Sur-Loire|cp|3||Route Départementale 751|37270||1ec|zd|m
 Hôtel (nom non renseigné)|h||||37270||1b6|12j|mo
 au p'tit logis|ap|||Rue Louis Pasteur 1ter|37270||1gk|vh|mo
+Château de La Bourdaisière|h|3||25 rue de la Bourdaisière|37270||1b5|12c||dt
+Camping de Montlouis-sur-Loire|cp|3||Route Départementale n°751|37270||1i4|ux||dt
+Château de Thuisseau|vv|||10 Rue de Thuisseau|37270||1bv|xd||dt
+Le Clos du Roc|mh|||4 Quai de la Loire|37270||1gy|101||dt

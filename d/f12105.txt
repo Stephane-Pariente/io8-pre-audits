@@ -1,2 +1,10 @@
 @f12105|44.1|1.9|fr|La Fouillade
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Bosquet|cp|3||Rue des Genêts|12270||z9|121|m
+Camping Le Bosquet|cp|3||2 Rue des Genêts|12270||yv|123||dt
+Château de Longcol|h|3||222 route de Longcol|12270||176|se||dt
+Gîtes Les Vaquans - BSA|ac|||Les Vaquans 380 route des Vaquans|12270||x5|xo||dt
+La Maison d'Emile|mh|||Louradou 206 Route de Louradou|12270||10c|18g||dt
+Le Domaine de Moïse|mh|||Louradou|12270||10h|18a||dt
+Les Tables de la Rousse|mh|||464 impasse de la Rousse|12270||108|1ee||dt
+Grand Gîte Laudinie|vv|||17 route de Laudinie|12270||11e|13o||dt

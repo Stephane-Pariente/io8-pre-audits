@@ -1,4 +1,5 @@
 @f17121|46.0|-1.6|fr|La Couarde-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Perle de Ré|h|3|26|26 avenue du Peu Ragot|17670||1hq|1al
 Hôtel le Vieux Gréement|h|3|19|13 Place Carnot|17670||1iy|1ca
 Résidence les Minutias Village|rt|3|18|1 route de Saint Martin|17670||1i8|1do
@@ -251,3 +252,4 @@ Camping la Tour des Prises|cp|4||Route d'Ars|17670||1jt|15z|m
 Camping le Puma|cp|3||32 route d’Ars|17670||1k8|15g|m
 Hôtel (nom non renseigné)|h||||17670||1hm|1ab|mo
 Villa Amaréva - Henri IV|ch|||Route d'Ars 19|17670||1k2|15p|mo
+Camping La Tour des Prises|cp|4||Chemin de la Grifforine Route d'Ars-en-Ré|17670||1ks|16t||dt

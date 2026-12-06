@@ -1,10 +1,13 @@
 @f05164|44.4|6.3|fr|Savines-le-Lac
-Hôtel Restaurant Eden Lac|h|3|23|1 rue des maisonnettes|05160||zc|u8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Eden Lac|h|3|23|1 rue des maisonnettes|05160||zc|u8|
 Hôtel les Flots Bleus|h|2|19|Place de la Marianne|05160||yy|t9
-Hôtel les Sources|h|2|12|6 rue des Chaumettes|05160||ye|s3
+Hôtel les Sources|h|2|12|6 rue des Chaumettes|05160||ye|s3|
 Hôtel les Chaumettes|h|2|9|3 Rue du Barnafret|05160||yb|ry
 Camping Gcu de Savines|cp|1||Le Pré d’Émeraude|05160||z6|so|m
 Camping le Grand Large|cp|3||Route de barcelonnette|05160||141|kv|m
 Camping les Sources|cp|2||6 rue des Chaumettes|05160||ye|s3|m
 Village de Vacances Ccas Savines|vv|2||LES BERAUDS|05160||16i|r4|m
 Village de Vacances Vtf le Pigneroux|vv|2||1 route des Pigneroux|05160||16h|kw|m
+Camping municipal "Le Grand Large"|cp|3||4  route du Sauze|05160||x7|o7||dt
+Hôtel Les Flots Bleus|h|2||Place de la Marianne|05160||z4|rz||dt

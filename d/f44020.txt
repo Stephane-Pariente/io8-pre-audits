@@ -1,7 +1,10 @@
 @f44020|47.0|-1.7|fr|Bouguenais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Oceania Aéroport Nantes Atlantique|h|4|87|Rue Pierre Latecoère|44340||18d|sv
 Hôtel B&B Nantes Aéroport|h|2|84|Aéroport de Nantes Atlantique, Rue Latécoère|44340|||
 Hôtel Escale Oceania Aéroport Nantes Atlantique|h|3|74|Rue Pierre Latecoère|44340||18d|sv
 Le Nid du Massereau|mh||5||44340||1fy|9n|o
 B&B Hôtel|h|||Rue Latécoère|44340||18h|so|o
 Hôtel F1 Nantes Sud Aéroport Bouguenais|h|||Rue Albert Einstein 1|44340||1cr|nm|o
+HÔTEL ESCALE OCEANIA|h|3||Aéroport Nantes Atlantique|44340||17y|sk||dt
+HÔTEL OCEANIA NANTES AÉROPORT|h|4||Aéroport Nantes Atlantique|44340||17y|sm||dt

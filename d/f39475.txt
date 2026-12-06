@@ -1,4 +1,7 @@
 @f39475|46.3|5.2|fr|Saint-Amour
-Hôtel Restaurant du Commerce|h|3|10|7 place de la chevalerie|39160||11j|13j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant du Commerce|h|3|10|7 place de la chevalerie|39160||11j|13j|
 Hôtel le Saint Augustin|h|3|8|23 rue de Bresse|39160||11l|12u
 Café de la Gare|ap|||Avenue de la Gare 9|39160||11e|11l|mo
+Domaine des Peirrouses|ac|||1, Aux Peirrouses|39160||15z|wa||dt
+Gîte Moulin Ripaille|ac|||2 Avenue des Sports|39160||111|13j||dt

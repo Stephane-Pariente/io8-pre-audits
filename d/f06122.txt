@@ -1,6 +1,11 @@
 @f06122|43.6|7.0|fr|Saint-Jeannet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Avocado|h|2|15|La fontaine du Peyron|06640||14e|13x
 Casa salusti|mh|||Chemin des Collets 670|06640||12z|13r|o
 The FrogS'House|mh|||Rue du Somalier 35|06640||155|13y|o
 Camping les Cent Chênes|cp|4||1205 route de Gattières|06640||14d|18c|m
-Gîtes des Baous|ch|||Rue de la Ferrage 101|06640||14t|13h|mo
+Gîtes des Baous|ch|2||Rue de la Ferrage 101|06640||14t|13h|mo
+Hôtel restaurant Avocado|h|2||2020 route de Vence|06640||148|13x||dt
+Le Moulin Camoula|mh|||Moulin Camoula 1120 chemin de l’ancienne gare ancienne route de vence|06640||14b|113||dt
+Gîte La Ferrage|ac|||101 Rue de la Ferrage|06640||14t|13g||dt
+Camping à la Ferme Vignoble des Hautes Collines|cp||||06640||16f|18v||dt

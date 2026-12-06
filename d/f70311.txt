@@ -1,9 +1,15 @@
 @f70311|47.7|6.2|fr|Luxeuil-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Thermes|rt|3|64|4 Bis Rue Des Thermes|70300||x9|1dh
-Hôtel Mercure Luxeuil-Les-Bains Hexagone|h|3|50|19 avenue LABIENUS|70300||wh|1ca
-Hôtel les Sources|h|3|41|2 avenue Jean Moulin|70300||xt|1dj
-Hôtel Beau Site|h|3|39|18 rue Georges Moulimard|70300||xj|1ca
+Hôtel Mercure Luxeuil-Les-Bains Hexagone|h|3|50|19 avenue LABIENUS|70300||wh|1ca|
+Hôtel les Sources|h|3|41|2 avenue Jean Moulin|70300||xt|1dj|
+Hôtel Beau Site|h|3|39|18 rue Georges Moulimard|70300||xj|1ca|
 Hôtel le Clos Rebillotte|h|3|21|16 rue des thermes|70300||xc|1d7
 Hôtel du Lion Vert|h||||70300||x5|1dz|o
 Le Rallye|h||||70300||ul|1ep|o
-Résidence Ancien Casino|ap||||70300||xc|1dp|mo
+Résidence Ancien Casino|ap|3|||70300||xc|1dp|mo
+Hôtel du Casino Le Clos Rebillotte|h|3||16 avenue des Thermes|70300||x6|1cp||dt
+Villa des capucins - Chambres d'hôtes|mh|||18 Allées Maroselli|70300||v5|1ek||dt
+Garden-city|h|3||4 B Avenue des thermes|70300||x8|1di||dt
+Abbaye de Luxeuil|h|||14 rue Victor Genoux|70300||w9|1ea||dt
+Domaine de Châtigny|cp|||14 rue Grammont|70300||y3|1dn||dt

@@ -1,4 +1,5 @@
 @f29042|48.1|-4.7|fr|Crozon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Hameau de Peemor Pen|rt|3|94|Lieu-dit Penfrat|29160||ye|1eo
 Résidence Odalys Horizon Morgat|rt|3|93|Lieu-dit Penfrat|29160||ye|1eo
 Hôtel Belambra Clubs le Grand Hôtel de la Mer|h|4|78|17 rue d'Ys|29160||118|1ke
@@ -25,3 +26,5 @@ Camping les Pins|cp|3||Route de dinan|29160||14c|1id|m
 Chalet (nom non renseigné)|ch||||29160||14d|1bg|mo
 Sci Kerneis|ap||||29160||yq|1ie|mo
 Village de Vacances Ccas Morgat|vv|2||20 boulevard de la Plage|29160||zm|1ik|m
+Camping Les pieds dans l'eau|cp|3||Pratmeur|29160||1eq|1bx||dt
+Camping test|cp|||Route de Dinan|29160||11i|1ei||dt

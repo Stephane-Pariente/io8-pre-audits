@@ -1,4 +1,5 @@
 @f80039|49.9|1.3|fr|Ault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Cise|h|3|16|2 route de la Plage|80460||1gk|y8
 Hotel Aultia|h|3|14|25 rue de la pêche|80460||1kt|15w
 Apart'Hotel Victor Hugo|h||||80460||1jz|14n|o
@@ -6,3 +7,10 @@ Hôtel Le Cise (Annexe « La Villa Emilie »)|h||||80460||1go|z9|o
 Hôtel Le Cise (Annexe « Les Hirondelles »)|h||||80460||1ga|yo|o
 Camping Municipal de la Cavée Verte|cp|2||Rue d'Eu|80460||1je|156|m
 Camping Municipal de la Chapelle|cp|3||Boulevard du Phare|80460||1l2|16v|m
+Chambres d'Ault|mh|||68 Ter avenue du Général Lecle|80460||1j1|17f||dt
+Camping Municipal de La Cavée Verte|cp|2||Route d'Eu|80460||1h0|14y||dt
+La Chapelle|cp|3||Boulevard du Phare|80460||1lj|17y||dt
+Hôtel Aultia|h|3||25, rue de la Pêche|80460||1jq|17r||dt
+The Originals Relais Le Cise|h|3||Bois de Cise 2 Route de la plage|80460||1k0|14y||dt
+L'Atelier|h|||Route de la Plage Bois de Cise|80460||1gg|yi||dt
+Villa Flore|mh||||80460||1jm|16i||dt

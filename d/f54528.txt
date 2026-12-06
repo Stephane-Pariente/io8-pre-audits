@@ -1,10 +1,13 @@
 @f54528|48.5|5.7|fr|Toul
-Hôtel de l'Europe|h|3|21|373 Avenue Victor Hugo|54200||1dl|1eh
-Hôtel la Villa Lorraine|h|2|20|15 rue Gambetta|54200||1cb|1gb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de l'Europe|h|3|21|373 Avenue Victor Hugo|54200||1dl|1eh|
+Hôtel la Villa Lorraine|h|2|20|15 rue Gambetta|54200||1cb|1gb|
 ABC Hôtel|h||16|12|54200||1c6|1gv|o
 Chez Lulu|mh|||27|54200||1cc|1gt|o
 Gîte de l'hôtel des têtes|ch||||54200||1d2|1gp|o
 L'Escale Saint-Èvre|mh||||54200||1bj|1ew|o
 Chalet (nom non renseigné)|ch|||13|54200||1cc|1hi|mo
 Gîte Ferme de Chazot|ch||||54200||155|197|mo
-Gîte des Chanoines|ch||||54200||1ce|1hf|mo
+Gîte des Chanoines|ch|3|||54200||1ce|1hf|mo
+Chambre d'hôtes Bento|mh|||17 RUE DU GENERAL GENGOULT|54200||1ci|1gb||dt
+Chambre d'hôtes - La Chambre de Jeanne|mh||||54200||1ce|1hg||dt

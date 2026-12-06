@@ -1,27 +1,41 @@
 @f62826|50.4|1.4|fr|Le Touquet-Paris-Plage
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Thalassa le Touquet|h|4|145|Front de mer|62520||zj|1gx
-Hôtel le Grand Hotel|h|4|132|4 boulevard de la Canche|62520||z7|1ij
-Hôtel Barrière le Westminster|h|5|104|Avenue du Verger|62520||xw|1h4
-Hôtel ibis Thalassa le Touquet|h|3|91|Avenue Louison Bobet|62520||w0|1do
+Hôtel le Grand Hotel|h|4|132|4 boulevard de la Canche|62520||z7|1ij|
+Hôtel Barrière le Westminster|h|5|104|Avenue du Verger|62520||xw|1h4|
+Hôtel ibis Thalassa le Touquet|h|3|91|Avenue Louison Bobet|62520||w0|1do|
 Hôtel Voco|h|4|88|513 Avenue du Maréchal Foch|62520||w9|1ic
 Résidence Hippotel le Touquet|rt|2|76|Avenue de la dune aux loups|62520||xp|1lk
-Hôtel Red Fox|h|3|71|60 rue de Metz|62520||yf|1fi
+Hôtel Red Fox|h|3|71|60 rue de Metz|62520||yf|1fi|
 Mercure Hôtel le Touquet|h|4|60|221 allée du Nouveau Siècle|62520||un|1ng
 Tribe Hôtel le Touquet|h|4|59|221 allée du Nouveau Siècle|62520||un|1ng
 Hôtel ibis Styles le Touquet|h|3|51|221 allée du Nouveau Siècle|62520||un|1ng
-Hôtel Bristol|h|3|47|17 rue Jean Monnet|62520||xj|1el
+Hôtel Bristol|h|3|47|17 rue Jean Monnet|62520||xj|1el|
 Le Manoir Hôtel|h|4|41|2170 avenue du golf|62520||s1|1j5
-Hôtel Castel Victoria|h|3|26|21 rue de Paris|62520||yy|1fa
-Hôtel Be Cottage|h|3|23|41 rue jean monnet|62520||xg|1fa
-Hôtel les Embruns|h|3|21|89 rue de paris|62520||ya|1ep
+Hôtel Castel Victoria|h|3|26|21 rue de Paris|62520||yy|1fa|
+Hôtel Be Cottage|h|3|23|41 rue jean monnet|62520||xg|1fa|
+Hôtel les Embruns|h|3|21|89 rue de paris|62520||ya|1ep|
 Résidence les Jardins de la Côte d'Opale|rt|3|21|699 BOULEVARD DE LA CANCHE|62520||yw|1jo
-Hôtel le Caddy|h|2|20|130 rue de metz|62520||xe|1ew
-Hôtel Gaspard|h|2|15|15 rue de la paix|62520||xr|1ej
+Hôtel le Caddy|h|2|20|130 rue de metz|62520||xe|1ew|
+Hôtel Gaspard|h|2|15|15 rue de la paix|62520||xr|1ej|
 Hôtel Équinoxe|h|2|15|17/19 rue de la paix|62520||xp|1ey
 Hôtel Jules|h|2|11|73 rue de Moscou|62520||xz|1fk
 Le Belvédère|mh||4|Allée des Bleuets 294|62520||td|1of|o
 Villa Vent Couvert - Chambres d'hôtes|mh||3|Allée des Tulipes 542|62520||py|1mt|o
-Domaine de la Petite Forêt|h|||221|62520||ur|1nh|o
-Hippotel|h|||Avenue de la Dune aux Loups 75|62520||yd|1ks|o
+Domaine de la Petite Forêt|h|4||221|62520||ur|1nh|o
+Hippotel|vv|2||Avenue de la Dune aux Loups 75|62520||yd|1ks|o
 Holiday Inn Resort Le Touquet|h|||Avenue du Maréchal Foch|62520||wg|1io|o
 Camping Caravaning Stoneham|cp|3||625 avenue François Godin|62520||uu|1ge|m
+voco Le Touquet|h|4||513 Avenue du Maréchal Foch|62520||we|1ip||dt
+Novotel Thalassa|h|4||Front de mer avenue Louison Bobet BP 214|62520||vu|1dh||dt
+Equinoxe|h|2||17 rue de la Paix|62520||xr|1el||dt
+Pol Hôtel|h|2||132 rue de Metz|62520||xd|1ev||dt
+Hôtel Jules|h|2||73 rue de Moscou|62520||xp|1gz||dt
+Le Manoir Hôtel|h|4||2170 Avenue du Golf|62520||s7|1j3||dt
+Hôtel Marnie House|h|3||11 rue de Paris|62520||z0|1fe||dt
+Pierre et Vacances  Les jardins de la Côte d'Opale|vv|3||Boulevard de la Canche|62520||zp|1ib||dt
+Riva Bella - Pension de famille Auberge|ac|||12 rue Léon Garet|62520||yx|1f0||dt
+Villa Caracole|mh|||185 allée des violettes|62520||rj|1pd||dt
+Haec Otia|mh|||1, avenue Louis Aboudaram|62520||wo|1go||dt
+Les Lilas Roses|mh|||45 rue de Metz|62520||ym|1fp||dt
+Villa So Touquet|mh|||189 Allée des biches|62520||up|1js||dt

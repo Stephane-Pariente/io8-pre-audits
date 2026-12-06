@@ -1,2 +1,8 @@
 @f87032|45.5|0.8|fr|Châlus
-Hôtel du Centre|h|2|4|8 Place de la Fontaine|87230||171|1d7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Centre|h|2|4|8 Place de la Fontaine|87230||171|1d7|
+Domaine de Châlus-Chabrol|mh|||2 chemin du Château|87230||17t|1du||dt
+La Thibaudière|mh|||La Faye 16 rue Aimé Palaud|87230||189|1hq||dt
+Au Fil du Temps|mh|||Le Bourg 41 rue Salardine|87230||16i|1e6||dt
+La Sapinière|pr|||Rue André Boucharechas|87230||155|1de||dt
+Chambres d'hôtes - Trecastle|mh|||16 avenue Jean Jaurès|87230||17d|1er||dt

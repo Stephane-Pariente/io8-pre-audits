@@ -1,9 +1,10 @@
 @f84123|43.9|5.3|fr|Sault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Signoret|h|2|26|Avenue de la résistance|84390||1hm|uk
 Hostellerie du Val de Sault|h|4|20|Ancien Chemin d'Aurel|84390||1jp|vj
-Hôtel le Nesk|h|3|18|3 rue Belle Vue|84390||1gy|tr
-Hôtel le Louvre|h|2|15|12 PLACE DU MARCHE|84390||1hb|u4
-Hôtel d'Albion|h|2|11|Avenue de l'Oratoire|84390||1hh|up
+Hôtel le Nesk|h|3|18|3 rue Belle Vue|84390||1gy|tr|
+Hôtel le Louvre|h|2|15|12 PLACE DU MARCHE|84390||1hb|u4|
+Hôtel d'Albion|h|2|11|Avenue de l'Oratoire|84390||1hh|up|
 Gîte d'étape|mh||||84390||1jv|sc|o
 Lavand'Inn|mh||||84390||1ha|u0|o
 Maison Leonard du Ventoux|h||||84390||1gz|u5|o
@@ -12,3 +13,7 @@ Chalet (nom non renseigné)|ch||||84390||10r|17v|mo
 Chalet (nom non renseigné)|ch||||84390||14t|th|mo
 Gite PilPoil|ch||||84390||1h0|u0|mo
 La Maison d'Alice|ch|||Sault|84390||1h5|tt|mo
+Domaine du Val de Sault|h|4||1167 Ancien chemin d'Aurel|84390||1l3|wa||dt
+Le Belvue|h|||4 Place du Château|84390||1ha|u0||dt
+Chambres et table d'hôtes La Maguette|mh|||2075, Route de Javon La Maguette|84390||132|l7||dt
+La Bastide des Bourguets|mh|||Route des Gorges de la Nesque|84390||1ew|lp||dt

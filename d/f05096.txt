@@ -1,4 +1,5 @@
 @f05096|44.5|6.2|fr|Orcières
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Etoiles d'Orion|rt|3|150|Station 1850|05170|||
 Résidence Belambra Clubs le Roc Blanc|rt|3|109|Montée du Roc Blanc|05170||1io|yt
 Résidence Odalys Rochebrune|rt|3|109|Route du Forest|05170||1ji|103
@@ -13,3 +14,9 @@ le relais de merlette|h|||Route d'Orcières 6928|05170||1h6|y3|o
 Gîte de Chauffarel|ch|||Route Vieille 2375|05170||1eh|pt|mo
 Odalys - Rochebrune Les Cimes|ap||||05170||1j1|z8|mo
 Village de Vacances Club du Soleil Orcières Merlette 1850|vv|3||Route des chardons bleus|05170||1i7|ys|m
+Hôtel de l'O2 Area|h|3||La Gravière - Base de loisirs|05170||1e4|x1||dt
+Hôtels Les Catrems et Montagnou|h|2||Merlette Rue des Soleils|05170||1i5|x2||dt
+Villages Clubs du Soleil|vv|||Merlette Route des Chardons Bleus|05170||1hz|z3||dt
+Résidence de Tourisme  Rochebrune Le Vallon|vv|||Merlette Direction parking P6|05170||1ix|z5||dt
+Belambra Clubs Le Roc Blanc|vv|||Merlette|05170||1j0|yk||dt
+Résidence de Tourisme  Etoiles d'Orion - Vacancéole|vv|||Merlette Rue Bellevue|05170||1ic|z8||dt

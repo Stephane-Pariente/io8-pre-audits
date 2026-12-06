@@ -1,13 +1,15 @@
 @f56007|47.5|-3.2|fr|Auray
-Hôtel ibis Auray|h|3|50|2 avenue Roland Garros|56400||194|1fu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Auray|h|3|50|2 avenue Roland Garros|56400||194|1fu|
 Hôtel B&B Auray Carnac|h|2|46|5 rue d'irlande|56400||19r|1hc
 Hôtel Kyriad Auray Carnac|h|3|43|2 PLACE DE L'EUROPE|56400||1b6|1h4
-Best Western Hôtel Auray le Loch|h|3|30|2 rue François Guhur|56400||1bn|1pv
+Best Western Hôtel Auray le Loch|h|3|30|2 rue François Guhur|56400||1bn|1pv|
 Brit Hôtel le Bran'hoc|h|2|29|5 route du bono|56400||19t|1sp
 Hôtel Celtic|h|3|18|38 rue Georges Clémenceau|56400||1az|1n7
-Hôtel le Cadoudal|h|2|12|9 place Notre-Dame|56400||1a6|1nf
-Hôtel le Marin|h|2|12|1 place du rolland|56400||19n|1py
+Hôtel le Cadoudal|h|2|12|9 place Notre-Dame|56400||1a6|1nf|
+Hôtel le Marin|h|2|12|1 place du rolland|56400||19n|1py|
 Hôtel Terminus|h|2|10|1 rue Pierre et Marie Curie|56400||1dx|1jw
 B&B Hôtel|mh|||Rue d'Irlande 5|56400||19q|1hh|o
 Appartement touristique (nom non renseigné)|ap||5||56400||1a4|1pk|mo
 Camping Domaine le Branhoc|cp|1||Lieu-dit Le Branhoc|56400||||m
+Hôtel Le Branhoc|h|2||5 Route du Bono|56400||19t|1sp||dt

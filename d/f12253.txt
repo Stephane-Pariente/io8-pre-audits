@@ -1,8 +1,17 @@
 @f12253|44.0|2.6|fr|Salles-Curan
-Hôtel Gaubert|h|2|17|Lieu-dit Saint-Martin des Faux|12410||1d5|127
-Hôtel aux Berges de Pareloup|h|2|11|Saint Martin des Faux|12410||1d5|127
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Gaubert|h|2|17|Lieu-dit Saint-Martin des Faux|12410||1d5|127|
+Hôtel aux Berges de Pareloup|h|2|11|Saint Martin des Faux|12410||1d5|127|
 Camping Beau-Rivage du Lac de Pareloup|cp|4||Route des vernhes|12410||1lf|1dr|m
 Camping Parc du Charouzech|cp|4||Lac de Pareloup|12410||1f8|1ft|m
 Camping de la Presqu'île|cp|2||Le Mas Atche|12410||1j5|14c|m
 Camping le Touring|cp|2||20 route de saint-martin|12410||1h5|1cf|m
 Camping les Genêts|cp|5||Lac de Pareloup|12410||1f8|1ft|m
+CAMPING CLUB LES GENETS - Lac de Pareloup|cp|5||1 route des gênets|12410||1gm|1ab||dt
+La Ferme des Vernhes|cp|||Les Vernhes|12410||1li|1dt||dt
+Chambres d'hôtes du Mas Capel|mh|||11 Le Mas Capel|12410||1hd|1nn||dt
+Roulotte du Lévézou|mh|||11 Le Mas Capel|12410||1hh|1ni||dt
+PARC DU CHAROUZECH - Lac de Pareloup|cp|4||Le Charouzech Lac de Pareloup|12410||1iq|17q||dt
+CAMPING BEAU RIVAGE - Lac de Pareloup|cp|4||campings Rive droite 21 Route des Vernhes|12410||1k2|1d6||dt
+Parc résidentiel  LA VERNHIERE|cp|||Route des Vernhes|12410||1mj|1eg||dt
+Hôtel-Restaurant les Tilleuls de Pareloup|h|||14 Place de la Mairie|12410||1eo|1gd||dt

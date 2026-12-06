@@ -1,8 +1,11 @@
 @f44143|47.0|-1.7|fr|Rezé
-Hotel Akena Nantes Rezé Aéroport|h|3|78|12 rue des Bruyères|44400||18h|187
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Akena Nantes Rezé Aéroport|h|3|78|12 rue des Bruyères|44400||18h|187|
 Hôtel Première Classe Nantes Sud Rezé|h|1|75|4 impasse Ordronneau|44400||1hd|xo
 Hôtel ibis Budget Nantes Rezé Aéroport|h|2|70|1 rue de l'Île de Macé|44400||1i4|14b
 Hôtel ibis Styles Nantes Rezé Aéroport|h|3|70|1 rue de l'île Macé|44400||1i4|14b
-Hôtel Campanile Nantes Sud Rezé Aéroport|h|3|51|6 impasse Ordronneau|44400||1hd|xo
-Résid'spa Loire & Sévre|rt|3|17|14 avenue François Peltier|44400||1h4|179
+Hôtel Campanile Nantes Sud Rezé Aéroport|h|3|51|6 impasse Ordronneau|44400||1hd|xo|
+Résid'spa Loire & Sévre|rt|3|17|14 avenue François Peltier|44400||1h4|179|
 Hôtel du Cheval Blanc|h||||44400||1gj|15i|o
+HÔTEL PREMIÈRE CLASSE REZÉ|h|1||4 Impasse Ordronneau - CP 2511|44400||1gy|10a||dt
+HÔTEL IBIS BUDGET NANTES REZÉ AEROPORT|h|2||1 rue de l'Ile Macé|44400||1hi|14e||dt

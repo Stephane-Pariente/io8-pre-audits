@@ -1,3 +1,4 @@
 @f39146|46.5|5.3|fr|Chilly-le-Vignoble
-Gîte du Parc|ap||7||39570||181|1jg|mo
-Le Lavoir|ch||||39570||177|1hv|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte du Parc|ap|3|7||39570||181|1jg|mo
+Le Lavoir|ch|3|||39570||177|1hv|mo

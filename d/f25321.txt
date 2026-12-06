@@ -1,11 +1,15 @@
 @f25321|46.9|6.5|fr|Villers-le-Lac
-Hôtel Restaurant le France|h|3|15|8 place cupillard|25130||18b|1bc
-Hôtel Restaurant les Cygnes|h|3|14|31 route des brenets|25130||19q|1hi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le France|h|3|15|8 place cupillard|25130||18b|1bc|
+Hôtel Restaurant les Cygnes|h|3|14|31 route des brenets|25130||19q|1hi|
 Les hauts du lac|h||70||25130||1bq|1dq|o
-Gîte des Randonneurs Clos Rondot|ah||3|Rue du Clos Rondot 13|25130||19h|1d7|o
-Auberge sur la Roche|ah||||25130||13g|1g6|o
+Gîte des Randonneurs Clos Rondot|ac||3|Rue du Clos Rondot 13|25130||19h|1d7|o
+Auberge sur la Roche|ac||||25130||13g|1g6|o
 Gîte Sous les Roches|ch||||25130||19v|1cl|mo
 Gîte du Cerneux-Billard|ch||||25130||1j1|1me|mo
 Gîte du Saut du Doubs|ch||||25130||18p|192|mo
 La Combotte Jolie|ch||||25130||1ga|1h6|mo
 Village Club Évasion Tonique|vv|3||9 rue des vergers|25130||1bu|1dv|m
+L' Auberge Franc-Comtoise|mh|||55 route des Fins Le Cernembert|25130||1c7|1a8||dt
+Vue du Lac|mh|||6 Route des Combes|25130||1am|1gi||dt
+La Re Source|mh|||19B, Rue du Temple|25130||188|1f8||dt

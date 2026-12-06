@@ -1,15 +1,34 @@
 @f13028|43.0|5.5|fr|La Ciotat
-B&B Home la Ciotat|h|3|101|756 avenue Émile Bodin|13600||1h7|sh
-Hôtel ibis la Ciotat|h|3|86|515 avenue de la Tramontane|13600||1l9|sb
-Résidence Appart'city Confort la Ciotat|rt|3|76|57 Passage Jean D'huart|13600||1bx|t6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+B&B Home la Ciotat|h|3|101|756 avenue Émile Bodin|13600||1h7|sh|
+Hôtel ibis la Ciotat|h|3|86|515 avenue de la Tramontane|13600||1l9|sb|
+Résidence Appart'city Confort la Ciotat|rt|3|76|57 Passage Jean D'huart|13600||1bx|t6|
 Résidence Saint Esteve|rt|3|62|1040 Chemin de Pareyraou|13600||1lf|zz
-Best Western Premier Hôtel Vieux Port|h|4|61|252 quai François Mitterand|13600||1bx|tb
+Best Western Premier Hôtel Vieux Port|h|4|61|252 quai François Mitterand|13600||1bx|tb|
 Hôtel Plage Saint Jean|h|3|35|30 AVENUE DE SAINT-JEAN|13600||1gd|zz
-Hôtel la Croix de Malte|h|2|33|4 boulevard Jean Jaurès|13600||1dc|u9
-Hôtel la Rotonde|h|3|31|194 boulevard de la République|13600||1d2|ti
+Hôtel la Croix de Malte|h|2|33|4 boulevard Jean Jaurès|13600||1dc|u9|
+Hôtel la Rotonde|h|3|31|194 boulevard de la République|13600||1d2|ti|
 Hôtel Corniche du Liouquet|h|3|15|Corniche du Liouquet|13600||1er|1a5
 Hôtel Rose Thé|h|3|15|247 boulevard Beau Rivage|13600|||
-Hôtel les Lavandes|h|3|14|38 Boulevard de la république|13600||1d2|tj
+Hôtel les Lavandes|h|3|14|38 Boulevard de la république|13600||1d2|tj|
 Camping Santa Gusta|cp|2||Avenue de fontsainte|13600||1gv|128|m
 Camping la Baie des Anges|cp|4||Chemin les Plaines Baronnes|13600||1go|182|m
 Camping la Sauge|cp|1||999 Avenue Fernand Gassion|13600||1fi|tt|m
+Camping Homair - La Baie des Anges|cp|4||82 chemin des Plaines Baronnes|13600||1g2|17w||dt
+Santa Gusta|cp|2||Fontsainte 386 route de Toulon|13600||1gl|13y||dt
+Hôtel Corniche du Liouquet|h|3||819 Corniche du Liouquet|13600||1ec|1b2||dt
+Hôtel Plage Saint-Jean|h|3||508 avenue de Saint Jean|13600||1g5|10k||dt
+Appart Hotel St Esteve La Ciotat|vv|3||1040 chemin du Pareyraou|13600||1lf|100||dt
+Rose Thé|h|3||247 boulevard Beau Rivage|13600||1g0|y4||dt
+Miramar|h|2||121 boulevard Beaurivage|13600||1fu|xr||dt
+La Bastide Amarelia|mh|||3 lotissement Rinaldi 850 avenue Louis Crozet|13600||1ec|rk||dt
+La Parenthèse Méditerranéenne|mh|||141 avenue des Bélugues|13600||1fr|ra||dt
+Domaine des Restanques|mh|||394 Allée des Granières|13600||1ke|sz||dt
+La Chambre Blanche au Palais Lumière|mh|||257 allée Lumière - Palais Lumière|13600||1g7|wg||dt
+Villa Tigre|mh|||155 Avenue Calendal|13600||1hh|x5||dt
+Hôtel Calanque de Figuerolles|h|||Calanque de Figuerolles Avenue de Figuerolles|13600||1ac|r1||dt
+Au Temps des Cerises|mh|||1052 Boulevard De Lavaux - Lotissement Teissier Villa n°10|13600||1j6|z6||dt
+Au Calme et Climatisé 25m²|mh|||74 avenue des Belugues|13600||1fr|rd||dt
+Chante Cigales|mh|||6 impasse Charré - Lot Chante Cigales|13600||1ij|12b||dt
+Le Bougainvillier|mh|||1052 Boulevard de Lavaux, Lotissement Teissier, Villa 10|13600||1j5|z6||dt
+L'Abricotier|mh|||1052 Boulevard de Lavaux, Lotissement Teissier, Villa 10|13600||1j5|z6||dt

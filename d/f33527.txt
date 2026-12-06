@@ -1,5 +1,10 @@
 @f33527|44.5|-1.2|fr|Le Teich
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Rives Marines|rt|3|107|Rue du Port|33470||126|1dl
-Greet Hotel le Teich Bassin d'Arcachon|h|3|49|7 Rue Copernic|33470||vg|1bz
+Greet Hotel le Teich Bassin d'Arcachon|h|3|49|7 Rue Copernic|33470||vg|1bz|
 Hôtel All Suites Le Teich|h||||33470||vf|1bx|o
 Camping Ker Helen|cp|4||Avenue de la Côte d'Argent|33470||11k|1c5|m
+Madame Vacances - Résidence Les Rives Marines|vv|3||Rue du Port|33470||12r|1e8||dt
+Camping Ker Helen|cp|4||Avenue de la Côte d'Argent|33470||12m|18e||dt
+Gîte de la Maison de la Nature|vv|||Maison de la Nature du Bassin d'Arcachon Rue du Port BP 11|33470||133|1dr||dt
+Chambre d'hôtes chalet Tourterelle|mh|||13 avenue de la côte d'argent|33470||zl|1fv||dt

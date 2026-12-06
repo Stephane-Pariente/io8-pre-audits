@@ -1,11 +1,20 @@
 @f68028|48.1|7.2|fr|Bergheim
-Résidence Odalys le Domaine des Rois|rt|3|74|12 faubourg Saint Pierre|68750||tm|174
-Hôtel la Cour du Bailli|h|3|36|57 grand rue|68750||te|18b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys le Domaine des Rois|rt|3|74|12 faubourg Saint Pierre|68750||tm|174|
+Hôtel la Cour du Bailli|h|3|36|57 grand rue|68750||te|18b|
 Le Dom' Ange|h||||68750||t7|19e|o
-Le Manoir des Sens|mh||||68750||11h|tp|o
-s'Harzala|mh||||68750||t8|19x|o
-Au Pied des Vignes|ch|||Faubourg Saint-Pierre 34|68750||tz|15x|mo
+Le Manoir des Sens|ap||||68750||11h|tp|o
+s'Harzala|ap|3|||68750||t8|19x|o
+Au Pied des Vignes|ch|4||Faubourg Saint-Pierre 34|68750||tz|15x|mo
 Chalet (nom non renseigné)|ch||||68750||sd|1av|mo
 Gite de France|ch||||68750||sl|1a5|mo
 Gite de France|ch||||68750||tb|19s|mo
 Gite de France|ch||||68750||tf|18c|mo
+Camping Les Noyers|cp|||4A rue des Romains|68750||sy|1bn||dt
+Aire naturelle de camping du Tempelhof|cp|||1 route de Thannenkirch|68750||u7|147||dt
+Maison d'hôtes de Mme BECKER Suzanne|mh|||1 rue des Chevaliers|68750||tf|19b||dt
+Maison d'hôtes de Mme LASSIAT Catherine /1 ch.|mh|||4 rue Porte Neuve|68750||t0|18v||dt
+Chambre d'hote 3 SAS SCHALCK|mh|||11 Grand rue|68750||t8|19d||dt
+Maison d'hôtes de Monsieur SCHEIDECKER François|mh|||23 faubourg Saint Pierre|68750||tm|16n||dt
+Chambre chez l'habitant La maison de Roméo - Jean-Luc SEISSER|mh|||14A Rue des Celtes|68750||rz|1b2||dt
+Au chemin des vignes|mh|||17 rue Weibelsgass|68750||sy|17m||dt

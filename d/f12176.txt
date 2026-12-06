@@ -1,5 +1,19 @@
 @f12176|44.2|2.4|fr|Onet-le-Château
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château de Fontanges|h|4|48|3188 route du Château|12850||1gn|13r
 Hôtel Bastide|h|3|38|Route d'espalion|12850||1b1|1gk
 Hôtel le Laury's|h|3|20|Route d'Espalion|12850||1b1|1gk
-Hôtel aux Berges de l'Aveyron|h|3|14|268 route de Laissac|12850||1be|1sd
+Hôtel aux Berges de l'Aveyron|h|3|14|268 route de Laissac|12850||1be|1sd|
+Gite des Hospitaliers - Moulin de Cantaranne|ac|||Moulin de Cantaranne|12850||181|1mr||dt
+Château de Fontanges|h|4||Route de Conques|12850||1de|19o||dt
+Hôtel Le Laury's|h|3||L'Astragale Route d' Espalion|12850||1hh|1iu||dt
+Hôtel Bastide le Bowling du Rouergue|h|3||Espace Saint Marc Route d'Espalion|12850||1cl|1h0||dt
+Château de Labro|h|||lieu-dit Labro Route de Conques|12850||1in|154||dt
+Château de Labro (Groupes)|h|||lieu-dit Labro Route de Conques|12850||1iz|14j||dt
+Chambre d'Hôte - CHATEAU DE LACOMBE -|mh|||Route de Lacombe Saint Mayme|12850||1ea|1ld||dt
+Château de Canac|mh|||164 Impasse de Canac|12850||19q|1dz||dt
+Le tilleul de Canac|mh|||270 chemin de Canac|12850||19j|1ek||dt
+Hôtel La Cascade|h|||La Roquette 439 route de Laissac|12850||1bq|1sp||dt
+Auberge de Jeunesse (groupes)|ac|||BP 3408 26 Bd des Capucines|12850||1a8|1ho||dt
+Chambre d'hôtes Chante-Coucou|mh|||83 Avenue des rosiers|12850||19l|1h0||dt
+Les glycines|mh|||35 Avenue des Glycines|12000||1a5|1hg||dt

@@ -1,6 +1,7 @@
 @f84049|44.0|4.9|fr|Gigondas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Montmirail|h|3|29|Château des Eaux|84190||12b|t8
-Hôtel les Florets|h|3|15|1243 Route des florets|84190||19e|wg
+Hôtel les Florets|h|3|15|1243 Route des florets|84190||19e|wg|
 Gite d'étape des Dentelles de Montmirail|mh||||84190||19y|t3|o
 Gîte Grande Montagne|mh||||84190||1dm|z9|o
 Les Chambres de l'Oustalet|mh|||Place de la Fontaine|84190||19g|t6|o

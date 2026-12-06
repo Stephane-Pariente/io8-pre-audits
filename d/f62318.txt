@@ -1,7 +1,16 @@
 @f62318|50.4|1.5|fr|Étaples
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Brit Hôtel le 940|h|3|50|Départementale 940|62630|||
-Escal Hôtel|h|2|23|7 rue du Rivage|62630||vh|127
-Hôtel Côte d'Opale|h|2|23|19 rue d'Hérambault|62630||va|12e
+Escal Hôtel|h|2|23|7 rue du Rivage|62630||vh|127|
+Hôtel Côte d'Opale|h|2|23|19 rue d'Hérambault|62630||va|12e|
 Brit Hôtel|h|2|50|Chemin Départemental 940 15|62630||10g|yq|o
 Camping Domaine la Pinede|cp|3||CD 940|62630||||m
 Villa Antibes l'Annexe|ch|||Rue du Rivage 20|62630||ve|12k|mo
+Hôtel Chez Gino|h|2||22, rue du Rivage|62630||ve|12k||dt
+Le 940|h|||15, Chemin Départemental 940 Hôtel Kyriad|62630||10g|ys||dt
+Lefebvre Cybèle|vv|3||29, rue des archers|62630||w5|12o||dt
+Camping de la Pinède en Baie de Canche|cp|3||Route Départementale 940|62630||10s|yv||dt
+Wacogne Florence|mh|||La Surprise 49, avenue Pasteur|62630||x3|11p||dt
+De Franssu Henri|mh|||7, allée des Aulnes|62630||10a|10z||dt
+Rateau Olivier|mh|||166, rue de Camiers|62630||wf|12j||dt
+C beau C bleu|mh|||37, rue Gustave Souquet|62630||10a|10z||dt

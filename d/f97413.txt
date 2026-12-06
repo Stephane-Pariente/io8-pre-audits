@@ -1,4 +1,18 @@
 @f97413|-21.3|55.1|fr|Saint-Leu
-Résidence Santa Apolonia|rt|4|100|2 boulevard Bonnier|97436||104|1g1
-Hôtel Iloha Seaview|h|3|82|44 rue Georges Pompidou|97436||168|1d7
-Hôtel Blue Margouillat Seaview|h|5|14|6 Impasse Jean Albany|97436||w8|1h8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Santa Apolonia|rt|4|100|2 boulevard Bonnier|97436||104|1g1|
+Hôtel Iloha Seaview|h|3|82|44 rue Georges Pompidou|97436||168|1d7|
+Hôtel Blue Margouillat Seaview|h|5|14|6 Impasse Jean Albany|97436||w8|1h8|
+Terre du Sud|mh|||5 bis, rue de l'Eglise|97424||mu|1n5||dt
+Bardzour n°1071|mh|||87, chemin des Serres|97424||w1|1jk||dt
+Balcon Créole|mh|||202, chemin Potier - Bras Mouton|97436||16c|1kd||dt
+Grand Large (Le)|mh|||97, chemin Barret|97424||k2|1oy||dt
+Canneliers (Les)|mh|||185 D CD 13|97424||uu|1mu||dt
+Eliz' O Z'Îles|h|||7, chemin Mazeau|97424||ol|1k7||dt
+Domaine Tinamour|mh|||56, chemin Vaudeville|97416||15g|1w2||dt
+Moutardier (Le)|mh|||16, chemin des Avocats - CD 3 Le Plate|97424||rn|1rv||dt
+Chambre d'Hôte Le Fangourin|mh|||2, impasse Jupiter - Lotissement le Fangourin|97424||q6|1jc||dt
+Caz' Oceane|mh|||28, chemin Mutel|97416||19i|1m5||dt
+Kaz Ti Piment|mh|||20, rue Edouard Carpy - Lotissement Maricourt|97424||mf|1oa||dt
+Kaz'Oualé (La)|mh|||299, rue Georges Pompidou - Les Colimaçons|97436||196|1hm||dt
+Leu Bleu Austral|mh|||15, chemin des Perdrix - Etang|97436||zw|1ls||dt

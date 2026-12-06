@@ -1,8 +1,9 @@
 @f79049|46.7|-0.6|fr|Bressuire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel The Originals City Bressiure Plume|h|3|44|4 espace Bocapole|79300||15x|yv
-Hôtel de la Boule d'Or|h|2|20|15 Place Émile Zola|79300||12d|tr
+Hôtel de la Boule d'Or|h|2|20|15 Place Émile Zola|79300||12d|tr|
 Logis de Riparfonds|mh||3|Route de Riparfond 36 bis|79300||14u|12e|o
-Brit Hotel|h||||79300||15y|yw|o
+Brit Hotel|h|3|||79300||15y|yw|o
 Hôtel des 3 Marchands|h|2|||79300||13r|nx|o
 Résidence LesTrois Pigeons|mh||||79300||12w|sm|o
 Chalet (nom non renseigné)|ch||||79300||1e2|1ov|mo
@@ -10,3 +11,24 @@ Chalet (nom non renseigné)|ch||||79300||1e4|1op|mo
 Chalet (nom non renseigné)|ch||||79300||1au|1m7|mo
 Hôtel (nom non renseigné)|h||||79300||129|sl|mo
 Maison d'hôtes (nom non renseigné)|mh||||79300||195|q0|mo
+Aire naturelle de camping ICB là|cp|||CLAZAY La Chabautière|79300||s4|az||dt
+Aire Naturelle de Camping de Pont Chouette|cp|||Pont Chouette|79300||tl|10k||dt
+Wagons-lits Bressuire|ac|||54 Boulevard Maréchal Foch|79300||125|si||dt
+Chambres d'hôtes Les Chambres du Bocage|mh|||Saint-Porchaire 23ter rue de la Poterie|79300||17a|146||dt
+Place Forte|ac|||La Bourse|79300||gm|19l||dt
+Chambre d'hôtes Les Jards|mh|||84 Route de Boisme TERVES|79300||wq|yi||dt
+Chambres d'hôtes Etape en Bocage|mh|||7 place Saint Jacques|79300||124|tg||dt
+MFR Sèvreurope|ac|||22 rue Baritauderie|79300||12k|ym||dt
+Maison Familiale Rurale|ac|||36 rue de la Grange|79300||128|w0||dt
+Chambres d'hôtes Le Mûrier|mh|||7 rue de Villabé Le Mûrier|79300||109|y9||dt
+Aire naturelle Cottage du Garlai|cp|||26 Rue de Villabe|79300||zo|yg||dt
+Chambres d'hôtes "La Belle Lurette"|mh|||CHAMBROUTET 8 lieu dit Pallain|79300||1h1|111||dt
+Chambre d'hôtes La Thibaudière|mh|||Terves 9 Allée de la Thibaudière|79300||y6|qe||dt
+Chambres d'hôtes Les Vallons de la Sorinière|mh|||BEAULIEU-SOUS-BRESSUIRE La Soriniere Vieille|79300||1bv|mk||dt
+Chambres d'hôtes Le Logis du Châtelier|mh|||Le Chatelier CHAMBROUTET|79300||1iu|16c||dt
+Camping de la Ferme aux Ânesses|cp|||Terves 2 Lieu-dit La Bellardière|79300||w9|r0||dt
+Gîte de groupe "La Roulière de Beaulieu"|ac|||Lieu-dit La Roulière de Beaulieu Beaulieu-sous-Bressuire|79300||1c3|l5||dt
+Camping à la ferme "La Cabane du Petit Moulin"|cp|||Terves 2 Le Petit Moulin|79300||wc|rd||dt
+Chambre d'hôte La Cachouette|mh|||34 Route de Riparfond Riparfond|79300||14u|12l||dt
+Chambre d'hôte La Poterie|mh|||39 Rue de la Poterie Saint-Porchaire|79300||17h|13r||dt
+Tente Safari Lodge - Au Lit d'Ô|cp||||79300||12f|1eo||dt

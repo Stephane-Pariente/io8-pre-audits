@@ -1,11 +1,18 @@
 @f25361|46.6|6.2|fr|Malbuisson
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Lac|h|3|53|65 Grande Rue|25160||1ji|t8
-Hôtel Beau Site|h|2|20|67 Grande Rue|25160||1jk|tb
-Hotel Spa les Rives Sauvages|h|4|16|9, Rue de l'Eglise|25160||1ji|t2
+Hôtel Beau Site|h|2|20|67 Grande Rue|25160||1jk|tb|
+Hotel Spa les Rives Sauvages|h|4|16|9, Rue de l'Eglise|25160||1ji|t2|
 Hôtel le Bon Accueil|h|3|12|1 chemin de la Grande Source|25160||1ic|sr
 Hôtel de la Poste|h|2|10|61 Grande Rue|25160||1jc|sy
 Hôtel l'Atelier de Donat|h|4|7|4 chemin de Landes|25160||1k4|t7
 Hors du Temps|mh||3||25160||1kq|vh|o
-La Casita|mh||||25160||1j9|sr|o
+La Casita|ap|2|||25160||1j9|sr|o
 La Maison des Cimes|h|4||Chemin des Landes 4|25160||1k5|ta|o
 Camping les Fuvettes|cp|4||24 chemin de la Plage des Perrières|25160||1ht|qz|m
+Capfun Les Fuvettes|cp|4||24 route de la Plage et des Perrières|25160||1ha|ps||dt
+Le Bon Accueil|h|3||1 rue de la Source|25160||1it|sp||dt
+Hôtel Le Lac|h|3||65 Grande Rue|25160||1jo|tl||dt
+La Poste|h|2||61 Grande Rue|25160||1jg|t4||dt
+Gîte de séjour - La Maison de Lilou|ac|||15 route du Fort|25160||1jq|ui||dt
+Gîte de séjour - Chalet au bord du lac Pep 25|ac|||20 Route des Perrières|25160||19m|9t||dt

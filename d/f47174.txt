@@ -1,7 +1,10 @@
 @f47174|43.9|0.2|fr|Moncrabeau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château de Lassagne|ch|2|||47600||17r|1fw|mo
 Gîte Le Pavillon|ch|3|||47600||117|1bf|mo
 Gîte de Bero Bisto|ch|2|||47600||111|12e|mo
 Gîte de Camuzat|ch|4|||47600||10d|12f|mo
 Gîte de Couyrasse|ch|3|||47600||114|1az|mo
 La Palombière d'Henri|ch||||47600||14x|15v|mo
+Camping Le Mouliat|cp|3||407 route des menteurs|47600||112|1a7||dt
+Le Logis du Pradet|mh|||1189 chemin du Pradet|47600||ud|1b7||dt

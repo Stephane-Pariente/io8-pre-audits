@@ -1,13 +1,26 @@
 @f49331|47.5|-1.0|fr|Segré-en-Anjou Bleu
-Hôtel ibis Styles Segré|h|3|48|Rue Gustave Eiffel|49500||1iv|116
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Segré|h|3|48|Rue Gustave Eiffel|49500||1iv|116|
 Relais de Misengrain|h||29||49520||1or|a3|o
-Le Manoir de la Vieille Douve|mh||4|Route du Tremblay 6|49520||1dh|7u|o
+Le Manoir de la Vieille Douve|ap||4|Route du Tremblay 6|49520||1dh|7u|o
 Palais L'Encant|mh||4||49500||1fl|zr|o
-Gîte de la cour des Landes|mh||||49500||1qm|yc|o
+Gîte de la cour des Landes|ap||||49500||1qm|yc|o
 La Cour|h||||49500||1dt|la|o
-La Grange du Plessis|mh|3|||49500||1kj|y6|o
+La Grange du Plessis|ap|3|||49500||1kj|y6|o
 Manoir de la Pigeonnerie|mh||||49500||1l2|1zm|o
 Camping la Riviere de Segre en Anjou-Bleu-Nyoiseau|cp|2||330 chemin du camping|49500||1n3|p6|m
 Chalet (nom non renseigné)|ch|||Route de la Gatelière 17|49520||1ns|cg|mo
 Gîte de la Devansaye|ch|||La Devansaye|49500||173|15p|mo
 Gîte de la Petite Devansaye|ch|||La Petite Devancaye|49500||16u|16t|mo
+Gîte de groupe le Relais de Misengrain|ac|||Noyant-la-Gravoyère 20 rue Misengrain|49520||1oe|9q||dt
+Chambres d'hôtes le Relais des Hirondelles|mh|||Nyoiseau 263-265 Route de La Pinsonnaie|49500||1lh|p0||dt
+Chambres d'hôtes à la Ferrière de Flée|mh|||Mauvierges, La Ferrière-de-Flée|49500||1p9|18d||dt
+Chambres d'hôtes et Spa la Forcerie|mh|||7 Le Bourgneuf, Châtelais|49520||24e|ss||dt
+Chambres d'hôtes l'écureuil gourmand|mh|||Saint-Martin-du-Bois 12 Rue des Deux Haies|49500||1li|1y9||dt
+Chambres d'hôtes au Château de la Montchevalleraie|mh|||La Montchevalleraie, Aviré|49500||1ln|1dj||dt
+Chambres d'hôtes Domaine de la Cour|mh|||229 chemin de La Cour, Sainte-Gemmes-d'Andigné|49500||1dx|lh||dt
+Chambres d'hôtes Bel-Air|mh|||Bel-Air, Montguillon|49500||1pa|1tc||dt
+Maison d'hôtes du Domaine de Vaufleury|mh|||Lieu-dit Vaufleury, Saint Sauveur de Flée|49500||1zq|1c8||dt
+Chambres d'hôtes les Hauts de Brèges|mh|||Les Hauts de Brèges, Nyoiseau|49500||1lh|o0||dt
+Chambres d'hôtes au Château du Hardas|mh|||Louvaines 286 Le Hardas|49500||1h2|1g5||dt
+Chambres d'hôtes le Prieuré des Anges|mh|||30 Lieu-dit Les Anges l'Hôtellerie-de-Flée|49500||20l|101||dt

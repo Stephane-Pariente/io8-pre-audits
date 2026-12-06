@@ -1,4 +1,6 @@
 @f86036|46.9|-0.1|fr|Bournand
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château des Ormeaux|mh||||86120||1m5|1gx|o
-Domaine du Haut Vernay|mh|5|||86120||12p|116|o
+Domaine du Haut Vernay|ap|5|||86120||12p|116|o
 La Dorelle|mh||||86120||1a1|1mf|o
+Château de Bournand|mh|||5 rue du Bois de Craon|86120||1fl|1dq||dt

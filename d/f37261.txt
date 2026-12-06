@@ -1,51 +1,52 @@
 @f37261|47.2|0.5|fr|Tours
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Tours Centre Gare|h|3|139|1 rue Maurice Genest|37200|||
 Hôtel ibis Styles Tours Centre|h|3|119|4 place de la Liberté|37200|||
 Résidence Appart'city Confort Tours|rt|3|110|12 rue Paul Nizan|37000|||
-Hôtel Novotel Tours Centre Gare|h|4|105|15 Rue Édouard Vaillant|37000||1gg|1ie
-Résidence Néméa Appart Hôtel le Quai Victor|rt|3|105|6 rue Marcel Tribut|37000||1gl|1ii
-Hilton Garden Inn Tours Centre|h|4|100|1, place Anatole France|37000||1ij|1fo
-City Residence Tours|rt|3|99|41 rue Edouard Vaillant|37000||1fr|1j6
-Hôtel ibis Budget Tours Centre Gare|h|2|99|27 rue Edouard Vaillant|37000||1g0|1iy
-Hôtel Mercure Tours Nord|h|4|93|11 rue de l'Aviation|37100||1uc|1m4
+Hôtel Novotel Tours Centre Gare|h|4|105|15 Rue Édouard Vaillant|37000||1gg|1ie|
+Résidence Néméa Appart Hôtel le Quai Victor|rt|3|105|6 rue Marcel Tribut|37000||1gl|1ii|
+Hilton Garden Inn Tours Centre|h|4|100|1, place Anatole France|37000||1ij|1fo|
+City Residence Tours|rt|3|99|41 rue Edouard Vaillant|37000||1fr|1j6|
+Hôtel ibis Budget Tours Centre Gare|h|2|99|27 rue Edouard Vaillant|37000||1g0|1iy|
+Hôtel Mercure Tours Nord|h|4|93|11 rue de l'Aviation|37100||1uc|1m4|
 Hôtel Mercure Tours Centre Gare|h|4|92|29 RUE EDOUARD VAILLANT|37000||1fy|1j0
-Hôtel Océania l'Univers Tours|h|4|91|5 boulevard Heurteloup|37000||1gv|1gx
-Hôtel ibis Budget Tours Nord|h|2|84|7 rue de l'Aviation|37100||1u3|1ly
+Hôtel Océania l'Univers Tours|h|4|91|5 boulevard Heurteloup|37000||1gv|1gx|
+Hôtel ibis Budget Tours Nord|h|2|84|7 rue de l'Aviation|37100||1u3|1ly|
 Hôtel Campanile Tours Nord Forum Melies|h|3|75|207 rue de la Presle|37100||1o4|1n2
 B&B Hotel Tours Nord 2 la Petite Arche|h|2|70|303 avenue André Maginot|37200|||
-Hôtel Hampton By Hilton Tours Centre|h|3|70|2 place Anatole France|37000||1il|1fy
-Hôtel ibis Tours Nord|h|3|62|318 bis avenue Maginot|37100||1r7|1k8
+Hôtel Hampton By Hilton Tours Centre|h|3|70|2 place Anatole France|37000||1il|1fy|
+Hôtel ibis Tours Nord|h|3|62|318 bis avenue Maginot|37100||1r7|1k8|
 B&B Hotel Tours Nord 1 Val-De-Loire|h|2|60|311 Avenue André Maginot|37100||1ry|1l7
 Seih Tours Saint-Eloi|h|3|56|8 Rue Giraudeau|37000||1g7|1d1
 Hôtel Quick Palace Tours|h|1|55|9 rue Arthur Rimbaud|37100||1s1|1lp
 Best Western Artist Hôtel Tours|h|4|53|15 Rue Frédéric Joliot Curie|37000||1go|1il
-Hôtel Kyriad Tours Centre|h|3|50|65 avenue de Grammont|37000||1f0|1h5
-Hôtel ibis Tours Centre Giraudeau|h|3|48|247 Rue GIRAUDEAU|37000||1dl|1da
-The Originals Hôtel la Terrasse|h|3|48|1 boulevard du maréchal juin|37100||1pt|1js
-Résidence Château Belmont Tours The Crest Collection|rt|4|44|57 rue groison|37100||1lr|1fy
-Hôtel Labe|h|4|41|12 Place du Général Leclerc|37000||1gv|1hy
-Brit Hôtel Tours Nord|h|2|39|233 AVENUE ANDRé MAGINOT|37100||1qj|1jl
-Best Western Central Hôtel|h|3|35|21 Rue Berthelot|37000||1i5|1ge
+Hôtel Kyriad Tours Centre|h|3|50|65 avenue de Grammont|37000||1f0|1h5|
+Hôtel ibis Tours Centre Giraudeau|h|3|48|247 Rue GIRAUDEAU|37000||1dl|1da|
+The Originals Hôtel la Terrasse|h|3|48|1 boulevard du maréchal juin|37100||1pt|1js|
+Résidence Château Belmont Tours The Crest Collection|rt|4|44|57 rue groison|37100||1lr|1fy|
+Hôtel Labe|h|4|41|12 Place du Général Leclerc|37000||1gv|1hy|
+Brit Hôtel Tours Nord|h|2|39|233 AVENUE ANDRé MAGINOT|37100||1qj|1jl|
+Best Western Central Hôtel|h|3|35|21 Rue Berthelot|37000||1i5|1ge|
 Hôtel Criden Tours|h|3|33|65 boulevard Heurteloup|37000||1h4|1ir
-Hôtel des Châteaux de la Loire|h|2|29|12 rue Gambetta|37000||1hc|1g0
-Hôtel Mirabeau|h|2|24|89 bis Boulevard Heurteloup|37000||1h6|1ja
+Hôtel des Châteaux de la Loire|h|2|29|12 rue Gambetta|37000||1hc|1g0|
+Hôtel Mirabeau|h|2|24|89 bis Boulevard Heurteloup|37000||1h6|1ja|
 Château Belmont Tours The Crest Collection|h|4|21|57 Rue Groison|37100||1lr|1fy
-Hôtel les Trésorières|h|5|21|2 place Jean Meunier|37000||1gx|1ee
-Hôtel de Rosny|h|2|20|19 rue Blaise Pascal|37000||1gc|1hm
-Hôtel du Manoir|h|2|20|2 rue traversiere|37000||1hg|1i7
-Hôtel Mondial|h|2|20|3 place de la résistance|37000||1i3|1fi
-Hôtel Ronsard|h|2|20|2 rue Pimbert|37000||1i5|1gm
-Hôtel Saint-Jean|h|2|18|13 place des Halles|37000||1he|1dx
+Hôtel les Trésorières|h|5|21|2 place Jean Meunier|37000||1gx|1ee|
+Hôtel de Rosny|h|2|20|19 rue Blaise Pascal|37000||1gc|1hm|
+Hôtel du Manoir|h|2|20|2 rue traversiere|37000||1hg|1i7|
+Hôtel Mondial|h|2|20|3 place de la résistance|37000||1i3|1fi|
+Hôtel Ronsard|h|2|20|2 rue Pimbert|37000||1i5|1gm|
+Hôtel Saint-Jean|h|2|18|13 place des Halles|37000||1he|1dx|
 Hôtel Italia|h|2|17|19 rue De Vildé|37100||1s5|1ex
-Hôtel Castel Fleuri Tours|h|3|16|10 rue Groison|37100||1k8|1ft
-Ferdinand Hôtel Tours|h|3|14|20 rue du Maréchal Foch|37000||1hx|1f7
+Hôtel Castel Fleuri Tours|h|3|16|10 rue Groison|37100||1k8|1ft|
+Ferdinand Hôtel Tours|h|3|14|20 rue du Maréchal Foch|37000||1hx|1f7|
 Habiba Essahel Dauvillon|h|2|14|33 boulevard Heurteloup|37200|||
-Hôtel du Théâtre|h|2|14|57 rue de la scellerie|37000||1hz|1gq
-Hôtel l'Adresse|h|3|14|12 rue de la Rôtisserie|37000||1hw|1ed
-Hotel Berthelot|h|2|12|8 rue Berthelot|37000||1i4|1g5
+Hôtel du Théâtre|h|2|14|57 rue de la scellerie|37000||1hz|1gq|
+Hôtel l'Adresse|h|3|14|12 rue de la Rôtisserie|37000||1hw|1ed|
+Hotel Berthelot|h|2|12|8 rue Berthelot|37000||1i4|1g5|
 Hôtel Vendôme|h|2|11|24 rue Roger Salengro|37200|||
 Hotel Tulty By Trianon|h|2|10|59 T RUE BLAISE PASCAL|37000||1fr|1i0
-Hôtel Colbert|h|2|9|78 rue Colbert|37000||1ig|1gy
+Hôtel Colbert|h|2|9|78 rue Colbert|37000||1ig|1gy|
 Le Grand Hôtel|h|3|103|Place du Général Leclerc 9|37000||1gr|1hf|o
 Campanile|h|3|75||37100||1py|1m8|o
 Chez Jacqueline|h|3|9||37000||1h6|1ht|o
@@ -54,15 +55,23 @@ La Maison Jules|mh||5||37000||1hb|1i6|o
 Les Portes de l'Orient|h||4||37000||1da|1f9|o
 Appart'City|h|3|||37200||1ai|1dr|o
 BestWestern Plus L'Artist Hôtel|h|3|||37000||1gq|1ik|o
-Central Parc|h|||Rue Claude Thion 1|37000||1f5|1fc|o
+Central Parc|ap|4||Rue Claude Thion 1|37000||1f5|1fc|o
 Champoiseau|mh||||37000||1gn|1cy|o
 Hameau Saint-Michel|ah||||37000||1h9|1f7|o
 Hôtel Moderne|h|2|||37000||1h5|1gw|o
 La Héraudière|mh|||Rue Ronsard 60|37100||1o6|1ku|o
-Le Patio Saint-Éloi|mh||||37000||1gm|1cv|o
+Le Patio Saint-Éloi|h|3|||37000||1gm|1cv|o
 Maison Familiale de Rougemont|ah||||37100||1lb|1oy|o
 Étape 84|ah|||Avenue de Grammont 84|37000||1ev|1hc|o
 Appotel|ap||||37000||1fw|1hc|mo
-Clos de Puyraton|ch||||37100||1l1|1nx|mo
+Clos de Puyraton|ch|4|||37100||1l1|1nx|mo
 Gîte La Dépendance|ch||||37000||1h7|1jg|mo
 Loge Gogaille - Corneille|ap||||37000||1hu|1gu|mo
+Hôtel Ibis Styles Tours Centre|h|3||4 place de la Liberté|37000||1dx|1hf||dt
+B&B Hôtel Tours Nord 2 La Petite Arche|h|2||303 avenue A. Maginot|37100||1rv|1ky||dt
+Cit' Hôtel Criden|h|3||65 boulevard Heurteloup|37000||1h4|1iq||dt
+Hôtel Italia|h|2||19 rue de Vildé|37100||1n6|1gp||dt
+Quick Palace|h|1||9 rue Arthur Rimbaud|37100||1of|1l9||dt
+Hôtel Val de Loire|h|2||33 boulevard Heurteloup|37000||1h0|1hz||dt
+Hôtel Saint-Eloi|h|||79 boulevard Béranger|37000||1gh|1dj||dt
+Hôtel Trianon|h|||57 avenue de Grammont|37000||1fc|1h1||dt

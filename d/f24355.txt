@@ -1,4 +1,5 @@
 @f24355|44.7|1.0|fr|La Roque-Gageac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Perigord|h|4|40|Port de domme|24250||uu|1mi
 Hôtel la Belle Étoile|h|3|13|Le Bourg|24250||xq|1hq
 Hôtel la Ferme Fleurie|h|1|8|Lieu-dit Le Colombier|24250|||
@@ -6,3 +7,12 @@ L'Auberge des Platanes|h|2|21||24250||yy|1es|o
 Le Clos des Elfes|mh||||24250||x0|1nb|o
 Camping Beau Rivage|cp|3||Le Gaillardou|24250||yz|1ex|m
 Camping la Butte|cp|4||Lieu-dit Gaillardou|24250||||m
+Camping la Butte|cp|4||Gaillardou|24250||x7|1nq||dt
+Camping Vagues Océanes Beau Rivage|cp|3||Gaillardou|24250||wb|1ni||dt
+Hôtel-restaurant La Belle Etoile|h|3||Le Bourg 285 promenade de la batellerie|24250||z0|1el||dt
+Auberge d'hôtes la Ferme Fleurie|h|1||483 CHEMIN DU PECH DU LUC|24250||z5|1n5||dt
+Hôtel-Restaurant Le Périgord|h|4||1008 route des résistants|24250||um|1lu||dt
+Camping Verte Rive|cp|||1955 route des anciennes tuileries|24250||u8|1ji||dt
+Maison d'hôtes Anne Fouquet|mh|||Saint Donat|24250||w3|1ij||dt
+Le Périgord|h|||1008 route des Résistants|24250||vm|1my||dt
+Le Pigeonnier de Labrot|mh|||Labrot 7 Impasse De La Curade|24250||yq|1f7||dt

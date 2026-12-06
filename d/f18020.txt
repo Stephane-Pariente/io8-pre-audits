@@ -1,5 +1,7 @@
 @f18020|47.2|2.7|fr|Bannay
-Hôtel la Buissonnière|h|2|8|58 rue du Canal|18300||1fk|1fh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Buissonnière|h|2|8|58 rue du Canal|18300||1fk|1fh|
 La Buissonière|h|||Rue du Canal 58|18300||1fl|1ff|o
 Ô refuge divin|mh||||18300||1ll|1he|o
 Camping de l'Île|cp|3||Île de Cosne|18300||1ly|1oi|m
+Ô Kota divin|mh|||49 Chemin des Écureuils|18300||1ly|1hu||dt

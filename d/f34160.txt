@@ -1,7 +1,14 @@
 @f34160|43.4|2.8|fr|Mons
-Auberge l'Interlude|ac||10|124 route des Gorges d'Héric|34390||1aj|18t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge l'Interlude|ac||10|124 route des Gorges d'Héric|34390||1aj|18t|
 Domaine Du Jaur|mh||||34390||19j|13l|o
 Gîte Du Rieutord|mh||||34390||1bv|1ah|o
 Les deux chemins|mh||||34390||19z|18f|o
-Manoir La Trivalle|mh||||34390||1ah|18m|o
+Manoir La Trivalle|ap||||34390||1ah|18m|o
 Camping Municipal le Claps|cp|2||Tarassac|34390||18t|1de|m
+CAMPING MUNICIPAL LE CLAPS|cp|2||Tarassac|34390||18t|1c9||dt
+CAMPING DU CAROUX|cp|||Le Verdier|34390||1b4|19y||dt
+VILLA ‘MAZEN’|mh|||192 CHEMIN DES PARTIES|34390||197|1d2||dt
+LES TERRASSES D'HÉRIC - LA CHAMBRE DU CHÊNE BLANC|mh|||86 Chemin de Luttes|34390||1bv|17j||dt
+HÉBERGEMENT CANOE TARASSAC|vv|||MOULIN DE TARASSAC|34390||1a0|1cl||dt
+LES BOURDILS - SUD RANDOS|ac|||Maison forestière des Bourdils|34390||1jx|rv||dt

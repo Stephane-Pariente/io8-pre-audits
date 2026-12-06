@@ -1,6 +1,15 @@
 @f44098|47.3|-2.4|fr|Missillac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Domaine de la Bretesche|h|5|40|Route de Missillac|44780||1e7|17c
-Le Domaine de la Briandais|h|3|15|La Briandais|44780||1ni|286
+Le Domaine de la Briandais|h|3|15|La Briandais|44780||1ni|286|
 Cottages de la Bretesche|h||||44780||1fa|1q6|o
 Hôtel (nom non renseigné)|h||||44780||1ek|1v0|mo
 Le Champ du Bois|ch||||44780||1lk|1ia|mo
+Manoir de la Haye Eder|mh|||Manoir de la Haye Eder|44780||1cg|1e3||dt
+Aire naturelle de la Ferme du Forsdoff|cp|||Le Forsdoff|44780||1qh|1zh||dt
+Domaine de la Bretesche|h|5||Domaine de la Bretesche|44780||1e8|1rr||dt
+Le Chêne vert|mh|||Le Chêne Vert|44780||1em|1ux||dt
+L'Hirondelle|mh|||7 Rue des Cyprès|44780||18y|14e||dt
+GUILLON|mh|||La petite Bérais|44780||1dj|23d||dt
+Le sanctuaire|mh|||1 rue du Clos Le Gériais|44780||1lr|1wt||dt
+La Grande Berais|mh|||12 rue du Patureau La Grande Berrais|44780||1ah|173||dt

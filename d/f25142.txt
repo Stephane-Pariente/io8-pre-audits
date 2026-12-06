@@ -1,4 +1,7 @@
 @f25142|46.5|6.0|fr|Chaux-Neuve
-Hôtel les Tremplins|h|3|10|2 grande rue|25240||1dv|10y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Tremplins|h|3|10|2 grande rue|25240||1dv|10y|
 Auberge du Grand Gît|h|2|9|8 rue des Chaumelles|25240||1ea|11c
 Le Passant|mh||||25240||1dk|118|o
+Auberge du Grand Gît|h|2||8 rue des Chaumelles|25240||1et|12l||dt
+Le Châtelet|mh|||27 Grande Rue|25240||1de|120||dt

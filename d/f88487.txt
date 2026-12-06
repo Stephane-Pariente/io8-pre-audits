@@ -1,6 +1,12 @@
 @f88487|47.8|6.3|fr|Le Val-d'Ajol
-Hôtel la Résidence|h|3|48|5 rue des Mousses|88340||z7|1h5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Résidence|h|3|48|5 rue des Mousses|88340||z7|1h5|
 Camping  l’Orée des Vosges|cp|2||23 bis rue des Œuvres|88340||yo|1cs|m
 Chalet (nom non renseigné)|ch||||88340||vt|1l6|mo
 Chalot|ch||||88340||rs|1fj|mo
 Paris Patrick|ch|||Le Motiron 21|88340||19u|1j5|mo
+Les chellos de Marie - 2 personnes|pr|3||5 rue des Mousses|88340||z6|1h4||dt
+Chambres d'hôtes la Villa Fleurie|mh|||38 Grande Rue|88340||zq|1gd||dt
+Chambres d'hôtes le moineau - 2 personnes|mh|||49 Le Moineau|88340||186|1cw||dt
+La Feuillée Nouvelle - Les amis de la nature - 24 personnes|ac|||La Feuillée Nouvelle|88340||11r|1dc||dt
+Chambre d'hôtes - Hôtel Enfoncé|mh||||88340||z2|1f5||dt

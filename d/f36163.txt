@@ -1,6 +1,8 @@
 @f36163|46.3|1.9|fr|Pouligny-Notre-Dame
-Hôtel Domaine des Dryades|h|4|84|28 Rue du Golf|36160||1f7|to
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine des Dryades|h|4|84|28 Rue du Golf|36160||1f7|to|
 Cabane forestière|ch||||36160||1ea|zx|mo
 Camping Municipal de Ligny|cp|2||21 Ligny|36160||1e9|zt|m
 Pod|ch||||36160||1eb|103|mo
 Tente bivouac|ch||||36160||1ed|107|mo
+Camping de la base de loisirs de Ligny|cp|||21 Ligny|36160||1e9|y4||dt

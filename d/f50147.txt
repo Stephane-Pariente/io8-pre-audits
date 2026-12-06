@@ -1,4 +1,18 @@
 @f50147|48.9|-1.6|fr|Coutances
-Hôtel ibis Budget Coutances|h|2|75|4 Allée du Château de la Mare|50200||1b8|1cr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Coutances|h|2|75|4 Allée du Château de la Mare|50200||1b8|1cr|
 Hôtel Cositel|h|3|55|29 rue Gérard Gaunelle|50200||168|12v
-Hôtel la Pocatière|h|2|17|25 boulevard alsace lorraine|50200||165|17b
+Hôtel la Pocatière|h|2|17|25 boulevard alsace lorraine|50200||165|17b|
+Gîtes de France G333216 : Château de la Mare|mh|||126 route de Rémilly|50200||1c5|1ew||dt
+Hôtel Cositel|h|3||29 rue Gérard Gaunelle|50200||162|12v||dt
+Camping municipal Les Vignettes|cp|||27 route de Saint-Malo|50200||163|134||dt
+Chambres d'hôtes > Couleurs d'Elvine|mh|||26 rue de la Guérie|50200||199|1aq||dt
+Chambres d'Hôtes > La maison de "Guerney"|mh|||14 rue Ernest Hulin|50200||14k|192||dt
+Chambres d'Hôtes|mh|||20 rue du Clos du Puits|50200||16y|19q||dt
+Chambres d'hôtes > La Villégiature|mh|||79 avenue de la République|50200||17h|19y||dt
+Clévacances H8684 > Chambres Chausey et Blainville|mh|||2A rue de l'Amiral l'Hermitte|50200||156|173||dt
+Chambres d'hôtes|mh|||15 rue de la Verjusière|50200||15e|18c||dt
+Chambres d'hôtes > Hôtel Blouet d'Aumesnil|mh|||3 place Saint-Pierre|50200||14g|171||dt
+Maison Familiale Rurale|vv|||79 avenue Division Leclerc|50200||1a2|1ac||dt
+Chambres d'hôtes > Vue sur la cathédrale|mh|||22 rue Quesnel Morinière|50200||14r|16l||dt
+Chambre d'hôtes > Sykelgaete|mh|||21a rue Quesnel Morinière|50200||14d|16l||dt

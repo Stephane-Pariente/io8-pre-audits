@@ -1,8 +1,11 @@
 @f88349|48.0|6.9|fr|Plainfaing
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Hardalle|mh||4|Rue la Hardalle 12|88230||17w|yx|o
 Auberge du Col du Bonhomme|h||||88230||19t|1dr|o
-La Grange le Pour|mh|||La Grange le Pour 1|88230||13k|108|o
+La Grange le Pour|ap|3||La Grange le Pour 1|88230||13k|108|o
 Relais Vosges-Alsace|h|||Col du Bonhomme 2|88230||19w|1dv|o
 Chalet Plainfaing|ch||||88230||13m|vl|mo
 Pension Marcel|ch||||88230||193|yk|mo
 Refuge Le Hangochet|ch|||La Grande Goutte|88230||1cp|11m|mo
+Centre de vacances le Chorin|vv|||5661 Route de Gérardmer|88230||zq|zs||dt
+Centre de vacances le Luschpach|vv|||1652 Chemin du pont de la Marguerite|88230||zd|15w||dt

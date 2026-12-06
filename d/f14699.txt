@@ -1,8 +1,10 @@
 @f14699|49.2|-0.1|fr|Touques
-B&B Hotel Deauville-Touques|h|3|107|Rue des Tonneliers|14800||152|1i1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+B&B Hotel Deauville-Touques|h|3|107|Rue des Tonneliers|14800||152|1i1|
 Hôtel Première Classe Deauville Touques|h|1|69|CHEMIN DU ROY|14800||156|1ic
 Holiday Inn Express Deauville Sud|h||107||14800||157|1i3|o
 Ma campagne|h||5||14800||16i|1i6|o
 L'Amirauté|h|3|||14800||13n|1jm|o
 Le pressoir Marie Claire|mh||||14800||16n|1o0|o
 Camping des Haras|cp|4||Chemin du Calvaire|14800||15k|1mo|m
+Amirauté Hôtel|h|3||Route de Paris|14800||16e|1h2||dt

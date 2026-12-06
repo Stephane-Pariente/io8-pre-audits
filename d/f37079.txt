@@ -1,5 +1,11 @@
 @f37079|47.2|0.9|fr|Civray-de-Touraine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La LocaLuna|mh|||Rue des Hauts de Vaux 892|37150||118|10t|o
-Le gite du Père Auguste|mh||||37150||11i|15i|o
+Le gite du Père Auguste|ap||||37150||11i|15i|o
 Les Pichards|mh||||37150||10p|16a|o
 La Longère de Thore|ch|||Rue des Fougères 18|37150||x1|132|mo
+Domaine de l'Isle|h|3||1 rue de l'Écluse|37150||zq|14h||dt
+La Marmittière|mh|||La Marmittière, Vallée Mesvres|37150||139|vm||dt
+La maison de Framboise|mh|||27 rue des hauts de Vaux|37150||116|127||dt
+Des Roux et des Pious|mh|||5 Impasse des Maisons Rouges|37150||11x|v3||dt
+Mon plaisir|mh|||9 rue des Fougères|37150||xa|13g||dt

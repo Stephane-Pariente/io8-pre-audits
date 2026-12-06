@@ -1,3 +1,6 @@
 @f66098|42.4|2.0|fr|La Llagonne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Corrieu|h|3|21|Carré de la quillane|66210||yy|y2
 Camping le Petit Canada|cp|3||Route des Bouillouses|66210||||m
+LE PETIT CANADA|cp|3||Route des Bouillouses|66210||x7|qx||dt
+REFUGE COL DEL TORN|ac||||66210||1ck|10m||dt

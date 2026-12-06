@@ -1,4 +1,5 @@
 @f57382|48.6|6.8|fr|Langatte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping la Tour du Stock|cp|3||Zone de loisirs|57400||182|16z|m
 Chalet (nom non renseigné)|ch|||30|57400||183|16t|mo
 Chalet (nom non renseigné)|ch|||36|57400||17x|16w|mo
@@ -9,3 +10,4 @@ Chalet (nom non renseigné)|ch||||57400||187|163|mo
 Chalet (nom non renseigné)|ch||||57400||18d|15t|mo
 Chalet (nom non renseigné)|ch||||57400||18c|15m|mo
 Chalet (nom non renseigné)|ch||||57400||18h|15n|mo
+Camping la Tour du Stock|cp|3||Camping|57400||17k|17c||dt

@@ -1,5 +1,8 @@
 @f56012|47.8|-2.3|fr|Beignon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Bellevue|h|3|15|3 rue de saint cyr coetquidan|56380||1bd|ys
-Hôtel aux Berges de Brocéliande|h|3|12|Place de l'église|56380||1bd|zq
+Hôtel aux Berges de Brocéliande|h|3|12|Place de l'église|56380||1bd|zq|
 Camping d'Aleth|cp|3||Le bourg|56380||1al|12b|m
 Gîte Ty Bihan|ch||||56380||1bm|zh|mo
+Le Clos de Cogrenne|mh|||10 Rue de la Foy|56380||1b1|zc||dt
+Moulin de la Fosse Noire|mh|||1 Rue des Salamandres|56380||19i|1cm||dt

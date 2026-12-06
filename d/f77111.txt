@@ -1,6 +1,9 @@
 @f77111|48.7|2.6|fr|Chessy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Disney Cheyenne|h|3|1000|Avenue René Goscinny|77700||1bd|1gn
-Disney Hôtel New York - The Art Of Marvel|h|4|561|Avenue René Goscinny|77700||1bd|1gn
+Disney Hôtel New York - The Art Of Marvel|h|4|561|Avenue René Goscinny|77700||1bd|1gn|
 Disneyland Hotel|h|5|487|Rue de la Marnière|77700||1ej|19g
-Résidence Relais Spa Val d’Europe|rt|4|217|1 rue des Grands Prés|77700||17o|1c2
-Zenitude Résidence Val d'Europe|rt|4|93|6 Avenue Hergé|77700||17n|1bm
+Résidence Relais Spa Val d’Europe|rt|4|217|1 rue des Grands Prés|77700||17o|1c2|
+Zenitude Résidence Val d'Europe|rt|4|93|6 Avenue Hergé|77700||17n|1bm|
+Disneyland® Hotel|h|5||Rue de la Marnière|77700||1bc|1dx||dt
+Disney's Newport Bay Club®|h|4||Avenue Robert Schuman|77700||1a0|1gm||dt

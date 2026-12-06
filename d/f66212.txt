@@ -1,4 +1,5 @@
 @f66212|42.6|2.8|fr|Torreilles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Mas de Torreilles|rt|4|84|Boulevard de la Plage|66440||196|1pm
 Hôtel la Maison Gaia|h|4|15|10 rue de le panne|66440||16x|1h4
 La Vieille Demeure|mh|||Rue de Llobet 4|66440||16r|1he|o
@@ -9,4 +10,11 @@ Camping le Calypso|cp|5||Boulevard de la plage|66440||196|1pm|m
 Camping le Trivoly|cp|4||Boulevard des Plages|66440||||m
 Camping les Dunes|cp|5||Voie de barcelone|66440||1a8|1s4|m
 Camping les Tropiques|cp|4||Boulevard de la Plage|66440||196|1pm|m
-Village des sables|ap||||66440||18x|1ss|mo
+Village des sables|ap|1|||66440||18x|1ss|mo
+CAMPING LE CALYPSO|cp|5||Boulevard de la Plage|66440||1am|1rd||dt
+CAMPING HOMAIR - LA PALMERAIE|cp|4||Boulevard de la Plage|66440||1a0|1r7||dt
+CAMPING SANDAYA LES TROPIQUES|cp|4||Boulevard de la Plage|66440||1al|1ru||dt
+MARISOL SIBLU VILLAGE|cp|5||Boulevard de la Plage|66440||1ah|1so||dt
+RESIDENCE LAGRANGE VACANCES LE MAS DE TORREILLES|vv|4||Boulevard de la Plage|66440||19d|1q2||dt
+CAMPING CHADOTEL LE TRIVOLY|cp|4||5 boulevard de la Plage|66440||1a0|1r2||dt
+LA MAISON GAÏA HÔTEL & SPA|h|4||10 Rue de la Panna|66440||16k|1hc||dt

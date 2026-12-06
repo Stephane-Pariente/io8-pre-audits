@@ -1,17 +1,18 @@
 @f29239|48.6|-4.1|fr|Roscoff
-Hôtel Beau Rivage|h|4|75|16 rue Victor Hugo|29680||y9|u8
-Hôtel ibis Roscoff Bord de Mer|h|3|45|17 place lacaze duthiers|29680||zb|vn
-Hôtel The Originals City Armen le Triton|h|3|42|3 Venelle de Rochigou|29680||yb|v7
-Hôtel Mercure Roscoff Bord de Mer|h|4|40|27 place Lacaze Duthiers|29680||z6|vw
-Hôtel Brittany & Spa|h|4|29|22 Boulevard Sainte-Barbe|29680||ym|zg
-Hôtel la Résidence des Artistes|h|3|28|14 rue des Johnnies|29680||ys|w3
-Hôtel d'Angleterre|h|2|27|28 RUE ALBERT DE MUN|29680||yv|vk
-Hôtel aux Tamaris|h|3|25|49 rue Édouard Corbière|29680||yy|uo
-Hôtel les Arcades|h|2|23|15 rue Amiral Réveillère|29680||z2|w7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Beau Rivage|h|4|75|16 rue Victor Hugo|29680||y9|u8|
+Hôtel ibis Roscoff Bord de Mer|h|3|45|17 place lacaze duthiers|29680||zb|vn|
+Hôtel The Originals City Armen le Triton|h|3|42|3 Venelle de Rochigou|29680||yb|v7|
+Hôtel Mercure Roscoff Bord de Mer|h|4|40|27 place Lacaze Duthiers|29680||z6|vw|
+Hôtel Brittany & Spa|h|4|29|22 Boulevard Sainte-Barbe|29680||ym|zg|
+Hôtel la Résidence des Artistes|h|3|28|14 rue des Johnnies|29680||ys|w3|
+Hôtel d'Angleterre|h|2|27|28 RUE ALBERT DE MUN|29680||yv|vk|
+Hôtel aux Tamaris|h|3|25|49 rue Édouard Corbière|29680||yy|uo|
+Hôtel les Arcades|h|2|23|15 rue Amiral Réveillère|29680||z2|w7|
 Hôtel Bellevue|h|2|18|Boulevard Sainte Barbe|29680||yn|zk
-Hôtel Chez Janie|h|3|15|5 rue Gambetta|29680||yt|wf
-Hôtel le Temps de Vivre|h|4|15|19 place Lacaze Duthiers|29680||za|vp
-Hôtel les Chardons Bleus|h|2|10|4 rue Amiral Réveillère|29680||z4|vz
+Hôtel Chez Janie|h|3|15|5 rue Gambetta|29680||yt|wf|
+Hôtel le Temps de Vivre|h|4|15|19 place Lacaze Duthiers|29680||za|vp|
+Hôtel les Chardons Bleus|h|2|10|4 rue Amiral Réveillère|29680||z4|vz|
 Gîte les Capucins|mh||||29680||xb|w6|o
 Hôtel "Le Gulf Stream"|h|||Rue de la Marquise de Kergariou 400|29680||x6|ug|o
 Hôtel du Centre|h||||29680||yt|wh|o
@@ -22,3 +23,15 @@ Pension de famille de Kerioual|h|||Route du Laber|29680||ud|qh|o
 Thalasso & Spa|h|||Rue Victor Hugo|29680||y7|u2|o
 Camping Seasonova la Pointe de Roscoff|cp|3||Allée des chênes verts|29680||vt|pj|m
 Gîte de M. et Me Lirin|ch|||Rue de Créac'h Elies 161|29680||tn|wo|mo
+Camping Seasonova La Pointe de Roscoff|cp|3||Allée des chênes Verts Perharidy|29680||vs|oy||dt
+Hôtel Bellevue|h|2||54 Rue Jeanne D'Arc Boulevard Sainte Barbe|29680||yl|z0||dt
+Hôtel - restaurant La Pension|h|||64 allée de Kerioual|29680||u2|q5||dt
+Isabelle et Jean-Hervé MICHEL|mh|||Domaine du Pratérou 130, chemin de Pratérou|29680||uv|tr||dt
+Julien LE CORRE|mh|||14, rue Yann d'Argent|29680||yp|w8||dt
+Nelly BAUDRY|mh|||14, Bois de Kerestat La Barbellig|29680||ti|uf||dt
+Catherine GUYONVARCH|mh|||1, Keradennec|29680||qv|py||dt
+Jeanne Marie MEVEL|mh|||Le Dossen Les Quatre Vents 402, rue Korn Yar|29250||rw|dl||dt
+Michèle PRIGENT|mh|||340, rue de la Grande Grève|29680||u3|xg||dt
+Pascal NICOLAS|mh|||Le Dossen 23, rue de Poulguéguen|29250||s1|cf||dt
+Patricia LABBÉ|mh|||268, rue Marquise de Kergariou|29680||xi|ul||dt
+Brigitte SEITE|mh|||400, route de Lagad Vran|29680||t5|vo||dt

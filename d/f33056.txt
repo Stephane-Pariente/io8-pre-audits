@@ -1,4 +1,7 @@
 @f33056|44.8|-0.8|fr|Blanquefort
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Criquets|h|4|21|130 avenue du 11 novembre|33290||w2|1c2
 Château Grattequina|h|4|10|50 Avenue de Labarde|33290||y4|1tz
 Auberge de Jeunesse Otellia|h||34|Rue de Maurian 67|33290||x0|1ar|o
+Château Grattequina|h|4||50 avenue de Labarde|33290||y6|1wg||dt
+Auberge de Jeunesse Bordeaux Blanquefort|ac|||67 rue de Maurian|33290||xb|1a3||dt

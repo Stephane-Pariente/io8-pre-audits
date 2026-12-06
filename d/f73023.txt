@@ -1,7 +1,8 @@
 @f73023|45.1|6.6|fr|Aussois
-Résidence Goélia les Flocons d'Argent|rt|3|173|15 route des Barrages|73500||10e|12s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia les Flocons d'Argent|rt|3|173|15 route des Barrages|73500||10e|12s|
 Alpina Lodge Vanoise|h|3||15|73500||zi|13h|o
-Fleurs et Neige|mh||||73500||zv|13t|o
+Fleurs et Neige|vv||||73500||zv|13t|o
 Fort Marie-Christine|ah||||73500||xq|11g|o
 La Roche du Croué|mh||||73500||zl|13d|o
 Les Mottets|h||||73500||zw|131|o
@@ -12,3 +13,5 @@ Les chalets de la Pyramide|ap||||73500||10h|136|mo
 Maison d'hôtes (nom non renseigné)|mh||||73500||zd|13c|mo
 Résidence La Combe|ch||||73500||zm|147|mo
 Sétives|ap||||73500||10m|13e|mo
+Camping-Caravaneige Municipal de la Buidonnière|cp|3||Route de Cottériat|73500||yk|14i||dt
+Centre de Vacances Paul Langevin|vv|||24 rue du Coin|73500||10r|13y||dt

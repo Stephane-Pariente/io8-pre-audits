@@ -1,3 +1,6 @@
 @f07343|44.4|4.2|fr|Vinezac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Galapians|h|3|6|2 place du Charbonnel|07110||12i|yt
 Camping le Chaudebry|cp|2||955 route de Landes|07110||1ao|x1|m
+Camping le Chaudebry|cp|2||955 Route de Lande|07110||18t|xp||dt
+Auberge des trois ami.es|h|||2 place du Charbonnel|07110||12i|yu||dt

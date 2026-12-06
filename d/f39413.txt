@@ -1,13 +1,17 @@
 @f39413|46.1|5.7|fr|La Pesse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge des Érables|h||||39370||1j0|17i|o
 Chez Burdet|ah||||39370||1fl|156|o
-Gîte Les Tavaillons|ah||||39370||1fb|151|o
-Refuge du Berbois|mh||||39370||1b4|1ax|o
-Chalet le Petit Bois Rond|ap||2|Route de la Pesse 7|39370||1ie|17b|mo
+Gîte Les Tavaillons|ac||||39370||1fb|151|o
+Refuge du Berbois|ap||||39370||1b4|1ax|o
+Chalet le Petit Bois Rond|ap|3|2|Route de la Pesse 7|39370||1ie|17b|mo
 Au cœur des Étoiles|ch||||39370||1c5|14p|mo
 Gîte de la Haute Molune|ap||||39370||1ei|141|mo
-Gîte le Cernetrou|ch|||Route du Chapuzieux 5|39370||1cv|12q|mo
+Gîte le Cernetrou|ch|2||Route du Chapuzieux 5|39370||1cv|12q|mo
 La Petite Taïga|ch||||39370||1bk|14o|mo
 La Source|ch||||39370||19y|13o|mo
 Les Loges du Coinchet|ap||||39370||1m5|14z|mo
 Les jonquilles|ch||||39370||1f9|150|mo
+Aire naturelle de camping - La Ferme de l'Enquerne|cp|||L'Enquerne|39370||1ip|1cv||dt
+Le Cernétrou  - Yourte|mh|||Le Cernétrou|39370||1dz|11a||dt
+Auberge La Cléa|h|||1 Route de la Borne au Lion|39370||1fm|156||dt

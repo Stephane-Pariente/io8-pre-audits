@@ -1,4 +1,5 @@
 @f82172|44.1|1.6|fr|Saint-Projet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hortensia|mh||2|Chemin de Bigorre 2222|82160||1pn|1rk|o
 La rose|mh||2|Chemin de Bigorre 2222|82160||1pm|1rk|o
 Château de la Reine Margot|mh||1|Rue des Horts 139|82160||1l4|1hy|o
@@ -16,3 +17,4 @@ Tente safari|ch|||Chemin de Bigorre 2222|82160||1ph|1rf|mo
 Tente safari "L'écureuil"|ch|||Chemin de Cantegraille 780|82160||1jb|1je|mo
 Tiny House|ch|||Chemin de Cantegraille 780|82160||1j7|1j0|mo
 Tonneau "Le Barrel"|ch|||Chemin de Cantegraille 780|82160||1jh|1jb|mo
+Mas du Midi|cp|||780 chemin de Cantegraille|82160||1jc|1j0||dt

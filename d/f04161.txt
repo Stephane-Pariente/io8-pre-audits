@@ -1,6 +1,9 @@
 @f04161|44.2|6.4|fr|Méolans-Revel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge les Terres Blanches|h||||04340||1j3|tt|o
 Gîte de Meolans|mh||||04340||1j3|tk|o
 Camping Rioclar|cp|4||Route de Barcelonnette|04340||1lc|106|m
 Maison d'hôtes (nom non renseigné)|mh||||04340||1kc|wd|mo
 Village de Vacances Lou Riouclar|vv|4||Hameau de Riouclar|04340||1lc|106|m
+Camping River|cp|3||Le Four à chaux Pont du Martinet|04340||1ip|ox||dt
+Lou Riouclar|vv|||Rioclar|04340||1mb|yc||dt

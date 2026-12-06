@@ -1,8 +1,15 @@
 @f01185|45.7|5.4|fr|Plateau d'Hauteville
-Hôtel Restaurant le Hauteville - Sarl Capekozi|h|2|15|305 rue de la République|01110||253|1k2
-Hôtel le Relais de Thézillieu|h|3|6|32 rue de l'Église|01110||1hr|1iv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Hauteville - Sarl Capekozi|h|2|15|305 rue de la République|01110||253|1k2|
+Hôtel le Relais de Thézillieu|h|3|6|32 rue de l'Église|01110||1hr|1iv|
 Camping les 12 Cols|cp|3||403 chemin de cormaranche|01110||236|1id|m
 Gite Chez Angèle|ch||||01110||1xp|1mv|mo
 La Fora|ch|||Rue de Tenay 183|01110||1k4|11j|mo
 Prl Bleu Minuit la Rive Etoilee|pr|1||324 Chemin du Camping|01110||1fz|1g9|m
 Prl Refuge Insolite en Bugey|pr|3||200 Route de Mazières|01110||1zw|1n1|m
+Camping Les 12 Cols|cp|3||Hauteville-Lompnes 403 chemin de Cormaranche|01110||22t|1i4||dt
+Le Grangeon Des Marais|mh|||Cormaranche-en-Bugey 177 rue du Bachet|01110||1zb|1kj||dt
+Gîte Au Pâturage Montagnard|ac|||Thézillieu 645 Rue sainte blaizine|01110||1kk|1jm||dt
+BOOST CENTER - Centre Européen de Stages et de Séjours Sportifs|ac|||185 Chemin des Lésines Hauteville-Lompnes|01110||239|1hh||dt
+Gîte de groupe La Fora|ac|||01110 Hostiaz 183 Rue de Tenay|01110||1jz|11c||dt
+Chambre d'hôtes Chez Agnès et Didier|mh|||Hauteville-Lompnes Le Grand Dergis|01110||1wn|1br||dt

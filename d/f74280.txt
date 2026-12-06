@@ -1,8 +1,10 @@
 @f74280|45.7|6.2|fr|Thônes
-Fasthôtel Thônes|h|2|30|1 allée François Cochat|74230||1eq|x8
-Hôtel du Commerce|h|3|30|5 rue des Clefs|74230||1e9|yq
-Hôtel du Midi|h|3|14|5 place de l'hôtel de ville|74230||1en|yn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Fasthôtel Thônes|h|2|30|1 allée François Cochat|74230||1eq|x8|
+Hôtel du Commerce|h|3|30|5 rue des Clefs|74230||1e9|yq|
+Hôtel du Midi|h|3|14|5 place de l'hôtel de ville|74230||1en|yn|
 Gites "au Pré"|mh|||Allée de Pré Varens 7|74230||1hk|11v|o
 Gîte Les Mésanges|mh|||Route de Paradis 8|74230||1e5|xj|o
-Hôtel de l'Hermitage|h|||Avenue du Vieux Pont|74230||1f1|y5|o
+Hôtel de l'Hermitage|h|3||Avenue du Vieux Pont|74230||1f1|y5|o
 Camping le Lachat|cp|2||13 allée de Pré Varens|74230||1hc|11j|m
+Camping Le Tréjeux|cp|2||11 Route de Bellossier|74230||1fx|sw||dt

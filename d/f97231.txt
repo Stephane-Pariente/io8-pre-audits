@@ -1,9 +1,19 @@
 @f97231|14.4|-61.2|fr|Les Trois-Îlets
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Bambou|h|3|193|ANSE MITAN|97229||15g|13q
 Hôtel Bakoua|h|4|138|Pointe du bout|97229||17z|15v
 Hôtel & Spa Carayou|h|3|133|Pointe du bout|97229||17z|15v
 Hôtel la Pagerie|h|4|97|Pointe du Bout|97229||17z|15v
-Hôtel le Panoramic|h|3|36|15 rue du dauphin|97229||12k|10l
-Hôtel Courbaril|h|4|31|2 RUE CARRET|97229||12y|11e
+Hôtel le Panoramic|h|3|36|15 rue du dauphin|97229||12k|10l|
+Hôtel Courbaril|h|4|31|2 RUE CARRET|97229||12y|11e|
 Résidence Village Créole|rt|3|22|Pointe du Bout|97229||17z|15v
 Résidence Kaouanne|rt|4|13|11-13 RUE DES AMANDIERS|97229||172|14v
+RESIDENCE VILLAGE CREOLE|vv|||POINTE DU BOUT RECEPTION RUE DU BAKOUA Résidence du Village Créole|97229||17g|157||dt
+HÔTEL BAMBOU|h|3||Anse Mitan Bambou Resort|97229||16k|149||dt
+HOTEL BAKOUA MARTINIQUE|h|4||Pointe du Bout|97229||17n|14q||dt
+CARAYOU HOTEL & SPA|h|3||Pointe du bout|97229||186|15u||dt
+HOTEL LA SUITE VILLA|h|5||Route du Fort d'Alet - Anse Mitan|97229||14u|15h||dt
+LA PAGERIE **** - TROPICAL GARDEN HOTEL|h|4||Pointe du Bout Rue Chacha|97229||178|159||dt
+RESIDENCE HOTELIERE IMPERATRICE VILLAGE|vv|3||Anse Mitan Rue des Ixoras|97229||15g|133||dt
+BOUTIQUE-HÔTEL CULTURE CRÉOLE|h|||Anse Mitan Hauteurs Bellevue Ladour|97229||15w|14y||dt
+AUBERGE ANSE MITAN|h|||35 rue des anthurium|97229||15x|14g||dt

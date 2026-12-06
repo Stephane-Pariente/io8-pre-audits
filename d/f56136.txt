@@ -1,2 +1,6 @@
 @f56136|47.7|-2.4|fr|Monteneuf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge des Voyajoueurs|h|2|11|Rue du Chaperon Rouge|56380||1cm|1h2
+Auberge des VoyaJoueurs|h|2||Rue du Chaperon Rouge|56380||1da|1h1||dt
+Camping de La Noë|cp|||Rue du Chaperon rouge|56380||1cm|1hd||dt
+Centre "Les Landes"|ac|||1 rue des Menhirs|56380||1ck|1hy||dt

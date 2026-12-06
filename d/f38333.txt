@@ -1,7 +1,10 @@
 @f38333|45.0|5.3|fr|Rencurel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Marronnier|h|2|28|715 rue de la Mairie|38680||t3|1bx
-Gite des Rimets|mh||6|Route des Rimets 752|38680||tr|18f|o
+Gite des Rimets|ac||6|Route des Rimets 752|38680||tr|18f|o
 Gîte Des Sisampa|mh|||Route du Val 1311|38680||qu|1ba|o
 Hôtel Coeur des Montagnes|h|||Route du Col de Romeyère 5000|38680||13q|1e2|o
 Hôtel de la Bourne|h|||Route de Villard-de-Lans 86|38680||oo|1av|o
 Gîte des Pierrelles|ch||||38680||z7|1bt|mo
+Maison de Sophie|ac|||La Balme de Rencurel 31A route des granges|38680||og|1ap||dt
+Gîte du Col de Romeyère|ac|||4901, Romeyere|38680||13g|1dp||dt

@@ -1,4 +1,5 @@
 @f35211|47.9|-2.3|fr|Paimpont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais de Brocéliande|h|4|24|5 rue des forges|35380||x6|zy
 Gîte La Belle Étoile|mh||||35380||13y|1mf|o
 Gîte L’Orée|mh|||Rue du Roi Arthur|35380||xj|10t|o
@@ -7,3 +8,5 @@ Auberge de jeunesse (nom non renseigné)|ah||||35380||15q|sh|mo
 Camping Municipal Paimpont Brocéliande|cp|2||2 rue chevalier Lancelot du Lac|35380||yj|zi|m
 Maison d'hôtes (nom non renseigné)|mh||||35380||n3|17y|mo
 O Jardin en Brocéliande|ch||||35380||sd|c6|mo
+Hôtel - Restaurant le Relais de Brocéliande|h|4||5 rue des Forges 5 Rue des Forges|35380||vz|10d||dt
+Le Refuge de Brocéliande|ac|||404 Lieu-dit Riochon|35380||13d|t9||dt

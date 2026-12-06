@@ -1,5 +1,9 @@
 @f41265|47.6|0.6|fr|Troo
-Hôtel le Petit Trôo du Cheval Blanc|h|2|7|47 rue Auguste Arnault|41800||1cr|1h5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Petit Trôo du Cheval Blanc|h|2|7|47 rue Auguste Arnault|41800||1cr|1h5|
 Villa Alexina|mh||||41800||1cw|1hf|o
 Gîte du Vieux Chai de Trôo|ch||||41800||1ct|1gw|mo
 La Cave Yuccas|ch||||41800||1d1|1hl|mo
+Domaine du moulin de la plaine|mh|||2 rue de la Plaine Moulin de la plaine|41800||1ch|1f5||dt
+Côte Sud - chambres d'hôtes village troglodyte|mh|||7 Rue Haute|41800||1cs|1gw||dt
+Cave de l'Eperon|mh|||4 escalier Saint Gabriel|41800||1d1|1hq||dt

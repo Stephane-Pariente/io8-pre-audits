@@ -1,4 +1,5 @@
 @f24366|44.7|1.0|fr|Saint-André-d'Allas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîtes de La Boyne|mh||||24200||1h9|1ag|o
 La Ferme du Glandier|mh|||Le Glandier|24200||1c1|19f|o
 Les Filolies|mh||||24200||1he|10w|o
@@ -6,3 +7,6 @@ Camping la Ferme de Villeneuve|cp|3||Villeneuve|24200||1j2|14o|m
 Camping le Moulin du Roch|cp|4||Route des Eyzies|24200||1mj|11h|m
 Camping les Charmes|cp|3||Malartigue Haut|24200||1j1|vi|m
 Ferme de la Fajolle|ch|||Chemin de la Fajolle 681|24200||1is|17p|mo
+Camping Les Charmes|cp|3||225 Chemin des Charmes Malartigue haut|24200||1i7|vq||dt
+Les Cimes du Périgord|cp|||2101 route de Ventajol|24200||1gc|1a9||dt
+Lo Gorissado - la ferme du Glantier|mh|||606 Le Pontou Lieu-dit Le Pontou|24200||1ak|197||dt

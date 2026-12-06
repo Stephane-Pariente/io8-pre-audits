@@ -1,7 +1,14 @@
 @f62119|50.4|2.5|fr|Béthune
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Béthune Centre Gare|h|3|78|309 avenue de Lens|62400||10c|12n
-Tourhotel Béthune|h|2|43|300 route Départementale 943|62400||zo|yq
-Hôtel l'Eden|h|2|30|5 PLACE DE LA REPUBLIQUE|62400||10o|131
-Hotel Restaurant le Vieux Beffroi|h|2|28|48 Grand Place|62400||10f|12v
+Tourhotel Béthune|h|2|43|300 route Départementale 943|62400||zo|yq|
+Hôtel l'Eden|h|2|30|5 PLACE DE LA REPUBLIQUE|62400||10o|131|
+Hotel Restaurant le Vieux Beffroi|h|2|28|48 Grand Place|62400||10f|12v|
 Hôtel Citotel Gare Centre Ville|h|3|18|3 place François Mitterrand|62400||xt|134
-Hôtel Ibis|h||78|Avenue de Lens 309|62400||xv|13h|o
+Hôtel Ibis|h|3|78|Avenue de Lens 309|62400||xv|13h|o
+B.Hôtel|h|3||3 Place François Mitterrand|62400||xu|135||dt
+L'Atrium|h|||90 rue Sadi Carnot|62400||10t|12l||dt
+Maison Renard|mh|||Bd Kitchener 15 Pl. de la République|62400||111|12x||dt
+La Résidence des Béthunoises|mh|||107 rue Herriot|62400||10a|13b||dt
+Béthune City Relax|mh|||295 Rue Edouard Herriot|62400||10j|13y||dt
+La Grenouillère|mh|||177 Rue Faidherbe|62400||116|132||dt

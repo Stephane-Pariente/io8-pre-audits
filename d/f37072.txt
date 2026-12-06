@@ -1,21 +1,25 @@
 @f37072|47.0|0.1|fr|Chinon
-Residence Goelia le Clos Saint Michel|rt|3|84|1 Rue du Pavé Neuf|37500||1b0|10v
-Hôtel ibis Styles Chinon|h|3|55|11 rue de la Digue Faubourg Saint-Jacques|37500||18q|11a
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Residence Goelia le Clos Saint Michel|rt|3|84|1 Rue du Pavé Neuf|37500||1b0|10v|
+Hôtel ibis Styles Chinon|h|3|55|11 rue de la Digue Faubourg Saint-Jacques|37500||18q|11a|
 Brit Hotel Chinon le Lion d'Or|h|3|42|10 PLACE JEANNE D'ARC|37500||1a0|149
-Hôtel au Sans Souci|h|3|33|1 allée Jacqueline Auriol|37500||1ek|1bc
+Hôtel au Sans Souci|h|3|33|1 allée Jacqueline Auriol|37500||1ek|1bc|
 Hôtel le Plantagenêt|h|3|32|12-14 place Jeanne d'Arc|37500||1a0|14b
-Best Western Hôtel de France|h|3|28|47 place du Général de Gaulle|37500||1ag|12z
-Hôtel Diderot|h|3|26|7 rue Diderot|37500||1aj|14q
-Hôtel Rive Sud|h|3|17|19-21 rue du Raineau|37500||199|12l
-Gabriel Hotel Chinon|h|3|10|4 quai Pasteur|37500||1ah|110
+Best Western Hôtel de France|h|3|28|47 place du Général de Gaulle|37500||1ag|12z|
+Hôtel Diderot|h|3|26|7 rue Diderot|37500||1aj|14q|
+Hôtel Rive Sud|h|3|17|19-21 rue du Raineau|37500||199|12l|
+Gabriel Hotel Chinon|h|3|10|4 quai Pasteur|37500||1ah|110|
 Hôtel Agnès Sorel|h|2|10|4 quai Pasteur|37500||1ah|110
-Hôtel Belle Époque|h|2|10|14 avenue Gambetta|37500||19e|160
+Hôtel Belle Époque|h|2|10|14 avenue Gambetta|37500||19e|160|
 Au Relais Saint Maurice|mh||5|Rue Haute Saint-Maurice 79|37500||1ag|11j|o
 Aux Quatre Chemins|mh||2|Rue des Quatre-Chemins 8|37500||1bf|146|o
 Hotel du Café des Arts|h|||Rue Jean-Jacques Rousseau 4|37500||1af|130|o
 La Bonne Note|mh||||37500||13s|118|o
-La Boule d'Or|h|||Rue Rabelais 25|37500||1a3|13a|o
+La Boule d'Or|h|3||Rue Rabelais 25|37500||1a3|13a|o
 Camping de l'Île Auger|cp|3||Quai Danton|37500||19i|124|m
 Chalet (nom non renseigné)|ch||||37500||1ax|zg|mo
 Maison d'hôtes (nom non renseigné)|mh||||37500||14d|10m|mo
 Village de Vacances les Fontenils|vv|1||Lieu dit les Fontenils|37500||1eg|12a|m
+Camping L'Ile Auger|cp|3||Quai Danton|37500||19q|11c||dt
+La Chambre du Père Pou|mh|||16 QUAI CHARLES VII|37500||1aa|11p||dt
+Village Vacances Les Fontenils – Ligue de l’enseignement Centre Val de Loire|vv|||Rue des Fontenils|37500||1dq|10q||dt

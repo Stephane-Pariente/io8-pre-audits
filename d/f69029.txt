@@ -1,15 +1,19 @@
 @f69029|45.6|4.8|fr|Bron
-Hôtel Novotel Lyon Bron Eurexpo|h|4|112|260 avenue Jean Monnet|69500||yr|zt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Lyon Bron Eurexpo|h|4|112|260 avenue Jean Monnet|69500||yr|zt|
 Hôtel ibis Lyon Est Bron|h|3|100|36 avenue du Doyen Jean Lepine|69500||15c|s1
-Hôtel ibis Styles Lyon Bron Eurexpo|h|3|80|260 Avenue Jean Monnet|69500||yr|zt
-B&B Hôtel Lyon Eurexpo Bron|h|3|79|18 rue Maryse Bastié|69500||z7|yv
-Campanile Nature Lyon Est Bron Eurexpo|h|3|65|20 rue Maryse Bastié|69500||z8|z1
+Hôtel ibis Styles Lyon Bron Eurexpo|h|3|80|260 Avenue Jean Monnet|69500||yr|zt|
+B&B Hôtel Lyon Eurexpo Bron|h|3|79|18 rue Maryse Bastié|69500||z7|yv|
+Campanile Nature Lyon Est Bron Eurexpo|h|3|65|20 rue Maryse Bastié|69500||z8|z1|
 Unisotel|h|2|61|16 bis Rue Maryse Bastié|69500||z6|yr
 Hôtel Kyriad Lyon Est Bron Eurexpo le Cottage|h|3|50|12 rue Maryse Bastié|69500||z5|yi
-Brit Hôtel Lyon Eurexpo|h|2|48|16 rue Maryse Bastié|69500||z6|yo
+Brit Hôtel Lyon Eurexpo|h|2|48|16 rue Maryse Bastié|69500||z6|yo|
 Hotel Kyriad Direct de Bron Lyon Eurexpo|h|3|39|2 Avenue Louis Mouillard|69500||zx|11k
 Hôtel Dauly|h|3|22|28 rue de Prévieux|69500||10l|wh
 Gab House|h||||69500||11h|pb|o
 Hôtel Balladins|h|2|||69500||z2|ym|o
 Hôtel Stars|h||||69500||z2|yt|o
 Kiotel|h||||69500||z4|yc|o
+Hôtel Dauly Lyon Bron|h|3||28 rue de Prévieux|69500||10o|vy||dt
+Ibis Lyon Est Bron|h|3||36 avenue du Doyen Lépine|69500||14q|t1||dt
+Open Edit - Hôtel|h|4|||69500||11z|w9||dt

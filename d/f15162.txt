@@ -1,3 +1,5 @@
 @f15162|45.1|2.5|fr|Riom-ès-Montagnes
-Hotel le Lutea|h|2|30|Rue du champ de foire|15400||1f8|178
-Hôtel le Saint Georges|h|3|14|5 rue du capitaine chevalier|15400||1ef|18b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel le Lutea|h|2|30|Rue du champ de foire|15400||1f8|178|
+Hôtel le Saint Georges|h|3|14|5 rue du capitaine chevalier|15400||1ef|18b|
+Camping / Gîtes Le Sédour|cp|3||Route de Condat|15400||1ek|1aa||dt

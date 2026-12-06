@@ -1,36 +1,37 @@
 @f06083|43.6|7.3|fr|Menton
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel l'Orangeraie - Menton|h|3|137|15 rue Partouneaux|06500||1cl|1j8
-Hôtel Royal Westminster|h|3|92|28 avenue Félix Faure|06500||1cj|1k7
-Best Western Hôtel Méditerranée|h|3|89|5 rue de la République|06500||1cv|1js
-Résidence Pierre & Vacances les Citronniers|rt|3|80|17 rue Partouneaux|06500||1cl|1je
-Hôtel le Balmoral|h|3|69|38 bis Avenue Félix Faure|06500||1cj|1ki
-Hôtel ibis Budget Menton|h|2|67|57 Avenue porte de France|06500||1f8|1oi
-Best Western Hôtel Prince de Galles|h|4|64|4 avenue Général de Gaulle|06500||1a7|1gc
+Hôtel Royal Westminster|h|3|92|28 avenue Félix Faure|06500||1cj|1k7|
+Best Western Hôtel Méditerranée|h|3|89|5 rue de la République|06500||1cv|1js|
+Résidence Pierre & Vacances les Citronniers|rt|3|80|17 rue Partouneaux|06500||1cl|1je|
+Hôtel le Balmoral|h|3|69|38 bis Avenue Félix Faure|06500||1cj|1ki|
+Hôtel ibis Budget Menton|h|2|67|57 Avenue porte de France|06500||1f8|1oi|
+Best Western Hôtel Prince de Galles|h|4|64|4 avenue Général de Gaulle|06500||1a7|1gc|
 Hotel Vendome Menton|h|3|59|2, rue Saint Michel|06500||1cl|1km
 Résidence les Rivages du Parc|rt|3|50|71 Allée Louis Moreno|06500||1c0|1ir
-Hôtel ibis Styles Menton Centre|h|3|48|10 rue Villarey|06500||1cu|1k1
-Hôtel Princess & Richmond|h|4|45|32 avenue du Général de Gaulle|06500||1b8|1hn
-Hôtel Napoléon|h|4|44|29 Porte de France|06500||1eq|1mx
-Hôtel Riva|h|4|41|600 promenade du Soleil|06500||1b6|1hm
+Hôtel ibis Styles Menton Centre|h|3|48|10 rue Villarey|06500||1cu|1k1|
+Hôtel Princess & Richmond|h|4|45|32 avenue du Général de Gaulle|06500||1b8|1hn|
+Hôtel Napoléon|h|4|44|29 Porte de France|06500||1eq|1mx|
+Hôtel Riva|h|4|41|600 promenade du Soleil|06500||1b6|1hm|
 Hôtel Menton Riviera|h|3|40|57 avenue de Sospel|06500||1e0|1hs
-Hôtel Chambord|h|3|39|6 avenue Boyer|06500||1cb|1iz
+Hôtel Chambord|h|3|39|6 avenue Boyer|06500||1cb|1iz|
 Hôtel Club El Paradiso|h|3|39|71 porte de France|06500||1fc|1p9
 Hôtel Narev's|h|3|35|12 Bis rue Lorédan Larchey|06500||1d4|1kk
-Hotel Villa Genesis|h|5|30|7 AVENUE DE LA MADONE|06500||1av|1h1
+Hotel Villa Genesis|h|5|30|7 AVENUE DE LA MADONE|06500||1av|1h1|
 Hôtel le Dauphin|h|3|29|408 promenade du soleil|06500||1bv|1j3
 Hôtel Richelieu|h|2|29|26 rue partouneaux|06500||1ck|1je
-Hôtel de Londres|h|3|27|15 avenue Carnot|06500||1bo|1ie
-Résidence Hôtelière Chambord|h|3|27|1 cour Georges V|06500||1c5|1ic
-Hôtel la Dolce Vita|h|3|22|27 avenue Porte de France|06500||1ep|1mu
+Hôtel de Londres|h|3|27|15 avenue Carnot|06500||1bo|1ie|
+Résidence Hôtelière Chambord|h|3|27|1 cour Georges V|06500||1c5|1ic|
+Hôtel la Dolce Vita|h|3|22|27 avenue Porte de France|06500||1ep|1mu|
 Hôtel Palm Garavan|h|3|19|3 Porte de France|06500||1e2|1lw
-Hôtel Pavillon Impérial|h|2|17|9 avenue de la Madone|06500||1az|1h7
-Hôtel Lemon|h|2|16|10 rue Albert 1er|06500||1c5|1hk
-Hôtel Parisien|h|2|16|27 avenue Cernuschi|06500||1bp|1hd
+Hôtel Pavillon Impérial|h|2|17|9 avenue de la Madone|06500||1az|1h7|
+Hôtel Lemon|h|2|16|10 rue Albert 1er|06500||1c5|1hk|
+Hôtel Parisien|h|2|16|27 avenue Cernuschi|06500||1bp|1hd|
 Auberge Provençale|h||||06500||1cs|1kt|o
 Claridge's|h|2|||06500||1cv|1j2|o
 Hôtel de Belgique|h||||06500||1co|1i1|o
 Hôtel des Ambassadeurs|h||||06500||1co|1iw|o
-Le Dauphin|h||||06500||1av|1h5|o
+Le Dauphin|h|3|||06500||1av|1h5|o
 Maison Familiale CCAS de Menton|mh||||06500||1fc|1gm|o
 Orly|h|3|||06500||1er|1mu|o
 Les delphes|ap||1||06500||1f9|1mb|mo
@@ -38,3 +39,8 @@ Camping Parc Saint Michel|cp|3||PLATEAU SAINT MICHEL|06500||1ds|1jq|m
 L'Orient Palace|ap||||06500||1cu|1jj|mo
 Villa Mimosa|ap||||06500||1f1|1m2|mo
 Village de Vacances Ccas Menton|vv|1||Corniche André Tardieu|06500||1gf|1fx|m
+Hôtel Claridge's|h|2||39 avenue de Verdun|06500||1cp|1i6||dt
+Hôtel Louvia|h|2||26 rue Partouneaux|06500||1ck|1je||dt
+Hôtel Univac El Paradiso|h|3||71 porte de France|06500||1fc|1p9||dt
+Camping Parc Saint-Michel|cp|3||Plateau Saint Michel Route des Ciappes|06500||1fv|1jk||dt
+Hôtel Gabriel|h|3||12 bis rue Lorédan Larchey|06500||1d4|1kk||dt

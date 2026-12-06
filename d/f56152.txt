@@ -1,11 +1,12 @@
 @f56152|47.2|-3.3|fr|Le Palais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge Hi Belle-Île-En-Mer|ac||48|Haute Boulogne - Belle-Ile|56360||168|13n
-Hôtel Atlantique|h|2|32|Quai de l'acadie|56360||14y|14k
+Hôtel Atlantique|h|2|32|Quai de l'acadie|56360||14y|14k|
 Hôtel de Bretagne|h|2|23|Quai de l'Acadie|56360||14y|14k
-Hôtel Vauban|h|2|22|1 RUE DES REMPARTS|56360||14l|14v
-Hôtel le Clos Fleuri|h|3|18|Bellevue, Route De Sauzon|56360||15t|111
-Hôtel le Saint Amant|h|2|13|14 avenue carnot|56360||14h|14b
-Hôtel le Corto Maltese|h|2|11|4 place de l'hôtel de ville|56360||14u|13u
+Hôtel Vauban|h|2|22|1 RUE DES REMPARTS|56360||14l|14v|
+Hôtel le Clos Fleuri|h|3|18|Bellevue, Route De Sauzon|56360||15t|111|
+Hôtel le Saint Amant|h|2|13|14 avenue carnot|56360||14h|14b|
+Hôtel le Corto Maltese|h|2|11|4 place de l'hôtel de ville|56360||14u|13u|
 L'acadien|h||11|Rue Joseph Le Brix 36|56360||150|13f|o
 Gîte d'étape de port Guen|ah||||56360||10d|15n|o
 Villa de Jade|mh||||56360||18y|13m|o
@@ -14,3 +15,16 @@ Camping Trion Guen|cp|2||Trion Guen|56360||10b|vr|m
 Camping de Bordénéo|cp|4||Lieu dit Bordénéo|56360||16y|10p|m
 Le Rocher|ap||||56360||14s|14m|mo
 Vvf Villages Club Intense Belle Île en Mer|vv|3||Port Collen|56360||10d|15n|m
+Slow Village Belle-Île|cp|3||194 Rosbocer|56360||14u|13w||dt
+Le Grand Hôtel de Bretagne|h|2||10 Quai de l'Acadie|56360||14u|14a||dt
+Camping Bordénéo|cp|4||Lieu dit Bordénéo|56360||14u|13w||dt
+Mirabel Catherine (Chalet 2 pers.)|mh|||96 Route de Borthélo|56360||13g|13q||dt
+Valin Arlette Chambre 1|mh|||172 Borgrouaguer|56360||14u|14a||dt
+Le Nid|mh|||Roserière 59 Impasse du Verger|56360||16o|126||dt
+La Minoterie - Chambre Port Guen avec kitchenette|mh|||Borgrouaguer 8 Impasse de l'abeille noire|56360||11o|11a||dt
+Les Chambres d'Hôtes de Bordustard-Chambre 1|mh|||281 rue des jonquilles Bordustard|56360||13r|wn||dt
+Aubertin Pierre-Paul|mh|||385 Terres Saint Michel|56360||113|120||dt
+A l'ombre d'un catalpa|mh|||340 Route de Borthélo|56360||12t|13i||dt
+Les Vagues|mh|||224 Chemin des buttes|56360||11w|x2||dt
+Ker Bihan Palais - Chambre d'hôtes|mh|||12 Rue Bihan|56360||14l|14p||dt
+Auberge de Jeunesse HI Belle-Ile-en-Mer|ac||||56360||14u|14a||dt

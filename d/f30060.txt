@@ -1,7 +1,10 @@
 @f30060|43.6|4.2|fr|Caissargues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotels Nîmes Caissargues|h|2|63|Centre d'activités EURO 2000|30132|||
 Hôtel Campanile Nîmes Sud Caissargues|h|3|45|61-69 chemin de la Carreirasse|30132||1k5|1in
 Les Aubuns Country Hôtel|h|3|23|Route de garons|30132||1ga|1gg
 Gîtes du Mas Antonin|mh||3|Rue Alphonse Daudet|30132||1hp|1e9|o
 Fasthotel - Nimes|h|||Avenue de la Vistrenque 2|30132||1ix|1ey|o
-Les Aubuns|h|||Route Départementale 442|30132||1bz|1lm|o
+Les Aubuns|h|3||Route Départementale 442|30132||1bz|1lm|o
+Les Aubuns ***|h|3||Route de Garons D442|30132||1c7|1lk||dt
+Hôtel Restaurant Campanile Nîmes Sud|h|3||Route d'Arles - RN 113 61-69 Chemin de la Carreirasse|30132||1kb|1k9||dt

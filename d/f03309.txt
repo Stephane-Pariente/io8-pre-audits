@@ -1,2 +1,6 @@
 @f03309|46.6|2.9|fr|Le Veurdre
-Hôtel le Pont Neuf|h|3|45|2 faubourg de lorette|03320||17m|12j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Pont Neuf|h|3|45|2 faubourg de lorette|03320||17m|12j|
+Camping municipal Saint-Mayeul|cp|2||Rue de Saint-Mayeul|03320||17x|11h||dt
+Gîte communal du pélerin de Saint Jacques|ac|||6 rue des Orfèvres|03320||17c|130||dt
+Lorette|mh|||Lorette|03320||17x|11z||dt

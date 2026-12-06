@@ -1,5 +1,13 @@
 @f64538|43.0|-1.4|fr|Uhart-Cize
-Le Refuge Orisson|ah||4|BP 12|64220||u8|18n|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Refuge Orisson|ac||4|BP 12|64220||u8|18n|o
 Albergue La Coquille Napoleón|ah||2||64220||15r|17m|o
 Orrison|ah|||Route Napoléon|64220||u8|18n|o
 Camping Narbaitz|cp|3||Route de Bayonne|64220||1a4|177|m
+SAS Joangi|mh|||Maison Joangi 48 route d'Arnéguy Monsieur Jean IDIART|64220||17e|15s||dt
+Maison d'hôtes Larraldia|mh|||Maison Larraldia Route d'Arnéguy - 50 chemin Xokoa|64220||175|15u||dt
+Madame Marie-Hélène LAFARGUE|mh|||Maison Fleurie 1 rue Mendi Bixta|64220||18e|17o||dt
+Hôtel Camou|h|||Route de Lasse|64220||19q|177||dt
+Madame Chantal CAMOU|mh|||Place du village|64220||19l|17d||dt
+Gite la coquille Napoléon|ac|||Route Napoléon|64220||156|17s||dt
+Mme ZAHLEN|mh|||58 lotissement Harria|64220||19b|16d||dt

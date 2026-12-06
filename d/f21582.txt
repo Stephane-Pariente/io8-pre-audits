@@ -1,7 +1,10 @@
 @f21582|46.8|4.5|fr|Santenay
-Villa Thermae|rt|3|49|Avenue des sources|21590||tp|1gj
-Hôtel l'Étape de Santenay|h|2|14|10 place du jet d'eau|21590||v1|1jj
-Hôtel Restaurant l'Ouillette|h|3|4|16 place du Jet d'Eau|21590||ux|1jm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Villa Thermae|rt|3|49|Avenue des sources|21590||tp|1gj|
+Hôtel l'Étape de Santenay|h|2|14|10 place du jet d'eau|21590||v1|1jj|
+Hôtel Restaurant l'Ouillette|h|3|4|16 place du Jet d'Eau|21590||ux|1jm|
 Chez Laurence|mh|||Grande Rue 38|21590||vf|1ix|o
 L'Ouilette|h||||21590||uw|1jn|o
 Camping de Santenay|cp|3||Avenue des Sources|21590||tp|1gj|m
+LA SOURCE AUX CÉPAGES - Privatisation 5 appartements|ac|||9 Rue Chauchien|21590||ur|1jb||dt
+Côté Vigne|mh|||44, grande rue SANTENAY|21590||vf|1iv||dt

@@ -1,11 +1,21 @@
 @f44187|47.0|-2.2|fr|Saint-Père-en-Retz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Manoir de l'Estunière|mh||1||44320||1rc|1b9|o
 Chambres d’hôtes L’Argoat|mh|||Route de la Raterie 1|44320||1li|11a|o
-Domaine de la Pinelais|mh||||44320||1z0|146|o
+Domaine de la Pinelais|ac||||44320||1z0|146|o
 Gîte Paysan de la Ferme de Sans Souci|mh||||44320||1ho|1h0|o
 Gîtes des Templiers|mh||||44320||1hm|1h6|o
 L'Abri'Côtier|mh||||44320||1lk|ty|o
 Le Grand Hôtel|h||||44320||1ln|177|o
 Maison d’Hotes|mh||||44320||1xd|14w|o
 Camping du Grand Fay|cp|3||Rue du grand fay|44320||1km|195|m
-Gîte de la Fontaine|ch||||44320||200|177|mo
+Gîte de la Fontaine|ch|2|||44320||200|177|mo
+LES PEUPLIERS|cp|1||18 Les Lardières|44320||1q4|of||dt
+LES MOUETTES|cp|1||La Tansorais|44320||1ow|hd||dt
+LA TANSORAIS|cp|||La Tansorais|44320||1p6|gp||dt
+L'IMPRÉVU|mh|2||1 Le Bois Clair|44320||1uh|1bd||dt
+2 LA CHARLETTE|mh|3||2 la Charlette|44320||1xe|14x||dt
+LES QUATRE VENTS|cp|||Les Quatre Vents|44320||1l2|vg||dt
+DOMAINE DE LA PINELAIS|ac|||La Pinelais|44320||1yl|14v||dt
+CHÂTEAU DE KERMOAREL|mh|||2 rue de Paimboeuf|44320||1lv|17g||dt
+LE MOTTAY GUESTHOUSE|mh|||3 Le Mottay|44320||1lh|z1||dt

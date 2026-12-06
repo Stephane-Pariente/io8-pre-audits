@@ -1,3 +1,8 @@
 @f86165|46.3|0.7|fr|Montmorillon
-Hôtel de France - Restaurant le Lucullus|h|2|36|4 boulevard de strasbourg|86500||yd|1b7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de France - Restaurant le Lucullus|h|2|36|4 boulevard de strasbourg|86500||yd|1b7|
 Camping de l'Allochon|cp|3||15 rue du Four|86500||yp|1ap|m
+Les Chambres de La Loge|mh|||13 La Loge Monteil|86500||118|176||dt
+Camping de l'Allochon|cp|3||31 avenue Fernand Tribot|86500||xf|1cr||dt
+L'Arbre d'Ange|mh|||17 rue Puits Chaussée|86500||z9|1ba||dt
+La Bicyclette Bleue|mh|||14 Rue Croix Blanche|86500||zp|1cg||dt

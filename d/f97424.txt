@@ -1,5 +1,52 @@
 @f97424|-21.3|55.3|fr|Cilaos
-Hôtel le Cilaos|h|4|47|40 E chemin des Trois Mares|97413||19k|1dw
-Hôtel Restaurant le Vieux Cep|h|3|47|44 rue Saint Louis|97413||19b|1bu
-Hôtel des Neiges|h|3|29|1 rue de la mare à joncs|97413||1a5|1ck
-Hotel Villa Kazuera|h|2|9|38 J rue saint louis|97413||192|1bs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cilaos|h|4|47|40 E chemin des Trois Mares|97413||19k|1dw|
+Hôtel Restaurant le Vieux Cep|h|3|47|44 rue Saint Louis|97413||19b|1bu|
+Hôtel des Neiges|h|3|29|1 rue de la mare à joncs|97413||1a5|1ck|
+Hotel Villa Kazuera|h|2|9|38 J rue saint louis|97413||192|1bs|
+Aloès (Les)|h|2||14, rue Saint-Louis|97413||18s|1b8||dt
+Grondin Annie|mh|||23 C, chemin Brûlé Marron|97413||17o|1c4||dt
+Gîte de l'Ilet|ac|2||27, chemin Terre Fine - Ilet à Cordes|97413||142|11v||dt
+Cabane du Raideur (La)|ac|||32, impasse Ethève|97413||19j|1d1||dt
+Chez Poudroux Anne-Marie|ac|||10, rue Saint-Louis|97413||18t|1b6||dt
+Tsilaosa (Le)|h|4||21, rue du Père Boiteau|97413||19k|1b8||dt
+Bois Rouge (Le)|mh|||2, route des Sources|97413||1aw|1c2||dt
+Gîte de la Chapelle|ac|||16 rue de la Chapelle|97413||19l|1at||dt
+Sentier des Sources (Le)|ac|||5 bis, chemin Saûl|97413||19n|1ik||dt
+Gîte Nassibou|ac|||19, route de Bras Sec|97413||1b4|1d6||dt
+Calbanon (Le)|ac|||1, rue des Thermes|97413||1ae|1cm||dt
+Mimosas (Les)|ac|||29, chemin Saül - Bras Sec|97413||17t|1gn||dt
+Vieux Pressoir (Le)|mh|||40, chemin Saül - Bras Sec|97413||18p|1h5||dt
+Tapacala (Le)|mh|||2 C, chemin des Orangers|97413||17p|11i||dt
+Petit Randonneur (Le)|h|||61, rue du Père Boiteau|97413||1ai|1bs||dt
+Portes du Taïbit (Les)|ac|||7 RD 242|97413||1cd|17v||dt
+Carillon (Le)|ac|||1, route des Thermes|97413||1an|1bm||dt
+Hôtel du Cirque|h|||27, rue du Père Boiteau|97413||19o|1ba||dt
+Doris|mh|||3 C, chemin de la Ravine|97413||17w|1h1||dt
+Galabert Jaune|mh|||11 bis, rue des Platanes|97413||1ag|1cw||dt
+Roche Merveilleuse (La)|ac|||1, rue des Platanes|97413||1am|1cg||dt
+Refuge M.A.M Anawim|ac|||31 bis, route de Bras Sec|97413||1b0|1ic||dt
+Cryptoméria (Le)|ac|||21, route de Bras Sec|97413||1b5|1da||dt
+Gîte du Pavillon|ac|||100 RN 5 - Route de Cilaos|97413||ue|15d||dt
+Chez Paul et Lydie|mh|||4 impasse Pierre Grondin - Apt 1|97413||161|1ae||dt
+Villa Soalic (La)|mh|||51 A rue des Trois Mares|97413||18m|1cq||dt
+Au P'tit Bout du Monde|mh|||18 bis, chemin Terre Fine - Ilet à Cordes|97413||14h|117||dt
+Domaine Papangue|mh|||3, Sentier du Brulé - Palmiste Rouge|97413||125|1d1||dt
+Calou Pilon (Le)|mh|||9, rue Victorine Sery|97413||19q|1c4||dt
+Case Bleue (La)|ac|||15 rue Alsace Corré|97413||19c|1bl||dt
+Bassin Bleu (Le)|mh|||6 bis, rue de la Vigne - Bras Sec|97413||18f|1gf||dt
+Ti Case Lontan|ac|||9, rue Alsace Corre|97413||19k|1bi||dt
+Case Nyala|mh|||8, ruelle des Lianes|97413||1a0|1aw||dt
+Pavière (La)|mh|||91 bis, Route Nationale 5 - Bas de Village|97413||182|1ar||dt
+Calumets (Les)|mh|||30, chemin Saül - Bras Sec|97413||19i|1he||dt
+Nid du Paille en Queue (Le)|ac|||1, Passage du Tourneur|97413||18x|1aq||dt
+Clair de Lune|ac|||10, rue Winceslas Rivière|97413||1aa|1c6||dt
+Tadjourah (Le)|mh|||10, chemin Cryptoméria|97413||19r|1h2||dt
+Au Petit Coin Charmant|mh|||13, chemin Terre Fine - Ilet à Cordes|97413||14h|125||dt
+Gîte des Cascades (Le)|ac|||3 C, chemin Säul - Bras Sec|97413||19o|1il||dt
+Petite Fleur de Lentilles|mh|||4 bis, chemin Paradis - Mare Sèche|97413||160|1ab||dt
+Chez Régine|mh|||3, rue Mare à Joncs|97413||1a4|1cp||dt
+Otroiza|h|||3 A, rue du Père Boiteau|97413||19r|1bb||dt
+Refuge de la Caverne Dufour (Piton des Neiges)|ac|||Piton des Neiges|97413||1gu|1ij||dt
+Camping chez Julien|cp|||27, chemin Brûlé Marron|97413||17o|1bz||dt
+Au coeur du Paradis|mh|||12 chemin Matarum|97413||1ap|1da||dt

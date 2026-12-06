@@ -1,3 +1,7 @@
 @f61269|48.7|-0.6|fr|Ménil-Hubert-sur-Orne
-Gîtes de La Valette|mh||||61430||17a|1ga|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîtes de La Valette|ac||||61430||17a|1ga|o
 Camping de la Rouvre|cp|2||Lieu-Dit Le bas de Rouvrou|61430||16b|1f7|m
+Camping de la Rouvre|cp|2||8 chemin du cul de Rouvre|61430||13r|1jz||dt
+Chambre d'Hôtes Les Tisserands|mh|||7 La Vieille Rue Lieu-dit Rouvrou|61430||13g|1ji||dt
+La Petite Oie|mh|||6 Venelle des Tisserands|61430||13e|1jh||dt

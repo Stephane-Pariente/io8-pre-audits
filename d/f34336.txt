@@ -1,6 +1,7 @@
 @f34336|43.2|3.1|fr|Villeneuve-lès-Béziers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Pavillon|h|3|75|La Montagnette|34420||10f|1fx
-Hôtel Première Classe Béziers Villeneuve-Lès-Béziers|h|1|72|1 rue de l'Acropole|34420||117|1cw
+Hôtel Première Classe Béziers Villeneuve-Lès-Béziers|h|1|72|1 rue de l'Acropole|34420||117|1cw|
 Hôtel B&B Béziers|h|2|60|Rue de l'Acropole|34420||119|1cs
 Hôtel ibis Budget Béziers Est Méditerranée|h|2|42|4 rue Actipolis|34420||10u|1d6
 B&B Hôtel|h|||Parc actipolis|34420||116|1co|o
@@ -10,3 +11,9 @@ La Chamberte|mh|||Rue de la Source 10|34420||vf|1ei|o
 P'tit Dej Hôtel Beziers|h||||34420||zz|1g7|o
 Péniche Durandal|mh||||34420||y4|19i|o
 Camping les Berges du Canal|cp|4||Promenade des vernets|34420||wn|1eh|m
+HÔTEL B&B BÉZIERS|h|2||Rue de l'Acropole|34420||11a|1ck||dt
+CAMPING LES BERGES DU CANAL|cp|4||Promenade des Vernets|34420||wf|1fc||dt
+THE ORIGINALS CITY HÔTEL LE PAVILLON|h|3||La Montagnette 6623 avenue des Clapies|34420||106|1g3||dt
+CITOTEL HÔTEL LAS CIGALAS|h|||28 boulevard Gambetta|34420||vu|1ei||dt
+THE ORIGINALS ACCESSHOTEL BÉZIERS EST|h|||6 avenue des Colombes Parc de la Montagnette|34420||zx|1fv||dt
+HÔTEL-RESTAURANT LES ENFANTS TERRIBLES|h|||28 boulevard de la république|34420||w5|1e7||dt

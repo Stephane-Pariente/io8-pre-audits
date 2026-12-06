@@ -1,4 +1,6 @@
 @f97230|14.6|-61.1|fr|La Trinité
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Résidence Océane|h|3|24|Rue du surf|97220||1ap|1jk
 Hôtel le Manguier|h|2|21|LOTISSEMENT MORNE PAVILLON|97220||179|1h4
-Hôtel French Coco|h|4|17|33 Rue de la distillerie, tartane|97220||18l|1gg
+Hôtel French Coco|h|4|17|33 Rue de la distillerie, tartane|97220||18l|1gg|
+LE DOMAINE SAINT-AUBIN|h|||Petite Rivière-Salée|97220||100|11c||dt

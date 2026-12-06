@@ -1,4 +1,6 @@
 @f14243|49.3|0.1|fr|Équemauville
-Hôtel la Ferme de la Grande Cour|h|2|16|185 Chemin des Bruyères|14600||xp|ww
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Ferme de la Grande Cour|h|2|16|185 Chemin des Bruyères|14600||xp|ww|
 Adonis - Les hauts de Honfleur|h||||14600||nt|tc|o
 Camping la Briquerie|cp|5||Route de Trouville|14600||qw|sc|m
+Domaine de la Briquerie|cp|5||300, Route de Trouville|14600||qy|tu||dt

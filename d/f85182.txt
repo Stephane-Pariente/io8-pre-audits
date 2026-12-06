@@ -1,7 +1,19 @@
 @f85182|46.6|-1.0|fr|Pouzauges
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge de la Bruyère|h|3|27|18 rue du Docteur Barbanneau|85700||1f5|1a3
 Le Petit Moulin|mh||2|Route des Charrières 12|85700||1fa|10q|o
 Gîtes La Belle époque|mh|||Les grassières 2|85700||1a0|1c8|o
 La Chouannerie|mh|||Rue Alphonse Delavaud 12|85700||1ev|1ag|o
 Le Domaine de la Libaudière|mh||||85700||1jh|1ko|o
 Camping Lac de Pouzauges|cp|3||L'Espérance|85700||||m
+Camping du Lac de Pouzauges|pr|3||L'Espérance 39 Route du Val Rétif|85700||1eh|14q||dt
+Hôtel-Restaurant La Bruyère|h|3||18 rue du Docteur Barbanneau|85700||1f4|1a2||dt
+Chambres d'hôtes Aumônerie du Prieuré|mh|||19 Rue de l'Aumônerie|85700||1e2|19m||dt
+Chambres d'hôtes La Libaudière|mh|||La Libaudière|85700||1je|1ks||dt
+Camping La Libaudière|cp|||La Libaudière|85700||1jb|1l3||dt
+CHAMBRE D'HÔTES FORTIN ANITA ET GUY|mh|||20 avenue de la grande versaine|85700||1da|1b6||dt
+Maison Familiale Rurale - Bellevue|ac|||44 Chemin des Puys BP 50262|85700||1ei|1cg||dt
+Chambres d'hôtes Domaine de Frely|mh|||Frély|85700||16q|xf||dt
+Hôtel Auberge de la Coudre|h|||La Coudre|85700||1i5|162||dt
+CHAMBRE D'HÔTES ESSEUL CHANTAL|mh|||17 Rue le Nôtre|85700||1cs|197||dt
+CHAMBRE HÔTES GANDRILLON MARIE-LINE|mh|||6 Rue Charles Largeteau|85700||1d2|17d||dt

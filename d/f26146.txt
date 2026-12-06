@@ -1,8 +1,16 @@
 @f26146|44.3|4.7|fr|Grignan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Logis Hotel la Bastide de Grignan|h|4|22|Contact@labastidedegrignan.com|26230|||
-Hôtel l'Instant Sévigné|h|3|17|1 place Castellane|26230||x9|1me
-Hôtel le Clair de la Plume|h|4|16|2 Place du Mail|26230||x7|1ll
+Hôtel l'Instant Sévigné|h|3|17|1 place Castellane|26230||x9|1me|
+Hôtel le Clair de la Plume|h|4|16|2 Place du Mail|26230||x7|1ll|
 Hôtel la Ferme Chapouton|h|4|13|200 route de Montelimar|26230||x0|1j0
 Le Grand Cordy|mh||||26230||xr|1bh|o
 Camping les Truffières|cp|3||1100 chemin Bellevue d'Air|26230||v7|1i3|m
 La close de la Tuiliere|ap||||26230||wl|1t3|mo
+Hôtel la Bastide de Grignan|h|4||Route de Montélimar 165 chemin de Bessas|26230||xl|1ik||dt
+Hôtel Ferme Chapouton|h|4||45 rue du Grand Faubourg|26230||xe|1ke||dt
+Camping Flower les Truffières|cp|3||RD 71 1275 chemin Belle Vue d'Air|26230||v0|1h5||dt
+Camping du Château|cp|||5 avenue de Grillon|26230||wg|1m8||dt
+Domaine de Montine -  Chambres de Charme|h|||BP 5 Hameau de la Grande Tuilière|26230||wv|1t1||dt
+La Fenière|mh|||7 rue du Grand Faubourg|26230||xb|1lp||dt
+Domaine de l'Héritage|mh|||800 route de Taulignan|26230||10e|1q0||dt

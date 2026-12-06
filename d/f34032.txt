@@ -1,19 +1,20 @@
 @f34032|43.2|3.1|fr|Béziers
-Résidence Zénitude Béziers Centre|rt|3|137|9 rue Jean d'Alembert|34500||148|xz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Zénitude Béziers Centre|rt|3|137|9 rue Jean d'Alembert|34500||148|xz|
 Hôtel ibis Béziers Est Méditérranée|h|3|106|Avenue du Viguier|34500||10v|19i
 Résidence le Fonsérane|rt|3|88|190 rue des Christols|34500||10p|16o
 Hôtel ibis Styles Béziers|h|3|77|33 avenue Saint-Saëns|34500||13s|yh
-Sche Hotel F1 Beziers Est|h|1|77|37 AVENUE DE LA VOIE DOMITIENNE|34500||153|14p
+Sche Hotel F1 Beziers Est|h|1|77|37 AVENUE DE LA VOIE DOMITIENNE|34500||153|14p|
 Hôtel Campanile Beziers|h|3|53|2 rue de l'acropole, Parc Actipolis|34500|||
-Hôtel la Prison|h|3|50|1 place des Albigeois|34500||13b|ue
-Sarl H2r - Hotel Imperator|h|3|38|28 Allées Paul Riquet|34500||13p|wb
-Hôtel In Situ Béziers|h|4|24|67 avenue du 22 Août 1944|34500||13w|y3
+Hôtel la Prison|h|3|50|1 place des Albigeois|34500||13b|ue|
+Sarl H2r - Hotel Imperator|h|3|38|28 Allées Paul Riquet|34500||13p|wb|
+Hôtel In Situ Béziers|h|4|24|67 avenue du 22 Août 1944|34500||13w|y3|
 Hôtel Kyriad Direct Béziers Centre|h|2|20|22 place Jean Jaurès|34500||13e|wa
 Hôtel le Xix|h|3|11|19 place Jean Jaurès|34500||13e|wa
-L'hôtel Particulier Béziers|h|4|9|65 bis avenue du 22 Août 1944|34500||13x|y0
-La Villa Guy & Spa|h||5|Rue verdi 2|34500||13p|yr|o
+L'hôtel Particulier Béziers|h|4|9|65 bis avenue du 22 Août 1944|34500||13x|y0|
+La Villa Guy & Spa|mh||5|Rue verdi 2|34500||13p|yr|o
 Concorde|h|2||Rue Solferino 7|34500||13y|wo|o
-Gite Lauriers Roses|mh||||34500||1fy|156|o
+Gite Lauriers Roses|ap|3|||34500||1fy|156|o
 Gîte Bon Camino|mh||||34500||12t|va|o
 Hôtel Alma Unic|h|2||Rue Guilhemon 41|34500||13n|x4|o
 Hôtel Althéa|h|2|||34500||12l|1bs|o
@@ -32,3 +33,21 @@ Maison Debes|ah||||34500||14k|xn|o
 Rêver à Béziers centre et gare|ah|||Rue des Anciennes Arènes 20|34500||12n|vt|o
 domaine maillaguettes|mh|||Chemin Rural 157|34500||103|tx|o
 Beziersapart|ap||2|26|34500||132|vy|mo
+IBIS STYLES BÉZIERS CENTRE|h|3||33 avenue Saint Saëns|34500||13n|xh||dt
+HÔTEL IBIS BÉZIERS EST MÉDITERRANÉE|h|3||Avenue du Viguier|34500||11b|1dk||dt
+HÔTEL LE XIX|h|3||19 place Jean Jaurès|34500||138|w1||dt
+HÔTEL CITADELLE BÉZIERS|h|2||22 boulevard Jean Jaurès|34500||13b|w0||dt
+TERITORIA LA VILLA GUY & SPA|h|||2 Rue Giuseppe Verdi|34500||15o|15o||dt
+MAISON JULLIAN|mh|||1 chemin de halage du Port Neuf|34500||114|xv||dt
+CHAMBRES D'HÔTES À BÉZIERS AVEC PISCINE - HÉRAULT|mh|||33 rue arsène d'arsonval|34500||164|w9||dt
+CAMPING CLAIRAC|cp|||Allée de Clairac Route de Bessan (D28) Route de Pézenas (N9)|34500||196|1om||dt
+LES CHAMBRES DE MON P'TIT MAS|mh|||175 Chemin Rural 68 Du Ruisseau de Montimas|34500||17c|1ij||dt
+VILLA KUMQUATS - CHAMBRE MUSICA|mh|||16 Avenue Enseigne Albertini|34500||14h|yu||dt
+RÉSIDENCE LE VILLAGE D'OC|h|||Route de Bessan Golf Saint Thomas|34500||1cb|1tf||dt
+LCT HAPPY HOLIDAY RÉSIDENCE LES BERGES DU CANAL|h|||Route de Narbonne 2030 voie communale n°13 Lieu-dit La Gourgasse|34500||yt|p6||dt
+VILLA MEYER|mh|||15bis Boulevard de la Liberté|34500||13c|xw||dt
+GÎTE BON CAMINO DES PÉLERINS|ac|||38 Route de Sérignan|34500||11g|uk||dt
+CHÂTEAU DE RAISSAC|mh|||Route de Murviel "CHATEAU DE RAISSAC" sur GPS|34500||195|om||dt
+CASA ESPERRANTO - CHAMBRE VUE FORÊT|mh|||45 rue de Saint Andrews|34500||1d4|1sw||dt
+CASA ESPERRANTO - CHAMBRE RDC|mh|||45 rue de Saint Andrews|34500||1d4|1sw||dt
+EMERAUDE -|mh|||14 rue Marcel Pagnol|34500||18r|yc||dt

@@ -1,4 +1,5 @@
 @f74294|45.9|6.5|fr|Verchaix
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Mont Buet - Bed & Breakfast|mh||||74440||1gn|1dp|o
 Appartement touristique (nom non renseigné)|ap|||Rue de la Gare 190|74440||1gz|1ct|mo
 Appartement touristique (nom non renseigné)|ap|||Rue de la Gare 194|74440||1h3|1cw|mo
@@ -7,3 +8,4 @@ Chalet Latitude|ch|||Route des Lanches 9|74440||1il|1cm|mo
 Hôtel (nom non renseigné)|h|||Rue de l'École 99|74440||1ih|1cm|mo
 La Rioule|ch|||Rue Yvon Denambride 60|74440||1h9|1bw|mo
 Lizoé|ch|||Rue Yvon Denambride 44|74440||1h9|1bt|mo
+Camping Municipal Lac et Montagnes|cp|2||Vers la Gare|74440||1gl|1dh||dt

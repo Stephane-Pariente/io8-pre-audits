@@ -1,4 +1,6 @@
 @f73255|45.2|6.1|fr|Sainte-Marie-de-Cuines
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Saint-Jean-De-Maurienne|h|2|60|Route des Grands Prés|73130||13l|1j9
 B&B Hôtel|h|2|||73130||14t|1k7|o
-Le Grand Chatelard|h||||73130||12l|1k0|o
+Le Grand Chatelard|h|3|||73130||12l|1k0|o
+B&B Hôtel Saint Jean de Maurienne|h|2||Route des Grands Prés|73130||14t|1k8||dt

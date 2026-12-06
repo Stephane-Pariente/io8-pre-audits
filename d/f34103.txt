@@ -1,5 +1,8 @@
 @f34103|43.4|3.2|fr|Fontès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Appartement touristique (nom non renseigné)|ap||||34320||134|1dq|mo
 Camping les Clairettes|cp|3||Route de Péret|34320||16q|1my|m
 Camping l’Évasion|cp|4||Route de Cabrières|34320||14w|1dz|m
-Villa Pignes et Lucques|ch|||Avenue Frédéric Mistral|34320||13b|1cm|mo
+Villa Pignes et Lucques|ch|4||Avenue Frédéric Mistral|34320||13b|1cm|mo
+CAMPING LES CLAIRETTES|cp|3||Route de Péret D 128|34320||14g|1oi||dt
+LE MOULIN D'ANQUET|ac|||Route de Lézignan-la-cèbe|34320||qq|1tc||dt

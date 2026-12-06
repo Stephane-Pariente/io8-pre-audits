@@ -1,6 +1,10 @@
 @f03013|46.4|3.2|fr|Avermes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Moulins Avermes|h|3|68|ZAC des Portes de l'Allier|03000|||
 Hôtel Campanile Moulins Avermes|h|3|47|29 ROUTE DE PARIS|03000||1ed|xg
 Brit Moulins Essentiel Moulins|h|2|46|Zone Commerciale Avermes Cap Nord|03000|||
-B&B Hôtel Moulins Avermes 3 étoiles|h|||Rue des Portes de l'Allier|03000||1gu|xp|o
+B&B Hôtel Moulins Avermes 3 étoiles|h|3||Rue des Portes de l'Allier|03000||1gu|xp|o
 Première Classe Avermes|h||||03000||1e5|y2|o
+Hôtel Campanile Nature|h|3||Champfeu 29/31 route de Paris|03000||1e8|xh||dt
+Brit Hôtel Essentiel Moulins Avermes|h|2||Zone commerciale Avermes Cap nord - La Couasse|03000||1mz|qj||dt
+Hôtel et Résidence|h|||24 route de Paris|03000||1e8|xg||dt

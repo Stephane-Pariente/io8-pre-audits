@@ -1,5 +1,8 @@
 @f34039|43.3|3.5|fr|Bouzigues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Côte Bleue|h|3|30|Avenue Louis Tudesq|34140||156|16k
-Hôtel à la Voile Blanche|h|3|8|1 avenue Louis TUDESQ|34140||14r|184
+Hôtel à la Voile Blanche|h|3|8|1 avenue Louis TUDESQ|34140||14r|184|
 Camping Beau Rivage|cp|4||Route départementale 613|34140||15x|15b|m
 Camping Lou Labech|cp|3||Rue du Stade|34140||15u|19t|m
+MOTEL LA COTE BLEUE|h|3||Avenue Louis Tudesq|34140||154|15j||dt
+DOMAINE LOU LABECH|cp|3||Chemin du Stade|34140||15l|17d||dt

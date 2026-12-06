@@ -1,12 +1,18 @@
 @f39013|46.8|5.6|fr|Arbois
-Hôtel des Cépages|h|3|32|5 route de Villette les Arbois|39600||v7|1ay
-Hôtel des Messageries|h|3|18|2 rue de Courcelles|39600||t1|1bk
-Hôtel les Caudalies|h|3|9|20 avenue Pasteur|39600||tx|1b3
-Hôtel le Clos Alice|h|5|5|4 ROUTE DE BESANCON|39600||ub|1b7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Cépages|h|3|32|5 route de Villette les Arbois|39600||v7|1ay|
+Hôtel des Messageries|h|3|18|2 rue de Courcelles|39600||t1|1bk|
+Hôtel les Caudalies|h|3|9|20 avenue Pasteur|39600||tx|1b3|
+Hôtel le Clos Alice|h|5|5|4 ROUTE DE BESANCON|39600||ub|1b7|
 Le Comptoir du Voyageur|h||4|Place de la Liberté 27-29|39600||sm|1c5|o
 Carmel 1643|h|||Rue de l'Hôtel de Ville 9|39600||sj|1by|o
 Chez Inès|mh||||39600||s3|1dr|o
 Le 35 / 37|mh|||Rue de Courcelles 35|39600||ta|1b8|o
 Camping au Cœur des Vignes|cp|3||5 rue de la Piscine|39600||st|1fx|m
 La Cave de la Reine Jeanne|ap||||39600||sa|1c8|mo
-Moulin de Cesy|ap||||39600||rq|1eq|mo
+Moulin de Cesy|ap|3|||39600||rq|1eq|mo
+Longue vue en Arbois|mh|||5 Rue des Olivettes|39600||s7|1ee||dt
+La Closerie des Capucines|mh|||7 rue de Bourgogne|39600||sc|1c8||dt
+Le Clos des Rosiers|mh|||9 Rue de Bourgogne|39600||sc|1c7||dt
+Le Domaine de Berthe - Chez Joséphine|mh|||37 Rue de Courcelles|39600||tb|1ba||dt
+Les hauts d'Arbois|mh|||17 chemin Vinetier|39600||tp|1eb||dt

@@ -1,14 +1,15 @@
 @f13056|43.2|4.9|fr|Martigues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Martigues Centre|h|3|83|Rond point de l'Hôtel de Ville|13500||1jm|15n
-Hôtel Golden Tulip Martigues Provence|h|4|72|12 Avenue Jose Nobre|13500||1jh|12z
-Hôtel Kyriad Direct Martigues|h|2|60|24 allée des bruyères|13500||1m7|z5
+Hôtel Golden Tulip Martigues Provence|h|4|72|12 Avenue Jose Nobre|13500||1jh|12z|
+Hôtel Kyriad Direct Martigues|h|2|60|24 allée des bruyères|13500||1m7|z5|
 Hôtel Saint Roch|h|3|57|Avenue Georges Braque|13500||1lx|148
 Hôtel Première Classe Marseille Ouest Martigues|h|1|50|ZAC de Croix Sainte|13500|||
 Résidence Goélia Cap Bleu|rt|3|48|Quartier les arnettes|13500||10g|12j
 Hôtel Kyriad Direct Marseille Ouest Martigues|h|3|42|12 boulevard de Tholon|13500||1p6|178
-Hôtel Kyriad Marseille Ouest Martigues|h|3|40|47 avenue José Nobre|13500||1j4|11f
-Hôtel la Villa Martegale|h|3|33|Avenue Jean Paul Marat|13500||1s2|14e
-Clair Hôtel|h|3|31|57 boulevard Marcel Cachin|13500||1jd|171
+Hôtel Kyriad Marseille Ouest Martigues|h|3|40|47 avenue José Nobre|13500||1j4|11f|
+Hôtel la Villa Martegale|h|3|33|Avenue Jean Paul Marat|13500||1s2|14e|
+Clair Hôtel|h|3|31|57 boulevard Marcel Cachin|13500||1jd|171|
 Camping Caravaning Marius|cp|3||7 route de la Saulce|13500||11e|1b1|m
 Camping Lou Cigalon|cp|3||Chemin des tamaris|13500||107|1dz|m
 Camping Pascalounet|cp|3||Route de la Saulce|13500||11e|1b1|m
@@ -20,3 +21,20 @@ Camping les Tamaris|cp|3||4 Chemin des Tamaris|13500||107|1dz|m
 Odesia Vacances le Pescadou|vv|2||Chemin de Verdon|13500||117|15r|m
 Parc Résidentiel de Loisirs l'Hippocampe les Chalets de la Mer|pr|4||Rue de la Tramontane|13500||10p|137|m
 Village de Vacances la Bastide des Joncas|vv|1||7 chemin du Petit Mas|13500||11e|16u|m
+Camping L'Arquet|cp|4||La Couronne Chemin de la Batterie|13500||10c|17f||dt
+Ibis Martigues centre|h|3||Ferrières Avenue Louis Sammut Rond-point de l'Hôtel de Ville|13500||1l9|153||dt
+Camping Marius|cp|3||La Couronne 7 route de la Saulce|13500||11i|1a7||dt
+Campanile Nature - Martigues|h|3||Ferrières 12 boulevard de Tholon ZAC de Canto Perdrix|13500||1p8|173||dt
+Le Mas|cp|4||La Couronne Plage de Sainte Croix|13500||10o|1c6||dt
+Résidence Goélia CAP BLEU|vv|3||Carro Boulevard de la Vigie Quartier les Arnettes|13500||11c|12a||dt
+Hôtel Première Classe|h|1||Zac de Croix Sainte Chemin du stade de Croix Sainte|13500||1me|zt||dt
+Le Pescadou Odésia Vacances|vv|2||Chemin du Verdon La Couronne-plage|13500||10u|15a||dt
+Villa Fiora|mh|||La Couronne Vallon de Leurre - Chemin des Roubauds|13500||136|16t||dt
+Hôtel 5|h|||Ferrières 37 boulevard du 14 Juillet|13500||1lz|174||dt
+Zibeth|mh|||51 Avenue des Esperelles|13500||1hk|1a1||dt
+Chez Manou|mh|||La Couronne 5 Chemin de la batterie|13500||114|17f||dt
+Villa Marianik|mh|||La Couronne 15 rue de la bergerie|13500||12k|17i||dt
+Le hameau de la mer|mh|||La Couronne 9 ter rue Jean Henri Fabre|13500||13f|177||dt
+B et D - Chambres d'hôtes|mh|||La Couronne 2 Impasse Des chênes|13500||12z|18l||dt
+La bergerie à la mer|mh|||Carro Chemin des Clapiers|13500||11i|150||dt
+Harmonie Terre Mer|mh|||Calanque Ponteau Port Traverse de la jetée du port|13500||1b2|uy||dt

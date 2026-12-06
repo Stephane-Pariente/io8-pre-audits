@@ -1,16 +1,17 @@
 @f74143|45.7|6.6|fr|Les Houches
-Rockypop Hôtel|h|3|148|1476 Avenue des Alpages|74310||1is|1nt
-Résidence Mgm les Chalets d'Elena les Houches|rt|4|49|152 Rue de l'Essert|74310||1gn|1hx
-ibis Styles les Houches Chamonix|h|3|48|333 RUE DE L'ESSERT|74310||1gk|1ha
-Chalet Hôtel les Campanules|h|2|43|450 route de Coupeau|74310||1j0|1jl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Rockypop Hôtel|h|3|148|1476 Avenue des Alpages|74310||1is|1nt|
+Résidence Mgm les Chalets d'Elena les Houches|rt|4|49|152 Rue de l'Essert|74310||1gn|1hx|
+ibis Styles les Houches Chamonix|h|3|48|333 RUE DE L'ESSERT|74310||1gk|1ha|
+Chalet Hôtel les Campanules|h|2|43|450 route de Coupeau|74310||1j0|1jl|
 Hôtel du Bois|h|3|43|475 Avenue des alpages|74310||1i6|1kk
-Cgh Résidences & Spas le Hameau de Pierre Blanche|rt|5|38|393 Allée des Diligences|74310||1j0|1dr
+Cgh Résidences & Spas le Hameau de Pierre Blanche|rt|5|38|393 Allée des Diligences|74310||1j0|1dr|
 Hôtel la Fontaine|h|3|23|161 Chemin de la Fontaine|74310||1nx|1a6
-Hôtel le Saint Antoine|h|3|19|7 route Napoléon|74310||1if|1l5
+Hôtel le Saint Antoine|h|3|19|7 route Napoléon|74310||1if|1l5|
 Auberge du Montagny|h|3|8|490 Route du Pont|74310||1hn|1ob
 Chalet Mountain Vibes B&B|mh||4|Chemin des Meytans 118|74310||1ho|1by|o
 Chalet Pink|mh|||Route de Vaudagne 149|74310||1ip|1cf|o
-Gite Michel Fagot|mh||||74310||1gv|1iz|o
+Gite Michel Fagot|ac||||74310||1gv|1iz|o
 Hôtel Chris-Tal|h|3||Avenue des Alpages 242|74310||1hw|1jt|o
 Blueberry|ch|||Chemin de la Ravan Lire 17|74310||1i2|1ck|mo
 Camping Bellevue|cp|1||135 Route du Nant-Jorland|74310||1h6|1ga|m
@@ -18,3 +19,10 @@ Chalet Les Méandres|ch|||Route de Coupeau 1474|74310||1jq|1jd|mo
 Chalet Marmottes|ch||||74310||1lc|1ok|mo
 Chalet Tontine|ch|||Route du Pont 238a|74310||1i4|1np|mo
 Hameau des Glaciers|ch|||Route du Cottage 75|74310||1ig|1p3|mo
+Le Montagny|h|3||490 rte du Pont|74310||1h8|1og||dt
+Chalet Hôtel du Bois|h|3||La Griaz 475 av des Alpages|74310||1hy|1k7||dt
+Fontaine du Mont-Blanc Hotel & Spa|h|3||lieu-dit la Fontaine 161 chemin de la fontaine|74310||1np|1b3||dt
+Gîte Les Méandres - Tupilak|ac|||1474 rte de Coupeau|74310||1jq|1jd||dt
+Chalet de Montvauthier|vv|||1219 rte de Montvauthier|74310||1s3|1cc||dt
+Le Cottage|vv|||88 r du Cottage|74310||1id|1pi||dt
+Chambre d'hôte le Lynx|mh|||3028 Route de Coupeau|74310||1kz|1iv||dt

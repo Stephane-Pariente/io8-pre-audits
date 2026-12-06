@@ -1,5 +1,6 @@
 @f33236|44.5|-1.4|fr|Lège-Cap-Ferret
-Résidence le Domaine du Ferret Balnéo & Spa|rt|4|96|40 avenue de Caperan|33950||1yr|1n3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Domaine du Ferret Balnéo & Spa|rt|4|96|40 avenue de Caperan|33950||1yr|1n3|
 Hôtel Villa Colette|h|5|28|39 boulevard de la plage|33970||14e|16q
 Hôtel Côté Sable|h|4|15|37 boulevard de la Plage|33970||14e|16q
 Hotel des Dunes|h|4|13|119 AVENUE DE BORDEAUX|33950||1pk|1gt
@@ -32,3 +33,29 @@ Hôtel (nom non renseigné)|h|3||Avenue de Bordeaux 119|33970||14i|14e|mo
 Iconic House Le Coeur du Ferret|ap|||Allée de la Pointe 12|33970||12d|157|mo
 Villa Les Zines|ap||||33970||17n|17c|mo
 Vvf Villages Club Intense le Cap Ferret à Lège-Cap-Ferret|vv|4||Avenue Edouard Branly|33950||1xs|1nx|m
+La Maison du Bassin|h|||Cap Ferret 5 rue des Pionniers|33970||143|16h||dt
+Camping Siblu Villages Les Embruns|cp|4||Avenue Edouard Branly Claouey|33950||1y1|1me||dt
+VVF Club Intense Le Cap Ferret|vv|4||Avenue Edouard Branly Claouey|33950||1y5|1nj||dt
+Camping Sandaya Le Truc Vert|cp|4||Truc Vert Route forestière du Truc Vert|33950||1mo|16z||dt
+Hôtel Côté Sable|h|4||Cap Ferret 37 boulevard de la Plage|33970||16a|17m||dt
+Camping Brémontier|cp|1||Lège Le Grand Crohot Océan|33950||2as|1cg||dt
+Hôtel des Dunes|h|4||Cap Ferret 119 avenue de Bordeaux|33970||14i|14f||dt
+Villa Colette|h|5||Cap Ferret 39 boulevard de la Plage|33970||169|17g||dt
+Kaze Océan|vv|3||Cap Ferret 42 avenue de l'Océan|33970||174|16c||dt
+Maison de Lège|mh|||Lège 48 route d'Ignac|33950||27d|1xd||dt
+La Cabane de Pomme de Pin|mh|||Cap Ferret 3 rue de la Brise|33970||12e|16i||dt
+Résidence le Sporting|vv|||La Vigne 48 avenue de la Vigne|33970||1bz|183||dt
+Villa Seabird|mh|||Cap Ferret Allée des Bambous|33970||192|175||dt
+Yours, Alfred Hôtels Cap Ferret|h|||Cap Ferret 32-34 avenue de l'Océan|33970||17d|173||dt
+Ferret Vigne|mh|||La Vigne 11 avenue du Muscat|33970||1bb|17l||dt
+Hôtel le Sporting|h|||Cap Ferret 48 avenue de la Vigne|33970||19n|17n||dt
+L'Océane|mh|||Cap Ferret 62 bis avenue de l'océan|33970||171|15e||dt
+Le Chant des Pins|mh|||Cap Ferret 68 rue des Goëlands|33970||143|15i||dt
+La Villa Mogador|mh|||Petit Piquey 22 allée Calypso|33950||1pp|1ej||dt
+La Cabane du Ferret|mh|||Lège Route d'Ignac Le Bosquet d’Ignac|33950||27b|1xj||dt
+Hôtel de la Plage|h|||L'Herbe 1 avenue de L'Herbe|33950||1h6|1af||dt
+Villa la Caravelle|mh|||Piraillan 9 allée de la Chapelle|33950||1lb|1b1||dt
+Les Suites du Ferret|vv|||La Vigne 36 avenue de la Vigne|33970||1cg|17w||dt
+Villa Aïtama|vv|||Le Canon 171 route du Cap Ferret|33950||1kw|1c7||dt
+Cap Sittelle|mh|||Cap Ferret 11 impasse des Sittelles|33970||180|17l||dt
+Les Cabanons de la Pointe|mh|||Cap Ferret 28 avenue du Sémaphore|33970||zt|16d||dt

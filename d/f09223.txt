@@ -1,4 +1,6 @@
 @f09223|42.7|1.1|fr|Oust
-Hostellerie de la Poste|h|2|20|Grand rue|09140||1cj|w6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de la Poste|h|2|20|Grand rue|09140||1cj|w6|
 Camping Municipal d'Oust la Côte|cp|2||La Côte|09140||||m
 Camping les 4 Saisons|cp|3||Route d'Aulus|09140||1b4|z1|m
+Camping des 4 Saisons|cp|3||Route d'Aulus|09140||1bl|x8||dt

@@ -1,2 +1,4 @@
 @f46301|44.3|1.1|fr|Sauzet
-Auberge de la Tour|h|2|8|133 GRAND RUE|46140||wn|170
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de la Tour|h|2|8|133 GRAND RUE|46140||wn|170|
+Ferme de Laprade|mh|||385 Grand Rue|46140||vm|16t||dt

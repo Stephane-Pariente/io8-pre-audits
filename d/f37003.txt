@@ -1,23 +1,24 @@
 @f37003|47.2|0.8|fr|Amboise
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Villa Bellagio Amboise|rt|3|179|115 route de civray de touraine|37400||1h8|1l5
-Hôtel Novotel Amboise|h|4|121|17 rue des Sablonnières|37400||1it|1gg
-Hôtel ibis Budget Amboise|h|2|72|1 rue du Clos Bourget|37400||1it|1gn
+Hôtel Novotel Amboise|h|4|121|17 rue des Sablonnières|37400||1it|1gg|
+Hôtel ibis Budget Amboise|h|2|72|1 rue du Clos Bourget|37400||1it|1gn|
 Hôtel ibis Amboise|h|3|70|Z.I. La Boitardière|37400|||
-Hôtel Bellevue|h|3|31|12 Quai Charles Guinot|37400||1nb|1f8
-Hôtel Maison Rabelais|h|4|31|8 RUE RABELAIS|37400||1mf|1e5
+Hôtel Bellevue|h|3|31|12 Quai Charles Guinot|37400||1nb|1f8|
+Hôtel Maison Rabelais|h|4|31|8 RUE RABELAIS|37400||1mf|1e5|
 Auberge Mjc Amboise|ac||30|1 rue Commire|37400||1nt|1en
 Hôtel le Choiseul|h|4|30|36 quai Charles Guinot|37400||1ns|1gc
-Hôtel le Blason|h|2|28|11 place Richelieu|37400||1mh|1fg
-Best Western Hôtel le Vinci Loire Valley|h|3|26|12 Avenue Emile Gounin|37400||1jn|1dy
-Hôtel Chaptal|h|3|26|13 rue chaptal|37400||1mm|1ep
-Hôtel le Domaine de l'Arbrelle|h|3|23|523 rue de la Berthellerie|37400||1gk|1ng
-Hôtel le Clos d'Amboise|h|4|20|27 rue Rabelais|37400||1mg|1f2
-Hôtel Restaurant la Brèche|h|3|14|26 rue Jules Ferry|37400||1p7|1ej
-Hôtel au Charme Rabelaisien|h|4|10|25 rue Rabelais|37400||1mh|1f0
+Hôtel le Blason|h|2|28|11 place Richelieu|37400||1mh|1fg|
+Best Western Hôtel le Vinci Loire Valley|h|3|26|12 Avenue Emile Gounin|37400||1jn|1dy|
+Hôtel Chaptal|h|3|26|13 rue chaptal|37400||1mm|1ep|
+Hôtel le Domaine de l'Arbrelle|h|3|23|523 rue de la Berthellerie|37400||1gk|1ng|
+Hôtel le Clos d'Amboise|h|4|20|27 rue Rabelais|37400||1mg|1f2|
+Hôtel Restaurant la Brèche|h|3|14|26 rue Jules Ferry|37400||1p7|1ej|
+Hôtel au Charme Rabelaisien|h|4|10|25 rue Rabelais|37400||1mh|1f0|
 Hôtel Lanex|h|3|9|4 rue Voltaire|37400||1mv|1ee
-Hôtel le Pavillon des Lys|h|4|9|9 rue d'Orange|37400||1mv|1f6
-Hôtel la Bonne Étape|h|2|7|962 quai des violettes|37400||1qc|1ma
-éthic étapes Ile d'Or|h||30||37400||1nv|1en|o
+Hôtel le Pavillon des Lys|h|4|9|9 rue d'Orange|37400||1mv|1f6|
+Hôtel la Bonne Étape|h|2|7|962 quai des violettes|37400||1qc|1ma|
+éthic étapes Ile d'Or|ac||30||37400||1nv|1en|o
 Le Manoir Les Minimes|h|4|15|Quai Charles Guinot 34|37400||1nq|1g6|o
 Auberge Marcheroux|mh||||37400||1db|1oh|o
 La Grange Amboise|mh||||37400||1mj|1eq|o
@@ -27,8 +28,21 @@ Le Manoir Saint-Thomas|h|4||1|37400||1mg|1fw|o
 Leonardo & Vinci Cottages|h|||Avenue Léonard de Vinci 9|37400||1m9|1g5|o
 Manoir Du Parc|mh|||Avenue Léonard de Vinci 8|37400||1m5|1g2|o
 Mona Lisa Smile|ah|||Rue Victor Hugo 43|37400||1mz|1gi|o
-Domaine du Val d'Amboise|ap||225|Route de Civray de Touraine 115|37400||1h9|1lg|mo
+Domaine du Val d'Amboise|ap|3|225|Route de Civray de Touraine 115|37400||1h9|1lg|mo
 Au Petit Troglo|ch||||37400||1n0|1gk|mo
 Camping de l'Ile d'Or|cp|2||4 allée des Mariniers|37400||1oe|1fr|m
 Le rocher|ch|||37 rue Victor Hugo37400, AMBOISE|37400||1mz|1gl|mo
 Village de Vacances Vvf Club Intense les Châteaux de la Loire|vv|3||1 rue Rouget de Lisle|37400||1ni|1ht|m
+Logis Hotel Maison Voltaire|h|3||4 rue Voltaire|37400||1mw|1ee||dt
+Hôtel Ibis Amboise|h|3||Chemin du Roy|37400||1nh|1or||dt
+L'Escale Dorée|mh|||713 AVENUE DE LA GRILLE DOREE|37400||1j6|18g||dt
+Chez Elle|mh|||12 rue du Puits|37400||1ap|1qq||dt
+L'aile Ysée|mh|||37 CHEMIN DE LA REIGNIERE|37400||1kd|170||dt
+Maison d'hôtes Prince|mh|||5 RUE DU CLOS LUCÉ|37400||1m8|1hn||dt
+Relais d'Amboise|h|||36 quai Charles Guinot|37400||1no|1gd||dt
+Manoir de la Maison Blanche|mh|||18 rue de l'Epinetterie|37400||1jv|1ia||dt
+Le Clos du Château|mh|||36 Quai des Marais|37400||1mw|1fo||dt
+Maison Chemin|mh|||63 Route de Chenonceaux|37400||1ih|1i7||dt
+Le Clos De L'Hermitage|mh|||6 bis quai des Violettes|37400||1od|1i8||dt
+La Dilecta B&B Amboise|mh|||6 quai des Marais|37400||1mq|1f3||dt
+Maison Hulotte|mh|||14 rue de la Concorde|37400||1nk|1fu||dt

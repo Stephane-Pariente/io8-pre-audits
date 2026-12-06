@@ -1,4 +1,5 @@
 @f62571|50.3|1.4|fr|Merlimont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Escale|h||||62155||190|1d4|o
 Les Chambres d'hôtes de la Mer|mh||||62155||19b|1c2|o
 Camping Ccas Merlimont|cp|2||960 rue Camille Delacroix|62155||18c|1ka|m
@@ -7,3 +8,7 @@ Camping de l'Epy|cp|2||1321 rue Auguste Biblocq|62155||144|1of|m
 Village Club Miléade de Merlimont-Le Touquet|vv|3||90 avenue Madeleine|62155||1bc|1hr|m
 Village de Vacances Ccas Merlimont Gites|vv|2||960 rue Camille Delacroix|62155||18c|1ka|m
 Village de Vacances Ccas Merlimont Mf|vv|2||42 avenue de la Plage|62155||194|1cr|m
+Centre d'Accueil et d'Hébergement "Les Argousiers"|vv|||236 avenue de la Plage|62155||18e|1h9||dt
+Mr et Mme Fourdrignier|mh|||73 avenue du Nord|62155||19m|1dt||dt
+"Les Albrans"|mh|||7 avenue du Centre|62155||194|1c5||dt
+Vue Mer : Chambres & Spa|mh|||52 Boulevard de la manche|62155||19c|1c2||dt

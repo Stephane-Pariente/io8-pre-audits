@@ -1,3 +1,6 @@
 @f38138|45.6|5.1|fr|Crémieu
-Hôtel Restaurant la Batisse|h|2|9|1 place de la Chaite|38460||yk|159
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Batisse|h|2|9|1 place de la Chaite|38460||yk|159|
 Villa des contamines|mh||||38460||y1|15n|o
+Le Clos Ayanna|mh|||15 rue des Capucins|38460||y5|15a||dt
+Chambre d'hôtes "Chez Amélie"|mh|||9 chemin de Sous-Botte|38460||zb|12u||dt

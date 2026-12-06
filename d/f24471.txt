@@ -1,7 +1,15 @@
 @f24471|44.8|1.1|fr|Sainte-Nathalène
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Jardin de Cernunnos|mh||||24200||w1|1by|o
 Camping Domaine des Mathevies|cp|4||Les Mathevies|24200||wy|1fa|m
 Camping de Maillac|cp|4||Maillac|24200||vf|1b0|m
 Camping la Palombière|cp|5||3 allée de la Palombière|24200||tm|1h8|m
 Camping les Grottes de Roffy|cp|4||Lieu-dit Roffy|24200||sz|1eb|m
 Chalet (nom non renseigné)|ch||||24200||wx|1dj|mo
+Maison Forenea|mh|||Le Moulin Pointu 535 Route de Maillac|24200||w0|1by||dt
+La Closerie de Sarlat|mh|||Lieu dit La Croix d'Esteil 706 Route d'Eyrignac|24200||v0|1g7||dt
+Domaine des Mathevies|cp|4||Lieu dit Les Mathevies 255 Allee de la Fontaine SARL INC Camping Domaine des Mathevies|24200||x2|1df||dt
+Chambres d'hôtes Le Clos de la Tour|mh|||lieu-dit Latour|24200||zb|1lb||dt
+Chambre d'hôtes Maison Maria|mh|||630 Chemin de Peyrignac|24200||sc|154||dt
+Kinoux's hôtel restaurant|h|||le bourg|24200||t4|1fu||dt
+Hôtel l'Escale|h|||lieu-dit Le Bourg|24200||t5|1fv||dt

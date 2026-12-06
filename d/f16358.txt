@@ -1,4 +1,6 @@
 @f16358|45.5|0.0|fr|Saint-Yrieix-sur-Charente
-Greet Hôtel Angoulême Ouest|h|2|123|114 route de Royan|16710||19e|107
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Greet Hôtel Angoulême Ouest|h|2|123|114 route de Royan|16710||19e|107|
 Au Calme|mh|||Rue du Rampaud 3|16710||1fr|135|o
 Camping Seasonova le Plan d’Eau|cp|4||1 rue du camping|16710||1h8|14a|m
+L'Épicerie de Vénat - Les chambres|mh|||9 rue Jean Ravanaud|16710||1gm|vm||dt

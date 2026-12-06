@@ -1,8 +1,17 @@
 @f56165|47.8|-2.6|fr|Ploërmel
-Brit Hôtel l'Hippodrome Ploermel|h|3|58|Rue Charles Aznavour|56800||xq|1n1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel l'Hippodrome Ploermel|h|3|58|Rue Charles Aznavour|56800||xq|1n1|
 Hôtel le Roi Arthur|h|4|43|1 rue de la Fée Viviane|56800||13h|1gi
-Hôtel Lancelot & Spa|h|3|24|1 rue de la fée viviane|56800||13h|1gi
-Hôtel le Cobh|h|3|12|10 rue des Forges|56800||10i|1km
+Hôtel Lancelot & Spa|h|3|24|1 rue de la fée viviane|56800||13h|1gi|
+Hôtel le Cobh|h|3|12|10 rue des Forges|56800||10i|1km|
 Hôtel Restaurant le Saint Marc|h|2|10|1 place Saint Marc|56800|||
 Hôtel le Thy|h|2|7|19 rue de la gare|56800||10u|1j9
 Le Ludixarium|h||||56800||112|1ik|o
+Hôtel Bar Le Thy|h|2||8 Boulevard Foch|56800||10o|1j8||dt
+Hôtel Best Western plus Le Roi Arthur et Spa|h|4||Le Lac au Duc 1 rue de la fée Viviane|56800||159|1gy||dt
+Hôtel-restaurant Saint-Marc|h|2||1 Place Saint-Marc|56800||112|1hk||dt
+Les Grillettes|mh|||2 Les Grillettes|56800||th|1or||dt
+Le Foyer celtique|mh|||11 Avenue du Maréchal de Lattre de Tassigny|56800||z2|1jg||dt
+Chambre d'hôtes La Grange|mh|||5 Lieu-dit La Gaudinais|56800||t6|1j4||dt
+L'Arbre à noisettes|mh|||9 Rue du Clos Hazel|56800||142|1he||dt
+Domaine de La Gaudinais|mh|||8 La Gaudinais|56800||sw|1jd||dt

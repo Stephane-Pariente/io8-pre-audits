@@ -1,5 +1,6 @@
 @f56241|47.2|-3.4|fr|Sauzon
-Hôtel Cardinal|h|3|63|Port Bellec|56360||1cw|1dz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Cardinal|h|3|63|Port Bellec|56360||1cw|1dz|
 Villa Pen Prad|mh||5|Rue du Chemin Neuf|56360||1b5|1do|o
 Hôtel du phare|ap||||56360||1c4|1ec|o
 L'Aubergerie|mh||||56360||16q|1ck|o
@@ -13,3 +14,9 @@ Du côté de Sauzon|ap||||56360||18h|1b9|mo
 Le Relais côtier|ap||||56360||1ca|1cg|mo
 Maison d'hôtes (nom non renseigné)|mh||||56360||1cn|1ar|mo
 Port Joli|ap||||56360||1bp|1dt|mo
+Camping municipal Pen-Prad|cp|2||185 Route des Gweiots|56360||1bj|1di||dt
+Camping La Source|cp|3||425 Route des Gweiots|56360||1bj|1di||dt
+La Sauzonnaise|mh|||Route de l'Apothicairerie|56360||1bd|1bj||dt
+Aux Tamaris|h|||635 allée des Peupliers|56360||1a2|1b9||dt
+Chambre Asphodèle|mh|||1069 Kergostio|56360||1bj|1di||dt
+La Maison des Poulains "Chambre Port Coton"|mh|||354 route des Poulains|56360||1bg|19u||dt

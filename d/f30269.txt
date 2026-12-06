@@ -1,7 +1,8 @@
 @f30269|43.9|3.7|fr|Saint-Jean-du-Gard
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Domaine de Ravel|rt|3|21|1311 route de St Etienne|30270||1on|1gj
-Hôtel l'Oronge|h|2|17|Place de la révolution|30270||1kz|1fa
-Hôtel les Bellugues|h|3|16|13 rue Pelet de la Lozère|30270||1l1|1ex
+Hôtel l'Oronge|h|2|17|Place de la révolution|30270||1kz|1fa|
+Hôtel les Bellugues|h|3|16|13 rue Pelet de la Lozère|30270||1l1|1ex|
 Auberge du Peras|h|2|9|Route de nîmes, La bastide|30270||1jf|1jn
 Mas Mialou|mh||2|Route de l'Astrau 230 a|30270||1jf|1fq|o
 Au ruisseau de rose|mh|||Rue du Général Lafont 7|30270||1l4|1g5|o
@@ -13,3 +14,4 @@ Camping Bivouac Nature|cp|3||Lieu dit Graousse|30270||1o7|1di|m
 Camping Mas de la Cam|cp|4||Route de saint André|30270||1om|1gd|m
 Camping les Sources|cp|3||Route de Maliet|30270||1of|1il|m
 Maison d'hôtes (nom non renseigné)|mh||||30270||1on|18k|mo
+Camping  Mas de la Cam|cp|4||273 route de la vernède mas de la cam|30270||1ms|17a||dt

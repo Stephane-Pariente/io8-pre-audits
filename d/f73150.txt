@@ -1,4 +1,5 @@
 @f73150|45.4|6.5|fr|La Plagne Tarentaise
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Residence Bellecote|rt|2|406|Résidence Plagne Bellecote|73210||vk|1iz
 Hôtel l'Eden des Cimes|h|3|144|Lieu-dit La Montagne des Génisses|73210||17d|1c4
 Hôtel Belambra Clubs le Terra Nova|h|3|114|Plagne centre|73210||th|1cr
@@ -7,11 +8,11 @@ Résidence les Granges du Soleil|rt|4|89|Plagne Soleil|73210||u6|1fr
 Hôtel & Spa Araucaria|h|4|84|80 MONTEE DE LA LOVATIERE|73210||t9|1c4
 Résidence les Chalets Edelweiss|rt|4|82|Lieu-dit la Lovatière|73210||tb|1ce
 Résidence Odalys le Cervin|rt|3|82|La Plagne Soleil|73210||u6|1fr
-Résidence les Balcons de Belle Plagne|rt|4|74|1001 ROUTE DE BELLE PLAGNE|73210||uk|1l7
+Résidence les Balcons de Belle Plagne|rt|4|74|1001 ROUTE DE BELLE PLAGNE|73210||uk|1l7|
 Résidence le Sun Valley|rt|4|65|Plagne Soleil|73210||u2|1fu
 Résidence le Mont Soleil|rt|3|55|75 IMPASSE DES LUTINS|73210||tw|1fu
 Hôtel le Vancouver|h|3|51|Plagne Soleil|73210||u2|1fu
-Hôtel Popalp la Plagne|h|4|50|92 MONTEE DE LA LOVATIERE|73210||t8|1c9
+Hôtel Popalp la Plagne|h|4|50|92 MONTEE DE LA LOVATIERE|73210||t8|1c9|
 Résidence Pierre & Vacances les Néréïdes|rt|3|48|Belle Plagne|73210||vk|1iz
 Hôtel Carlina|h|4|46|Belle Plagne|73210||vk|1iz
 Hôtel les Balcons Village|h|3|41|1 chemin du Grand Lognan|73210||ul|1le
@@ -22,7 +23,7 @@ Résidence Odalys le Pelvoux|rt|4|28|Plagne Centre|73210||ug|1db
 Résidence le Quartz|rt|3|27|24 CHEMIN DES BOURTES|73210||tu|1l3
 Résidence les Gemeaux|rt|3|27|35 rue de la raquette basse|73210||u1|1lf
 Résidence les Chalets du Vallon|rt|2|12|Les chalets du Vallon|73210||16d|1bd
-Résidence Lodges des Alpages|rt|3|11|La Plagne Soleil|73210||u2|1fu
+Résidence Lodges des Alpages|rt|3|11|La Plagne Soleil|73210||u2|1fu|
 Résidence Hoteliere Bellecote|rt|4|10|1|73210||17i|1i1
 Residence le Chalet Turquoise|rt|2|9|BELLE PLAGNE|73210||vk|1iz
 Chalet Le Paradou|mh||6|Route Départementale 86 4550|73210||1bf|1bu|o
@@ -77,3 +78,13 @@ Squaw Valley|ap||||73210||sv|1ga|mo
 V V F Résidence Les Arolles|ap|||Rue des Ingénieurs 474|73210||v0|1d8|mo
 Village Vacances Mmv Plagne 2000|vv|4||Lieu-dit Le Biolet|73210||ts|1lm|m
 Vvf Villages Club Intense le Balcon du Mont Blanc à Montchavin la Plagne|vv|3||8 route du Replat|73210||18m|1uc|m
+L'Eden des Cimes, Vacances Bleues - Belle Plagne 2100|h|3||Belle Plagne 169 Chemin du grand Lognan|73210||ua|1lk||dt
+Hôtel Carlina|h|4||Belle Plagne 2, route de Belle Plagne|73210||u9|1kv||dt
+Camping Le Bioley|cp|2||Petite Bergerie|73210||1dz|1bi||dt
+Le Chalet du Friolin|h|3||Au départ du télésiège des Bauches Les Bauches 1800|73210||y3|1u8||dt
+Résidence Goélia Les Chalets de Wengen|vv|||Les Coches 6 route des Bauches|73210||173|1qp||dt
+Chalet Hôtel Turquoise|vv|||Belle Plagne|73210||tj|1la||dt
+Résidence Aspen - Lagrange Vacances|vv|||Plagne Villages|73210||tt|1en||dt
+Village Club MMV Plagne 2000|vv|||La Plagne - Aime 2000 Village Club MMV Plagne 2000 - Aime La Plagne, D221 route de, 73210 La Plagne-Tarentaise|73210||v6|1az||dt
+Résidence Chalet des Cimes|vv|||Belle Plagne Immeuble les Montagnettes|73210||u9|1lx||dt
+Chalet La Charmette|ac|||LES CHARMETTES LES CHARMETTES - MACOT MACOT-LA-PLAGNE|73210||11j|1b2||dt

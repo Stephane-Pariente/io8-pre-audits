@@ -1,3 +1,6 @@
 @f79062|46.7|-0.8|fr|Cerizay
-Hôtel Restaurant le Cheval Blanc|h|3|20|33 avenue du 25 août 1944|79140||xm|zp
-Hotel le Cerizay|h|2|9|19 avenue du Général Marigny|79140||y6|109
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Cheval Blanc|h|3|20|33 avenue du 25 août 1944|79140||xm|zp|
+Hotel le Cerizay|h|2|9|19 avenue du Général Marigny|79140||y6|109|
+Le Château de La Roche|ac|||Chemin du Château de La Roche|79140||wo|126||dt
+La Résidence du Bocage|ac|||9 rue du pas des pierres|79140||ww|101||dt

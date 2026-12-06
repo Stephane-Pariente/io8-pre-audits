@@ -1,4 +1,5 @@
 @f84031|43.9|4.9|fr|Carpentras
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Safari|h|3|35|1060 avenue Jean-Henri Fabre|84200||14z|10b
 Hôtel du Forum|h|2|25|14 rue du forum|84200||16f|144
 Best Western Hôtel le Comtadin|h|3|18|65 boulevard Albin Durand|84200||16e|14l
@@ -9,3 +10,5 @@ Les Jardins de Marze|mh||||84200||16s|15g|o
 Maison Trévier|mh||||84200||171|15m|o
 Hôtel (nom non renseigné)|h||||84200||1bj|1bi|mo
 Le Mas Saint-Gens Les Maisons de Vacances|ch|||Route de Saint-Didier 2950|84200||11j|1bc|mo
+Hôtel du Forum|h|2||14 Rue du Forum|84200||16j|14e||dt
+Urban Style – Le Blason du Ventoux Hôtel|h|3||65 Boulevard Albin Durand|84200||16d|14m||dt

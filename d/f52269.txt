@@ -1,8 +1,20 @@
 @f52269|47.7|5.2|fr|Langres
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Langres|h|3|69|2 Place Bel Air|52200|||
 Hôtel Inn Design Resto Novo|h|2|38|AVENUE DU GENERAL DE GAULLE|52200||155|zj
-Grand Hôtel de l'Europe|h|2|25|23 Rue Diderot|52200||18r|115
-Hôtel le Cheval Blanc|h|3|23|4 rue de l'Estres|52200||18l|119
-Sarl Hotel de la Poste|h|3|22|8-10 PLACE ZIEGLER|52200||19d|10q
-Hôtel Clos Vauban|h|5|8|1 place du Colonel Grouchy|52200||184|110
+Grand Hôtel de l'Europe|h|2|25|23 Rue Diderot|52200||18r|115|
+Hôtel le Cheval Blanc|h|3|23|4 rue de l'Estres|52200||18l|119|
+Sarl Hotel de la Poste|h|3|22|8-10 PLACE ZIEGLER|52200||19d|10q|
+Hôtel Clos Vauban|h|5|8|1 place du Colonel Grouchy|52200||184|110|
 Belleveder|mh||||52200||18f|11e|o
+Domaine de la Ferme Sainte-Anne|ac|||Route de Brévoines|52200||18n|vj||dt
+Le Chapitre|mh|||1 rue de la Crémaillère|52200||1a0|11p||dt
+SNC Hôtel Restaurant Hôtel INN|h|2||55, avenue du Général de Gaulle|52200||14s|10s||dt
+Ibis Budget Langres|h|3||2 Place Bel Air|52200||181|10c||dt
+La Demeure Langroise|mh|||15 Rue Bouliere|52200||16m|11x||dt
+L'abri du pèlerin|ac|||Presbytère - 1 bis rue Aubert|52200||19s|11e||dt
+Camping Navarre|cp|||9 Bld Marechal de Lattre de Tassigny|52200||18j|zw||dt
+Chambre "Sur le Rempart"|mh|||9, rue Denfert Rochereau Promenade d'Ellwangen|52200||192|11t||dt
+Chambres "Le Goût des Autres"|mh|||8bis, Rue Chambrulard|52200||1aa|10u||dt
+CHAMBRE D'HOTES « LE BELVEDERE DES REMPARTS »|mh|||33, rue Lombard|52200||18f|11e||dt
+La Suite  Saint Mammès|mh||||52200||1a5|10l||dt

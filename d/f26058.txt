@@ -1,10 +1,15 @@
 @f26058|44.8|4.7|fr|Bourg-lès-Valence
-Hôtel B&B Valence Nord|h|2|71|Rue des Chabanneries|26500||183|1f6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Valence Nord|h|2|71|Rue des Chabanneries|26500||183|1f6|
 Hôtel Kyriad Direct Valence Nord|h|2|63|100 allée André Revol|26500||12o|1g9
-Hôtel Kyriad Valence Nord|h|3|47|159 Avenue De Lyon|26500||180|1gj
-Hôtel Noemys Valence Nord|h|3|44|50 allée ninon vallin|26500||18m|1gr
+Hôtel Kyriad Valence Nord|h|3|47|159 Avenue De Lyon|26500||180|1gj|
+Hôtel Noemys Valence Nord|h|3|44|50 allée ninon vallin|26500||18m|1gr|
 Hôtel Campanile Valence Nord|h|3|39|Route de Châteauneuf|26500||19u|1hd
 Antipodes|h||||26500||18p|1gp|o
 B&B Hôtel|h|||Rue des Chabanneries|26500||18b|1fi|o
 Hôtel F1 Valence Nord|h||||26500||19t|1ew|o
-Sure Hotel by Best Western|h|||Route de Châteauneuf-sur-Isère 185|26500||18h|1gr|o
+Sure Hotel by Best Western|h|3||Route de Châteauneuf-sur-Isère 185|26500||18h|1gr|o
+Kyriad Direct Valence Nord|h|2||Ilôt Girodet 100 allée André Revol|26500||146|1fj||dt
+Première Classe Valence|h|||Rue Gaston Planté ZI de Marcerolles|26500||19s|1et||dt
+Hôtel Austria Style|h|||24 avenue Marc Urtin|26500||144|1hy||dt
+Hôtel Quick Palace|h|||161  Rue des Chabanneries|26500||189|1f5||dt

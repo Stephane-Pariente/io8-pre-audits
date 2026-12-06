@@ -1,16 +1,20 @@
 @f26198|44.4|4.6|fr|Montélimar
-Résidence Appart'city Montélimar|rt|3|119|1 rue du Général Chabrillan|26200||19q|160
-Hôtel B&B Montelimar Sud|h|2|73|19 Rue Jacques Giraud|26200||y4|13x
-Hôtel ibis Styles Montélimar Centre|h|4|70|1 BIS AVENUE SAINT MARTIN|26200||197|16l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city Montélimar|rt|3|119|1 rue du Général Chabrillan|26200||19q|160|
+Hôtel B&B Montelimar Sud|h|2|73|19 Rue Jacques Giraud|26200||y4|13x|
+Hôtel ibis Styles Montélimar Centre|h|4|70|1 BIS AVENUE SAINT MARTIN|26200||197|16l|
 Hôtel ibis Budget Montélimar|h|2|69|ZA de Fortuneau|26200||126|11l
-The Originals Boutique Hôtel Montélimar|h|3|44|8 boulevard du pêcher|26200||18z|15v
-Hôtel Sphinx|h|3|24|19 boulevard Marre-Desmarais|26200||187|156
-Hotel du Parc|h|2|16|27 Avenue Charles de Gaulle|26200||17y|14r
-Hôtel Beausoleil|h|1|16|14 bis Boulevard du Pêcher|26200||18w|15h
+The Originals Boutique Hôtel Montélimar|h|3|44|8 boulevard du pêcher|26200||18z|15v|
+Hôtel Sphinx|h|3|24|19 boulevard Marre-Desmarais|26200||187|156|
+Hotel du Parc|h|2|16|27 Avenue Charles de Gaulle|26200||17y|14r|
+Hôtel Beausoleil|h|1|16|14 bis Boulevard du Pêcher|26200||18w|15h|
 Hôtel Auberge la Pignata|h|2|12|106 avenue Jean Jaurès|26200||14w|14s
-Hôtel Restaurant le Printemps|h|3|11|8 chemin de la manche|26200||19r|16h
+Hôtel Restaurant le Printemps|h|3|11|8 chemin de la manche|26200||19r|16h|
 Logis Hôtel le Printemps|h||11|Chemin de la Manche 8|26200||19v|16j|o
 Maison Saint James - Chambres d'hôtes|mh||5|Avenue Saint-Didier 18|26200||15s|15a|o
-Villa Magnolia Parc|h||5|Avenue de Rochemaure 18|26200||192|14m|o
+Villa Magnolia Parc|mh||5|Avenue de Rochemaure 18|26200||192|14m|o
 Appart Le Ventoux - Cœur de ville, chambre séparée|h|||Avenue du Général de Gaulle 9|26200||178|15d|o
-Maison Tifaloc|ch|||Chemin des Catalins 60|26200||1dm|1cp|mo
+Maison Tifaloc|ch|2||Chemin des Catalins 60|26200||1dm|1cp|mo
+Hôtel Ibis Budget Montélimar|h|2||ZA de Fortuneau 14 - avenue de Dion Bouton|26200||13u|10j||dt
+Hôtel-Restaurant la Pignata|h|2||106 avenue Jean Jaurès|26200||14y|14t||dt
+Le perchoir|mh|||le perchoir 21 chemin du perchoir|26200||xo|17o||dt

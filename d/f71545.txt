@@ -1,4 +1,7 @@
 @f71545|46.2|4.5|fr|Tramayes
-Hôtel le Marronnier|h|2|8|3 place du Souvenir|71520||tl|se
-La grange fleurie|mh|||Route des Pierres Blanches 10|71520||u8|ro|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Marronnier|h|2|8|3 place du Souvenir|71520||tl|se|
+La grange fleurie|h|||Route des Pierres Blanches 10|71520||u8|ro|o
 Gîte des Sèves|ch||||71520||q3|vo|mo
+Chambre d'Hôtes de Marie-Noëlle Bourgeon|mh|||Les Champbons|71520||nx|s9||dt
+La Tannerie des Spaens|mh|||19B rue neuve|71520||tp|rq||dt

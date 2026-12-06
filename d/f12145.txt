@@ -1,15 +1,16 @@
 @f12145|43.9|2.9|fr|Millau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Domaine de Saint-Estève|h|3|72|AVENUE DE MILLAU PLAGE|12100||1mi|1gi
 Hôtel Mercure Millau|h|4|57|1 place de la Tine|12100||1jr|1du
-Hôtel ibis Budget Viaduc|h|2|49|Boulevard cardinal François Marty|12100||1nq|19u
+Hôtel ibis Budget Viaduc|h|2|49|Boulevard cardinal François Marty|12100||1nq|19u|
 Hôtel Campanile Millau|h|3|47|ZA cap du cres|12100||1o0|1ao
 Hôtel ibis Millau|h|3|46|Rue du Sacré Coeur|12100||1jr|1e3
 Cévenol Hôtel|h|3|42|115 rue du Rajol|12100||1jk|1ey
-Hôtel la Capelle Millau|h|3|40|7 PLACE DE LA CAPELLE|12100||1jq|1ej
-Brit Hotel Essentiel Millau|h|2|36|Chemin de Salelles|12100||1on|1bx
-Cit'hotel Restaurant Bowling de Millau|h|3|33|33 chemin de Salléles|12100||1or|1br
-Hôtel des Causses|h|3|18|2 RUE MATHIEU PREVOT|12100||1kr|1e4
-Hôtel du Commerce|h|2|16|8 place du mandarous|12100||1jf|1dr
+Hôtel la Capelle Millau|h|3|40|7 PLACE DE LA CAPELLE|12100||1jq|1ej|
+Brit Hotel Essentiel Millau|h|2|36|Chemin de Salelles|12100||1on|1bx|
+Cit'hotel Restaurant Bowling de Millau|h|3|33|33 chemin de Salléles|12100||1or|1br|
+Hôtel des Causses|h|3|18|2 RUE MATHIEU PREVOT|12100||1kr|1e4|
+Hôtel du Commerce|h|2|16|8 place du mandarous|12100||1jf|1dr|
 Hôtel Héricléa|h|2|7|51 avenue louis balsan|12100||1i9|1gp
 Auberge Hi Millau|ac||6|Avenue Louis de Balsan|12100||1i9|1gp
 Camping Huttopia Millau|cp|3||455 avenue de l'Aigoual|12100||1ke|1h5|m
@@ -20,3 +21,25 @@ Camping du Viaduc|cp|4||121 avenue de Millau Plage|12100||1kr|1ge|m
 Camping le Millau Plage|cp|4||Avenue de Millau plage|12100||1mi|1gi|m
 Camping les Rivages|cp|4||860 avenue de l'Aigoual|12100||1jy|1ih|m
 Camping les Érables|cp|3||Avenue de Millau plage|12100||1mi|1gi|m
+Villa La Pomarède - Mme Auglans|mh|||La Pomarède 60, Impasse de la Gaité|12100||1jy|1kl||dt
+Cévenol Hôtel - Restaurant Le Pot d'Etain|h|3||115 Rue du Rajol|12100||1jq|1fn||dt
+Hôtel Campanile|h|3||Cap du Crès|12100||1oo|1bh||dt
+Gîte des Grands Causses|ac|||425 rue Jean-Jacques Rousseau|12100||1k6|181||dt
+International Hôtel - Mercure|h|4||1 Place de la Tine|12100||1jr|1du||dt
+Domaine Saint Estève|h|3||Avenue de Millau Plage|12100||1lf|1ge||dt
+Camping Le Millau Plage|cp|4||Avenue de Millau Plage|12100||1nu|1fy||dt
+Domaine Saint Estève (groupes)|h|3||Avenue de Millau Plage|12100||1o0|1gu||dt
+La Cabane de Millau|mh|1||Route de millau plage Saint Estève|12100||1ng|1gn||dt
+Camping  Le Saint Lambert|cp|3||2050, Avenue de l'Aigoual|12100||1jy|1no||dt
+International Hôtel - Ibis|h|3||1 place de la Tine|12100||1jr|1du||dt
+Hôtel La Capelle (groupes)|h|3||7 Place de la Capelle|12100||1jp|1ef||dt
+Camping Les Erables|cp|3||283 Avenue de Millau Plage|12100||1l9|1g8||dt
+Camping Only Camp de Millau (groupes)|cp|3||455 avenue de l'Aigoual|12100||1k4|1gq||dt
+Domaine de La Salvage|cp|||La Salvage|12100||1ig|28d||dt
+Hôtel Le Patio|h|||91 Avenue Jean Jaurès|12100||1lq|1e8||dt
+Les Hauts de Souloumiac|mh|||97 Impasse Les Hauts de Souloumiac|12100||1fx|1bf||dt
+Les Chalets de Millau|cp|||La Maladrerie Rue Louis Balsan|12100||1h8|1ey||dt
+Hôtel des Voyageurs|h|||110 Avenue Jean Jaurès|12100||1lq|1ec||dt
+Gîte Lou Cantou (Lo Gantieirelo)|ac|||BP 40241 29 Boulevard Gambetta|12100||1k3|1fc||dt
+Eco-Camping du Larzac|cp|||Le Cun Route de Saint Martin du Larzac|12100||1bw|28f||dt
+Gîte de La Maladrerie|ac|||La Maladrerie Avenue Louis Balsan|12100||1hg|1eo||dt

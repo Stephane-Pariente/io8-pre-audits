@@ -1,10 +1,12 @@
 @f74083|45.7|6.5|fr|Combloux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Les Roches du Mont Blanc - Résidence & Spa|rt|4|109|2359 RTE de la Cry Cuchet|74920||1hh|10x
-Résidence Goélia les Chalets des Pistes|rt|3|85|Route des Brons|74920||1hs|yk
+Résidence Goélia les Chalets des Pistes|rt|3|85|Route des Brons|74920||1hs|yk|
 Hôtel aux Ducs de Savoie|h|4|50|253 route du bouchet|74920||1il|11v
-Hôtel Chalet Alpen Valley|h|4|43|2843 ROUTE DE LA CRY CUCHET|74920||1ha|yv
-Résidence les Fermes du Mont Blanc|rt|4|43|281 ROUTE DE MEGEVE|74920||1hi|14c
+Hôtel Chalet Alpen Valley|h|4|43|2843 ROUTE DE LA CRY CUCHET|74920||1ha|yv|
+Résidence les Fermes du Mont Blanc|rt|4|43|281 ROUTE DE MEGEVE|74920||1hi|14c|
 Hôtel les Granits|h|2|15|1409 route de Sallanches|74920||1j0|155
-Hôtel le Coin Savoyard|h|3|14|300 route de la Cry-Cuchet|74920||1ic|138
+Hôtel le Coin Savoyard|h|3|14|300 route de la Cry-Cuchet|74920||1ic|138|
 Hôtel l'Frédi|h|2||Route de la croix de pierre|74920||1i6|143|o
-Résidence Les Roches Blanches|h||||74920||1hf|zh|o
+Résidence Les Roches Blanches|vv||||74920||1hf|zh|o
+Résidences de vacances AMB|ac|||125, Route du Lycée|74920||1j7|12v||dt

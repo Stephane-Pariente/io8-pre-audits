@@ -1,2 +1,5 @@
 @f12229|43.8|2.8|fr|Saint-Jean-d'Alcapiès
-Castel d'Alzac|mh|5|10||12250||151|1ce|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Castel d'Alzac|ap|5|10||12250||151|1ce|o
+Camping des Baumes|cp|||Le Mas des Baumes|12250||16t|16u||dt
+Domaine D'Alcapiès|mh|||Le Bourg|12250||15v|1cd||dt

@@ -1,4 +1,5 @@
 @f22218|48.7|-3.4|fr|Plougrescant
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Maison familiale|mh||||22820||16h|169|o
 Gite de Pors-Hir|ch||4|Hent Pors-Bugalez 7|22820||1a4|1dt|mo
 Camping Municipal de Beg Ar Vilin|cp|2||Lieu-Dit Beg Ar Vilin|22820||148|1do|m
@@ -6,3 +7,8 @@ Camping du Gouffre|cp|3||Hent Crec'h Kermorvant|22820||17z|1bu|m
 Camping le Varlen|cp|3||Route de Pors Hir|22820||170|1d3|m
 Gîte Ti-Lénaïc|ch|||Crech Bleïz Hent Pors Hir 2|22820||18i|1ec|mo
 La Maison des Soeurs|ch||||22820||14c|1bb|mo
+Camping Municipal Beg Ar Vilin|cp|2||52 Hent Beg Vilin|22820||151|1hb||dt
+Camping Le Varlen|cp|3||4 Pors Hir|22820||180|1dq||dt
+Camping du Gouffre|cp|3||Hent Crec'h Kermorvan|22820||18h|1c3||dt
+L'Escale|mh|||29 Hent Sant Gonery|22820||12y|1bf||dt
+Chambres d'hôtes presqu'île du Trégor|mh|||11 Lanagu Hent Crec'h Run|22820||14h|1f8||dt

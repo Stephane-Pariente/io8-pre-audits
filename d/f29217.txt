@@ -1,7 +1,8 @@
 @f29217|47.7|-3.9|fr|Pont-Aven
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Rives de Pont Aven|rt|3|72|5 rue Croix Sayé|29930||182|12p
-Résidence Goelia le Domaine de Pont Aven|rt|4|67|6 RUE SAINT GUENOLE|29930||16p|171
-Hôtel la Pension du Moulin|h|3|24|1 PLACE JULIA|29930||174|16o
+Résidence Goelia le Domaine de Pont Aven|rt|4|67|6 RUE SAINT GUENOLE|29930||16p|171|
+Hôtel la Pension du Moulin|h|3|24|1 PLACE JULIA|29930||174|16o|
 Hôtel la Chaumière Roz Aven|h|3|14|11 quai théodore botrel|29930||15w|165
 Gites de Pont Ar Bleiz|mh||||29930||17a|yn|o
 La Carri'air|mh|||Rue de Sainte-Marguerite 19|29930||17o|194|o
@@ -13,3 +14,8 @@ Camping Domaine de Kerlann|cp|4||Land Rosted|29930||15k|vl|m
 Chalet (nom non renseigné)|ch||||29930||1ah|11z|mo
 Hôtel (nom non renseigné)|h||||29930||16l|16y|mo
 Résidence des 14 moulins|ap|||Rue du Général de Gaulle 26|29930||17f|16x|mo
+La Chaumière Roz Aven|h|3||11 Quai Théodore Botrel|29930||16d|16a||dt
+Camping Le Domaine de Kerlann|cp|4||Land Rosted|29930||14a|uq||dt
+M. Le Beux|mh|||1, rue de Trégunc|29930||17r|xr||dt
+Résidence Les Rives de Pont-Aven - Vacancéole|vv|||5 rue Croix Sayé|29930||17j|12r||dt
+"Manoir de Kerangosker"|mh|||Kerangosker|29930||15b|13d||dt

@@ -1,14 +1,20 @@
 @f39198|46.9|5.3|fr|Dole
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotelf1|h|1|59|6 rue Alexandre Vialatte|39100||1mc|1jw
 Hôtel Campanile Dole|h|3|49|12 rue Joseph Marie Jacquard|39100||1md|1hu
-Sure Hotel By Best Western Dole|h|3|42|11 rue Alexandre Vialatte|39100||1lz|1kj
-Hôtel de la Cloche|h|3|35|1 place Grévy|39100||1i4|1it
-Hôtel la Chaumière|h|3|19|346 Avenue du Maréchal Juin|39100||19u|1i5
-Hôtel au Moulin des Écorces|h|3|18|14 Allée du Pont Roman|39100||1g8|1j6
+Sure Hotel By Best Western Dole|h|3|42|11 rue Alexandre Vialatte|39100||1lz|1kj|
+Hôtel de la Cloche|h|3|35|1 place Grévy|39100||1i4|1it|
+Hôtel la Chaumière|h|3|19|346 Avenue du Maréchal Juin|39100||19u|1i5|
+Hôtel au Moulin des Écorces|h|3|18|14 Allée du Pont Roman|39100||1g8|1j6|
 Hôtel Restaurant Les Trois Magot|h||11||39100||1ie|1gf|o
 Chez Odile|mh|||Trêge de la Cordière 18|39100||1hf|1hc|o
 Hôtel Le Voyageur|h||||39100||1ie|1gl|o
 Camping du Pasquier|cp|3||18 chemin Victor et Georges Thévenot|39100||1gk|1k4|m
-La Dolce Vita|ap||||39100||1hb|1hp|mo
-La Pause Romantique|ap||||39100||1im|1i5|mo
+La Dolce Vita|ap|4|||39100||1hb|1hp|mo
+La Pause Romantique|ap|3|||39100||1im|1i5|mo
 Les Secrets du Moulin|ap||||39100||1h3|1i2|mo
+Camping Onlycamp du Pasquier|cp|3||18 chemin Georges et Victor Thévenot|39100||1bn|1iq||dt
+Campanile|h|3||12 rue J.M. Jacquard|39100||1mg|1ih||dt
+Hôtel F1|h|1||6 rue Alexandre Vialatte|39100||1mc|1jw||dt
+JurJura|h|||40 av A. Briand - Pl de la Gare SNCF|39100||1ie|1gn||dt
+Chambres d'hôtes - dubois pascale|mh|||92 rue des Commards|39100||1i2|1mq||dt

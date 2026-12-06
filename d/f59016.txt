@@ -1,4 +1,6 @@
 @f59016|50.8|2.2|fr|Armbouts-Cappel
-Best Western Hôtel du Lac Dunkerque|h|3|66|2 rue du Lac|59380||1iv|11v
-Hôtel Campanile Armbouts|h|3|39|Rue du Lac|59380||1iw|11e
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel du Lac Dunkerque|h|3|66|2 rue du Lac|59380||1iv|11v|
+Hôtel Campanile Armbouts|h|3|39|Rue du Lac|59380||1iw|11e|
 Hôtel Première Classe Dunkerque Est Armbouts-Cappel|h|2||Rue du Lac|59380||1ir|11d|o
+Première Classe Dunkerque Est - Armbouts Cappel|h|||ZA du Lac|59380||1iu|122||dt

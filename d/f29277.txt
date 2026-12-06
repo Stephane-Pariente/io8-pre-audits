@@ -1,6 +1,9 @@
 @f29277|48.3|-4.2|fr|Sizun
-Hôtel des Voyageurs|h|2|11|2 Rue de L'argoat|29450||te|xt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Voyageurs|h|2|11|2 Rue de L'argoat|29450||te|xt|
 Gites de l'Ecole|mh|||Streat Ar Skol 4|29450||ki|1do|o
 Kergudon Gîtes et Chambres d’Hôtes|h||||29450||kg|1eu|o
 Gîte de Moguerou|ch||||29450||ku|1h5|mo
 Le Gîte de Joséphine|ch|||Le Launay|29450||pp|144|mo
+Camping de mon village|cp|||30 Le Gollen|29450||te|y0||dt
+Le Village du Moulin|ac||||29450||v9|wg||dt

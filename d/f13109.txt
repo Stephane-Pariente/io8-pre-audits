@@ -1,4 +1,8 @@
 @f13109|43.4|5.3|fr|Le Tholonet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Zenitude Aix-En-Provence - le Tholonet|rt|3|149|445 allée François Aubrun|13100||v4|1fz
-Hôtel B&B Aix en Provence le Tholonet|h|3|90|400 allée François Aubrun|13100||uy|1fy
+Hôtel B&B Aix en Provence le Tholonet|h|3|90|400 allée François Aubrun|13100||uy|1fy|
 Les Lodges Sainte Victoire Hôtel & Spa|h|5|38|2250 Route Cézanne|13100||yb|1jn
+Les Lodges Sainte-Victoire|h|5||2250 Route Cézanne|13100||y2|1ke||dt
+Comfort Aparthotel Aix Le Tholonet|vv|3||Le Tholonet 445 Allée François Aubrun|13100||v7|1g3||dt
+Les Chênes|mh|||195 Chemin Du Vallon des Gardes bas|13100||xb|1dd||dt

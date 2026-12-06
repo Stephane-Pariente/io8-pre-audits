@@ -1,6 +1,13 @@
 @f12094|44.5|2.4|fr|Entraygues-sur-Truyère
-Résidence Goélia les Gorges de la Truyère|rt|3|62|7 route de Villecomtal|12140||136|1ak
-Hôtel du Lion d'Or|h|3|44|2 route de laguiole|12140||145|1a5
-Hôtel la Rivière|h|3|31|60 avenue du Pont de Truyère|12140||15f|1am
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia les Gorges de la Truyère|rt|3|62|7 route de Villecomtal|12140||136|1ak|
+Hôtel du Lion d'Or|h|3|44|2 route de laguiole|12140||145|1a5|
+Hôtel la Rivière|h|3|31|60 avenue du Pont de Truyère|12140||15f|1am|
 Camping le Val de Saures|cp|3||Saures|12140||139|19z|m
 Parc Résidentiel de Loisirs le Village du Bastié|pr|3||LeBastie|12140||145|19m|m
+Parc résidentiel de Loisirs Le Bastié|cp|3||225, chemin Riou Casteau|12140||12j|18m||dt
+Camping Le Val de Saures|cp|3||15, chemin du camping|12140||13e|19c||dt
+Les Deux Vallées|h|||7, Avenue du Pont de Truyère|12140||14t|1a4||dt
+Ca Gîte sur Truyère|mh|||7 rue du Docteur Versepuech|12140||14o|19w||dt
+Gîte La Belle Ecole (L'escola polida)|ac|||28, route de Ginolhac|12140||191|180||dt
+Hôtel-Bistrorant 1610|h|||1, avenue du Pont de Truyère|12140||14o|1a1||dt

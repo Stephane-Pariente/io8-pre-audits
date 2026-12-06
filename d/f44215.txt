@@ -1,3 +1,7 @@
 @f44215|47.0|-1.6|fr|Vertou
-Hôtel la Haute Forêt|h|3|34|53 boulevard de l'Europe|44120||1b8|10y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Haute Forêt|h|3|34|53 boulevard de l'Europe|44120||1b8|10y|
 Hotel le Laurier Fleuri|h|2|10|460 route de Clisson|44120||1g0|wl
+La Vertabelle|mh|||14 rue Nicolas Appert|44120||1el|qp||dt
+Château du Portereau|h|4||Le Portereau|44120||1ar|rl||dt
+MAISON DE VACANCES LE PRIEURÉ SAINT-PIERRE|vv|||8 Rue du Camareux|44120||1b5|xa||dt

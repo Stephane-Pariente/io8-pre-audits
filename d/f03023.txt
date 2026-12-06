@@ -1,8 +1,12 @@
 @f03023|46.0|3.2|fr|Bellerive-sur-Allier
-Résidence Brit Hotel le Parc Vichy|rt|3|80|Rue de la Grange aux Grains|03700||w5|1ok
-Hôtel ibis Budget Vichy|h|2|72|145 Avenue de Vichy|03700||yx|1js
-Hôtel Première Classe Vichy - Bellerive-Sur-Allier|h|2|70|Impasse de la rue du Golf|03700||xm|1le
-Hôtel Campanile Vichy Bellerive-Sur-Allier|h|3|46|74 avenue de vichy|03700||xm|1l7
-Château du Bost|h|3|8|27 rue de Beauséjour|03700||v4|1hk
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Brit Hotel le Parc Vichy|rt|3|80|Rue de la Grange aux Grains|03700||w5|1ok|
+Hôtel ibis Budget Vichy|h|2|72|145 Avenue de Vichy|03700||yx|1js|
+Hôtel Première Classe Vichy - Bellerive-Sur-Allier|h|2|70|Impasse de la rue du Golf|03700||xm|1le|
+Hôtel Campanile Vichy Bellerive-Sur-Allier|h|3|46|74 avenue de vichy|03700||xm|1l7|
+Château du Bost|h|3|8|27 rue de Beauséjour|03700||v4|1hk|
 Camping Beau Rivage|cp|4||15/17 rue Claude Decloître|03700||w9|1qz|m
 Camping les Acacias|cp|4||18 rue Claude Decloître|03700||wd|1qn|m
+Villa Bernadette Ma Chère|mh|||10 rue Jacques Fourgeon|03700||wf|1mq||dt
+Maison Mandarine|mh|||91 avenue de Vichy|03700||xr|1kx||dt
+Le Clos 26|mh|||26 chemin des Barges|03700||ws|1l2||dt

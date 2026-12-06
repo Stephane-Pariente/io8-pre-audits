@@ -1,7 +1,9 @@
 @f78117|48.6|2.0|fr|Buc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Versailles Buc|h|3|48|ZAC du pré clos|78530|||
-Best Western The Hôtel Versailles|h|3|47|Avenue Morane Saulnier|78530||1ab|wm
+Best Western The Hôtel Versailles|h|3|47|Avenue Morane Saulnier|78530||1ab|wm|
 Buc Lounge Hôtel|h|2||Rue Louis Massotte 12|78530||1bu|yk|o
 Hôtel (nom non renseigné)|h||||78530||18k|xr|mo
 Hôtel (nom non renseigné)|h||||78530||18m|xz|mo
 Les Clefs du Roy|ap||||78530||18m|y0|mo
+Campanile Versailles - Buc|h|3||ZAC du Pré Clos - Rue Clément Ader|78532||18k|xp||dt

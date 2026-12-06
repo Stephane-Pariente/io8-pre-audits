@@ -1,5 +1,8 @@
 @f87034|45.5|0.7|fr|Champagnac-la-Rivière
-Gîte Lascaux|mh||||87150||1bc|1lr|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Lascaux|ap||||87150||1bc|1lr|o
 Camping Parc Verger|cp|2||Le Poteau|87150||1o8|1os|m
 Maison d'hôtes (nom non renseigné)|mh||||87150||1co|1h4|mo
 Maison d'hôtes (nom non renseigné)|mh||||87150||1ci|1h1|mo
+Cabane et emplacements à la ferme Ane et Carotte|cp|||Les Jarosses|87150||1so|1sm||dt
+Chambres d'hôtes Château de Brie|mh|||Château de Brie Lieu-dit château de Brie|87150||1cq|1ha||dt

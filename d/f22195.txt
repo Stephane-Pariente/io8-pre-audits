@@ -1,4 +1,5 @@
 @f22195|48.7|-3.3|fr|Pleubian
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chez Rose Marie|mh||||22610||12w|18e|o
 Clapotis & Potée|mh|||Rue de Kermagen 71|22610||15r|18j|o
 L'abri du Sillon|ah||||22610||13q|18x|o
@@ -7,3 +8,6 @@ Rando-gîte de Kermagen|mh|||Rue de Kermagen 98|22610||17r|180|o
 Camping Domaine de Laneros|cp|3||85 rue de Laneros|22610||19b|1lr|m
 Camping de Port la Chaîne|cp|4||Chemin du camping|22610||177|17h|m
 Les chardons bleu|ch|4|||22610||1ab|1iw|mo
+Camping Domaine de Laneros|cp|3||L'Armor-Pleubian 85 rue de Laneros|22610||19j|1mm||dt
+Flower Camping Port  la Chaîne|cp|4||Lieu dit Port La Chaîne|22610||178|1ah||dt
+Le Presbytère du Talbert|mh|||2 rue de Laneros|22610||18i|1iq||dt

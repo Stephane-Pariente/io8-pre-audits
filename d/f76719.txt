@@ -1,5 +1,6 @@
 @f76719|49.6|0.3|fr|Valmont
-Hôtel Maison Caillet|h|3|5|22 rue André Fiquet|76540||144|1hb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Maison Caillet|h|3|5|22 rue André Fiquet|76540||144|1hb|
 Hôtel Le Bec au Cauchois|h|||Rue André Fiquet 22|76540||146|1hd|o
 Le Clos du Hêtre|mh|||Chemin du Vivier 11|76540||12c|1r5|o
 Le Clos du Vivier|mh|||Chemin du Vivier 4|76540||12l|1ri|o

@@ -1,2 +1,10 @@
 @f55463|48.7|5.4|fr|Saint-Mihiel
-Hôtel de la Gare|h|3|21|4 Place de la Gare|55300||1ik|12a
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Gare|h|3|21|4 Place de la Gare|55300||1ik|12a|
+Auberge de jeunesse|ac|||26 Avenue de la 40e division|55300||1ix|110||dt
+Camping des Dames de Meuse|cp|||Base de plein air 1 Chemin du Gué Rappeau|55300||1k6|12s||dt
+Gîte de randonnée du Domaine de Marsoupe|ac|||Route de Woinville|55300||1fr|1dg||dt
+Chambres d'hôtes chez Marygrise|mh|||20 Rue Raymond Poincaré|55300||1gj|14f||dt
+Domaine du cloître de Saint-Christophe|cp|||99 Route de Woinville|55300||1gq|1ak||dt
+Chambres d'hôtes du Saillant|mh|||1 Route de Morvaux|55300||1hj|11t||dt
+Chambre d'hôte chez Anne-Laure|mh|||3 Rue Pierre de Coubertin|55300||1he|165||dt

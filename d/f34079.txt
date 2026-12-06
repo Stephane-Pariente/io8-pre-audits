@@ -1,8 +1,15 @@
 @f34079|43.5|3.3|fr|Clermont-l'Hérault
-Brit Hôtel Essentiel Clermont-L'hérault|h|2|30|12 rue du Mourvèdre, Espace Jules Milhau|34800||vr|16x
-Logis le Sarac Hôtel|h|3|22|11 RUE EUGENE SELMY|34800||xb|121
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel Essentiel Clermont-L'hérault|h|2|30|12 rue du Mourvèdre, Espace Jules Milhau|34800||vr|16x|
+Logis le Sarac Hôtel|h|3|22|11 RUE EUGENE SELMY|34800||xb|121|
 Le Mas de Font Chaude|mh||||34800||14n|ym|o
 Mas Aubrilha|h||||34800||x8|15c|o
 Camping du Salagou|cp|4||Lac du Salagou|34800||15w|nt|m
 La Thorie|ch|||Chemin de Picherille 169|34800||12q|10k|mo
 Maison en pierre|ch||||34800||xo|15y|mo
+CAMPING CLUB LAC DU SALAGOU|cp|4||Lac du Salagou Rives de Clermont l'Hérault|34800||14f|p3||dt
+LA GENESTIERE|mh|||826 route de Liausson La Genestière|34800||129|sz||dt
+DOMAINE MAXXIM|mh|||493 Chemin Pioch de Comte|34800||12u|sx||dt
+WORK & PLAY|ac|||11 Allée Roger Salengro|34800||zc|11j||dt
+AIR DE VACANCES|mh|||256 Chemin de Coussoulès|34800||xv|wq||dt
+PETIT PARADYZEN - DELUXE|mh|||120 F Route Jean Bénigne Milha|34800||13d|vd||dt

@@ -1,4 +1,9 @@
 @f44172|47.1|-1.6|fr|Sainte-Luce-sur-Loire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Inn Design Nantes|h|3|101|23 boulevard des Pâtureaux|44980||192|tk
-Hôtel ibis Budget Nantes Sainte Luce|h|2|58|4 RUE GUSTAVE EIFFEL|44980||19a|vo
+Hôtel ibis Budget Nantes Sainte Luce|h|2|58|4 RUE GUSTAVE EIFFEL|44980||19a|vo|
 Camping Belle Riviere|cp|3||Route des Perrières|44980||13t|xe|m
+CAMPING PAUSE LOIRE (BELLE RIVIÈRE)|cp|3||Route des Perrières|44980||165|14m||dt
+HÔTEL INN DESIGN NANTES|h|3||Route de Paris RB 23|44980||1b6|xh||dt
+HÔTEL AKENA|h|2||Domaine des Thébaudières rue d'Amsterdam|44980||16t|y7||dt
+La Longère du Plessis|mh|2||Le Grand Plessis|44980||14b|10f||dt

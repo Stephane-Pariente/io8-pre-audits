@@ -1,3 +1,5 @@
 @f42299|45.5|3.9|fr|Savigneux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Inter Hôtel Marytel|h|3|45|95 route de Lyon|42600||un|1hx
-Hôtel les Étoiles du Forez|h|2|30|4 rue des Métiers|42600||uj|1iw
+Hôtel les Étoiles du Forez|h|2|30|4 rue des Métiers|42600||uj|1iw|
+The originals Hôtel Marytel|h|3||95, route de Lyon|42600||un|1hw||dt

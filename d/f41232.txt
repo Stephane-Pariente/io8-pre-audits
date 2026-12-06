@@ -1,7 +1,8 @@
 @f41232|47.3|1.9|fr|Salbris
-Hôtel le Domaine de Valaudran|h|3|31|Route de Romorantin|41300||xi|11e
-Hôtel le Parc|h|3|23|8 avenue d'ORLéANS|41300||10d|162
-Hôtel la Sauldraie|h|3|11|81 avenue d'Orléans|41300||126|152
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine de Valaudran|h|3|31|Route de Romorantin|41300||xi|11e|
+Hôtel le Parc|h|3|23|8 avenue d'ORLéANS|41300||10d|162|
+Hôtel la Sauldraie|h|3|11|81 avenue d'Orléans|41300||126|152|
 Hôtel le Dauphin|h|2|8|57 boulevard de la République|41300||y5|16p
 La Vallée|mh|||Rue de l'Abreuvoir|41300||z6|15k|o
 Le Capitole|mh||||41300||yx|151|o
@@ -9,3 +10,4 @@ Le Lion D'or|mh||||41300||yw|16l|o
 Les Gîtes des Trappeurs|mh||||41300||12p|1a8|o
 Tourisme Sologne|mh|||Rue de l'Abreuvoir|41300||z6|15k|o
 Camping de Sologne|cp|3||8 allée de la sauldre|41300||107|16x|m
+Les Garçonnières de Sologne|mh|||9 Avenue de Toulouse|41300||xe|16q||dt

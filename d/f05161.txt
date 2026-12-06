@@ -1,12 +1,13 @@
 @f05161|44.8|6.4|fr|La Salle-les-Alpes
-Résidence Mmv Serra Neva|rt|4|164|26 allée des iscles|05240||168|16e
-Résidence Odalys Aquisana|rt|3|76|9 bis Allée des iscles|05240||15w|16j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Mmv Serra Neva|rt|4|164|26 allée des iscles|05240||168|16e|
+Résidence Odalys Aquisana|rt|3|76|9 bis Allée des iscles|05240||15w|16j|
 Hôtel les Alpes d'Azur|h|3|74|1 Route de Briançon|05240||13a|1b2
-Hôtel & Spa le Grand Aigle|h|4|60|1 Chemin du cavaillou Hameau du Bez|05240||145|16j
-Hôtel & Spa Rock Noir|h|4|32|1 Place de l'Aravet|05240||13u|19p
+Hôtel & Spa le Grand Aigle|h|4|60|1 Chemin du cavaillou Hameau du Bez|05240||145|16j|
+Hôtel & Spa Rock Noir|h|4|32|1 Place de l'Aravet|05240||13u|19p|
 Hôtel la Vieille Ferme|h|3|27|16 Chemin des Croses|05240||14b|1aj
 Hôtel Mont Thabor|h|3|27|1 bis chemin de l'envers, Hôtel Mont Thabor|05240||13z|196
-Hôtel Christiania|h|3|25|1886 Route de Briançon|05240||14a|195
+Hôtel Christiania|h|3|25|1886 Route de Briançon|05240||14a|195|
 Hôtel le Frejus|h|1|25|326 route du Bez|05240||141|17o
 Hi Serre Chevalier|ac||18|2 Chemin du Cavaillou|05240||145|16j
 Le Serre Chevalier|h||22|Allée des Peytavines 14|05240||13q|19t|o
@@ -23,3 +24,5 @@ Le Cerf Che|ch|||Chemin du Plan du Duc 159|05240||13h|1b8|mo
 Maison Vallon|ch|||Passage du Sate 39|05240||13t|16n|mo
 Maison de la Cime|ch||||05240||17h|1cz|mo
 Village de Vacances Ucpa Serre Chevalier|vv|3||2 route du Bez|05240||13w|17u|m
+Hôtel Mont Thabor|h|3||34 Route de Briançon|05240||14d|18e||dt
+Hôtel Club Vacances Bleues Les Alpes d'Azur|h|3||6 Traverse du Torrent|05240||12i|1d5||dt

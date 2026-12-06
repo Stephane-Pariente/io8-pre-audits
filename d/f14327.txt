@@ -1,7 +1,9 @@
 @f14327|49.0|-0.5|fr|Hérouville-Saint-Clair
-Hôtel Mercure Caen Côte de Nacre|h|4|88|2 place de Boston|14200||1n1|13w
-Hôtel ibis Caen Porte d'Angleterre|h|3|82|4 Quartier Savary|14200||1if|19r
-Hôtel Kyriad Caen Nord Hérouville-Saint-Clair|h|3|66|Impasse des ormes|14200||1m1|1d3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Caen Côte de Nacre|h|4|88|2 place de Boston|14200||1n1|13w|
+Hôtel ibis Caen Porte d'Angleterre|h|3|82|4 Quartier Savary|14200||1if|19r|
+Hôtel Kyriad Caen Nord Hérouville-Saint-Clair|h|3|66|Impasse des ormes|14200||1m1|1d3|
 Hôtel ibis Budget Caen Hérouville Saint-Clair|h|2|47|Impasse des Ormes|14200||1m1|1d3
 Brit Hôtel Caen Herouville|h|3|38|717 avenue du General de GAULLE|14200||1ml|173
 Campanile|h|||2|14200||1m9|1cw|o
+Ibis Budget Caen Hérouville-Saint-Clair|h|2||Boulevard du bois Impasse des ormes|14200||1mt|1c5||dt

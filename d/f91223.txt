@@ -1,5 +1,7 @@
 @f91223|48.3|2.0|fr|Étampes
-Hôtel ibis Étampes|h|3|67|14 rue du Rempart|91150||11u|19s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Étampes|h|3|67|14 rue du Rempart|91150||11u|19s|
 Comfort Hotel|h|3|55|Avenue de Coquerive|91150||118|1bi
 Gîte rural|mh||||91150||17t|tu|o
 Hôtel de la Gare|h||||91150||11y|18i|o
+Comfort Hôtel|h|3||Avenue de Coquerive|91150||118|1b7||dt

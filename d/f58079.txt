@@ -1,5 +1,9 @@
 @f58079|47.3|3.4|fr|Clamecy
-Hostellerie de la Poste|h|3|24|9 place émile Zola|58500||18e|xq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de la Poste|h|3|24|9 place émile Zola|58500||18e|xq|
 La Boule D’Or|h|1|12||58500||18g|ym|o
 Camping Municipal du Pont Picot|cp|2||RUE DE CHEVROCHES|58500||17i|y2|m
 Gîtedu Val des Rosiers|ch||||58500||1bv|t9|mo
+Camping du Pont Picot|cp|2||Rue de Chevroches|58500||16c|zg||dt
+Le Bief de Clamecy|mh|||20 Rue des Moulins|58500||18c|wv||dt
+L'Île du Perthuis|ac|||Quai de Bethléem|58500||18m|yd||dt

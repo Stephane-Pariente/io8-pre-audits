@@ -1,4 +1,9 @@
 @f72363|48.0|0.3|fr|Tuffé Val de la Chéronne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château de Launay|mh||10||72160||y7|1cz|o
 Auberge de l'Abbaye|h|||Place du Général Leclerc 4|72160||vw|1o4|o
 Camping du Lac|cp|4||Plan d'eau|72160||wl|1n7|m
+Camping du Lac|cp|4||Base de loisirs plan d'eau 22 rue du Plan d'eau|72160||vy|1nq||dt
+Bistrot de l'Abbaye|h|||4 place du Général-Leclerc|72160||vf|1nj||dt
+Gîte de la Méaltière|ac|||Lieu-Dit, La Méaltière|72160||vb|1ou||dt
+Gîte de La Vimelle|ac|||Lieu-dit Le Petit Greffier|72160||yl|1pj||dt

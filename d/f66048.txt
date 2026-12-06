@@ -1,5 +1,6 @@
 @f66048|42.3|3.0|fr|Cerbère
-Hôtel la Vigie|h|3|19|3 route d'Espagne|66290||12z|1ar
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Vigie|h|3|19|3 route d'Espagne|66290||12z|1ar|
 Epaf Vacances|h||||66290||134|19y|o
 Hôtel Arago|h|||Rue des Porteurs 9|66290||12r|1ag|o
 Hôtel Belvédère du Rayon Vert|ap||||66290||141|1ak|o
@@ -11,3 +12,5 @@ Résidence Orfea Cerbère|h|||Rue des Oliviers|66290||13r|18h|o
 Résidence Victor Jara|h||||66290||12w|1a8|o
 Village des Aloès|h|3||Avenue de Peyrefitte 65|66290||16z|18j|o
 Location Mer-vermeille|ch||||66290||18d|17a|mo
+HOTEL ARAGO|h|||11 rue des Porteurs|66290||12w|1ag||dt
+CAMPING MUNICIPAL CERBERE|cp|||Cap Peyrefite|66290||17j|18p||dt

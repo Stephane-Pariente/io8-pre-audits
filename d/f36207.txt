@@ -1,8 +1,9 @@
 @f36207|46.2|1.5|fr|Saint-Plantaire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant du Lac|h|2|5||36190||1hs|zh|o
 Gîte La Petite Fileuse|ap|3|8||36190||1ke|ze|mo
 Les Fougères du Lac : Gîte Guillaumin|ap|3|5||36190||1rd|xk|mo
-Rocher de la Fileuse|ap||4||36190||1ju|yk|mo
+Rocher de la Fileuse|ap|3|4||36190||1ju|yk|mo
 Gîte du Val de Creuse|ap||2||36190||1n8|130|mo
 Appartement touristique (nom non renseigné)|ap||||36190||1nk|137|mo
 Camping Municipal de Fougères|cp|3||19 Plage de Fougères|36190||1q7|ve|m

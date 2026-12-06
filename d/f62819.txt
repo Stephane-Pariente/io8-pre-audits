@@ -1,3 +1,7 @@
 @f62819|50.6|2.1|fr|Tilques
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Najeti Hôtel Château de Tilques|h|3|50|Rue du Château|62500||1e6|wz
-Château Tilques|h||51|Rue du Château 12|62500||1cm|vp|o
+Château Tilques|h|3|51|Rue du Château 12|62500||1cm|vp|o
+Camping Les Marais|cp|||2 bis Rue du Rivage|62500||1et|vl||dt
+CHAMBRES DU MARAIS|mh|||3 Rue du Moulin|62500||1cb|re||dt
+Camping Le Lansbergues|cp|||30 Le Lansbergues|62500||1fi|wr||dt

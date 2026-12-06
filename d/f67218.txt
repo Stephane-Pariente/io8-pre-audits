@@ -1,4 +1,5 @@
 @f67218|48.4|7.6|fr|Illkirch-Graffenstaden
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Appart'hotel - Résidence Coeur Europe|rt|4|193|15 A rue de l'Industrie|67400||11c|10k
 7hôtel&spa|h|4|137|550 Boulevard Sébastien Brandt|67400||y6|12m
 Résidence Adagio Access Strasbourg Illkirch|rt|3|102|106  avenue de Strasbourg|67400||13e|11q
@@ -6,3 +7,6 @@ Hôtel d'Alsace|h|3|81|187 route de Lyon|67400||zl|uo
 Hôtel Restaurant du Chasseur|h|2|9|70 ROUTE DE LYON|67400||10t|x7
 Aparthotel Adagio Access|h|2|||67400||12b|110|o
 Le Domino|h|2|||67400||14t|10x|o
+Hôtel d'Alsace|h|3||187 route de Lyon|67400||10l|w0||dt
+Le chasseur|h|2||70 route de Lyon|67400||115|y1||dt
+Hôtel 7Hotel&Spa|h|4||550 boulevard Sébastien Brant|67400||yr|126||dt

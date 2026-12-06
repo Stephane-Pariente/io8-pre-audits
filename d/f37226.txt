@@ -1,6 +1,9 @@
 @f37226|47.0|0.5|fr|Sainte-Maure-de-Touraine
-Hôtellerie du Cheval Blanc|h|2|13|55 avenue du Général de Gaulle|37800||v3|wc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtellerie du Cheval Blanc|h|2|13|55 avenue du Général de Gaulle|37800||v3|wc|
 Hostellerie les Hauts de Sainte Maure|h|4|10|2 avenue du Général de Gaulle|37800||w9|x2
-Chambres des Coteaux|h||||37800||u8|yb|o
+Chambres des Coteaux|ap||||37800||u8|yb|o
 Grand Menasson|h||||37800||uk|y1|o
 La Chuchotière|h||||37800||uv|wy|o
+Au grand menasson|mh|||Le Grand Menasson|37800||vw|150||dt
+La maison aquarelle|mh|||7 rue Albert masson|37800||un|x1||dt

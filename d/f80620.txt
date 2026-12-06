@@ -1,7 +1,11 @@
 @f80620|49.8|2.8|fr|Péronne
-Best Western Hotel Saint Claude|h|3|40|42 place Louis Daudre|80200||zv|115
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hotel Saint Claude|h|3|40|42 place Louis Daudre|80200||zv|115|
 Campanile|h|2|||80200||tq|102|o
 La Picardiére|h||||80200||110|13c|o
 La Porte De Bretagne|mh||||80200||10e|12c|o
-Noir Lion|h|||Rue du Noir Lion 16|80200||zg|10n|o
+Noir Lion|mh|||Rue du Noir Lion 16|80200||zg|10n|o
 Camping du Port de Plaisance|cp|3||Route de Paris|80200||v7|10x|m
+Le Brochet|cp|||88 rue Georges Clémenceau|80200||11o|14c||dt
+Hôtel Kyriad|h|3||142 route de Paris|80200||tq|103||dt
+Camping du Port de Plaisance|cp|3||Route de Paris|80200||wp|10u||dt

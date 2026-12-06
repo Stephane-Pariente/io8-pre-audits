@@ -1,5 +1,9 @@
 @f22362|48.6|-3.4|fr|Tréguier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Aigue Marine|h|3|41|5 rue Marcelin Berthelot|22220||1g3|1cn
-Hôtel du Trégor|h|3|27|17 rue Marcellin Berthelot|22220||1fe|1d6
+Hôtel du Trégor|h|3|27|17 rue Marcellin Berthelot|22220||1fe|1d6|
 Hôtel Restaurant l'Estuaire|h|1|8|5 place du Général de Gaulle|22220||1gb|1cf
 Castel Trégor|h||||22220||1fl|1as|o
+Rest'à Flots|h|1||5 place du Général de Gaulle|22220||1gc|1cd||dt
+B&B du Cloître|mh|||1 Place du Martray|22220||1g6|1b5||dt
+Catherine Augès|mh|||25 rue Saint-André|22220||1g1|1by||dt

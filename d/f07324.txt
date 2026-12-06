@@ -1,8 +1,9 @@
 @f07324|44.9|4.7|fr|Tournon-sur-Rhône
-Hôtel Azalées|h|3|38|6 avenue de la Gare|07300||19l|11f
-Hôtel les Amandiers|h|3|25|13 avenue de Nîmes|07300||18y|13j
-Hôtel Restaurant le Château|h|3|20|12 quai Marc Seguin|07300||1ap|115
-Hôtel de la Villeon|h|4|16|2 rue Davity|07300||1al|10b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Azalées|h|3|38|6 avenue de la Gare|07300||19l|11f|
+Hôtel les Amandiers|h|3|25|13 avenue de Nîmes|07300||18y|13j|
+Hôtel Restaurant le Château|h|3|20|12 quai Marc Seguin|07300||1ap|115|
+Hôtel de la Villeon|h|4|16|2 rue Davity|07300||1al|10b|
 Hôtel la Chaumière|h|1|7|76 quai Farconnet|07300||1aw|107
 Tikazéla Escale|mh||7||07300||19x|oj|o
 Dream|mh||||07300||19a|13t|o
@@ -15,3 +16,5 @@ Camping les Foulons|cp|3||220 route de Lamastre|07300||19x|pd|m
 Camping les Sables|cp|3||218 route de Lamastre|07300||19r|ps|m
 Gîte Domaine de Meyras|ch||||07300||146|of|mo
 Le Pied du Géant|ch|||Grande Rue 25|07300||1aj|10o|mo
+Hôtel la Chaumière|h|2||76, quai Farconnet|07300||1b2|zs||dt
+Camping MAUI|cp|3||222 route de Lamastre|07300||19y|ou||dt

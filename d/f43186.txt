@@ -1,4 +1,5 @@
 @f43186|44.8|4.0|fr|Saint-Front
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Centre Gérard Chavaroche|mo||38||43550||1d2|13u|o
 Les Bastides du Mézenc|mh||||43550||116|19d|o
 Gîte La Louvêche|ch||||43550||153|19q|mo
@@ -8,3 +9,6 @@ La Bâtisse|ch||||43550||1fr|11o|mo
 La Mandra|ch||||43550||17t|13i|mo
 La Redonde|ch||||43550||17q|13e|mo
 Les Mille Fleurs|ch||||43550||1c5|13y|mo
+Gite Auberge L'Herminette|ac|||Bigorre 38 route des Chaumières|43550||1id|qo||dt
+Centre d'Accueil de Saint-Front|vv|||Route du Charron|43550||1d0|13u||dt
+Gite les Mille Fleurs|ac|||18 Chemin de la Gazelle|43550||1df|13x||dt

@@ -1,8 +1,9 @@
 @f82112|44.0|0.9|fr|Moissac
-Hôtel Restaurant Spa le Moulin de Moissac|h|3|36|1 promenade Sancert|82200||rt|1fn
-Hôtel le Chapon Fin|h|3|24|3 place des Récollets|82200||so|1fn
-Hôtel l'Armateur|h|3|16|22 rue du Pont|82200||s1|1ep
-Hôtel des Crêtes de Pignols|h|2|12|1167 Côte de Pignols|82200||yy|1pv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Spa le Moulin de Moissac|h|3|36|1 promenade Sancert|82200||rt|1fn|
+Hôtel le Chapon Fin|h|3|24|3 place des Récollets|82200||so|1fn|
+Hôtel l'Armateur|h|3|16|22 rue du Pont|82200||s1|1ep|
+Hôtel des Crêtes de Pignols|h|2|12|1167 Côte de Pignols|82200||yy|1pv|
 L'Arche de Moissac|mh||5|Rue Hippolyte Detours 1|82200||td|1g9|o
 L'Espagnette|mh||5|Chemin de l'Espagnette 270|82200||pm|16h|o
 La Maison Lydia|mh||4|2 bis|82200||se|1ey|o
@@ -22,7 +23,7 @@ La Petite Lumière|mh|||Chemin du Calvaire 1183|82200||tc|1ef|o
 La Prévôté|mh||||82200||tc|1gn|o
 Le Lodge de la Madeleine|mh|||Chemin de Sèges à la Madeleine 543|82200||tk|14n|o
 Le Pont Napoléon|h|2|||82200||rt|1ep|o
-Les Étoiles|mh|||Rue Falhière 4|82200||sn|1f2|o
+Les Étoiles|ac|||Rue Falhière 4|82200||sn|1f2|o
 Ultreïa|mh|||Avenue Pierre Chabrié 45|82200||sk|1dy|o
 Chalet (nom non renseigné)|ch||3|Boulevard Camille Delthil 83|82200||t9|1g3|mo
 La Fuite en Égypte|ch||3|Rue Guileran 29|82200||td|1ft|mo
@@ -36,3 +37,6 @@ Maison d'hôtes (nom non renseigné)|mh|||Route des Vergers 1402|82200||st|1p7|m
 Maison d'hôtes (nom non renseigné)|mh|||Chemin du Calvaire 586|82200||tt|1cp|mo
 Maison d'hôtes (nom non renseigné)|mh|||Allée des Abricotines 20|82200||za|183|mo
 Maison d'hôtes (nom non renseigné)|mh|||Côte Saint-Michel 9|82200||tt|1fl|mo
+Camping Le Moulin de Bidounet|cp|3||Chemin du Moulin de Bidounet|82200||qs|1gn||dt
+Comme une Parenthèse|ac|||10 boulevard de Brienne|82200||t6|1f0||dt
+La chambre Hildegarde|mh|||10 Boulevard de Brienne|82200||t6|1f0||dt

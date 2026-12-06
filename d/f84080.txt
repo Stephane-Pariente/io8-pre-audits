@@ -1,7 +1,9 @@
 @f84080|43.9|4.8|fr|Monteux
-Le Blason de Provence|h|3|18|515 route de carpentras|84170||126|1mk
-Hôtel le Domaine d'Euphony|h|4|12|579 Chemin de la Sorguette|84170||yd|1ch
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Blason de Provence|h|3|18|515 route de carpentras|84170||126|1mk|
+Hôtel le Domaine d'Euphony|h|4|12|579 Chemin de la Sorguette|84170||yd|1ch|
 Domaine de Bournereau|h||||84170||y6|1cr|o
 La maison de mon père|mh||||84170||13i|1pq|o
 Select Hôtel|h||||84170||11o|1jz|o
 Gîtes du Domaine de Patris|ch|||Route de Patris 1777|84210||wf|1qm|mo
+Chambres d'hôtes - Mas de la Bimarde|mh|||179b, chemin de la Tapy|84170||11l|1dy||dt

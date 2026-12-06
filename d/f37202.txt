@@ -1,2 +1,4 @@
 @f37202|47.0|0.1|fr|La Roche-Clermault
-Hôtel Imago|h|3|15|1 impasse du Haut Clos|37500||157|rv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Imago|h|3|15|1 impasse du Haut Clos|37500||157|rv|
+La Troglodyte|mh|||13 rue du Château|37500||12j|ru||dt

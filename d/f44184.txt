@@ -1,19 +1,33 @@
 @f44184|47.1|-2.4|fr|Saint-Nazaire
-Résidence Appart'city Saint-Nazaire|rt|3|114|4 rue Jeanne Chauvin|44600||17e|12e
-Résidence Zenitude les Portes de l'Océan|rt|3|112|47 boulevard de la Libération|44600||1er|1go
-Hôtel B&B Saint Nazaire Pornichet|h|3|83|5 Rue Des Troènes|44600||1ab|14p
-Résidence Adagio Access Saint-Nazaire|rt|3|80|35 rue de l'Étoile du Matin|44600||18i|yx
-Hôtel Holiday Inn Express Saint-Nazaire|h|3|75|1 rue de la Floride|44600||1cr|1i8
-Hôtel Aquilon|h|4|73|2 rue Michel Ange|44600||17v|10g
-Hôtel ibis Budget|h|2|65|2 Boulevard de l'Atlantique|44600||1fk|1gp
-Hôtel ibis Styles Saint Nazaire Centre Gare|h|3|58|2 Boulevard de L'Atlantique|44600||1fk|1gp
-Brit Hôtel Saint-Nazaire Centre|h|3|56|4 avenue du commandant l'Herminier|44600||1fl|1g4
-Hotel de l’Europe The Originals City Saint Nazaire|h|3|34|2 Place des martyrs de la résistance|44600||1dd|1gk
-Best Western Hôtel de la Plage|h|3|31|37 rue du Commandant Charcot|44600||12f|xf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city Saint-Nazaire|rt|3|114|4 rue Jeanne Chauvin|44600||17e|12e|
+Résidence Zenitude les Portes de l'Océan|rt|3|112|47 boulevard de la Libération|44600||1er|1go|
+Hôtel B&B Saint Nazaire Pornichet|h|3|83|5 Rue Des Troènes|44600||1ab|14p|
+Résidence Adagio Access Saint-Nazaire|rt|3|80|35 rue de l'Étoile du Matin|44600||18i|yx|
+Hôtel Holiday Inn Express Saint-Nazaire|h|3|75|1 rue de la Floride|44600||1cr|1i8|
+Hôtel Aquilon|h|4|73|2 rue Michel Ange|44600||17v|10g|
+Hôtel ibis Budget|h|2|65|2 Boulevard de l'Atlantique|44600||1fk|1gp|
+Hôtel ibis Styles Saint Nazaire Centre Gare|h|3|58|2 Boulevard de L'Atlantique|44600||1fk|1gp|
+Brit Hôtel Saint-Nazaire Centre|h|3|56|4 avenue du commandant l'Herminier|44600||1fl|1g4|
+Hotel de l’Europe The Originals City Saint Nazaire|h|3|34|2 Place des martyrs de la résistance|44600||1dd|1gk|
+Best Western Hôtel de la Plage|h|3|31|37 rue du Commandant Charcot|44600||12f|xf|
 Hôtel Anaïade|h|3|30|45 route de fondeline|44600||1fs|s5
 Hôtel le Berry|h|3|27|1 place Pierre Semard|44600||1fe|1gh
 Hôtel Le Bretagne|h||||44600||1ck|1fr|o
 La Belle Etoile|h|||Rue Jean Jaurès 45|44600||1du|1gm|o
-Le Poulpe|ah||||44600||1cb|1hd|o
+Le Poulpe|ac||||44600||1cb|1hd|o
 Camping de l'Eve|cp|4||Route du fort de l'Eve Saint Marc sur Mer|44600||135|yr|m
 Hôtel (nom non renseigné)|h||||44600||1cg|1ho|mo
+HOTEL ANAÏADE, THE ORIGINALS CITY SAINT-NAZAIRE|h|3||45 route de Fondeline ZA de Brais|44600||1fo|t0||dt
+CAMPING CAPFUN L'EVE|cp|4||51 Route du Fort de l'Eve|44600||13c|10s||dt
+APPART'CITY SAINT-NAZAIRE CENTRE|vv|2||16 rue du 28 février 1943|44600||1co|1hj||dt
+Villa Kerarvan|mh|||3 Rue Sophie-Tatischeff St Marc sur Mer|44600||133|xo||dt
+RESTAURANT DE LA PLAGE DE MR HULOT|h|||37 rue du Commandant Charcot - Saint-Marc sur Mer|44600||12f|xh||dt
+L'ESCALE DES CABOTEURS|mh|||9 Rue des Caboteurs|44600||1cr|1hb||dt
+SMART APPART SAINT-NAZAIRE|vv|||39 rue François Marceau|44600||1cy|1gj||dt
+LES COMPTOIRS D'ALICE ET JULES|h|||Chemin Vert - L'Immaculée|44600||1g0|158||dt
+CHAMBRE D'HÔTES AU CHATEAU SAINT- MARC|mh|||1 ROUTE DE L'OCEAN|44600||12g|wi||dt
+CHAMBRE D'HOTES LA COMPAGNIE DES 5 MONDES|mh|||8 rue de Trignac|44600||1gw|1l2||dt
+TY'SACHA|mh|||7 Chemin de la Maison Nantaise|44600||1fv|uv||dt
+SMART-LIVING|vv|||55 Boulevard Victor Hugo|44600||1et|1f5||dt
+LE PETIT GOINFRE|h|||3 passage Henri Gautier|44600||1cf|1ho||dt

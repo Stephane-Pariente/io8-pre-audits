@@ -1,4 +1,5 @@
 @f67052|48.3|7.2|fr|Bœrsch
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Etape 9|mh||4|Place de l'étoile 9|67530||1ay|1ln|o
 Taubert Alain|mh||3||67530||1d7|1vq|o
 Hôtel des Vosges|h|||Route de Grendelbruch 4|67530||1b3|1mh|o
@@ -8,12 +9,17 @@ DURR Francis|ap|||Cour du Chapitre 2|67530||1b5|1tx|mo
 Fuhrmann Rémy|ap||||67530||1bv|1un|mo
 Gassner Daniel|ap|||Rue de l'Ehn 34|67530||1ag|1jb|mo
 Geiger René|ap||||67530||1by|1up|mo
-HUCK Odile|ap|||Rue du Stade 14|67530||1cj|1wa|mo
+HUCK Odile|ap|3||Rue du Stade 14|67530||1cj|1wa|mo
 Hasenclever Lydie|ap|||Rue de l'Ehn 22|67530||1ai|1k9|mo
-Hoffmann Sylvia|ap||||67530||1df|1ug|mo
-Hummel Bernard|ap|||Cour du Chapitre 4|67530||1b6|1tq|mo
+Hoffmann Sylvia|ap|3|||67530||1df|1ug|mo
+Hummel Bernard|ap|3||Cour du Chapitre 4|67530||1b6|1tq|mo
 Hummel Florent|ap||||67530||1c3|1up|mo
 Munch Charles|ap|||Route de la Forêt 40|67530||198|1gz|mo
 Spitznagel Michel|ap|||Rue Charles Spindler 13|67530||1bj|1u8|mo
 Vonscheidt Daniel|ap||||67530||1da|1v7|mo
 Wantz Jean-Paul|ap|||Rue de Dietrich 12|67530||1bg|1vh|mo
+Camping La Forêt - Vacances André Trigano|cp|2||Route de Grendelbruch|67530||1cm|1mr||dt
+Chambres d'Hôtes bienvenue-willkommen de M. TAUBERT A.|mh|||3 route de Rosheim|67530||1d6|1vq||dt
+La petite Odile|mh|||3 rue Paul Appell|67530||1au|1lu||dt
+Le clos Saint Léonard|mh|||52 route de Saint-Léonard|67530||1bx|1uf||dt
+Chambre d'hôtes chez Marianne|mh|||6 rue Jacques Coulaux|67530||1br|1m0||dt

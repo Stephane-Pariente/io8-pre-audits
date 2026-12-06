@@ -1,4 +1,5 @@
 @f66106|42.3|2.6|fr|Maureillas-las-Illas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gite Camelia|mh||||66480||yn|1fa|o
 Gîte d’étape municipal Las Illas|ah||||66480||yu|1fa|o
 Hostal dels Trabucayres|ah||||66480||ym|1f7|o
@@ -10,3 +11,7 @@ Camping Val Roma Park|cp|3||Route Départementale 900|66480||1kk|1q4|m
 Camping les Bruyères|cp|3||Route de Céret|66480||1hm|1hg|m
 La Rome|ap||||66480||1mg|1qu|mo
 Maison Chêne Liège|ap||||66480||1gn|1lh|mo
+CAMPING LE VAL ROMA PARK|cp|3||D900, Les Thermes du Boulou|66480||1le|1q3||dt
+CAMPING LES PINS LE CONGO|cp|4||Route de Céret, RD 618|66480||1h0|1iz||dt
+CAMPING LES BRUYERES|cp|3||Route de Céret, RD 618|66480||1hg|1i8||dt
+CAMPING NATURISTE LA CLAPÈRE|cp|3||Route départementale 13|66480||1ds|1kp||dt

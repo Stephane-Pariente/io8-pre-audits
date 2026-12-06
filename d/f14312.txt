@@ -1,9 +1,15 @@
 @f14312|49.2|-1.2|fr|Grandcamp-Maisy
-Résidence Adonis Grandcamp les Isles de Sola|rt|3|81|8 rue du joncal|14450||1g0|156
-La Grandcopaise|h||||14450||1g9|179|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Adonis Grandcamp les Isles de Sola|rt|3|81|8 rue du joncal|14450||1g0|156|
+La Grandcopaise|mh||||14450||1g9|179|o
 Aire Naturelle du Fort Samson|cp|||25 rue du Fort Samson|14450||1go|13t|m
 Camping Gcu Grandcamp-Maisy|cp|1||68 rue du Docteur Boutrois|14450||1fi|180|m
 Camping la Ferme du Colombier|cp|1||Ferme du colombier|14450||1g9|19t|m
 Camping le Joncal|cp|4||Quai du Petit Nice|14450||1g9|15h|m
 Gîte La Rose des Vents|ap||||14450||1e9|15o|mo
 La Ferme du Colombier|ch|3|||14450||1ea|12y|mo
+Domaine des Piéris -  Chambre d'hôtes UTAH|mh|||29 rue du château d'eau Le Hameau Poix|14450||1bx|18w||dt
+CH de Létanville|mh|||2 route de Letanville|14450||1bs|1bm||dt
+Centre UNCMT Les Quiéri Quiérettes|vv|||10 Quai Crampon|14450||1gk|174||dt
+Centre UNCMT Les Aigues Marines|vv|||18 Quai Crampon|14450||1gk|175||dt
+Aire Naturelle de camping Le Pont du Hable|cp|||Le Pont du Hable|14450||1hn|1e8||dt

@@ -1,2 +1,7 @@
 @f03128|46.2|2.3|fr|Huriel
-Hôtel-restaurant-café George Sand|h||||03380||1c5|1ct|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel-restaurant-café George Sand|h|1|||03380||1c5|1ct|o
+Ecocamping l'Alternatif|cp|||Rue du Moulin de Lyon|03380||1df|19x||dt
+Viva villa|mh|||1 place de l’Eglise|03380||1cm|1cy||dt
+Chambre d'hôte Les Malvaux|mh|||28 ROUTE  DES MALVAUX|03380||1ml|1o1||dt
+Chambre d'hôtes Clos des Farillats|mh|||42 rue de Bellevue|03380||1lb|1j5||dt

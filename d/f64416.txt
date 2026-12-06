@@ -1,6 +1,13 @@
 @f64416|43.2|-0.9|fr|Navarrenx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Commerce|h|2|11|1 PLACE DES CASERNES|64190||yb|12a
 Gite communal l'Arsenal|ah|||Rue Saint-Germain 41|64190||y3|12k|o
 Gite pèlerin "L'Alchimiste"|mh||||64190||y8|12r|o
-Le Cri de la Girafe|mh||||64190||xg|144|o
+Le Cri de la Girafe|ac||||64190||xg|144|o
 Camping Beau Rivage|cp|3||Allée des Marronniers|64190||xc|12m|m
+Hôtel le Commerce|h|2||Place des Casernes|64190||y8|12h||dt
+Le Commerce|h|||place des Casernes|64190||y3|12m||dt
+Le Relais du Jacquet|mh|||42 rue Saint Germain|64190||y0|12q||dt
+Maison Geze|mh|||32 Rue du Faubourg|64190||xb|14y||dt
+De couleurs et d'eau fraîche|ac|||9 Camí Dou Mouli|64190||wo|177||dt
+La Pause ô logis gourmande|mh|||4 Ter Cami dou Mouli|64190||wr|17a||dt

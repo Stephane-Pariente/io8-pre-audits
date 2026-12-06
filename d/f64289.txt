@@ -1,5 +1,7 @@
 @f64289|43.3|-1.4|fr|La Bastide-Clairence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Collines Iduki|rt|4|36|Route de la côte|64240||10g|11s
-Les Collines Iduki|h|||Route de la Côte|64240||114|13k|o
+Les Collines Iduki|vv|4||Route de la Côte|64240||114|13k|o
 Camping les Terrasses de Xapitalia|cp|3||Route de Cambo|64240||xu|12t|m
 Les Chalets de Pierretoun|ch||||64240||v4|1gu|mo
+Maison Perbos - chambres d'hôtes|mh|||1491 Route de Pessarou|64240||ww|16z||dt

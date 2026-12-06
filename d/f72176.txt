@@ -1,6 +1,11 @@
 @f72176|47.5|0.0|fr|Le Lude
-Hôtel Domaine de la Courbe|h|3|30|672 route de coémont|72800||1c9|uw
-Hôtel la Renaissance|h|3|8|74 boulevard fisson|72800||14v|16k
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine de la Courbe|h|3|30|672 route de coémont|72800||1c9|uw|
+Hôtel la Renaissance|h|3|8|74 boulevard fisson|72800||14v|16k|
 L'Odyssée Champêtre|h||||72800||14v|16q|o
 L'hostellerie du Maine|h||||72800||13e|171|o
 Camping Municipal au Bord du Loir|cp|3||Route du Mans|72800||18x|1b6|m
+Camping Au Bord du Loir|cp|3||Route du Mans D.307|72800||15r|18u||dt
+Restaurant Le Maine|h|||17, avenue de Saumur|72800||11t|15n||dt
+Gîte de groupe Vaunaval|ac|||Vaunaval Lieu dit Lüna Park Route de Coulongé|72800||16q|1b9||dt
+Gîtes de la ferme du château de Lorrière|ac|||Laurière Dissé sous le Lude|72800||o6|13d||dt

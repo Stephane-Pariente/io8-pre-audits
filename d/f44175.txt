@@ -1,5 +1,14 @@
 @f44175|47.2|-2.5|fr|Saint-Lyphard
-Hotel de la Briere|h|3|13|10 Rue du Vignonnet|44410||1ja|1j2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel de la Briere|h|3|13|10 Rue du Vignonnet|44410||1ja|1j2|
 Domaine de Pan|h|4|3|14 le nezyl|44410||1bj|1ek
 Camping Fleur de Brière|cp|3||Route d'herbignac|44410||18c|yc|m
 Gîte de Kerbriant|ch||||44410||1c3|1aa|mo
+Chambre d'hôtes Les Nymphéas|mh|||345 Le Gravais|44410||19a|17y||dt
+Au beau jardin fleuri|mh|||13 le Crelin|44410||1h5|1ei||dt
+Camping - Fleur de Brière|cp|3||Route d'Herbignac|44410||1iq|1j0||dt
+Chambre d'hôtes Brad-en-Brière - Brad-en-Brière - Chambre d'hôte 2 personnes au coeur de la Brière|mh|||204 Le Crugo|44410||1aa|17x||dt
+La Belisiane|mh|||420 Le Clos d'Orange|44410||1g2|1ji||dt
+Les chambres de Ker Holen|mh|||23 rue du Gosquet|44410||1jj|1el||dt
+Le Pavillon de la Brière|mh|||23 rue des Aubépines|44410||1jr|1h7||dt
+La Roselière|mh|||La Roselière 430 Le Clos d'Orange|44410||1gv|1jp||dt

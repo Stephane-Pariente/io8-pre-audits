@@ -1,7 +1,7 @@
 @xlarrau64|0|0|fr|Larrau
 Hôtel Etchémaïté|h|3|17|Le Bourg|64560|||
 Charmance|mh||||64560||97xp|-7dj|o
-Chez Despouey|ah||||64560||97xb|-7d5|o
+Chez Despouey|mh||||64560||97xb|-7d5|o
 Anie 1|ch||||64560||9838|-7x4|mo
 Anie 2|ch||||64560||983l|-7xf|mo
 Appartement touristique (nom non renseigné)|ap||||64560||9838|-7xl|mo
@@ -15,7 +15,7 @@ Gabizo 2|ch||||64560||983g|-7x8|mo
 Gabizo 3|ch||||64560||9839|-7xe|mo
 Gabizo 4|ch||||64560||983j|-7xf|mo
 Gabizo 5|ch||||64560||983e|-7xi|mo
-Les Chalets d'Iraty|ch|||Quartier d'Iraty|64560||9833|-7xe|mo
+Les Chalets d'Iraty|ch|3||Quartier d'Iraty|64560||9833|-7xe|mo
 Maison de l'ornithologie|ap||||64560||9830|-7xg|mo
 Montcalm 1|ch||||64560||982w|-7x8|mo
 Montcalm 2|ch||||64560||982q|-7x9|mo

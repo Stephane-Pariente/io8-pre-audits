@@ -1,5 +1,8 @@
 @f35186|48.4|-1.9|fr|Mont-Dol
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Tertre|h|2|8|3-5 place de l'église|35120||1b6|10p
-Château Mont-Dol|h|||Rue de la Mairie 1|35120||1ba|102|o
+Château Mont-Dol|mh|||Rue de la Mairie 1|35120||1ba|102|o
 Domaine de la Roche|mh|||La roche|35120||1cj|120|o
 Gîtes Les 2 Hermines|ch||||35120||1b1|10h|mo
+Le Domaine de La Bégaudière|mh|||12 La Bégaudière|35120||16j|11r||dt
+Le Clos de la Morière|mh|||La Morière|35120||1fp|153||dt

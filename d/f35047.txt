@@ -1,7 +1,14 @@
 @f35047|47.9|-1.9|fr|Bruz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Brit Hôtel Ker Lann|h|3|95|30 Rue Charles Coudé, Zone Artisanale Ker Lann|35170|||
-Hôtel B&B Rennes Parc Expo Aéroport|h|3|93|3 les perruches|35170||17u|196
+Hôtel B&B Rennes Parc Expo Aéroport|h|3|93|3 les perruches|35170||17u|196|
 Hôtel Domaine de Cicé Blossac|h|4|66|Avenue de la Chaise|35170||117|113
-Résidence la Pommeraie|rt|3|30|La Pommeraie|35170||ve|15l
+Résidence la Pommeraie|rt|3|30|La Pommeraie|35170||ve|15l|
 Hôtel Ker Lann|h|3|||35170||173|18b|o
 Camping de la Garenne de Pan|cp|1||La Garenne de Pan|35170||10x|1ff|m
+Auberge de Réan|h|2||86 route de Redon|35170||so|ym||dt
+Hôtel - restaurant Domaine de Cicé Blossac|h|4||Avenue de la chaise|35170||11g|zw||dt
+Cap West Bruz Ker Lann|vv|||Rue Charles Coudé ZA Les Portes de Ker Lann|35170||176|17n||dt
+Au détour de Rennes|mh|||19, rue de la Rabine|35170||y7|12d||dt
+Logis du Haut-Carcé|ac|||Logis du Haut Carcé|35170||xj|1cu||dt
+Résidence Hôtel Cicé Blossac Golf Resort|vv|||1 Rue de la chaise|35170||10z|11v||dt

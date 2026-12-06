@@ -1,10 +1,15 @@
 @f63103|45.8|2.9|fr|Châtel-Guyon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Aiga Resort|rt|4|90|9 A Avenue du général de Gaulle|63140||y0|19u
-Hôtel Bellevue|h|3|38|4 RUE ALFRED PUNETT|63140||ww|19k
-Hôtel Chante-Grelet|h|3|22|32 avenue du général de gaulle|63140||y5|1a0
+Hôtel Bellevue|h|3|38|4 RUE ALFRED PUNETT|63140||ww|19k|
+Hôtel Chante-Grelet|h|3|22|32 avenue du général de gaulle|63140||y5|1a0|
 Hôtel du Théâtre|h|3|12|14 avenue baraduc|63140||x8|19r
 Grand Hôtel|h||||63140||xd|19h|o
 Hôtel Continental|h||||63140||wy|197|o
 Les birondelles|h||||63140||x5|1as|o
 Camping de la Croze|cp|3||Saint Hippolyte|63140||ug|16f|m
 Camping le Ranch des Volcans|cp|4||Route de la piscine|63140||wn|1cz|m
+Hôtel de Paris|h|2||1 rue du Docteur Levadoux|63140||xb|19z||dt
+Camping de la Croze|cp|3||Saint-Hippolyte 48 Route de Mozac|63140||tf|18r||dt
+Camping Capfun - Ranch des Volcans|cp|4||Rue de la Piscine|63140||vv|1d6||dt
+Résidence Hippolits|ac|||Saint-Hippolyte 21 Rue Saint-Jean d'en Haut|63140||qt|1jz||dt

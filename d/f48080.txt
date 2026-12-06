@@ -1,12 +1,17 @@
 @f48080|44.6|3.7|fr|Langogne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Grand Hotel 1899|h|2|20|13 AVENUE DU MARECHAL FOCH|48300||zh|17e
 Hôtel les Terrasses du Lac|h|3|17|Les Terrasses du Lac|48300|||
 Hôtel le Beausejour|h|2|10|22 avenue du Maréchal Foch|48300||zl|17h
 Hôtel Gaillard|h||||48300||113|17u|o
 Hôtel du Languedoc|h||||48300||yt|172|o
-Le mas de l'oncle Joseph|mh|||Avenue Jean Moulin 2|48300||y5|18a|o
+Le mas de l'oncle Joseph|ac|||Avenue Jean Moulin 2|48300||y5|18a|o
 Les Crémades|mh||||48300||tc|18b|o
 Modest'inn|mh||||48300||zs|17d|o
 Camping la Cigale de l'Allier|cp|3||9 route de Saint Alban|48300||zb|19x|m
 Camping les Terrasses du Lac|cp|3||Les Terrasses du Lac|48300||||m
 Les Lofts du Grand Lac de Lozère|ap||||48300||11t|11b|mo
+HÔTEL LES TERRASSES DU LAC|h|3||Lac de Naussac n°421, Promenade des Berges de Naussac|48300||14t|re||dt
+LA VILLA DES SOURCES|mh|||17 Route du Mas Neuf|48300||13h|181||dt
+HÔTEL LE DOMAINE DE BARRES|h|||Barres 30 chemin de Bonjour|48300||za|17e||dt
+LES CREMADES|ac|||Brugeyrolles|48300||ru|19a||dt

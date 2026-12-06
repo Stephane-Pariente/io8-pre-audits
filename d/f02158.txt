@@ -1,3 +1,7 @@
 @f02158|49.3|3.5|fr|Chamouille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Center Parcs Domaine le Lac d'Ailette|rt|4|797|1 Parc Nautique de l'Ailette|02860||1as|1ek
-Hôtel du Golf de l'Ailette|h|4|58|23 rue du Chemin des Dames|02860||1aq|1aa
+Hôtel du Golf de l'Ailette|h|4|58|23 rue du Chemin des Dames|02860||1aq|1aa|
+L'Albatros|h|||23 rue du Chemin des Dames|02860||1aq|1ab||dt
+Center Parcs Domaine Le Lac d'Ailette|vv|4||1 Parc Nautique de l'Ailette Domaine du Lac d'Ailette|02860||19v|1f4||dt
+Le Castailette|mh|||16, rue Henri D'Ersu|02860||1cd|1at||dt

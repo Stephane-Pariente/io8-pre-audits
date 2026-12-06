@@ -1,2 +1,6 @@
 @f19265|45.5|1.8|fr|Tarnac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Voyageurs|h|3|15|18 avenue de la Mairie|19170||1ea|14o
+Hôtel Restaurant des Voyageurs|h|3||18 Avenue de la Mairie|19170||1dt|14m||dt
+Camping municipal de l'Enclose|cp|||15 rue de l'enclose|19170||1dg|12c||dt
+Gîte d'étape de Chabannes|ac|||12 Chabannes|19170||1dt|14m||dt

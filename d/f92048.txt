@@ -1,4 +1,5 @@
 @f92048|48.6|2.1|fr|Meudon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Forest Hill Meudon Vélizy|h|4|206|40 avenue de Lattre de Tassigny|92190|||
 Hôtel B&B Paris Meudon Velizy|h|3|135|9 route du Colonel Marcel Moraine|92360||1hp|x7
 Best Western Hôtel Plus Paris Meudon Ermitage|h|4|110|3 route du Colonel Marcel Moraine|92360||1ib|ww
@@ -7,3 +8,4 @@ Hôtel ibis Budget Meudon Paris Ouest|h|2|86|3 bis rue de Paris|92190||1oe|15c
 Forest Hill Paris Meudon-Vélizy|h|4||Rue de la Pépinière 7|92360||1fb|yq|o
 Green Suites Meudon–Vélizy|h|2||Avenue du Général de Gaulle 31|92360||1g0|z4|o
 Hôtel de la gare|h||||92190||1lv|136|o
+HOTEL IBIS PARIS MEUDON VELIZY|h|3||7 Route du Colonel Marcel Moraine|92190||1kg|11c||dt

@@ -1,9 +1,14 @@
 @f41151|47.2|1.0|fr|Montrichard Val de Cher
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Bellevue|h|3|33|24 quai de la République|41400||13g|1f4
-Hôtel la Croix Blanche|h|2|18|64 rue Nationale|41400||13p|1fi
+Hôtel la Croix Blanche|h|2|18|64 rue Nationale|41400||13p|1fi|
 Domaine Le Clos de la Source|mh||||41400||13z|1h5|o
 Gite La Chancellerie|ah||||41400||13u|1ey|o
 La Tête Noire|h||||41400||13j|1ec|o
-Manoir de la Salle du Roc|h|||Route de Vierzon 69|41400||147|1th|o
-Le Gîte des Marguerites|ap||||41400||13w|1e7|mo
-Mon Chti Studio Vert|ap|||Avenue d'Eltville 11|41400||14u|1b0|mo
+Manoir de la Salle du Roc|mh|||Route de Vierzon 69|41400||147|1th|o
+Le Gîte des Marguerites|ap|3|||41400||13w|1e7|mo
+Mon Chti Studio Vert|ap|2||Avenue d'Eltville 11|41400||14u|1b0|mo
+Le bellevue|h|3||24 Quai de la République|41400||13s|1ez||dt
+Maison Carré|mh|||80 rue de Tours|41400||13h|1cw||dt
+Relais St-Célerin|mh|||12 rue Sully|41400||13l|1fe||dt
+Les rives du cher|mh|||45 Rue de Vierzon|41400||140|1h2||dt

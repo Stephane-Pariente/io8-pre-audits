@@ -1,2 +1,9 @@
 @f53107|48.3|-1.0|fr|Gorron
-Hôtel de Bretagne|h|||Rue de Bretagne 41 bis|53120||ur|1es|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de Bretagne|h|2||Rue de Bretagne 41 bis|53120||ur|1es|o
+Gîte de la Colmont à Gorron, 60 personnes|ac|||8 Place de la Butte Saint-Laurent|53120||ul|1fb||dt
+Chambres d'hôtes Le Verger B&B|mh|||Le Verger 6 Lotissement du Domaine des Erables|53120||u7|1cp||dt
+Chambres d'hôtes Lefeuvre|mh|||54 rue de Bretagne|53120||ut|1er||dt
+LE GRAND GRAPPAY À BRÉCÉ|mh|||10 le Grappay Brécé|53120||w9|1mn||dt
+Chambres d'hôtes Chez Fred|mh|||4 Rue du 8 Mai 1945|53120||uv|1ej||dt
+Camping de Brilhault|cp|||3 Impasse de Brilhault|53120||wq|1cy||dt

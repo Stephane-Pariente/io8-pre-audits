@@ -1,6 +1,8 @@
 @f45089|47.7|1.9|fr|Chécy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Cotage du Bourg|mh||3|Rue du Maréchal Leclerc 62|45430||1hk|xa|o
 La maisonnette de la Pommeraie|mh||1|Avenue de Gien 100|45430||1hm|14u|o
 Au Pont de Boigny|h|||Rue de Ponchapt 2|45430||1pe|v5|o
 Rue du Port|ch||3|Rue du Port 4|45430||1h3|z1|mo
-La Petite Longère|ch||1|Rue de la Herpinière|45430||1hc|zp|mo
+La Petite Longère|ch|3|1|Rue de la Herpinière|45430||1hc|zp|mo
+Camping Municipal les Pâtures|cp|||35 chemin du Port|45430||1g5|zf||dt

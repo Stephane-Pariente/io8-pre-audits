@@ -1,11 +1,13 @@
 @f40068|43.6|-1.0|fr|Cassen
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Hameaux de la Chalosse|rt|3|65|1384 route du moulin|40380||15u|11k
 La Déesse des Gourmets|mh||1|Route de Bordes 65|40380||19j|13q|o
-A Pecoume|ch||||40380||19n|13h|mo
+A Pecoume|ch|3|||40380||19n|13h|mo
 Bizençon|ch|||Route des Chênes 1244|40380||18w|11f|mo
-Gîte Lalandine|ch||||40380||189|11v|mo
+Gîte Lalandine|ch|2|||40380||189|11v|mo
 Gîte Le lanot|ch||||40380||192|12f|mo
 Location - Gaspard Marie Line et Ramos Philippe|ch|||Route du Plassot 206|40380||18i|yq|mo
 Location particulier dans la Résidence Olydéa|ch||||40380||15l|118|mo
 Maison Barbé|ch|||Route de Bordes 65|40380||19k|13q|mo
 Maison Canton|ch|||Route des Chênes 2502|40380||192|x8|mo
+Olydea la Chalosse|vv|3||1384 route du Moulin|40380||15o|11i||dt

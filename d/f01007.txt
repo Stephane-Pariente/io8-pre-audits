@@ -1,5 +1,7 @@
 @f01007|45.8|5.2|fr|Ambronay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Bô Hôtels Ambronay|h|3|69|2020 route d'Ambérieu|01500||1f8|156
 La Maison d'Ambronay|mh||4|Grande Rue 46|01500||1li|18j|o
 Chambre d'hôtes Le Grand Noyer|mh||||01500||1lh|1fg|o
 Gite des fours|ch|||Rue des Fermes 252|01500||1ld|1fp|mo
+Bô Hôtels|h|3||2020 route d'Ambérieu Bô Hôtels|01500||1k5|17z||dt

@@ -1,19 +1,29 @@
 @f35093|48.5|-2.2|fr|Dinard
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Emeria Thalasso & Spa Dinard|h|4|167|1 avenue Château Hebert|35800||129|yt
-Grand Hôtel Barrière de Dinard|h|5|86|46 Avenue George V|35800||111|157
-Hôtel Royal Émeraude Dinard MGallery Collection|h|4|46|1 boulevard Albert 1er|35800||11j|144
+Grand Hôtel Barrière de Dinard|h|5|86|46 Avenue George V|35800||111|157|
+Hôtel Royal Émeraude Dinard MGallery Collection|h|4|46|1 boulevard Albert 1er|35800||11j|144|
 Hôtel Printania|h|3|45|5 avenue George V|35800||11n|15z
-Hôtel Dinard Balmoral|h|3|30|26 rue du Maréchal Leclerc|35800||10z|14m
-Hôtel Castelbrac|h|5|23|17 avenue George V|35800||11d|15v
+Hôtel Dinard Balmoral|h|3|30|26 rue du Maréchal Leclerc|35800||10z|14m|
+Hôtel Castelbrac|h|5|23|17 avenue George V|35800||11d|15v|
 Hôtel de la Vallée|h|3|22|6 avenue george V|35800||11w|161
-Hôtel les Alizés|h|2|20|11 place newquay|35800||103|123
-Best Western Hotel le Crystal|h|3|19|15 rue de la Malouine|35800||122|13l
-Hôtel du Parc|h|2|19|20 Avenue Edouard VII|35800||110|12y
-Hôtel Saint Michel|h|2|18|54 boulevard  Lhôtelier|35800||10g|11z
+Hôtel les Alizés|h|2|20|11 place newquay|35800||103|123|
+Best Western Hotel le Crystal|h|3|19|15 rue de la Malouine|35800||122|13l|
+Hôtel du Parc|h|2|19|20 Avenue Edouard VII|35800||110|12y|
+Hôtel Saint Michel|h|2|18|54 boulevard  Lhôtelier|35800||10g|11z|
 Hotel le Petit Montmartre|h|1|8|1 Rue de la Haute Guais|35800||xs|176
-Hôtel Restaurant Didier Méril|h|4|8|1 place du Général de Gaulle|35800||zf|145
+Hôtel Restaurant Didier Méril|h|4|8|1 place du Général de Gaulle|35800||zf|145|
 Les Tilleuls|h|3|53||35800||10d|12l|o
 Villa Reine Hortense|h||||35800||11y|13p|o
 mobilhome au domaine du bois d'amour|mh|||Rue de la Ville Mauny 92|35800||wg|z1|o
 Camping Port Blanc Dinard|cp|3||Rue du Sergent Boulanger|35800||11d|xw|m
 Village de Vacances Ker Emeraude|vv|1||19 rue de l'Isle Celée|35800||x3|15c|m
+Hôtel-Restaurant de la Vallée|h|3||6 avenue George V|35800||x9|19d||dt
+EMERIA Dinard Hôtel Thalasso & Spa|h|4||1 avenue du Château Hébert|35800||12o|yw||dt
+Hôtel Saint-Énogat|h|3||2 Rue des Bains|35800||11t|10t||dt
+Résidence Le Crystal - M. Thomas|vv|||15 rue de la Malouine Appt n°201 Résidence le Crystal|35800||122|13l||dt
+L'Annexe|mh|||42 rue du Port Blanc|35800||11k|xv||dt
+Villa Haute Guais|mh|||17 avenue de la Vicomté|35800||yt|17r||dt
+Le Clos d’Enhaut|mh|||42 rue de la Ville es Meniers|35800||wp|11c||dt
+Maison Saint François|ac||||35800||yd|19c||dt
+Sport Bretagne|ac||||35800||11z|12g||dt

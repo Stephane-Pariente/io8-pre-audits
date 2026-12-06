@@ -1,6 +1,8 @@
 @f39240|46.5|5.7|fr|Le Frasnois
-Auberge des 5 Lacs|mh||15|Route des Lacs 66|39130||11n|1iw|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge des 5 Lacs|ap|3|15|Route des Lacs 66|39130||11n|1iw|o
 Camping du Lac de Narlay|cp|1||1 rue coin d'en haut|39130||138|1l0|m
 Chalet (nom non renseigné)|ch||||39130||11i|1it|mo
 Chez Sarah|ch||||39130||xa|1eh|mo
-Le gîte d'Edita|ch|||Route des Lacs|39130||11w|1j1|mo
+Le gîte d'Edita|ch|3||Route des Lacs|39130||11w|1j1|mo
+Camping du lac de Narlay|cp|1||1 Coin d'en Haut|39130||12p|1jm||dt

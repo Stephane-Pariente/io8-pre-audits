@@ -1,6 +1,9 @@
 @f63381|45.7|2.8|fr|Saint-Ours
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Lodges de Lemptegy|h|3|24|LES MAISONS ROUGES|63230||11q|wi
 Centre Clair Matin|mh||||63230||15b|q1|o
 Gîte Les Fontètes|mh||||63230||ys|xu|o
 Le Refuge des Puys|ah||||63230||y2|wj|o
 Camping Bel Air|cp|3||Bel Air|63230||14v|pj|m
+Camping Bel Air|cp|3||Départementale 943|63230||144|la||dt
+Les Lodges de Lemptégy|h|3||Les Maisons Rouges 31 Route des Puys|63230||wj|150||dt

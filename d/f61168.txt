@@ -1,5 +1,7 @@
 @f61168|48.4|-0.5|fr|La Ferté Macé
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge d'Andaines|h|2|13|Route de Bagnoles de l'Orne|61600||1ee|10l
-Hôtel Restaurant Taverne de la Paix|h|2|11|6 et 8 avenue de la victoire|61600||1gs|13c
+Hôtel Restaurant Taverne de la Paix|h|2|11|6 et 8 avenue de la victoire|61600||1gs|13c|
 Auberge d'Andaine|h|2|13||61600||1ca|xc|o
 Gîte d'étape|mh||||61600||1gq|xc|o
+Gites de Loisirs|cp|||Chemin de la Lande|61600||1gk|x7||dt

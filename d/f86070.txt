@@ -1,7 +1,14 @@
 @f86070|46.4|0.5|fr|Chauvigny
-Hôtel le Chalet Fleuri|h|2|38|31 avenue Aristide Briand|86300||1ac|12l
-Hôtel le Lion d'Or|h|3|25|8 rue du marché|86300||1ay|14j
-Hôtel Beauséjour|h|2|15|18/22 rue Vassalour|86300||1ah|14v
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Chalet Fleuri|h|2|38|31 avenue Aristide Briand|86300||1ac|12l|
+Hôtel le Lion d'Or|h|3|25|8 rue du marché|86300||1ay|14j|
+Hôtel Beauséjour|h|2|15|18/22 rue Vassalour|86300||1ah|14v|
 Les Gîtes d’Isel|mh||||86300||19r|1k2|o
 The Wild Seeds|mh|||Boussec|86300||14f|vl|o
 Camping Municipal la Fontaine|cp|3||42 Rue de la Fontaine|86300||1bj|16e|m
+Hôtel Le Lion d'Or|h|3||8 rue du Marché|86300||1bt|14o||dt
+Bel'Vue|mh|||10 allée de la grondine|86300||1an|16x||dt
+La Maison Rouge|mh|||19 rue de la maison rouge|86300||1a4|159||dt
+Le Clou|mh|||4 rue Saint-Pierre|86300||1ba|15d||dt
+Maison Familiale Rurale de Chauvigny|ac|||47 route de Montmorillon|86300||194|14w||dt
+Notre Dame " Chambres d'Hôtes "|mh|||53 rue Faideau|86300||1bd|14h||dt

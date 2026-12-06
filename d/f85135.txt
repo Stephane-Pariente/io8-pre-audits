@@ -1,5 +1,9 @@
 @f85135|46.4|-1.4|fr|Mareuil-sur-Lay-Dissais
-Hôtel le Mareuillais|h|2|36|1 rue des Flandres Dunkerque|85320||z6|1gg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mareuillais|h|2|36|1 rue des Flandres Dunkerque|85320||z6|1gg|
 Château Saint-André|mh||||85320||12a|19e|o
 Camping Couleurs Vendée|cp|2||Vierge des gîtes|85320||11f|1cz|m
 Camping et Village Vacances COULEURS VENDÉE|ap|||Vierge de Gîtes|85320||zv|1ak|mo
+Camping Municipal de la Prée|cp|||15 Rue du Lay|85320||10y|1dk||dt
+Chambre d'hôtes la Source|mh|||Le Grand Retail|85320||14y|xj||dt
+Chambres d'Hôtes Domaine La Folie|mh|||1 La Folie|85320||13n|1ew||dt

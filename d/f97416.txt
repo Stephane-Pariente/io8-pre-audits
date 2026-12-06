@@ -1,8 +1,51 @@
 @f97416|-21.5|55.3|fr|Saint-Pierre
-Hôtel le Battant des Lames|h|3|60|117 Boulevard Hubert Delisle|97410||185|190
-Hôtel le Saint Pierre|h|3|58|51 Avenue des Indes|97410||183|1cg
-Hôtel le Terre Sainte|h|3|44|13 Rue Amiral Lacaze|97410||17i|1dz
-Hôtel et Spa Villa Delisle|h|4|41|42 boulevard Hubert Delisle|97410||17h|1c3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Battant des Lames|h|3|60|117 Boulevard Hubert Delisle|97410||185|190|
+Hôtel le Saint Pierre|h|3|58|51 Avenue des Indes|97410||183|1cg|
+Hôtel le Terre Sainte|h|3|44|13 Rue Amiral Lacaze|97410||17i|1dz|
+Hôtel et Spa Villa Delisle|h|4|41|42 boulevard Hubert Delisle|97410||17h|1c3|
 Hôtel le Victoria|h|3|31|10 allée des Lataniers|97410||13p|1oh
 Hôtel Lindsey|h|3|18|21 bis rue François Isautier|97410||18d|1bu
-Hôtel Cap Sud|h|2|16|6 rue Caumont|97410||17o|1b5
+Hôtel Cap Sud|h|2|16|6 rue Caumont|97410||17o|1b5|
+Paradis Exotique (Le)|mh|||1 bis, chemin Ernest Payet - 66, CD 26 - Route de l'Entre-Deux|97410||1ix|10l||dt
+Lindsey Hôtel|h|3||21 bis, rue François Isautier|97410||187|1bv||dt
+Victoria Hôtel (Le)|h|3||8-10 allée des Lataniers - Grand Bois|97410||13j|1od||dt
+Bois de Santal|mh|||33, impasse Bois de Santal - Grand-Bois|97410||14t|1nr||dt
+Tipalais|mh|3||80, allée Nelson Mandela - Ligne Paradis|97410||1f7|1an||dt
+Bulle Verte (La)|mh|||91 chemin Piton Filaos|97410||1dd|1uh||dt
+Soleil Couchant|h|2||2, chemin de l'Araucaria - Montvert les Bas|97410||1b5|1qi||dt
+Alizé Plage|h|2||17 bis, boulevard Hubert Delisle|97410||17a|1bq||dt
+Kazkifo (La) - City Break Premium|mh|||7, rue Amiral Lacaze - Terre Sainte|97410||17l|1e0||dt
+Sterne Beach (Le)|h|3||42, boulevard Hubert Delisle|97410||17j|1c9||dt
+Côté Lagon|mh|||79, rue Amiral Lacaze|97410||16f|1ec||dt
+Aire de Camping Jeunes du Domaine Vidot|cp|||Mont Vert les Hauts|97410||1u3|1s4||dt
+Chez Papa Daya|h|||27, rue du Four à Chaux|97410||17q|1cp||dt
+Tropic Hôtel|h|||2, rue A. Babet|97410||17v|1dk||dt
+Camphrier 1 (Le)|mh|||273, chemin des Acajous|97432||1rc|1fw||dt
+Camphrier 2 (Le)|mh|||273, chemin des Acajous|97432||1u2|1d8||dt
+Zoiseaux Pays|mh|||95, chemin du Bonheur|97432||1nz|1j4||dt
+Star Hôtel|h|||88, Condé 400 - Ancienne RN 3|97432||1kp|1lx||dt
+Villa Belle|mh|||45, rue Rodier|97410||19z|1dm||dt
+Suffren (Le)|h|||14, rue Suffren|97410||17r|1bj||dt
+Chez les Dijoux Family|mh|||147 chemin Rideau|97432||1q8|1e4||dt
+Villa Kazabona|mh|||81 bis chemin Casabona|97410||1ae|1aw||dt
+Ti' Kaz Bonheur|mh|||13, impasse Albert Guichard|97432||1me|1b7||dt
+Ti Case Soleil|mh|||40 route Hubert Delisle|97410||1e7|1x6||dt
+Villa Maé (La)|h|||3 bis rue Axel Dorseuil|97410||1aa|1e1||dt
+Résidence Phoenix|h|||88 bis, Condée 400|97432||1kp|1lx||dt
+Chambre d'hôtes des Doudous|mh|||33 allée des Hortensias|97410||1f2|1i0||dt
+Jardin de Ravintsara Lodge et Spa (Le)|mh|||103 E ancienne route Nationale 3|97432||1ko|1li||dt
+Guest House Indigo|mh|||35 rue Emile Hugo|97410||13y|1qe||dt
+Nymphes de Bourbon (Les)|mh|||484, chemin du Cimetière - Montvert-les-Hauts|97410||1cv|1ul||dt
+Baroudeurs Hostel|mh|||101 allée des Aubépines|97410||1c0|1gx||dt
+Villa Ambralini|mh|||33, chemin Reboul - Ligne des Bambous|97432||1i9|1h5||dt
+Côté Vert|mh|||90, chemin du Cimetière - Mont Vert les Bas|97410||1b8|1tj||dt
+Hôtel Le Tamarin|h|||64, rue Père Favron|97410||19n|18r||dt
+Cour Montvert (La)|mh|||18 ter, chemin Roland Garros|97410||1ai|1rw||dt
+Endormi Hôtel (L')|h|||11, rue du Presbytère|97410||1ag|1bq||dt
+Zoiseaux Paradis|mh|||99, chemin du Bonheur|97432||1o2|1j3||dt
+Chez Elli|mh|||Résidence de Front de Mer - 46, boulevard Hubert Delisle - apt 7 - entrée B|97410||17h|1bm||dt
+Escale Touristique (L')|h|||14, rue Désiré Barquisseau|97410||17w|1cy||dt
+Gadiamb City|cp|||40 D chemin Bassin Martin|97410||1ei|1kq||dt
+Villa Belza|mh|||15 A chemin Bassin Martin|97410||1c8|1ix||dt
+Hôtel Le Nathania|h|||12, rue François de Mahy|97410||17n|1cj||dt

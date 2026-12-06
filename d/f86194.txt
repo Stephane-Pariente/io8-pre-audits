@@ -1,31 +1,50 @@
 @f86194|46.4|0.2|fr|Poitiers
-Résidence Adagio Access Poitiers|rt|3|116|23 Boulevard du Grand Cerf|86000||1fr|12j
-Hôtel de l'Europe|h|3|87|39 rue Carnot|86000||1dl|12d
-Hôtel ibis Poitiers Sud|h|3|79|175 avenue du 8 mai 1945|86000||15r|sg
-Hôtel ibis Budget Poitiers Centre Gare|h|2|75|12 BOULEVARD DU PONT ACHARD|86000||1eb|10w
-Hôtel ibis Poitiers Centre|h|3|75|15 Rue du Petit bonneveau|86000||1dj|12l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Adagio Access Poitiers|rt|3|116|23 Boulevard du Grand Cerf|86000||1fr|12j|
+Hôtel de l'Europe|h|3|87|39 rue Carnot|86000||1dl|12d|
+Hôtel ibis Poitiers Sud|h|3|79|175 avenue du 8 mai 1945|86000||15r|sg|
+Hôtel ibis Budget Poitiers Centre Gare|h|2|75|12 BOULEVARD DU PONT ACHARD|86000||1eb|10w|
+Hôtel ibis Poitiers Centre|h|3|75|15 Rue du Petit bonneveau|86000||1dj|12l|
 Hôtel ibis Budget Poitiers Sud|h|2|65|Avenue du 8 mai 1945, chemin de la Paillerie|86000||15m|tc
-Ace Hôtel Poitiers|h|3|60|Rue de la maison Coupée|86000||177|1iq
-Hôtel ibis Styles Poitiers Nord|h|3|58|215 avenue de Paris|86000||1ni|15b
+Ace Hôtel Poitiers|h|3|60|Rue de la maison Coupée|86000||177|1iq|
+Hôtel ibis Styles Poitiers Nord|h|3|58|215 avenue de Paris|86000||1ni|15b|
 Brit Hôtel le Beaulieu|h|3|57|3 rue des Frères Lumières|86000||1d3|1cd
-Hôtel ibis Styles Poitiers Centre|h|3|56|7 rue Victor Hugo|86000||1e6|12c
+Hôtel ibis Styles Poitiers Centre|h|3|56|7 rue Victor Hugo|86000||1e6|12c|
 Hôtel Inn Design Poitiers Sud|h|3|54|182 AVENUE DU 8 MAI 1945|86000||172|ts
-Hôtel Mercure Poitiers Centre|h|4|50|14 Rue Édouard Grimaux|86000||1eu|12t
-Hôtel Campanile Poitiers Sud Aéroport|h|3|49|228 avenue du 8 mai 1945|86000||16h|t4
-Best Western le Grand Hôtel de Poitiers|h|4|47|28 rue Carnot|86000||1dp|12h
+Hôtel Mercure Poitiers Centre|h|4|50|14 Rue Édouard Grimaux|86000||1eu|12t|
+Hôtel Campanile Poitiers Sud Aéroport|h|3|49|228 avenue du 8 mai 1945|86000||16h|t4|
+Best Western le Grand Hôtel de Poitiers|h|4|47|28 rue Carnot|86000||1dp|12h|
 Hôtel ibis Poitiers Beaulieu|h|3|47|1 rue du Bois Dousset|86000||1d6|1dh
-Hôtel Come Inn|h|2|44|13 rue Albin HALLER|86000||1mf|12m
-Hôtel The Originals City Poitiers Continental|h|2|40|2 boulevard Solférino|86000||1eg|119
-Hôtel Mac Bed|h|1|29|34 rue des Entrepreneurs|86000||1oc|14i
-Hôtel Central|h|3|20|35 place du Maréchal Leclerc|86000||1dz|12v
+Hôtel Come Inn|h|2|44|13 rue Albin HALLER|86000||1mf|12m|
+Hôtel The Originals City Poitiers Continental|h|2|40|2 boulevard Solférino|86000||1eg|119|
+Hôtel Mac Bed|h|1|29|34 rue des Entrepreneurs|86000||1oc|14i|
+Hôtel Central|h|3|20|35 place du Maréchal Leclerc|86000||1dz|12v|
 Clos des Moulins|mh||4|Rue des Quatre Roues 177|86000||1g1|16i|o
 Astral|h|2|||86000||1ej|119|o
-Auberge de Jeunesse|ah|||Allée Roger Tagault 1|86000||19v|uw|o
+Auberge de Jeunesse|ac|||Allée Roger Tagault 1|86000||19v|uw|o
 Barhotel|h|3|||86000||1ax|1bz|o
 Class hôtel|h||||86000||1lv|12z|o
 Green hôtels Poitiers|h|3|||86000||1d4|1bw|o
 Le Régina|h|2|||86000||1ek|119|o
 Le Terminus|h||||86000||1eg|114|o
 Le plat d'Argent|h|2|||86000||1e9|12w|o
-Les cours du Clain|h|||Chemin de la Grotte à Calvin 117|86000||194|y4|o
+Les cours du Clain|ap|||Chemin de la Grotte à Calvin 117|86000||194|y4|o
 Villa Emma|mh||||86000||1i9|12q|o
+Hôtel Ibis Budget Poitiers Sud|h|2||Chemin de la Paillerie - Avenue du 8 mai 1945|86000||179|u3||dt
+Hôtel Ibis Poitiers Beaulieu|h|3||1 rue du Bois Dousset|86000||1d1|1ec||dt
+Hôtel Inn Design Poitiers Sud|h|3||182 avenue du 8 Mai 1945|86000||18f|tx||dt
+Gite & Chambres D'Hotes Giqueaux|mh|||6 impasse Olivier de Serres|86000||1j3|10m||dt
+Appart'Hotel Poitiers Lamartine Séjour & Affaires|vv|||14 boulevard Pont Achard|86000||1e5|10s||dt
+Halte Jacquaire Demarçay|ac|||10 rue du Général Demarçay|86000||1d9|11c||dt
+L'Aquarelle|mh|||17 rue des Trois Rois|86000||1g5|13c||dt
+Hôtel Le Memphis|h|||101 boulevard du Grand Cerf|86000||1ex|11m||dt
+Hôtel Martel 732|h|||173 rue de la Pierre Levée|86000||1c2|1ab||dt
+La Chambre Verte|mh|||27 rue Cornet|86000||1dy|16u||dt
+La Maison de Marc|mh|||12 rue Bourbeau|86000||1eo|12q||dt
+104 Bis|mh|||104 bis rue Guynemer|86000||1d3|yg||dt
+Hôtel Au Chapon Fin|h|||11 rue Lebascles|86000||1dy|134||dt
+La Chambre de Minerve|mh|||9 ter Rue Saint-Pierre le Puellier|86000||1dm|14f||dt
+Le Château de Vaumoret|mh|||Rue du Breuil Mingot|86000||1gd|1md||dt
+Résidence L'Amarr'Haj|vv|||118 Rue du Porteau|86000||1ls|14f||dt
+Chambres d'Hôtes "Le Tilleul"|mh|||3 rue de la Celle|86000||1dp|13x||dt
+Adonis Hotels et Résidences|vv|||Rue de Bignoux|86000||1fa|1d1||dt

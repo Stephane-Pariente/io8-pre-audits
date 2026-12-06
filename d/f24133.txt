@@ -1,6 +1,9 @@
 @f24133|45.4|0.8|fr|La Coquille
-Hôtel les Voyageurs|h|3|13|12 Rue de la République|24450||12t|1cy
-Maison Ellesmere B&B|mh|||Avenue de Limoges 28|24450||15c|1do|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Voyageurs|h|3|13|12 Rue de la République|24450||12t|1cy|
+Maison Ellesmere B&B|ap|||Avenue de Limoges 28|24450||15c|1do|o
 Maison Morain|mh|||Place Saint-Jacques de Compostelle 21|24450||13r|1do|o
 Refuge des amis de Saint Jacques|ah|||Impasse Saint-Jean|24450||133|1d8|o
 Camping Vive la Vie|cp|1||3 Chemin des Tourbieres|24450||14s|16x|m
+Le Relais de Chantecor|mh|||120 chemin des métairies lieu-dit Chantecor|24450||122|179||dt
+Camping "Les Amis de la Coquille ANAC"|cp|||La Monnerie 1481 route de l'estang|24450||167|14j||dt

@@ -1,6 +1,11 @@
 @f85278|46.3|-1.7|fr|Saint-Vincent-sur-Jard
-Hôtel Restaurant de l'Océan|h|3|26|72 rue Georges Clémenceau|85520||tz|16h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant de l'Océan|h|3|26|72 rue Georges Clémenceau|85520||tz|16h|
 Camping du Pied Girard|cp|2||9 rue de la forêt|85520||vq|15h|m
 Camping l'R Pur|cp|1||Beauregard|85520||11h|17m|m
 Camping la Bolée d'Air|cp|4||Route du Bouil|85520||vt|1be|m
 Camping la Mouette Cendrée|cp|3||19 Les Malécots|85520||yt|11b|m
+Camping Chadotel La Bolée d'Air|cp|||Le Bouil|85520||ws|1bx||dt
+Comme une évidence|mh|||20 route de Jard|85520||wr|155||dt
+Aux farès|mh|||18 Lotissement du Greffier|85520||wz|17x||dt
+Bourg Paillé|ac|||Lieu-dit Bourg Paillé|85520||zw|12n||dt

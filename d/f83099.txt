@@ -1,7 +1,13 @@
 @f83099|43.3|6.5|fr|Puget-sur-Argens
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia le Village Azur|rt|3|68|545 Bis Route de la Bouverie|83480||1ab|17k
-Hôtel la Cigale|h|2|9|60 rue de la Liberté|83480||176|1ex
+Hôtel la Cigale|h|2|9|60 rue de la Liberté|83480||176|1ex|
 Camping Oasis Village|cp|5||Route de la bouverie|83480||1ao|17x|m
 Camping des Aubrèdes|cp|4||408 Chemin des Aubrèdes|83480||187|1hp|m
 Camping la Bastiane|cp|4||1056 chemin de Suvières|83480||1ar|1d4|m
 Camping les Hautes Vernèdes|cp|4||274 chemin Enghien du Loup|83480||19i|1it|m
+Camping La Bastiane Yelloh Village ****|cp|4||1056 chemin des Suvières|83480||1b3|1do||dt
+Campinus ***|cp|3||Route de la Bouverie Domaine JJ Bousquet|83480||19d|17u||dt
+Oasis Village - Parc Saint James *****|cp|5||Route de la Bouverie|83480||1bg|18r||dt
+Camping les Hautes Vernèdes ***|cp|3||274 chemin Enghein du Loup|83480||19q|1ie||dt
+Goélia Village Azur ***|vv|||545 bis route de la Bouverie|83480||1ct|19p||dt

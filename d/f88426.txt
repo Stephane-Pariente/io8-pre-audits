@@ -1,4 +1,5 @@
 @f88426|47.7|6.7|fr|Saint-Maurice-sur-Moselle
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Ferme auberge du Ballon d'Alsace|mh||||88560||xa|137|o
 Hôtel du Sommet|h||||88560||xi|124|o
 La Vie Verte|mh|||Rue de la Feigne 31|88560||15e|z4|o
@@ -6,3 +7,5 @@ Relais de la Diligence|mh||||88560||176|xb|o
 Camping les Deux Ballons|cp|3||17 rue du stade|88560||176|uv|m
 La Vieille Colonie|ap|||52|88560||13g|1bu|mo
 Les Hauts de Brochot|ap|||Rue du Ballon d'Alsace 23|88560||17a|z8|mo
+Chalet gîte Henri Mougenot|ac|||Ballon d'Alsace|88560||xf|11c||dt
+Centre d'hébergement  de la Jumenterie|vv|||45 Rue du Ballon d'Alsace|88560||168|zi||dt

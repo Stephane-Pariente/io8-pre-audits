@@ -1,4 +1,8 @@
 @f89345|47.9|3.6|fr|Saint-Florentin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant de l'Est|ah|2||Rue du Faubourg Saint-Martin 9|89600||sc|10i|o
 Hôtel Vielle France|h||||89600||s2|ze|o
 Les Tilleuls|h|||3|89600||sp|10j|o
+Camping de l'Armançon|cp|2||Avenue du 19 Mars 1962 Route Nationale 77|89600||pv|11k||dt
+Chambres d'hôtes de l'Armance|mh|||2 Rue du Faubourg Saint-Martin|89600||s5|10e||dt
+L'Armancine|mh|||35 Avenue du Général Leclerc|89600||rs|zc||dt

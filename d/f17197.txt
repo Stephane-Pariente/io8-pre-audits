@@ -1,10 +1,11 @@
 @f17197|45.3|-0.6|fr|Jonzac
-Résidence les Coteaux de Jonzac|rt|4|90|3 Rue des caraïbes|17500||12f|1cj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Coteaux de Jonzac|rt|4|90|3 Rue des caraïbes|17500||12f|1cj|
 Résidence Pierre & Vacances les Rives de la Seugne|rt|3|72|ZAC du val de Seugne|17500||12d|1cb
 Résidence la Maison des Vignes|rt|3|40|Domaine d'Heurtebise|17500||11b|1bh
-Hôtel de l'Écu|h|2|33|3 place fillaudeau|17500||14n|1at
+Hôtel de l'Écu|h|2|33|3 place fillaudeau|17500||14n|1at|
 Hotel les Thermes|h|2|10|8 place de l'église|17500||14c|198
-Hôtel le Coq d'Or|h|3|5|18 Place du Château|17500||14g|1an
+Hôtel le Coq d'Or|h|3|5|18 Place du Château|17500||14g|1an|
 Moulin de la Grave|mh||4||17500||15h|15h|o
 Logis de la Saintongeaise|mh||3|Rue de la Garenne 18|17500||14k|188|o
 Bienvenue à la Frémigère|mh|||Rue de la Frémigère 16|17500||11l|1a0|o
@@ -147,3 +148,4 @@ Studios Bellevue|ap||||17500||10p|1cx|mo
 Studios d'Alvy|ap||||17500||145|193|mo
 Tic et Tac|ap||||17500||13w|17m|mo
 Winston Résidence|ap||||17500||12s|1ac|mo
+Résidence La Maison des Vignes|vv|||Domaine d'Heurtebise|17500||11a|1ar||dt

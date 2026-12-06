@@ -1,15 +1,16 @@
 @f64545|43.2|-1.9|fr|Urrugne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goelia le Domaine d'Uhaina|rt|3|94|5000 bis route de la Corniche|64122||1gt|1lh
-Résidence le Domaine de Bordaberry|rt|3|63|5000 Route de la Corniche|64122||1dr|1af
+Résidence le Domaine de Bordaberry|rt|3|63|5000 Route de la Corniche|64122||1dr|1af|
 Résidence Mer & Golf Fort Socoa|rt|3|57|QUARTIER UNTXIN|64122|||
 Château d'Urtubie|h|3|10|1 rue Bernard De Coral|64122||194|1jk
-Auberge Lukaina|h|3|7|1 rue clement laurencena|64122||192|1jk
+Auberge Lukaina|h|3|7|1 rue clement laurencena|64122||192|1jk|
 Hôtel Ôberge Maité|h|2|6|Place de la Mairie|64122||195|1ji
-Amama Baita|ah|||Etxail Borda Berri 883|64122||1ck|1cm|o
+Amama Baita|mh|||Etxail Borda Berri 883|64122||1ck|1cm|o
 Erreka Txikia|mh||||64122||19r|1hi|o
 Ithurri Ondoa|h||||64122||12g|1m1|o
 La Madalena|mh||||64122||15n|1rw|o
-Manttu Baïta|mh||||64122||10s|1uj|o
+Manttu Baïta|ap|3|||64122||10s|1uj|o
 Mendi Bichta|h||||64122||18r|1ji|o
 Mendi Bixta|mh||||64122||1au|1jc|o
 Trapéro Baita|ah||||64122||11t|1ui|o
@@ -26,3 +27,20 @@ Camping de la Corniche|cp|4||Quartier Haicabia|64122||||m
 Maison d'hôtes (nom non renseigné)|mh||||64122||191|1jc|mo
 Maison d'hôtes (nom non renseigné)|mh||||64122||13r|1r0|mo
 Vvf Villages Club Intense la Côte Basque|vv|3||6 rue Kattalin Aguirre Socoa|64122||1fq|1mp|m
+Camping Col d'Ibardin|cp|4||220 route d'Olhette|64122||118|1nv||dt
+Camping Aire Ona|cp|2||1233 chemin Tomasenea|64122||13d|1ir||dt
+Chambres d'hôtes Erlande Baita|mh|||9 rue Jean Fourcade|64122||192|1jc||dt
+Camping Mendi Azpian|cp|3||Route du col d'Ibardin|64122||11r|1lr||dt
+Camping Flower de la Corniche|cp|4||Quartier Haicabia Route de la Corniche - Chemin Antziola|64122||1d4|1ae||dt
+GARCIA|mh|||210, Chemin Adriluenia|64122||194|1ow||dt
+Maison Garatenea|mh|||Garatenea|64122||18l|1hj||dt
+Camping Untxin Socoa|cp|2||135 chemin Handia Baita Quartier Socoa|64122||1eq|1ki||dt
+Résidence de Tourisme Goélia Le Domaine d'Uhaina|vv|3||5000 bis route de la Corniche|64122||1d4|1c7||dt
+Chambres d'hôtes Villa Ongizatea|mh|||95 Impasse d'Ahurtibehere|64122||13r|1qz||dt
+Calicho|mh|||21 Chemin de Calicho|64122||1g7|1md||dt
+Maison Ur eta Argi|mh|||1, allée Ur Alde|64122||1ft|1m9||dt
+Apitoki|mh|||Apitoki Chemin de Landatxoa|64122||12i|1kh||dt
+Atherbea|mh|||110 Chemin Pendichenia|64122||1b4|1rs||dt
+Chez Josette Dupuy|mh|||18 rue du Trinquet Villa Iratz Aldea 64700 BEHOBIE HENDAYE|64122||15o|11c||dt
+Urtubien Borda|mh|||Olhette 290 chemin Inzola|64122||110|1si||dt
+Domaine Camieta|vv|||420 route de Souhara|64122||1ca|1qr||dt

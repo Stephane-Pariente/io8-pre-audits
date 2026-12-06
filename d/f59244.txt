@@ -1,5 +1,9 @@
 @f59244|50.0|3.0|fr|Fontaine-Notre-Dame
-Hôtel ibis Cambrai|h|3|52|Route de Bapaume|59400||1cd|1i5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Cambrai|h|3|52|Route de Bapaume|59400||1cd|1i5|
 The Originals City Tabl'hotel Cambrai|h|3|40|560 ROUTE DE BAPAUME|59400||1cj|1i2
 Formule 1|h||||59400||1cn|1i0|o
 Inter-Hôtel|h||||59400||1cj|1i2|o
+Brit Hotel Confort Cambrai|h|3||Route de Bapaume|59400||1cf|1i5||dt
+Hôtel Ibis Cambrai|h|3||Route de Bapaume|59400||1c6|1h6||dt
+Tip Hotel|h|||Route de Bapaume|59400||1cd|1hy||dt

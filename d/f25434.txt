@@ -1,10 +1,18 @@
 @f25434|47.0|6.0|fr|Ornans
-Hôtel la Table de Gustave|h|3|28|11 rue Jacques Gervais|25290||sr|161
-Hôtel de France|h|3|23|51/53 Rue Pierre Vernier|25290||td|154
-Hôtel de la Vallee|h|2|15|39 avenue Wilson|25290||tn|13h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Table de Gustave|h|3|28|11 rue Jacques Gervais|25290||sr|161|
+Hôtel de France|h|3|23|51/53 Rue Pierre Vernier|25290||td|154|
+Hôtel de la Vallee|h|2|15|39 avenue Wilson|25290||tn|13h|
 Gîte d'Etape|ah||||25290||ry|zd|o
 Les Tanneries|mh|||Ruelle des Tanneries 3|25290||tk|142|o
 Camping Domaine la Roche d'Ully|cp|4||5 allée de la Tour de Peilz|25290||rz|18l|m
 Camping le Chanet|cp|3||9 chemin du Chanet|25290||tg|1ah|m
 Le Jardin de Gustave|ch||||25290||sh|17b|mo
 Maison d'hôtes (nom non renseigné)|mh||||25290||t0|16h|mo
+L'Atelier du Peintre|mh|||37 Place Gustave Courbet|25290||to|149||dt
+Le Chanet|cp|3||9 chemin du Chanet|25290||rp|zg||dt
+Au sanglier qui fume|mh|||Chemin de la Tuilerie|25290||pv|19i||dt
+Les Hauts d'Ornans|mh|||5 rue du Champ du Cerf|25290||r9|131||dt
+Chez Marie-Christine|mh|||13 Rue du Moulin|25290||st|16m||dt
+G Opératif|mh|||39 Rue Pierre Vernier|25290||tg|150||dt
+Le Chant de l’Âme|mh|||3 ruelle des Fermes|25290||w0|12v||dt

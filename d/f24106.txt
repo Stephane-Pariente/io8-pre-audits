@@ -1,6 +1,10 @@
 @f24106|44.9|1.0|fr|La Chapelle-Aubareil
-Hôtel le Domaine du Terroir|h|3|19|Lieu-dit Fougeras|24290||ya|1g3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine du Terroir|h|3|19|Lieu-dit Fougeras|24290||ya|1g3|
 L'Oustralac|mh||||24290||uo|1e1|o
-Villa Lascaux|mh|||Impasse de la Beune Haute|24290||ny|1ji|o
+Villa Lascaux|ap|||Impasse de la Beune Haute|24290||ny|1ji|o
 Camping la Fage|cp|4||438 impasse de la Fage|24290||wc|1g7|m
 Prl le Village Enchanteur|pr|3||778 impasse de la Fage|24290||ww|1fb|m
+L'Évidence|mh|||474 Valette Haut|24290||110|1it||dt
+Le Domaine du Cheyssignaguet, "les Deux Moiselles"|mh|||Lieu dit Le Cheyssignaguet 884 route de Lescurou|24290||vd|1f9||dt
+Le Domaine Aubazen|mh|||Peventou 419 impasse de Péventou|24290||u6|1h5||dt

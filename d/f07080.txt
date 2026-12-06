@@ -1,4 +1,5 @@
 @f07080|44.9|4.2|fr|Devesset
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte d'étape L'Oustau|mh||||07320||15k|1f6|o
 L'Étable d'Espeyte|mh||||07320||1ct|1ja|o
 La Maison des Sapins|mh||||07320||17g|1cy|o
@@ -6,3 +7,4 @@ M. Pouly Michel|mh||||07320||197|1ho|o
 Manoir du Grail|mh||||07320||15a|1km|o
 Moulin de Montabonnel|mh||||07320||18r|17h|o
 Le Village du Lac|ch||||07320||167|1k7|mo
+Camping du lac de Devesset|cp|3||350 chemin du lac|07320||16l|1i9||dt

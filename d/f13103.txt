@@ -1,19 +1,34 @@
 @f13103|43.5|4.9|fr|Salon-de-Provence
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Salon-De-Provence|h|2|83|Route d'Aix-En-Provence|13300||zr|1rr
 Hôtel Greet Salon de Provence|h|3|71|728 avenue du 18 juin 1940|13300||zl|1ni
-Hôtel ibis Salon-De-Provence Sud|h|3|66|752 avenue du 18 juin 1940|13300||zl|1nl
-Ace Hôtel Salon de Provence|h|3|55|161 CHEMIN DES ENTRAGES|13300||ye|1jb
+Hôtel ibis Salon-De-Provence Sud|h|3|66|752 avenue du 18 juin 1940|13300||zl|1nl|
+Ace Hôtel Salon de Provence|h|3|55|161 CHEMIN DES ENTRAGES|13300||ye|1jb|
 Hôtel Campanile Salon de Provence|h|3|49|994 CHEMIN DE LA CROIX BLANCHE|13300||11p|1o7
 Brit Hôtel Azur Hôtel|h|3|38|Route de la Garenne RD 70|13300||st|1iy
-Hôtel d'Angleterre|h|3|26|98 cours Carnot|13300||135|1ig
+Hôtel d'Angleterre|h|3|26|98 cours Carnot|13300||135|1ig|
 Hôtel Domaine de Roquerousse|h|3|26|ROUTE de JEAN MOULIN|13300||17t|1ik
 Abbaye de Sainte Croix|h|4|25|Route du Val de Cuech|13300||14b|1mv
-Hôtel du Midi|h|2|25|518 allée de Craponne|13300||10z|1jp
-Grand Hôtel de la Poste|h|2|19|1 rue des Frères Kennedy|13300||13f|1im
-Hôtel la Maison d'Été|h|3|17|34 rue du maréchal joffre|13300||13c|1j4
-Hôtel Régina|h|1|15|245 rue des frères Kennedy|13300||13w|1ib
+Hôtel du Midi|h|2|25|518 allée de Craponne|13300||10z|1jp|
+Grand Hôtel de la Poste|h|2|19|1 rue des Frères Kennedy|13300||13f|1im|
+Hôtel la Maison d'Été|h|3|17|34 rue du maréchal joffre|13300||13c|1j4|
+Hôtel Régina|h|1|15|245 rue des frères Kennedy|13300||13w|1ib|
 Hôtel le Provence|h|3|12|450 boulevard du Maréchal Foch|13300||12p|1gv
-Hôtel le Clos du Soleil|h|4|10|38 Chemin de Saint Côme|13300||13j|1kn
+Hôtel le Clos du Soleil|h|4|10|38 Chemin de Saint Côme|13300||13j|1kn|
 Hôtel Select|h|2|10|35 Rue de Suffren|13300||13p|1ia
-Hotel la Maison Clemenceau|h|3|7|72 Boulevard Georges Clémenceau|13300||13d|1hs
+Hotel la Maison Clemenceau|h|3|7|72 Boulevard Georges Clémenceau|13300||13d|1hs|
 Camping Nostradamus|cp|3||2837 route d'Eyguières|13300||1dn|1aq|m
+Hôtel restaurant Campanile|h|3||994 Chemin De la croix blanche|13300||10b|1ov||dt
+Hôtel restaurant Domaine de Roquerousse|h|3||Nationale 538 Route De Jean Moulin Chemin de Roquerousse|13300||1d1|1kf||dt
+Camping Nostradamus|cp|3||D17 2837 Route D'Eyguières Domaine de Curebourse|13300||1db|19p||dt
+Abbaye de Sainte Croix|h|4||Route Du Val de Cuech D16|13300||16b|1s9||dt
+Brit Hotel Salon-de-Provence|h|3||D70 Route De la Garenne Route de Marseille. Carrefour D113 et D 70|13300||te|1j5||dt
+B&B Salon de Provence|h|2||Route De Pélissanne Les Roquassiers Lieu dit "Les Roquassiers"|13300||zq|1pi||dt
+Bastide des Martelières|mh|||356 chemin de barettes|13300||13r|1cn||dt
+Le Mas des Vergers|mh|||367 Chemin de la Miette|13300||1d4|1g6||dt
+Camping Les Biens Neufs|cp|||1765 Chemin De la Grande Carraire|13300||17f|19r||dt
+Hôtel Première Classe Salon de Provence|h|||Chemin Croix blanche Chemin de la Croix blanche Lieu dit les Viougues Sud|13300||108|1ol||dt
+La Tuilière|mh|||490 Chemin De Sainte croix Route du val de cuech D16|13300||161|1pa||dt
+Le Premier - Les Volets Bleus Provence|mh|||135 Boulevard De Frigolet|13300||14e|1ex||dt
+Mas de Lure|mh|||2715 Route Du Val De Cuech,|13300||17d|1rt||dt
+Les chambres salonaises|mh|||2 rue Aublet|13300||13p|1ih||dt

@@ -1,2 +1,5 @@
 @f70421|47.5|5.9|fr|Port-sur-Saône
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge de jeunesse|ah|||Rue Jean Bogé 78|70170||1ej|13k|o
+Camping de La Maladière|cp|||Lieu-dit la Maladière|70170||1ec|12u||dt
+Hebergement collectif auberge de la jeunesse|ac|||Rue Jean Bogé|70170||1fb|13k||dt

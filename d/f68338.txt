@@ -1,9 +1,14 @@
 @f68338|47.9|7.1|fr|Turckheim
-Hôtel des Deux Clefs|h|3|40|3 rue du conseil|68230||1g0|1df
-Hôtel Berceau du Vigneron|h|3|16|10 place TURENNE|68230||1fs|1de
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Deux Clefs|h|3|40|3 rue du conseil|68230||1g0|1df|
+Hôtel Berceau du Vigneron|h|3|16|10 place TURENNE|68230||1fs|1de|
 Hôtel les Portes de la Vallée|h|3|15|29 route Romaine|68230||1eo|1eg
-Auberge du Brand|h|2|8|8 grand'rue|68230||1fw|1d9
+Auberge du Brand|h|2|8|8 grand'rue|68230||1fw|1d9|
 Hôtel des Vosges|h||||68230||1fp|1de|o
-Villa Rosa|h||||68230||1ja|11a|o
+Villa Rosa|ap||||68230||1ja|11a|o
 Camping le Médiéval|cp|3||5 quai de la fecht|68230||1fj|1cu|m
 Square Inn|ch||||68230||1fu|1e4|mo
+Les Portes de la Vallée|h|3||29 rue Romaine|68230||1fp|1dm||dt
+Camping Le Médiéval|cp|3||7 Quai de la Fecht|68230||1fh|1bu||dt
+Chez Marie-Cécile|mh|||5 Rue des Châtaigniers|68230||1fb|18p||dt
+Alexain hôtel restaurant wellness Colmar Ouest|h|||10 rue Thierry Schoeré|68410||1jh|11g||dt

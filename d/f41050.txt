@@ -1,5 +1,13 @@
 @f41050|47.3|1.3|fr|Cheverny
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Sources de Cheverny|h|5|47|Chemin du Breuil|41700||1db|10e
-Hôtel Cheverny la Vie Est Belle|h|2|10|8 route de Blois|41700||1fg|ux
+Hôtel Cheverny la Vie Est Belle|h|2|10|8 route de Blois|41700||1fg|ux|
 Château du Breuil|h|4||23|41700||1do|10s|o
 Camping les Saules|cp|4||Les Saules|41700||1dp|164|m
+Les Sources de Cheverny|h|5||23 route de Fougère|41700||1cw|vq||dt
+La Levraudière Chambres d'hôtes et Table d'hôtes|mh|||1 chemin de la Levraudière|41700||1eu|16d||dt
+Etap'Châteaux|mh|||8 route de troussay|41700||1h9|10n||dt
+Camping Clicochic Les Saules|cp|4||1 chemin des saules|41700||1d8|15p||dt
+Les Près|mh|||9 Voie de la Porte Dorée|41700||1gg|y1||dt
+Le Petit Ebat|mh|||10 route de l'Ebat|41700||1ff|1ex||dt
+Chambres d'Hôtes - Château Troussay|mh|||12 route de Troussay|41700||1h4|ym||dt

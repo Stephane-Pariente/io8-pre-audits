@@ -1,5 +1,8 @@
 @f70550|47.5|6.0|fr|Vesoul
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Vesoul|h|3|42|Rue Jean-Georges Girard|70000||104|134
-Grand Hôtel du Nord|h|3|30|7, rue de l'Aigle Noir|70000||xx|16z
+Grand Hôtel du Nord|h|3|30|7, rue de l'Aigle Noir|70000||xx|16z|
 Formule 1|h||||70000||10e|12n|o
 Hôtel de Lion|h|2||Place de la République 4|70000||y1|180|o
+Hôtel Ibis|h|3||8 Rue du Dr Jean Georges Girard|70000||106|12m||dt
+Hôtel F1|h|||Rue du Docteur Gaston Vichard|70000||107|12r||dt

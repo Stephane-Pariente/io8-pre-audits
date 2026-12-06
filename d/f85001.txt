@@ -1,4 +1,5 @@
 @f85001|46.2|-1.5|fr|L'Aiguillon-la-Presqu'île
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Port|h||||85460||11u|1fl|o
 Le Grand Large|h|||Avenue de l'Ingénieur Guiet 47|85460||11e|1aj|o
 Camping Grand R|cp|4||132 route de la Tranche-sur-Mer|85460||130|18r|m
@@ -13,3 +14,9 @@ Camping les Tulipes|cp|2||173 route de la Tranche|85460||13x|16y|m
 Camping les Violettes|cp|4||Route de la Tranche|85460||12n|19d|m
 Hôtel (nom non renseigné)|h||||85460||10s|1bi|mo
 Village de Vacances Domaine de la Presqu'ile|vv|4||146 route de la pointe d'Arcay|85460||xj|1g6|m
+Chambre d'hôtes la Presqu'île|mh|||13, Rue des Dunes|85460||x1|1fz||dt
+Chambre d'hôtes les Volets bleus|mh|||3Bis, Rue du Maréchal Joffre|85460||11v|1fq||dt
+Chambre d'hôtes la Maison Salée|mh|||29 bis, Rue Jacques Moreau|85460||11c|1hn||dt
+Camping Les Violettes|cp|4||Route de la Tranche|85460||13v|174||dt
+Chambre d'hôtes Le Lys Blanc|mh|||14 Rue des Belles Filles|85460||11g|1gr||dt
+Les Apparts de l'Atlantique|vv|||1 Avenue de la plage|85460||10u|1dh||dt

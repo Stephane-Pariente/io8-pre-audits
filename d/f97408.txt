@@ -1,2 +1,42 @@
 @f97408|-21.1|55.2|fr|La Possession
-Hôtel Lodge Roche Tamarin et Spa|h|4|23|142 chemin du boeuf mort|97419||15o|136
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Lodge Roche Tamarin et Spa|h|4|23|142 chemin du boeuf mort|97419||15o|136|
+Acacias (Les)|ac|2||34, rue Germain Elisabeth - Dos d'Ane|97419||xa|1e3||dt
+Gîte Bienvenue dans les Hauts|ac|||7 rue Ferdinand Louise|97419||wi|1cm||dt
+Chez le Facteur|ac|||Ilet des Orangers - Mafate|97419||fu|1hm||dt
+Gîte Gravina Martial|ac|||Plaine aux Sables - Mafate|97419||3j|1r7||dt
+Gîte Auberge du Piton Cabri|ac|||Aurère - Mafate|97419||mi|1pw||dt
+Gîte Libelle François|ac|||Aurère - Mafate|97419||mi|1py||dt
+Fanjan (Le)|ac|||Aurère - Mafate|97419||ls|1qg||dt
+Poinsétia (Le)|ac|||Aurère - Mafate|97419||mn|1qe||dt
+Camping La Bonne Terre|cp|||Aurère - Mafate|97419||10u|yb||dt
+Camping du Cryptoméria|cp|||La Nouvelle - Mafate|97419||5t|1qc||dt
+Relais de Mafate (Le)|ac|||La Nouvelle - Mafate|97419||69|1q8||dt
+Gîte et table d'hôtes Monsieur Libelle|ac|||La Nouvelle - Mafate|97419||6t|1po||dt
+Gîte les Créoles|ac|||La Nouvelle - Mafate|97419||71|1pu||dt
+Gîte Oréo|ac|||La Nouvelle - Mafate|97419||69|1pl||dt
+Tamaréo (Le)|ac|||La Nouvelle - Mafate|97419||6n|1pn||dt
+Chez Gravina Yvon|ac|||La Nouvelle - Mafate|97419||5z|1q1||dt
+Gîte le Jacquanelle|ac|||La Nouvelle - Mafate|97419||f5|1mx||dt
+Bègue Alain|ac|||La Nouvelle - Mafate|97419||6e|1q8||dt
+Elevage Auber|mh|||13, rue Denis Diderot - Plateau Sainte-Thérèse|97419||19t|th||dt
+Chez Johny|ac|||Ilet à Bourse - Mafate|97419||gf|1qt||dt
+Gîte de l'Ilet à Bourse|ac|||Ilet à Bourse - Mafate|97419||gr|1qt||dt
+Agapanthes (Les)|ac|||Aurère|97419||m9|1qn||dt
+Mafatais (Le)|ac|||Aurère|97419||lx|1q8||dt
+Gîte Crête de la Marianne|ac|||Aurère|97419||n3|1qb||dt
+Gîte les Acacias|ac|||La Nouvelle|97419||6o|1q1||dt
+Gîte Cuvelier Joseph|ac|||La Nouvelle|97419||6k|1q2||dt
+Gîte Eloïse|ac|||Grand place les Hauts - Mafate|97419||fe|1nu||dt
+Gîte du Cirque LJJ|ac|||Ilet des Orangers les Hauts - Mafate|97419||g5|1fr||dt
+Relais de Grand Place (Le)|ac|||Grand Place les Hauts|97419||f8|1m7||dt
+Coeur de Mafate (Gîte)|ac|||Grand Place les Hauts - Mafate|97419||f4|1mr||dt
+Gîte Le Pavillon|ac|||Grand Place les Hauts - Mafate|97419||ga|1mz||dt
+Camping Chez Gigi|cp|||Grand Place les Hauts - Mafate|97419||fv|1n9||dt
+Gîte Bougainvillier (Le)|ac|||Grand Place les Hauts - Mafate|97419||h4|1m9||dt
+Camping et Table d'Hôte Les Filaos|cp|||Ilet à Malheur - Mafate|97419||kf|1rj||dt
+Gîte d'Ilet à Malheur|ac|||Ilet à Malheur - Mafate|97419||ke|1rd||dt
+Pilon d'Or (Le)|mh|||27, rue Germain Elisabeth|97419||x4|1eq||dt
+Durantha (Le)|mh|||7, allée Galet Rond - Dos d'Ane|97419||xh|1fn||dt
+Gite Ilet Cernot|ac|||Ilet Cernot - La Nouvelle - Mafate|97419||vx|1gk||dt
+Gîte de Grand Place Cayenne|ac|||Grand Place Cayenne - Mafate|97419||h1|1ks||dt

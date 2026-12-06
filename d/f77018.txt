@@ -1,9 +1,10 @@
 @f77018|48.7|2.7|fr|Bailly-Romainvilliers
-Résidence Villages Nature Paris|rt|4|868|Route de Villeneuve|77700||15b|vz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Villages Nature Paris|rt|4|868|Route de Villeneuve|77700||15b|vz|
 Résidence Staycity Paris Marne la Vallée|rt|4|208|Allée de l'Orme Rond|77700||16e|ut
 Résidence Marriott's Village d'Ile de France|rt|4|202|1 Allée de l'Orme Rond|77700||16e|ut
 Hôtel Holiday Inn Express Marne-La-Vallee Val d'Europe|h|3|100|207/208 Boulevard des Artisans|77700||14o|zo
-Ace Hôtel Paris Marne la Vallée|h|3|76|3 Boulevard des Artisans|77700||15e|107
+Ace Hôtel Paris Marne la Vallée|h|3|76|3 Boulevard des Artisans|77700||15e|107|
 Staycity Aparthotels Disneyland Paris|h|||Allée de l’Orme-Rond|77700||16v|vn|o
 1301 - 1323|ap|||1301-1323|77700||107|wk|mo
 1351 - 1373|ap|||1351-1373|77700||108|wh|mo
@@ -698,3 +699,6 @@ Staycity Aparthotels Disneyland Paris|h|||Allée de l’Orme-Rond|77700||16v|vn|
 6394|ap|||6394|77700||109|z8|mo
 6395|ap|||6395|77700||10a|z8|mo
 Disney Davy Crockett Ranch|pr|3||Route de Villeneuve|77700||15b|vz|m
+Center Parcs Villages Nature Paris|vv|||1 Route de Villeneuve|77700||10i|se||dt
+Disney Davy Crockett Ranch|pr|3||Route de Villeneuve|77700||11n|xu||dt
+Disney's Davy Crockett Ranch|h|||Route Ranch Davy Crockett|77700||11p|vx||dt

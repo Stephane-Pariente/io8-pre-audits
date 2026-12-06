@@ -1,4 +1,8 @@
 @f12050|44.1|2.6|fr|Canet-de-Salars
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Soleil Levant|cp|3||Lac de Pareloup|12290||11g|166|m
 Camping de la Retenue de Pareloup|cp|3||Barrage de pareloup|12290||11g|166|m
 Camping le Caussanel|cp|4||Lac de pareloup|12290||11g|166|m
+CAMPING LE CAUSSANEL - Lac de Pareloup|cp|4||Lac de Pareloup|12290||vo|1a4||dt
+Camping Le Caussanel (groupes) - Lac de Pareloup|cp|4||Lac de Pareloup|12290||vy|19r||dt
+Camping Soleil Levant|cp|3||Lac de Pareloup Pont des Vernhes -Rte de Salles-Curan - D993|12290||vy|1df||dt

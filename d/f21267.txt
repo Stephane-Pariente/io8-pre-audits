@@ -1,2 +1,6 @@
 @f21267|47.0|4.8|fr|Flagey-Echézeaux
-Hôtel Losset|h|3|7|10 place de l ' église|21640||1a0|1e3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Losset|h|3|7|10 place de l ' église|21640||1a0|1e3|
+Le Petit Paris|mh|||6, rue du petit Paris|21640||1bl|1dn||dt
+BOISROUGE chambres d'hôtes|mh|||4B rue du petit Paris|21640||1bf|1e1||dt
+Les Agnates|mh|||4, rue Guillot|21640||19l|1ea||dt

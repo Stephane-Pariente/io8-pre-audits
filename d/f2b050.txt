@@ -1,7 +1,8 @@
 @f2b050|42.4|8.6|fr|Calvi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Thalassa|rt|2|74|LD PAGLIAZZE|20260|||
 Hotel Revellata|h|3|59|Avenue Napoleon|20260||1ao|16x
-Le Grand Hôtel Calvi|h|3|58|3 boulevard Wilson|20260||1a7|17g
+Le Grand Hôtel Calvi|h|3|58|3 boulevard Wilson|20260||1a7|17g|
 Hôtel Mariana|h|3|52|Avenue Santa Maria|20260||1ae|17c
 Hôtel Méditerranée|h|3|50|Avenue Napoléon|20260||1ao|16x
 Hôtel Corsica|h|5|48|Route de Pietramaggiore|20260||14g|18c
@@ -14,7 +15,7 @@ Calvi Hôtel|h|3|43|Avenue Christophe Colomb|20260|||
 Hôtel l'Abbaye|h|5|43|Route de Santore|20260||17h|1bg
 Hôtel Cyrnéa|h|3|41|Avenue Christophe Colomb|20260|||
 Résidence le Home|rt|2|41|Route de Pietramaggiore|20260||14g|18c
-Hôtel Kasano|h|4|39|Avenue de l'Uruguay|20260||1ap|17u
+Hôtel Kasano|h|4|39|Avenue de l'Uruguay|20260||1ap|17u|
 Résidence Tramariccia|rt|2|38|ROUTE D'AJACCIO|20260||18s|11a
 Hôtel Balanéa|h|3|37|6 rue Clémenceau|20260||1a5|17o
 Résidence les Castors|rt|2|36|ROUTE DE PIETRAMAGGIORE|20260||14g|18c
@@ -28,12 +29,12 @@ Résidence A Merula|rt|2|25|Chemin les Tonnelles|20260|||
 Hôtel l'Onda|h|3|24|Avenue Christophe Colomb|20260|||
 Hôtel le Belvédère|h|3|24|Place Christophe Colomb|20260|||
 Hôtel Sole Mare|h|2|23|Pointe Saint-Francois|20260||1b5|17c
-Hôtel Maria Die|h|4|21|Quartier Loretto|20260||1an|17b
+Hôtel Maria Die|h|4|21|Quartier Loretto|20260||1an|17b|
 Hôtel le Rocher|h|3|20|2 BOULEVARD WILSON|20260||1ah|17s
 Hôtel Césario|h|3|19|Route de Calenzana|20260||16n|1gq
 Résidence Campo Di Fiori Maisons de Charme|rt|4|19|Campo di Fiori, Route de Pietramaggiore|20260||14g|18c
 Appart'hôtel Saint-François|rt|3|17|Pointe Saint-François|20260||1b5|17c
-Hôtel le Magnolia|h|3|15|Rue Alsace Lorraine|20260||1ad|17y
+Hôtel le Magnolia|h|3|15|Rue Alsace Lorraine|20260||1ad|17y|
 Résidence Domaine Villas Mandarine|rt|5|15|Route de Pietramaggiore|20260||14g|18c
 Résidence Villa Branda|rt|3|12|Chemin Saint Antoine|20260||15d|167
 Hôtel Casa Bianca|h|3|11|Chemin San Francesco|20260||199|16b
@@ -49,7 +50,7 @@ Cheminot CCGPF|h||||20260||16y|1a4|o
 Hostellerie L'Abbaye|h|4|||20260||19h|16s|o
 Hôtel Regina|h||||20260||19q|16p|o
 La Balagne|h||||20260||17h|18o|o
-La Caravelle|h||||20260||18h|17o|o
+La Caravelle|h|3|||20260||18h|17o|o
 Relais international de la jeunesse U Carabellu|ah|||Rue Pietramaggiore|20260||13l|18t|o
 Auberge de jeunesse (nom non renseigné)|ah||||20260||13i|18l|mo
 Camping Bella Vista|cp|3||Route de pietramaggiore|20260||14g|18c|m
@@ -67,3 +68,30 @@ Residences Casa Oleanda|ap||||20260||169|15t|mo
 Village Club Mileade de Calvi|vv|3||Avenue christophe colomb|20260||||m
 Village Vacances Ccgpf Orizonte Novu|vv|2||Chemin de la Pinede|20260||17h|13s|m
 Villas Ronduli|ch||||20260||17a|16m|mo
+Bella Vista|cp|3||Route de Pietra Maggiore|20260||16d|17h||dt
+U Libecciu - Vacances ULVF|cp|2||Route de Pietra Maggiore|20260||177|171||dt
+Le Rocher|h|3||Boulevard Wilson|20260||1a5|17f||dt
+Dolce Vita|cp|3||Lieu dit Ponte Bambinu RT 30|20260||16w|1gv||dt
+Les Arbousiers|h|2||Route de Pietramaggiore|20260||180|17g||dt
+La Clé des Champs|cp|2||Route de Pietramaggiore|20260||17i|175||dt
+Hôtel Corsica|h|5||Route de Pietramaggiore|20260||13q|17q||dt
+Les Castors|cp|4||Route de Pietramaggiore|20260||17p|17c||dt
+Hotel Mariana|h|3||Avenue Santa Maria|20260||19s|16k||dt
+Hôtel Revellata & Spa|h|3||Route de Porto par la côte Avenue Napoléon|20260||1ao|16n||dt
+Paduella|cp|3||Avenue Christophe Colomb|20260||16b|19o||dt
+Cyrnea|h|3||Avenue Christophe Colomb|20260||16e|19l||dt
+L'Onda|h|3||Avenue Christophe Colomb|20260||17x|17w||dt
+Village Club Miléade de Calvi|vv|||Avenue Christophe Colomb|20260||17g|18g||dt
+Le Rateau Bavoir|vv|||Avenue Christophe Colomb|20260||17e|18f||dt
+Le Saint Erasme|h|4||Route de Porto (par la côte)|20260||1ap|15v||dt
+Calvi Résidence|vv|||Route de Porto (par la côte)|20260||19k|13o||dt
+Les Pins|vv|||Route de Porto (par la côte)|20260||19n|145||dt
+La Villa Calvi|h|5||Chemin Notre Dame de la Serra|20260||178|14d||dt
+Hôtel Cesario|h|3||Route de Calenzana|20260||142|1ka||dt
+Le Padro|vv|||Route de Calenzana|20260||13x|1j2||dt
+Best Western Casa Bianca|h|3||Route de Santore Chemin San Francesco - Route du stade|20260||19a|16o||dt
+Le Belvédère|h|3||Place Christophe Colomb|20260||1an|17y||dt
+La Pinède|cp|5||Route de la Pinède|20260||16w|1b3||dt
+Il Tramonto|h|2||Route de Porto|20260||1ao|15x||dt
+Méditerranée|h|3||Avenue Napoléon|20260||1av|17h||dt
+Tramariccia|vv|||route d'Ajaccio Tramariccia|20260||19v|14m||dt

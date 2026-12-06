@@ -1,5 +1,9 @@
 @f33019|44.5|-1.2|fr|Audenge
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Municipal le Braou|cp|3||26 rue de Bordeaux|33980||1fu|1iw|m
 Ecogites Floréale|ch|||22 bis|33980||1cs|1i3|mo
-Gite Fazembat|ch|||1|33980||1dp|1fz|mo
+Gite Fazembat|ch|3||1|33980||1dp|1fz|mo
 Studio Coulou|ch||||33980||1fi|1l0|mo
+Camping Le Braou|cp|3||26 rue de Bordeaux|33980||1f5|1ic||dt
+La Maison d'Audenge|ac|||19 allées Ernest de Boissière|33980||1ex|1f4||dt
+Holly Cottage|mh|||10 Rue du Pas de Madame|33980||1e0|1fk||dt

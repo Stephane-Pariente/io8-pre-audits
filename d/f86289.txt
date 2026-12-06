@@ -1,3 +1,9 @@
 @f86289|46.0|0.5|fr|Le Vigeant
-Hôtel Val de Vienne|h|3|21|Port de Salles|86150||1hh|18k
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Val de Vienne|h|3|21|Port de Salles|86150||1hh|18k|
 Copa Cabanes|h|||La Terrasse|86150||1q4|q1|o
+Pré en Bulles|mh|||La Gare Lieu-dit La Gare|86150||1n0|14t||dt
+Résidence des Pilotes|h|||ZA Technopole du Circuit|86150||1ii|10v||dt
+La Maison du Verger|mh|||13 Rue du Quatre Août|86150||1qc|15o||dt
+Moulin de Saza|mh|||Lieu-dit Sazat|86150||1sm|165||dt
+Chambres d'hôtes du Vigeant|mh||||86150||1hx|14e||dt

@@ -1,12 +1,13 @@
 @f49261|47.2|-0.4|fr|Gennes-Val-de-Loire
-Hôtel Domaine de la Blairie - Saumur|h|3|44|5 rue de la Mairie|49160||w7|1xs
-Hôtel le Château le Prieuré|h|4|21|ROUTE DU COMTE DE CASTELLANE|49350||ul|1uy
-Hôtel la Longue Vue|h|2|19|18 rue croix de mission|49350||132|18w
-Loire Hôtel|h|3|10|5 rue de la Croix|49350||15t|1cb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine de la Blairie - Saumur|h|3|44|5 rue de la Mairie|49160||w7|1xs|
+Hôtel le Château le Prieuré|h|4|21|ROUTE DU COMTE DE CASTELLANE|49350||ul|1uy|
+Hôtel la Longue Vue|h|2|19|18 rue croix de mission|49350||132|18w|
+Loire Hôtel|h|3|10|5 rue de la Croix|49350||15t|1cb|
 Beauregard|mh||||49350||zg|1kh|o
 Domaine de l'Oie Rouge|mh||||49350||15b|1d0|o
 Ecolodge de Loire|h||||49350||14f|u6|o
-Gîte Le Moulin Gasté|mh||||49350||yr|d1|o
+Gîte Le Moulin Gasté|ap||||49350||yr|d1|o
 Les troglos de Cumeray|mh||||49350||18f|yb|o
 Montecler|mh||||49350||xt|1ni|o
 Quatre chats sous un pin|mh||||49350||1f1|th|o
@@ -16,3 +17,33 @@ La Haute Cormerie|ch||||49350||16x|13s|mo
 Logis Escale|ch|||Rue de Beauregard, Cunault 34|49350||zy|1jp|mo
 Maison d'hôtes (nom non renseigné)|mh||||49350||wp|1q0|mo
 Maison d'hôtes (nom non renseigné)|mh||||49350||zu|1jw|mo
+Camping Au Bord de Loire|cp|3||1 place du 19 mars Gennes|49350||140|1bc||dt
+Restaurant Le Castellane|h|||Chênehutte-Trèves-Cunault Rue du Comte de Castellane|49350||um|1vi||dt
+Camping Terre d'Entente|cp|2||Saint-Martin-de-la-Place Descente de La Croix Rouge|49350||uk|1z5||dt
+Restaurant Les Cocottes|h|||Les Rosiers-sur-Loire 5 rue de la Croix|49350||15s|1ca||dt
+Camping du Bois Madame|cp|2||396 Rue du Bois Madame|49350||za|hz||dt
+Hébergement de groupe, Domaine du Marchais Bouchet|ac|||Gennes 11 route de Doué|49350||un|17k||dt
+Hébergement de groupe, La Ferme de Bouchet|ac|||Gennes 34 rue de la Fuie|49350||115|126||dt
+Éco-lieu du Bois Davy|cp|||Le Thoureil Le Bois Davy|49350||1bi|us||dt
+Gîte de groupe La Boussinière|ac|||Gennes 60 route de la Boussinière|49350||158|16m||dt
+Gîte d'étape troglodytique de Saint-Pierre-en-Vaux|ac|||Saint-Georges-des-Sept-Voies 10 chemin des Moulins à Vent|49350||10y|vq||dt
+Le Gîte Au Bord de l’Eau|ac|||Gennes 11 avenue des Cadets de Saumur|49350||13m|1at||dt
+Chambres d'hôtes L'Angeline|mh|||20 rue du Mémorial|49350||13l|1af||dt
+Chambres d'hôtes Le Belvédère de Loire|mh|||Chênehutte-Trèves-Cunault 6 bis rue du Comte de Castellane|49350||uq|1v8||dt
+Le Troglod'hôtes des Bateliers|mh|||28 rue de Beauregard Chenehutte Treves Cunault|49350||zu|1jw||dt
+B&B Coté Loire|mh|||Les Rosiers sur Loire Impasse de la Scierie|49350||15l|1cv||dt
+Chambre d'hôtes de Ruescas Annie-Claude|mh|||Chênehutte-Trèves-Cunault 26 rue des Ducs d'Anjou|49350||v2|1ux||dt
+Chambres d'hôtes La Cotinière|mh|||Grézillé Aligny|49320||tg|hx||dt
+Chambres d'hôtes Le Manoir Saint Eusèbe|mh|||2 Place du 8 Mai 1945|49350||12w|1a8||dt
+Chambres d'hôtes Au pied du lavoir|mh|||Grézillé 2 Rue de la Fontaine Sainte-Anne|49350||ys|ej||dt
+Chambres d'hôtes Relais des Moulins|mh|||Chênehutte-Trèves-Cunault Rue Jean-François Bodin|49350||sq|1sz||dt
+Chambres d'hôtes Domaine de Joreau|mh|||Gennes 603 rue du Clos Baujon|49350||10e|1cb||dt
+Chambres d'hôtes La Villa Chanelle|mh|||Les Rosiers-sur-Loire 12 rue d'Angers|49350||161|1bd||dt
+Chambres d'hôtes Une nuit sur Loire|mh|||Chênehutte-Trèves-Cunault 14 rue de Beauregard|49350||yg|1m3||dt
+Chambres d'hôtes Manoir de Beauregard|mh|||Chênehutte-Trèves-Cunault 22 rue de Beauregard|49350||za|1kj||dt
+Chambres d'hôtes Château de la Boussinière|mh|||685 route du Thoureil|49350||14t|18l||dt
+Chambres d'hôtes Troglo d'hôtes des Bateliers|mh|||Chênehutte-Trèves-Cunault 28 rue Beauregard|49350||zu|1jy||dt
+Les Pivoines|mh|||Le Thoureil 2 Rue de la Saulnerie|49350||1bb|10m||dt
+Chambre d'hôtes Rose Garden|mh|||6 rue de la Croix Rouge Saint-Martin de la Place|49350||v9|20b||dt
+Chambre d'hôtes Au fil des Saisons|mh|||Grézillé 7 Le Sablon|49320||yt|hd||dt
+Chambres d'hôtes Le Manoir Montecler|mh|||Chênehutte-Trèves-Cunault 1 rue de la Barbacane|49350||xk|1n9||dt

@@ -1,4 +1,13 @@
 @f12223|44.7|2.6|fr|Argences en Aubrac
-Hôtel Sas l'Argence|h|3|8|Rue du Riols|12420||sc|188
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Sas l'Argence|h|3|8|Rue du Riols|12420||sc|188|
 Camping le Clos de Banes|cp|3||1 hameau de Banes|12420||||m
 Village de Vacances Fleurs d'Aubrac|vv|3||ROUTE DE SAINT FLOUR|12210||h2|1x5|m
+Camping Le Clos de Banes|cp|3||Graissac Banes|12420||u3|1l8||dt
+Le Mas de Rigoulac- Ferme de Bien Être®|mh|||Rigoulac, La Terrisse|12210||85|1i3||dt
+Gîte d'étape communal de Sainte-Geneviève-sur-Argence|ac|||avenue du stade Sainte-Geneviève-sur-Argence|12420||s8|17m||dt
+Chambres d'hôtes La Longère|mh|||Alpuech Bouges|12210||hl|1tm||dt
+Camping municipal de Lacalm|cp|||Le Moulin, Lacalm|12210||jy|24z||dt
+Chambres d'hôtes Esprit Nature|mh|||Pauty - Graissac|12420||is|1kj||dt
+Maison des sources|mh|||12 rue des sources Sainte Geneviève sur Argence|12420||r8|188||dt
+Gîte d'étape communal d'Alpuech|ac||||12210||he|1wy||dt

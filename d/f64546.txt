@@ -1,5 +1,10 @@
 @f64546|43.3|-1.4|fr|Urt
-Auberge de l'Estanquet|h|3|10|12 rue du Marché|64240||1hx|ua
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de l'Estanquet|h|3|10|12 rue du Marché|64240||1hx|ua|
 Camping Etche Zahar|cp|3||175 allée de Mesplès|64240||1h9|sq|m
 Camping la Ferme des 4 Chênes|cp|3||101 chemin de paylan|64240||1hs|xi|m
 Istau|ch||||64240||1j2|ky|mo
+Maison Haize Egoa Baita|mh|||Le Canalet Haize Egoa Baïta Route de Saudan|64240||1kc|y2||dt
+Camping La Ferme des Quatre Chênes|cp|3||101 chemin de paylan|64240||1hv|10h||dt
+Barcarola|mh|||533, route de Briscous|64240||1fq|s8||dt
+Gîte de groupe - Accueil Belloc|ac|||585 route de Belloc|64240||15g|11x||dt

@@ -1,2 +1,6 @@
 @f19125|45.1|1.9|fr|Marcillac-la-Croisille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping du Lac|cp|3||28 route du Viaduc|19320||1b0|u8|m
+Camping du Lac - Onlycamp|cp|3||28 route du Viaduc|19320||1c7|10k||dt
+Hébergement de groupe Marcillac Sports Nature|vv|||10 promenade du lac|19320||18w|th||dt
+Le Relais des Diligences|h|||4 Route des Diligences|19320||1cc|10s||dt

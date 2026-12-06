@@ -1,6 +1,12 @@
 @f33058|45.0|-0.8|fr|Blaye
-Hôtel Restaurant la Citadelle|h|3|21|5 PLACE D'ARMES|33390||zl|110
-Auberge du Porche|h|3|8|5 rue Ernest Régnier|33390||ya|126
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Citadelle|h|3|21|5 PLACE D'ARMES|33390||zl|110|
+Auberge du Porche|h|3|8|5 rue Ernest Régnier|33390||ya|126|
 Chambre d'hôte de l'Estuaire|mh|||Route de Sainte Luce 16|33390||x3|157|o
 Camping Municipal de la Citadelle de Blaye|cp|2||Citadelle de Blaye|33390||z3|11w|m
 L'Avant Garde|ch||||33390||zo|11a|mo
+Camping municipal La Citadelle|cp|2||Dans la citadelle|33390||zx|113||dt
+La maison de Marie|mh|||27 bis rue Jaufré Rudel|33390||yo|12p||dt
+La villa rose|mh|||19 rue Urbain Chasseloup|33390||ya|12k||dt
+A l'escale|mh|||34 corniche de la Gironde|33710||h7|1dc||dt
+Entre Estuaire et Citadelle|mh|||13 rue Saint Simon|33390||yj|11z||dt

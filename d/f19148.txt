@@ -1,6 +1,14 @@
 @f19148|45.2|2.1|fr|Neuvic
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Lac|h|3|15|La Plage|19160||1g2|1h8
 Camping Gcu Neuvic|cp|1||Le pont de pellachal|19160||1kq|1dw|m
 Camping Municipal du Lac|cp|3||Route de la Plage|19160||1fe|1e1|m
 Camping le Port de Neuvic|cp|3||Antiges|19160||1iu|1fq|m
 Camping le Soustran|cp|3||Pellachal|19160||1mr|1fc|m
+Flower camping le Port de Neuvic|cp|3||Antiges|19160||1is|1gb||dt
+Hôtel restaurant du Lac|h|3||La Plage|19160||1fl|1h9||dt
+Camping Municipal du lac|cp|3||route de La Plage|19160||1gp|1hf||dt
+Les Chambres d'Antonine|mh|||Le Vent Haut|19160||wm|1c7||dt
+Camping CGU Neuvic|cp|1||Pont de Pellachal Lieu-dit Pont de Pellachal|19160||1ke|1ep||dt
+Centre d'hébergement du bourg|vv|||Le Bourg 6 rue de l'église|19160||1ef|1bj||dt
+Camping municipal du champ pigeonnier|cp|||route de La plage|19160||1kf|1eh||dt

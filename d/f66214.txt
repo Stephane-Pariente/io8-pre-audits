@@ -1,6 +1,7 @@
 @f66214|42.4|2.7|fr|Tresserre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Garenne|h|3|26|Route du Boulou|66300||19k|10p
 Domaine de Nidolères|mh||||66300||142|18t|o
-Gîte communal Les Bains Douches|mh||||66300||19n|zj|o
-La Cellera|mh||||66300||19h|zy|o
+Gîte communal Les Bains Douches|ap|3|||66300||19n|zj|o
+La Cellera|ap|3|||66300||19h|zy|o
 La Garenne|h|2|||66300||12z|14t|o

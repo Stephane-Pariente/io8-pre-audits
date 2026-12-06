@@ -1,18 +1,19 @@
 @f29039|47.7|-4.1|fr|Concarneau
-Thalasso Concarneau Spa Marin Resort|rt|4|104|36 rue des Sables Blancs|29900||1e8|1bl
-Hôtel ibis Budget Concarneau|h|2|76|Rue de la Croix Neuve|29900||1jh|1gq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Thalasso Concarneau Spa Marin Resort|rt|4|104|36 rue des Sables Blancs|29900||1e8|1bl|
+Hôtel ibis Budget Concarneau|h|2|76|Rue de la Croix Neuve|29900||1jh|1gq|
 Brit Hôtel de l'Océan|h|3|70|2 rue des Sables Blancs|29900||1dg|1b7
-B&B Hotel Concarneau Keriolet|h|3|62|2 rue Louis Rene Villermé|29900||1g9|1ft
-Hôtel Restaurant les Océanides|h|2|29|3 RUE DU LIN|29900||1cx|1f4
-Brit Hôtel des Halles|h|3|25|Place de l'Hôtel de Ville|29900||1bf|1e9
-Hôtel de France et d'Europe|h|3|22|9 Avenue de la gare|29900||1cl|1ea
-Hôtel les Sables Blancs|h|4|21|45 rue des Sables Blancs|29900||1eg|1ah
-Hôtel du Port|h|2|11|11 bis avenue Pierre Guéguin|29900||1c3|1ei
+B&B Hotel Concarneau Keriolet|h|3|62|2 rue Louis Rene Villermé|29900||1g9|1ft|
+Hôtel Restaurant les Océanides|h|2|29|3 RUE DU LIN|29900||1cx|1f4|
+Brit Hôtel des Halles|h|3|25|Place de l'Hôtel de Ville|29900||1bf|1e9|
+Hôtel de France et d'Europe|h|3|22|9 Avenue de la gare|29900||1cl|1ea|
+Hôtel les Sables Blancs|h|4|21|45 rue des Sables Blancs|29900||1eg|1ah|
+Hôtel du Port|h|2|11|11 bis avenue Pierre Guéguin|29900||1c3|1ei|
 Hôtel Kermor|h|3|11|37 rue des sables blancs|29900||1ec|1ao
 Auberge de jeunesse|ah||8||29900||1au|1ep|o
 Hôtel Modern|h|||Rue du Lin 5|29900||1cu|1f8|o
 Hôtel des Gens de Mer|h||||29900||1d2|1gq|o
-Ker Moor|h|||Rue des Sables-Blancs 37|29900||1ec|1am|o
+Ker Moor|h|3||Rue des Sables-Blancs 37|29900||1ec|1am|o
 Les Grand Voyageurs|h||||29900||1bl|1ej|o
 Villa des Sables|mh|||Boulevard Alfred Guillou 12|29900||1c6|1bn|o
 Camping de Lochrist|cp|2||3 chemin de Lochrist|29900||1kr|1e7|m
@@ -22,3 +23,20 @@ Camping les Prés Verts|cp|3||Chemin de Kernous|29900||1gv|18s|m
 Camping les Sables Blancs|cp|4||17 Avenue du dorlett|29900||1el|1bk|m
 Gîte Grand Moros|ch|||Rue de Kérose 70|29900||1dn|1kx|mo
 Pontage|ch||||29900||1da|1pv|mo
+Camping Le Cabellou Plage|cp|5||89 avenue du Cabellou|29900||17d|1jg||dt
+Camping Le Moulin d'Aurore|cp|2||49 rue de Trégunc|29900||1ag|1hw||dt
+Camping Lochrist|cp|2||3 chemin de Lochrist|29900||1l3|1eh||dt
+Hôtel -  Restaurant Les Grands Voyageurs|h|||9 place Jean Jaurès|29900||1bl|1ej||dt
+"Villa de Kerfest"|mh|||109 chemin de Kerfest|29900||1ml|1iu||dt
+"Villa des Fleurs d'Ajoncs"|mh|||Le Cabellou 11 Allée des Fleurs d'Ajoncs|29900||16w|1i3||dt
+"La Chambre de Kerliguet"|mh|||145 Kerliguet|29900||1lf|1k2||dt
+M. Nunney|mh|||16 Avenue Pierre Guéguin|29900||1c8|1eg||dt
+"Les Suites de Bougainville"|mh|||25b Rue Amiral Courbet|29900||1bo|1cq||dt
+"Les Logis de Kergoulou"|mh|||305 Lieu-dit Kergoulou|29900||1cr|1qe||dt
+"Le Petit Manoir de Keriolet"|mh|||Rue de Keriolet|29900||1g4|1hw||dt
+"La Daronne"|mh|||21 Rue de Kérose|29900||1ch|1kr||dt
+"Ty Eleana"|mh|||30 Rue Jean Bart|29900||1bn|1du||dt
+"Manoir du Moros"|mh|||Penguilly 80 rue de Kérose Domaine du Grand Moros|29900||1dm|1kx||dt
+"Maison du Dorlett"|mh|||25 rue du Chèvrefeuille|29900||1fi|1b9||dt
+"Chez Mathurin"|mh|||4 Rue de Stang Coulz|29900||1gh|1jh||dt
+"Chambres d'hôtes Paysannes"|mh|||165 Menez Bras Kerorgant|29900||1g9|1k2||dt

@@ -1,12 +1,18 @@
 @f44010|47.1|-2.6|fr|Batz-sur-Mer
-Résidence Goélia les Voiles Blanches|rt|3|93|37 rue du Croisic|44740||1dx|vr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia les Voiles Blanches|rt|3|93|37 rue du Croisic|44740||1dx|vr|
 Résidence Odalys Valentin Plage|rt|3|42|14 route de Sainte Nudec|44740||1eg|rx
 Hôtel les Embruns|h|2|19|Route de Saint-Nudec|44740||1ee|so
-Hôtel le Lichen|h|3|18|4 route de la govelle|44740||1b4|13i
-Hôtel des Marais Salants|h|3|10|22 rue de la gare|44740||1dz|xh
+Hôtel le Lichen|h|3|18|4 route de la govelle|44740||1b4|13i|
+Hôtel des Marais Salants|h|3|10|22 rue de la gare|44740||1dz|xh|
 Hôtel-Restaurant Côté Mer|h||||44740||1ct|vv|o
 Vue mer|h||||44740||1aa|14n|o
 Camping la Govelle|cp|3||10 route de la Govelle|44740||1b2|13v|m
 Camping les Paludiers|cp|4||Rue Nicolas Appert|44740||1di|tl|m
 Chalet (nom non renseigné)|ch|||Rue Tintamarre 2 bis|44740||1d6|yc|mo
 Villa Basse Lovre|ap||||44740||1cr|uh|mo
+Camping - Flower Camping Les Paludiers|cp|4||Rue Appert|44740||1dh|uk||dt
+Hôtel - Les Embruns|h|2||Route de Saint Nudec|44740||1ek|rr||dt
+La Fleur des Marais|mh|||12 Rue Grande Venelle|44740||1dq|16d||dt
+Centre de vacances Marceau|ac|||6 route de Saint-Nudec|44740||1ee|r2||dt
+Hôtel - La Brise de Mer|h|||12 rue de l'Atlantique|44740||1cu|vu||dt

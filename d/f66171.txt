@@ -1,10 +1,11 @@
 @f66171|42.5|2.8|fr|Saint-Cyprien
-Résidence Domaine du Golfe du Lion|rt|4|151|14 bis rue henri becquerel|66750||vl|1rv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Domaine du Golfe du Lion|rt|4|151|14 bis rue henri becquerel|66750||vl|1rv|
 Résidence les Jardins de Neptune|rt|3|105|Rue du Docteur Schweitzer|66750||ya|1sk
-Hôtel les Bulles de Mer|h|4|50|28 avenue armand lanoux cappellans|66750||tt|1uj
-Résidence Horizon Golf|rt|4|44|Rue Jouy d'Arnaud|66750||12i|1ob
-Hôtel Mar I Sol|h|2|38|8 rue Auguste Rodin|66750||10m|1t3
-Hôtel l'Île de la Lagune|h|5|36|BOULEVARD DE L'ALMANDIN|66750||u5|1tj
+Hôtel les Bulles de Mer|h|4|50|28 avenue armand lanoux cappellans|66750||tt|1uj|
+Résidence Horizon Golf|rt|4|44|Rue Jouy d'Arnaud|66750||12i|1ob|
+Hôtel Mar I Sol|h|2|38|8 rue Auguste Rodin|66750||10m|1t3|
+Hôtel l'Île de la Lagune|h|5|36|BOULEVARD DE L'ALMANDIN|66750||u5|1tj|
 Hôtel le Belvédère|h|3|33|Rue Pierre Benoit|66750||vu|1jh
 Camping Cala Gogo|cp|5||Avenue Armand Lanoux|66750||tu|1tj|m
 Camping le Bosc d'En Roug|cp|4||Route Départementale 40|66750||||m
@@ -14,3 +15,14 @@ Mas Noell|ch||||66750||w7|1fl|mo
 UCPA Saint-Cyprien|ap||||66750||t4|1se|mo
 Villa moderne|ch|||Rue Caroline Aigle 20|66750||xe|1h5|mo
 Village de Vacances Azureva Saint Cyprien|vv|3||Rue Cami de la mar|66750||wj|1q7|m
+UCPA LE VILLAGE SPORTIF|vv|||Rue Verdi|66750||t2|1sg||dt
+RESIDENCE LAGRANGE VACANCES LES PIERRES DE JADE|vv|||Rue Verdi|66750||tr|1sh||dt
+CAMPING CALA GOGO|cp|5||4 avenue Armand Lanoux, Plage de la Lagune, Les Capellans|66750||rh|1um||dt
+CAMPING CHADOTEL LE ROUSSILLON|cp|4||320 Cami de la Mar|66750||wy|1ny||dt
+CAMPING LE BOSC|cp|4||230 chemin d'Al Roure|66750||y9|1jw||dt
+LE BELVÉDÈRE HÔTEL & SPA|h|3||Rue Pierre Benoît|66750||w1|1jk||dt
+AZUREVA SAINT-CYPRIEN|vv|3||960 Cami de la Mar|66750||w7|1pq||dt
+RESIDENCE LAGRANGE VACANCES LES JARDINS DE NEPTUNE|vv|3||Rue du Docteur Schweitzer|66750||yw|1sc||dt
+RESIDENCE BLEU MER|vv|||1, Boulevard Desnoyer Au port, face à l'Office de Tourisme|66750||y7|1to||dt
+RÉSIDENCE LA SORRA NOSTRA MAR|vv|||2 rue Eugene Delacroix|66750||10r|1t5||dt
+RESIDENCE DOMITYS LES DUNES D'ARGENT|vv|||18 avenue Armand Lanoux|66750||sy|1uo||dt

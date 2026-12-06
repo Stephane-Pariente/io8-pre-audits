@@ -1,2 +1,5 @@
 @f51392|48.9|3.9|fr|Mutigny
-Loisium Hôtel en Champagne|h|4|101|1 allée de la sapinière|51160||1bu|y4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Loisium Hôtel en Champagne|h|4|101|1 allée de la sapinière|51160||1bu|y4|
+La Tuilière|mh|||5 place de la Tuilerie|51160||1am|y6||dt
+Manoir de Montflambert|mh|||Manoir de Montflambert|51160||1a2|z3||dt

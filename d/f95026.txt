@@ -1,5 +1,8 @@
 @f95026|49.0|2.2|fr|Asnières-sur-Oise
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Fondation Royaumont|h|3|53|ABBAYE DE ROYAUMONT|95270||14z|1fa
 Le Clos des Fées|mh||5|Grande Rue 42 bis|95270||11g|178|o
 Camping le Parc des Grands Clos|cp|2||12 route de chantilly|95270||121|1bv|m
 Camping les Princes|cp|2||Route des Princes|95270||zb|188|m
+Les Princes|cp|2||Route des Princes|95270||12x|1gb||dt
+L'hôtellerie de Royaumont|h|3||Abbaye de Royaumont Hameau Le Baillon|95270||151|1ec||dt

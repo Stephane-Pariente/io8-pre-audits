@@ -1,13 +1,14 @@
 @f17337|45.8|-1.5|fr|Saint-Georges-d'Oléron
-Residence les Sables Vignier|rt|3|54|529 allée du Pirate Lazoe|17190||17k|wu
-Résidence Goélia la Palmeraie|rt|3|44|295 rue Rosa Bonheur|17190||1ed|1bo
-Hôtel l'Hermitage|h|2|36|198 route de l'Hermitage|17190||18k|yu
-L'echappée Hôtel|h|1|32|292 rue Nationale|17190||1bd|15t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Residence les Sables Vignier|rt|3|54|529 allée du Pirate Lazoe|17190||17k|wu|
+Résidence Goélia la Palmeraie|rt|3|44|295 rue Rosa Bonheur|17190||1ed|1bo|
+Hôtel l'Hermitage|h|2|36|198 route de l'Hermitage|17190||18k|yu|
+L'echappée Hôtel|h|1|32|292 rue Nationale|17190||1bd|15t|
 Motel Saint-Georges|h|2|18|186 rue de saint-pierre|17190||1by|xk
-Hôtel de la Petite Plage|h|2|8|839 rue de l'océan|17190||1c3|uq
+Hôtel de la Petite Plage|h|2|8|839 rue de l'océan|17190||1c3|uq|
 Motel Saint Georges D'Oléron|h|2|20|Rue de Saint-Pierre 186|17190||1d5|1b3|o
 Hôtel Fleur des Pins|h||||17190||1ea|1lb|o
-Hôtel des Bains|h||||17190||19v|1z5|o
+Hôtel des Bains|h|3|||17190||19v|1z5|o
 Le Saint-Georges|h||||17190||1j4|1cz|o
 Appartement touristique (nom non renseigné)|ap||||17190||1ad|1z9|mo
 Camping Club Verébleu|cp|5||La Jousselinière|17190||1d8|1e2|m
@@ -31,3 +32,11 @@ Camping les Payolles|cp|2||351 rue de la sablière, Chaucre|17190||1gu|za|m
 Camping les Sables Vignier Plage|cp|3||453 route de la Chardonnière|17190||18c|wo|m
 Camping les Saumonards|cp|2||Boyardville|17190||1bf|1fg|m
 Maison d'hôtes (nom non renseigné)|mh||||17190||1bz|xc|mo
+Camping Le Transat|cp|3||Route de La Jousselinière La Jousselinière|17190||1aj|1eg||dt
+Camping Verébleu|cp|5||La Jousselinière 290 Route de la bergerie|17190||1bj|1eo||dt
+Camping Chadotel - Le Domaine d'Oléron|cp|4||La Jousselinière Chemin des bruyères|17190||1an|1ec||dt
+Camping Capfun Les 4 Vents d'Oléron|cp|4||La Jousselinière|17190||1b0|1e3||dt
+Camping Oléron Loisirs|cp|4||La Jousselinière 513 route de la Bergerie|17190||1bl|1ft||dt
+Camping La Gautrelle|cp|2||Sauzelle Plage de La Gautrelle La Gautrelle|17190||1g3|1ll||dt
+Camping Les Grosses Pierres|cp|5||701 route de l'hermitage|17190||18q|100||dt
+Camping Les Coquettes|cp|3||Les Sables Vignier 446 rue de Ponthezière|17190||17p|xu||dt

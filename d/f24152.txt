@@ -1,5 +1,6 @@
 @f24152|44.7|1.1|fr|Domme
-Hôtel l'Esplanade|h|3|15|2 rue Pontcarral|24250||sr|vq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Esplanade|h|3|15|2 rue Pontcarral|24250||sr|vq|
 Camping le Bosquet|cp|3||La Rivière|24250||||m
 Camping le Moulin de Caudon|cp|3||Caudon|24250||||m
 Camping le Perpetuum|cp|4||Lieu-Dit La rivière|24250||||m
@@ -8,3 +9,19 @@ Camping les Ventoulines|cp|4||511 ROUTE DES VENTOULINES|24250||nc|yy|m
 Chalet n°27|ch||||24250||nl|z4|mo
 La Peridommoise|ap||||24250||rx|xg|mo
 Village de la Combe|vv|3||965 route de la justice|24250||qw|y0|m
+Camping Le Bosquet|cp|3||La Rivière 273 Route des Gabarriers|24250||xx|z6||dt
+Camping Le Moulin de Caudon|cp|3||Caudon|24250||xo|14d||dt
+Camping Le Perpetuum|cp|4||Griffoul 373 chemin du bord de l'eau|24250||w5|xj||dt
+Domaine Nature du Paillé|vv|||Le Paillé|24250||qd|yw||dt
+Cabane du Domaine Nature du Paillé|mh|||Le Paillé|24250||qo|108||dt
+1 Logis à Domme|mh|||1 place Porte Delbos|24250||s2|vl||dt
+La chambre de Madel|mh|||le Pradal Haut 362 chemin de la côte|24250||ri|yl||dt
+Les Petits Cousins du Québec|mh|||16 grand rue|24250||sd|vv||dt
+La chambre des Consuls|mh|||18 Rue des Consuls|24250||sf|vj||dt
+Le Manoir du Rocher|mh|||Les Pechs de Caudon 424 Impasse du rocher|24250||xd|185||dt
+Camping La Rivière de Domme|cp|||La Rivière|24250||w8|ya||dt
+Hôtel-Restaurant Le Nouvel Hôtel Le Jacquou Gourmand|h|||1 Grand Rue et rue Malleville|24250||sj|vw||dt
+Les Meulières|mh|||532 route de la Vergnolle|24250||og|10p||dt
+L'Escale|mh|||Cote de Bord Le Pradal Haut|24250||rv|x8||dt
+Maison Maleville au coeur de la Bastide de Domme|mh|||12 Rue Jacques de Malleville|24250||sl|w0||dt
+Les Hauts de Domme|mh|||Porte Delbos Castarnou|24250||s8|vn||dt

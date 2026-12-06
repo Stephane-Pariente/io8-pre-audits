@@ -1,5 +1,9 @@
 @f26084|44.9|4.7|fr|Châteauneuf-sur-Isère
-Domaine d'Agrippa|rt|3|66|925 ROUTE  DU LAC|26300||sy|1hk
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Domaine d'Agrippa|rt|3|66|925 ROUTE  DU LAC|26300||sy|1hk|
 Archimbaud|h|2|||26300||vz|1ub|o
 Camping le Soleil Fruité|cp|4||480 chemin Communaux|26300||sm|1j4|m
 Residence Le Domaine du Lac|ch|||Route du Lac 925|26300||sz|1h7|mo
+Maison Familiale Rurale|ac|||5 rue de la Cure|26300||w7|1u4||dt
+Chambres d'hôtes A la belle histoire|mh|||855, route des camarades|26300||ux|26l||dt
+Chambre d'hôtes Le 7 de Coeur|mh|||625 route de la Croix de Collet|26300||vi|20h||dt

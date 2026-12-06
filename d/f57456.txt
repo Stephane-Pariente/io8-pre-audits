@@ -1,7 +1,8 @@
 @f57456|48.8|7.2|fr|Meisenthal
-Hotel Auberge des Mésanges|h|2|21|2 RUE DU TISEUR|57960||1b4|159
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Auberge des Mésanges|h|2|21|2 RUE DU TISEUR|57960||1b4|159|
 Maison d'hôtes des Mondfänger|mh||2|Rue d'Alsace 7|57960||19o|172|o
 My Zen Thal|mh||2|Rue des Pierres 1|57960||19h|16j|o
-Gite Coté Verre|ch|||Place Robert Schuman 5|57960||19p|16f|mo
-Gite la Mailloche|ch|||Rue du Général Frère 11|57960||1a3|15u|mo
+Gite Coté Verre|ch|3||Place Robert Schuman 5|57960||19p|16f|mo
+Gite la Mailloche|ch|3||Rue du Général Frère 11|57960||1a3|15u|mo
 Lodges & Spas Meisenthal - Séjour Zen|ch|||Rue de Soucht 8A|57960||1ac|154|mo

@@ -1,22 +1,43 @@
 @f46042|44.3|1.3|fr|Cahors
-Brit Hotel Cahors Centre le Valentré|h|3|88|252 avenue Jean Jaurès|46000||153|11b
-Hôtel ibis Budget Cahors|h|2|77|936 côte des Ormeaux|46000||1ac|zo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hotel Cahors Centre le Valentré|h|3|88|252 avenue Jean Jaurès|46000||153|11b|
+Hôtel ibis Budget Cahors|h|2|77|936 côte des Ormeaux|46000||1ac|zo|
 Hôtel ibis Cahors|h|3|62|936 Côte des Ormeaux|46000||1ac|zo
-Nature Hotel Campanile Cahors|h|3|49|Avenue de l'Europe|46000||1aj|106
-Auberge Hi Cahors|ac||38|52, avenue André Breton|46000||14j|110
-Best Western Plus Hôtel Divona Cahors|h|4|38|113 avenue André Breton|46000||14o|10v
+Nature Hotel Campanile Cahors|h|3|49|Avenue de l'Europe|46000||1aj|106|
+Auberge Hi Cahors|ac||38|52, avenue André Breton|46000||14j|110|
+Best Western Plus Hôtel Divona Cahors|h|4|38|113 avenue André Breton|46000||14o|10v|
 Brit Hôtel Cahors le Valentré|h|2|31|252 avenue Jean Jaurès|46000||153|11b
-Brit Hotel Essentiel Cahors Nord|h|2|29|764 Côte des Ormeaux REGOURS SUD|46000||19w|zq
-Hôtel Terminus|h|3|22|5 avenue Charles de Freycinet|46000||15t|119
-Hôtel le Coin des Halles|h|2|17|30 place Saint Maurice|46000||14o|13h
-Hôtel Jean Xxii|h|2|9|2 Rue Edmond Albe|46000||164|12z
-Gite d'étape Le Relais des Jacobins|mh||||46000||15g|14t|o
-Gîte Saint Laurent|mh|||Rue Saint-Laurent 15|46000||13u|140|o
-Hôtel Chartreuse|h||||46000||12x|12x|o
+Brit Hotel Essentiel Cahors Nord|h|2|29|764 Côte des Ormeaux REGOURS SUD|46000||19w|zq|
+Hôtel Terminus|h|3|22|5 avenue Charles de Freycinet|46000||15t|119|
+Hôtel le Coin des Halles|h|2|17|30 place Saint Maurice|46000||14o|13h|
+Hôtel Jean Xxii|h|2|9|2 Rue Edmond Albe|46000||164|12z|
+Gite d'étape Le Relais des Jacobins|ac||||46000||15g|14t|o
+Gîte Saint Laurent|ac|||Rue Saint-Laurent 15|46000||13u|140|o
+Hôtel Chartreuse|h|3|||46000||12x|12x|o
 La Maison des Pèlerins|ah||||46000||12d|150|o
-Papillon vert|ah||||46000||14m|13w|o
+Papillon vert|ac||||46000||14m|13w|o
 Camping Rivière de Cabessut|cp|3||1180 rue de la Rivière|46000||17p|13p|m
 Gîte de l'archipel|ch||||46000||16n|142|mo
 Gîte de la Tulipe|ch||||46000||16v|129|mo
 La Donzelle|ap|||Rue Donzelle 26|46000||14e|148|mo
 Maison d'hôtes (nom non renseigné)|mh||||46000||12l|13p|mo
+Troisième Droite|mh|||85, Boulevard Léon Gambetta|46000||14k|13c||dt
+1911 - Comptoir Gourmand|h|||5 avenue Charles de Freycinet|46000||15s|11a||dt
+Camping Rivière de Cabessut|cp|3||1180 Rue de la Rivière|46000||19j|13f||dt
+La Bellours|mh|||63 Rue Hautesserre|46000||140|12k||dt
+Gite Aiga|ac|||32 Rue des Tilleuls|46000||wa|x1||dt
+Domaine de la Rode Buze|mh|||85 allée de Rode Buze|46000||1iq|xd||dt
+Chez Pierre|mh|||62 rue Etienne Brives|46000||141|13n||dt
+Association pour l'Habitat de Jeunes en Quercy|ac|||129 rue Fondue-Haute|46000||15d|131||dt
+Le Lavandin|mh|||27 Rue Jean Giraudoux|46000||11r|16r||dt
+Maison de la Marchande|mh|||31 Chemin de la Marchande|46000||v6|1au||dt
+Divona / Pat's|mh|||172 Rue Victor Hugo|46000||13w|12s||dt
+Chambre avec piscine|mh|||328 Chemin de Saint-Cirice|46000||17f|1c5||dt
+La Casa del Trel|ac|||101 Lieu-dit Combe del Trel|46000||12s|15g||dt
+Le Cocon|ac|||61 Place Claude Rousseau|46000||14b|140||dt
+La Pause Cadurcienne|mh|||147 Rue Alphonse Daudet|46000||199|114||dt
+L'Etoile Flamboyante|ac|||50 rue Jean de Vayrac|46000||16n|129||dt
+Chambre d'hôtes Les Mûriers|mh|||22 Rue Georges Pompidou|46000||1a9|16x||dt
+Chambres d'hôtes à Cahors|mh|||Bouydou|46000||1m6|w4||dt
+Chez Claude et Bertrand|mh|||155 Avenue Mermoz-Collinot|46000||14o|104||dt
+Restaurant Le Campanile|h|||33 avenue de l'Europe|46000||1ab|zv||dt

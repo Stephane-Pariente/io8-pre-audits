@@ -1,5 +1,7 @@
 @f48131|44.0|3.1|fr|Le Rozier
-Hôtel Doussière|h|3|13|Lou Pont|48150||1gv|uf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Doussière|h|3|13|Lou Pont|48150||1gv|uf|
 Camping Brudy-Brudy Plage|cp|2||Chemin de brouillet|48150||1h8|t6|m
 Camping Municipal de Brouillet|cp|3||Brouillet|48150||1h8|t6|m
 Camping le Capelan|cp|4||Route de Millau|48150||1gv|uw|m
+Grand Hôtel des Voyageurs|h|||17 rue Louis Armand|48150||1gy|u8||dt

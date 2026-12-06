@@ -1,12 +1,32 @@
 @f85090|46.7|-1.1|fr|Sèvremont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le camp du fauconnier|mh||2|Charin 1|85700||13r|29h|o
-Domaine du Guittion|mh||||85700||165|25d|o
-Hostellerie de Sèvremont|h|||Rue Jean de Tinguy 6|85700||109|1ny|o
+Domaine du Guittion|ap|3|||85700||165|25d|o
+Hostellerie de Sèvremont|ap|3||Rue Jean de Tinguy 6|85700||109|1ny|o
 La framboisine|mh||||85700||11p|1h9|o
 Le palmier|mh|||Rue Sainte-Anne 6|85700||zt|1nx|o
 Aux charmes d'antan|ch||||85700||10e|2ab|mo
 Chalet (nom non renseigné)|ch|||84|85700||wo|1of|mo
 Chalet (nom non renseigné)|ch||||85700||152|204|mo
 Gite Du Maltait|ch||||85700||vj|1yx|mo
-L'Etang neuf|ch|||Rue de l'Etang neuf|85700||153|256|mo
+L'Etang neuf|ch|2||Rue de l'Etang neuf|85700||153|256|mo
 Maison d'hôtes (nom non renseigné)|mh||||85700||121|2iv|mo
+Gîte de groupe - Dépendances du Château de la Flocellière|ac|||30 rue du Château La Flocellière|85700||11j|1u9||dt
+Terre & Eau - Tentes Ecolodges|cp|||La Flocellière La Réorthelière|85700||vy|1m6||dt
+Domaine de la Sauzaie|mh|||La Sauzaie LA POMMERAIE SUR SEVRE|85700||123|2it||dt
+Maison Familiale Saint Michel Mont Mercure|ac|||Saint Michel Mont Mercure Rue Godard|85700||10l|1nd||dt
+Chambres d'hôtes DAVID Stéphane|mh|||La Pommeraie sur Sèvre La Frapperie|85700||10g|2dy||dt
+Chambres d'hôtes - La Bardonnière|mh|||La Flocellière 35 Lieu-dit La Bardonnière|85700||su|1p3||dt
+Chambres d'hôtes RAUTURIER Marie-Hélène|mh|||Les Châtelliers-Châteaumurs La Grande Grassière|85700||199|1yy||dt
+Chambres d'hôtes Le Boiziller|mh|||Saint Michel Mont Mercure 150 Le Boiziller|85700||146|1nv||dt
+Chambres d'hôtes Les Carmes|mh|||La Flocellière 10 rue Duguesclin|85700||10y|1tv||dt
+CHAMBRE D'HÔTES DEMEURE DU CASTEL - LA FORGE|mh|||26, RUE GRAND RUE LES CHATELLIERS-CHATEAUMUR|85700||157|22h||dt
+CHAMBRE D'HÔTE - PELATAN ASTRID|mh|||La Flocellière 28 rue du Puy Lambert|85700||10b|1sa||dt
+CHAMBRES D'HÔTES AU BON ENDROIT|mh|||La Flocellière 2 Les Bas Ageaux|85700||12k|20h||dt
+Chambres d'hôtes La Basse Monnière|mh|||Saint Michel Mont Mercure La Basse Monnière|85700||13y|1lo||dt
+Chambres d'hôtes K-arole|mh|||La Pommeraie sur Sèvre 5 Bis La Raliere|85700||uw|26g||dt
+Chambres d'hôtes La Rustica|mh|||Saint Michel Mont Mercure 120 Lieu-dit La Bretonnière|85700||12l|1d2||dt
+CHAMBRE D'HOTES GILLARDIN JEAN-PHILIPPE|mh|||La Flocellière 18 Rue du Général Bonnamy|85700||zx|1ux||dt
+CHAMBRE HÔTE ENTRE MURES ET CHÂTAIGNE|mh|||12-14 La Roussière - Les Châtelliers-Châteaumur|85700||19i|20a||dt
+Chambres d'hôtes La Haute Falordière|mh|||La Flocellière 7 La Haute Falordière|85700||y2|1rp||dt
+Chambre d'hôtes Un Petit Coin de Vendée|mh|||La Flocellière 24 rue des Primevères|85700||zr|1ux||dt

@@ -1,6 +1,10 @@
 @f66065|42.4|2.8|fr|Elne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Vacancéole les Demeures Torrelanes|rt|3|95|Route Départementale 40|66200||1kd|1dy
 Hôtel Carasol|h|3|15|10 boulevard Illibéris|66200||1j2|1bl
-Gîte L'Orangeraie|mh|||Avenue Paul Reig 29|66200||1is|1ck|o
+Gîte L'Orangeraie|ap|1||Avenue Paul Reig 29|66200||1is|1ck|o
 Camping El Moli|cp|4||Boulevard d'Archimède|66200||1m3|1e3|m
 Camping le Florida|cp|5||ROUTE DE LATOUR  BAS ELNE|66200||1kd|1dy|m
+CAMPING LE FLORIDA|cp|5||Route de Latour bas Elne|66200||1lh|1h1||dt
+CAMPING EL MOLI|cp|4||Boulevard Archimède|66200||1n2|1eu||dt
+LA MIGNANE|cp|||Route de Bages - Départementale 612, Entre Montescot et Bages|66200||1k5|w4||dt

@@ -1,6 +1,9 @@
 @f45004|47.8|2.6|fr|Amilly
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Montargis|h|2|62|21 rue de la Rose Blanche|45200||19o|11m
 Hôtel Campanile Montargis Amilly|h|3|43|73 Impasse des Fleurs|45200||1cx|12k
-Hôtel Kyriad Montargis Amilly|h|3|40|1250 avenue d'Antibes|45200||1cx|10z
-Hôtel le Belvédère|h|2|16|192 rue Jules Ferry|45200||1by|1bc
+Hôtel Kyriad Montargis Amilly|h|3|40|1250 avenue d'Antibes|45200||1cx|10z|
+Hôtel le Belvédère|h|2|16|192 rue Jules Ferry|45200||1by|1bc|
 B&B Hotels|h||||45200||19n|11h|o
+Campanile|h|3||73 impasse des Fleurs|45200||1cy|12u||dt
+Hôtel B&B Montargis|h|2||21, rue de la Rose Blanche|45200||1bs|12p||dt

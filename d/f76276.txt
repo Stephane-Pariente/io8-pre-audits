@@ -1,7 +1,8 @@
 @f76276|49.5|1.4|fr|Forges-les-Eaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Forges Hôtel|h|4|89|Avenue des sources|76440||un|12a
 Hôtel le Continental|h|3|42|Avenue des Sources|76440||un|12a
-Sofhôtel|h|2|34|57 rue du Maréchal Leclerc|76440||vw|16f
+Sofhôtel|h|2|34|57 rue du Maréchal Leclerc|76440||vw|16f|
 Hôtel la Robe et le Palais|h|2|18|15 rue de Neufchâtel|76440||vj|13z
 La Folie du bois des Fontaines|h|4|||76440||ty|yw|o
 Le Colvert|h||||76440||v8|14l|o
@@ -9,3 +10,7 @@ Le Saint-Denis|h|2|||76440||vb|14w|o
 Village Vacances|h|||Rue Pierre Blot|76440||ur|10y|o
 Camping de la Minière|cp|2||Boulevard nicolas thiesse|76440||ty|136|m
 Vvf Club Intense l'Écrin Normand|vv|3||Rue Pierre Blot|76440||uq|10h|m
+Le Continental - Domaine de Forges|h|3||Avenue des Sources|76440||ua|118||dt
+Camping de La Minière|cp|2||Boulevard Nicolas Thiessé|76440||th|13o||dt
+Antre de Gadag|mh|||8 Avenue des Sources|76440||uz|13i||dt
+VVF Normandie Forges-les-Eaux|vv|3||Rue Pierre Blot|76440||un|10s||dt

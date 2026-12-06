@@ -1,4 +1,5 @@
 @f19160|45.4|1.8|fr|Pérols-sur-Vézère
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chez Pauda|mh|||Rue du Coudert des Ânes 1|19160||1fv|1e4|o
 La Sauliére|mh|||12|19160||14m|1un|o
 Lampisterie de la Gare - Chez Andrew|mh||||19170||1fd|1db|o
@@ -6,4 +7,4 @@ Gîte Perrin|ch|||Chaumeil|19160||1cz|1jm|mo
 Gîte à la Chaumière|ch|||9 domaine des Croux Variéras Gîte à la Chaumière|19170||1ll|1e7|mo
 La Bussière|ch||||19170||1gk|1fp|mo
 La chambre d'hôte Jean Baptiste|ch|||Domaine des Croux Variéras 9|19170||1lm|1ea|mo
-Le Logis du Parc|ch|||Route de Meymac 7|19160||1fq|1ed|mo
+Le Logis du Parc|ch|3||Route de Meymac 7|19160||1fq|1ed|mo

@@ -1,8 +1,16 @@
 @f97209|14.4|-61.2|fr|Fort-de-France
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Karibea le Squash|h|3|104|3 boulevard de la Marne|97200||1kt|ws
-Hôtel Simon|h|4|95|1 rue Loulou Boislaville|97200||1k6|z5
+Hôtel Simon|h|4|95|1 rue Loulou Boislaville|97200||1k6|z5|
 Hôtel B&B Fort-De-France|h|3|71|4 rue une Tempête|97200|||
 Résidence Poséidon Caraibes|rt|4|45|Rue Moi Laminaire|97200||1in|179
-Hôtel l’Impératrice|h|3|21|15 rue de la Liberté|97200||1km|10k
+Hôtel l’Impératrice|h|3|21|15 rue de la Liberté|97200||1km|10k|
 Hôtel Villa Apolline|h|4|6|61|97200||1wu|12b
 Hôtel la Maison de Clementine|h|3|5|22 route de l'Union Didier|97200||1q2|yh
+KARIBEA VALMENIERE HOTEL|h|3||4 Avenue des Arawaks|97200||1o4|16r||dt
+RÉSIDENCE HÔTELIÈRE POSÉIDON CARAÏBES|vv|4||Rue Moi Laminaire Zac l'Etang z'abricots|97200||1i7|172||dt
+KARIBEA SQUASH HOTEL|h|3||Rue de la Libération|97200||1kp|xh||dt
+LA MAISON DE CLEMENTINE HOTEL|h|3||Didier Route de l'Union Didier|97200||1po|xv||dt
+FORT SAVANE|vv|||5 RUE DE LA LIBERTE|97200||1ke|10f||dt
+CARIB HOTEL|h|||9, rue Redoute du Matouba La savane|97200||1kx|111||dt
+BAYFRONT HOTEL|h|||3 rue de la Liberté|97200||1kd|10d||dt

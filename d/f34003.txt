@@ -1,8 +1,9 @@
 @f34003|43.1|3.3|fr|Agde
-Résidence Odalys Nakâra|rt|4|203|162 route de Rochelongue|34300||1di|1eb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys Nakâra|rt|4|203|162 route de Rochelongue|34300||1di|1eb|
 Résidence Odalys Saint-Loup|rt|3|194|Avenue des soldats|34300||1gn|1or
 Résidence le Sylène|rt|3|105|12 avenue des sergents|34300||1fy|1m8
-Résidence Odalys du Golfe|rt|4|72|3 Avenue Passeur Challiès|34300||1dj|1k6
+Résidence Odalys du Golfe|rt|4|72|3 Avenue Passeur Challiès|34300||1dj|1k6|
 Hôtel Capaô|h|4|53|1 rue des Corsaires|34300||1dl|1hx
 Résidence Sowell Family Cap d'Agde|rt|4|52|3 Impasse des Consuls|34300||1i4|1pa
 Sowell Residences les Lauriers Roses|rt|3|52|3 Impasse des Consuls|34300||1i4|1pa
@@ -10,27 +11,27 @@ Résidence Sowell les Jardins du Cap|rt|4|50|3 Impasse des Consuls|34300||1i4|1p
 Hôtel Ève|h|3|48|Impasse Saissan|34300||1i8|1pk
 Résidence Natureva Spa|rt|4|47|1 Impasse du Bagnas|34300||1iv|1r5
 Hôtel Cap Pirate|h|4|46|Chemin des dunes|34300||1et|1cb
-Hôtel Mercure Golf Cap d'Agde|h|4|44|1 Rue Volvire de Brassac|34300||1f2|1ix
+Hôtel Mercure Golf Cap d'Agde|h|4|44|1 Rue Volvire de Brassac|34300||1f2|1ix|
 Brit Hôtel Opal Cap d'Agde|h|3|40|2 rue du tambour|34300||1fs|1m4
-Hôtel Hélios|h|3|40|12 rue du Labech|34300||1gj|1l5
-Hôtel Azur|h|3|34|18 avenue des Isles-d'Amérique|34300||1ek|1j4
-Hôtel Oz'inn|h|5|34|7 rue des Néreïdes, Village Naturiste|34300||1il|1qs
-Hôtel Palmyra Golf|h|4|34|4 avenue des Alyzés|34300||1ez|1in
-Hôtel Restaurant Gil de France|h|3|34|10 avenue des alizés|34300||1e6|1hi
-Hôtel Alhambra|h|2|24|9 avenue du passeur Challies|34300||1e9|1jg
-Hôtel Grand Cap|h|2|24|5 rue de la Citrine|34300||1jn|1c5
-Hôtel la Grande Conque|h|4|23|13b rue des Etrusques|34300||1d0|1ni
-Hôtel Tennis International|h|3|22|1 avenue de la Vigne|34300||1hb|1mo
-Mon P'tit Hôtel|h|2|21|12 quai du Commandant Méric|34300||1f6|148
-Hôtel la Voile d'Or|h|3|20|25 place du globe|34300||1eh|1nh
-Hôtel les Grenadines|h|3|20|6 Impasse Marie Céleste|34300||1de|1hd
-Hôtel Bellevue Cap d'Agde|h|3|17|12 impasse des Gabelous|34300||1e0|1og
-Hôtel Yseria|h|3|16|2 Place Jean Jaurès|34300||1nh|1b5
-Hôtel du Patriarche|h|2|12|32 rue montée de joly|34300||1oa|1dg
-Hôtel la Bergerie du Cap|h|3|12|4 Avenue de Cassiopée|34300||1ii|1nm
-Hôtel Araur|h|2|10|7 quai du commandant réveille|34300||1ni|1ag
-Hôtel Pirates World|h|5|10|CHEMIN DES DUNES|34300||1et|1cb
-Hôtel le Voilis|h|2|9|27 boulevard du Front de Mer|34300||1eu|15b
+Hôtel Hélios|h|3|40|12 rue du Labech|34300||1gj|1l5|
+Hôtel Azur|h|3|34|18 avenue des Isles-d'Amérique|34300||1ek|1j4|
+Hôtel Oz'inn|h|5|34|7 rue des Néreïdes, Village Naturiste|34300||1il|1qs|
+Hôtel Palmyra Golf|h|4|34|4 avenue des Alyzés|34300||1ez|1in|
+Hôtel Restaurant Gil de France|h|3|34|10 avenue des alizés|34300||1e6|1hi|
+Hôtel Alhambra|h|2|24|9 avenue du passeur Challies|34300||1e9|1jg|
+Hôtel Grand Cap|h|2|24|5 rue de la Citrine|34300||1jn|1c5|
+Hôtel la Grande Conque|h|4|23|13b rue des Etrusques|34300||1d0|1ni|
+Hôtel Tennis International|h|3|22|1 avenue de la Vigne|34300||1hb|1mo|
+Mon P'tit Hôtel|h|2|21|12 quai du Commandant Méric|34300||1f6|148|
+Hôtel la Voile d'Or|h|3|20|25 place du globe|34300||1eh|1nh|
+Hôtel les Grenadines|h|3|20|6 Impasse Marie Céleste|34300||1de|1hd|
+Hôtel Bellevue Cap d'Agde|h|3|17|12 impasse des Gabelous|34300||1e0|1og|
+Hôtel Yseria|h|3|16|2 Place Jean Jaurès|34300||1nh|1b5|
+Hôtel du Patriarche|h|2|12|32 rue montée de joly|34300||1oa|1dg|
+Hôtel la Bergerie du Cap|h|3|12|4 Avenue de Cassiopée|34300||1ii|1nm|
+Hôtel Araur|h|2|10|7 quai du commandant réveille|34300||1ni|1ag|
+Hôtel Pirates World|h|5|10|CHEMIN DES DUNES|34300||1et|1cb|
+Hôtel le Voilis|h|2|9|27 boulevard du Front de Mer|34300||1eu|15b|
 Hôtel Le Languedoc|h||||34300||1lr|1dw|o
 L'Escale|h|||Place de la Republique 6|34300||1fe|14i|o
 La Chaumière|h||||34300||1mh|19k|o
@@ -70,3 +71,56 @@ Odalys Résidence de Prestige du Golf|ap||||34300||1di|1jz|mo
 Pierre & Vacances Rochelongue|ch||||34300||1cv|1f2|mo
 Village Vtf le Domaine d'Agde|vv|3||20 Chemin Raymond Fages|34300||1ip|1ex|m
 Village de Vacances Azureva Cap d'Agde|vv|3||4 avenue de la Butte|34300||1i2|1od|m
+MER ET SOLEIL|cp|4||LE CAP D'AGDE 88 chemin de Notre Dame à Saint-Martin|34300||1fw|1dn||dt
+HÔTEL CAP PIRATE|h|4||Chemin du Camping|34300||1ek|1cu||dt
+LES SABLETTES|cp|4||LE GRAU D'AGDE 55 chemin de Baluffe|34300||1gc|18v||dt
+LE DOMAINE D'AGDE|vv|3||20 ter chemin Raymond Fages|34300||1ik|1ee||dt
+EVE|h|3||BP 857 Impasse Saissan Village Naturiste - LE CAP D'AGDE|34300||1if|1ph||dt
+NATUREVA SPA|h|4||LE CAP D'AGDE Village Naturiste 1 impasse du Bagnas|34300||1iz|1qm||dt
+ODALYS - RÉSIDENCE CLUB SAINT-LOUP|h|3||1 avenue des Soldats LE CAP D'AGDE|34300||1h1|1oa||dt
+SOWELL RÉSIDENCES LES LAURIERS ROSES|h|3||LE CAP D'AGDE 3 impasse des Consuls|34300||1ic|1on||dt
+SOWELL HÔTEL LES JARDINS DU CAP|h|4||LE CAP D'AGDE 3 impasse des Consuls|34300||1ic|1on||dt
+CAMPING ODALYS LA PINÈDE|cp|3||Domaine de la Pinède Rue de Luxembourg|34300||1k7|1jp||dt
+SUD LOISIRS|cp|4||Route de Marseillan - D51|34300||1r0|1es||dt
+DOMAINE LES FLEURS D'AGDE|cp|4||Route de la Tamarissière|34300||1km|198||dt
+CAMPING HOMAIR - PARC DES SEPT FONTS|cp|3||Chemin François Fedou|34300||1ml|1j7||dt
+BLENDIN AGDE|cp|4||6 Route du Grau LE GRAU D'AGDE|34300||1hz|15s||dt
+CAMPING RESORT LES CHAMPS BLANCS|cp|5||76 route de Rochelongue|34300||1ik|1d4||dt
+L'ESCALE|cp|4||Route de la Tamarissière LA TAMARISSIERE|34300||1ij|15m||dt
+CAMPING LA CANOTTE|cp|2||Boulevard du Saint-Christ LE GRAU D'AGDE|34300||1h5|14t||dt
+HÔTEL CAP MAYA|h|3||LE CAP D'AGDE 2 rue du Tambour|34300||1ft|1m2||dt
+LA MER|cp|3||Route de Rochelongue LE CAP D'AGDE Impasse des Camarines|34300||1i2|1dm||dt
+GOÉLIA - LE SYLÈNE|h|3||LE CAP D'AGDE 12 avenue des Sergents|34300||1fv|1m1||dt
+CAMPING PEDRO|cp|3||Rochelongue LE GRAU D'AGDE Chemin Notre Dame St Martin|34300||1gl|1b3||dt
+CAPAO BEACH HÔTEL|h|4||1 rue des Corsaires LE CAP D'AGDE Plage Richelieu Centre|34300||1d6|1ib||dt
+VILLA STELLA MARIS - STELLA MARIS 2 PERSONNES|mh|||7 impasse des Petits Pins|34300||1f3|1an||dt
+ANGE GARDIEN|mh|||Impasse de l'Ange Gardien|34300||1gp|18u||dt
+CHAMBRE COSY|mh|||7 impasse de Panarea|34300||1la|1iz||dt
+LA VILLA DE L'OLIVIER|mh|||18 avenue Septentrion|34300||1ia|1mg||dt
+VILLA L'EDEN|mh|||100 route de Rochelongue|34300||1g1|1eb||dt
+LE JARDIN DE BABYLONE|h|||Rond-point du Bagnas Village Naturiste BP 883 - LE CAP D'AGDE|34300||1iy|1qy||dt
+LE NAUTILIA|h|||Rond-Point du Bagnas Village Naturiste BP 883 - LE CAP D'AGDE|34300||1i6|1s3||dt
+THALACAP RÉSIDENCE|h|||6 rue de la Falaise LE CAP D'AGDE|34300||1e0|1o8||dt
+L'ÎLE SAINT MARTIN - LAGRANGE VACANCES|h|||LE CAP D'AGDE 15 rue de la Gabelle Ile Saint-Martin|34300||1f2|1m6||dt
+VACANCÉOLE - SAMARIA VILLAGE, HACIENDA BEACH|h|||Mail de Rochelongue LE CAP D'AGDE 6 rue de l'Intendant Bezons|34300||1cs|1fi||dt
+VACANCÉOLE - LA BAIE DES ANGES|h|||Impasse des Sargasses LE CAP D'AGDE|34300||1dd|1ij||dt
+HÔTEL ATHENA|h|||18 rue de la Haye|34300||1jp|1h2||dt
+LES SÉVILLANES - COMITÉ ACTIVITÉS SOCIALES ET CULTURELLES D'ALLIANZ|vv|||LE CAP D'AGDE 23 rue Raffanel|34300||1d4|1ge||dt
+CENTRE HÉBERGEMENT SAINT MARTIN|vv|||Rue Saint Martin des Vignes LE CAP D'AGDE Chemin des golfeurs|34300||1ha|1j8||dt
+LE COSSE|vv|||Chemin de l'Agenouillade LE GRAU D'AGDE|34300||1hr|16j||dt
+RIAD NATEVE|h|||LE CAP D'AGDE Village Naturiste Rond-point de Port Ambonne|34300||1iq|1q8||dt
+AGATHÉA|h|||LE CAP D'AGDE Port Saint Martin Rue du Trésor Royal|34300||1f6|1l1||dt
+VACANCÉOLE - SAVANNA BEACH - LES TERRASSES DE SAVANNA|h|||Impasse du Cormoran Rue Jean-Paul Poumayrac Mail de Rochelongue - LE CAP D'AGDE|34300||1cp|1ej||dt
+ARENA|h|||45/47 Mail de Rochelongue LE CAP D'AGDE|34300||1cz|1f2||dt
+LES ANDALOUSES|h|||25 rue Raffanel LE CAP D'AGDE|34300||1d9|1g6||dt
+AQUA PLAGE|h|||2 rue du Pacifique LE CAP D'AGDE|34300||1cz|1hr||dt
+LA BELLE CRÉOLE|h|||223 route de Rochelongue LE CAP D'AGDE|34300||1d3|1ef||dt
+LES TOSCANES|h|||Mail de Rochelongue LE CAP D'AGDE 15 rue Raffanel|34300||1d2|1fn||dt
+LE CLÔT BIAU|h|||111 quai Théophile Cornu LA TAMARISSIERE|34300||1i0|14y||dt
+ROSA|mh|||62 chemin de Janin|34300||1km|1dp||dt
+LA VILLA MONARQUE|mh|||3 rue de Marsanne|34300||1j5|1lx||dt
+CASTEL & LETTI|mh|||13 bis rue Diderot|34300||1mm|1c0||dt
+VILLA DÉSIRÉE|mh|||8 chemin François Fédou|34300||1lz|1je||dt
+VILLA PAULANA|mh|||25 avenue de la Vigne|34300||1i8|1lk||dt
+VILLA RASOA - CHAMBRE NOSY BE|mh|||13 rue du Carignan|34300||1i0|1lk||dt
+VILLA RASOA - LOVE ROOM BAOBAB|mh|||13 rue du Carignan|34300||1i0|1lk||dt

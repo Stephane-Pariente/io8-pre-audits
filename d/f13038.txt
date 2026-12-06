@@ -1,12 +1,23 @@
 @f13038|43.6|4.6|fr|Fontvieille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Belesso|h|3|38|36 avenue des Baux|13990||zt|wp
-Best Western Hôtel Val Majour|h|3|32|22 Avenue d'Arles|13990||y1|s9
+Best Western Hôtel Val Majour|h|3|32|22 Avenue d'Arles|13990||y1|s9|
 Chalvidal Audrey|h|4|23|118 avenue Frédéric Mistral|13990||z3|t1
-Hostellerie de la Tour|h|2|10|3 RUE DES PLUMELETS|13990||z4|se
+Hostellerie de la Tour|h|2|10|3 RUE DES PLUMELETS|13990||z4|se|
 Auberge des Balastres|h||||13990||10u|tn|o
 Hôtel st Victor|h||||13990||w4|r5|o
 La Maison de Fontvieille|mh||||13990||z9|uj|o
-La Regalido|h||||13990||ze|uh|o
+La Regalido|h|4|||13990||ze|uh|o
 Camping Huttopia Fontvieille|cp|3||Rue Michelet|13990||zd|wp|m
 Chalet Mas Saint-Paul|ch|||Chemin du Patîs 100|13990||zj|rp|mo
 Le Clos|ap||||13990||ya|un|mo
+Les Résidences de Virginie|vv|1||18 Cours Alphonse Daudet|13990||yk|tl||dt
+Hôtel Belesso|h|3||36 Avenue Des Baux|13990||zp|wj||dt
+La Villa Provençale|mh|||15 E chemin Saint Victor|13990||x6|rd||dt
+Camping Huttopia Fontvieille|cp|3||Rue Michelet|13990||ya|x1||dt
+L'Oustau Blanc|mh|||Chemin de la Vieille Font|13990||z0|s1||dt
+Centre équestre des Enganes|ac|||Quartier de la Calade|13990||tr|tt||dt
+Les Maisons de Fontvieille|mh|||27 Route Du Nord|13990||zg|uh||dt
+Le Clos du Passant|mh|||11 Chemin Des Fourques Quartier Saint Victor|13990||wz|re||dt
+Mas Saint Joseph|mh|||Mas Saint Joseph D33A|13990||14b|ye||dt
+Mas Calao Provence|mh|||34, Rue Charloun Rieu|13990||zk|u7||dt

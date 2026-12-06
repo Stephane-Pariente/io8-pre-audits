@@ -1,6 +1,8 @@
 @f17486|45.9|-1.5|fr|La Brée-les-Bains
-Hôtel la Chaudrée|h|2|17|7 place pasteur|17840||vx|16c
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Chaudrée|h|2|17|7 place pasteur|17840||vx|16c|
 Camping Antioche d'Oléron|cp|3||16 route des Proires|17840||xe|13i|m
 Camping le Planginot|cp|2||18 allée du gai séjour|17840||x1|147|m
 Les Jardins d'Iode|pr|2||Allée d'iode|17840||vd|147|m
 Maison d'hôtes (nom non renseigné)|mh||||17840||sf|12u|mo
+Camping Municipal Le Planginot|cp|2||18, Allée du Gai Séjour|17840||wf|14q||dt

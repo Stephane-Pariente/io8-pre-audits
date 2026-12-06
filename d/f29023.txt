@@ -1,7 +1,8 @@
 @f29023|48.5|-4.1|fr|Carantec
-Résidence Goelia du Golf Carantec|rt|3|64|20 avenue des Français Libres|29660||18n|1gg
-Hôtel de la Baie de Morlaix|h|3|21|17 bis rue Albert Louppe|29660||1ad|1fp
-Sarl l'Hotel de Carantec|h|4|14|20 rue du Kelenn|29660||1bd|1g0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goelia du Golf Carantec|rt|3|64|20 avenue des Français Libres|29660||18n|1gg|
+Hôtel de la Baie de Morlaix|h|3|21|17 bis rue Albert Louppe|29660||1ad|1fp|
+Sarl l'Hotel de Carantec|h|4|14|20 rue du Kelenn|29660||1bd|1g0|
 Gîte|mh||||29660||1h4|1c2|o
 Hotels de Carantec|h||||29660||1ad|1fn|o
 Le Clos Saint-Gilles|mh||||29660||1av|1em|o
@@ -19,3 +20,5 @@ Chalet (nom non renseigné)|ch||||29660||17i|1bf|mo
 Chalet (nom non renseigné)|ch||||29660||17n|1be|mo
 Chalet (nom non renseigné)|ch||||29660||17b|1bc|mo
 Chalet (nom non renseigné)|ch||||29660||17v|1b9|mo
+Yelloh! Village les Mouettes|cp|5||50 route de la Grande Grève|29660||17k|1bi||dt
+Cosmeur B&B|mh|||23 rue de Crantock|29660||1au|1j4||dt

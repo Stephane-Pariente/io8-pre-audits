@@ -1,4 +1,5 @@
 @f21412|46.8|4.6|fr|Meursault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Hauts de Meursault|h|2|36|5 route de Volnay|21190||1fx|1bb
 Chambre d'hôtes L'à Rosé|mh|||Rue des Forges 17|21190||1ew|1a4|o
 Ecobichon chambre d'hôte|mh||||21190||1ci|1eb|o
@@ -8,4 +9,12 @@ Le Chevreuil|h|||Place de la République|21190||1de|1bd|o
 Les Arts|h||||21190||1dl|1b0|o
 Les Écureuils|mh||||21190||1db|1cf|o
 Camping Huttopia Meursault|cp|3||2 Route de Volnay|21190||1fl|1at|m
-M comme Meursault|ap||||21190||1eq|1am|mo
+M comme Meursault|ap|2|||21190||1eq|1am|mo
+Maison Le Chevreuil - ouverture en 2026|h|||Place de l'Hôtel de Ville|21190||1dh|1b6||dt
+Le Charles V|mh|||16 Rue de Mazeray|21190||1cc|1ba||dt
+CLOS SAINT JACQUES|mh|||1 RUE PIERRE MOUCHOUX|21190||1dd|1av||dt
+Le Globe|h|||15 rue de Lattre de Tassigny|21190||1du|1b0||dt
+Château de Cîteaux|h|||18, rue de Cîteaux|21190||1d9|1c1||dt
+Au cœur de Meursault|mh|||5 Rue de Citeaux|21190||1dl|1bf||dt
+Maison Tassigny - les chambres d'hôtes|mh|||8 Rue de Lattre de Tassigny|21190||1dp|1b2||dt
+Chambres d'hôtes Alain Zorninger|mh|||2 rue de la Velle|21190||1c2|1b0||dt

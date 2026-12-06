@@ -1,7 +1,9 @@
 @f74032|46.1|6.4|fr|Bellevaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Christania|h|3|32|Lieu-Dit Hirmentaz|74470||15a|tz
-Hôtel des Skieurs|h|2|20|1373 route d'Hirmentaz|74470||14j|tl
-Hôtel les Moineaux|h|2|14|Le Borgel|74470||19l|125
+Hôtel des Skieurs|h|2|20|1373 route d'Hirmentaz|74470||14j|tl|
+Hôtel les Moineaux|h|2|14|Le Borgel|74470||19l|125|
 Le Gai Soleil|h|||Route de la Côte 2298|74470||17j|wx|o
 Les Cascades|h||||74470||17a|108|o
 La Ferme du Petit Mont|ch|||Route de la Côte 746|74470||18f|10i|mo
+Hôtel Le Christania|h|3||Hirmentaz|74470||14h|td||dt

@@ -1,10 +1,11 @@
 @f45232|47.7|1.7|fr|Olivet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Direct Orléans Olivet la Source|h|2|77|ROUTE NATIONALE 20 ORLEANS SUD LE BOIS DE LA SOURCE|45160|||
-Comfort Hôtel Orléans Olivet Provinces|h|3|58|130 Rue du Languedoc|45160||12g|1o2
-Comfort Hôtel Orléans Olivet Aulnaies|h|2|55|1330 Rue de la Bergeresse|45160||14i|1od
+Comfort Hôtel Orléans Olivet Provinces|h|3|58|130 Rue du Languedoc|45160||12g|1o2|
+Comfort Hôtel Orléans Olivet Aulnaies|h|2|55|1330 Rue de la Bergeresse|45160||14i|1od|
 Hôtel le Pavillon Bleu|h|3|8|351 rue reine blanche|45160||1ba|1h9
 Kyriad Direct|h|2|79|Rue du Languedoc 100|45160||12m|1nu|o
-Château du Rondon|mh||4|Rue du Général de Gaulle 3232|45160||1ba|180|o
+Château du Rondon|ap|4|4|Rue du Général de Gaulle 3232|45160||1ba|180|o
 Maison entière avec jardin|mh||1|Route d'Ardon 212|45160||16x|1ht|o
 Bonsaï Hotel|h|||Rue de la Bergeresse 1550|45160||149|1p6|o
 Brit Hotel|h|||Rue d'Artois|45160||13l|1nd|o
@@ -12,3 +13,5 @@ Le Rivage|h|||Rue de la Reine Blanche 635|45160||1b1|1gn|o
 Résidence Stanford|ah|||Rue de l'Ardoux 200|45160||14i|1po|o
 Chalet bucolique au bord de l'eau|ch||1|Allée de la Chapelle 358|45160||195|1nb|mo
 Camping Municipal Olivet|cp|3||Rue du Pont Bouchet|45160||176|1pp|m
+Camping d'Olivet|cp|3||Rue du pont Bouchet|45160||17i|1qh||dt
+Le Pavillon Bleu|h|3||351 rue de la Reine Blanche|45160||1b6|1i0||dt

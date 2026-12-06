@@ -1,6 +1,7 @@
 @f40209|43.4|-1.6|fr|Ondres
-Résidence Allée des Dunes|rt|3|84|224 chemin de la Montagne|40440||1c1|zw
-Hôtel le Lodge|h|3|25|1180 Avenue du 11 Novembre 1918, Route Nationale 10|40440||1aw|17s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Allée des Dunes|rt|3|84|224 chemin de la Montagne|40440||1c1|zw|
+Hôtel le Lodge|h|3|25|1180 Avenue du 11 Novembre 1918, Route Nationale 10|40440||1aw|17s|
 Appartement touristique (nom non renseigné)|ap||3|Chemin de la Montagne 224|40440||1c7|10g|mo
 Appartement touristique (nom non renseigné)|ap||1|Chemin de la Montagne 224|40440||1c5|10m|mo
 Boulogne Pierre|ch||||40440||1be|11n|mo
@@ -14,3 +15,6 @@ Maison Sainte-Thérèse|ch||||40440||1an|17q|mo
 Villa Chialva ondres|ch||||40440||1bd|14x|mo
 Villa Lou Pitchounet|ch||||40440||19z|16g|mo
 Villa bel horizon|ch||||40440||197|18l|mo
+Landae|cp|4||221 chemin de la Montagne|40440||1ca|zz||dt
+Green Resort|pr|||271 chemin de la montagne|40440||1ci|107||dt
+Aparra Surfcamp|ac|||221 chemin de la Montagne Camping Landaé|40440||1cb|zy||dt

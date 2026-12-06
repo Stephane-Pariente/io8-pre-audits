@@ -1,2 +1,5 @@
 @f33240|45.1|-1.1|fr|Lesparre-Médoc
-Tour Hôtel Gironde|h|2|26|14 rue des rémouleurs, Zac de Belloc|33340||1fz|1eb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Tour Hôtel Gironde|h|2|26|14 rue des rémouleurs, Zac de Belloc|33340||1fz|1eb|
+Domaine du Papillon|mh|||5 Rue André Guichenet|33340||1on|1a4||dt
+Maison Familiale Rurale de Lesparre-Médoc|vv|||34 rue du Lt Colonel J. Lagarigue|33340||1kh|1d1||dt

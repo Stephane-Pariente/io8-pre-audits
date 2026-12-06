@@ -1,11 +1,14 @@
 @f88114|48.0|5.7|fr|Contrexéville
-Hôtel Cosmos|h|3|83|13 rue de metz|88140||1ez|1he
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Cosmos|h|3|83|13 rue de metz|88140||1ez|1he|
 Hôtel Beddy-Bye|h|2|48|896 AVENUE DES PIERROTTES|88140||1gl|1ld
 Hôtel la Souveraine|h|3|31|215, Rue du Shah de Perse|88140||1eo|1i5
 Lacorniche Hôtel Restaurant|h|3|31|Route du lacs|88140||1hk|1f5
-Hôtel des Vosges|h|2|13|38 avenue de la Division Leclerc|88140||1fd|1i4
+Hôtel des Vosges|h|2|13|38 avenue de la Division Leclerc|88140||1fd|1i4|
 Enzo Hôtels Contrexéville|h|||Rue Ziwer Pacha 28|88140||1e1|1i0|o
 Hôtel de Lorraine|h|||Rue du Roi Stanislas 122|88140||1e3|1h7|o
 Hôtel du Nord|h||||88140||1g3|1hw|o
 Les XII Apôtres|h||||88140||1e6|1i6|o
 Camping de Contrexéville|cp|3||660 rue du 11 Septembre|88140||1e0|1fd|m
+Hôtel de la Souveraine|h|3||215 Rue du Shah de Perse|88140||1kv|1lh||dt
+Hôtel LaCorniche|h|3||Route des lacs de la Folie|88140||1ib|1e5||dt

@@ -1,5 +1,9 @@
 @f64136|42.8|-0.7|fr|Borce
-Gîte L'Espiatet|mh||5||64490||u9|x5|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte L'Espiatet|ap||5||64490||u9|x5|o
 Accueil Pelerin Hospitalet Saint-Jacques|ah||||64490||uq|z4|o
 Gite Pèlerins de Compostelle|ah||||64490||ur|z5|o
 Maison Bergoun|mh||||64490||ts|zk|o
+Gîte Saint-Jacques|ac|||32 rue de La Carrère|64490||tz|zh||dt
+Refuge d'Arlet|ac||||64490||g1|fi||dt
+Gîte Saint-Michel|ac||||64490||uc|zc||dt

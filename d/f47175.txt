@@ -1,7 +1,13 @@
 @f47175|44.4|0.6|fr|Monflanquin
-Hotel la Dame du Lac|h|2|30|980 allée du manoir|47150||zy|16l
-Hôtel la Bastide des Oliviers|h|3|8|1 tour de Ville|47150||10j|1ad
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel la Dame du Lac|h|2|30|980 allée du manoir|47150||zy|16l|
+Hôtel la Bastide des Oliviers|h|3|8|1 tour de Ville|47150||10j|1ad|
 Les Gites de Nicou|mh||||47150||nq|14f|o
 Les Noisetiers|mh||||47150||za|1cl|o
 Boulède, cool country cottages|ap|||Lieu-dit Boulède|47150||zi|12h|mo
 Maison d'hôtes (nom non renseigné)|mh||||47150||z7|1ce|mo
+Le Pigeonnier de la Claire Fontaine|mh|||237 route de Saint-Avit|47150||12i|1cv||dt
+Château Ladausse|mh|||4114 Route de Montagnac|47150||12d|1nq||dt
+Chambre d'hôtes Domaine Le Vignal|mh|||Le Vignal 87 Chemin de Mérigoux|47150||wg|18z||dt
+Le Moulin de Boulède|mh|||Route de Cancon Boulède|47150||zc|12r||dt
+Chambres d’hôtes de Larouquette|mh|||918  chemin de Larouquette|47150||wc|zp||dt

@@ -1,2 +1,4 @@
 @f09157|42.8|1.7|fr|Laroque-d'Olmes
-Hôtel le Castel d'Olmes|h|2|14|76 AVENUE DU 11 NOVEMBRE|09600||18s|198
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Castel d'Olmes|h|2|14|76 AVENUE DU 11 NOVEMBRE|09600||18s|198|
+Chambres d'Hôtes l'école buissonnière|mh|||9 Rue du 19 Mars 1945|09600||1bf|1bk||dt

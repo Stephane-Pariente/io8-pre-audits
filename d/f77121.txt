@@ -1,3 +1,5 @@
 @f77121|48.7|2.5|fr|Collégien
-Hôtel Novotel Marne-La-Vallée Collégien|h|4|193|2 allée des Portes de la Forêt|77090||108|1dj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Marne-La-Vallée Collégien|h|4|193|2 allée des Portes de la Forêt|77090||108|1dj|
 Hôtel Formule 1 de Marne la Vallee Collegien|h|1|139|Allée des portes de la forêt|77090||108|1dh
+Hôtel F1 Marne-la-Vallée Collégien|h|1||3 allée des carrières|77090||zz|1ec||dt

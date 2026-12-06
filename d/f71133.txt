@@ -1,5 +1,9 @@
 @f71133|46.1|4.2|fr|La Clayette
-Hôtel de Bourgogne|h|2|10|9 route de charolles|71800||1hr|t1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de Bourgogne|h|2|10|9 route de charolles|71800||1hr|t1|
 Le Valclair|h||||71800||1g3|rt|o
 Camping les Bruyères|cp|3||9 route de Gibles|71800||1h9|x6|m
 Le Grenier Brionnais|ch||||71800||1h7|th|mo
+Camping Les Bruyères|cp|3||9 route de Gibles|71800||1ht|y7||dt
+Pod|mh|||9 Route de Gibles|71800||1h0|x7||dt
+Maison Familiale Rurale d'Education et d'Orientation|ac|||Allée Faustin Potain|71800||1h0|sz||dt

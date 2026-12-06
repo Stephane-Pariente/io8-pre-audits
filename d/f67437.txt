@@ -1,14 +1,20 @@
 @f67437|48.6|7.2|fr|Saverne
-Hôtel Chez Jean|h|3|40|3/5 rue de la gare|67700||13s|18i
-Hôtel Europe Saverne|h|3|28|7 rue de la Gare|67700||13u|18k
-Hôtel Restaurant la Garenne|h|4|12|88 rue du Haut Barr|67700||114|156
-Hôtel la Villa|h|3|4|42 rue du Général Leclerc|67700||11k|17p
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chez Jean|h|3|40|3/5 rue de la gare|67700||13s|18i|
+Hôtel Europe Saverne|h|3|28|7 rue de la Gare|67700||13u|18k|
+Hôtel Restaurant la Garenne|h|4|12|88 rue du Haut Barr|67700||114|156|
+Hôtel la Villa|h|3|4|42 rue du Général Leclerc|67700||11k|17p|
 Là-Haut|mh||2|Château du Haut-Barr|67700||yo|12e|o
-Auberge de Jeunesse de Saverne|ah||||67700||13d|19l|o
+Auberge de Jeunesse de Saverne|ac||||67700||13d|19l|o
 Dortoir du Haut-Barr|h||||67700||10d|16c|o
-Les Rives du Château ***|ap||2|Quai du Château 2|67700||13i|18y|mo
+Les Rives du Château ***|ap|3|2|Quai du Château 2|67700||13i|18y|mo
 Camping les Portes d'Alsace|cp|3||40 Rue du Père Liebermann|67700||10d|176|m
 Chalet (nom non renseigné)|ch||||67700||13x|1ad|mo
 Clévacances|ap||||67700||13z|17z|mo
 Hôtel (nom non renseigné)|h||||67700||12t|19i|mo
 triDÔMES Saverne|ap||||67700||13w|1ae|mo
+Chambre à louer : Le Jardin des Roses - Mélanie|mh|||12 rue de la Roseraie|67700||13k|17c||dt
+Chambre d'hôtes : Bleu Myrtille Vert Sapin|mh|||25 rue du Père Libermann|67700||10v|17x||dt
+Hôtel Les Cottages de France|h|||2 Grand Rue|67700||13v|183||dt
+Chambre à louer : La Fontaine Aux Abeilles dans un éco lieu|mh|||9a rue du Luxembourg|67700||zt|19n||dt
+Chambres d'hôtes : Chez Claire|mh|||8 rue des Bosquets|67700||137|1a6||dt

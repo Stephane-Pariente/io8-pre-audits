@@ -1,2 +1,8 @@
 @f46039|44.4|1.7|fr|Brengues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Moulin Vieux|cp|2||LD le moulin vieux|46320||1e0|100|m
+Camping Le Moulin Vieux|cp|2||Lieu Dit Le Moulin Vieux|46320||1ft|12s||dt
+La Brenguoise|ac|||49 chemin des vignes du chateau|46320||1d6|10y||dt
+Camping Municipal|cp|||Le Bourg|46320||1cl|10u||dt
+Demeure du Mas de Bessac|mh|||Demeure du Mas de Bessac|46320||1e3|10g||dt
+La Buttinlère|mh|||99 Impasse du Roc|46320||1gd|zu||dt

@@ -1,5 +1,7 @@
 @f63004|45.8|2.7|fr|Les Ancizes-Comps
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Belle Vue|h|3|15|Chez Saby|63770||126|sv
-Hôtel la Vieille Ferme|h|2|14|26 avenue du Plan d'Eau|63770||yu|um
+Hôtel la Vieille Ferme|h|2|14|26 avenue du Plan d'Eau|63770||yu|um|
 Bellevue|h||||63770||zf|k6|o
 Chalet (nom non renseigné)|ch||||63770||wf|tc|mo
+Le Belle Vue|h|3||Chez saby -Le Pont du Bouchet Roche du Balet|63770||zj|k4||dt

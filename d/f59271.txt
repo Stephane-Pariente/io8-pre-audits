@@ -1,7 +1,9 @@
 @f59271|50.9|2.1|fr|Grande-Synthe
-Best Hotel Dunkerque Grande-Synthe|h|2|45|6 Rue du 8 mai 1945|59760||xx|1ip
-Dune Hôtel|h|2|44|8 Rue du 8 Mai 1945|59760||xn|1ii
-Hôtel ibis Budget Dunkerque Grande-Synthe|h|2|43|1 RUE DE LA PORTE DE LILLE, ZAC DE COURGHAIN|59760||tq|1mi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Hotel Dunkerque Grande-Synthe|h|2|45|6 Rue du 8 mai 1945|59760||xx|1ip|
+Dune Hôtel|h|2|44|8 Rue du 8 Mai 1945|59760||xn|1ii|
+Hôtel ibis Budget Dunkerque Grande-Synthe|h|2|43|1 RUE DE LA PORTE DE LILLE, ZAC DE COURGHAIN|59760||tq|1mi|
 FastHotel Dunkerque|h|||Rue de la Porte de Lille|59760||tk|1mq|o
 Formule 1|h||||59760||xr|1ir|o
 Hôtel (nom non renseigné)|h||||59760||r9|1gn|mo
+L'Emulsion|h|||3 Rue de la Porte de Lille|59760||ts|1ml||dt

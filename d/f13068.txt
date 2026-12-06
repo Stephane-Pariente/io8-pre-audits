@@ -1,11 +1,18 @@
 @f13068|43.6|4.6|fr|Paradou
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Mas des Alpilles|rt|3|135|Voie Aurélienne|13520||wm|1gp
 Résidence le Domaine de Bourgeac|rt|3|58|375 chemin de l'Ancienne Voie Ferrée|13520||y9|1hv
 Hotel les Petites Maisons - Hameau des Baux|h|4|21|285 chemin de Bourgeac|13520||z9|1gg
 Hôtel B Design et Spa|h|5|15|Chemin de Bourgeac|13520||yo|1h5
-Hôtel du Côté des Olivades|h|4|10|1 Chemin de l'ancienne voie ferrée|13520||yb|1io
-Le Domaine Méjan|h||||13520||yr|1hm|o
+Hôtel du Côté des Olivades|h|4|10|1 Chemin de l'ancienne voie ferrée|13520||yb|1io|
+Le Domaine Méjan|ap||||13520||yr|1hm|o
 Chalet (nom non renseigné)|ch||||13520||w5|1dt|mo
 Chalet (nom non renseigné)|ch||||13520||wb|1ds|mo
 Chalet (nom non renseigné)|ch||||13520||wd|1do|mo
 Domaine Cap Rubis|ch|||Avenue de la Vallée des Baux 59|13520||xi|1em|mo
+B Design et Spa|h|5||1 chemin de l'Ancienne Voie Ferrée|13520||yb|1im||dt
+Domaine de Bourgeac|vv|3||Lieu-dit Bourgeac|13520||yl|1ic||dt
+Mas du Rameau|mh|||701 route des arcades|13520||v9|1bl||dt
+Les Petites Maisons - Hameau des Baux|h|4||285 chemin de Bourgeac|13520||yi|1g0||dt
+La Part des Anges|mh|||3 chemin de la Burlande|13520||yw|1c0||dt
+Une Amazone en Provence|mh|||4 impasse des cerisiers|13520||vv|1fv||dt

@@ -1,4 +1,5 @@
 @f24068|44.7|0.7|fr|Le Buisson-de-Cadouin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge Cadouin|ac||29|Abbaye de Cadouin|24480||10w|1il
 Hôtel le Manoir de Bellerive|h|4|20|Route de Siorac|24480||143|1gf
 Auberge de jeunesse (nom non renseigné)|ah||||24480||ux|1ca|mo
@@ -6,3 +7,17 @@ Camping le Domaine de Fromengal|cp|5||Lieu-dit La Combe de Cussac|24480||14g|13m
 Camping le Pont de Vicq|cp|3||Avenue de la Dordogne|24480||15p|1m8|m
 Camping les Jardins de l'Abbaye|cp|2||1 route de monpazier|24480||t2|1c8|m
 Camping Écolieu le Bois de Cussac|cp|1||173 impasse de la Combe|24480||14e|13g|m
+Le Manoir de Bellerive|h|4||Route de Siorac|24480||13x|1qb||dt
+Les Jardins de l'Abbaye|cp|2||Route de Monpazier|24480||uv|1bu||dt
+Un ange passe|mh|||22 rue de la Boetie|24480||14z|1mw||dt
+Le Domaine de Manilau - La Manilau|mh|||Gavernat|24480||13b|14v||dt
+Camping Le Pont de Vicq En Périgord|cp|3||Avenue de la Dordogne|24480||16o|1mf||dt
+La Noix de Pécan'y|pr|3||Pécany - Paleyrac|24480||10m|1un||dt
+Le Roussel|mh|||627 Route du Roussel|24480||13e|1i2||dt
+Maison d'hôtes Le Gîte du Soi|mh|||29 chemin de Falgueyrat|24480||135|1iz||dt
+Chambres d'hôtes École Buissonnière|mh|||1 Rue François Meulet|24480||13r|1lr||dt
+La Symphonie|h|||14 rue de la république|24480||14i|1mf||dt
+La Tulipe périgourdine|mh|||17 rue de la Jacatte|24480||13u|1l7||dt
+La Ferme de l'Embellie - Chambres d'hôtes|mh|||322 route du Gouvernat lieu dit Gavernat|24480||142|1ku||dt
+Chambres d'hôtes Domaine de Salvetat|mh|||Route de Belvès La Salvetat|24480||pu|1hu||dt
+Chambres d'hôtes de l'Ancienne gendarmerie de Cadouin|mh|||25 route des 2 Abbayes|24480||v0|1bh||dt

@@ -1,8 +1,11 @@
 @f44210|47.1|-2.4|fr|Trignac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Kyriad Prestige Saint Nazaire Trignac|rt|3|99|11 avenue Barbara|44570||1io|1hx
 Hôtel F1 Saint-Nazaire|h|1|73|Zac de la Savine|44570||1ia|1fy
-B&B Hotel Saint-Nazaire Trignac|h|2|71|Rue des Aigrettes|44570||1hz|1gt
-Hôtel Première Classe Saint Nazaire Trignac|h|1|69|12 rue des aigrettes|44570||1ij|1gv
-Hôtel ibis Saint-Nazaire Trignac|h|3|62|5 rue de la Fontaine au Brun|44570||1jr|1h7
+B&B Hotel Saint-Nazaire Trignac|h|2|71|Rue des Aigrettes|44570||1hz|1gt|
+Hôtel Première Classe Saint Nazaire Trignac|h|1|69|12 rue des aigrettes|44570||1ij|1gv|
+Hôtel ibis Saint-Nazaire Trignac|h|3|62|5 rue de la Fontaine au Brun|44570||1jr|1h7|
 Hôtel Greet Saint-Nazaire Trignac|h|3|47|ZAC de la Fontaine au Brun|44570||1jk|1h6
-B&B Hôtel Saint-Nazaire La Baule|h|||Rue des Aigrettes|44570||1h8|1gu|o
+B&B Hôtel Saint-Nazaire La Baule|h|2||Rue des Aigrettes|44570||1h8|1gu|o
+GREET HOTEL|h|3||ZAC de la Fontaine au Brun 31 rue du Morta|44570||1jo|1go||dt
+BEST WESTERN LES AURELIADES|vv|3||11 avenue Barbara ZAC DE GRANDCHAMPS|44570||1iq|1hu||dt

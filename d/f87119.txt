@@ -1,2 +1,4 @@
 @f87119|45.5|1.2|fr|Pierre-Buffière
-Auberge Dupuytren|h|3|13|24 avenue de la République|87260||1i6|181
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge Dupuytren|h|3|13|24 avenue de la République|87260||1i6|181|
+Camping de Pierre Buffière|cp|||381 Chabanas Route de Chabanas|87260||1gl|1bl||dt

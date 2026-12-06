@@ -1,10 +1,25 @@
 @f64499|43.3|-1.1|fr|Salies-de-Béarn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Parc|h|3|50|Boulevard Saint-Guily|64270||1by|1bg
 Résidence les Cottages du Saleys|rt|3|39|15 chemin Labarthe|64270||1c5|1f6
-Résidence les Pavillons du Rooy|rt|3|29|3 avenue Gabriel Graner|64270||1bx|1b9
+Résidence les Pavillons du Rooy|rt|3|29|3 avenue Gabriel Graner|64270||1bx|1b9|
 Hôtel Hélios|h||||64270||1c4|1fe|o
 La Demeure Saint-Martin|h||||64270||1ab|1dp|o
 Le Lodge|h|3|||64270||1cb|1fo|o
 Le Petit Béarn|h||||64270||1a6|1cd|o
 Camping des Salines|cp|3||Route de Bayonne|64270||1cj|13t|m
 Camping le Domaine d'Esperbasque|cp|2||Chemin de Lagisquet|64270||16g|1dt|m
+Hôtel du Parc|h|3||Boulevard Saint-Guily|64270||1c8|1br||dt
+Villa Hortebise|mh|||31 avenue des Pyrénées|64270||19q|1d1||dt
+Aux Rosiers|mh|||46 Rue Élysée Coustère|64270||1b4|1ct||dt
+Les Treilles de Salies|mh|||3 Chemin de Labarthe|64270||1c1|1e8||dt
+Villa Stella|mh|||22 Avenue des Docteurs Foix|64270||1by|1dj||dt
+Camping les Salines|cp|3||1 impasse Mosqueros Base de Plein air de Mosquéros|64270||1cz|18z||dt
+L'Atrium|h|||Hôtel du Parc 2 boulevard Saint-Guily|64270||1c6|1br||dt
+Restaurant L'instant Tee|h|||Chemin Labarthe Golf Club Hélios|64270||1c7|1f9||dt
+Le Trianon de Salies|mh|||18 Avenue des Drs Foix|64270||1bv|1db||dt
+Résidence Royal Béarn|vv|||3 rue du Maréchal Leclerc|64270||1bp|1bw||dt
+La Closerie du Guilhat|mh|||Quartier du Guilhat La Closerie Du Guilhat|64270||1iy|17a||dt
+Domaine Labouroume|mh|||Chemin de Haussecame|64270||1bg|1h0||dt
+Metta villa|mh|||1601 chemin du Tourounet|64270||1d8|1ra||dt
+La Maison de Lau|mh|||5 Rue du Canal|64270||1b8|1co||dt

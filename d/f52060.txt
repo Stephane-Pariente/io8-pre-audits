@@ -1,12 +1,14 @@
 @f52060|47.8|5.6|fr|Bourbonne-les-Bains
-Hôtel des Lauriers Roses|h|2|79|Place des Bains|52400||15z|14p
-Hôtel Pension Gérard|h|1|36|19 rue de la chavanne|52400||15v|156
-Hôtel d'Orfeuil|h|3|28|29 rue d'orfeuil|52400||15u|141
-Hôtel Herard|h|3|20|29 Grande Rue|52400||16i|15d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Lauriers Roses|h|2|79|Place des Bains|52400||15z|14p|
+Hôtel Pension Gérard|h|1|36|19 rue de la chavanne|52400||15v|156|
+Hôtel d'Orfeuil|h|3|28|29 rue d'orfeuil|52400||15u|141|
+Hôtel Herard|h|3|20|29 Grande Rue|52400||16i|15d|
 Au Relais thermal|h|||Rue d'Orfeuil 57|52400||15r|13p|o
 Hôtel L'Etoile d'Or|h|||Grande Rue 55|52400||16k|15p|o
 Hôtel La Mézelle|h|||Route de Vittel 6|52400||193|184|o
 Hôtel-Restaurant de l'Agriculture|h|||Avenue du Lieutenant Gouby 4|52400||16t|16i|o
-Meublé Les Abeilles|h||||52400||168|165|o
-Thermotel|h|||Rue Amiral Pierre|52400||164|156|o
+Meublé Les Abeilles|ap|2|||52400||168|165|o
+Thermotel|ap|||Rue Amiral Pierre|52400||164|156|o
 Camping Montmorency|cp|3||Rue du Stade|52400||16y|14s|m
+Camping Montmorency|cp|3||Rue du Stade|52400||17l|12o||dt

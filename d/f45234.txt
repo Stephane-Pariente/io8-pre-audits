@@ -1,37 +1,38 @@
 @f45234|47.7|1.7|fr|Orléans
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Orléans Centre Foch|h|3|125|4 rue du Maréchal Foch|45100||x8|1s2
-Hôtel Novotel Orléans Chemins de Sologne Demeure de Campagne|h|4|121|2 rue Honoré de Balzac|45100||vn|1ru
-Hôtel Mercure Orléans Centre Bords de Loire|h|4|111|44 Quai Barentin|45000||1j2|1if
-Résidence Appart'city Orléans|rt|3|107|4 Rue de Lahire|45000||1la|1is
-Résidence Adagio Access Orléans|rt|3|105|3 rue Jean François Deniau|45000||1o6|1jj
-Hôtel ibis Budget Orléans Sud Parc des Expos|h|2|91|18 bis rue des montées|45100||1dj|1my
-Hôtel Novotel Orléans Centre Gare|h|4|72|83 BD ALEXANDRE MARTIN|45000||1l9|1l5
+Hôtel Novotel Orléans Chemins de Sologne Demeure de Campagne|h|4|121|2 rue Honoré de Balzac|45100||vn|1ru|
+Hôtel Mercure Orléans Centre Bords de Loire|h|4|111|44 Quai Barentin|45000||1j2|1if|
+Résidence Appart'city Orléans|rt|3|107|4 Rue de Lahire|45000||1la|1is|
+Résidence Adagio Access Orléans|rt|3|105|3 rue Jean François Deniau|45000||1o6|1jj|
+Hôtel ibis Budget Orléans Sud Parc des Expos|h|2|91|18 bis rue des montées|45100||1dj|1my|
+Hôtel Novotel Orléans Centre Gare|h|4|72|83 BD ALEXANDRE MARTIN|45000||1l9|1l5|
 Hôtel ibis Orléans Centre Gare|h|3|67|17 avenue de Paris|45100||1ht|1kw
-Hôtel Jackotel Orléans|h|2|59|18 Cloître Saint-Aignan|45000||1jh|1nx
-Hôtel Escale Océania Orléans|h|3|58|16 Quai Saint Laurent|45000||1j2|1hi
+Hôtel Jackotel Orléans|h|2|59|18 Cloître Saint-Aignan|45000||1jh|1nx|
+Hôtel Escale Océania Orléans|h|3|58|16 Quai Saint Laurent|45000||1j2|1hi|
 Best Western Plus Hotel St Roch Orleans|h|4|53|9 rue Basse Mouillère|45100||1e5|1md
-Hôtel Campanile Orléans Centre Gare|h|3|47|40 rue de la République|45000||1la|1kz
-Hôtel Campanile Orléans Sud la Source|h|3|43|326 rue chateaubriand|45100||w4|1ut
+Hôtel Campanile Orléans Centre Gare|h|3|47|40 rue de la République|45000||1la|1kz|
+Hôtel Campanile Orléans Sud la Source|h|3|43|326 rue chateaubriand|45100||w4|1ut|
 Fh Confort Hotel Orleans|h|3|41|Rue Anthelme Brillât Savarin|45000|||
 Fasthôtel Orléans Sud Parc Expo|h|2|40|Rue Anthelme Brillat Savarin|45100||1ck|1mp
-Best Western Hôtel d'Arc Orléans Centre Gare|h|4|35|37 ter rue de la République|45000||1l9|1kw
-Urban Jungle Hôtel Orléans|h|3|33|1 rue de la Lionne|45000||1kr|1ka
-Empreinte Hôtel|h|4|32|80 quai du Châtelet|45000||1j0|1l6
-Hôtel des Cèdres|h|3|32|17 rue du Maréchal Foch|45000||1lg|1ih
-Hôtel Marguerite|h|3|25|14 Place du vieux Marché|45000||1jd|1kf
-Hôtel de l'Abeille|h|3|24|64 rue d'Alsace Lorraine|45000||1l5|1kz
-Hôtel Saint Martin|h|3|21|52 boulevard Alexandre Martin|45000||1l9|1m0
+Best Western Hôtel d'Arc Orléans Centre Gare|h|4|35|37 ter rue de la République|45000||1l9|1kw|
+Urban Jungle Hôtel Orléans|h|3|33|1 rue de la Lionne|45000||1kr|1ka|
+Empreinte Hôtel|h|4|32|80 quai du Châtelet|45000||1j0|1l6|
+Hôtel des Cèdres|h|3|32|17 rue du Maréchal Foch|45000||1lg|1ih|
+Hôtel Marguerite|h|3|25|14 Place du vieux Marché|45000||1jd|1kf|
+Hôtel de l'Abeille|h|3|24|64 rue d'Alsace Lorraine|45000||1l5|1kz|
+Hôtel Saint Martin|h|3|21|52 boulevard Alexandre Martin|45000||1l9|1m0|
 Hôtel d’Orléans|h|3|19|6 Rue Adolphe Crespin|45100|||
 Hôtel le Bannier|h|2|16|13 rue du faubourg bannier|45100|||
 Auberge de Jeunesse d'Orléans et CRJS|ah||60|Rue Winston Churchill 2|45100||xs|1si|o
-Séjours & Affaires|h||50|Place du 6 Juin 1944 11|45000||1kp|1od|o
+Séjours & Affaires|vv||50|Place du 6 Juin 1944 11|45000||1kp|1od|o
 Maison de charme|mh||5|Rue de Vaucouleurs 28|45100||1gj|1kc|o
 Maison cosy au bord de Loire|mh||3|Quai des Augustins 26|45100||1i2|1lp|o
-La Gabare|mh||2||45000||1j1|1lr|o
+La Gabare|ap|1|2||45000||1j1|1lr|o
 Villa Nautile|mh||2||45000||1jt|1sn|o
 Chambre d'Hôtes Clévacances|mh||||45100||1hr|1ks|o
 Comfort Hotel|h|||Rue Anthelme Brillat-Savarin|45100||1cy|1mg|o
-Hôtel Saint-Roch|h||||45100||1e1|1mj|o
+Hôtel Saint-Roch|h|4|||45100||1e1|1mj|o
 Hôtel de Paris|h||||45000||1m0|1js|o
 Hôtel du Sauvage|h|||Rue de Bourgogne 71|45000||1jq|1nu|o
 Hôtel le Tramway|h||||45000||1ll|1kl|o
@@ -44,3 +45,11 @@ Gîte Vaudour|ap||4||45000||1j1|1ll|mo
 Flo & Seba|ap||||45000||1jn|1ms|mo
 Jardin d'Alexandre|ap||||45000||1l1|1m0|mo
 Severine|ap||||45100||1f4|1ig|mo
+Hôtel Le Bannier|h|2||13 rue du faubourg Bannier|45000||1lw|1ju||dt
+Auberge de jeunesse d'Orléans|ac|||3 rue Croix-Pêchée|45000||1jj|1pv||dt
+B&B Orléans Centre Foch|h|3||4 rue du Maréchal Foch|45000||1la|1iz||dt
+Fasthôtel Orléans|h|2||1 rue Anthelme Brillat Savarin|45100||1d7|1mo||dt
+FH Confort Hôtel Orléans Sud|h|3||6 rue Anthelme Brillat Savarin|45100||1d0|1mh||dt
+La Villa Dunois|mh|||44 Rue du Maréchal Foch|45000||1lo|1i3||dt
+Hôtel d'Orléans|h|3||6 rue Adolphe Crespin|45000||1ki|1kw||dt
+La Salamandre|mh|||17 Rue des 3 Maries|45000||1jn|1lf||dt

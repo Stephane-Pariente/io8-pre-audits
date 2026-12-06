@@ -1,4 +1,9 @@
 @f61464|48.5|0.0|fr|Sées
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Dauphin|h|3|7|31 place des Anciennes Halles|61500||sj|1ay
 Camping le Clos Normand|cp|3||Avenue du 8 mai 1945|61500||qr|1ba|m
 Maison d'hôtes (nom non renseigné)|mh|||Rue des Cordeliers 5 bis|61500||t5|1bd|mo
+Camping le Clos Normand|cp|3||Avenue du 8 mai 1945|61500||rg|1bf||dt
+Chambres d'hôtes La maison du jardinier|mh|||39 rue Saint Martin|61500||s4|1cy||dt
+Meublé chez Mary-Jo|mh|||21 avenue Auguste Loutreuil|61500||tt|1c2||dt
+Chambre d'hôtes du Docteur Hommey (N°26)|mh|||26 rue du Docteur Hommey|61500||sd|1ba||dt

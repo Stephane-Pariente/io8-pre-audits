@@ -1,5 +1,8 @@
 @f26106|44.5|4.6|fr|La Coucourde
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Pause Rn7|h|3|8|15 Route Nationale 7|26740||14w|1eh
 Au Fil de Leyne|mh||3|Rue Royale 10|26740||14v|1e8|o
 Le Rubiz|mh||||26740||164|1fe|o
 Camping Floral|cp|2||75 Route Nationale 7|26740||121|1cd|m
+Camping Floral|cp|2||75, RN 7 Hameau Derbières|26740||131|1cw||dt
+Hôtel la Pause RN 7|h|3||15 Route Nationale 7|26740||14w|1eh||dt

@@ -1,5 +1,10 @@
 @f68150|47.9|7.1|fr|Husseren-les-Châteaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Spa Husseren Collections|h|4|74|Rue du Schlossberg|68420||112|1d7
 Les Appartements Husseren Collections|rt|4|15|2 RUE DE L|68420||11s|1ed
 Appartement touristique (nom non renseigné)|ap||||68420||11w|1e2|mo
-La Pénate des 3 Châteaux|ap||||68420||11c|1ek|mo
+La Pénate des 3 Châteaux|ap|4|||68420||11c|1ek|mo
+Hôtel Spa Husseren Collections|h|4||rue du Schlossberg|68420||11g|1cy||dt
+Les Appartements Husseren Collections|vv|4||2 rue de l’Abbaye de Marbach|68420||10n|1ds||dt
+Chambres d'hôtes - Rachelle SCHNEIDER|mh|||9 rue de l'Abbaye de Marbach|68420||100|1dk||dt
+Chambres d'hôtes - Gilles SCHNEIDER|mh|||10 rue du Hagueneck|68420||126|1ek||dt

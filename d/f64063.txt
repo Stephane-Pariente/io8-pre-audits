@@ -1,6 +1,11 @@
 @f64063|43.4|-0.6|fr|Arzacq-Arraziguet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Vieille Auberge du Soubestre|h|2|7|14 place du Marcadieu|64410||11f|1gj
 Centre d'accueil communal d'Arzacq|ah|||Place du Marcadieu 20|64410||11c|1gk|o
 Centre d’Accueil Gîte l’Arzacquois|ah|||Place du Marcadieu 20|64410||11c|1gk|o
-La Maison d'Antan|h|||Place de la République 1|64410||11p|1ga|o
+La Maison d'Antan|mh|||Place de la République 1|64410||11p|1ga|o
 L’Auberge d’Alex|h|||Place du Marcadieu 14|64410||11f|1gh|o
+L'Arzacquois, gîte Henri Fam|ac|||20 place du Marcadieu|64410||11c|1gm||dt
+Maison Pantalou|mh|||25 chemin de St Jacques|64410||11e|1fi||dt
+L'Etape béarnaise|h|||14 Place du Marcadieu|64410||11f|1gi||dt
+Chambres d'hôtes Loustalet|mh|||30 chemin de Cabidos|64410||105|14d||dt

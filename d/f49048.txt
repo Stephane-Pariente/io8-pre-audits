@@ -1,2 +1,4 @@
 @f49048|47.4|-0.6|fr|Briollay
-Hôtel Château de Noirieux|h|4|19|26 route du Moulin|49125||1d7|104
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château de Noirieux|h|4|19|26 route du Moulin|49125||1d7|104|
+L’Attilio Briollay|h|||26 route du Moulin|49125||1cs|10d||dt

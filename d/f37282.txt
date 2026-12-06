@@ -1,12 +1,14 @@
 @f37282|46.6|0.7|fr|Yzeures-sur-Creuse
-Hôtel Restaurant le Relais de la Mothe|h|3|22|1 place du 11 Novembre|37290||1fm|1b6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Relais de la Mothe|h|3|22|1 place du 11 Novembre|37290||1fm|1b6|
 Les Sorels|mh|||8|37290||1m2|118|o
 Camping les Bords de Creuse|cp|2||Rue du pont|37290||1f1|1b5|m
 La Brineraye|ch||||37290||1jc|117|mo
-La Ferme du Prieuré|ch||||37290||1dd|15d|mo
+La Ferme du Prieuré|ch|2|||37290||1dd|15d|mo
 La Garboullière|ch||||37290||1h6|1sr|mo
 La Grange Renée|ch||||37290||1i6|1jw|mo
 Le Cottage|ch||||37290||1dc|15g|mo
 Le port|ch||||37290||1b2|13c|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue Haute 10A|37290||1fr|1bg|mo
 Petit Grange|ch||||37290||1ii|139|mo
+Le Presbytère|ac|||Rue Haute|37290||1fw|1bq||dt

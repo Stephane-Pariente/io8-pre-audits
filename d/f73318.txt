@@ -1,6 +1,10 @@
 @f73318|45.1|6.1|fr|Villarembert
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Alpages du Corbier|rt|3|122|Lieu-dit au saut Villarembert|73300|||
 Résidence Mmv l'Étoile des Sybelles|rt|4|97|Lieu-dit les Orgières|73300||13y|1a9
 Résidence Goélia les Terrasses du Corbier|rt|3|66|Les Terrasses du Corbier|73300||136|1b2
 Chalet Le Genepy|ch||||73300||11y|1ck|mo
 Les Chalets Etoile|ch||||73300||126|1c5|mo
+Résidence Goélia Les Alpages du Corbier|vv|||Lieu-dit au Saut|73300||11v|1c7||dt
+Résidence Club MMV L'Étoile des Sybelles|vv|||Lieu dit Les Orgières Route D78a|73300||13f|1a9||dt
+Résidence Goélia Les Terrasses du Corbier|vv||||73300||12f|1bq||dt

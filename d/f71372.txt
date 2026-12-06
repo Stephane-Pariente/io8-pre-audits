@@ -1,4 +1,6 @@
 @f71372|46.0|4.6|fr|Romanèche-Thorins
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Maritonnes Parc & Vignoble|h|3|41|513 route de Fleurie|71570||1cu|12x
-Maison Blanche|h||||71570||1ej|15j|o
+Maison Blanche|h|2|||71570||1ej|15j|o
 Clos Jacinthe|ch|||Rue de la Tour 230|71570||1hk|13n|mo
+Hôtel Les Maritonnes Parc & Vignoble|h|3||D32 513 route de Fleurie|71570||1d8|11b||dt

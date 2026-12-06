@@ -1,6 +1,8 @@
 @f78005|48.8|1.9|fr|Achères
-Hôtel ibis Acheres St Germain en Laye|h|3|64|SAS BLEU 10 RUE CAMILLE JENATZY|78260||1bh|1dl
-Hôtel Mercure Acheres St Germain en Laye|h|4|56|SAS VERT 6 RUE CAMILLE JENATZY|78260||1bh|1dl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Acheres St Germain en Laye|h|3|64|SAS BLEU 10 RUE CAMILLE JENATZY|78260||1bh|1dl|
+Hôtel Mercure Acheres St Germain en Laye|h|4|56|SAS VERT 6 RUE CAMILLE JENATZY|78260||1bh|1dl|
 Hôtel Acheres Oline – les Olivers|h|2|48|1 avenue des Droits de l'Homme|78260||15z|197
 Ibis|h||64|Rue Camille Jenatzy 6|78260||1bu|1dy|o
 Résidence Orfea Achères|h|||Route Forestière des Pavillons|78260||18u|1km|o
+Hôtel Kyriad Direct Poissy-Achères|h|2||1 Avenue des Droits de l'Homme|78260||161|197||dt

@@ -1,13 +1,15 @@
 @f63430|45.7|3.4|fr|Thiers
-Cit’hôtel Roséa’s|h|2|42|84 avenue du Général de Gaulle|63300||134|u6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Cit’hôtel Roséa’s|h|2|42|84 avenue du Général de Gaulle|63300||134|u6|
 Hôtel le Clos St-Eloi|h|4|31|49 avenue du Général de Gaulle|63300||13h|uk
-Hôtel l'Aigle d'Or|h|3|19|8 rue de lyon|63300||17o|15l
-Hostellerie de la Gare|h|2|8|30 AVENUE DE LA GARE|63300||18l|13n
+Hôtel l'Aigle d'Or|h|3|19|8 rue de lyon|63300||17o|15l|
+Hostellerie de la Gare|h|2|8|30 AVENUE DE LA GARE|63300||18l|13n|
 Auberge Au bord de l'eau|h||||63300||1c8|wv|o
 Chambres d'hôtes le Besset|h||||63300||1b8|18f|o
 Hôtel-Restaurant Campanile|h||||63300||16y|uf|o
-Le Parc de Geoffroy Logis Hôtel|h|||Av. du Général de Gaulle 49|63300||13i|ug|o
+Le Parc de Geoffroy Logis Hôtel|h|4||Av. du Général de Gaulle 49|63300||13i|ug|o
 Le Trois Mâts|mh||||63300||171|15l|o
 Les Hauts de Thiers|ap||2||63300||19c|14i|mo
 Camping Iloa|cp|3||Base De Loisirs Iloa|63300||||m
 Domaine du Faux Martel|ap||||63300||137|1bd|mo
+Camping Iloa|cp|3||Route de Dorat|63300||1ae|qz||dt

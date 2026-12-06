@@ -1,2 +1,7 @@
 @f52023|47.6|4.9|fr|Auberive
-Auberge de l'Abbatiale|h||6|Rue de l'Abbatiale 3|52160||1gi|191|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de l'Abbatiale|mh||6|Rue de l'Abbatiale 3|52160||1gi|191|o
+La Maison de Charbonnières - Chemins de Traverse|ac|||9, chemin du Val Clavin|52160||1d7|17e||dt
+Camping de mon village d'Auberive|cp|||Rue des Charbonnières|52160||1fb|19j||dt
+Chantal Bourg|mh|||2 Rue des Fermiers|52160||1fs|192||dt
+Camping libre des Chemins de traverse|cp|||9 Rue du Val Clavin|52160||1fl|18d||dt

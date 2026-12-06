@@ -1,25 +1,26 @@
 @f13100|43.6|4.7|fr|Saint-Rémy-de-Provence
-Hôtel le Vallon de Valrugues & Spa|h|5|48|Chemin Canto Cigalo|13210||1f8|13c
-Hôtel Gounod|h|3|33|18 Place de la République|13210||1ge|zx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Vallon de Valrugues & Spa|h|5|48|Chemin Canto Cigalo|13210||1f8|13c|
+Hôtel Gounod|h|3|33|18 Place de la République|13210||1ge|zx|
 Hôtel de l'Image|h|4|32|36 boulevard Victor Hugo|13210||1g7|10v
 Hôtel le Saint Remy|h|5|31|16 boulevard Victor Hugo|13210||1g2|10i
 Hôtel du Soleil et Spa|h|3|27|35 avenue Pasteur|13210||1fe|10q
-Hôtel l'Amandière|h|3|27|56 avenue Plaisance du Touch|13210||1ia|12s
-Hôtel Restaurant Villa Glanum|h|3|25|46 Avenue Vincent Van Gogh|13210||1dh|10j
-Hôtel le Mas des Carassins|h|3|22|1 chemin Gaulois|13210||1em|zs
-Hôtel Van Gogh|h|3|22|1 avenue Jean Moulin|13210||1gd|12h
+Hôtel l'Amandière|h|3|27|56 avenue Plaisance du Touch|13210||1ia|12s|
+Hôtel Restaurant Villa Glanum|h|3|25|46 Avenue Vincent Van Gogh|13210||1dh|10j|
+Hôtel le Mas des Carassins|h|3|22|1 chemin Gaulois|13210||1em|zs|
+Hôtel Van Gogh|h|3|22|1 avenue Jean Moulin|13210||1gd|12h|
 Hôtel le Château des Alpilles|h|5|21|Route du Rougadou|13210||1gb|w7
-Hôtel le Castelet des Alpilles|h|3|20|6 place Mireille|13210||1f9|10l
-Hôtel sous les Figuiers|h|3|14|3 avenue Gabriel Saint René Taillandier|13210||1h5|10g
-Hôtel le Mas Saint-Joseph|h|3|13|271 route de Maillane|13210||1ic|zr
+Hôtel le Castelet des Alpilles|h|3|20|6 place Mireille|13210||1f9|10l|
+Hôtel sous les Figuiers|h|3|14|3 avenue Gabriel Saint René Taillandier|13210||1h5|10g|
+Hôtel le Mas Saint-Joseph|h|3|13|271 route de Maillane|13210||1ic|zr|
 Hôtel Mas Valentine|h|4|13|Route de Noves|13210||1jd|17z
-Hôtel le Chalet Fleuri|h|3|12|15 Avenue Frédéric Mistral|13210||1hd|106
-Le Petit Hôtel|h|4|12|18 avenue fauconnet|13210||1gi|zj
-Auberge de Saint Remy|h|4|10|12 boulevard Mirabeau|13210||1gd|111
+Hôtel le Chalet Fleuri|h|3|12|15 Avenue Frédéric Mistral|13210||1hd|106|
+Le Petit Hôtel|h|4|12|18 avenue fauconnet|13210||1gi|zj|
+Auberge de Saint Remy|h|4|10|12 boulevard Mirabeau|13210||1gd|111|
 Dortoirs|mh||||13210||1a5|1hm|o
 Hôtel de la Caume|h||||13210||1fs|184|o
 Le Sommeil des Fées|mh|||Rue du 8 Mai 1945 4|13210||1ga|10h|o
-Les Résidences de Métifiot|h|||Chemin de la Croix des Vertus|13210||1ef|12z|o
+Les Résidences de Métifiot|vv|||Chemin de la Croix des Vertus|13210||1ef|12z|o
 Mas 9 Romanin|mh||||13210||1d9|1g3|o
 province holidays|h||||13210||1gf|10v|o
 La Bergerie Fifth Season|ap||7|Avenue Théodore Aubanel|13210||1jl|15t|mo
@@ -27,3 +28,42 @@ Mas des Fleurs|ap||6|Route de Cavaillon|13210||1fi|18c|mo
 Camping Mas de Nicolas|cp|4||Avenue plaisance du Touch|13210||1id|12m|m
 Camping Monplaisir|cp|4||435 Chemin monplaisir|13210||1ir|ym|m
 Camping Pegomas|cp|3||Chemin de Pegomas|13210||1gx|135|m
+Hôtel Mas Valentine|h|4||Mas Valentine 44 route de Noves|13210||1id|170||dt
+Hôtel Le Château des Alpilles|h|5||Lieu-dit le Rougadou 1392 route du Rougadou|13210||1gf|uq||dt
+Camping Pégomas|cp|3||9004 chemin de Pégomas|13210||1gd|13a||dt
+Hôtel Le Saint Rémy|h|5||16 Boulevard Victor Hugo|13210||1es|1c0||dt
+Hôtel du Soleil et Spa|h|3||35 Avenue Pasteur|13210||1f8|10y||dt
+Mas des Tourterelles|mh|||21 chemin de la Combette|13210||1fl|z2||dt
+La Maison de Line|mh|||60 Avenue Albert Schweitzer|13210||1i4|113||dt
+Mas des senteurs|mh|||Les jardins 268 chemin des Lônes et de Vel MAS DES SENTEURS|13210||1mo|wu||dt
+Mas des Figues|mh|||n° 2643 Vieux Chemin d'Arles|13210||1eb|nu||dt
+Camping Parc de la Bastide|cp|||12 Avenue Jean Moulin|13210||1gk|14d||dt
+Camping du Vieux Chemin d'Arles|cp|||Quartier du Grès 650 Chemin Du Vieux Chemin d' Arles|13210||1fd|me||dt
+Hôtel de Tourrel|h|||5 rue Carnot|13210||1gk|10b||dt
+Domaine de Valmouriane|h|||Petite route des Baux - D27|13210||1ha|pt||dt
+Au Mas de l'Estello|mh|||Quartier des Jardins 171 Chemin Des Mattouins|13210||1jp|wz||dt
+Le Petit Rougadou|mh|||787 Route du Rougadou|13210||1gc|wk||dt
+Bastide Monplaisir|mh|||2200 Chemin Monplaisir|13210||1ku|tq||dt
+Mas Clair de Lune|mh|||Mas Clair de Lune 18 Plateau de Crau|13210||1is|144||dt
+La Maison de Gédéon|mh|||3 Rue Edouard Marrel|13210||1gb|zi||dt
+La Maison des Variétés|mh|||34 Boulevard Victor Hugo|13210||1g4|10s||dt
+Mas des 3 cyprès|mh|||21 Avenue Van Gogh|13210||1en|10n||dt
+Au Mas de la Menouille|mh|||177 Petite Route des Jardins|13210||1k1|z5||dt
+Fragrance|mh|||2 Rue Emile Daillan|13210||1h9|102||dt
+Mas de l'Amarine|mh|||517 Ancienne voie Aurélia|13210||1ej|15q||dt
+Le Mas Joséphine|mh|||524 chemin des Méjeans|13210||1ib|14r||dt
+La Maison d'Isidore|mh|||5 Rue Isidore Gilles|13210||1gf|10h||dt
+Les Chambres de Naevag|mh|||3 Impasse Jaume Comte|13210||1ga|10r||dt
+Jacqueline François|mh|||10 rue Jean Proal|13210||1eg|11e||dt
+Le Regardeur|mh|||21 Rue Carnot|13210||1gm|10m||dt
+Mme Annie Gros|mh|||RD 5 Quartier des Jardins Mas des Floralies|13210||1ja|z7||dt
+La Maison du village|mh|||10 rue du 8 mai 1945|13210||1g7|10h||dt
+Rémy a dit !|mh|||435 petite route des jardins|13210||1kl|ys||dt
+Mas'xime|mh|||Chemin Bello Estello|13210||1ec|12d||dt
+Les Ormes en Provence|mh|||22 boulevard Marceau|13210||1gg|103||dt
+Chez Simone|mh|||27 avenue Albert Gleizes|13210||1h0|xe||dt
+Le Mas des Muses|mh|||79 Petite route de Mas Blanc|13210||1gm|ki||dt
+Françoise Abeille|mh|||36 Avenue Durand Maillane|13210||1fv|10b||dt
+Mallika|mh|||11 Chemin De Bigau|13210||1fs|13y||dt
+Joel Aprin|mh|||2200 Chemin Montplaisir|13210||1ko|th||dt
+Mme Marie-France Rossini|mh|||29 Lot. Jean dou Bécassie|13210||1go|12l||dt

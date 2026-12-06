@@ -1,8 +1,9 @@
 @f92024|48.7|2.2|fr|Clichy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Voco Paris Porte de Clichy|h|4|264|2 rue du 8 mai 1945|92110||1j0|un
 Hôtel Hampton By Hilton Paris Clichy|h|4|156|7 bd du general leclerc|92110||1jj|wt
-Résidence Adagio Access Paris Clichy|rt|3|139|19-23 AVENUE ANATOLE FRANCE|92110||1j5|ss
-Hôtel ibis Paris Porte de Clichy Centre|h|3|124|15 boulevard Victor Hugo|92110||1ir|ui
+Résidence Adagio Access Paris Clichy|rt|3|139|19-23 AVENUE ANATOLE FRANCE|92110||1j5|ss|
+Hôtel ibis Paris Porte de Clichy Centre|h|3|124|15 boulevard Victor Hugo|92110||1ir|ui|
 Hôtel Tribe Paris Clichy|h|4|120|105 Boulevard Jean Jaures|92110||1ko|sl
 Résidence Appart'city Paris Clichy|rt|3|103|4 rue Palloy|92110||1k6|tt
 Hôtel ibis Budget Paris Clichy Mairie|h|2|88|18/20 Rue Palloy|92110||1ka|u3
@@ -11,7 +12,7 @@ Yac Hôtel Paris Clichy|h|4|75|69 Boulevard Jean Jaurès|92110||1jx|t6
 Hôtel ibis Clichy Centre Mairie|h|3|53|4 rue Marcellin Berthelot|92110||1kl|sv
 Hôtel l'Imprimerie|h|4|49|15 rue Victor Méric|92110||1jz|tf
 Atypik Hôtel|h|3|47|20 rue villeneuve|92110||1kn|tp
-Hôtel Campanile Paris Clichy Centre|h|3|45|3 place du marché|92110||1kc|sp
+Hôtel Campanile Paris Clichy Centre|h|3|45|3 place du marché|92110||1kc|sp|
 Hôtel ibis Styles Paris Mairie de Clichy|h|3|44|14 rue Dagobert|92110||1ke|t7
 Grand Hôtel Clichy|h|3|31|36 boulevard Jean Jaurès|92110||1j8|tt
 Résidence Europe - Nestin' Coliving & Spa|h|3|27|15 rue pierre Curie|92110||1k7|vu
@@ -20,3 +21,4 @@ Hotel le National|h|3|24|32 boulevard jean jaures|92110||1j6|tv
 Moov'|h||||92110||1l5|sn|o
 Oksar|h||||92110||1j8|tf|o
 Studea|ap||||92110||1kl|t9|mo
+Ibis Styles Paris Mairie de Clichy|h|3||14 rue Dagobert|92110||197|oc||dt

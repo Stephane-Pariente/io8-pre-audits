@@ -1,21 +1,36 @@
 @f14047|49.1|-0.9|fr|Bayeux
-Hôtel Novotel Bayeux|h|4|77|117 rue Saint Patrice|14400||1ej|1el
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Bayeux|h|4|77|117 rue Saint Patrice|14400||1ej|1el|
 Hôtel B&B Bayeux|h|2|74|Route de Saint Lô, Chemin de la Gambette|14400|||
-Churchill Hôtel|h|3|46|14-16 Rue Saint-Jean|14400||1d2|1jf
+Churchill Hôtel|h|3|46|14-16 Rue Saint-Jean|14400||1d2|1jf|
 Hôtel Campanile Bayeux|h|3|46|Route de saint-lô|14400||1bm|1h6
-Hôtel le Lion d'Or|h|4|34|71 rue Saint Jean|14400||1cx|1jy
-Hôtel de Brunville|h|3|33|25 rue des Bouchers|14400||1dl|1ik
-Hôtel Villa Lara|h|5|32|6 place de Québec|14400||1cy|1jf
-Hôtel le Bayeux|h|3|31|9 rue Tardif|14400||1cd|1ia
-Hôtel d'Argouges|h|3|28|21 rue Saint-Patrice|14400||1dq|1h8
-Hotel le Domaine de Bayeux|h|4|27|20 rue de Cremel|14400||1bv|1jz
-Le Grand Hôtel du Luxembourg|h|4|27|25 rue des Bouchers|14400||1dl|1ik
-Hôtel Reine Mathilde|h|2|23|23 rue larcher|14400||1cx|1j4
-Hotel Belle Normandy|h|4|20|1 rue des cordeliers|14400||1ci|1he
-Hôtel Château de Bellefontaine|h|4|20|49 rue de Bellefontaine|14400||1ax|1ms
-Hôtel le Saint-Patrice|h|2|15|30 rue Saint-Patrice|14400||1dy|1gl
-Le Declic|h|2|14|20 rue Alain Chartier|14400||1dt|1hl
+Hôtel le Lion d'Or|h|4|34|71 rue Saint Jean|14400||1cx|1jy|
+Hôtel de Brunville|h|3|33|25 rue des Bouchers|14400||1dl|1ik|
+Hôtel Villa Lara|h|5|32|6 place de Québec|14400||1cy|1jf|
+Hôtel le Bayeux|h|3|31|9 rue Tardif|14400||1cd|1ia|
+Hôtel d'Argouges|h|3|28|21 rue Saint-Patrice|14400||1dq|1h8|
+Hotel le Domaine de Bayeux|h|4|27|20 rue de Cremel|14400||1bv|1jz|
+Le Grand Hôtel du Luxembourg|h|4|27|25 rue des Bouchers|14400||1dl|1ik|
+Hôtel Reine Mathilde|h|2|23|23 rue larcher|14400||1cx|1j4|
+Hotel Belle Normandy|h|4|20|1 rue des cordeliers|14400||1ci|1he|
+Hôtel Château de Bellefontaine|h|4|20|49 rue de Bellefontaine|14400||1ax|1ms|
+Hôtel le Saint-Patrice|h|2|15|30 rue Saint-Patrice|14400||1dy|1gl|
+Le Declic|h|2|14|20 rue Alain Chartier|14400||1dt|1hl|
 Hôtel Tardif Noble Guesthouse|h||5||14400||1cg|1j0|o
 Hôtel de la Gare|h||||14400||1ba|1k8|o
 Villa Augustine|h|5|||14400||1ct|1jh|o
 Camping Municipal des Bords de l'Aure|cp|3||Boulevard Eindhoven|14400||1ez|1h7|m
+Aggarthi|mh|||13 rue Saint-Exupère|14400||1cd|1jz||dt
+Campanile de Bayeux|h|3||Chemin de la Cambette Angle du Boulevard Maréchal Leclerc 1 ROUTE DE SAINT LO 1 Route de Saint Lô|14400||15j|1at||dt
+La Table du Lion|h|||71 rue Saint Jean|14400||1cz|1k0||dt
+B&B HÔTEL Bayeux|h|2||2 Chemin de la Cambette|14400||1b5|1hh||dt
+Camping des bords de l'Aure|cp|3||Boulevard Eindhoven|14400||1f4|1k8||dt
+Clos de Bellefontaine B&B|mh|||6 rue de Bellefontaine (face au n°13)|14400||1by|1l1||dt
+Dodo et Tartines|mh|||12 rue de la cave|14400||1cx|1k6||dt
+Gîtes les Pourquoi Pas !|vv|||51-53-55 Rue Montfiquet|14400||1eg|1ha||dt
+Hôtel particulier "le Clos de la Croix"|mh|||16  rue des Bouchers|14400||1df|1j3||dt
+Janjac|h|||117 rue Saint-Patrice|14400||1eg|1eh||dt
+Logis des Grands Chapeaux|ac|||42 Rue Saint-Laurent|14400||1df|1je||dt
+Hôtel Restaurant Campanile de Bayeux|h|||Route de Saint Lo Angle du Boulevard Maréchal Leclerc|14400||1bc|1hr||dt
+Le Garde Manger|h|||23 rue Larcher|14400||1cv|1j2||dt
+Logis les Remparts|mh|||4 rue bourbesneur|14400||1cq|1hp||dt

@@ -1,5 +1,11 @@
 @f24396|44.7|0.9|fr|Saint-Cyprien
-Hôtel l'Abbaye|h|4|13|32 rue de l'Abbaye des Augustins|24220||1b6|14f
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Abbaye|h|4|13|32 rue de l'Abbaye des Augustins|24220||1b6|14f|
 Hôtel Restaurant des Augustins|h|4|12|49 rue Gambetta|24220||1az|13t
 Les Feuillantines Chambres d'Hôtes Bed and Breakfast|mh||3|Capudie D35|24220||1h8|12r|o
 Camping le Garrit|cp|3||Le garrit|24220||19g|12u|m
+Camping le Garrit|cp|3||Le Garrit|24220||17f|12d||dt
+Hôtel des Augustins|h|4||71 rue Gambetta|24220||1b0|13f||dt
+Château d'Argentonesse|mh|||Argentonesse 1319 Route de Beynac|24220||18j|19c||dt
+La chambre du petit lion|mh|||11 Rue du Lion|24220||1b1|140||dt
+Domaine de Cazal|mh|||Le Cazal 1310 route des truffières|24220||1if|v7||dt

@@ -1,4 +1,5 @@
 @f67045|48.3|7.3|fr|Bischoffsheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Bischenberg|h|3|177|17 Rue Raiffeisen|67870||1dv|1cj
 Les Acacias|h||38|Rue des Acacias|67870||1fc|1n4|o
 Chez Liza|mh||1||67870||1fj|1hu|o
@@ -7,5 +8,7 @@ Couvent du Bischenberg|mh||||67870||1ew|1du|o
 Gîte Lutz|mh||||67870||1g6|1gk|o
 Gîte Montillard|mh||||67870||1g9|1hu|o
 Gîte Scherer|mh||||67870||1g1|1hi|o
-Gîte Schweitzer|mh||||67870||1fy|1h3|o
+Gîte Schweitzer|ap|3|||67870||1fy|1h3|o
 Gîte Fischer|ap||||67870||1gr|1jt|mo
+Centre de congrès et de seminaires le Bischenberg|vv|3||17 Rue Raiffeisen|67870||1e3|1cv||dt
+Le fenil du grand dormeur|mh|||26 rue du Mont des Frères|67870||1gf|1h1||dt

@@ -1,4 +1,5 @@
 @f26114|44.4|4.9|fr|Dieulefit
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Sources de Dieulefit|h|3|94|1 rue des écoles|26220||yr|18k
 Hôtel la Cachette|h|4|16|33 Rue Brun Larochette|26220||xk|19d
 Hotel Auberge de l'Escargot d'Or|h|2|14|Route de nyons|26220||w2|1fu
@@ -6,3 +7,11 @@ Ferme d'Espagne|mh||1||26220||vh|1he|o
 Camping Domaine Provençal|cp|4||CHEMIN DE LA BICOQUE|26220||xn|186|m
 Camping Huttopia Dieulefit|cp|3||Quartier d'Espeluche|26220||||m
 Prl les Chalets de Saint Maurice|pr|3||Lieu-dit Espeluche et Ferrandon|26220||||m
+Chalets de st Maurice|pr|3||Quartier Espeluche|26220||120|188||dt
+Hôtel les Sources de Dieulefit|h|3||1 Rue des Ecoles|26220||yp|16v||dt
+Hôtel-Restaurant Auberge de l'Escargot d'Or|h|2||183 rue des Reymonds|26220||ws|1e0||dt
+Le Mapillon|mh|||347H Route des Hautes Rouvières|26220||105|1ek||dt
+Camping Huttopia Dieulefit|cp|3||220, chemin de Saint Maurice|26220||131|17y||dt
+Chambres d'hôtes - Chez Mamie|mh|||302 Les Hautes Rouvières|26220||zm|1fb||dt
+L'Escale|ac|||6 grand Rue du Chateau|26220||z1|1a8||dt
+Le Théron|mh|||Fontaine du Terron|26220||z8|1aj||dt

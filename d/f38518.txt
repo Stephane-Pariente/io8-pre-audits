@@ -1,4 +1,5 @@
 @f38518|44.7|5.8|fr|Valbonnais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge Le Chardon Bleu|h|2|6||38740||1jm|to|o
 Camping au Valbonheur|cp|4||129 impasse du Lac|38740||1hj|sy|m
 Chalet (nom non renseigné)|ch||||38740||1h8|sr|mo
@@ -12,3 +13,4 @@ Chalet (nom non renseigné)|ch||||38740||1h4|t4|mo
 Chalet (nom non renseigné)|ch||||38740||1h0|t4|mo
 Chalet (nom non renseigné)|ch||||38740||1h3|sz|mo
 La Ferme du Château|ch||||38740||1jb|s1|mo
+Camping Valbonheur -Valbonnais|cp|4||129 impasse du lac Valbonnais|38740||1hm|rf||dt

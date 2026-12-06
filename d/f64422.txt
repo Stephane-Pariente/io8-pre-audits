@@ -1,10 +1,11 @@
 @f64422|43.0|-0.8|fr|Oloron-Sainte-Marie
-Alysson Hôtel|h|4|49|24 boulevard des pyrénées|64400||1gu|1df
-Hôtel de la Paix|h|2|23|24 Avenue Sadi Carnot|64400||1hw|1gg
-Le Central Hôtel-Bar|h|2|14|21 avenue sadi carnot, le central hôtel bar|64400||1hv|1gc
-Hôtel Astrolabe|h|2|8|14 place léon mendiondou|64400||1hh|1hm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Alysson Hôtel|h|4|49|24 boulevard des pyrénées|64400||1gu|1df|
+Hôtel de la Paix|h|2|23|24 Avenue Sadi Carnot|64400||1hw|1gg|
+Le Central Hôtel-Bar|h|2|14|21 avenue sadi carnot, le central hôtel bar|64400||1hv|1gc|
+Hôtel Astrolabe|h|2|8|14 place léon mendiondou|64400||1hh|1hm|
 Amphitryon|mh||5|Place Saint-Pierre 23|64400||1gg|1ih|o
-Air de Monade|mh||3|Rue Revol 39|64400||1g7|1fr|o
+Air de Monade|ac||3|Rue Revol 39|64400||1g7|1fr|o
 Le Bristol|h||||64400||1gj|1ga|o
 Le Relais du Bastet|ah||||64400||1hj|1i6|o
 Sous le magnolia|mh||||64400||1fn|1dn|o
@@ -15,3 +16,8 @@ Gîte du Centre Nautique de Soeix|ch||||64400||18y|1m4|mo
 Le Relais du Faget|ch||||64400||1rv|1qn|mo
 Louplàa|ch||||64400||1qw|1oy|mo
 Milagé|ch||||64400||1t9|1oc|mo
+Gîte du Centre Nautique de Soeix|ac|||367 route du Gave d'Aspe|64400||19j|1lq||dt
+Camping Pyrénées Nature|cp|3||Chemin de Lagravette|64400||1dl|1cz||dt
+L'Auberge des 3 Bérets|mh|||2 avenue Charles et Henri Moureu|64400||1hg|1fv||dt
+Onigourmand|mh|||1 avenue Saint Cricq|64400||1fp|1gu||dt
+Le Bastet - Accueil pèlerin|ac|||12 place de la Résistance|64400||1hi|1i5||dt

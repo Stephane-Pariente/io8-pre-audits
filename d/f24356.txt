@@ -1,4 +1,5 @@
 @f24356|44.9|0.8|fr|Rouffignac-Saint-Cernin-de-Reilhac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Manoir des Cèdres|h|3|23|Tourtel|24580||15e|1c3
 La Renaissance|h||||24580||14j|1ds|o
 Camping Bleu Soleil|cp|3||Domaine Touvent|24580||16z|1fa|m
@@ -6,4 +7,11 @@ Camping l'Offrerie|cp|4||LE GRAND BOISSET|24580||ze|1az|m
 Camping la Nouvelle Croze|cp|4||Route de la Préhistoire|24580||136|1ek|m
 Camping le Coteau de l'Herm|cp|2||Lieu-Dit La Coste|24580||16g|z0|m
 Le Breuilh|ch||||24580||17i|18m|mo
-Les Mapellous|ch||||24580||1ah|18d|mo
+Les Mapellous|ch|3|||24580||1ah|18d|mo
+La Fermette du Pérougord|mh|||1306 Route de la Gare de la Gélie|24580||15p|126||dt
+La Demeure du Choeur|mh|||14 rue des frères Reisdorff|24580||14l|1dy||dt
+Le Manoir des Cèdres|h|3||Tourtel Avenue Edmond Roger|24580||15t|1bs||dt
+Flower Camping Les Terrasses de Dordogne|cp|3||41 Route de touvent|24580||172|1g0||dt
+Le Coteau de l'Herm - camping Naturiste|cp|2||1323 route de l'Herm|24580||1bk|1br||dt
+Camping L'Offrerie|cp|4||Le Grand Boisset|24580||zh|1bm||dt
+Camping La Nouvelle Croze|cp|4||La Nouvelle Croze|24580||yb|1it||dt

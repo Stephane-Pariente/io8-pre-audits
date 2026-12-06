@@ -1,9 +1,10 @@
 @f05079|44.8|6.4|fr|Le Monêtier-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Arts et Vie Serre-Chevalier|rt|4|80|La cime des prés Chabert|05220||1a1|105
 Hôtel les Colchiques|h|2|24|Route des Condamines|05220||1cs|td
-Hôtel le Monêtier|h|4|21|376 route de Grenoble|05220||1cu|ua
-Maison Alliey|rt|4|20|320 route de grenoble|05220||1cu|u2
-Hôtel l'Auberge du Choucas|h|4|12|17 rue de la fruitière|05220||1d3|u2
+Hôtel le Monêtier|h|4|21|376 route de Grenoble|05220||1cu|ua|
+Maison Alliey|rt|4|20|320 route de grenoble|05220||1cu|u2|
+Hôtel l'Auberge du Choucas|h|4|12|17 rue de la fruitière|05220||1d3|u2|
 Auberge du Pont de l'Alp|h|2|7|Le Pont de l'Alp|05220||1cs|tt
 Gîte le FlouRou|mh|||Rue Bonbourget 31|05220||1cg|uc|o
 Hôtel de l'Europe et des Bains|h|2||Rue Saint-Eldrade 23|05220||1cz|u5|o
@@ -14,7 +15,7 @@ La Maison d'Édouard|mh||||05220||1cl|u5|o
 La ferme des Boussardes|h||||05220||1m9|in|o
 Le Rebanchon|h|||Rue du Lauzet|05220||1g1|ms|o
 Résidence Pré Bagnol 1|mh||||05220||1bl|vr|o
-VVF Villages L'Alpazur Serre Chevalier Briançon|h|||Route de Grenoble 698|05220||1cv|ve|o
+VVF Villages L'Alpazur Serre Chevalier Briançon|vv|||Route de Grenoble 698|05220||1cv|ve|o
 Camping les Deux Glaciers|cp|2||Le Casset|05220||1g7|n1|m
 Centre CCAS Le-Monêtier-les-Bains|ch||||05220||1c5|s7|mo
 Chalet (nom non renseigné)|ch||||05220||1cp|w3|mo
@@ -25,3 +26,8 @@ Gîte des Guibertes|ch|||Rue de Labessia|05220||1a4|100|mo
 Residence Arts et Vie|ap||||05220||1bq|sa|mo
 Village de Vacances Ccas Monetier|vv|1||Maison familiale ccas|05220||||m
 Village de Vacances Club Vvf Alpazur|vv|3||Route de grenoble|05220||1di|ud|m
+Hôtel Résidence Les Colchiques|h|2||123 Chemin des Condamines|05220||1cx|t7||dt
+Auberge du Pont de l'Alp|h|2||Le Pont de l'Alp 12 Route de Grenoble|05220||1oj|ia||dt
+Hotel - Gîte Le Rebanchon|ac|||Le Casset 288 Rue du Lauzet|05220||1fv|mv||dt
+Gîte des Guibertes|ac|||Les Guibertes 55 Rue de Labessia|05220||19x|zt||dt
+Le Beau Refuge du Galibier|ac|||Route du Col du Galibier|05220||20t|1q||dt

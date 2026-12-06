@@ -1,4 +1,7 @@
 @f21006|47.6|4.4|fr|Aisey-sur-Seine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Roy|h|2|7|1 rue Rougeot|21400||15y|1dv
-La Ferme de Bon Espoir|mh|||Route d’Aisey|21400||177|196|o
+La Ferme de Bon Espoir|ap|4||Route d’Aisey|21400||177|196|o
 La Nouvelle Arche|ch|||2|21400||157|1d8|mo
+Domaine de la Chouette - gîte de groupe|ac|||Hameau de la Chouette|21400||136|1ny||dt
+Hôtel-restaurant du Roy|h|2||Rue Rougeot|21400||16d|1e3||dt

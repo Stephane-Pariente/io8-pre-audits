@@ -1,3 +1,7 @@
 @f70408|47.1|5.4|fr|Pesmes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping la Colombière|cp|3||3 chemin de La Colombière|70140||1fu|19w|m
 Les Jardins Gourmands|ap|||Route de Dole|70140||1d8|1a0|mo
+Camping OnlyCamp la Colombière|cp|3||Route de Dole|70140||1d4|1a6||dt
+Gite des Forges|ac|||Chemin des Forges Ile des forges|70140||1gk|14w||dt
+La Maison Royale|mh|||16 Avenue Jacques Prévost|70140||1ds|1ag||dt

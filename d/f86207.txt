@@ -1,10 +1,11 @@
 @f86207|46.6|0.7|fr|La Roche-Posay
-Résidence Terres de France - Appart-Hôtel la Roche-Posay|rt|3|89|53 Avenue des Fontaines|86270||1dy|uo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Terres de France - Appart-Hôtel la Roche-Posay|rt|3|89|53 Avenue des Fontaines|86270||1dy|uo|
 Résidence les Villas Croma|rt|3|43|16 rue du Paradis|86270||1em|vr
 Résidence les Loges du Parc|rt|4|34|10 place de la République|86270||1ff|uz
-Hôtel l'Esplanade|h|2|30|37 cours Pasteur|86270||1fh|v5
+Hôtel l'Esplanade|h|2|30|37 cours Pasteur|86270||1fh|v5|
 Hôtel de l'Europe|h|3|29|19 avenue des fontaines|86270||1ez|ux
-Hôtel au Clos Paillé|h|3|27|2 Rue du Clos Paillé|86270||1fc|v8
+Hôtel au Clos Paillé|h|3|27|2 Rue du Clos Paillé|86270||1fc|v8|
 Hôtel-Restaurant Saint-Roch|h|3|37||86270||1fv|ve|o
 Hôtel-Restaurant La Vigne|h|2|20||86270||1f4|us|o
 Hôtel-Restaurant du Casino|h|2|12||86270||1dl|yp|o
@@ -13,3 +14,11 @@ Résidence des termes|h|||Avenue des Fontaines 55|86270||1dw|ui|o
 Camping Gcu la Roche-Posay|cp|1||Chemin breuil|86270||1ez|xy|m
 Camping Renoir|cp|2||Route de Leigné Les Bois|86270||1e3|s8|m
 Camping la Roche Posay Vacances|cp|5||Le Riveau|86270||1g4|vk|m
+Camping Renoir|cp|2||Route de Leigné-les-Bois|86270||1el|td||dt
+Résidence Les Villas Croma|vv|3||16 rue du Paradis|86270||1e0|v7||dt
+Camping Yelloh ! Village|cp|5||Route de Lésigny Lieu dit Le Rivau|86270||1jb|ui||dt
+P'tit Camping de la Roche Posay|cp|||7 route de Salvert|86270||16s|z6||dt
+Le Jardin des Lys - Chambre d'Hôtes|mh|||Le Jardin des Lys 9 rue du IVème Zouaves|86270||1fp|vs||dt
+Chambres d'hôtes Le Pigeonnier|mh|||Chambres d'hôtes 1 rue Saint-Louis|86270||1g1|vs||dt
+La Marjolaine|mh|||La Marjolaine 35 Route de Vicq|86270||1d5|yw||dt
+Chambre Cosy|mh|||1 Chemin de Voiret Le Voiret|86270||1am|p1||dt

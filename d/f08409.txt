@@ -1,5 +1,16 @@
 @f08409|49.5|4.8|fr|Sedan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Château Fort de Sedan|h|4|52|PORTE DES PRINCES|08200|||
 Hôtel Kyriad Sedan|h|3|47|Parc de Frénois, lieu-dit le Moulin|08200|||
-Hôtel le Saint-Michel|h|2|43|3 RUE SAINT-MICHEL|08200||1k6|14r
+Hôtel le Saint-Michel|h|2|43|3 RUE SAINT-MICHEL|08200||1k6|14r|
 Hôtel Inn Design Sedan|h|2|38|89-91 avenue de la Marne|08200||1ir|wv
+Hôtel "Inn Design"|h|2||89, av. de la Marne|08200||1i7|ux||dt
+Hôtel "Le Château Fort"|h|4||Porte des Princes|08200||1k6|15i||dt
+Restaurant "La Principauté"|h|||Porte des Princes|08200||1ju|145||dt
+Chambre d'hôtes - Un week-end en Ardenne|mh|||33, rue des Fausses Braies|08200||1iv|151||dt
+Hôtel "Kyriad" Sedan|h|3||1, allée du Château Titeux - Lieu dit Le Moulin|08200||1hm|ta||dt
+Gîte - La Citadine|mh|2||Avenue du Général Margueritte|08200||1lf|12h||dt
+Villa Notre Dame - Maison de campagne|mh|||22 Boulevard des Grands Jardins|08200||1ki|13t||dt
+La Suite Notre Dame - Chambre Eléonore Catherine de Bergh|mh|||7, rue des Francs Bourgeois|08200||1k1|14h||dt
+La Suite Notre Dame - Chambre Frédéric Maurice de la Tour d'Auvergne|mh|||7, rue des Francs Bourgeois|08200||1k1|14h||dt
+Aire de Camping Car de Sedan - Camping Car Park|cp|||Boulevard Fabert|08200||1ju|12i||dt

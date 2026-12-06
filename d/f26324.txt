@@ -1,6 +1,11 @@
 @f26324|44.2|4.6|fr|Saint-Paul-Trois-Châteaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Saint Paul Trois Châteaux|h|3|78|46 IMPASSE DU BOUQUET|26130||13y|163
-Boutique Hôtel Victoria|h|3|35|15 place de l'Esplan|26130||157|1az
+Boutique Hôtel Victoria|h|3|35|15 place de l'Esplan|26130||157|1az|
 Hotel Villa Augusta|h|4|23|14, rue du Serre Blanc|26130||14c|1ab
 Payan - Champier|mh||||26130||157|1au|o
 Camping de la Colline|cp|3||31 Rue du Serre Blanc|26130||138|1ad|m
+Hôtel Villa Augusta|h|4||14 rue du Serre Blanc|26130||15k|1a7||dt
+Hôtel Ibis Saint-Paul-Trois-Châteaux|h|3||Parc d'activité Drôme Sud Provence 46 impasse du Bouquet|26130||18y|131||dt
+Lycée Drôme Provençale|ac|||17 rue du Serre blanc 25 Le courreau|26130||14w|1ai||dt
+Le Mas les Echelettes|mh|||Les Echelettes 716, Chemin du Chameau|26130||150|1gz||dt

@@ -1,7 +1,12 @@
 @f44190|47.1|-1.6|fr|Saint-Sébastien-sur-Loire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Nantes Est|h|1|71|1 AVENUE JULES VERNE|44230||uw|vf
-Hôtel B&B Nantes Reze Saint-Sebastien|h|2|70|10 bis avenue Jules Verne|44230||us|vg
-Hôtel Campanile Nantes Est Saint-Sébastien-Sur-Loire|h|3|50|Avenue Jules Verne|44230||us|vg
+Hôtel B&B Nantes Reze Saint-Sebastien|h|2|70|10 bis avenue Jules Verne|44230||us|vg|
+Hôtel Campanile Nantes Est Saint-Sébastien-Sur-Loire|h|3|50|Avenue Jules Verne|44230||us|vg|
 B&B Hôtel|h|2||Avenue Jules Verne|44230||ut|vn|o
 Gîte Au Détour des pas Enchantés|mh|||Rue du Genétay 41|44230||up|sk|o
 Manoir de la Plume|mh||||44230||qb|qc|o
+L'Echappée Belle|mh|||41 rue du Génétay|44230||ul|sq||dt
+CENTRE SPORTIF REGIONAL DE LA LIGUE DE FOOTBALL DES PAYS DE LA LOIRE|ac|||170 bd des Pas Enchantés|44230||uw|tf||dt
+LE RESTAURANT CAMPANILE|h|||1B Avenue Jules Verne|44230||uv|vg||dt
+La Maison des tortues|mh|||54 rue Maurice Daniel|44230||sz|oq||dt

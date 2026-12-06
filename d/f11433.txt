@@ -1,3 +1,5 @@
 @f11433|43.2|2.3|fr|Villeneuve-Minervois
-Auberge de la Clamoux|mh||||11160||w6|192|o
-Gîte le Bouis|ch|||Avenue du Jeu de Mail 15|11160||w3|196|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de la Clamoux|ap|1|||11160||w6|192|o
+Gîte le Bouis|ch|3||Avenue du Jeu de Mail 15|11160||w3|196|mo
+LA DEMEURE DU PAREUR|mh|||12 avenue de la Clamoux|11160||w0|18r||dt

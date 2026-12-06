@@ -1,4 +1,5 @@
 @f50041|49.5|-2.1|fr|La Hague
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Cap|h|2|12|63 rue de l'Église|50440||1mi|1am
 Hôtel Restaurant le Landemer|h|3|9|2 rue des Douanes|50460||1ch|2tu
 Le Moulinet|h||11||50440||1ab|1kq|o
@@ -18,3 +19,25 @@ Gîte le Hameau Samson|ch|||Hameau Samson rue Canurie 1|50440||198|2ds|mo
 Maison d'hôtes (nom non renseigné)|mh||||50440||1kp|1z8|mo
 Maison d'hôtes (nom non renseigné)|mh|||Chemin des queves 21|50440||vf|25s|mo
 Maison d'hôtes (nom non renseigné)|mh||||50440||1mx|1be|mo
+Gîte de groupe G44441 > Les Gravelots - Ophrys|ac|||Village Les Gravelots BIVILLE|50440||v6|258||dt
+Gîte de groupe G44442 > Les Gravelots - L' Ammobium|ac|||Village Les Gravelots BIVILLE|50440||v6|258||dt
+Hôtel du Cap|h|2||63 rue de l'Eglise AUDERVILLE|50440||1mm|1ad||dt
+Gîte de groupe G4442 > Cotis Capel|ac|||URVILLE-NACQUEVILLE 250 rue Saint-Martin|50460||1ci|2qo||dt
+Gîtes de France G333219 : Rêve Capel|mh|||URVILLE-NACQUEVILLE 17 Hameau Capel|50460||1ci|2oy||dt
+Le Tourp, Maison de la Hague|ac|||OMONVILLE-LA-ROGUE|50440||1g4|20y||dt
+Gîte d'étape du Centre d'Accueil Thomas Hélye|ac|||1 rue Thomas Helye BIVILLE|50440||vp|24t||dt
+Camping Municipal La Devise|cp|||VAUVILLE 1 rue de la Grande Vallée|50440||112|1xl||dt
+Chambres d'Hôtes > Amy's BnB|mh|||JOBOURG 12 chemin des Landes aux Loups|50440||1e1|1i6||dt
+Chambre d'Hôtes > L'Embéllie|mh|||URVILLE-NACQUEVILLE 315 avenue de la Plage|50460||1cz|2st||dt
+Chambres d'hôtes > La Jonquière|mh|||OMONVILLE-LA-ROGUE 39 Rue de la Jonquière|50440||1mo|1yk||dt
+L’Auberge du Cotentin|h|||12 route de Beaumont SAINTE-CROIX-HAGUE Lieu-dit “Le Petit Bacchus”|50440||13z|2k3||dt
+Chambres d'Hôtes > La Volière|mh|||JOBOURG 18 bis hameau Merquetot|50440||1fu|1ea||dt
+Chambres d'hôtes > Au Bout du Monde|mh|||67 rue de l'Eglise Saint-Gilles AUDERVILLE|50440||1mm|1am||dt
+Chambres d'hôtes > La petite Irlande|mh|||AUDERVILLE 72 rue de l’Église Saint Gilles|50440||1ms|1ap||dt
+Chambres d'Hôtes > Domaine du Mont Roulet - Au Gré du Vent, Au Fil de l'Eau, Au Grand Large|mh|||AUDERVILLE 18 rue du Grand Doué|50440||1mx|1bg||dt
+Auberge des Goubelins|h|||Manoir du Tourp OMONVILLE-LA-ROGUE Route des Caps - D45|50440||1g4|212||dt
+Chambres d'hôtes > Les Petites Centaurées|mh|||VAUVILLE 1 route du Vinnebus|50440||109|26w||dt
+Maison Familiale Rurale|vv|||URVILLE-NACQUEVILLE 6 allée Saint-Martin|50460||1cr|2qv||dt
+Chambres d'hôtes > Château de Vauville|mh|||VAUVILLE 2 Le Moitier|50440||11w|1z4||dt
+Chambre d'hôtes > La Bélangerie|mh|||ACQUEVILLE 48 Route des Héleines|50440||vj|2mn||dt
+Camping Les Dunes du Cotentin|cp|||426 route du Fort URVILLE NACQUEVILLE|50460||1db|2wl||dt

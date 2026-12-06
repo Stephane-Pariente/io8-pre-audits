@@ -1,9 +1,10 @@
 @f22343|48.6|-3.7|fr|Trébeurden
-Hôtel Ti Al Lannec|h|4|33|14 allée de Mezo Guen|22560||1b4|xq
-Hôtel Pavillon de la Plage|h|3|20|2 rue Pors Termen|22560||1cc|wl
-Hôtel le Manoir de Lan Kerellec|h|4|18|Allée centrale de Lan Kerellec|22560||1d8|we
-Hôtel le Toëno|h|3|17|56 Corniche de Goas Treiz|22560||1ft|yc
-Hôtel "la Maison"|h|2|10|18 Corniche Goas Treiz|22560||1ct|xq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Ti Al Lannec|h|4|33|14 allée de Mezo Guen|22560||1b4|xq|
+Hôtel Pavillon de la Plage|h|3|20|2 rue Pors Termen|22560||1cc|wl|
+Hôtel le Manoir de Lan Kerellec|h|4|18|Allée centrale de Lan Kerellec|22560||1d8|we|
+Hôtel le Toëno|h|3|17|56 Corniche de Goas Treiz|22560||1ft|yc|
+Hôtel "la Maison"|h|2|10|18 Corniche Goas Treiz|22560||1ct|xq|
 Auberge de jeunesse Trébeurden|ah|||60|22560||1g2|yh|o
 L'Écume de Mer|h|1|||22560||1cn|xs|o
 Le Relais du Manoir|mh||||22560||1dr|zo|o
@@ -13,3 +14,8 @@ Camping de Kerdual|cp|3||Plage de Pors Mabo|22560||19h|11n|m
 Camping l'Espérance|cp|3||Rue de keralegan|22560||1gl|141|m
 Gites de Milliau|ch||||22560||1b2|sk|mo
 Maison d'hôtes (nom non renseigné)|mh||||22560||18f|12b|mo
+Camping de Kerdual|cp|3||Chemin de Parc Ar C'han Plage de Pors-Mabo|22560||18j|126||dt
+Camping L'Espérance|cp|3||Penvern 82 corniche de Goas Treiz|22560||1h4|13g||dt
+Agnès Curti|mh|||21 bis rue de Kerwenet|22560||1bh|yo||dt
+Françoise Le Guillouzic|mh|||19 bis rue de Kerwenet|22560||1bo|yo||dt
+Maison Ciaran|mh|||136 Rue de Kerariou|22560||1fr|105||dt

@@ -1,3 +1,5 @@
 @f07247|44.4|4.4|fr|Saint-Jean-le-Centenier
-Hôtel le Mas de Mon Père|h|3|13|305 chemin de Béchon|07580||1dg|yc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mas de Mon Père|h|3|13|305 chemin de Béchon|07580||1dg|yc|
 Camping les Arches|cp|4||Lieu-dit le Cluzel|07580||1gv|13d|m
+Camping Les Arches|cp|4||600 Route de Mirabel|07580||1g5|yx||dt

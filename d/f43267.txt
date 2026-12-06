@@ -1,8 +1,10 @@
 @f43267|45.0|3.8|fr|Vorey
-Hôtel Auberge les Rives de L Arzon|h|3|10|1 AVENUE PIERRE CHABANNES|43800||1fc|u0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge les Rives de L Arzon|h|3|10|1 AVENUE PIERRE CHABANNES|43800||1fc|u0|
 Hôtel des Voyageurs|h||||43800||1f6|u5|o
 Camping les Moulettes|cp|4||5 chemin des Félines|43800||1fr|tk|m
 Chalet (nom non renseigné)|ch||||43800||1jw|18i|mo
 Clos Moulin Auvergne|ch||||43800||1g2|wa|mo
 Gîte d’étape communal|ch|||Rue du 11 novembre|43800||1fu|tu|mo
 Village Vacances Olydea Vorey-Sur-Arzon|vv|3||30 Rue du clos moulin|43800||1g1|vm|m
+Camping Domaine le Pra de Mars|cp|3||Le Chambon de Vorey|43800||1ke|13u||dt

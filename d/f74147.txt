@@ -1,4 +1,5 @@
 @f74147|45.6|6.1|fr|Lathuile
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte de Pontgibaud|mh||||74210||1e1|ry|o
 Camping Lo Velâjo|cp|4||70 route du bout du lac|74210||1ej|st|m
 Camping l'Idéal|cp|4||715 route de chaparon|74210||1i7|te|m
@@ -7,3 +8,5 @@ Camping le Petit Lac|cp|3||1430 route du Bout du Lac|74210||1h3|vg|m
 Camping le Verger Fleuri|cp|2||70 route du bout du lac|74210||1ej|st|m
 Camping les Fontaines|cp|4||1295 route de chaparon|74210||1jo|t3|m
 Le Gîte de Chaparon|ap|||Route de Chaparon 1551|74210||1jp|t2|mo
+Camping Le petit lac|cp|3||1430 route du Bout du Lac|74210||1fm|uh||dt
+Camping La Ferme|cp|4||1170 route de Chaparon|74210||1iu|tb||dt

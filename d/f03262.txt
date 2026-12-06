@@ -1,8 +1,11 @@
 @f03262|46.2|2.4|fr|Saint-Victor
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Montluçon Saint-Victor|h|2|64|1 rue André Citroën, Zone de La Loue|03410||1dd|1gs
-Ace Hôtel Montlucon|h|3|54|RUE ANDRE CITROEN ZONE DE LA LOUE|03410||1dd|1gs
+Ace Hôtel Montlucon|h|3|54|RUE ANDRE CITROEN ZONE DE LA LOUE|03410||1dd|1gs|
 Hôtel Campanile Montluçon Saint-Victor|h|3|50|5 RUE DU COMMERCE|03410||1em|1og
-Hôtel Kyriad Montluçon - Saint-Victor|h|3|41|2 rue du commerce|03410||1ex|1o5
-Hôtel le Jardin Délice|h|3|23|6 ROUTE DE PARIS|03410||1le|1mh
+Hôtel Kyriad Montluçon - Saint-Victor|h|3|41|2 rue du commerce|03410||1ex|1o5|
+Hôtel le Jardin Délice|h|3|23|6 ROUTE DE PARIS|03410||1le|1mh|
 Hôtel Campanille|mo||||03410||1em|1oc|o
-Hôtel Première classe|mh||||03410||1ei|1or|o
+Hôtel Première classe|h||||03410||1ei|1or|o
+Hôtel B&B Montluçon Saint-Victor|h|2||1 rue André Citroën 1, Rue André Citroën|03410||1dh|1fu||dt
+Hôtel-Restaurant Campanile|h|3||5 Rue du Commerce|03410||1ej|1od||dt

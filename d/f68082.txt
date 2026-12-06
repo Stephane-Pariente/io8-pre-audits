@@ -1,5 +1,6 @@
 @f68082|47.7|7.2|fr|Ensisheim
-Hôtel Domaine du Moulin|h|4|69|44 Rue de la première armée|68190||1a2|15s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine du Moulin|h|4|69|44 Rue de la première armée|68190||1a2|15s|
 Hôtel Restaurant la Couronne|h|4|16|47 rue de la 1ère armée Française|68190||19w|16f
 L'Orchidée|h|4||Rue de la 1re Armée Française 47|68190||19u|16e|o
-Les Rives des Habsbourg|mh||||68190||19s|17z|o
+Les Rives des Habsbourg|ap|4|||68190||19s|17z|o

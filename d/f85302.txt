@@ -1,21 +1,22 @@
 @f85302|46.8|-1.1|fr|Chanverrie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Petite Auberge|h|2|43|Lieu-dit Bel Air|85500||102|v1
-Résidence le Relais du Château Boisniard|rt|3|26|Le Boisniard|85500||z8|133
+Résidence le Relais du Château Boisniard|rt|3|26|Le Boisniard|85500||z8|133|
 Hôtel le Château Boisniard|h|3|17|Le Boisniard|85500||z8|133
 Gîte Au fil des saisons|mh||7||85500||zr|16e|o
-Chambres d'hôtes de la Belle du Fou|mh||5|Rue François Nicolas 3|85500||xv|11h|o
+Chambres d'hôtes de la Belle du Fou|h||5|Rue François Nicolas 3|85500||xv|11h|o
 La Maison Madame|mh||5||85500||y9|13z|o
 Le Cerisier|mh||5||85130||zp|109|o
 Chambres d'hôtes La Loupiote|mh||3||85500||xy|11r|o
 Chambres d'hôtes d'Aurore|mh||3||85130||uq|153|o
-Gare de Chambretaud|mh||3||85500||vr|15k|o
-Gîte L'Atelier du Tailleur|mh||3||85500||xr|114|o
-Gîte La Seraphina|mh||2||85500||yj|10o|o
+Gare de Chambretaud|ap||3||85500||vr|15k|o
+Gîte L'Atelier du Tailleur|ap||3||85500||xr|114|o
+Gîte La Seraphina|ap||2||85500||yj|10o|o
 Le Grenier de Sofy|mh||2||85500||xt|11i|o
 Chalet des Agapes|mh||||85500||yn|10b|o
 Chambres d'hôtes La Volière|mh||||85500||y6|12c|o
 Chambres d'hôtes et Gîte Le Hangar 85|mh||||85130||wn|176|o
-Gîte de la Mariée|mh||||85500||xy|10z|o
+Gîte de la Mariée|ap||||85500||xy|10z|o
 Hôtel Les Archers|h||||85500||zz|v3|o
 La Valise sur le Muret|mh||||85500||yl|127|o
 Maison des Tilleuls|mh||||85500||yn|10c|o
@@ -28,3 +29,17 @@ Maison d'hôtes (nom non renseigné)|mh||||85500||y4|13n|mo
 Maison d'hôtes (nom non renseigné)|mh||||85500||xm|10t|mo
 Maison d'hôtes (nom non renseigné)|mh||||85130||ry|10b|mo
 Maison d'hôtes (nom non renseigné)|mh||||85130||wt|to|mo
+Hôtel La Verriaire - Restaurant Jeanne|h|||1 rue Louis Pasteur La Verrie Site du Vendéopôle - sortie 28/A87|85130||195|sn||dt
+Camping la Ferme des Coûts|cp|||Chambretaud Les Coûts|85500||ro|ys||dt
+AU PRÉ DU PUY - CHAMBRES D'HOTES|mh|||Chambretaud 4 Lieu-dit La Palardière|85500||ym|115||dt
+CHAMBRES D'HÔTES BROCHARD ALAIN ET SYLVIE|mh|||8  Le Chiron de La Roche|85130||166|x5||dt
+CHAMBRE LA LINOTTE|mh|||8 Rue de la Longère|85500||xx|143||dt
+Hôtel La Petite Auberge|h|||Chambretaud RD 160 - bel air|85500||lw|jw||dt
+Les chambres d’hôtes du vallon|mh|||CHAMBRETAUD 18, rue du vallon|85500||lw|jw||dt
+LE VERRIE COSY|mh|||1 rue de la Paix La Verrie|85130||18s|t0||dt
+Chambres d'hôtes Le Cerisier|mh|||Le Cerisier CHAMBRETAUD|85500||zh|10n||dt
+MANON GIRARDEAU|mh|||3 Impasse des Tilleuls|85500||yn|126||dt
+CHAMBRE D'HÔTES DU VALLON - CHAMBRE DUO|mh|||Chambretaud 18 rue du Vallon|85500||yl|11f||dt
+BUREAU ELODIE|mh|||Les Murs|85130||1cq|yg||dt
+Camping Au Bois du Cé|cp|||Chambretaud Route du Puy du Fou|85500||vn|15q||dt
+Cabane Insolite du Boisniard|h|||Chambretaud Le Boisniard|85500||zh|13a||dt

@@ -1,3 +1,8 @@
 @f44212|47.0|-1.4|fr|Vallet
-Hôtel Clair de Lie|h|2|21|45 rue Saint-Vincent|44330||18x|z0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Clair de Lie|h|2|21|45 rue Saint-Vincent|44330||18x|z0|
 Hôtel Donquichotte|h|2|12|35 route de clisson|44330||182|100
+Hôtel le Don Quichotte|h|2||35 route de Clisson|44330||182|zs||dt
+Gîte de groupe Jardin Cléray|ac|||120 Le Cléray|44330||16s|18k||dt
+Chambre d'hôtes La Grange du Cléray|mh|||Le Cléray|44330||18q|10h||dt
+Chambre au Milieu des Vignes|mh|||14 la Pouinière|44330||18v|1ih||dt

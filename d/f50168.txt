@@ -1,3 +1,8 @@
 @f50168|48.5|-1.4|fr|Ducey-Les Chéris
-Best Western Hôtel le Moulin de Ducey|h|3|28|1 grande rue|50220||x4|t1
-Hôtel Auberge de la Sélune|h|3|20|2 rue Saint-Germain|50220||x9|t9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel le Moulin de Ducey|h|3|28|1 grande rue|50220||x4|t1|
+Hôtel Auberge de la Sélune|h|3|20|2 rue Saint-Germain|50220||x9|t9|
+Gîtes de France G333115 : La Rose de Ducey|mh|||14 rue des Chéris|50220||x8|ud||dt
+Chambres d'hôtes > L'Autre Rivière|mh|||6 La Rivière|50220||vi|rs||dt
+Camping municipal de Ducey-les-Chéris > La Sélune|cp|||rue de Boishue|50220||wf|th||dt
+Gîtes de France G33377 : Maison Bailly|mh||||50220||vv|tf||dt

@@ -1,66 +1,73 @@
 @f21231|47.2|4.9|fr|Dijon
-Hôtel Holiday Inn Toison d'Or|h|4|138|1 place Marie de Bourgogne|21000||176|169
-Hôtel ibis Dijon Centre Clémenceau|h|3|136|2 avenue de Marbotte|21000||zu|165
-Hôtel ibis Dijon Gare|h|3|128|15 A Avenue Albert 1er|21000||y0|yf
-Hôtel Mercure Dijon Centre Clémenceau|h|4|123|22 boulevard de la Marne|21000||zk|164
-Hôtel Mama Shelter Dijon|h|4|120|8 Rue Docteur Maret|21000||xz|11b
-Résidence Aparthotel Adagio Access Dijon République|rt|3|106|33 rue de Mulhouse|21000||yw|15h
-Nomad Hôtel Dijon|h|3|105|30 rue des Perrières|21000||yl|zg
-Residhome Dijon Cite des Vignes|rt|3|104|1 Avenue de L'Ouche|21000||wx|zn
-Hôtel Ethic Étapes Dijon Cri|h|1|101|1 avenue Champollion|21000||11t|18w
-B&B Hôtel Dijon Valmy Toison d'Or|h|3|100|19 bis Avenue Françoise Giroud|21000||18e|16z
-Hôtel Aloft Dijon|h|4|94|8 Place Grangier|21000||yb|123
-Hôtel Campanile Dijon Clemenceau|h|3|90|16 avenue Raymond Poincaré|21000||zr|188
-Hôtel ibis Styles Dijon Central|h|3|89|3 place Grangier|21000||y6|12b
-Grand Hôtel la Cloche|h|5|88|14 place Darcy|21000||ya|115
-Hôtel Kyriad Dijon Est Mirande|h|3|86|12/14 rue Pierre De Coubertin|21000||v1|1e6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Holiday Inn Toison d'Or|h|4|138|1 place Marie de Bourgogne|21000||176|169|
+Hôtel ibis Dijon Centre Clémenceau|h|3|136|2 avenue de Marbotte|21000||zu|165|
+Hôtel ibis Dijon Gare|h|3|128|15 A Avenue Albert 1er|21000||y0|yf|
+Hôtel Mercure Dijon Centre Clémenceau|h|4|123|22 boulevard de la Marne|21000||zk|164|
+Hôtel Mama Shelter Dijon|h|4|120|8 Rue Docteur Maret|21000||xz|11b|
+Résidence Aparthotel Adagio Access Dijon République|rt|3|106|33 rue de Mulhouse|21000||yw|15h|
+Nomad Hôtel Dijon|h|3|105|30 rue des Perrières|21000||yl|zg|
+Residhome Dijon Cite des Vignes|rt|3|104|1 Avenue de L'Ouche|21000||wx|zn|
+Hôtel Ethic Étapes Dijon Cri|h|1|101|1 avenue Champollion|21000||11t|18w|
+B&B Hôtel Dijon Valmy Toison d'Or|h|3|100|19 bis Avenue Françoise Giroud|21000||18e|16z|
+Hôtel Aloft Dijon|h|4|94|8 Place Grangier|21000||yb|123|
+Hôtel Campanile Dijon Clemenceau|h|3|90|16 avenue Raymond Poincaré|21000||zr|188|
+Hôtel ibis Styles Dijon Central|h|3|89|3 place Grangier|21000||y6|12b|
+Grand Hôtel la Cloche|h|5|88|14 place Darcy|21000||ya|115|
+Hôtel Kyriad Dijon Est Mirande|h|3|86|12/14 rue Pierre De Coubertin|21000||v1|1e6|
 Prime Dijon Centre - Gare|h|3|83|15/17 avenue maréchal foch|21000||y9|100
-Hôtel Kyriad Dijon Gare|h|3|80|7-9 rue du Docteur Albert Rémy|21000||y3|104
+Hôtel Kyriad Dijon Gare|h|3|80|7-9 rue du Docteur Albert Rémy|21000||y3|104|
 Hôtel F1 Dijon Nord|h|1|78|3 rue des ardennes|21000||161|1az
-Hôtel ibis Styles Dijon Nord Valmy|h|4|75|Impasse Aux Charmes d'Asnières|21000||18q|15g
-Résidence Odalys Appart'hôtel City les Cordeliers Dijon|rt|4|74|5 rue Turgot|21000||wr|12w
-Hôtel Océania le Jura|h|4|73|14 avenue Maréchal Foch|21000||yc|107
-Hôtel Première Classe Dijon Nord Zénith|h|1|71|6 rue des Ardennes|21000||163|1az
+Hôtel ibis Styles Dijon Nord Valmy|h|4|75|Impasse Aux Charmes d'Asnières|21000||18q|15g|
+Résidence Odalys Appart'hôtel City les Cordeliers Dijon|rt|4|74|5 rue Turgot|21000||wr|12w|
+Hôtel Océania le Jura|h|4|73|14 avenue Maréchal Foch|21000||yc|107|
+Hôtel Première Classe Dijon Nord Zénith|h|1|71|6 rue des Ardennes|21000||163|1az|
 Hôtel B&B Dijon Nord|h|2|69|1 rue des Ardennes|21000||15z|1b3
-Hôtel B&B Dijon Centre|h|2|60|5 rue du Château|21000||y5|121
-Hôtel Kyriad Direct Dijon Nord|h|2|59|4 rue des ardennes|21000||161|1b2
-Résidence City Loft|rt|3|52|96 rue des Godrans|21000||y2|12e
+Hôtel B&B Dijon Centre|h|2|60|5 rue du Château|21000||y5|121|
+Hôtel Kyriad Direct Dijon Nord|h|2|59|4 rue des ardennes|21000||161|1b2|
+Résidence City Loft|rt|3|52|96 rue des Godrans|21000||y2|12e|
 Hôtel Campanile Dijon Nord Toison d'Or|h|3|50|Parc technologique de la Toison d'Or|21000||10i|yp
-Hôtel des Ducs|h|3|50|5 rue Lammonoye|21000||xu|13w
+Hôtel des Ducs|h|3|50|5 rue Lammonoye|21000||xu|13w|
 Fasthotel Dijon Nord|h|2|48|1 RUE DU BAILLY|21000||15h|1ca
-Hôtel Montchapet|h|2|42|26 rue Jacques Cellerier|21000||zc|111
-Hôtel Vertigo|h|4|42|3 rue Devosge|21000||yh|11a
-Hôtel Maison Philippe le Bon|h|4|40|18 Rue Sainte Anne|21000||ww|12c
-Hôtel de Paris|h|2|37|9 Avenue du Maréchal Foch|21000||ya|106
-Hôtel des Halles|h|3|37|8 Rue Montigny|21000||yw|121
-Hôtel du Parc de la Colombière|h|3|33|49 cours du parc|21000||sg|15l
+Hôtel Montchapet|h|2|42|26 rue Jacques Cellerier|21000||zc|111|
+Hôtel Vertigo|h|4|42|3 rue Devosge|21000||yh|11a|
+Hôtel Maison Philippe le Bon|h|4|40|18 Rue Sainte Anne|21000||ww|12c|
+Hôtel de Paris|h|2|37|9 Avenue du Maréchal Foch|21000||ya|106|
+Hôtel des Halles|h|3|37|8 Rue Montigny|21000||yw|121|
+Hôtel du Parc de la Colombière|h|3|33|49 cours du parc|21000||sg|15l|
 Hôtel Kyriad Prestige Dijon Centre|h|4|30|20 avenue du Maréchal Foch|21000||yc|103
-Hostellerie du Chapeau Rouge|h|4|28|5 rue Michelet|21000||xo|11p
-Hotel Darcy Dijon Centre|h|4|27|Place Darcy|21000||ya|115
-Hôtel Wilson|h|3|27|1 Rue de Longvic|21000||w6|143
-Résidence l'Aparthotel|rt|3|26|4 rue audra|21000||yx|11k
-Hôtel le Jacquemart|h|3|25|32 rue verrerie|21000||yc|13v
-Hôtel Victor Hugo|h|2|23|23 Rue des Fleurs|21000||z5|116
-Hôtel République|h|2|22|3 rue du Nord|21000||yx|148
+Hostellerie du Chapeau Rouge|h|4|28|5 rue Michelet|21000||xo|11p|
+Hotel Darcy Dijon Centre|h|4|27|Place Darcy|21000||ya|115|
+Hôtel Wilson|h|3|27|1 Rue de Longvic|21000||w6|143|
+Résidence l'Aparthotel|rt|3|26|4 rue audra|21000||yx|11k|
+Hôtel le Jacquemart|h|3|25|32 rue verrerie|21000||yc|13v|
+Hôtel Victor Hugo|h|2|23|23 Rue des Fleurs|21000||z5|116|
+Hôtel République|h|2|22|3 rue du Nord|21000||yx|148|
 Hôtel le Chambellan|h|2|21|92 rue vannerie|21000||xt|14c
-Mustard Hostel|ac||19|64 rue Monge|21000||x2|11b
+Mustard Hostel|ac||19|64 rue Monge|21000||x2|11b|
 Résidence Orfea Dijon|h||92|Cour de la Gare Pierre Semard 35|21000||yc|z3|o
 Academy's Loft|h||||21000||wx|115|o
 B&B Hôtel|h|||Rue des Ardennes 1|21000||15w|1az|o
-Best Western|h||||21000||yc|101|o
-Campanile|h||||21000||y9|101|o
-Campanile|h||||21000||17d|14d|o
+Best Western|h|4|||21000||yc|101|o
+Campanile|h|3|||21000||y9|101|o
+Campanile|h|3|||21000||17d|14d|o
 Gîte Amazonia Dijon|h||||21000||105|17g|o
 Hilton|h||||21000||wd|106|o
 Hôtel Chateaubriand|h||||21000||ya|10b|o
 Hôtel Lamartine|h||||21000||xm|12v|o
-Hôtel Thurot|h||||21000||z6|zm|o
+Hôtel Thurot|h|2|||21000||z6|zm|o
 Hôtel des Allées|h|2|||21000||us|14m|o
 Hôtel du Palais|h||||21000||x7|13k|o
 Hôtel du Stade|h||||21000||xt|16k|o
 Maison Rinette|mh||||21000||xd|11h|o
 Camping du Lac Kir|cp|1||3 Boulevard Chamoine Kir|21000||xr|us|m
 Entre Port et Canal|ap|2|||21000||v7|xo|mo
-Gîte Bons Amis|ch|||Rue des Bons Amis 6|21000||v9|169|mo
+Gîte Bons Amis|ch|2||Rue des Bons Amis 6|21000||v9|169|mo
 Hôtel (nom non renseigné)|h||||21000||15k|1c4|mo
 Le Mans'Art|ch|||Boulevard Mansart 69|21000||um|188|mo
+Apparteo Dijon|h|||1 Boulevard de la Fontaine des Suisses|21000||xh|17w||dt
+La Bergerie - Domaine de la Jeanne|vv|||Route de Corcelles-les-Monts|21000||sk|mk||dt
+Résidence des Ducs|h|||3 rue du Palais|21000||xj|13d||dt
+Le Jardin des Ecureuils|mh|||7 Chem. de la Carrière|21000||yv|wb||dt
+La Cour Berbisey|mh|||31, rue Berbisey|21000||wv|11y||dt
+Résidence Montana|h|||3 Rue du 5ème Régiment des Tirailleurs|21000||ye|12i||dt

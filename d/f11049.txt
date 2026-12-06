@@ -1,5 +1,7 @@
 @f11049|43.1|2.0|fr|Bram
-Logis Hôtel Restaurant  le Clos Saint Loup|h|2|12|69 avenue du Razès|11150||11i|x0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Logis Hôtel Restaurant  le Clos Saint Loup|h|2|12|69 avenue du Razès|11150||11i|x0|
 Auberge Montplaisir|mo||||11150||18n|10j|o
-Domaine les Magasins|mh||||11150||170|z7|o
-Hôtel de la Prade|h||||11150||190|ve|o
+Domaine les Magasins|ap|4|||11150||170|z7|o
+Hôtel de la Prade|h|4|||11150||190|ve|o
+LE BOUILLON DU CLOS|h|||69 avenue du Razès|11150||11k|x0||dt

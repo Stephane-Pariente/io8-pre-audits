@@ -1,4 +1,9 @@
 @f47312|44.3|0.9|fr|Tournon-d'Agenais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Voyageurs|h|3|8|ROUTE DE CAHORS|47370||s4|t4
 Chala|ap|||Chemin de Lespaze 701|47370||m3|pp|mo
 Camping le Domaine de Ullule|cp|4||Lieu-dit Pont Ramio|47370||||m
+Les Voyageurs|h|||186 place du 3 juillet 1944|47370||sa|r1||dt
+Domaine de Ullule|cp|4||340 Route de Libos|47370||ua|qa||dt
+Le Beffroi|h|||Place de l'Hôtel de Ville|47370||rs|qh||dt
+Résidence Foyer Croix Daniel|ac|||Centre Communal d'Action Sociale 174 rue du bouclier|47370||sn|rc||dt

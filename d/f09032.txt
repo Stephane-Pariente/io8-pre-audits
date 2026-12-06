@@ -1,16 +1,17 @@
 @f09032|42.6|1.7|fr|Ax-les-Thermes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Chalets d'Ax|rt|3|73|Route Nationale 20, Route d'Andorre|09110|||
 Résidence Domaine de la Vallée d'Ax|rt|3|72|LE TOURBILLON|09110|||
-Résidence Goelia les Grands Ax|rt|3|59|Camp du Granou|09110||wz|120
-Hotel Mercure Ax-Les-Thermes|h|4|53|6 rue La Condamine|09110||xx|12t
-Résidence le Grand Tétras|rt|3|53|Promenade paul Salette|09110||xl|12p
+Résidence Goelia les Grands Ax|rt|3|59|Camp du Granou|09110||wz|120|
+Hotel Mercure Ax-Les-Thermes|h|4|53|6 rue La Condamine|09110||xx|12t|
+Résidence le Grand Tétras|rt|3|53|Promenade paul Salette|09110||xl|12p|
 Résidence Pierre & Vacances les Trois Domaines|rt|3|43|CAMP DE GRANOU|09110||wz|120
-Residence Goelia les Balcons d'Ax|rt|2|37|Bonascre|09110||s6|wa
+Residence Goelia les Balcons d'Ax|rt|2|37|Bonascre|09110||s6|wa|
 Hôtel Auzeraie|h|3|31|1 avenue Delcassé|09110||xl|12j
 Hôtel le Terminus|h|2|21|31 AVENUE Théophile Delcassé|09110||y3|11o
 Hôtel le Chalet|h|3|19|4 avenue Durandeau|09110||ww|12t
-Hôtel le Bellevue|h|2|16|10 AVENUE ADOLPHE AUTHIE|09110||xa|13g
-Hôtel le P'tit Montagnard|h|2|14|6 place Roussel|09110||xa|12a
+Hôtel le Bellevue|h|2|16|10 AVENUE ADOLPHE AUTHIE|09110||xa|13g|
+Hôtel le P'tit Montagnard|h|2|14|6 place Roussel|09110||xa|12a|
 Aurore Studio|mh||||09110||xj|126|o
 Le Breilh|h||||09110||xa|12q|o
 Le Grillon|h||||09110||ww|13e|o
@@ -21,3 +22,6 @@ La Terrasse Bleue|ap|3|||09110||xj|122|mo
 Les Balcons du Couloubret|ch||||09110||xp|12j|mo
 Meublé saisonnier|ap||||09110||wn|12h|mo
 Village de Vacances le Tarbesou|vv|4||Bonascre|09110||s6|wa|m
+Wellness Sport Camping Le Malazéou|cp|4||RN20 20|09110||vr|12m||dt
+Résidence de tourisme Vacancéole Les Chalets d'Ax|vv|||Chemin De L'Aouredou Route D'Andorre|09110||vp|12p||dt
+Résidence de tourisme Vacancéole Domaine de la Vallée d'Ax|vv|||RN20 Le Tourbillon|09110||tc|13c||dt

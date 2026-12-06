@@ -1,5 +1,11 @@
 @f80001|49.9|1.7|fr|Abbeville
-Hôtel Mercure Abbeville|h|4|72|19 place du pilori|80100||1lr|11n
-Hôtel ibis Abbeville|h|3|65|234 route d'Amiens|80100||1j5|190
-Au Jardin des Deux Ponts|mh|||Rue Jean Jaurès 12|80100||1kn|zb|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Abbeville|h|4|72|19 place du pilori|80100||1lr|11n|
+Hôtel ibis Abbeville|h|3|65|234 route d'Amiens|80100||1j5|190|
+Au Jardin des Deux Ponts|ap|2||Rue Jean Jaurès 12|80100||1kn|zb|o
 Le grand hôtel de la gare|h|||Avenue de la Gare 21|80100||1kb|yt|o
+La table d'Abbeville|h|||19, place du Pilori Entrée Hôtel Mercure|80100||1lp|11l||dt
+Ibis ABBEVILLE|h|3||234, route d'Amiens|80100||1jz|17d||dt
+L'Aérodrome de la Baie de Somme|h|||1 rue Michel Doré - D1001|80100||1uj|yr||dt
+Maison de l'épousée|mh|||64 rue de l'Epousée|80100||1gn|13n||dt
+Mercure "Hôtel de France"|h|||19 place du Pilori|80100||1ls|11q||dt

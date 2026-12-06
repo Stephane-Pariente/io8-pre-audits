@@ -1,4 +1,7 @@
 @f10333|48.1|3.9|fr|Saint-André-les-Vergers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Ace Hôtel Troyes|h|3|57|89 route d’Auxerre|10120||1bf|16b
-Villa Hôtel|h|2|16|180 route d'Auxerre|10120||1ae|146
+Villa Hôtel|h|2|16|180 route d'Auxerre|10120||1ae|146|
 Le grès d'échenilly|mh|||Impasse du Comte 1|10120||1bk|120|o
+Ace Hôtel Troyes|h|3||89 route d'Auxerre|10120||1b2|16t||dt
+Ligue de l'Enseignement de l'Aube|vv|||15 avenue d’Echenilly|10120||1e4|14i||dt

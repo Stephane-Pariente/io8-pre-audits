@@ -1,12 +1,20 @@
 @f64189|43.2|-1.8|fr|Ciboure
-Résidence Pierre & Vacances la Villa Maldagora|rt|3|106|Avenue Françis Picherit|64500||1d7|131
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances la Villa Maldagora|rt|3|106|Avenue Françis Picherit|64500||1d7|131|
 Résidence Mer & Golf Soko-Eder Ciboure|rt|3|94|Rue Kattalin Aguirre|64500||1g0|vx
-Hôtel ibis Ciboure Saint Jean de Luz|h|3|72|13 Rue Georges Olascuaga|64500||1ey|11f
+Hôtel ibis Ciboure Saint Jean de Luz|h|3|72|13 Rue Georges Olascuaga|64500||1ey|11f|
 Hôtel ibis Budget Ciboure Saint Jean de Luz|h|2|52|13 Rue Georges Olascuagua|64500||1ey|11f
 Hôtel Agur Deneri|h|3|17|14 impasse Muskoa|64500||1g4|zn
-Hôtel la Caravelle|h|3|17|1 boulevard Pierre Benoit|64500||1g5|zy
+Hôtel la Caravelle|h|3|17|1 boulevard Pierre Benoit|64500||1g5|zy|
 Gain Eder|mh|||Boulevard de Bordagain 82|64500||1em|ye|o
 Le Cèdre Bleu|mh|||Avenue de l'Escale 19|64500||1fn|yl|o
 Villa Erresinolettean|mh|||Rue de la Tour 4|64500||1ey|yx|o
 Centre de vacances Léo Lagrange Borda Zahar|ch|||Rue Simone Menez 8|64500||1fu|zl|mo
-Residence Les Rives Des Socoa|ap|||Rue des Trois Couronnes 2|64500||1fk|va|mo
+Residence Les Rives Des Socoa|ap|3||Rue des Trois Couronnes 2|64500||1fk|va|mo
+Résidence Mer et Golf Soko Eder|vv|3||1 rue Achericillo|64500||1fe|vc||dt
+DORREPEAN|mh|||46 avenue des basques|64500||1f3|xy||dt
+Villa la Croix Basque|mh|||19 avenue des Pyrénées|64500||1dw|xp||dt
+Chambres d'hôtes Nere Ametza|mh|||33 Rue Pocalette|64500||1fv|10c||dt
+GARMENDIA (Mme Garmendia )|mh|||5 avenue Jean Baptiste Duhau|64500||1dz|122||dt
+CANTONIA|mh|||30 avenue de l'océan|64500||1fh|xv||dt
+Maison du littoral basque|vv|||2 chemin des Blocs|64500||1ha|vw||dt

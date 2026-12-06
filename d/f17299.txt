@@ -1,14 +1,15 @@
 @f17299|45.8|-1.1|fr|Rochefort
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Remparts|h|3|71|43 Avenue Camille Pelletan|17300||13m|12g
-Hôtel ibis Rochefort|h|3|66|1 rue Michel Bégon|17300||13k|12y
+Hôtel ibis Rochefort|h|3|66|1 rue Michel Bégon|17300||13k|12y|
 Hôtel ibis Budget Rochefort|h|2|60|ZONE DU BRILLOUET|17300||17q|y3
-Hôtel Mercure Rochefort la Corderie Royale|h|4|51|Rue Audebert|17300||13a|143
-Hôtel Inn Design Restaurant l'Escale Rochefort|h|2|38|ZONE DU BRILLOUET|17300||17q|y3
+Hôtel Mercure Rochefort la Corderie Royale|h|4|51|Rue Audebert|17300||13a|143|
+Hôtel Inn Design Restaurant l'Escale Rochefort|h|2|38|ZONE DU BRILLOUET|17300||17q|y3|
 Hôtel Caravelle|h|2|29|34 rue Jean Jaurès|17300||11u|133
-Hôtel de France|h|3|25|55 rue du Docteur Peltier|17300||128|11t
+Hôtel de France|h|3|25|55 rue du Docteur Peltier|17300||128|11t|
 Hôtel Lafayette|h|3|23|10 avenue lafayette|17300||11e|12x
-Hôtel Restaurant la Belle Poule|h|3|22|102 Avenue du 11 novembre 1918|17300||xi|11w
-The Originals Hôtel Roca Fortis|h|3|16|14 Rue de la république|17300||12t|12t
+Hôtel Restaurant la Belle Poule|h|3|22|102 Avenue du 11 novembre 1918|17300||xi|11w|
+The Originals Hôtel Roca Fortis|h|3|16|14 Rue de la république|17300||12t|12t|
 Auberge de Jeunesse|ah||||17300||z5|15o|o
 Hôtel du Palais|h|||Rue Antoine Chanzy 30|17300||137|12t|o
 L'esprit du 8|mh||||17300||12c|138|o
@@ -22,3 +23,8 @@ Camping le Bateau|cp|3||106 rue des pêcheurs d'Islande|17300||15l|tf|m
 La Médina|ch||||17300||uy|vy|mo
 Le GambettA'ppart|ap|3|||17300||12v|101|mo
 Terra-Crystal|ch|2|||17300||11q|13d|mo
+Hôtel La Fayette|h|3||10 avenue La Fayette|17300||11e|12x||dt
+Hôtel Restaurant Les Remparts|h|3||43 avenue Camille Pelletan|17300||13g|12b||dt
+Hôtel Ibis Budget|h|2||Le Brillouet Petite Grange|17300||187|xx||dt
+Résidence de L'Arsenal Royal|ac|||Quai aux Vivres|17300||13j|13p||dt
+Camping le Bateau|cp|3||106 rue des Pêcheurs d'Islande|17300||159|t3||dt

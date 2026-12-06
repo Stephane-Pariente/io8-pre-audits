@@ -1,5 +1,12 @@
 @f85003|46.6|-1.8|fr|Aizenay
-Château de la Marronnière|h||||85190||10k|1f3|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château de la Marronnière|mh||||85190||10k|1f3|o
 Hôtel-restaurant St Benoist|h|||35|85190||12h|1if|o
 Le Moiron|h|||Rue du Maréchal Foch 20|85190||12p|1gu|o
 Camping la Forêt|cp|4||1 rue de la Clairière|85190||11b|1m5|m
+La Forêt|cp|4||1 rue de la Clairière|85190||11b|1mo||dt
+Chambre familiale à La Ripodière|mh|||21  rue de la charpenterie|85190||12k|1fg||dt
+Chambre Moana|mh|||21  rue de la charpenterie|85190||12k|1fg||dt
+L'Escapade|mh|||8 La Groulière|85190||18z|172||dt
+La Sittelle|mh|||33 rue du Maréchal Leclerc|85190||12i|1ib||dt
+Camping Capkala|cp|||1, la Dubière|85190||13m|1tv||dt

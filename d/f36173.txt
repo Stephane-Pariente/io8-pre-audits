@@ -1,12 +1,15 @@
 @f36173|46.5|1.0|fr|Rosnay
-Domaine de la Crapaudine|mh||||36300||1jn|1nb|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Domaine de la Crapaudine|ap||||36300||1jn|1nb|o
 Hôtel Saint-Louis|h||||36300||1jv|1np|o
 Maison du Maupas|mh||||36300||1w3|1i4|o
-Villa Rabada|mh||||36300||1jf|1o1|o
-Bulle Coeur de Brenne|ch||||36300||1sl|1kh|mo
+Villa Rabada|ap||||36300||1jf|1o1|o
+Bulle Coeur de Brenne|ch|2|||36300||1sl|1kh|mo
 Chalet (nom non renseigné)|ch||||36300||1i2|1o7|mo
 Chalet (nom non renseigné)|ch||||36300||1hw|1o5|mo
 Domaine de la Roselière|ch||||36300||1i1|1o5|mo
 Ferme de Bois Retrait|ch||||36300||1re|1nk|mo
 Gîte de la Chaume|ch||||36300||1j2|1k0|mo
 So'brenne|ch||||36300||1z3|1g2|mo
+Camping municipal les Millots|cp|2||Route de Saint-Michel-en-Brenne|36300||1lc|1mn||dt
+Ferme des Buttons|mh|||Lieu-dit Rianvert|36300||1sh|1kr||dt

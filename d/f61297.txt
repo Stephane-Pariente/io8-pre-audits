@@ -1,2 +1,4 @@
 @f61297|48.5|0.3|fr|Moulins-la-Marche
-Hôtel Restaurant le Dauphin|h|3|7|66 grande rue|61380||15q|1cy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Dauphin|h|3|7|66 grande rue|61380||15q|1cy|
+Hôtel le Dauphin|h|3||66 grande rue|61380||154|1df||dt

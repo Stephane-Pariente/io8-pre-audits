@@ -1,13 +1,14 @@
 @f56186|47.3|-3.3|fr|Quiberon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Sofitel Quiberon Thalassa Sea&spa|h|5|199|Boulevard Louison Bobet|56170||1ck|1j1
-Hôtel Mercure Quiberon Hôtel & Spa|h|4|80|Avenue des maronniers|56170||1do|1hu
+Hôtel Mercure Quiberon Hôtel & Spa|h|4|80|Avenue des maronniers|56170||1do|1hu|
 Hôtel ibis Styles Quiberon Centre|h|3|57|43 Rue de Port Haliguen|56170||1f3|1fg
-Hôtel Europa|h|3|53|3 boulevard de la teignouse|56170||1eh|1ku
-Hôtel Bellevue|h|3|40|4 rue de Tiviec|56170||1cf|1gz
-Hôtel la Petite Sirène|h|3|36|15 boulevard René Cassin|56170||1ca|1gr
-Hôtel Albatros|h|3|35|24 quai de Belle Ile|56170||1dn|1d4
-Hôtel des Druides|h|3|31|6 rue de port maria|56170||1dx|1df
-Hôtel de la Mer|h|3|27|8 quai de houat|56170||1d0|1bw
+Hôtel Europa|h|3|53|3 boulevard de la teignouse|56170||1eh|1ku|
+Hôtel Bellevue|h|3|40|4 rue de Tiviec|56170||1cf|1gz|
+Hôtel la Petite Sirène|h|3|36|15 boulevard René Cassin|56170||1ca|1gr|
+Hôtel Albatros|h|3|35|24 quai de Belle Ile|56170||1dn|1d4|
+Hôtel des Druides|h|3|31|6 rue de port maria|56170||1dx|1df|
+Hôtel de la Mer|h|3|27|8 quai de houat|56170||1d0|1bw|
 Hôtel Port Haliguen|h|2|21|10 place du Vieux Port|56170||1f7|1j1
 Hôtel Ker-Noyal|h|3|17|43 chemin des dunes|56170||1ds|1fm
 Chantal Brianne|mh|||Allée de l'Île Tiphanec 7|56170||1g0|1fb|o
@@ -28,3 +29,10 @@ Maison d'hôtes (nom non renseigné)|mh||||56170||1h6|1ay|mo
 Villa Bikini|ap||||56170||1dv|1dh|mo
 Village Club Igesa Quiberon|vv|2||19 avenue des druides|56170||1gw|1f5|m
 Village de Vacances Ccgpf Ar March du|vv|2||Boulevard du Conguel|56170||1cb|1kh|m
+Camping le Conguel - Siblu Village|cp|4||7 Boulevard de la Teignouse|56170||1cp|1lm||dt
+Camping les Joncs du Roch|cp|3||Rue de l'aérodrome|56170||1dr|1jb||dt
+Camping municipal de Kerné|cp|2||Village de Kerné|56170||1ij|195||dt
+Hôtel de Plein Air Sauvage|cp|5||Saint-Julien Plage 8 rue de la Vierge|56170||1jd|1di||dt
+Sofitel Quiberon Thalassa sea & spa|h|5||Boulevard Louison Bobet|56170||1cf|1ie||dt
+Louison Appart & Suite|vv|||6 Boulevard Louison Bobet|56170||1cm|1j0||dt
+Chambres d'hôtes Gaëlle|mh|||59 bis Rue du Point du Jour|56170||1gi|1bu||dt

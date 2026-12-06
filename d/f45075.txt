@@ -1,9 +1,12 @@
 @f45075|47.7|1.7|fr|La Chapelle-Saint-Mesmin
-Hôtel Première Classe Orléans Ouest la Chapelle Saint-Mesmin|h|2|67|9 rue d'Aquitaine|45380||1jd|16r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Orléans Ouest la Chapelle Saint-Mesmin|h|2|67|9 rue d'Aquitaine|45380||1jd|16r|
 Hôtel B&B Orléans|h|2|61|Avenue Georges Pompidou|45380||1jn|179
-Hôtel Kyriad Direct Orleans Ouest la Chapelle Saint-Mesmin|h|2|58|20 rue de la Chistera|45380||1ig|16j
-Hôtel Campanile Orléans Ouest la Chapelle Saint Mesmin|h|3|51|Rue d'Aquitaine|45380||1jg|16p
+Hôtel Kyriad Direct Orleans Ouest la Chapelle Saint-Mesmin|h|2|58|20 rue de la Chistera|45380||1ig|16j|
+Hôtel Campanile Orléans Ouest la Chapelle Saint Mesmin|h|3|51|Rue d'Aquitaine|45380||1jg|16p|
 Hôtel ibis Styles Orléans|h|3|42|7 rue d'Aquitaine|45380||1je|16q
 Hôtel Domaine du Château du Rollin|h|3|12|284 route de blois|45380||1ds|ub
 B&B Hôtel|h||||45380||1iy|16v|o
 Formule 1|h|1|||45380||1ia|163|o
+B&B - La Chapelle-Saint-Mesmin|h|2||Avenue Georges Pompidou|45380||1iz|16v||dt
+Domaine du Château du Rollin|h|3||284 Route de Blois|45380||1d6|ut||dt

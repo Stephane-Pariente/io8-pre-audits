@@ -1,4 +1,5 @@
 @f82169|43.9|0.8|fr|Saint-Nicolas-de-la-Grave
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Au Château|mh|||Boulevard des Fossés Raoul 1|82210||1a3|1pc|o
 Douce France 82|mh|||Chemin d'Auvillar 1471|82210||19g|1jt|o
 L'Oustal d'Adèle|mh||||82210||1bp|1gr|o
@@ -6,3 +7,4 @@ La Laca|mh|||Chemin de la Gravette 20|82210||1au|1pm|o
 Les Glycines|mh|||Chemin de la Bernède 8|82210||1bp|1ko|o
 Camping de la Base de Loisirs du Tarn et de la Garonne|cp|2||2466 av du Plan D'Eau|82210||1fp|1r1|m
 Maison d'hôtes (nom non renseigné)|mh|||Rue Del Faure 5|82210||19r|1pi|mo
+Camping de la Base de loisirs du Tarn et de la Garonne|cp|2||2466 avenue du plan d'eau Base de loisirs du Tarn et de la Garonne|82210||1f9|1r6||dt

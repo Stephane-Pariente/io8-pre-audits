@@ -1,4 +1,7 @@
 @f01135|46.1|5.9|fr|Crozet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Jiva Hill Resort|h|5|50|Route d'Harée|01170||1cj|v5
-Hôtel Bois Joly|h|3|41|1131 route de la Télécabine|01170||1dz|sx
+Hôtel Bois Joly|h|3|41|1131 route de la Télécabine|01170||1dz|sx|
 Hôtel Restaurant les Loges du Léman|h|3|13|1421, route des télécabines|01170||1el|ul
+Jiva Hill Resort - Relais & Châteaux|h|5||889 route d'Harée|01170||1bi|xm||dt
+Hôtel les loges du Léman|h|3||1421 route de la télécabine|01170||1es|t8||dt

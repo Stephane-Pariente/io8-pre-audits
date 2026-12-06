@@ -1,5 +1,13 @@
 @f56091|47.8|-2.7|fr|Josselin
-Hôtel du Château|h|3|35|1 rue du Général de Gaulle|56120||169|160
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Château|h|3|35|1 rue du Général de Gaulle|56120||169|160|
 Choro Solis|mh|||Rue Glatinier 45|56120||16k|15a|o
 Hôtel de France|h||||56120||16p|168|o
 Maison d'hôtes (nom non renseigné)|mh||||56120||16b|15o|mo
+Une nuit chez l'artisane|mh|||2 bis Place Beaufait|56120||168|15p||dt
+Aux lits du canal|mh|||2 rue du halage|56120||16h|153||dt
+Domaine de La Chesnaie|mh|||1 Lieu-dit La Chesnaie|56120||16z|13j||dt
+La Maison de l'oiseau|mh|||Quartier Sainte-Croix 6 Rue de Caradec|56120||16b|15n||dt
+La Cour des Ursulines|mh|||13 Rue Lucien Briend|56120||177|16s||dt
+Le 14 St-Michel|mh|||14 rue Saint-Michel|56120||170|16g||dt
+La demeure des songes|mh|||11 Rue Beaumanoir|56120||16l|166||dt

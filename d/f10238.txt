@@ -1,7 +1,11 @@
 @f10238|48.1|4.2|fr|Mesnil-Saint-Père
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Lac d'Orient|h|3|60|7 rue de la Basse Bataille|10140||175|145
-Hôtel Auberge du Lac|h|4|21|5/7 rue du 28 août 1944|10140||158|112
-Hotel le Reve|h|5|7|10 RUE DU LAC|10140||17f|12c
+Hôtel Auberge du Lac|h|4|21|5/7 rue du 28 août 1944|10140||158|112|
+Hotel le Reve|h|5|7|10 RUE DU LAC|10140||17f|12c|
 Camping Gcu Mesnil-Saint-Père|cp|1||10 rue du Lac|10140||17f|12c|m
 Camping Kawan Resort le Lac d'Orient|cp|4||17 rue du Lac|10140||19d|14m|m
 Chalet (nom non renseigné)|ch||||10140||16s|11k|mo
+Hôtel lac d’Orient by Alba|h|3||7 rue de la Basse Bataille|10140||16n|13s||dt
+Camping GCU Mesnil-Saint-Père|cp|1||15 rue du Lac|10140||193|14k||dt
+Centre Yvonne Martinot|ac|||62 rue du 28 Août 1944|10140||16c|134||dt

@@ -1,3 +1,8 @@
 @f85210|46.7|-1.7|fr|Saint-Étienne-du-Bois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping la Petite Boulogne|cp|3||Chemin du Petit Pont|85670||10o|ur|m
-Gîte SO'délices|ch|||1|85670||wb|ur|mo
+Gîte SO'délices|ch|4||1|85670||wb|ur|mo
+Camping La Petite Boulogne***|cp|3||12 rue du Stade, chemin du Petit Pont|85670||102|ty||dt
+La Parenthèse|mh|||5 Rochequairie|85670||144|y6||dt
+La Closerie de la Glossetière, chambres d'hôtes|mh|||21 La Glossetière|85670||190|tq||dt
+Villa Augusta|mh|||7 rue du Calvaire|85670||10w|tu||dt

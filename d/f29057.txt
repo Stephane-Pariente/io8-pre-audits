@@ -1,4 +1,5 @@
 @f29057|47.8|-4.1|fr|La Forêt-Fouesnant
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Manoir du Stang|h|3|16|Lieu-dit le Stang|29940||xg|zw
 Hôtel Restaurant aux Cerisiers|h|1|15|3 rue des cerisiers|29940||u3|vx
 Camping Keranterec|cp|4||1 route Saint Laurent|29940||rk|13y|m
@@ -8,3 +9,4 @@ Camping du Manoir de Penn Ar Ster|cp|4||2 chemin de Penn Ar Ster|29940||uv|xn|m
 Camping le Saint Laurent|cp|4||9 route de Saint Laurent|29940||qq|14c|m
 Camping les Falaises|cp|3||61 route de la Plage|29940||rh|12o|m
 Camping les Saules|cp|4||54 route de la plage|29940||rt|128|m
+Manoir du Stang|h|3||Le Stang|29940||wu|zo||dt

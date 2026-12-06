@@ -1,4 +1,9 @@
 @f67342|48.4|7.2|fr|Oberhaslach
-Hostellerie Saint-Florent|h|2|20|28 rue du nideck|67280||15q|zy
-Les Jardins du Nideck|h|||Rue du Nideck 59|67280||19e|t4|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie Saint-Florent|h|2|20|28 rue du nideck|67280||15q|zy|
+Les Jardins du Nideck|ap|||Rue du Nideck 59|67280||19e|t4|o
 Gite de France|ch||||67280||15n|107|mo
+Chambres d'hôtes Relais des marches - Sylvain Chartier|mh|||24 rue de Molsheim|67280||15d|10v||dt
+Gîte d'étape du Luttenbach - Club Vosgien du Nideck|ac|||73 Route du Nideck|67280||19y|rb||dt
+Chambre dans un havre de verdure|mh|||23 rue Grempil|67280||150|x4||dt
+Chambre d'hôtes Le clos d'Auré  - Emile Rodriguez|mh|||33 rue Klintz|67280||157|v6||dt

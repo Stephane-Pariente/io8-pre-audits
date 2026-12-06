@@ -1,4 +1,9 @@
 @f24040|44.7|1.0|fr|Beynac-et-Cazenac
-Hôtel Pontet|h|2|10|Rue de la Balme|24220||134|13o
-L'hôtel, Restaurant du Château|h|2|10|2-4 rue de la balme|24220||12w|13i
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Pontet|h|2|10|Rue de la Balme|24220||134|13o|
+L'hôtel, Restaurant du Château|h|2|10|2-4 rue de la balme|24220||12w|13i|
 Camping le Capeyrou|cp|3||Lieu-Dit le Bourg|24220||||m
+Hostellerie Maleville|h|||Le bourg|24220||135|13n||dt
+Camping Le Capeyrou|cp|3||Le Capeyrou 944 route des Gabariers|24220||12e|15b||dt
+La Rossillonie|mh|||Tral Pech|24220||14t|12u||dt
+La Porte|mh|||La Porte - Route du Château|24220||14x|15w||dt

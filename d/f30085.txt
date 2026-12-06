@@ -1,6 +1,8 @@
 @f30085|43.8|4.3|fr|Collias
-Hôtel le Gardon|h|3|27|9 rue de Campchestève|30210||18m|1al
-Hostellerie le Castellas|h|4|13|30 Grand' Rue|30210||16t|1cz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Gardon|h|3|27|9 rue de Campchestève|30210||18m|1al|
+Hostellerie le Castellas|h|4|13|30 Grand' Rue|30210||16t|1cz|
 Hôtel le Château de Collias|h|5|8|8 BIS CHEMIN DU BARRY|30210||16i|1cy
 L'Enrochée|ap||4|Rue du Barry 4|30210||169|1df|mo
 Camping le Barralet|cp|3||6 chemin des Grès|30210||17s|1fw|m
+Le Mas des Sagnes|vv|||68 chemin de la Draille|30210||17y|1jj||dt

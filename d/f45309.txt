@@ -1,4 +1,6 @@
 @f45309|47.5|2.0|fr|Sennely
-Ancien Presbytère|mh||4|Rue de la Mairie|45240||1dk|154|o
-Relais Solognot|mh||3|Grande Rue 4|45240||1dg|14e|o
-Tireloup|ch||3||45240||1gr|uu|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Ancien Presbytère|ap|2|4|Rue de la Mairie|45240||1dk|154|o
+Relais Solognot|ap|3|3|Grande Rue 4|45240||1dg|14e|o
+Tireloup|ch|3|3||45240||1gr|uu|mo
+Camping municipal de Villechaume|cp|||rue de Villechaume|45240||1f1|11q||dt

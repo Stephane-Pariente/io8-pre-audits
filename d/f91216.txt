@@ -1,5 +1,7 @@
 @f91216|48.5|2.2|fr|Épinay-sur-Orge
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Épinay-Sur-Orge|h|3|58|Rue du grand vaux|91360||1c1|117
-Campanile|h||||91360||1d4|11r|o
+Campanile|h|3|||91360||1d4|11r|o
 Hôtel|h||||91360||1d6|11r|o
-Première Classe|h|||Rue de Charaintru 1B|91360||1d8|11i|o
+Première Classe|h|2||Rue de Charaintru 1B|91360||1d8|11i|o
+Hôtel Restaurant Campanile Epinay-sur-Orge|h|3||Rue du Grand Vaux|91360||1d3|11a||dt

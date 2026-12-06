@@ -1,9 +1,14 @@
 @f88029|47.8|6.1|fr|La Vôge-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel-Restaurant de la Promenade|h||36||88240||1jn|18q|o
-La Résidence Pont du Coney|mh|||Pont du Coney 5|88240||1nx|12r|o
+La Résidence Pont du Coney|ap|3||Pont du Coney 5|88240||1nx|12r|o
 Moulin Gentrey|mh|||Le Moulin Gentrey 1200|88240||1xo|15k|o
 Maison d'hôtes (nom non renseigné)|mh||3||88240||1ix|116|mo
 Camping les Pins|cp|1||31 rue des creuses|88240||1ls|1av|m
 Gîte La Maison Julie Victoire Daubié|ch||||88240||1iu|11c|mo
-Gîte La Maison du Mécanicien|ch||||88240||1iy|112|mo
+Gîte La Maison du Mécanicien|ch|3|||88240||1iy|112|mo
 Gîte Le Cottage|ch||||88240||1iu|10u|mo
+Grand gîte- la Manufacture Royale|ac|||Bains les Bains La Manufacture Royale|88240||1in|114||dt
+Camping les pins|cp|1||Bains les Bains 31 rue des creuses|88240||1lh|1ah||dt
+Maison d'hôte Vie La Vie|mh|||13 Rue du Million|88240||1j3|1ao||dt
+Chambre d'Hôtes La Diligence de la poste|mh|||11 Rue de Verdun Bains-les-Bains|88240||1jo|1a9||dt

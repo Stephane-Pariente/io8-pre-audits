@@ -1,7 +1,13 @@
 @f64104|42.8|-0.8|fr|Bedous
-Transhumance & Cie, Auberge et Spa de Montagne|ac||11|8 avenue Robert Balangué Gare de Bedous|64490||1ie|1im
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Transhumance & Cie, Auberge et Spa de Montagne|ac||11|8 avenue Robert Balangué Gare de Bedous|64490||1ie|1im|
 Maison Luard|mh||3||64490||1jk|1jh|o
 Chambres d'Hôtes Laclède|mh||||64490||1iw|1jh|o
 Chez Michel|mh||||64490||1jg|1j8|o
 Le Bain Sauvage|h|||Route de Suberlaché|64490||1fi|1iz|o
 Chalet (nom non renseigné)|ch||||64490||1hz|1kc|mo
+Maison Laclède|mh|||Rue Laclède|64490||1iw|1jk||dt
+Le Mandragot|ac|||1 vieille rue du Marché|64490||1jb|1jd||dt
+Camping Municipal de Carolle|cp|||3 chemin de Carolle|64490||1j0|1ia||dt
+Aire Naturelle le Bousquet|cp|||Maison Bousquet|64490||1n7|1iw||dt
+Gîte SNCF|ac|||Rue de la gare|64490||1id|1im||dt

@@ -1,7 +1,8 @@
 @f37203|47.3|0.6|fr|Rochecorbon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Art Hôtel|h|4|28|19 quai de la Loire|37210||tp|146
 Hotel Domaine des Hautes Roches|h|4|14|86 Quai De La Loire|37210||un|1ch
-Le Petit Clouet|mh||3||37210||w9|17v|o
+Le Petit Clouet|ap|2|3||37210||w9|17v|o
 Chez Madeleine|mh||||37210||u2|162|o
 Gîte|mh|||Rue des Basses Rivières 1|37210||uc|17m|o
 Gîte de l'Oppidum|h||||37210||uo|18k|o
@@ -11,3 +12,6 @@ Les charmettes|mh||||37210||u5|16e|o
 Montgouverne|mh||||37210||us|155|o
 Château de l'Olivier|ch||||37210||tj|11r|mo
 Le Clos du Cèdre|ch||||37210||ue|18x|mo
+Art Hôtel|h|4||19 quai de la Loire|37210||tn|13h||dt
+Manoir des Basses Rivières|mh|||24, quai de la Loire|37210||tv|156||dt
+La Tufolière|mh|||2 Rue Vauvert|37210||uo|1ac||dt

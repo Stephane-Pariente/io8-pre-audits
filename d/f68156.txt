@@ -1,3 +1,6 @@
 @f68156|47.8|7.1|fr|Issenheim
-Hôtel le Relais d'Issenehim|h|3|25|9 route de Rouffach|68500||sq|16p
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais d'Issenehim|h|3|25|9 route de Rouffach|68500||sq|16p|
 Camping le Florival|cp|3||Route de Soultz|68500||s0|13u|m
+Camping Le Florival|cp|3||Route de Soultz|68500||s1|11v||dt
+Maison Saint Michel|vv|||51 rue de Guebwiller|68500||se|15p||dt

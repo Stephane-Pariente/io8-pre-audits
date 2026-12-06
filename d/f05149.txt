@@ -1,7 +1,9 @@
 @f05149|44.5|6.1|fr|Saint-Léger-les-Mélèzes
-Hôtel les Fauvettes|h|2|9|6 route de pont du fossé|05260||147|ru
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Fauvettes|h|2|9|6 route de pont du fossé|05260||147|ru|
 La Clappe|mh||||05260||14u|s4|o
 La Coustille|mh|||Impasse de la Coustille 15|05260||14o|r2|o
 Le Grillon|h||||05260||13o|rq|o
 Village Vacances VVF|ap||||05260||14m|td|mo
 Vvf les Écrins Saint-Léger-Les-Mélèzes|vv|3||Route du Barry|05260||14k|ta|m
+VVF Saint Léger Les Mélèzes Les Ecrins|vv|||La Recula|05260||14u|ul||dt

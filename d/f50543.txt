@@ -1,4 +1,6 @@
 @f50543|48.5|-1.5|fr|Saint-Quentin-sur-le-Homme
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel F1 Avranches|h|1|67|49 Rue des estuaires|50220||15j|169
-Hôtel ibis Avranches Baie du Mont-Saint-Michel|h|3|66|47 rue des Estuaires|50220||15f|168
+Hôtel ibis Avranches Baie du Mont-Saint-Michel|h|3|66|47 rue des Estuaires|50220||15f|168|
 Hôtel le Gué du Holme|h|3|10|14 rue des estuaires|50220||14u|1et
+HôtelF1|h|1||49 rue des Estuaires RN 175|50220||15n|16c||dt

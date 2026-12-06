@@ -1,6 +1,7 @@
 @f67314|48.3|7.1|fr|Natzwiller
-Hôtel Restaurant Auberge Metzger|h|3|15|55 rue principale|67130||11x|17x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Auberge Metzger|h|3|15|55 rue principale|67130||11x|17x|
 André HUMBERT|mh|||Chemin des Gros Champs 4|67130||11t|191|o
-Gîte "Au Fil du Natz"|ch|||Rue Principale 79|67130||12o|170|mo
+Gîte "Au Fil du Natz"|ch|3||Rue Principale 79|67130||12o|170|mo
 La Basse du Maçon|ch|2|||67130||15w|10d|mo
-Le Gîte du Loup|ch|||Rue du Saegerstal 4A|67130||13a|179|mo
+Le Gîte du Loup|ch|2||Rue du Saegerstal 4A|67130||13a|179|mo

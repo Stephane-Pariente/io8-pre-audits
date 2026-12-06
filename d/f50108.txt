@@ -1,5 +1,9 @@
 @f50108|48.5|-1.5|fr|Céaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Montois|h|2|19|9 Le Pommeray|50220||ye|zb
-Hôtel au P'tit Quinquin|h|2|18|2396 Route de la Baie|50220||za|v2
+Hôtel au P'tit Quinquin|h|2|18|2396 Route de la Baie|50220||za|v2|
 Relais Du Mont|h||||50220||wp|12o|o
 Camping la Baie du Mont Saint Michel|cp|2||1 la mottaiserie|50220||yx|un|m
+Gîtes de France G33326 : Les Bruyères du Mont|mh|||.|50220||12m|y3||dt
+Hôtel Les Montois|h|2||1014 route de la Baie|50220||y9|101||dt
+Chambre d'Hôtes > Le Rochelet|mh|||139 rue du Général Valhubert|50220||10c|vp||dt

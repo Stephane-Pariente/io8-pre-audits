@@ -1,9 +1,10 @@
 @f74275|45.7|6.1|fr|Talloires-Montmin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Lac|h|3|43|40 Rue André Theuriet|74290||12n|vq
 Hôtel Abbaye de Talloires|h|4|36|Chemin des Moines|74290||13e|u7
 Hôtel le Cottage|h|4|36|390 route du Port|74290||12w|ux
 Hôtel Beau Site|h|3|32|118 rue André Theuriet|74290||12i|vz
-Auberge du Père Bise|h|5|22|303 route du port|74290||12r|us
+Auberge du Père Bise|h|5|22|303 route du port|74290||12r|us|
 Hôtel le Mouton Bleu|h|4|15|70 chemin de la Ruaz|74290||12l|vk
 Résidence Florimontane|rt|3|9|32 chemin des Sablons|74290||16f|t0
 Chalet Christine|mh|||Le Thoron 181|74290||13s|ux|o
@@ -17,3 +18,4 @@ Roc de Chère|h||||74290||16d|t8|o
 Camping l'Horizon|cp|2||754 le Thoron, les granges|74290||142|vl|m
 Camping la Chapelle Saint Claude|cp|3||125 Rue du Ponton|74290||yu|xi|m
 Le Comptoir de Seb|ap||||74290||12m|va|mo
+Camping L'Horizon|cp|2||Les Granges Talloires 754 le Thoron|74290||14j|vp||dt

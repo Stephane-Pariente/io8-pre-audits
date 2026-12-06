@@ -1,7 +1,11 @@
 @f61038|48.2|0.4|fr|Bellême
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Normand Country Club|h|3|28|Les Sablons|61130||1b2|17i
-Hôtel Relais Saint Louis|h|3|10|1 boulevard bansard des bois|61130||1cm|19c
+Hôtel Relais Saint Louis|h|3|10|1 boulevard bansard des bois|61130||1cm|19c|
 Gîte d'étape communal|h|2|13|Rue Ville Close 19|61130||1cz|193|o
 La Bellême Bleue|mh||4||61130||1cj|19y|o
 Château de la Grand'Maison|mh||||61130||1d2|17r|o
 Camping le Domaine du Perche Bellemois|cp|3||Lieu-dit Le Val|61130||||m
+Camping du Perche Bellêmois|cp|3||12 rue Famille Gaulin|61130||1ci|175||dt
+19, rue Ville-Close|ac|||19, rue Ville-Close|61130||1cx|197||dt
+Chambre d'hôtes - Hôtel Carnot|mh|||7 avenue du Dr Boutron|61130||1cr|18a||dt

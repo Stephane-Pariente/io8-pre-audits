@@ -1,4 +1,7 @@
 @f64339|43.0|-0.3|fr|Lestelle-Bétharram
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Vieux Logis|h|3|32|Route des Grottes|64800||ux|t2
-Accueil Notre-Dame de Betharram|ah||30|Place Saint-Michel Garicoïts 1|64800||y4|pt|o
+Accueil Notre-Dame de Betharram|ac||30|Place Saint-Michel Garicoïts 1|64800||y4|pt|o
 Camping le Saillet|cp|3||Le Saillet|64800||zy|pz|m
+Hôtel Le Vieux Logis|h|3||120 route des Grottes|64800||vh|sh||dt
+Le Beau Rameau|ac|||1 place Saint Michel Garicoïts|64800||y3|px||dt

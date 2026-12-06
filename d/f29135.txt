@@ -1,6 +1,10 @@
 @f29135|47.7|-4.3|fr|Loctudy
-Hôtel de Loctudy|h|2|16|19 rue du Port|29750||116|10d
-Balade océane|mh|||Rue des Tulipes 28|29750||ve|x9|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de Loctudy|h|2|16|19 rue du Port|29750||116|10d|
+Balade océane|ap|||Rue des Tulipes 28|29750||ve|x9|o
 Camping de Kergall|cp|2||Boulevard de la mer|29750||zi|120|m
 Camping des Mouettes|cp|2||6 rue de Penhador|29750||ud|yd|m
 Camping les Hortensias|cp|3||38 rue des Tulipes|29750||vg|wu|m
+UN B&B A LOKTUDI – Pierre et Jhon|mh|||73 rue Sébastien Guiziou|29750||10w|10c||dt
+NOUELIG BRAS|mh|||10 Rue du Cosquer|29750||s9|tb||dt
+LA FERME DE POULPEYE|mh|||8 bis rue de Kerpaul|29750||zw|yi||dt

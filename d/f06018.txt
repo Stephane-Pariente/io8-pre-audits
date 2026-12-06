@@ -1,14 +1,19 @@
 @f06018|43.5|6.9|fr|Biot
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Moxy Sophia Antipolis|h|3|179|4440 route des Dolines|06410||wl|1az
 Mouratoglou Hôtel & Resort|h|4|153|3550 route des dolines|06410||xo|18a
-Hôtel B&B Antibes Sophia Antipolis|h|3|67|3550 route des Dolines|06410||xo|18a
+Hôtel B&B Antibes Sophia Antipolis|h|3|67|3550 route des Dolines|06410||xo|18a|
 Résidence Nemea Green Side|rt|3|67|45 rue Henri Poincaré|06410||x3|1ct
-Résidence Goélia Appartéa Golf Side|rt|2|48|400 Avenue de Roumanille|06410||xi|1cm
+Résidence Goélia Appartéa Golf Side|rt|2|48|400 Avenue de Roumanille|06410||xi|1cm|
 B&B Hotel Antibes Sophia le Relais|h|2|47|3725 route des Dolines|06410||xm|18w
-Hôtel la Bastide de Biot|h|4|17|625 ROUTE DE LA MER|06410||yl|1kr
-Auberge de Tao|h|4|10|3400 route de valbonne|06410||110|1b4
+Hôtel la Bastide de Biot|h|4|17|625 ROUTE DE LA MER|06410||yl|1kr|
+Auberge de Tao|h|4|10|3400 route de valbonne|06410||110|1b4|
 B&B Hôtels|h|||Route des Dolines 3725|06410||xo|18p|o
 B&B Hôtels|h|||Route des Dolines 3550|06410||xo|181|o
 Nemea Appart'Hotel|h||||06410||x7|1cr|o
 Camping Eden|cp|3||243 chemin du Val de Pôme|06410||xk|1mz|m
 Gîte Rosalie|ch||||06410||zp|1cb|mo
+B & B Antibes Sophia Antipolis le relais|h|2||3725 Route des Dolines Sophia Antipolis|06410||ye|15j||dt
+Mouratoglou Hôtel et Resort|h|4||3550 Route des Dolines Sophia-Antipolis|06410||xk|18y||dt
+Moxy Sophia Antipolis|h|3||Sophia Antipolis 4440 routes des Dolines|06410||xj|19g||dt
+Nemea Appart' Hotel Green Side|vv|||Sophia Antipolis 45 Rue Henri Poincaré Accès n°17|06410||zc|1ja||dt

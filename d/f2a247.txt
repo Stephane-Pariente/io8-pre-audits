@@ -1,4 +1,5 @@
 @f2a247|41.4|9.0|fr|Porto-Vecchio
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Residence Salina Bay|rt|4|135|RUE DU 9 SEPTEMBRE 1943|20137||1em|256
 Résidence Paese Serenu|rt|3|66|Voie d'arena|20137||1md|27r
 Hôtel Costa Salina|h|4|63|Quai Pascal Paoli|20137||1gr|26p
@@ -31,7 +32,7 @@ Résidence Royal Palm|rt|3|25|Route de Pezza Cardo|20137||1op|2b7
 Hôtel Aiglon Bylitis|h|2|24|Rue du Commandant l'Herminier|20137||1g7|252
 Le Roc E Fiori Hôtel|h|4|24|5 BOCCA DEL'ORO|20137|||
 Hôtel Carré Noir|h|4|23|Lieu-dit bella vista, santa-giulia|20137||111|234
-Hôtel Marina Corsica|h|3|23|Voie d'arena|20137||1md|27r
+Hôtel Marina Corsica|h|3|23|Voie d'arena|20137||1md|27r|
 Résidence Golfo Di Sogno|rt|2|22|Route des stagnoli|20137||1r9|2cp
 Résidence de Tourisme Storia Di Blue|rt|2|21|C/O Résidence Storia di Blue Route de Bocca d'Oro|20137|||
 Résidence U Paviddonu|rt|3|21|Rte de palombaggia|20137|||
@@ -44,7 +45,7 @@ Résidence Belvédère de Palombaggia|rt|4|17|Route de Palombaggia|20137|||
 Résidence les Terrasses de Scalegiu|rt|4|17|Route de Porra|20137||18z|29u
 Private Hôtel|h|4|16|Route de Palombaggia|20137|||
 Résidence les Pins de Santa Giulia|rt|3|16|Route de Bonifacio|20137|||
-Hôtel Moderne|h|4|15|10 cours Napoléon|20137||1gz|25l
+Hôtel Moderne|h|4|15|10 cours Napoléon|20137||1gz|25l|
 Résidence Funtana Marina|rt|4|15|Route De Palombaggia|20137|||
 Hôtel le Porto-Vecchio|h|2|14|Rue du Marechal Juin|20137||1g8|24q
 Residence A Rundinella|rt|3|13|Route de palombaggia|20137|||
@@ -75,7 +76,7 @@ Ibis Styles|h||||20137||1ll|25j|o
 La Cuve|mh||||20137||1g3|288|o
 Le Hameau de Palombaggia|mh||||20137||1a7|2l9|o
 Les Lièges de Palombaggia|mh||||20137||1ac|2jo|o
-Les Oliviers|h||||20137||1du|2kw|o
+Les Oliviers|vv||||20137||1du|2kw|o
 Les Palmiers de Palombaggia|mh||||20137||1c9|2ku|o
 Les villas de Palombaggia|mh||||20137||140|28p|o
 Littariccia|h||||20137||1ay|2j0|o
@@ -123,3 +124,18 @@ Villa Nitiola|ch|||Route de Palombaggia|20137||176|2f7|mo
 Village Vacances la Vetta Village|vv|4||HAMEAU DE LA TRINITÉ|20137||||m
 Village de Vacances la Chiappa|vv|2||Route de Palombaggia|20137||||m
 enAparté|ap|||Avenue Maréchal Leclerc|20137||1hl|25d|mo
+Les Marais Appartements|vv|||Immeuble La Cuve Quai Syracuse|20137||1g3|287||dt
+Casa Santini x Roc Seven|h|4||Avenue Georges Pompidou|20137||1i8|272||dt
+Golden Tulip Porto-Vecchio|h|4||Rue Henri Frenay|20137||1it|258||dt
+Paese Serenu|vv|||Marina di Fiori 2 Strittonu D' Arena|20137||1ly|27q||dt
+San Giovanni|h|3||Route d'Arca|20137||1dz|1yt||dt
+Golfe Hôtel|h|3||Rue du 9 septembre 1943|20137||1ee|24u||dt
+Résidence Filippi|vv|||Avenue Georges Pompidou, chemin de covasina Entrée en face de la poissonnerie du Circé|20137||1ij|25z||dt
+I Levri|ac|||Route de Palombaggia Par Piccovaggia|20137||1cr|28w||dt
+Belvédère de Palombaggia|vv|||Route de Palombaggia|20137||19k|2gp||dt
+Maranatha Corse|vv|||Route de Palombaggia|20137||1g1|2bb||dt
+Les Terrasses de Scalegiu|vv|||Route de Porra|20137||181|2ff||dt
+Domaine Pardini|ac|||Lieu dit Pardini Route de l'ospedale|20137||1pk|1z5||dt
+Appart'hôtel Alcyon|vv|||Rue du Stazzale Check-in à réaliser à l'hôtel Alcyon, rue Marechal Leclerc|20137||1hm|24z||dt
+Domaine de la Punta|ac|||Asciaghju Palombaggia - Padule d'Asciajo|20137||154|2c9||dt
+Le Balamina|vv|||21 rue des Turriccioli|20137||1je|22m||dt

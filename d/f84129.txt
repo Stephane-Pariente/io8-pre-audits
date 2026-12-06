@@ -1,7 +1,10 @@
 @f84129|43.8|4.7|fr|Sorgues
-Hôtel Novotel Avignon Nord|h|4|100|135 avenue Louis Pasteur|84700||1fd|1gf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Avignon Nord|h|4|100|135 avenue Louis Pasteur|84700||1fd|1gf|
 Hôtel F1 Avignon Nord|h|1|63|Quartier Saint-Anne|84700|||
 Château La Tour Vaucros|mh||15|Chemin de Vaucroze 2671|84700||1qf|1l4|o
 Abbaye Grand Gigognan|mh||||84700||1m0|1kv|o
-Château Gigognan|mh|||Chemin Castillon 1180 bis|84700||1n9|1kb|o
+Château Gigognan|ap|||Chemin Castillon 1180 bis|84700||1n9|1kb|o
 Camping la Montagne|cp|4||944 chemin de la Montagne|84700||1pg|1h5|m
+Cabanes des Grands Cépages|h|||2061 Chemin des Pompes Lac de la Lionne|84700||1ro|153||dt
+Hotel F1 Avignon Nord|h|1||135, Avenue Louis Pasteur|84700||1gr|1g6||dt

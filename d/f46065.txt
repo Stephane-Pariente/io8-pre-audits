@@ -1,4 +1,5 @@
 @f46065|44.9|1.5|fr|Cavagnac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Grange|mh||||46110||ue|124|o
 Moulin du Soustre|mh||||46110||tv|18d|o
 ferme de la Dorvallière|mh||||46110||wx|122|o
@@ -7,3 +8,4 @@ Gîte de Bajou|ch||||46110||uw|156|mo
 Gîte de Sauvagnac|ch||||46110||wz|14j|mo
 Gîte le Duc|ch||||46110||v1|18g|mo
 Gîte vacances Cavagnac|ch||||46110||v0|16w|mo
+Château de Cavagnac|mh||||46110||tw|13w||dt

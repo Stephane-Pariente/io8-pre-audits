@@ -1,3 +1,6 @@
 @f89235|47.4|3.8|fr|Magny
-Hôtel ibis Avallon|h|3|44|33 rue de la Bergerie|89200||sb|1f6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Avallon|h|3|44|33 rue de la Bergerie|89200||sb|1f6|
 L'Ancien Moulin du Château|ch||||89200||d5|153|mo
+Aux Chambres d'Hôtes d'Etrée|mh|||4 rue de la Fontaine Etréé|89200||ma|1h3||dt
+Hébergement collectif|ac|||44 Rue Pasteur|89200||dy|164||dt

@@ -1,15 +1,21 @@
 @f81065|43.4|2.0|fr|Castres
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Castres Centre Gambetta|h|2|75|26 rue Gambetta|81100||1kj|1ul
-Hôtel Mercure Castres l'Occitan|h|4|62|201 avenue Charles de Gaulle|81100||1jc|1ze
-Grand Hotel de Castres|h|4|50|11 Rue de la Libération|81100||1kr|1vc
-Hôtel ibis Styles Castres|h|3|45|29 rue Jean Souterene|81100||1gp|22j
+Hôtel Mercure Castres l'Occitan|h|4|62|201 avenue Charles de Gaulle|81100||1jc|1ze|
+Grand Hotel de Castres|h|4|50|11 Rue de la Libération|81100||1kr|1vc|
+Hôtel ibis Styles Castres|h|3|45|29 rue Jean Souterene|81100||1gp|22j|
 Brit Hôtel Confort Castres|h|3|40|11 rue Henri le Châtelier|81100||1gq|1hp
 Hôtel Restaurant le Causséa|h|3|40|38 Avenue De La Montagne Noire|81100||18q|23c
-Hôtel de l'Europe|h|3|36|5 Rue Victor Hugo|81100||1kz|1ur
-Hôtel Renaissance|h|4|22|17 RUE VICTOR HUGO|81100||1kv|1ul
-Hôtel Rivière|h|2|13|10 quai Tourcaudière|81100||1l8|1vc
+Hôtel de l'Europe|h|3|36|5 Rue Victor Hugo|81100||1kz|1ur|
+Hôtel Renaissance|h|4|22|17 RUE VICTOR HUGO|81100||1kv|1ul|
+Hôtel Rivière|h|2|13|10 quai Tourcaudière|81100||1l8|1vc|
 Auberge de Jeunesse de Castres|ah||||81100||1kk|1rm|o
 Hôtel le Miredames|h||||81100||1lf|1vj|o
 Motel 81|mo||||81100||1ha|1ij|o
 Plein Ciel|mh||||81100||1n2|22r|o
 Camping de Gourjade|cp|3||Route de Roquecourbe|81100||1sp|1yh|m
+Camping  De Gourjade|cp|3||363 Allée de Gourjade|81100||1pa|1ym||dt
+Brit Hôtel|h|3||11 rue Henry Le Chatelier|81100||1gq|1hg||dt
+Hôtel B&B|h|2||Hotel B&B 26 rue Jacques Limousy|81100||1kf|1uj||dt
+The Originals City Hôtel Le Causséa***|h|3||38 avenue de la Montagne Noire - Espace Entreprises Le Causse|81100||18o|234||dt
+La Grange aux mille feuilles|mh|||50  avenue Lucien Coudert|81100||1m7|1vj||dt

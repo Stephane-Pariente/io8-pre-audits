@@ -1,2 +1,6 @@
 @f49358|47.1|-0.1|fr|Turquant
-Hôtel Demeure de la Vignole|h|3|11|3 impasse Marguerite d'Anjou|49730||xs|11x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Demeure de la Vignole|h|3|11|3 impasse Marguerite d'Anjou|49730||xs|11x|
+Chambres d'hôtes Au Tuffeau|mh|||3 rue du Val Hulin|49730||yl|y5||dt
+Chambres d'hôtes La Turcane|mh|||4 ruelle de la Cour du Puits|49730||xw|zb||dt
+Chambres d'hôtes Le Balcon Bleu|mh|||2 rue des Martyrs|49730||y6|zr||dt

@@ -1,3 +1,7 @@
 @f12011|44.0|2.5|fr|Arvieu
-Hôtel au Bon Accueil|h|2|10|Place du marché|12120||1gt|18r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel au Bon Accueil|h|2|10|Place du marché|12120||1gt|18r|
 Camping le Bellevue|cp|1||Routaboul|12120||1hq|1r5|m
+CAMPING BELLEVUE|cp|1||Routaboul Lac de Pareloup|12120||1hb|1se||dt
+SAS l'Oustal partagé|ac|||Domaine de Montfranc 140 Route de Montfranc|12120||1h1|191||dt
+Château d'Arvieu accueil de groupe|ac|||Domaine de Montfranc 140 Route de Montfranc|12120||1h1|191||dt

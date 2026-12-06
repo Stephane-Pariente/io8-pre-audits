@@ -1,3 +1,7 @@
 @f13071|43.3|5.1|fr|Les Pennes-Mirabeau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Marseille Plan de Campagne|h|3|60|Zone Commerciale Plan de Campagne|13170||uz|1s8
-Brit Hotel Marseille Aeroport|h|3|42|1 avenue Jean Jaurès|13170||wp|1et
+Brit Hotel Marseille Aeroport|h|3|42|1 avenue Jean Jaurès|13170||wp|1et|
+Ibis Styles Marseille - Plan de Campagne|h|3||ZC Plan de Campagne Avenue de la Gardiette chemin de Velaux|13170||x2|1uw||dt
+Hotel F1 Marseille - Plan de campagne 2|h|1||Le Petit Péage, RN 543|13170||w3|24e||dt
+Hôtel F1 Marseille Provence|h|||RN 543 Le Petit Péage|13170||vq|21s||dt

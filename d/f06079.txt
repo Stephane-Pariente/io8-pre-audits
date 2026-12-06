@@ -1,4 +1,5 @@
 @f06079|43.4|6.8|fr|Mandelieu-la-Napoule
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Pullman Cannes Mandelieu Royal Casino|h|4|213|605 avenue du général de gaulle|06210||104|150
 Résidence Goélia Mandelieu Riviera Resort|rt|4|161|4 Avenue gaston de Fontmichel|06210||13o|155
 Résidence Pierre & Vacances les Rives de Cannes Mandelieu|rt|3|154|Rue de la Pinéa|06210||11k|140
@@ -27,3 +28,4 @@ Camping les Cigales|cp|4||505 Avenue de la Mer|06210||12l|13k|m
 Camping les Pruniers|cp|2||118 rue de la Pinéa|06210||11j|13u|m
 Les Terrasses de Cannes Mandelieu|ap|||Chemins des Pins 310|06210||143|xc|mo
 Village Club Mileade de Mandelieu la Napoule|vv|3||318 rue du capitaine de corvette marché|06210||wz|12s|m
+Hôtel Ibis Cannes Mandelieu|h|3||802 Boulevard des Ecureuils|06210||141|13f||dt

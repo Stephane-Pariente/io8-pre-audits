@@ -1,6 +1,7 @@
 @f43048|45.2|3.6|fr|La Chaise-Dieu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Vénéré|h|2|15|La Tour|43160||122|sv
-Gîte des Estives|mh||||43160||x6|js|o
+Gîte des Estives|ac||||43160||x6|js|o
 Hôtel Terminus et du Monastère|h||||43160||wa|qs|o
 Hôtel de l'Écho|h||||43160||xi|qu|o
 Le Lion d'Or;Le Lion d'or|h||||43160||xg|qj|o
@@ -16,3 +17,4 @@ Mauve|ch||||43160||12k|sk|mo
 Palabre|ap||||43160||128|sv|mo
 Sorbier|ch||||43160||12e|si|mo
 Village de la Tour|ap||||43160||120|t1|mo
+Hôtel Le Vénéré|h|2||Village de la Tour RD 906 route de Vichy 2, la tour|43160||11x|tf||dt

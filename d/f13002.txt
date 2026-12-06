@@ -1,3 +1,9 @@
 @f13002|43.2|5.3|fr|Allauch
-Côté Sud Hôtel Allauch|h|3|23|657 avenue Marcel Pagnol|13190||10j|1h4
-Hôtel des Moulins|h|1|12|3 traverse des charmettes|13190||x5|1dh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Côté Sud Hôtel Allauch|h|3|23|657 avenue Marcel Pagnol|13190||10j|1h4|
+Hôtel des Moulins|h|1|12|3 traverse des charmettes|13190||x5|1dh|
+Chambre Cigale|mh|||190 chemin du Capitaine Guyonnet|13190||15q|1gp||dt
+Attrap'Rêves|mh|||Chemin De la Ribassière Domaine Lou Baou|13190||yw|1a8||dt
+Colibri|mh|||Lieu-dit Pichauris Campagne Les Busquetiers|13190||1cr|1th||dt
+A Fleur de bois|mh|||Villa Lou Baou Chemin De la Ribassière|13190||yw|1a8||dt
+La Tarente 2|mh|||454, chemin de la Ferme Peissot|13190||151|1hd||dt

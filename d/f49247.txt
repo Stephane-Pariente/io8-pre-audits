@@ -1,5 +1,9 @@
 @f49247|47.2|-0.9|fr|La Possonnière
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Fleur d'orange|mh||||49170||1ax|185|o
-Loge & Broc|mh|||Lieu-dit La Loge 9|49170||1d8|1cm|o
+Loge & Broc|ap|||Lieu-dit La Loge 9|49170||1d8|1cm|o
 Camping Municipal du Port|cp|1||Le port|49170||1c0|1nr|m
 Gîtes de la hutte|ch||||49170||1di|1py|mo
+Camping du Port|cp|2||Le Port|49170||1ch|1n5||dt
+Chambres d'Hôtes le Clos devant le Jeu|mh|||Chemin de Bel Air|49170||1cl|1p7||dt
+Chambres d'Hôtes au Fabuleux Festin|mh|||2551 route de l'alleud|49170||1d7|1cz||dt

@@ -1,5 +1,7 @@
 @f78158|48.7|2.0|fr|Le Chesnay-Rocquencourt
-Hôtel Novotel Château de Versailles|h|4|106|4 boulevard Saint Antoine|78150||w4|zo
-B&B Hotel Versailles Rocquencourt|h|3|99|1 Avenue de Voluceau|78150||121|tf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Château de Versailles|h|4|106|4 boulevard Saint Antoine|78150||w4|zo|
+B&B Hotel Versailles Rocquencourt|h|3|99|1 Avenue de Voluceau|78150||121|tf|
 Hôtel Mercure Versailles Parly 2|h|4|89|Rue de Marly le roi|78150||103|wq
 B&B Hôtel Paris Versailles|h|3|72|44 avenue Dutartre|78150||z4|x2
+Mercure Versailles Paris Ouest|h|4||Rue de Marly le Roi|78150||zx|wt||dt

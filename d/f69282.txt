@@ -1,8 +1,13 @@
 @f69282|45.6|4.8|fr|Meyzieu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Lyon Grand Stade Meyzieu|h|2|91|8 ter rue de la République|69330||1b1|1g8
 Hôtel Kyriad Lyon Est - Stadium - Eurexpo|h|3|87|Rue du 24 Avril 1915|69330||1bk|1gm
-Hôtel ibis Styles Lyon Meyzieu Arena Stadium|h|3|76|2 bis rue du 24 Avril 1915|69330||1bl|1fy
+Hôtel ibis Styles Lyon Meyzieu Arena Stadium|h|3|76|2 bis rue du 24 Avril 1915|69330||1bl|1fy|
 Hôtel des Lumières|h|3|72|150 rue de la république|69330||18j|1ry
-Hôtelcampanile Prime - Lyon Meyzieu Eurexpo Arena Stadium|h|3|40|2 rue du 24 Avril 1915|69330||1bl|1fu
+Hôtelcampanile Prime - Lyon Meyzieu Eurexpo Arena Stadium|h|3|40|2 rue du 24 Avril 1915|69330||1bl|1fu|
 B&B Hôtel|h|||Rue de la République 8 ter|69330||1az|1g6|o
 Les Voiles du Grand Large|h||||69330||1gu|1h1|o
+Abys Hôtel|h|2||2 rue du 24 avril 1915|69330||1bl|1fw||dt
+Hôtel des Lumières|h|3||150 rue la République|69330||18t|1qa||dt
+B & B Lyon Meyzieu Grand Stade|h|2||8 ter rue de la République|69330||1ab|1kk||dt
+Hôtel Grand Est|h|3||2 bis rue du 24 avril 1915|69330||1bj|1gm||dt

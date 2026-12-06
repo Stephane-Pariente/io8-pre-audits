@@ -1,7 +1,8 @@
 @f14409|49.1|-0.4|fr|Merville-Franceville-Plage
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Windy|h|3|74|21 Avenue Jean Mermoz|14810||1f9|1l3
-Hôtel Face à la Mer|h|3|32|42 boulevard Wattier|14810||1fi|1in
-Hôtel le Vauban|h|2|17|8 route de Cabourg|14810||1df|1i4
+Hôtel Face à la Mer|h|3|32|42 boulevard Wattier|14810||1fi|1in|
+Hôtel le Vauban|h|2|17|8 route de Cabourg|14810||1df|1i4|
 Hotel Chez Marion|h|3|15|10 place de la plage|14810||1f9|1jb
 Camping Ariane|cp|3||100 Route de Cabourg|14810||1eu|1m6|m
 Camping Le Relais|ap|||Route de Cabourg 83|14810||1fa|1me|mo
@@ -16,5 +17,9 @@ Chalet (nom non renseigné)|ch||||14810||1ez|1lu|mo
 Chalet (nom non renseigné)|ch||||14810||1fg|1lh|mo
 Chalet (nom non renseigné)|ch||||14810||1f1|1m1|mo
 Residence Le Bois Flotté|ap|||Route de Cabourg 71-73|14810||1es|1l9|mo
-Residence des Dunes|ap||||14810||1f9|1jj|mo
+Residence des Dunes|ap|2|||14810||1f9|1jj|mo
 Sarl Camping la Dune de Normandie|cp|4||83 route de Cabourg|14810||1f0|1mh|m
+Oasis Camping|cp|3||77 Route de Cabourg|14810||1ex|1mb||dt
+Camping Seasonova Le Point du Jour|cp|4||75 Route de Cabourg|14810||1ex|1m4||dt
+Camping de la Mer|cp|2||85 route de Cabourg 4 RUE ARISTIDE MAILLOL|14810||1fd|1oy||dt
+Les Chambres de Catherine|mh|||26 avenue de paris|14810||1eo|1iq||dt

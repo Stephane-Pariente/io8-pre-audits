@@ -1,4 +1,10 @@
 @f46177|44.7|1.7|fr|Loubressac
-Hôtel le Cantou 354|h|2|12|5 Place du foirail|46130||1bp|sv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cantou 354|h|2|12|5 Place du foirail|46130||1bp|sv|
 Le Relais de Castelnau|h||8||46130||1c2|ri|o
 Camping la Garrigue|cp|3||327 route de sarrouil|46130||1b7|s1|m
+La Chambre d'Alain|mh|||1146, route de Lacapelle|46130||1ak|rk||dt
+Hôtel Restaurant Le Relais de Castelnau|h|||Route de Padirac Rocamadour|46130||y8|-c||dt
+Filetfol|mh|||111 Allée de la Croix de Labalme|46130||1at|qq||dt
+Manoir de Rieuzal|mh|||370 Chemin de Rieuzal|46130||1gs|mt||dt
+Restaurant Le 354|h|||5, place du Foirail|46130||1bk|su||dt

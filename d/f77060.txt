@@ -1,3 +1,5 @@
 @f77060|48.1|2.3|fr|Buthiers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Maisonbleau|mh||||77760||1em|1c5|o
 Camping Ile de Loisirs de Buthiers|cp|2||73 rue des roches|77760||1hp|10v|m
+Camping -  Ile de Loisirs de Buthiers|cp|2||73 rue des Roches|77760||1he|118||dt

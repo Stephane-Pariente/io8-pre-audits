@@ -1,5 +1,6 @@
 @f05133|44.8|6.4|fr|Saint-Chaffrey
-Résidence le Hameau du Rocher Blanc|rt|4|89|832 rue du Centre|05330||11k|1fe
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Hameau du Rocher Blanc|rt|4|89|832 rue du Centre|05330||11k|1fe|
 Grand Hôtel Serre Chevalier|h|4|66|Place du téléphérique|05330||10u|1gf
 Residence Goelia l'Adret|rt|4|48|Allée des Petits Plans|05330||11v|1fc
 Hôtel Plein Sud|h|3|39|Rue de l'eyrette|05330||11b|1h3
@@ -16,3 +17,5 @@ Chalet Grand Pré|ch||||05330||xs|1nb|mo
 Chalet Mattange|ch|||Impasse du Remasse 6|05330||10r|1gs|mo
 Le Hameau du Clos|ch||||05330||xq|1nf|mo
 Village de Vacances pour Tous International les 4 Saisons|vv|3||Route de Grenoble|05330||yg|1mk|m
+La Renardière - Archipel Accueil International|vv|||273 Rue du Centre|05330||10q|1gl||dt
+Résidence Goélia L'Adret|vv|||Chantemerle Allée des Petits Plans|05330||10s|1gu||dt

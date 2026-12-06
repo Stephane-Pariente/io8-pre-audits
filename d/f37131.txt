@@ -1,3 +1,5 @@
 @f37131|47.3|0.9|fr|Limeray
-Hôtel Auberge de Launay|h|3|10|9 rue de la Rivière|37530||14l|14r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge de Launay|h|3|10|9 rue de la Rivière|37530||14l|14r|
 Camping le Jardin Botanique|cp|3||9 bis rue de la rivière|37530||14l|14r|m
+Ferme les Grillons|mh|||Lieu-dit Les Grillons|37530||17e|155||dt

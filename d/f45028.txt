@@ -1,9 +1,10 @@
 @f45028|47.6|1.5|fr|Beaugency
-Hostellerie de l'Ecu de Bretagne|h|3|32|5 rue de la maillé d'or|45190||1d9|zx
-Grand Hôtel de l'Abbaye|h|3|19|2 quai de l'abbaye|45190||1dc|11e
-Hôtel Restaurant le Beaugency|h|2|18|3 Avenue de Blois|45190||1de|zj
-Hôtel de la Sologne|h|3|15|6 Place Saint-Firmin|45190||1d6|10u
-Hôtel le Relais des Templiers|h|2|15|68 rue du Pont|45190||1dt|10j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie de l'Ecu de Bretagne|h|3|32|5 rue de la maillé d'or|45190||1d9|zx|
+Grand Hôtel de l'Abbaye|h|3|19|2 quai de l'abbaye|45190||1dc|11e|
+Hôtel Restaurant le Beaugency|h|2|18|3 Avenue de Blois|45190||1de|zj|
+Hôtel de la Sologne|h|3|15|6 Place Saint-Firmin|45190||1d6|10u|
+Hôtel le Relais des Templiers|h|2|15|68 rue du Pont|45190||1dt|10j|
 Auberge de jeunesse Beaugency-sur-Loire|ah||||45190||1ij|z8|o
-Gîte du Moulin Rouge|ch||2||45190||1dr|11f|mo
+Gîte du Moulin Rouge|ch|3|2||45190||1dr|11f|mo
 Camping Municipal Val de Flux|cp|3||Route de Lailly en Val|45190||1cw|162|m

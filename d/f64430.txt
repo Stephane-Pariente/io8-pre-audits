@@ -1,7 +1,18 @@
 @f64430|43.3|-0.9|fr|Orthez
-Hôtel Kyriad Orthez|h|3|24|Rue du Soulor|64300||1ep|14s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Orthez|h|3|24|Rue du Soulor|64300||1ep|14s|
 Chez Christiane et Gérard Chambres d'hôtes|mh||3|Chemin de l'École 825|64300||1ht|p4|o
 Le Grand Houx|mh||||64300||1g7|zn|o
 Hôtel (nom non renseigné)|h||||64300||1fu|z6|mo
 Hôtel (nom non renseigné)|h||||64300||1fs|10m|mo
 Le Paradis Perdu|ch||||64300||1j3|1fj|mo
+Jardin des remparts|mh|||23 rue Moncade|64300||1gp|z9||dt
+La Maison de Judith|mh|||2326 Route de Dax|64300||1oy|wi||dt
+La Soupière|h|||11 rue du Soulor|64300||1eq|14r||dt
+Le Terminus|h|||14 rue Saint Gilles|64300||1fr|10p||dt
+Maison Laqueyre|mh|||Relais des Arts 929 chemin Laqueyre|64300||1l9|14p||dt
+Martine LAFAYE|mh|||21 avenue du Corps Franc Pommiès|64300||1im|yr||dt
+Gîte Lou Cazalet|ac|||433 chemin de Cazalet Castétarbe|64300||1l5|oj||dt
+Maison Matachot|mh|||1611 chemin de Matachot|64300||1i5|199||dt
+Halte Jacquaire|ac|||14 rue de l'Horloge Hôtel de la Lune|64300||1gf|yv||dt
+Chez Isa|ac|||19 Rue du Pont Vieux|64300||1fg|y3||dt

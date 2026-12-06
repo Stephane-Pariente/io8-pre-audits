@@ -1,10 +1,14 @@
 @f63300|45.7|3.0|fr|Riom
-Hôtel Kyriad Clermont Ferrand Nord Riom|h|3|85|6 rue Louis Armstrong|63200||1ia|12l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Clermont Ferrand Nord Riom|h|3|85|6 rue Louis Armstrong|63200||1ia|12l|
 Hôtel B&B Clermont-Ferrand Nord Riom|h|2|80|7 avenue Georges Gershwin|63200||1ig|120
 Ace Hôtel Riom|h|3|56|Rue Louis Amstrong|63200|||
-Hôtel ibis Budget Clermont-Ferrand Nord Riom|h|2|56|Rue Louis Armstrong|63200||1ib|12g
+Hôtel ibis Budget Clermont-Ferrand Nord Riom|h|2|56|Rue Louis Armstrong|63200||1ib|12g|
 Hôtel Campanile Clermont-Ferrand Nord Riom|h|3|50|ZAC des Portes de Riom|63200|||
 Hôtel ibis Clermont-Ferrand Nord Riom|h|3|46|Avenue Georges Gershwin|63200||1i0|128
 Anemotel|h||||63200||1i7|12o|o
 B&B Hôtel|h||||63200||1ic|11q|o
 Hôtel de la Gare|h||||63200||1gv|x1|o
+Hôtel-Restaurant Campanile|h|3||4 rue Louis Armstrong Zone Artisanal et Commerciale Les Portes de Riom|63200||1ia|12i||dt
+Hôtel B&B|h|2||7 avenue George Gershwin|63200||1if|12c||dt
+Ace Hôtel Riom|h|3||Rue Louis Armstrong Zone d'Aménagement Concerté Portes de Riom|63200||1ia|12i||dt

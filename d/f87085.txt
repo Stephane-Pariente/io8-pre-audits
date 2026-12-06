@@ -1,38 +1,39 @@
 @f87085|45.7|1.0|fr|Limoges
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Appart'city Limoges|rt|3|134|3 rue Chaudron|87280||1hr|228
-Hôtel ibis Budget Limoges|h|2|120|14 rue du chinchauvaud|87100||12i|21s
-Hôtel Campanile Limoges Centre Gare|h|3|105|44 cours Gay Lussac|87000||11q|20u
-Hôtel ibis Styles Limoges Centre|h|3|96|43 avenue de la Révolution|87000||yd|209
-Hôtel Novotel Limoges le Lac|h|4|90|2 avenue d'Uzurat|87280||1af|233
-Hôtel Mercure Limoges Royal Limousin|h|4|82|Place de la République|87000||10o|20a
-Hôtel B&B Limoges Gare|h|2|80|24 Allée de Seto|87000||11h|22i
-B&B Hotel Limoges 3|h|3|78|26 rue Frédéric Bastiat|87280||1fo|28o
-Hôtel Cheops 87|h|1|75|55 rue de l'Ancienne École Normale|87000||wn|276
-Brit Hotel Limoges Centre Gare|h|4|72|17 Avenue du Général De Gaulle|87000||119|21r
-Hôtel ibis Budget Limoges Nord|h|2|72|110 avenue de Brachaud|87280||1cs|27l
+Hôtel ibis Budget Limoges|h|2|120|14 rue du chinchauvaud|87100||12i|21s|
+Hôtel Campanile Limoges Centre Gare|h|3|105|44 cours Gay Lussac|87000||11q|20u|
+Hôtel ibis Styles Limoges Centre|h|3|96|43 avenue de la Révolution|87000||yd|209|
+Hôtel Novotel Limoges le Lac|h|4|90|2 avenue d'Uzurat|87280||1af|233|
+Hôtel Mercure Limoges Royal Limousin|h|4|82|Place de la République|87000||10o|20a|
+Hôtel B&B Limoges Gare|h|2|80|24 Allée de Seto|87000||11h|22i|
+B&B Hotel Limoges 3|h|3|78|26 rue Frédéric Bastiat|87280||1fo|28o|
+Hôtel Cheops 87|h|1|75|55 rue de l'Ancienne École Normale|87000||wn|276|
+Brit Hotel Limoges Centre Gare|h|4|72|17 Avenue du Général De Gaulle|87000||119|21r|
+Hôtel ibis Budget Limoges Nord|h|2|72|110 avenue de Brachaud|87280||1cs|27l|
 Hôtel B&B Limoges 1|h|2|70|52 rue Frédéric Bastiat|87280||1go|28u
 Hôtel Kyriad Limoges Centre Gare Atrium|h|3|70|22 allée de Séto|87280||1b6|29i
-Hôtel Premiere Classe Limoges|h|1|70|54 Rue Frédéric Bastiat|87280||1gr|28u
-Hôtel ibis Limoges Centre|h|3|68|6 boulevard Victor Hugo|87000||10s|1yv
+Hôtel Premiere Classe Limoges|h|1|70|54 Rue Frédéric Bastiat|87280||1gr|28u|
+Hôtel ibis Limoges Centre|h|3|68|6 boulevard Victor Hugo|87000||10s|1yv|
 Hôtel B&B Limoges 2|h|2|61|46 rue Frédéric Bastiat|87280||1gf|28t
-Hotel Kyriad Limoges Ester|h|3|60|6 rue du Puy Ponchet|87100||173|27e
-Hôtel Kyriad Direct Limoges Nord|h|2|50|30 Rue Frédéric Bastiat|87280||1fr|28o
+Hotel Kyriad Limoges Ester|h|3|60|6 rue du Puy Ponchet|87100||173|27e|
+Hôtel Kyriad Direct Limoges Nord|h|2|50|30 Rue Frédéric Bastiat|87280||1fr|28o|
 Hôtel The Originals Access Limoges Nord|h|2|49|42 rue de Frédéric Bastiat|87280||1g8|28s
 Fasthôtel Limoges|h|2|48|27 rue Frédéric Bastiat|87280||1fw|28o
-Best Western Plus Hôtel Richelieu|h|4|46|40 avenue Baudin|87000||ys|1zh
+Best Western Plus Hôtel Richelieu|h|4|46|40 avenue Baudin|87000||ys|1zh|
 Be Guest Limoges Sud - Complexe Bg|h|3|44|270 rue de Toulouse|87000||v6|267
 Nature Limoges Nord|h|3|43|21 allée du Moulin Pinard|87100||16d|1zk
-Hôtel le Domaine Golf Saint Lazare|h|3|41|Avenue du Golf|87000||v4|27n
-Hôtel du Parc|h|2|38|18 allée du Moulin Pinard|87280||1a0|22x
+Hôtel le Domaine Golf Saint Lazare|h|3|41|Avenue du Golf|87000||v4|27n|
+Hôtel du Parc|h|2|38|18 allée du Moulin Pinard|87280||1a0|22x|
 Hôtel Citotel les Alizés|h|2|36|79 avenue de l'aéroport|87100||192|1ce
 Hôtel des Deux Moulins|h|3|35|48 bis avenue Garibaldi|87280|||
 Enzo Hotel By Kyriad Direct|h|2|30|25 place jourdan|87000||10h|217
 Hôtel Saint-Martial The Originals City|h|3|29|21 Rue Armand Barbes|87000||106|1wt
-Hôtel de la Paix|h|2|26|25 place jourdan|87000||10h|217
+Hôtel de la Paix|h|2|26|25 place jourdan|87000||10h|217|
 The Originals City Theo Limoges Nord|h|3|24|42 RUE FREDERIC BASTIAT|87280||1g8|28s
-Hôtel Gambettes|h|3|20|19 boulevard gambetta|87000||zg|1zs
-Le Phénix Hôtel|h|2|14|9 COUR JOURDAN|87000||10w|21f
-Hôtel Préfecture|h|3|13|5 rue de la prefecture|87000||10x|1zn
+Hôtel Gambettes|h|3|20|19 boulevard gambetta|87000||zg|1zs|
+Le Phénix Hôtel|h|2|14|9 COUR JOURDAN|87000||10w|21f|
+Hôtel Préfecture|h|3|13|5 rue de la prefecture|87000||10x|1zn|
 Hôtel de la Poste|h|2|9|1 à 3 rue aristide briand|87000|||
 Maison Durieux|mh||4|Avenue de Landouge 233|87100||13r|1hl|o
 Accueil Pèlerin des Sœurs de Saint-Francois d'Assise|ah||||87000||zr|21s|o
@@ -48,6 +49,39 @@ L'Aiglon|h|||Rue du Crucifix 8|87000||12w|1z9|o
 Le Marceau|h|||Avenue de Turenne 2|87100||12q|201|o
 Mercure Accor Hotels|h||||87000||10q|20h|o
 Orléans Lion d'Or|ah|2|||87000||10x|21e|o
-Ptit Déj Hôtel Limoges Nord|h||||87280||1g7|28y|o
+Ptit Déj Hôtel Limoges Nord|h|3|||87280||1g7|28y|o
 Sure Hotel|h||||87000||to|2ay|o
-Appart'City|ap||||87000||xn|219|mo
+Appart'City|ap|3|||87000||xn|219|mo
+Contact Hôtel Limoges - Hôtel des Deux Moulins|h|3||48 bis AVENUE GARIBALDI|87000||11v|208||dt
+Hôtel B&B Limoges Gare|h|2||24 allée de Seto|87000||13r|21p||dt
+Cit'Hôtel Les Alizés|h|2||79 avenue de l'aéroport|87100||18u|1cd||dt
+Hotel Restaurant de la Poste|h|2||1 - 3 rue Aristide Briand|87100||124|21x||dt
+Chambre et Maison d'Hôtes L'Ephémère|mh|||14 rue de La Borie|87100||11w|1vy||dt
+Hôtel Restaurant Campanile Limoges Nord|h|3||21 allée du Moulin Pinard ZI Nord Uzurat|87000||19p|22x||dt
+Brit Hôtel Essentiel Limoges Nord|h|2||ZI Nord 27 rue Frédéric Bastiat|87280||1fn|28t||dt
+Hôtel B&B - 2|h|2||ZI Nord 46 rue Frédéric Bastiat|87280||1fw|28z||dt
+Chambre d'hôtes Edouard et Louise|mh|||Allée Henri Moissan|87100||18x|209||dt
+Hôtel B&B - 1|h|2||ZI Nord 52 rue Frédéric Bastiat|87280||1gx|28w||dt
+Chambres d'hôtes de l'Auraine|mh|||7 allée Robert Chapatte Mme Morquin|87100||18u|20n||dt
+Maison d'hôte Les Allois|mh|||Les Allois 2 rue des allois centre ville cathédrale|87000||zy|21v||dt
+Les Carpes à Limoges|mh|||Bellegarde 6, rue Jacqueline Auriol|87000||1bv|1e6||dt
+Le Clos Jargot|mh|||Le Clos Jargot 9 rue du Clos Jargot|87000||zh|24b||dt
+Résidence Habitat Jeunes Varlin Pont Neuf|ac|||32 rue de Fontbonne|87000||z6|23w||dt
+Hôtel des Beaux-Arts|h|||28 boulevard Victor Hugo|87000||10j|1yp||dt
+Chambres d'hôtes - Les chambres du Cloître|mh|||Rue de la Providence Centre-Hôtel de Ville Emailleurs Chambres d'hôtes - Les chambres du Cloître|87000||102|21s||dt
+Villa Beaupeyrat|vv|||27 rue Petiniaud Beaupeyrat|87000||z6|1y8||dt
+Chambres d'Hôtes le Poudrier|mh|||Route du Palais sur Vienne|87000||15n|2aq||dt
+Maison Blanche|vv|||321 avenue Saint-Surin|87000||117|1xd||dt
+Hôtel Formule 1|h|||ZI Nord Rue Frédéric Bastiat|87280||1fk|28o||dt
+Les Argentiers|vv|||5 rue des Argentiers|87000||zl|1ym||dt
+Résidence hôtelière Villa Fleury|vv|||13 Avenue du Général de Gaulle|87000||117|21p||dt
+Apparts Confort 87|vv|||198 rue de Toulouse|87000||w0|24z||dt
+Le sas de Fanny|mh|||69 Ter Rue Armand Barbès Centre Gare Marceau|87100||13a|201||dt
+Mon Appart'Hôtel|vv|||Centre-Hôtel de Ville Emailleurs 21 Rue du Général du Bessol|87100||125|21j||dt
+Dupain & Dubeurre|vv|||Centre-Hôtel de Ville Emailleurs 24 Rue Petiniaud Dubos|87100||125|21a||dt
+Chambres d'hôtes chez Marie Reine|mh|||33 Rue Charlemagne La Bastide-la Brégère|87100||153|21l||dt
+La Cabane Jaune|h|||Centre-Hôtel de Ville Emailleurs 6 Boulevard Victor Hugo|87000||10t|1yv||dt
+Le Temple du Jeu|ac|||6 Rue Adrien Dubouché|87000||108|1z9||dt
+Sortilèges|ac|||23 Rue Adrien Dubouché|87000||10d|1z5||dt
+Chez Françoise|mh|||27 Rue André Malraux|87000||rs|21x||dt
+Les Jardins d'Arcadie|vv|||12 Rue Camille See|87000||z6|1uc||dt

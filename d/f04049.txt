@@ -1,4 +1,7 @@
 @f04049|43.9|5.9|fr|Château-Arnoux-Saint-Auban
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Bonne Étape|h|4|18|Chemin du lac|04160||1hv|v9
-Hôtel du Lac|h|2|16|12 Allée Des Érables|04160||1js|uk
+Hôtel du Lac|h|2|16|12 Allée Des Érables|04160||1js|uk|
 Hôtel du Château|h||||04160||1hi|u8|o
+Hôtel La Bonne Etape|h|4||5 Chemin du Lac|04160||1ht|uo||dt
+Chambre d'hôtes : Maison provençale|mh|||Rue de l'Europe|04160||1fl|sn||dt

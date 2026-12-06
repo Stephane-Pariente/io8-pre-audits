@@ -1,3 +1,8 @@
 @f71105|46.1|4.6|fr|Charnay-lès-Mâcon
-Fasthôtel Mâcon Sud|h|2|29|139 chemin de la Petite Grosne|71850||1fn|1eh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Fasthôtel Mâcon Sud|h|2|29|139 chemin de la Petite Grosne|71850||1fn|1eh|
 Hôtel Restaurant le Moulin du Gastronome|h|3|10|540 Route de Cluny|71850||1mi|1ht
+Hôtel-Restaurant Le Moulin du Gastronome|h|3||540, route de Cluny Champgrenon|71850||1mo|1h4||dt
+Les Tremières|mh|||424 Chemin du Marbou|71850||1m6|1ai||dt
+Chambre d'Hôtes Le Carge d'Arlay|mh|||280 chemin du Carge d'Arlay|71850||1n8|1ho||dt
+Résidence Services Séniors Le Bouquet|ac|||50 Rue de Hongrie|71850||1mr|1l1||dt

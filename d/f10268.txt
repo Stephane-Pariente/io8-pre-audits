@@ -1,4 +1,8 @@
 @f10268|48.3|3.3|fr|Nogent-sur-Seine
-Hôtel Saint Laurent|h|3|42|21 rue des fossés|10400||1hf|1jh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Saint Laurent|h|3|42|21 rue des fossés|10400||1hf|1jh|
 Hôtel au Beau Rivage|h|3|10|20 rue Villiers aux Choux|10400||1jo|1lj
 Appartement touristique (nom non renseigné)|ap||||10400||1gj|1j4|mo
+La Ferme Saint Laurent|mh|||16 boulevard Carnot Ferme Saint Laurent 15 avenue Galliéni|10400||1ge|1jy||dt
+A la Belle Dame|h|||5 bis Ancienne Route de Villenauxe|10400||1it|1j2||dt
+Le Relais de l'Endormie|mh|||2-4 rue du Poncelot|10400||1h3|1ke||dt

@@ -1,17 +1,22 @@
 @f34154|43.4|3.8|fr|Mauguio
-Résidence Goélia Aguylène|rt|2|83|170 Rue de la Gardiole|34130||13z|1br
-Hôtel ibis Budget Montpellier Aéroport Parc des Expos|h|2|77|121 avenue Jacqueline Auriol|34130||1e0|16r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia Aguylène|rt|2|83|170 Rue de la Gardiole|34130||13z|1br|
+Hôtel ibis Budget Montpellier Aéroport Parc des Expos|h|2|77|121 avenue Jacqueline Auriol|34130||1e0|16r|
 ibis Styles Montpellier Aeroport Parc des Expos|h|3|74|121 AVENUE JACQUELINE AURIOL|34130||1e0|16r
-Greet Hotel Montpellier Aeroport Parc des Expo|h|2|69|1225 rue Hélène Boucher|34130||1gt|12s
+Greet Hotel Montpellier Aeroport Parc des Expo|h|2|69|1225 rue Hélène Boucher|34130||1gt|12s|
 Aéroport Hôtel|h|3|65|Aéroport Montpellier Méditerranée|34130||1dq|189
 Hôtel Kyriad Montpellier Aéroport|h|3|50|Espace commercial fréjorgues ouest, 273 rue Roland garros|34130|||
-Le Sud Hôtel|h|2|42|1315 rue Hélène Boucher|34130||1h1|12s
-Forme Hôtel Montpellier|h|3|40|185 rue Charles Lindbergh|34130||1gd|11a
-Hôtel le Carnon Restaurant Kazanis|h|2|15|9 place Cassan|34130||13t|1co
-Hotel le Gedeon|h|2|13|159 AVENUE GRASSION CIBRAND|34130||14n|1f4
-Hôtel Clair de Lune|h|2|8|5 place Cassan|34130||13s|1cl
+Le Sud Hôtel|h|2|42|1315 rue Hélène Boucher|34130||1h1|12s|
+Forme Hôtel Montpellier|h|3|40|185 rue Charles Lindbergh|34130||1gd|11a|
+Hôtel le Carnon Restaurant Kazanis|h|2|15|9 place Cassan|34130||13t|1co|
+Hotel le Gedeon|h|2|13|159 AVENUE GRASSION CIBRAND|34130||14n|1f4|
+Hôtel Clair de Lune|h|2|8|5 place Cassan|34130||13s|1cl|
 Ibis Budget Montpellier Aéroport|h|2|77|Avenue Jacqueline Auriol 121|34130||1e0|15l|o
 Château la Banquière|mh||5|Chemin de la Banquière|34130||1iu|14m|o
 Le Cheval Blanc|h||||34130||1o4|1mc|o
-Maison familiale Firmin Cabanis|ah||||34130||14u|1g1|o
+Maison familiale Firmin Cabanis|ac||||34130||14u|1g1|o
 Résidence Skyline|ap||52|Avenue Jacqueline Auriol|34130||1dq|15e|mo
+THE ORIGINALS MONTPELLIER SUD NEPTUNE|h|3||Carnon Plage 239 Rue de l'Etang de l'Or|34130||14h|1cc||dt
+CAMPING CAPFUN MILLE PÉPITES|cp|5||Rue de l'Aigoual Rue Du Levant|34130||160|1hy||dt
+MAUGUIO CENTER HÔTEL|h|||219 Grand Rue François Miterrand|34130||1o5|1mc||dt
+DOMAINE FINCA LESSYA - LODGE INSOLITE & SPA - LODGE PRESTIGE DE L'OLIVERAIE|mh|||Finca Lessya, Chemin dit secon|34130||1ms|1r7||dt

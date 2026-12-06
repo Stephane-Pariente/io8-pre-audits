@@ -1,3 +1,6 @@
 @f33159|45.1|-0.7|fr|Étauliers
-Hôtel le Relais de l'Estuaire|h|3|30|79 rue Principale|33820||yo|z9
-Hôtel les Platanes|h|2|10|4 route de Saint-Savin|33820||xz|zd
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais de l'Estuaire|h|3|30|79 rue Principale|33820||yo|z9|
+Hôtel les Platanes|h|2|10|4 route de Saint-Savin|33820||xz|zd|
+Hôtel Les Platanes|h|2||4 route de Saint-Savin|33820||w9|10n||dt
+Chant'Alouette|mh|||60 route Les Mathas Les Mathas|33820||12r|ye||dt

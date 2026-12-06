@@ -1,5 +1,8 @@
 @f66085|42.4|2.2|fr|Fuilla
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 A l'Ombre du Fort - Chez l'Ours|mh||||66820||1hf|1bn|o
 Auberge Mas du Cèdre|mh|||Domaine Sainte-Eulalie 2|66820||1ge|1b3|o
 La Casa Majou|mh||||66820||19x|17y|o
 Camping le Rotja|cp|3||11 avenue de la rotja|66820||174|19f|m
+CAMPING LE ROTJA|cp|3||6 chemin de la Mouillere|66820||192|185||dt
+CASA DEL VEINATS|ac|||41 ancien chemin de Villefranche|66820||19c|194||dt

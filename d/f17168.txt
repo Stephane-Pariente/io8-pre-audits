@@ -1,6 +1,7 @@
 @f17168|45.8|-1.2|fr|Fouras
-Grand Hôtel des Bains|h|3|37|15 rue du Général Bruncher|17450||1fv|st
-Hôtel la Roseraie|h|2|18|2 rue éric tabarly|17450||1hs|s4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel des Bains|h|3|37|15 rue du Général Bruncher|17450||1fv|st|
+Hôtel la Roseraie|h|2|18|2 rue éric tabarly|17450||1hs|s4|
 Hôtel le Galet Bleu|h|2|11|20 rue du général BRUNCHER|17450||1ft|sv
 Le Bois Vert|mh||||17450||1gz|s4|o
 Les Portes du Pertuis|mh||||17450||1g4|zd|o
@@ -13,3 +14,4 @@ Chalet (nom non renseigné)|ch||||17450||1ea|xm|mo
 La Guillaumette|ch|||Rue de la Fée au Bois 6|17450||1gi|tw|mo
 La salamandre|ch||||17450||1cl|wm|mo
 Village de Vacances Azureva Fouras|vv|3||9 route de Soumard|17450||1dl|x9|m
+Les Rieuses|mh|||33 rue Brossolette|17450||1fd|v7||dt

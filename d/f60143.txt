@@ -1,2 +1,8 @@
 @f60143|49.1|1.7|fr|Chaumont-en-Vexin
-Hôtel Saint Nicolas|h|2|17|17 rue de la République|60240||19v|1f0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Saint Nicolas|h|2|17|17 rue de la République|60240||19v|1f0|
+Hôtel du Golf de Rebetz|h|||5 Chemin de Rebetz|60240||1ak|1iv||dt
+Château de Bertichères|h|||Country Club de Chaumont|60240||1bd|177||dt
+Le relais des hirondelles|mh|||3 passage Damiens|60240||197|1er||dt
+La Halte du Vexin|mh|||17 RUE DE LA REPUBLIQUE|60240||192|1en||dt
+Château de Bertichères|h|||Hotel Country Club de Chaumont 1 Bertichères|60240||1aj|15u||dt

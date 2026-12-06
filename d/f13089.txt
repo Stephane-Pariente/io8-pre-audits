@@ -1,4 +1,5 @@
 @f13089|43.7|4.8|fr|Saint-Andiol
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Albergo Provenza|h|||Chemin de la Crau|13670||z8|17a|o
 Le Mas Des Peupliers|h|||Chemin des Costières|13670||w9|zd|o
 Gourmandine|ch|||Route de Verquières 774|13670||120|111|mo
@@ -6,4 +7,6 @@ Gîte Le Jasmin|ch|||Chemin du Clos de Verquières 175|13670||12a|12d|mo
 Gîtes Cabannes : Mas Saint-Pierre en Provence|ch|||Route de Cavaillon 3618|13440||11y|1ds|mo
 Le 7 Mas Provençal - Mas Provence|ch|||Route des Agasses|13670||11y|19j|mo
 Mas Roland|ch||||13670||10v|19i|mo
-Mas de la douceur|ch|||Route de Cavaillon 3153|13670||10z|1fs|mo
+Mas de la douceur|ch|3||Route de Cavaillon 3153|13670||10z|1fs|mo
+Les Animaux et Marino - Les Truck Lodges|mh|||2641 Chemin des Costières|13670||vq|w0||dt
+Mas Galinette|mh|||34 Chemin du Grand Barraly|13670||10w|117||dt

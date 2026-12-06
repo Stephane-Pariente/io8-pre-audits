@@ -1,4 +1,8 @@
 @f89318|47.2|3.8|fr|Quarré-les-Tombes
-Hôtel le Morvan|h|3|8|6 RUE DES éCOLES|89630||1ar|1j0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Morvan|h|3|8|6 RUE DES éCOLES|89630||1ar|1j0|
 Auberge de l’Âtre|h||||89630||10q|1s9|o
 Les jardins de Ciezalel|ch|||6|89630||1es|1iw|mo
+Hôtel du Nord|h|2||25, place de l'Eglise|89630||1au|1il||dt
+Auberge de l'Atre|h|3||Les Lavaults|89630||11h|1sn||dt
+Les Brizards|ah|||6 Rue de l'Odette|89630||14i|1ya||dt

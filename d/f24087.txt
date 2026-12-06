@@ -1,5 +1,10 @@
 @f24087|44.7|0.9|fr|Castels et Bézenac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel l'Atelier d'Épicure|h|3|9|ARGENTONESSE|24220||1a0|1ax
-Gite La Grange|mh||||24220||18f|1dw|o
+Gite La Grange|ap||||24220||18f|1dw|o
 Le Domaine de la source|ch||||24220||1am|17m|mo
 Prl les Chalets de la Noyeraie|pr|3||191 impasse de la Noyeraie|24220||15o|1e7|m
+L'Atelier d'Épicure|h|3||Argentonnesse 1481 route de Beynac|24220||18f|19m||dt
+Les Chalets de la Noyeraie|pr|3||191 impasse de la noyeraie|24220||15h|1dm||dt
+Camping GCU Castels|cp|1||Les Masseries|24220||165|15o||dt
+La Chambre de Campagnac|mh|||299 chemin de Campagnac|24220||1d3|170||dt

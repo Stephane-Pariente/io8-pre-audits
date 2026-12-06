@@ -1,4 +1,8 @@
 @f26176|44.5|4.7|fr|Marsanne
-Hôtel les Aubergistes|h|2|13|2 place Auguste Canon|26740||13t|1c0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Aubergistes|h|2|13|2 place Auguste Canon|26740||13t|1c0|
 Hôtel de France|h|3|9|Place Émile Loubet|26740||140|1c2
 Camping Clicochic les Bastets|cp|4||335 chemin du camping|26740||17u|1h5|m
+Hôtel Pantoufle|h|3||2 Avenue René Chartron|26740||13z|1c1||dt
+Hôtel-Restaurant le Globe|h|||Place Auguste Canon|26740||13s|1by||dt
+Maison Saint Joseph|ac|||Quartier Fresneau|26740||155|1b8||dt

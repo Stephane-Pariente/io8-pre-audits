@@ -1,4 +1,5 @@
 @f29232|47.8|-4.3|fr|Quimper
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence 	terres de France - Appart-Hôtel Quimper|rt|3|95|6 rue de Locronan|29000||1iz|1h5
 Hôtel Océania Quimper|h|4|92|17 rue du Poher|29000||1fe|1go
 Hôtel Mercure Quimper Centre|h|4|83|21 bis avenue de la gare|29000||1hx|1li
@@ -32,3 +33,4 @@ Camping l'Orangerie de Lanniron|cp|5||83 allée de Lanniron|29000||1dp|1gl|m
 Hôtel (nom non renseigné)|h||||29000||1ga|1fz|mo
 Maison d'hôtes (nom non renseigné)|mh|||Rue Charles Gounod 30|29000||1jl|1ly|mo
 Maison d'hôtes (nom non renseigné)|mh||||29000||1aa|1u4|mo
+offretestot29vithpa|cp|||5 venelle de kergos|29000||1hf|1gp||dt

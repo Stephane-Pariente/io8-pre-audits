@@ -1,7 +1,10 @@
 @f35191|48.3|-1.5|fr|Les Portes du Coglais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Totinais|mh||2|La Totinais|35460||zt|1dm|o
-Chambres d'hôtes à la forge du Coglais|h||||35460||11y|17m|o
+Chambres d'hôtes à la forge du Coglais|mh||||35460||11y|17m|o
 Gîte d'étape pour randonneurs|ch|||Rue du Tertre - Montours|35460||149|1h4|mo
 L'Ecotay|ch|||L'Ecotay - La Selle-en-Coglès|35460||17b|1b1|mo
 La Touserais|ch|||La Touserais - La Selle-en-Coglès|35460||13t|1av|mo
 Le Clos des Sources|ch|||La Gaudinière - Coglès|35460||1c0|178|mo
+Le Trotteur|mh|||Coglès 120 Rue Saint-Jean|35460||187|12b||dt
+La Perle Rare SPA|mh|||La Selle-en-Coglès 205 La Buffardière|35460||140|16o||dt

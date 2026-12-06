@@ -1,6 +1,8 @@
 @f73328|45.5|5.7|fr|Viviers-du-Lac
-Hôtel Noemys Viviers-Du-Lac|h|2|40|85 Route du Bourget du Lac|73420||151|1hb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Noemys Viviers-Du-Lac|h|2|40|85 Route du Bourget du Lac|73420||151|1hb|
 Motel 991|h|3|27|564 Route d'Aix|73420||16k|1ly
 La Maison des Pêcheurs|h||15|Les Rives du Lac 611|73420||16n|1ho|o
 Hôtel Le Viviers|h||||73420||158|1m4|o
 Les Pieds dans l'Eau|h|2|||73420||169|1h9|o
+Motel991|h|3||564 route d'Aix|73420||172|1lw||dt

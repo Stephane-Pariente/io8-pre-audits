@@ -1,5 +1,6 @@
 @f76655|49.7|0.6|fr|Saint-Valery-en-Caux
-Hôtel du Casino|h|3|76|14 avenue Clémenceau|76460||19h|v3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Casino|h|3|76|14 avenue Clémenceau|76460||19h|v3|
 Hôtel Henri-IV|h|2||16|76460||1a4|ue|o
 Hôtel L'Annexe|h|||4|76460||1b2|vv|o
 Hôtel de la Poste|h|||10|76460||1ar|vb|o
@@ -8,3 +9,6 @@ Le Relais Fleuri|h||||76460||198|vl|o
 Les Bains|h|||15|76460||1aw|vb|o
 Camping d'Étennemare|cp|3||2 hameau d'etennemare|76460||18n|tr|m
 Chalet (nom non renseigné)|ch|||88a|76460||1ap|tv|mo
+Camping Etennemare|cp|3||21 Hameau d'Etennemare|76460||183|sl||dt
+Hôtel Eden|h|||21 place du Marché|76460||1ax|ve||dt
+Côté Sud|h|||Port de Plaisance 14 Avenue Clémenceau|76460||19d|v4||dt

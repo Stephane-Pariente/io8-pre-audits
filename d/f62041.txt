@@ -1,13 +1,14 @@
 @f62041|50.1|2.6|fr|Arras
-Hôtel Holiday Inn Express Arras|h|3|98|3 Rue du Docteur Brassart|62000||1fs|1du
-Hôtel Mercure Arras Centre Gare|h|4|98|58 boulevard Carnot|62000||1fy|1dl
-Hôtel ibis Styles Arras Centre|h|3|91|22 avenue Paul Michonneau|62000||1ib|1ew
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Holiday Inn Express Arras|h|3|98|3 Rue du Docteur Brassart|62000||1fs|1du|
+Hôtel Mercure Arras Centre Gare|h|4|98|58 boulevard Carnot|62000||1fy|1dl|
+Hôtel ibis Styles Arras Centre|h|3|91|22 avenue Paul Michonneau|62000||1ib|1ew|
 Hôtel B&B Arras|h|2|81|Parc des bonnettes|62000|||
-B&B Hôtel Arras Centre les Places|h|3|63|11 rue de justice|62000||1gz|1du
-Hôtel Moderne|h|3|50|1 boulevard Faidherbe|62000||1g7|1ee
+B&B Hôtel Arras Centre les Places|h|3|63|11 rue de justice|62000||1gz|1du|
+Hôtel Moderne|h|3|50|1 boulevard Faidherbe|62000||1g7|1ee|
 Hôtel les 3 Luppars|h|3|40|49 Grand Place|62000||1hl|1e4
-Hôtel de l'Univers|h|4|37|3/5 place de la croix rouge|62000||1gk|1c5
-Grand-place Hôtel|h||12||62000||1he|1dw|o
+Hôtel de l'Univers|h|4|37|3/5 place de la croix rouge|62000||1gk|1c5|
+Grand-place Hôtel|h|3|12||62000||1he|1dw|o
 La Cours des Grands|mh||4||62000||1h3|1dj|o
 La Cour des Carmes|mh||2||62000||1g9|1d4|o
 Au Coeure d'Eden|mh||||62000||1ge|1eo|o
@@ -18,5 +19,27 @@ La Maison de Josephine|mh||||62000||1he|1d3|o
 Le Soleil du Lion chambre d'hotes|mh||||62000||1i8|1ct|o
 Les Clés des Places|mh||||62000||1gu|1bs|o
 Les Dentelles du Presbytère|mh|3|||62000||1hr|1dt|o
-place O Reves|mh||||62000||1h7|1e8|o
+place O Reves|ap||||62000||1h7|1e8|o
 Gîte Mamarras|ap||||62000||1hg|1b2|mo
+Hôtel Les Trois Luppars|h|3||49 Grand'Place|62000||1hm|1e4||dt
+Appart Hôtel Diamant|h|2||3 place des héros|62000||1h6|1dc||dt
+B&B Arras|h|2||Rue de la Symphorine Parc des Bonnettes|62000||1k6|11f||dt
+ANAGRAM|h|||23 Grand Place|62000||1he|1dv||dt
+Le Passe Temps|h|||1 place du Maréchal-Foch|62000||1g6|1ej||dt
+Le Dôme|mh|||26 boulevard de Strasbourg|62000||1g9|1du||dt
+Originals City Arras|h|||4 rue des fleurs|62000||1ea|1l1||dt
+Brit Hotel Essentiel Arras|h|||4 rue des fleurs|62000||1e9|1l1||dt
+B&B|h|||Rue de la Symphorine|62000||1k6|11f||dt
+B&B|h|||Rue de la Symphorine|62000||1k6|11f||dt
+Entre Cour et Jardin|h|||2 rue des Fours|62000||1gn|1ax||dt
+INTRA MUROS|mh|||41 rue de Douai|62000||1gi|1f8||dt
+LE CHALET DE LA HULOTTE|mh|||19 bis rue d'Arras|62000||1em|zp||dt
+ALLEE DES HORTENSIAS|mh|||110 rue Emile zola|62000||1dn|1gv||dt
+La Chambre de Marie|mh|||18 rue Neuve du Rietz|62000||1fp|1f0||dt
+LE POURQUOI PAS|mh|||9 rue Charcot|62000||1ex|1ev||dt
+L'aire de camping-cars Arras Vallée de la Scarpe|cp|||17 boulevard Robert Schuman|62000||1iu|1ct||dt
+L'Hôtel Particulier|mh|||8 rue du Péage|62000||1gt|1b8||dt
+LE SAINT JAMES|h|||7 place Maréchal Foch|62000||1g6|1e5||dt
+Les Rêves By Isa|h|||1 Place Victor Hugo|62000||1g8|1aw||dt
+La Cour des Grands|mh|||27 place des Héros|62000||1h3|1dk||dt
+La Maison Diocésaine|h|||103 rue d'Amiens|62000||1gr|194||dt

@@ -1,3 +1,8 @@
 @f97210|14.5|-61.0|fr|Le François
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Fregate Bleue|h|3|16|Frégate Est 4|97240||t0|yz
 Hôtel Plein Soleil|h|4|16|Pointe Thalémont|97240||13c|tt
+HOTEL PLEIN SOLEIL|h|4||POINTE THALEMONT|97240||vb|v7||dt
+HOTEL-RESTAURANT FREGATE BLEUE|h|3||FREGATE EST 4 Hotel frégate bleue|97240||t9|zb||dt
+LA MAISON D'HOTES DE L'ILET OSCAR|mh|||BP 12 Les Fonds Blancs|97240||xs|ut||dt
+LES VILLAS DU LAGON|vv|||La Prairie Cap est|97240||nn|13y||dt

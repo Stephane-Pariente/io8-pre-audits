@@ -1,9 +1,13 @@
 @f35360|48.0|-1.4|fr|Vitré
-Hôtel ibis Vitré Centre|h|3|62|1 boulevard de Châteaubriant|35500||x9|1gv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Vitré Centre|h|3|62|1 boulevard de Châteaubriant|35500||x9|1gv|
 Hôtel le Magic|h|4|50|11 Rue de la trémoille|35500||x1|1h7
-Hôtel Restaurant la Grenouillère|h|2|32|63 rue d'Ernée|35500||zs|1kq
+Hôtel Restaurant la Grenouillère|h|2|32|63 rue d'Ernée|35500||zs|1kq|
 Hôtel du Château|h|2|22|5 rue rallon|35500||yf|1f6
 Hôtel le Petit Billot|h|2|20|5 bis place du général Leclerc|35500||y9|1gu
 Minotel|h|2|17|47 Rue Poterie|35500||yc|1fw
-Hôtel & Restaurant l'Espérance|h|2|14|21 Boulevard des rochers|35500||xj|1i2
+Hôtel & Restaurant l'Espérance|h|2|14|21 Boulevard des rochers|35500||xj|1i2|
 Camping Municipal Saint-Étienne|cp|3||109 Boulevard des Rochers|35500||w6|1in|m
+Le Magic Hôtel & Spa|h|4||11 Rue de la Trémoille|35500||y8|1fu||dt
+Camping Municipal de Vitré|cp|3||2 Allée de Saint-Étienne|35500||uc|1k9||dt
+Les suites de la Tour d’Embas|mh|||31 Rue d'En-Bas 31 Rue d'embas|35500||yc|1fh||dt

@@ -1,5 +1,8 @@
 @f89013|47.7|3.4|fr|Appoigny
-Hotel Mercure Auxerre|h|4|77|RN 6 - Lieu dit "Le Chaumois"|89380||16m|13z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Mercure Auxerre|h|4|77|RN 6 - Lieu dit "Le Chaumois"|89380||16m|13z|
 Hôtel Kyriad Auxerre Appoigny|h|3|66|Rue du Fossé du Bois|89380||16z|117
 Hôtel Kyriad Direct Auxerre Appoigny|h|2|44|Rue du fosse au bois|89380||16z|117
 La maison Jaune|mh||||89380||17v|zh|o
+SAS SAH Hôtel Kyriad Auxerre Appoigny|h|3||Rue du Fossé du Bois|89380||16g|133||dt
+Le Puits d'Athie|mh|||1 rue de l'Abreuvoir|89380||1cr|11q||dt

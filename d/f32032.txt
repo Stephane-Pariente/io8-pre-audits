@@ -1,3 +1,5 @@
 @f32032|43.4|0.1|fr|Bassoues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Château le Haget|cp|3||ROUTE DE MIELAN|32320||1dz|16m|m
 Camping de Saint Fris|cp|1||Saint Fris|32320||1e2|15s|m
+Camping Saint Fris|cp|1|||32320||1dr|154||dt

@@ -1,2 +1,5 @@
 @f54039|48.3|6.6|fr|Baccarat
-Hôtel Restaurant la Renaissance|h|3|18|31 rue des Cristalleries|54120||15a|13b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Renaissance|h|3|18|31 rue des Cristalleries|54120||15a|13b|
+La Maison d'Inès|mh|||La Maison d'Inès 47 rue Sainte Catherine|54120||186|12y||dt
+Camping du Cristal|cp|||12 Chemin près de Hon|54120||13w|13w||dt

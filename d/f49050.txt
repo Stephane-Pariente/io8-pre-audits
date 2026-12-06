@@ -1,7 +1,8 @@
 @f49050|47.2|-0.6|fr|Brissac Loire Aubance
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîtes Le presbytère|ah||||49250||1j1|26x|o
 La Grouas|mh|||Chemin de la Grouas 2|49320||10u|z6|o
-Le Castel|h||||49320||16t|169|o
+Le Castel|h|3|||49320||16t|169|o
 Manoir de la Groye|mh||||49320||1jd|19o|o
 Camping Yelloh ! Village Parc de Montsabert|cp|4||Camping Parc de Montsabert|49320||1cl|1y1|m
 Gîte Apolise|ch|||Rue Saint-Jean de L'Isle|49250||1iw|278|mo
@@ -10,3 +11,21 @@ Maison d'hôtes (nom non renseigné)|mh||||49320||yv|107|mo
 Maison d'hôtes (nom non renseigné)|mh||||49250||1f2|21v|mo
 Éco-gite de la Chapelle|ch||||49320||uh|1n4|mo
 Écoétang Camping de l'Étang|cp|4||603 impasse du Domaine de l'Étang, Brissac Quincé|49320||189|1a0|m
+Camping de l'Etang|cp|4||BRISSAC-QUINCE 603, impasse du Domaine de l'Etang|49320||17s|1a0||dt
+Camping Capfun Parc de Montsabert|cp|4||COUTURES 150 route de Montsabert|49320||1cg|1yn||dt
+Gîte d'étape Le Presbytère|ac|||Le Presbytère SAINT-REMY-LA-VARENNE|49320||1ix|26s||dt
+Camping à la Ferme La Belle Etoile|cp|||La Belle Etoile Brissac-Quincé|49320||110|19h||dt
+Maison Famille Rurale|ac|||Brissac Quincé 51, rue Louis Moron|49320||15z|177||dt
+Des Radis et des Hommes|cp|||1 Rue de la Charbonnerie|49250||1ie|26c||dt
+Chambres d'Hôtes des Giraudières|mh|||La Giraudière Vauchrétien|49320||17k|15z||dt
+La Gaignardiere|mh|||11 rue Gaignardière Saint Saturnin sur Loire|49320||1f4|18v||dt
+Chambres d'Hôtes le Logis de Clope Chien|mh|||Clope Chien  à Vauchrétien|49320||yy|10i||dt
+Logis de la Pichonnière|mh|||Charcé Saint Ellier sur Aubance 363 Chemin de la Pichonnière|49320||114|1e5||dt
+Chambre d'Hôtes la Volante Bouilloire|mh|||9, Rue de l'Ecole|49250||1ix|26m||dt
+Chambre d'Hôtes du Château Vert La Lasserie|mh|||2198, rte de Saint Melaine Lieu dit Château Vert La Lasserie|49320||15d|v4||dt
+Chambres d'Hôtes la Fontaine du Chêne|mh|||Coutures 7 chemin d'Orléans Etiau|49320||1em|1xu||dt
+Chambres d'Hôtes The Birds Way|mh|||rue de Verdun|49320||17n|15n||dt
+Moulin des Grois Chambres d'Hôtes|mh|||1 Route de Brissac|49250||1fg|1zt||dt
+CHAMBRES D'HÔTES LA DEMEURE DU GOUPIL|mh|||Brissac-Quincé Route d'Angers|49320||18q|15n||dt
+Chambres d'hôtes Confidences-Escale à Brissac|mh|||29 Rue de Verdun|49320||17a|15q||dt
+Chambres d'Hôtes Château d'Arts|mh||||49320||1hw|190||dt

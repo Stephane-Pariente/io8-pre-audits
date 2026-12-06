@@ -1,7 +1,14 @@
 @f58059|47.0|2.9|fr|La Charité-sur-Loire
-Hôtel le Bon Laboureur|h|2|16|Quai romain mollot|58400||1cn|uw
-Hôtel Mille et Une Feuilles|h|3|9|23 Avenue Gambetta|58400||1df|y3
-Hôtel la Pomme d'Or|h|3|8|8 avenue gambetta|58400||1dc|y1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Bon Laboureur|h|2|16|Quai romain mollot|58400||1cn|uw|
+Hôtel Mille et Une Feuilles|h|3|9|23 Avenue Gambetta|58400||1df|y3|
+Hôtel la Pomme d'Or|h|3|8|8 avenue gambetta|58400||1dc|y1|
 Gîte communal|ah||||58400||1de|wc|o
-Làô Refuge Gîte d'étape|ah||||58400||1d8|y6|o
+Làô Refuge Gîte d'étape|ac||||58400||1d8|y6|o
 Camping Municipal de la Saulaie|cp|3||Quai de la Saulaie|58400||1d3|v6|m
+Camping de La Saulaie|cp|3||Chemin de la Saulaie|58400||1dg|ut||dt
+La Cour du Château|mh|||21 Ter Cour du Château|58400||1dl|wc||dt
+Chez Luc|mh|||2A rue des ponteaux|58400||1dc|x5||dt
+Des Liens se tissent|mh|||15 rue de la Verrerie|58400||1d4|wr||dt
+Logement pèlerin de La Charité-sur-Loire|ac|||5 place Sainte-Croix|58400||1db|wc||dt
+Maison des Mots - B&B|mh|||6, rue du Nord|58400||1dh|x7||dt

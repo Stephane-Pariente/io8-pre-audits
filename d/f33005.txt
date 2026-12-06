@@ -1,7 +1,8 @@
 @f33005|44.6|-1.3|fr|Andernos-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel l'Océane Andernos|h|2|55|Avenue Franck Cazenave|33510||113|1mz
-Hôtel le 25|h|3|25|25 rue Sacchetti|33510||14r|1mg
-L'anderenis Boutique Hôtel|h|4|14|9 boulevard de la Plage|33510||139|1j1
+Hôtel le 25|h|3|25|25 rue Sacchetti|33510||14r|1mg|
+L'anderenis Boutique Hôtel|h|4|14|9 boulevard de la Plage|33510||139|1j1|
 Centre de Mer PEP|mo||||33510||170|1qb|o
 Colonie EDF|mo||||33510||15z|1p9|o
 Hôtel L'Île aux oiseaux|h||||33510||10u|1p6|o
@@ -14,3 +15,14 @@ Camping les Arbousiers|cp|3||134 avenue de Bordeaux|33510||17v|1r9|m
 Chalet (nom non renseigné)|ch||||33510||11x|1l6|mo
 Chalet (nom non renseigné)|ch||||33510||12t|1p7|mo
 Maison d'hôtes (nom non renseigné)|mh||||33510||11v|1ot|mo
+Villa Surcouf|mh|||26 rue Robert Surcouf|33510||17u|1oj||dt
+Hôtel l'Océane|h|2||Avenue Franck Cazenave|33510||10f|1md||dt
+Le Clair de Lune|mh|||2 rue Rosa Bonheur|33510||11r|1mb||dt
+Camping Fontaine Vieille|cp|4||4 boulevard du Colonel Wurtz|33510||yr|1pa||dt
+La Maison du Cotton|mh|||31 Rue Charles Aznavour|33510||16q|1mb||dt
+La Querencia|mh|||24 bis allée des Pervenches|33510||147|1mh||dt
+La Maison Côté Bois|mh|||7 Allée du Bois d'Arcy|33510||10m|1r5||dt
+Villa Herbert Chambres d'hôtes|mh|||15 boulevard Pierre Despagne|33510||16l|1ou||dt
+La Lisière du Bétey|mh|||19 allée Montesquieu|33510||13h|1nt||dt
+La Villa Mady|mh|||4 Allée des Mouettes|33510||120|1l0||dt
+Le Jardin 51|mh|||51 bis Avenue de Bordeaux|33510||14e|1la||dt

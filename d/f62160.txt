@@ -1,17 +1,18 @@
 @f62160|50.6|1.4|fr|Boulogne-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Evancy Marina Boulogne sur Mer|rt|3|107|Quai Chanzy|62200||yh|1j9
-B&B Hotel Boulogne-Sur-Mer Centre les Ports|h|3|79|11 boulevard diderot|62200||x9|1ks
-Hôtel ibis Budget Centre les Ports|h|2|64|2 bis boulevard Daunou|62200||x6|1lw
-Hôtel ibis Styles Boulogne-Sur-Mer Centre Cathédrale|h|3|49|62 rue Porte Neuve|62200||zd|1og
-Hôtel Opal'inn|h|3|42|168-170 Boulevard Sainte Beuve|62200||10u|1i8
-Auberge Hi Boulogne-Sur-Mer|ac||41|Place Rouget de Lisle|62200||wb|1lz
-Hôtel Restaurant la Matelote|h|4|35|80 boulevard Sainte-Beuve|62200||10e|1ie
-Hôtel le Metropole|h|3|25|51 rue thiers|62200||yh|1kz
-Hôtel Alexandra|h|2|18|93 rue Adolphe Thiers|62200||yu|1kj
-Hôtel de Londres|h|2|16|22 place de France|62200||y1|1kj
-Hôtel Opal'oriental|h|2|13|18 Bd pierre daunou|62200||wy|1mh
+B&B Hotel Boulogne-Sur-Mer Centre les Ports|h|3|79|11 boulevard diderot|62200||x9|1ks|
+Hôtel ibis Budget Centre les Ports|h|2|64|2 bis boulevard Daunou|62200||x6|1lw|
+Hôtel ibis Styles Boulogne-Sur-Mer Centre Cathédrale|h|3|49|62 rue Porte Neuve|62200||zd|1og|
+Hôtel Opal'inn|h|3|42|168-170 Boulevard Sainte Beuve|62200||10u|1i8|
+Auberge Hi Boulogne-Sur-Mer|ac||41|Place Rouget de Lisle|62200||wb|1lz|
+Hôtel Restaurant la Matelote|h|4|35|80 boulevard Sainte-Beuve|62200||10e|1ie|
+Hôtel le Metropole|h|3|25|51 rue thiers|62200||yh|1kz|
+Hôtel Alexandra|h|2|18|93 rue Adolphe Thiers|62200||yu|1kj|
+Hôtel de Londres|h|2|16|22 place de France|62200||y1|1kj|
+Hôtel Opal'oriental|h|2|13|18 Bd pierre daunou|62200||wy|1mh|
 Bed and Breakfast|mh||||62200||z5|1nj|o
-Hôtel Faidherbe|h|||Rue Faidherbe 10-12|62200||ye|1kd|o
+Hôtel Faidherbe|h|2||Rue Faidherbe 10-12|62200||ye|1kd|o
 Hôtel des arts|h||||62200||zl|1j8|o
 La Bononia|mh|||Rue Jean Zay 1|62200||zz|1po|o
 La Boulonnaise|mh|||Rue d'Aumont 18|62200||yh|1nf|o
@@ -21,3 +22,17 @@ Le Mirador|h|2||Rue de la Lampe 2|62200||xr|1kh|o
 Home by Lucie|ch|||Rue Louis Duflos 109|62200||10y|1ni|mo
 Meublé de tourisme|ap|3|||62200||103|1j1|mo
 Résidence universitaire|ap|||Rue de la Pompe 48|62200||ze|1ki|mo
+Evancy La Marina|vv|3||Boulevard du Quai Chanzy|62200||xs|1jq||dt
+Les Chambres du Beffroi|mh|3||44 PLACE DE LA RESISTANCE|62200||yn|1n6||dt
+Les Suites de l'Enclos - l'Enclos de l'Évéché|vv|1||29 Rue Saint Jean|62200||z1|1n7||dt
+Chambres d'Hôtes du Château|mh|||1 rue de Bernet|62200||yx|1oh||dt
+Opal Appart|vv|||12 rue Thiers|62200||yc|1l9||dt
+AU COIN DU SPA|mh|||74 Rue des Pipots|62200||yd|1ma||dt
+Grape bar (Hôtel Ibis Centre les Ports)|h|||11 Boulevard Diderot|62200||xb|1kt||dt
+CHAMBRES D'HÔTES LE RELAIS DE SAINT-JACQUES|mh|||14,rue du Château|62200||yx|1nw||dt
+La Belle Boulonnaise|mh|||15 Boulevard Mariette|62200||z4|1ms||dt
+Les paridés|mh|||2 Boulevard Jean-Jaurès|62200||wx|1gw||dt
+O BEAU REPERE|mh|||116 Rue de Beaurepaire|62200||10w|1n9||dt
+Le Beaufort - Nausicaá|mh|||156 boulevard Sainte-Beuve|62200||10t|1i9||dt
+BUCCIALI|mh|||47, rue de la tour Notre Dame|62200||zk|1nb||dt
+Hôtel Restaurant Monsieur Georges|h|||102 quai Léon Gambetta|62200||zl|1j8||dt

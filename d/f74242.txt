@@ -1,4 +1,5 @@
 @f74242|45.7|6.0|fr|Saint-Jorioz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge le Semnoz|h|2|43|Route de Monnetier|74410||zc|177
 Au Villard chambres d'hôtes|mh||||74410||yz|1a5|o
 Auberge du Semnoz|h|2|||74410||yw|166|o
@@ -11,3 +12,5 @@ Camping le Crêtoux|cp|3||1059 route d'entredozon|74410||wq|14u|m
 Camping le Solitaire du Lac|cp|4||615 route de Sales|74410||133|19r|m
 Lac d'Annecy Camping|cp|4||1184 route d'Albertville|74410||10b|1dm|m
 Village de Vacances le Pré du Lac|vv|4||209 impasse des champs fleuris|74410||zg|1fh|m
+Ternélia "Le Pré du Lac"|vv|||209 impasse des Champs Fleuris|74410||zc|1ew||dt
+Les Ô d'Annecy|mh|||1132 route de la Côte|74410||10g|146||dt

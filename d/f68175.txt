@@ -1,8 +1,11 @@
 @f68175|48.0|7.0|fr|Lapoutroie
-Hôtel Restaurant du Faudé|h|2|29|28 rue du Général Dufieux|68650||169|1b1
-Hôtel au Vieux Moulin|h|2|20|57 rue du Général Dufieux|68650||16t|1al
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant du Faudé|h|2|29|28 rue du Général Dufieux|68650||169|1b1|
+Hôtel au Vieux Moulin|h|2|20|57 rue du Général Dufieux|68650||16t|1al|
 Hôtel Restaurant les Alisiers|h|3|13|Lieu-dit Faudé|68650||13z|19s
-Hôtel le Bouton d'Or|h|2|10|31 Le Bermont|68650||14j|144
-Hôtel Résidence de l'Étang du Devin|h|2|7|105 étang du devin|68650||18x|zb
+Hôtel le Bouton d'Or|h|2|10|31 Le Bermont|68650||14j|144|
+Hôtel Résidence de l'Étang du Devin|h|2|7|105 étang du devin|68650||18x|zb|
 Ferme Auberge Brézouard|ah||||68650||1ek|12d|o
 Ferme Auberge Kebespre|mh||||68650||18n|15y|o
+Hôtel-restaurant Les Alisiers|h|3||5 Faudé|68650||143|1aj||dt
+Hôtel Etoile Alsacienne|h|||5 Rue de l’Europe|68650||14t|1g4||dt

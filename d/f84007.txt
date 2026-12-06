@@ -1,46 +1,47 @@
 @f84007|43.8|4.6|fr|Avignon
-Résidence les Cordeliers|rt|2|170|49 rue du Portail Magnanen|84000||141|1mr
-Hôtel Novotel Avignon Centre|h|4|130|20 boulevard Saint-Roch|84000||13o|1k7
-Avignon Grand Hôtel|h|4|123|34 boulevard Saint Roch|84000||13n|1kk
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Cordeliers|rt|2|170|49 rue du Portail Magnanen|84000||141|1mr|
+Hôtel Novotel Avignon Centre|h|4|130|20 boulevard Saint-Roch|84000||13o|1k7|
+Avignon Grand Hôtel|h|4|123|34 boulevard Saint Roch|84000||13n|1kk|
 Hôtel ibis Styles Avignon Sud|h|3|121|2968 avenue de l'amandier|84000||11t|1wn
-Hôtel Mercure Avignon Gare TGV|h|4|113|2 rue Mère Térésa|84000||zm|1f5
-Hôtel ibis Budget Avignon Centre|h|2|109|8 boulevard Saint Dominique|84000||13v|1j8
+Hôtel Mercure Avignon Gare TGV|h|4|113|2 rue Mère Térésa|84000||zm|1f5|
+Hôtel ibis Budget Avignon Centre|h|2|109|8 boulevard Saint Dominique|84000||13v|1j8|
 Hôtel Cowool Avignon|h|3|98|2 Rue Marie de Medicis|84000||111|1sd
-Hôtel Golden Tulip Avignon le Paradou|h|4|98|85 Avenue Clément Ader|84140||t4|2ad
-Hôtel ibis Avignon Centre Gare|h|3|98|42 boulevard Saint-Roch|84000||13h|1lg
+Hôtel Golden Tulip Avignon le Paradou|h|4|98|85 Avenue Clément Ader|84140||t4|2ad|
+Hôtel ibis Avignon Centre Gare|h|3|98|42 boulevard Saint-Roch|84000||13h|1lg|
 Hôtel ibis Avignon Sud|h|3|93|Route de Marseille|84140||ut|25k
 Hôtel Mercure Pont d'Avignon Centre|h|4|88|2 rue Ferruce|84000||16b|1l3
 Hôtel Mercure Avignon Centre Palais des Papes|h|4|86|1 rue Jean Vilar|84000||15n|1ld
-Hôtel Cloître Saint-Louis|h|4|80|20 rue du portail Boquier|84000||13y|1kx
+Hôtel Cloître Saint-Louis|h|4|80|20 rue du portail Boquier|84000||13y|1kx|
 Kyriad Eco Avignon Parc des Expositions|h|1|80|40 rue Jacques Demy|84140||wv|23k
-Hôtel Bristol|h|4|75|44 cours Jean Jaurès|84000||140|1l1
+Hôtel Bristol|h|4|75|44 cours Jean Jaurès|84000||140|1l1|
 Brit Hôtel Avignon Sud - le Calendal|h|3|73|87 rue du bon vent|84140||z1|1xs
 Hotel F1 Avignon Centre Courtine|h|1|71|205 rue JM Tjibaou ZI COURTINE|84000||zw|1gd
-Hôtel de l'Horloge|h|4|66|1 rue Félicien David|84000||15e|1l3
-Résidence Aparthotel Adagio Access Avignon|rt|2|55|6 Avenue de la Gare|84000||z3|1fm
-Hôtel Première Classe Avignon|h|1|50|255 chemin de Ramatuelle|84000||105|1gw
-Best Western Plus Hôtel le Lavarin|h|4|48|1715 chemin du Lavarin|84000||y3|1ko
-Hôtel d'Europe|h|5|44|12 place Crillon|84000||15r|1kh
+Hôtel de l'Horloge|h|4|66|1 rue Félicien David|84000||15e|1l3|
+Résidence Aparthotel Adagio Access Avignon|rt|2|55|6 Avenue de la Gare|84000||z3|1fm|
+Hôtel Première Classe Avignon|h|1|50|255 chemin de Ramatuelle|84000||105|1gw|
+Best Western Plus Hôtel le Lavarin|h|4|48|1715 chemin du Lavarin|84000||y3|1ko|
+Hôtel d'Europe|h|5|44|12 place Crillon|84000||15r|1kh|
 Hotel Cristol|h|3|43|Chemin de la cristole|84140||z2|1xi
-Hôtel Campanile Avignon Sud Montfavet la Cristole|h|3|41|60 rue du Bon Vent|84140||yx|1xq
-Hôtel de Cambis|h|4|41|89 rue Joseph Vernet|84000||14d|1l2
-Hôtel d'Angleterre|h|3|40|29 boulevard raspail|84000||145|1jr
-Hôtel Kyriad Avignon Palais des Papes|h|3|38|26 place de l'Horloge|84000||15k|1lb
-Hôtel Central|h|3|36|31 - 33 rue de la République|84000||14f|1l8
+Hôtel Campanile Avignon Sud Montfavet la Cristole|h|3|41|60 rue du Bon Vent|84140||yx|1xq|
+Hôtel de Cambis|h|4|41|89 rue Joseph Vernet|84000||14d|1l2|
+Hôtel d'Angleterre|h|3|40|29 boulevard raspail|84000||145|1jr|
+Hôtel Kyriad Avignon Palais des Papes|h|3|38|26 place de l'Horloge|84000||15k|1lb|
+Hôtel Central|h|3|36|31 - 33 rue de la République|84000||14f|1l8|
 Hôtel la Cour du Palais|h|3|34|15 rue de la Petite Saunerie|84000||15h|1m6
-Hôtel Danieli Avignon Centre|h|3|30|17 rue de la république|84000||150|1l7
-Hôtel le Magnan|h|3|30|63 rue du Portail Magnanen|84000||13w|1my
-Hotel Regina|h|3|28|6 RUE DE LA REPUBLIQUE|84000||156|1l6
-Hôtel Festival Sud Aqua|h|3|28|115 rue Mourelet|84000||10j|1ds
-Hôtel du Palais des Papes|h|3|26|3 PLACE DU PALAIS|84000||15s|1la
-Hôtel la Mirande|h|5|26|4 place de l'Amirande|84000||15p|1lp
-Hôtel la Ferme|h|3|22|110 chemin des Bois|84000||1cu|1r8
-Hôtel de l'Île|h|2|15|12 chemin de la Barthelasse|84000||17l|1ke
+Hôtel Danieli Avignon Centre|h|3|30|17 rue de la république|84000||150|1l7|
+Hôtel le Magnan|h|3|30|63 rue du Portail Magnanen|84000||13w|1my|
+Hotel Regina|h|3|28|6 RUE DE LA REPUBLIQUE|84000||156|1l6|
+Hôtel Festival Sud Aqua|h|3|28|115 rue Mourelet|84000||10j|1ds|
+Hôtel du Palais des Papes|h|3|26|3 PLACE DU PALAIS|84000||15s|1la|
+Hôtel la Mirande|h|5|26|4 place de l'Amirande|84000||15p|1lp|
+Hôtel la Ferme|h|3|22|110 chemin des Bois|84000||1cu|1r8|
+Hôtel de l'Île|h|2|15|12 chemin de la Barthelasse|84000||17l|1ke|
 Auberge Hi Avignon|ac||14|17 rue de la République|84000||150|1l7
-Hôtel Boquier|h|3|13|6 rue du portail boquier|84000||147|1ky
-Hôtel le Colbert|h|3|13|7 Rue Agricol Perdiguier|84000||142|1lh
-Garlande Hôtel Avignon Centre|h|3|11|20 RUE GALANTE|84000||150|1lh
-Hôtel Altera Roma|h|3|10|13/15 avenue Monclar|84000||136|1le
+Hôtel Boquier|h|3|13|6 rue du portail boquier|84000||147|1ky|
+Hôtel le Colbert|h|3|13|7 Rue Agricol Perdiguier|84000||142|1lh|
+Garlande Hôtel Avignon Centre|h|3|11|20 RUE GALANTE|84000||150|1lh|
+Hôtel Altera Roma|h|3|10|13/15 avenue Monclar|84000||136|1le|
 Hôtel Restaurant Best Western Paradou|h|3|98||84000||t5|2a5|o
 Court'Inn aqua|h||63|Rue du Mourelet 115|84000||10n|1dz|o
 Au Saint-Roch - Hôtel et Jardin|h|2|27|Rue Paul Mérindol 9|84000||13o|1iz|o
@@ -88,3 +89,15 @@ Les Faverolles|ch||||84140||12f|26z|mo
 Lodges & Nature Camping les 2 Rhône|cp|2||151 chemin de bellegarde|84000||1ah|1p0|m
 Maison d'hôtes (nom non renseigné)|mh|||Rue des Griffons 2|84000||14r|1mj|mo
 Moulin de Tartay|ap||||84140||qc|2ez|mo
+Brit Hotel  - Avignon Sud|h|3||Montfavet ZAC de la Cristole 87 rue du Bon Vent|84000||132|1sn||dt
+Hôtel  Cristol|h|3||204 Chemin de la Cristole AVIGNON SUD|84000||z9|1xn||dt
+Hôtel Médiéval|h|3||15, rue de la Petite Saunerie|84000||15h|1m5||dt
+Hôtel Restaurant Campanile Avignon Sud|h|3||MONTFAVET 60, rue du Bon Vent|84000||z5|1y7||dt
+L'Ilot Bambou - Chambres d'hôtes|mh|||Ile Piot 3 Chemin des Tennis|84000||15z|1iz||dt
+hotelF1 Avignon Courtine Gare TGV|h|1||205 rue JM Tjibaou 205, Rue Jean Marie Tjibaou|84000||zu|1gc||dt
+Auberge Bagatelle / Auberge de jeunesse|ah|||Ile de la Barthelasse 25, allées Antoine Pinay|84000||16a|1jc||dt
+Ibis Styles Avignon Sud|h|3||2968 Avenue de l'Amandier|84000||z3|1vu||dt
+Villa Aigarden Maison d'hôtes|mh|||30 Avenue Saint-Jean|84000||14b|1pq||dt
+Lodges & Nature - Camping les Deux Rhônes|cp|2||Ile de la Barthelasse 151 Chemin de Bellegarde|84000||17x|1l6||dt
+L'oustalou -  Chambre d'hôtes|mh|||370 Chemin du Mont Blanc La barthelasse|84000||1bw|1r1||dt
+Hôtel des Monnaies|h|4||5 place du Palais Hôtel des Monnaies|84000||15t|1la||dt

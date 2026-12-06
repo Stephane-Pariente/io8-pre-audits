@@ -1,10 +1,11 @@
 @f33540|45.2|-1.3|fr|Vendays-Montalivet
-Hôtel le Marin|h|2|13|18 Avenue de l'océan|33930||1di|13z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Marin|h|2|13|18 Avenue de l'océan|33930||1di|13z|
 1001 Nuits Montalivet|mh||3|Rue des Saules 20|33930||1d7|19i|o
-Gite Moulin de Goulée|mo|||Le Moulin de Goulée 54|33930||vb|1zh|o
+Gite Moulin de Goulée|ap|2||Le Moulin de Goulée 54|33930||vb|1zh|o
 Hôtel de France|h|||Route de Lesparre 1|33930||17d|1ut|o
 Hôtel de l'Europe (fermé)|h|||Avenue de l'Océan 2|33930||1df|13g|o
-L'Arberet|h||||33930||18d|1sz|o
+L'Arberet|ap|4|||33930||18d|1sz|o
 Les Acacias|h|||Route de Montalivet 64|33930||18c|1q5|o
 Ô Comptoir de Monta|h|||Avenue de l'Océan 28|33930||1di|14c|o
 Camping Atlantic Club Montalivet|cp|5||Avenue de l'europe la rège|33930||1c3|175|m
@@ -19,3 +20,15 @@ Camping les Peupliers|cp|3||17 route de Sarnac|33930||16f|1ur|m
 Montacabana Camping|cp|3||32 avenue Joinville le pont|33930||1fi|151|m
 Vent d'Est|ch|||Avenue Jean Moulin 9|33930||1fm|16f|mo
 Village de Vacances Centre Hélio Marin|vv|3||44 Avenue de l'Europe|33930||1b0|172|m
+Camping Club Médoc Plage - MS Vacances|cp|5||33 avenue de l'Europe|33930||1c2|175||dt
+Centre Hélio Marin (CHM) de Montalivet|cp|4||46 avenue de l'Europe|33930||18v|16x||dt
+Cabane Zen Océan|mh|||21 rue de l'Abbé Sursol|33930||1es|14m||dt
+Camping Municipal de l'Océan|cp|2||33 avenue Joinville le Pont|33930||1f7|151||dt
+Aire naturelle de camping Le Bonheur est dans le Pré|cp|||177 Lamodeneuve Sud|33930||v2|1lk||dt
+Aire naturelle de camping l'Alouette|cp|||5 route de Gueyt|33930||19m|1kg||dt
+Camping Homair - Atlantic Club Montalivet|cp|5||47 Avenue de l'Europe La Rège|33930||15h|16p||dt
+Chambre Lambert|mh|||11 Chemin de Layguebasse|33930||17i|1vs||dt
+UCPA de Montalivet|vv|||36 Avenue Joinville-le-Pont|33930||1fp|152||dt
+Vetipop Monta|ac|||3, Avenue de l'Europe|33930||1cz|17c||dt
+Evasoleil|vv|||9 Avenue Jean Moulin|33930||1fb|16g||dt
+L'Instant Harmonie|ac||||33930||15t|1m0||dt

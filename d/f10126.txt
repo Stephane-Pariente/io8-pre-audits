@@ -1,4 +1,6 @@
 @f10126|48.1|4.5|fr|Dolancourt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel des Pirates|h|4|30|Rue de la vallée du landion|10200||1ad|wa
 Hôtel Cabaiana|h|4|20|RUE DE VALLEE DU LANDION|10200||1ad|wa
-Hôtel le Moulin du Landion|h|3|20|5 rue St léger|10200||1aj|wv
+Hôtel le Moulin du Landion|h|3|20|5 rue St léger|10200||1aj|wv|
+Hôtel des Pirates|h|4||Rue de la vallée du Landion|10200||18r|vl||dt

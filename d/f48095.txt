@@ -1,8 +1,11 @@
 @f48095|44.4|3.3|fr|Mende
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Deltour Mende City|h|3|39|1 Avenue de Ramilles|48000||we|1fd
-Hôtel de France|h|3|38|9 boulevard Lucien Arnault|48000||x2|1jn
-Brit Hotel Mende Essentiel|h|2|31|2 avenue de Ramilles|48000||wf|1ff
-Hôtel le Drakkar|h|2|20|Place urbain V|48000||wl|1ix
-Hôtel le Commerce|h|2|9|2 boulevard Henri Bourrillon|48000||wb|1jb
+Hôtel de France|h|3|38|9 boulevard Lucien Arnault|48000||x2|1jn|
+Brit Hotel Mende Essentiel|h|2|31|2 avenue de Ramilles|48000||wf|1ff|
+Hôtel le Drakkar|h|2|20|Place urbain V|48000||wl|1ix|
+Hôtel le Commerce|h|2|9|2 boulevard Henri Bourrillon|48000||wb|1jb|
 Camping le Tivoli|cp|3||Le Tivoli|48000||vs|1cl|m
 Village de Vacances le Colombier|vv|3||60 route du Chapitre|48000||wv|1bn|m
+MIMAT HÔTEL|h|||7 quai Petite Roubeyrolle|48000||xf|1i4||dt
+LE CHALET DU CHAPITRE|vv|||74 Route du Chapitre|48000||w9|1bi||dt

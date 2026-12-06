@@ -1,38 +1,39 @@
 @f64483|43.2|-1.8|fr|Saint-Jean-de-Luz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys Domaine Iratzia|rt|4|137|Chemin d'Erromardie|64500||1jw|17r
-Hôtel Thalazur Saint-Jean-De-Luz|h|4|106|Place Maurice Ravel|64500||1h2|12l
+Hôtel Thalazur Saint-Jean-De-Luz|h|4|106|Place Maurice Ravel|64500||1h2|12l|
 Résidence Saint Jean de Luz|rt|3|77|13 avenue André Ithurralde|64500||1h8|146
 Hôtel B&B Saint-Jean-De-Luz|h|2|65|109 chemin de Chibau|64500||1lw|1bs
 Prime Saint Jean de Luz|h|3|65|109 chemin de Chibau|64500||1lw|1bs
 Hôtel Donibane|h|3|60|Avenue de Layats|64500||1j9|18s
-Bizipoz Hotel|h|4|52|11 rue Marion Garay|64500||1fx|129
-Grand Hôtel Thalasso & Spa|h|5|52|43 boulevard Thiers|64500||1hi|12z
-Hôtel la Réserve|h|4|41|1 avenue Gaëtan De Bernoville|64500||1k1|13c
-Grand Hôtel de la Poste|h|3|38|83 Rue Léon Gambetta|64500||1gw|13g
+Bizipoz Hotel|h|4|52|11 rue Marion Garay|64500||1fx|129|
+Grand Hôtel Thalasso & Spa|h|5|52|43 boulevard Thiers|64500||1hi|12z|
+Hôtel la Réserve|h|4|41|1 avenue Gaëtan De Bernoville|64500||1k1|13c|
+Grand Hôtel de la Poste|h|3|38|83 Rue Léon Gambetta|64500||1gw|13g|
 Résidence la Réserve|rt|4|36|1 avenue Gaëtan De Bernoville|64500||1k1|13c
-Hôtel Madison Saint Jean de Luz|h|4|35|25 boulevard thiers|64500||1h0|133
-Hôtel Colbert|h|3|34|3 boulevard du Commandant Passicot|64500||1fr|12o
-Hôtel de la Plage|h|4|29|33 rue Garat|64500||1gp|123
+Hôtel Madison Saint Jean de Luz|h|4|35|25 boulevard thiers|64500||1h0|133|
+Hôtel Colbert|h|3|34|3 boulevard du Commandant Passicot|64500||1fr|12o|
+Hôtel de la Plage|h|4|29|33 rue Garat|64500||1gp|123|
 Hôtel Odalys Erromardie|h|3|29|Chemin d'Erromardie|64500||1jw|17r
-Hôtel de Paris|h|2|28|1 boulevard du Commandant Passicot|64500||1fq|12k
-Hôtel les Goélands|h|3|28|4 et 6 avenue Etcheverry|64500||1hy|13m
+Hôtel de Paris|h|2|28|1 boulevard du Commandant Passicot|64500||1fq|12k|
+Hôtel les Goélands|h|3|28|4 et 6 avenue Etcheverry|64500||1hy|13m|
 Hôtel Chantaco Golf & Wellness|h|4|24|Route d'Ascain|64500||1de|18j
-Mosaik Hôtel|h|3|22|56 boulevard Victor Hugo|64500||1gp|13k
-Hôtel Villa Bel Air|h|3|20|11 rue Gabriel Delucq|64500||1gy|12i
-Le Petit Hôtel|h|3|20|8 RUE DALBARADE|64500||1hc|12v
-Hôtel le Relais Saint-Jacques|h|3|17|13 avenue de Verdun|64500||1fr|12g
-Hôtel la Marisa|h|3|16|16 rue Martin de Sopite|64500||1gr|12g
-Hôtel Maria Christina|h|3|14|13 rue Paul Gelos|64500||1in|13l
-Hôtel Ohartzia|h|3|14|28 rue Garat|64500||1gl|125
-Hôtel Parc Victoria|h|4|13|5 rue Cèpé|64500||1ik|13u
+Mosaik Hôtel|h|3|22|56 boulevard Victor Hugo|64500||1gp|13k|
+Hôtel Villa Bel Air|h|3|20|11 rue Gabriel Delucq|64500||1gy|12i|
+Le Petit Hôtel|h|3|20|8 RUE DALBARADE|64500||1hc|12v|
+Hôtel le Relais Saint-Jacques|h|3|17|13 avenue de Verdun|64500||1fr|12g|
+Hôtel la Marisa|h|3|16|16 rue Martin de Sopite|64500||1gr|12g|
+Hôtel Maria Christina|h|3|14|13 rue Paul Gelos|64500||1in|13l|
+Hôtel Ohartzia|h|3|14|28 rue Garat|64500||1gl|125|
+Hôtel Parc Victoria|h|4|13|5 rue Cèpé|64500||1ik|13u|
 Résidence Parc Victoria|rt|4|12|5 RUE CEPE|64500||1ik|13u
-Hôtel Kapa Gorry|h|3|11|9 rue Paul Gélos|64500||1ik|13i
-Hôtel Txoko|h|3|9|20 rue de la République|64500||1gd|11q
-Hotel les Almadies|h|3|7|58 rue Gambetta|64500||1gh|12r
-Hôtel la Devinière|h|3|5|5 rue Loquin|64500||1gr|12z
-Campanile|h||65|Chemin de Chibau 109|64500||1lf|1bk|o
+Hôtel Kapa Gorry|h|3|11|9 rue Paul Gélos|64500||1ik|13i|
+Hôtel Txoko|h|3|9|20 rue de la République|64500||1gd|11q|
+Hotel les Almadies|h|3|7|58 rue Gambetta|64500||1gh|12r|
+Hôtel la Devinière|h|3|5|5 rue Loquin|64500||1gr|12z|
+Campanile|h|3|65|Chemin de Chibau 109|64500||1lf|1bk|o
 Hôtel Chantaco Golf et Wellness|h|4|23|Route d'Ascain|64500||1eb|18c|o
-Accueil pèlerins Sainte Elisabeth|mh||2|Impasse Saint-Jacques 5|64500||1gq|12u|o
+Accueil pèlerins Sainte Elisabeth|ac||2|Impasse Saint-Jacques 5|64500||1gq|12u|o
 Amalurra|mh|||Allée El Cano 5 bis|64500||1i8|1aa|o
 AureNik Etxea|mh|||Chemin d'Erromardie 49|64500||1k4|17p|o
 Golfetmer|mh|||Vieille Route de Saint-Pée 2444|64500||1g3|1cl|o
@@ -59,3 +60,21 @@ Camping de la Ferme Erromardie|cp|4||40 chemin Erromadie|64500||1l5|17v|m
 Camping le Bord de Mer|cp|3||71 chemin d'Erromardie|64500||1l3|17t|m
 Maison d'hôtes (nom non renseigné)|mh|||Rue Martin de Sopite 17|64500||1gu|12r|mo
 Résidence Villa Erdian|ap||||64500||1gt|12r|mo
+Camping Le Basque|cp|2||Quartier Acotz 184 chemin Gassinénia Acotz|64500||1nn|1d4||dt
+Hôtel Ibis Style Donibane|h|3||Allee de Layatz|64500||1j5|18e||dt
+Résidence Erromardie Plage|vv|4||20 Chemin Erromardie|64500||1kh|18b||dt
+Hôtel B&B Saint-Jean-de-Luz|h|2||109 chemin de Chibau|64500||1lc|1bd||dt
+Camping Maya|cp|2||Quartier Acotz 650 chemin d'Aguerria|64500||1nv|1d8||dt
+Brasserie du Madison|h|||25 boulevard Thiers|64500||1gz|133||dt
+Camping Atlantica|cp|4||Quartier Acotz 15 chemin de Miquelenea|64500||1nw|1eu||dt
+Camping International Erromardie|cp|4||235 allée de la Source Plage d'Erromardie|64500||1lj|18e||dt
+Maison Errienta|mh|||Madame LEMAITRE 297, chemin Hil Harria|64500||1nr|1ih||dt
+Maison Elorri|mh|||31 rue d'Archilua Mr Martinez|64500||1ju|14t||dt
+Résidence du Trinquet Maïtena|vv|||42 rue du Midi|64500||1gi|135||dt
+Maison Etxeberria|mh|||17 rue Sopite|64500||1gu|12q||dt
+Maison Nun Obeki|mh|||6 rue Elie de Seze|64500||1hs|150||dt
+Maison Tamarin|mh|||Quartier Acotz Chemin de Kokotia|64500||1mv|1b7||dt
+Villa Mayarko|mh|||221, chemin de Gassinenia Madame LAFOURCADE Maïder|64500||1nb|1cu||dt
+Villa Cenitz|mh|||230, route des plages Lafitenia Resort|64500||1nh|1cx||dt
+LAVERIE SOC EAU|ac|||2 Avenue Andenia|64500||1gl|16b||dt
+Aparra Surf Camp|ac|||525 Chemin de Chibau Berria|64500||1lr|19o||dt

@@ -1,8 +1,14 @@
 @f62765|50.6|2.1|fr|Saint-Omer
-Hôtel ibis Budget Saint-Omer Centre|h|2|76|Avenue Charles de Gaulle|62500||13k|17g
-Hôtel Mercure Saint-Omer Centre Gare|h|4|74|2 place du Vainquai|62500||163|195
-Hôtel ibis Saint-Omer Centre|h|3|65|2 rue Henri Dupuis|62500||157|161
-Hôtel les Frangins|h|2|26|5 rue carnot|62500||15c|16r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Saint-Omer Centre|h|2|76|Avenue Charles de Gaulle|62500||13k|17g|
+Hôtel Mercure Saint-Omer Centre Gare|h|4|74|2 place du Vainquai|62500||163|195|
+Hôtel ibis Saint-Omer Centre|h|3|65|2 rue Henri Dupuis|62500||157|161|
+Hôtel les Frangins|h|2|26|5 rue carnot|62500||15c|16r|
 Hôtel Chic Ô Rail|h|2|9|1 place du 8 Mai 1945|62500||16m|1aa
-Hôtel l'Industrie|h|2|6|22 rue louis martel|62500||15c|166
+Hôtel l'Industrie|h|2|6|22 rue louis martel|62500||15c|166|
 Chicorail|h|2|||62500||16l|1ae|o
+Hôtel Chic'O Rail|h|2||Place du 8 Mai 1945|62500||15p|16a||dt
+Villa Marguerite|mh|||80 boulevard de Strasbourg|62500||17b|17f||dt
+RESTAURANT LE FLAUBERT (Hôtel Saint-Louis)|h|||25 Rue d'Arras|62500||14q|17s||dt
+CAPS ET MARAIS D'OPALE|mh|||11 Quai du Commerce|62500||16s|190||dt
+LE CLOS DE L'ABBAYE|mh|||Rue des Moulins|62500||15j|19p||dt

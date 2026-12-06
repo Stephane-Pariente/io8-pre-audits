@@ -1,4 +1,5 @@
 @f35075|48.2|-1.6|fr|Chauvigné
-La Maison Neuve|mh|||La Maison Neuve|35490||1d6|11p|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+La Maison Neuve|ap|||La Maison Neuve|35490||1d6|11p|o
 Le Grand Gîte|ch|||La Maison Neuve|35490||1d8|11u|mo
 Les Granges|ch|||Les Granges|35490||18j|13a|mo

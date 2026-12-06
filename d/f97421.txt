@@ -1,4 +1,34 @@
 @f97421|-21.2|55.4|fr|Salazie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Sarana Hotel & Spa|h|4|31|63 Chemin du butor|97433||1cb|vi
-Hôtel le Relais des Cimes|h|2|29|67 rue Charles de Gaulle|97433||116|wx
-Hôtel Restaurant les Jardins d'Héva|h|2|10|16 rue lacaussade|97433||10j|xg
+Hôtel le Relais des Cimes|h|2|29|67 rue Charles de Gaulle|97433||116|wx|
+Hôtel Restaurant les Jardins d'Héva|h|2|10|16 rue lacaussade|97433||10j|xg|
+Campierelle (La)|mh|||14, chemin Camp Pierrot|97433||1a5|ku||dt
+Campierelle (La)|mh|||14, chemin Camp Pierrot|97433||1ah|kl||dt
+Papangue (Le)|mh|||6, chemin Camp Pierrot - Grand Ilet|97433||1aj|kh||dt
+Jean Robert (Le)|mh|||10, chemin Bord Fontaine - Grand-Ilet|97433||19x|j3||dt
+P'ti Blanc des O|ac|||13, impasse des Songes|97433||11m|y5||dt
+Relais des Gouverneurs (Le)|mh|||2 bis rue Amiral Lacaze|97433||10v|xc||dt
+Guet'A Li (Le)|mh|||21, chemin Camp Pierrot|97433||1aj|kn||dt
+Domaine des Songes (Le)|h|2||63, chemin du Butor - Mare à Vieille Place|97433||1cb|v9||dt
+Cimendef (Le)|mh|||735, Casabois - RD 52|97433||198|ia||dt
+Grondin Augustin|mh|||11, chemin de l'Eglise Saint-Martin|97433||1bb|lb||dt
+Tourte Dorée (La)|mh|||7, chemin Damour|97433||1b2|lj||dt
+Sarana Hôtel & Spa|h|4||63 chemin du Butor|97433||1c3|v3||dt
+Gîte de Bélouve|ac|||Route Forestière de Bélouve|97433||12m|11t||dt
+Bélier (Le)|mh|||26, route du Bélier|97433||16z|gv||dt
+Auberge du Passant (L')|mh|||22, impasse Técher Appolidor|97433||109|xi||dt
+Ti Kaz Longtemps|ac|||753 RD 52 - Casabois|97433||18y|i3||dt
+Orchidée Rose (L')|mh|||26, rue Olivier Manès|97433||11o|wi||dt
+3 Salazes (Les)|ac|||53 bis, rue Général de Gaulle|97433||11a|x4||dt
+Bung's d'Amour (Les)|ac|||648, RD 52|97433||1af|jf||dt
+Maillot Arlette|mh|||16, chemin des Corbeilles d’Or|97433||1b5|kr||dt
+Gîte Ti Jack|ac|||15, impasse des Dahlias - Camp Ozoux - Hell-Bourg|97433||122|ws||dt
+Gîte Parisot|ac|||31, rue du Général de Gaulle|97433||11h|xe||dt
+Mandoze (La)|ac|||14, chemin des Ecoles|97433||11n|x5||dt
+Ô Cœur de l'Ile|mh|||580 Route départementale 52|97433||1aj|ka||dt
+Croisée des Sentiers (La)|mh|||21 chemin du Stade|97433||1a0|k4||dt
+Escale Royale (L')|mh|||7 chemin de la Cascade Blanche|97433||1jg|1eo||dt
+Gîte des Cascades|mh|||6, rue du Général de Gaulle - Hell-Bourg|97433||121|xm||dt
+Camping Le Relax|cp|||21, chemin Bras Sec - Ilet à Vidot - Hell-Bourg|97433||12c|ur||dt
+Caze Monmon (La)|mh|||61, chemin Jean Albany - Bois de Pommes|97433||1f6|15c||dt

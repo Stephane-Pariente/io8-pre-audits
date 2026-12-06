@@ -1,2 +1,6 @@
 @f72060|47.5|0.1|fr|La Chapelle-aux-Choux
-Gîte Jardin Renard|ch||||72800||117|10d|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Jardin Renard|ch|3|||72800||117|10d|mo
+Le Petit Gravier|mh|||Le Petit Gravier|72800||zm|yu||dt
+Chambres d'hôtes - Madame Bourge|mh|||3 RUE DU VALLON SUR LOIR|72800||11d|10d||dt
+Chambres d'hôtes les Loges du Chaudron|mh|||5 Place du Commandant André Demeneois|72800||115|10c||dt

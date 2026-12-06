@@ -1,4 +1,5 @@
 @f04226|44.2|6.5|fr|Uvernet-Fours
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Marmotel & Spa|h|4|96|Front de neiges|04400||170|v9
 Résidence Sowell Family les Bergers|rt|3|65|Station Pra-Loup 1600|04400||1ao|te
 Sowell Residences Pra Loup|rt|3|54|Pra Loup 1600|04400||1ao|te
@@ -10,7 +11,7 @@ Hôtel le Prieure|h|4|9|Les Molanès|04400||18b|uq
 Auberge du Bachelard|h|2|7|Le Village|04400||17t|vn
 La Charlisa|mh||5||04400||191|wh|o
 La ferme du couvent|mh||||04400||17f|us|o
-Les Blancs|h|||1184|04400||17w|uk|o
+Les Blancs|h|2||1184|04400||17w|uk|o
 Loup Chalet|mh||||04400||1ba|rq|o
 Chanterelles|ap||||04400||18s|vs|mo
 Chaudanes|ap||||04400||180|vi|mo
@@ -25,3 +26,4 @@ Panda|ap||||04400||17a|ur|mo
 Signal|ap||||04400||187|vk|mo
 Torrent|ap||||04400||178|uj|mo
 Tovière|ap||||04400||184|vg|mo
+Hôtel Le Prieuré|h|4||Les Molanès|04400||18j|vv||dt

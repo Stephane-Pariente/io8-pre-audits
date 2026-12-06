@@ -1,6 +1,11 @@
 @f68209|48.0|7.2|fr|Mittelwihr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Mandelberg|h|3|18|Chemin du mandelberg|68630||16c|y2
-Hôtel le Mittelwihr|h|3|15|19 route du vin|68630||15v|xh
+Hôtel le Mittelwihr|h|3|15|19 route du vin|68630||15v|xh|
 Le Centre de Mittelwihr|h||||68630||15o|vy|o
 Résidence Kanzel|h|4|||68630||178|xk|o
 Gite L'Aterlier|ap|||Rue du Vignoble 12|68630||165|w0|mo
+Hôtel Le Mandelberg|h|3||1A Chemin du Mandelberg|68630||16d|xt||dt
+Chambres d'hôtes du Bouxhof|mh|||Chemin du Bouxhof|68630||15m|wa||dt
+Maison d'hôtes de Monsieur Jean-Jacques Mauler|mh|||2 chemin du Mandelberg|68630||16a|yd||dt
+Le Mittel|vv|||16 rue du Bouxhof|68630||15q|w0||dt

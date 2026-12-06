@@ -1,9 +1,15 @@
 @f34114|43.5|3.4|fr|Gignac
-Hôtel Restaurant du Vieux Moulin|h|2|16|124 chemin de l'auberge|34150||16x|12n
-Domaine de Pélican|mh||||34150||yi|1al|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant du Vieux Moulin|h|2|16|124 chemin de l'auberge|34150||16x|12n|
+Domaine de Pélican|cp||||34150||yi|1al|o
 Domaine de Salente|mh||||34150||11d|1bq|o
 Hébergements|h||||34150||13t|11e|o
 Le jardin suspendu|mh|||Impasse Viguerie 6|34150||167|16o|o
 Camping du Pont|cp|3||730 boulevard du moulin|34150||16r|132|m
 Family's Camping les Rives de l'Herault|cp|4||10 chemin de la meuse|34150||17y|14i|m
 La Verdale|ch||||34150||15a|15f|mo
+CAMPING PARADIS FAMILY LES RIVES DE L'HERAULT|cp|4||Chemin de la Meuse|34150||190|187||dt
+DOMAINE DE PELICAN - XERES|mh|||Domaine de Pélican|34150||z7|1aj||dt
+MAISON CATALINA - BOUGAINVILLEA|mh|||Mas de Cambounet|34150||108|1ef||dt
+LA SUITE GIGNAC - CARDABELLE|mh|||30 Boulevard du Rivelin|34150||16c|15c||dt
+A LA MAISON DE SOPHIE - CASTELLAS|mh|||5 route de Pézenas|34150||161|153||dt

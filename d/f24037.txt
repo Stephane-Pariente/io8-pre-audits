@@ -1,14 +1,15 @@
 @f24037|44.7|0.3|fr|Bergerac
-Résidence le Clos des Vignes|rt|3|84|18 rue du Merlandou|24100||1aj|1in
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Clos des Vignes|rt|3|84|18 rue du Merlandou|24100||1aj|1in|
 Hôtel ibis Budget Bergerac|h|2|69|Route de Bordeaux|24100||12y|18u
-Hotel le Cyrano|h|3|50|La Cavaille Sud, 134 Avenue Charles de Gaulle|24100||11d|15o
-Hôtel Ludik For Rêveurs|h|3|46|9 route d'Agen|24100||113|1i1
-Hôtel de Bordeaux|h|3|40|38 place gambetta|24100||175|1ep
+Hotel le Cyrano|h|3|50|La Cavaille Sud, 134 Avenue Charles de Gaulle|24100||11d|15o|
+Hôtel Ludik For Rêveurs|h|3|46|9 route d'Agen|24100||113|1i1|
+Hôtel de Bordeaux|h|3|40|38 place gambetta|24100||175|1ep|
 Hôtel le Gambetta|h|3|34|36|24100||16i|1en
-Europ Hôtel|h|3|22|20/22 Rue du petit sol|24100||17l|1f6
-Hôtel de France|h|3|20|18 place Gambetta|24100||16w|1en
+Europ Hôtel|h|3|22|20/22 Rue du petit sol|24100||17l|1f6|
+Hôtel de France|h|3|20|18 place Gambetta|24100||16w|1en|
 Hôtel Restaurant la Flambée|h|3|20|49 avenue Marceau Feyry|24100||1b3|1kr
-Hôtel l' Escale|h|2|11|19 AVENUE DU 108ème Régiment d'Infanterie|24100||17j|1gj
+Hôtel l' Escale|h|2|11|19 AVENUE DU 108ème Régiment d'Infanterie|24100||17j|1gj|
 La Grange de Victorine|mh||1|Chemin de la Briasse 1070|24100||1a1|1rq|o
 54 Route de Rosette|mh||||24100||1b9|1cq|o
 Campanile - Bergerac|h|||Route de Bordeaux|24100||11c|15r|o
@@ -17,3 +18,20 @@ La Grande Maison|mh||||24100||13d|1fn|o
 gite Ostal de pombonne|mo||||24100||1c3|1lt|o
 Camping la Pelouse|cp|3||8 bis rue Jean-Jacques Rousseau|24100||15d|1d1|m
 La Girondine|ch|||Chemin des Galajoux 1661|24100||1f4|10u|mo
+Hôtel Le Gambetta|h|3||36 place Gambetta|24100||174|1eo||dt
+La Flambée|h|3||49 avenue Marceau Feyry|24100||1b5|1l0||dt
+Le Colombier de Cyrano et Roxane|mh|||17 Rue du grand Moulin Place de la Mirpe|24100||15s|1es||dt
+La Maison B24|mh|||Centre-ville 04 Avenue du Président Wilson|24100||16q|1gf||dt
+Les Lauriers Roses|mh|||2B Avenue Paul Painlevé|24100||146|1ex||dt
+Villa Violetta|mh|||3 Rue Roland Garros|24100||15g|1h8||dt
+Chambres d'Hôtes La Madeleine|mh|||18 rue Berggren|24100||14l|1eo||dt
+Château Mounet-Sully|mh|||Route de Mussidan Château Mounet Sully|24100||1b9|17o||dt
+La Bonbonnière|mh|||La Bonbonnière 15 Rue du Grand Moulin|24100||15t|1eq||dt
+Maison d'Argenson|mh|||99 rue Neuve d'Argenson|24100||16g|1g1||dt
+La Parenthèse|mh|||4 Chemin de Fondaurade|24100||12n|1je||dt
+Domaine des Cantiques|mh|||395 Chemin de Boisse|24100||1eo|1a8||dt
+L'Escale|h|||19, Av du 108ème RI|24100||16q|1ey||dt
+Le Logis Plantagenêt|mh|||Place de la Mirpe 05 Rue du grand Moulin|24100||15v|1ep||dt
+Helen's home|mh|||42 Route de Rosette|24100||1ap|1cw||dt
+Ludik Factory|h|||9 Route d'Agen|24100||114|1hz||dt
+Chambres d'hôtes Amandine|mh|||13 Grand Rue|24100||167|1eu||dt

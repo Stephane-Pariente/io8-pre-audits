@@ -1,6 +1,8 @@
 @f42224|45.2|4.3|fr|Saint-Genest-Malifaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Diligence|h|3|16|Le Château du bois|42660||136|15t
 La Diligence|h||||42660||136|180|o
 Le Monto'Zar|ah||||42660||13j|137|o
 Au pas de l'ane|ch||||42660||10k|yh|mo
 Camping de la Croix de Garry|cp|2||Rue de la semène, BP N° 1|42660||12e|xy|m
+Camping municipal La Croix de Garry|cp|2||640 rue de la Semène La Croix de Garry|42660||11w|y5||dt

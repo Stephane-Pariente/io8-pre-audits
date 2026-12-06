@@ -1,5 +1,7 @@
 @f23076|46.0|2.3|fr|Évaux-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Grand Hotel|h|3|55|Les Thermes|23110||1ds|1fq
-Domaine de la Couture|h||||23110||149|1m7|o
+Domaine de la Couture|ap||||23110||149|1m7|o
 Grand Hôtel|h||||23110||1ep|1fx|o
 Camping Municipal Ouches de Budelle|cp|2||Ouches de Budelle|23110||1di|1gn|m
+Chambre d'hôtes Le Petit Manoir|mh|||17 Rue des Thermes|23110||1ef|1ft||dt

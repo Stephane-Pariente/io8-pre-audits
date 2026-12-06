@@ -1,3 +1,5 @@
 @f77438|48.7|2.5|fr|Saint-Thibault-des-Vignes
-Hotel ibis Budget Marne la Vallee|h|2|77|33 avenue Saint Gemain des Noyers|77400||192|1cb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel ibis Budget Marne la Vallee|h|2|77|33 avenue Saint Gemain des Noyers|77400||192|1cb|
 Hôtel ibis Budget Marne-La-Vallée|h|2|77|33 avenue Saint-Germain des Noyers|77400||192|1cb
+Première Classe Marne-La-Vallée Saint Thibault des Vignes|h|1||Rue de l'Étang de La Loy|77400||16n|1a5||dt

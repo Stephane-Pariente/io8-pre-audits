@@ -1,4 +1,5 @@
 @f85194|46.3|-2.0|fr|Les Sables-d'Olonne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Residence Goelia les Grands Rochers - Olonne sur Mer|rt|3|120|31 route des Amis de la Nature|85340||1y9|1hh
 Résidence Lagrange l'Estran|rt|3|120|65 rue du Puits d'Enfer|85180||1c6|1yo
 Hôtel Vertime les Sables|h|4|105|12 boulevard de l'île Vertime|85100||1ki|1n0
@@ -64,3 +65,4 @@ Les Libellules|ch|||10 bis|85340||1nr|1tx|mo
 Loft O' Sables|ch|||60|85100||1i8|1n5|mo
 Villa de la Meilleraie|ch|||20|85340||1nv|1tw|mo
 Village de Vacances Ccas les Sables d'Olonne|vv|2||9 bis place du Poilu-de-France|85100||1im|1o4|m
+Bed & Breakfast France|mh|||Association Française BAB France - Bellenoue|85180||1fn|2em||dt

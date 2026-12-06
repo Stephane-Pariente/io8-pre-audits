@@ -1,19 +1,20 @@
 @f81004|43.8|2.0|fr|Albi
-Hôtel ibis Styles Albi Centre le Théatro|h|3|77|48 Place Jean Jaurès|81000||yq|15d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Albi Centre le Théatro|h|3|77|48 Place Jean Jaurès|81000||yq|15d|
 Hôtel ibis Budget Albi Centre|h|2|59|14 rue Castelginest|81000||yf|150
-Grand Hôtel d'Orléans|h|3|56|Place Stalingrad|81000||xx|12j
-Hôtel Mercure Albi Bastides|h|4|56|41 bis rue Porta|81000||10x|14f
-Hôtel ibis Albi Centre|h|3|45|16 avenue Gambetta|81000||yd|14z
-Hôtel Campanile Albi Centre|h|3|44|4 avenue de Lattre de Tassigny|81000||104|16j
+Grand Hôtel d'Orléans|h|3|56|Place Stalingrad|81000||xx|12j|
+Hôtel Mercure Albi Bastides|h|4|56|41 bis rue Porta|81000||10x|14f|
+Hôtel ibis Albi Centre|h|3|45|16 avenue Gambetta|81000||yd|14z|
+Hôtel Campanile Albi Centre|h|3|44|4 avenue de Lattre de Tassigny|81000||104|16j|
 Hôtel B&B Albi|h|3|41|Rue de Bourdes|81000||xj|w4
-Hôtel du Vigan|h|3|37|16 place du Vigan|81000||z7|150
-Hôtel The Originals City Albi Rive Droite|h|3|35|9 rue Cantepau|81000||11h|14w
+Hôtel du Vigan|h|3|37|16 place du Vigan|81000||z7|150|
+Hôtel The Originals City Albi Rive Droite|h|3|35|9 rue Cantepau|81000||11h|14w|
 Hostellerie du Grand Saint Antoine|h|3|30|17 rue Saint Antoine|81000||yz|15f
-Hôtel Lapérouse des Cordeliers|h|4|27|21 place Lapérouse|81000||yq|14d
+Hôtel Lapérouse des Cordeliers|h|4|27|21 place Lapérouse|81000||yq|14d|
 Hôtel la Réserve|h|5|20|81 route de Cordes|81000||156|106
-Hôtel les Pasteliers|h|2|19|3 rue Honoré de Balzac|81000||yv|166
-Hôtel du Parc|h|2|18|3 avenue du Parc|81000||y6|14b
-Hôtel Alchimy|h|4|10|10/12 Place du Palais|81000||z6|14e
+Hôtel les Pasteliers|h|2|19|3 rue Honoré de Balzac|81000||yv|166|
+Hôtel du Parc|h|2|18|3 avenue du Parc|81000||y6|14b|
+Hôtel Alchimy|h|4|10|10/12 Place du Palais|81000||z6|14e|
 Hôtel le Rochegude|h|2|8|41 Avenue du Maréchal Foch|81000||xd|13t
 Hôtel Chiffre|h|3|38|Rue Séré de Rivières 50|81000||z9|15m|o
 Le Terminus d'Alby|h|2|16|Avenue Maréchal Joffre 33|81000||xy|12p|o
@@ -47,3 +48,5 @@ L’appartement du Cloître|ch|||Cloître Saint-Salvi 9|81000||zg|146|mo
 Meublés et Gîtes Albi|ch|||Rue des Catherinettes 2|81000||zr|14d|mo
 Meublés et Gïte|ch|||Place du Foirail du Castelviel 37|81000||z2|11u|mo
 Numero A|ch|||Rue Saint-Antoine 11|81000||z1|15d|mo
+Hôtel La Réserve|h|5||81 route de Cordes|81000||151|101||dt
+B&B Hôtel Albi|h|3||Rue de Bourdès|81000||x8|wi||dt

@@ -1,3 +1,5 @@
 @f13017|43.7|4.5|fr|Boulbon
-Hôtel la Bastide de Boulbon|h|4|10|1 chemin de la Lône|13150||19h|1hb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bastide de Boulbon|h|4|10|1 chemin de la Lône|13150||19h|1hb|
 Maison Saint-Jean|mh||||13150||19j|1hl|o
+La Casa de Boulbon|mh|||8 rue Pissantour|13150||18y|1hv||dt

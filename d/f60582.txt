@@ -1,4 +1,5 @@
 @f60582|49.3|2.8|fr|Saint-Léger-aux-Bois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Amarante|ch||||60170||1fg|11b|mo
 Beau Rivage|ch||||60170||1fl|11g|mo
 Belle Forêt|ch||||60170||1ef|11f|mo
@@ -23,3 +24,4 @@ Temps Suspendu|ch||||60170||1ei|10w|mo
 Terra Cotta|ch||||60170||1fd|11h|mo
 Terre-et-ciel|ch||||60170||1ek|11i|mo
 École Buissonnière|ch||||60170||1ex|114|mo
+Cabanes de La Réserve - Coucoo Cabanes|cp|||Rue des Étangs|60170||1eb|15l||dt

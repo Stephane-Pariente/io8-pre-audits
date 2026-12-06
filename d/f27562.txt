@@ -1,6 +1,9 @@
 @f27562|48.9|1.3|fr|Saint-Marcel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Mont Vernon|h|3|118|Route de la Chapelle Réanville|27950||1i1|zd
 Hôtel Nell Axelle Maison Tassoni|h|3|44|11 rue de la Poste|27950||1ku|15z
-Hôtel Restaurant Baryton|h|3|35|2 rue des Acacias|27950||1kt|199
+Hôtel Restaurant Baryton|h|3|35|2 rue des Acacias|27950||1kt|199|
 Hôtel du Haut Marais|h|2|||27950||1k7|1ar|o
 Meliness Hotel|h||||27950||1kf|16t|o
+Restaurant Le Mont Vernon|h|||Route de la Chapelle Réanville|27950||1ie|z7||dt
+Edelweiss Normand|mh|||11 ter rue de Hautville|27950||1hr|13s||dt

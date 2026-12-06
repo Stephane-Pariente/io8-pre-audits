@@ -1,4 +1,8 @@
 @f85014|46.5|-1.1|fr|Bazoges-en-Pareds
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chambres d'Hôtes Chateau des Noces|mh||||85390||12p|1oy|o
-Les Yourtes du Bocage|mh|||314|85390||1f9|16e|o
-Gite Les Mazes|ch||||85390||1c4|y8|mo
+Les Yourtes du Bocage|ap|||314|85390||1f9|16e|o
+Gite Les Mazes|ch|3|||85390||1c4|y8|mo
+CHAMBRES D'HÔTES "L'OISEAU BLEU"|mh|||Frogère|85390||146|1ep||dt
+CHAMBRE D'HÔTES "CHÂTEAU DES NOCES"|mh|||Pulteau|85390||17k|1ez||dt
+Domaine La Capitainerie "Les chambres du manoir"|mh|||66 Rue Georges Clemenceau|85390||17q|1e8||dt

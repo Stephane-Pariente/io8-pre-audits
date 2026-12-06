@@ -1,5 +1,7 @@
 @f33498|44.4|-1.0|fr|Salles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence du Château de Salles|rt|4|68|25 Route de Beguey|33770||13s|12b
 L'Aparté Hôtel|h|||Place de la Mairie 10|33770||15v|100|o
 Camping Parc du Val de l'Eyre|cp|4||8 route Minoy|33770||14o|z2|m
 Camping le Bilos|cp|2||37 route de Bilos|33770||xf|ss|m
+Les Volets Violets|mh|||5 Chemin de Sanguinet|33770||157|z0||dt

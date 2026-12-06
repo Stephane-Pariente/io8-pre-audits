@@ -1,7 +1,11 @@
 @f79034|46.1|-0.7|fr|Bessines
-West Appart Hôtel|rt|2|17|140 Route de la Rochelle|79000||1h2|1hi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+West Appart Hôtel|rt|2|17|140 Route de la Rochelle|79000||1h2|1hi|
 Gite Communal|mh||||79000||1kb|1f3|o
 Le Moulin|mh|||Chemin du Moulin 62|79000||1j9|1dv|o
 Logis de Pierre Levée|mh||||79000||1hg|1ab|o
 REIX Hotel|h||||79000||1jj|1kk|o
 Relais Fasthôtel|h|||Rue Pierre Mendès-France|79000||1js|1km|o
+Aux Portes du Marais (n° 5140)|mh|||Les Pièces de Crameuil|79000||1dp|1ib||dt
+Agape Hôtel|h|||56 rue Pierre Mendès France|79000||1jj|1kj||dt
+Le Bel Horizon|ac|||3 rue des grosses terres|79000||1is|1k8||dt

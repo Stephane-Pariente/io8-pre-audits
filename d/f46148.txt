@@ -1,4 +1,9 @@
 @f46148|44.2|1.4|fr|Lalbenque
-Hôtel la Tissandière|h|3|6|10 rue des tisserands|46230||129|14n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Tissandière|h|3|6|10 rue des tisserands|46230||129|14n|
 Gîte Mango|mh||||46230||11i|15j|o
-Gîte d'étape de Poudally|mh|||Chemin de Poudally 440|46230||17p|1ar|o
+Gîte d'étape de Poudally|ac|||Chemin de Poudally 440|46230||17p|1ar|o
+La Vayssade|mh|||205 Chemin de La Vayssade|46230||11j|14e||dt
+En tente lodge à Poudally|mh|||440 chemin de Poudally|46230||17o|1ap||dt
+La Felixinette|mh|||395 Chemin du Lac de Bournel|46230||15z|13y||dt
+L'Ermitage|mh|||1080 Chemin de Mercadier|46230||17i|12d||dt

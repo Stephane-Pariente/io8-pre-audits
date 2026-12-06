@@ -1,8 +1,12 @@
 @f41176|47.4|2.0|fr|Pierrefitte-sur-Sauldre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La F.E.R.M.E. du Bouchot|ah|||Rue de Chaon|41300||z9|17m|o
 Camping Sandaya les Alicourts|cp|5||Domaine des Alicourts|41300||14q|1g1|m
 Explorer Lodges|ch||||41300||14t|1hv|mo
 L'Aubette|ch||||41300||14d|1ep|mo
-Les Chaudrons de Sologne|ch||||41300||w1|142|mo
+Les Chaudrons de Sologne|ch|3|||41300||w1|142|mo
 Safari Lodges|ch||||41300||14o|1hp|mo
 Safari Lux Tents|ch||||41300||14o|1hg|mo
+Sandaya Les Alicourts|cp|5||Domaine des Alicourts|41300||12w|1gs||dt
+Le Bouchot|mh|||Le Bouchot|41300||yt|17o||dt
+Les Longères de Montfranc|mh|4|||41300||1aw|pz||dt

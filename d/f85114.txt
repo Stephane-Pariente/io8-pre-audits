@@ -1,4 +1,5 @@
 @f85114|46.3|-1.8|fr|Jard-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Boisvinet|ch||||85520||xf|1rh|mo
 Camping Gcu Jard-Sur-Mer|cp|1||Route du Payré|85520||xt|1ft|m
 Camping l'Océano d'Or|cp|5||84 rue Georges Clémenceau|85520||xk|1ry|m
@@ -10,3 +11,9 @@ Le Curty's Camping|cp|4||Rue de la Perpoise|85520||xh|1pj|m
 Madoreau|ch||||85520||xf|1rh|mo
 Morpoigne|ch||||85520||xf|1rg|mo
 Ragounite|ch||||85520||xg|1rf|mo
+Le P'tit Jars|mh|||13 allée de la villa romaine Domaine du Grand Essart|85520||yl|1rg||dt
+Le Clos de la Vinière|mh|||36 Route de la Vinière|85520||125|1ir||dt
+Résidence Romaric - Chambre Clemenceau|mh|||2 chemin des Combes|85520||118|1qs||dt
+Les trois J|mh|||1 Impasse de la tonnelle|85520||va|1px||dt
+Parfums d'Été|cp|||18 bis rue Pierre Curie|85520||v9|1oj||dt
+LE PETIT PARADIS - LE NID DOUILLET|mh|||2 Impasse des Echolères|85520||vr|1qa||dt

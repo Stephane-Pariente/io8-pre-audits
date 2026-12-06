@@ -1,6 +1,9 @@
 @f25348|46.6|6.2|fr|Longevilles-Mont-d'Or
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Les Sapins|h|2|11||25370||16r|wc|o
 La Roche du Trésor|ap||39||25370||16u|to|mo
 Chalet des Campènes|ch||5||25370||1a3|116|mo
 Auberge Montagnarde|ch||||25370||15y|ug|mo
-Gîte Les Hirondelles|ch||||25370||18x|z3|mo
+Gîte Les Hirondelles|ch|3|||25370||18x|z3|mo
+Gîte d'étape - Les Campènes|ac|||64 rue de l'Etoile|25370||1a3|114||dt
+Refuge du Gros-Morond|ac||||25370||16t|wa||dt

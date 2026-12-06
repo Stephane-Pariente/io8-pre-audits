@@ -1,3 +1,7 @@
 @f21337|47.1|5.2|fr|Lamarche-sur-Saône
-Hôtel le Saint Antoine|h|3|11|32 Rue De Franche Comté|21760||1d5|1f5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Saint Antoine|h|3|11|32 Rue De Franche Comté|21760||1d5|1f5|
 Maison d'hôtes (nom non renseigné)|mh||||21760||1bh|1g4|mo
+Sur le bord de Saône|mh|||11 bis Rue du Pont|21760||1bp|1g3||dt
+La Licorne|mh|||36, rue de Bourgogne LAMARCHE-SUR-SAONE|21760||19h|1ft||dt
+Chez Saliha et Serge|mh|||11B Rue de la Marchotte|21760||1c2|1fn||dt

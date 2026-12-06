@@ -1,3 +1,9 @@
 @f24354|45.0|-0.1|fr|La Roche-Chalais
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Municipal du Méridien|cp|3||Rue de la Dronne|24490||15t|t2|m
 Hôtel (nom non renseigné)|h||||24490||15u|tx|mo
+Camping Municipal du Méridien|cp|3||Rue de la Dronne|24490||15d|r3||dt
+Chambres d'hôtes La Musardière|mh|||La Musardière 3835 Route d’Echourgnac|24490||wx|1pv||dt
+Chambres d'hôtes chez Corinne|mh|||1 Avenue de la Double|24490||15u|v3||dt
+Chambres d'hôtes Les Tuileries de Chanteloup|mh|||44 Avenue d'Aquitaine|24490||15v|ty||dt
+Chambres d'hôtes Villa 2 Pas Sages|mh|||65 chemin de la Borde|24490||17v|sc||dt

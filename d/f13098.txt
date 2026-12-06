@@ -1,4 +1,8 @@
 @f13098|43.3|4.9|fr|Saint-Mitre-les-Remparts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Brit Hôtel Martigues|h|3|49|Avenue des Peupliers, ZAC des Etangs|13920|||
-Résidence la Provence|rt|3|32|20 chemin des Calieux|13920||197|wf
+Résidence la Provence|rt|3|32|20 chemin des Calieux|13920||197|wf|
 Camping le Neptune|cp|3||4 allée Gustave Eiffel|13920||1ap|x1|m
+Neptune|cp|3||4 Allée Gustave Eiffel Massane plage|13920||1ar|xf||dt
+Brit Hotel Martigues Saint-Mitre|h|3||10 Avenue Des Peupliers ZAC des Etangs|13920||12r|121||dt
+Tikayan Félix de la Bastide|cp|3||14 Allée Plage d'Arthur Massane plage|13920||1b6|yg||dt

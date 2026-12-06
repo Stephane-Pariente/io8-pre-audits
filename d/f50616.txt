@@ -1,6 +1,11 @@
 @f50616|48.5|-1.5|fr|Le Val-Saint-Père
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Avranches  Baie du Mont Saint-Michel|h|2|60|Parc de la Baie|50300||17k|14e
 Hôtel les 13 Assiettes|h|3|43|Route de la Quintine|50300||13n|151
 B&B Hôtel|h|||Parc de la baie|50300||172|14n|o
 Les Treize Assiettes|h||||50300||12m|153|o
 Les Margottières|ch|3|||50300||19i|t7|mo
+Hôtel Les 13 Assiettes|h|3||6 rue de la Gare|50300||12o|155||dt
+Hôtel B&B Avranches|h|2||Parc de la Baie|50300||172|14n||dt
+Chambres d'hôtes > Les Escales de Marion|mh|||1 La Percoisière|50300||159|14t||dt
+Chambres d'hôtes > Bellevue|mh|||8 Allée Bellevue|50300||1bd|12v||dt

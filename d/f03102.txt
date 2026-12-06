@@ -1,5 +1,7 @@
 @f03102|46.4|3.5|fr|Dompierre-sur-Besbre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Savana Reserve|h|3|60|Le PAL|03290||ux|1bs
-Auberge de l'Olive|h|3|17|129 avenue de la gare|03290||yo|1cx
-Hôtel la Roseraie|h|2|9|167 grande rue|03290||xe|1f1
+Auberge de l'Olive|h|3|17|129 avenue de la gare|03290||yo|1cx|
+Hôtel la Roseraie|h|2|9|167 grande rue|03290||xe|1f1|
 Camping Municipal les Bords de Besbre|cp|2||La Madeleine|03290||vw|1g4|m
+Chez Martine|mh|||112, rue des rues|03290||wd|1du||dt

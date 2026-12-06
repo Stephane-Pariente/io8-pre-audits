@@ -1,9 +1,10 @@
 @f74058|46.1|6.6|fr|La Chapelle-d'Abondance
-Hôtel les Cornettes|h|3|57|43 routes des Frasses|74360||1ia|1gi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Cornettes|h|3|57|43 routes des Frasses|74360||1ia|1gi|
 Hôtel l'Ensoleillé|h|3|39|Chef Lieu 109|74360|||
 The Originals Relais Hôtel les Gentianettes|h|4|33|Route de Chevenne|74360||1kt|1fw
 Hôtel le Chabi|h|3|28|Route du Rys, Les Thoules|74360||1hy|1hw
-Hôtel Terra-Beka Lodge|h|4|28|513  route des Frasses|74360||1hu|1i0
+Hôtel Terra-Beka Lodge|h|4|28|513  route des Frasses|74360||1hu|1i0|
 Hôtel Restaurant Les Gentianettes|h|4|34|Route de Chevenne 73|74360||1ij|1gb|o
 Le Retro|ah||6|Route de Savoie|74360||1ib|1fv|o
 Au Gai Soleil|ah|||Route des Moulins 17|74360||1ie|1fu|o
@@ -19,3 +20,4 @@ Chalet Bellevue|ch|||Route de Savoie 77|74360||1ia|1g2|mo
 La Ferme du Château|ch|||Route de Savoie 91|74360||1ib|1fz|mo
 Les Chalets de la Panthiaz - 2 demi-chalets de 15 personnes au pied des pistes des Portes du Soleil|ch|||Route des Frasses 1236|74360||1gx|1ka|mo
 Perle des Neiges|ap|||Route des Frasses 106|74360||1i4|1gp|mo
+Hôtel l'Ensoleillé|h|3||109 route des Frasses|74360||1i7|1gp||dt

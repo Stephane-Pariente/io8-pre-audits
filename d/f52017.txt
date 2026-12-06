@@ -1,5 +1,7 @@
 @f52017|47.8|4.9|fr|Arc-en-Barrois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Parc|h|3|16|1 PLACE MOREAU|52210||154|tx
 Hermitage Saint-Roch|mh||||52210||13f|ti|o
 Etable aux Deux Noix|ch||||52210||1af|10f|mo
 La Maisonnette|ch||||52210||1aa|10e|mo
+Camping "Le Vieux Moulin"|cp|||2 route d'Aubepierre|52210||155|up||dt

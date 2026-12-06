@@ -1,10 +1,11 @@
 @f73034|45.5|6.4|fr|Beaufort
-Résidence la Clé des Cimes|rt|4|99|371 route des Carroz|73270||1ga|19f
-Hôtel de la Roche|h|4|41|34 AVENUE DU CAPITAINE BULLE|73270||1on|1cl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence la Clé des Cimes|rt|4|99|371 route des Carroz|73270||1ga|19f|
+Hôtel de la Roche|h|4|41|34 AVENUE DU CAPITAINE BULLE|73270||1on|1cl|
 Hôtel Restaurant le Christiania|h|2|20|Route du Grand Mont|73270||1mv|1bm
-Hôtel la Maison Doron|h|3|19|20 PLACE DE L'EGLISE|73270||1ob|1ce
+Hôtel la Maison Doron|h|3|19|20 PLACE DE L'EGLISE|73270||1ob|1ce|
 Hôtel Viallet|h|2|13|Route de Saint Guérin|73270||1da|1cn
-Hôtel du Grand Mont|h|2|12|Place de l'église|73270||1ob|1cf
+Hôtel du Grand Mont|h|2|12|Place de l'église|73270||1ob|1cf|
 Hôtel les Ancolies|h|3|12|Route du grand mont|73270||1mv|1bm
 Hôtel Chalet de Roselend|h|2|10|Col du Méraillet|73270|||
 Le Chornais|ah||33|1000|73270||19o|15e|o
@@ -18,3 +19,8 @@ Le Nid d'Aigle|ch||||73270||1c6|12i|mo
 Village de Vacances Azureva Arêches Beaufort|vv|2||Les Carroz|73270||1gj|190|m
 Village de Vacances Ccas Beaufort|vv|1||56 Montée de la Roche|73270||1p7|1c0|m
 Village de Vacances Vtf le Rafour|vv|2||73, impasse du Rafour|73270||1bv|140|m
+Hôtel Le Christiania|h|2||271 route du Grand Mont Arêches|73270||1fv|1a8||dt
+Camping Onlycamp de Domelin|cp|3||Domelin|73270||1pl|19l||dt
+Hôtel Les Ancolies|h|3||166 Route du Grand Mont Arêches|73270||1fv|1ai||dt
+Hôtel Viallet|h|2||Arêches 51 route de St-Guérin|73270||1fm|1az||dt
+Village Vacances Arêches Beaufort – Azureva|vv|||151 Impasse César - Les carroz|73270||1hb|19a||dt

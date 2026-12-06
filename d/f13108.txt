@@ -1,9 +1,10 @@
 @f13108|43.6|4.5|fr|Tarascon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Mazets des Roches|h|3|37|Route de Fontvieille|13150||14v|1k7
-Hôtel du Viaduc|h|2|22|9 rue du Viaduc|13150||1k1|18k
-Hôtel le Provençal|h|2|20|12 cours Aristide Briand|13150||1kh|17i
-Hôtel des Artistes|h|3|11|7 boulevard Victor Hugo|13150||1ki|189
-Hôtel le Mas des Comtes de Provence|h|4|10|651 Chemin du Mas de Provence|13150||1g0|1av
+Hôtel du Viaduc|h|2|22|9 rue du Viaduc|13150||1k1|18k|
+Hôtel le Provençal|h|2|20|12 cours Aristide Briand|13150||1kh|17i|
+Hôtel des Artistes|h|3|11|7 boulevard Victor Hugo|13150||1ki|189|
+Hôtel le Mas des Comtes de Provence|h|4|10|651 Chemin du Mas de Provence|13150||1g0|1av|
 La Canterane|h||||13150||1lf|17a|o
 Rue du château|mh||||13150||1la|17o|o
 Camping Saint Gabriel|cp|3||Route de Fontvieille|13150||14v|1k7|m
@@ -11,3 +12,15 @@ Camping Tartarin|cp|3||1 route de vallabrègues|13150||1qd|15b|m
 Hôtel (nom non renseigné)|h||||13150||1i8|1i9|mo
 La Maison de Saint-Augustin|ch||||13150||1zr|1r7|mo
 Mas Maurane|ap|||Petit Chemin d'Arles 2162|13150||14o|171|mo
+Camping Tartarin|cp|3||1 route de Vallabrègues|13150||1lt|177||dt
+Camping Saint Gabriel|cp|3||Route de Fontvieille|13150||1ah|1hr||dt
+Les Mazets des Roches|h|3||D33 Route de Fontvieille|13150||19j|1i3||dt
+L'Arlésienne|mh|||2162 petit chemin d'Arles Mas de Maurane|13150||14l|170||dt
+Hôtel Particulier des Léautaud|mh|||3, rue Joseph Clerc de Molières|13150||1l2|17m||dt
+Mas de Monge|mh|||Chemin du Mas de Monge Mas de Monge|13150||1q3|1f2||dt
+Mas Allard|mh|||Mas Allard 689 route de Saint Rémy de Provence|13150||1jo|1by||dt
+Le Clos des Consuls|mh|||54 rue Blanqui|13150||1ks|184||dt
+Mirabeau|mh|||15 rue Mirabeau|13150||1ld|190||dt
+Mas Armelin|mh|||6a route de Maillane|13150||1ll|1b5||dt
+La Maison de Fabienne|mh|||1 rue du Progrès|13150||1l8|17i||dt
+Le Jardin des Cordeliers|mh|||6 rue Frédéric Mistral|13150||1kv|17u||dt

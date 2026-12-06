@@ -1,17 +1,26 @@
 @f53130|47.9|-0.9|fr|Laval
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Laval|h|2|66|Boulevard Bertrand du Guesclin|53000||1bf|tt
-Hôtel Kyriad Laval|h|3|65|165 boulevard des Trappistines|53000||187|y8
-Best Western Hôtel de Paris|h|3|50|22 rue de la Paix|53000||1bi|10h
-Hôtel ibis Styles Laval Centre Gare|h|3|50|6 Avenue Robert Buron|53000||1bl|11j
-Fasthôtel Laval|h|2|45|Rue du docteur Paul Mer|53000||1dz|sp
-Hotel Inn Design Laval|h|3|41|9 Rue Charles Toutain|53000||1e6|sh
+Hôtel Kyriad Laval|h|3|65|165 boulevard des Trappistines|53000||187|y8|
+Best Western Hôtel de Paris|h|3|50|22 rue de la Paix|53000||1bi|10h|
+Hôtel ibis Styles Laval Centre Gare|h|3|50|6 Avenue Robert Buron|53000||1bl|11j|
+Fasthôtel Laval|h|2|45|Rue du docteur Paul Mer|53000||1dz|sp|
+Hotel Inn Design Laval|h|3|41|9 Rue Charles Toutain|53000||1e6|sh|
 Auberge Collective Cref|ac||40|109 avenue Pierre de Coubertin|53000||1ek|13o
-Hôtel le Petit Perier|h|3|38|7 rue du Marchis|53000||1a4|yz
-Hôtel Périer du Bignon|h|4|36|7 rue de Marchis|53000||1a4|yz
-Hôtel Marin|h|2|26|102 avenue Robert Buron|53000||1cs|12k
+Hôtel le Petit Perier|h|3|38|7 rue du Marchis|53000||1a4|yz|
+Hôtel Périer du Bignon|h|4|36|7 rue de Marchis|53000||1a4|yz|
+Hôtel Marin|h|2|26|102 avenue Robert Buron|53000||1cs|12k|
 Hôtel du Maine|h|3|19|98 avenue Robert Buron|53000||1c6|120
-Hostellerie à la Bonne Auberge|h|2|17|170 rue de Bretagne|53000||1b9|vc
-Auberge des Remparts|h|2|12|2-4 Carrefour aux Toiles|53000||1b7|yi
+Hostellerie à la Bonne Auberge|h|2|17|170 rue de Bretagne|53000||1b9|vc|
+Auberge des Remparts|h|2|12|2-4 Carrefour aux Toiles|53000||1b7|yi|
 B&B Hotel|h|2|66|Boulevard Bertrand du Guesclin|53000||1bn|tb|o
 Foyer Etudiants|h||||53000||18w|13b|o
 Manoir de Rouessé|mh||||53000||19c|t8|o
+Hôtel du Maine|h|3||98 Avenue Robert Buron|53000||1cr|12j||dt
+Chambre d'hôtes des Faluères|mh|||La Grande Faluère|53000||19o|190||dt
+Chambre d'hôtes "Oui c'est le bon chemin"|mh|||42 rue Jean Macé|53000||1cw|ye||dt
+B&B Hôtel Laval Ouest|h|2||Boulevard Bertrand du Guesclin|53000||1co|t0||dt
+Centre International de Séjour de Laval|ac|||109 avenue Pierre de Coubertin|53000||1el|13m||dt
+LE RAVITO - APPT 2|mh|2||52 Allée du Ronceray|53000||1dk|10y||dt
+Le logis du Vassal|mh|||13 Rue des Chevaux|53000||1ah|zw||dt
+Chez Patou|mh|||27 Rue Lemercier de Neuville|53000||19t|xv||dt

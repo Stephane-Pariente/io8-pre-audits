@@ -1,30 +1,31 @@
 @f11262|43.0|2.8|fr|Narbonne
-Résidence Zénitude Narbonne Centre|rt|4|122|18 boulevard Charles de Gaulle|11100||1fl|1m4
-Hôtel Novotel Narbonne Sud|h|4|93|130 rue de l'Hôtellerie|11100||1as|1fu
-Hôtel ibis Budget Narbonne Est|h|2|74|29 rue Demoge|11100||1dm|1st
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Zénitude Narbonne Centre|rt|4|122|18 boulevard Charles de Gaulle|11100||1fl|1m4|
+Hôtel Novotel Narbonne Sud|h|4|93|130 rue de l'Hôtellerie|11100||1as|1fu|
+Hôtel ibis Budget Narbonne Est|h|2|74|29 rue Demoge|11100||1dm|1st|
 Hôtel B&B Narbonne 2|h|2|71|224 rue d'Espagne|11100||1ax|1fq
-Hôtel ibis Narbonne|h|3|67|159 rue de l'Hôtellerie|11100||1as|1fu
-Hôtel Kyriad Eco Narbonne Sud|h|2|64|224 Rue d'Espagne|11100||1ax|1fq
+Hôtel ibis Narbonne|h|3|67|159 rue de l'Hôtellerie|11100||1as|1fu|
+Hôtel Kyriad Eco Narbonne Sud|h|2|64|224 Rue d'Espagne|11100||1ax|1fq|
 Hôtel B&B Narbonne 1|h|2|63|225 rue d'Espagne|11100||1ax|1fq
-Hôtel The Originals City le Puech|h|3|63|9 avenue du Quatourze|11100||1ah|1gi
-Hôtel Campanile Narbonne|h|3|62|30 rue de Ratacas|11100||1aw|1f8
-Résidence Île du Gua|rt|4|54|28 rue de l'aude|11100||1h8|1jt
-Fasthôtel Narbonne|h|2|48|Impasse Antoine Becquerel|11100||16e|1dn
-Brit Hôtel Plaisance|h|2|44|238 rue de l'Hôtellerie|11100||1aj|1fl
-Hôtel ibis Budget Narbonne Sud|h|2|42|41 rue Becquerel|11100||16p|1dp
+Hôtel The Originals City le Puech|h|3|63|9 avenue du Quatourze|11100||1ah|1gi|
+Hôtel Campanile Narbonne|h|3|62|30 rue de Ratacas|11100||1aw|1f8|
+Résidence Île du Gua|rt|4|54|28 rue de l'aude|11100||1h8|1jt|
+Fasthôtel Narbonne|h|2|48|Impasse Antoine Becquerel|11100||16e|1dn|
+Brit Hôtel Plaisance|h|2|44|238 rue de l'Hôtellerie|11100||1aj|1fl|
+Hôtel ibis Budget Narbonne Sud|h|2|42|41 rue Becquerel|11100||16p|1dp|
 Hôtel le Château de l'Hospitalet|h|5|41|Route de Narbonne Plage|11100||1c6|23t
 Citotel Hôtel du Midi|h|2|36|4 avenue de Toulouse|11100||1ep|1ir
-Centre International de Sejour|ac||32|Place Salengro|11100||1fj|1kf
-Hôtel de la Clape|h|3|30|4 rue des Fleurs|11100||189|2tq
-Hôtel la Résidence|h|3|26|6 rue du 1er Mai|11100||1fe|1k4
-Hôtel de Paris|h|1|19|2 rue du Lion d'or|11100||1f9|1k7
-Hôtel l'Alsace|h|2|19|2 avenue Carnot|11100||1gv|1lc
-Hôtel de la Plage|h|2|15|Place des Karantes|11100||1ad|2wl
-Hôtel le Mosaïque|h|4|15|21 rue Mosaïque|11100||1es|1m0
-Hôtel de France|h|2|12|6 rue Rossini|11100||1e7|1ld
-Le C Boutique Hôtel|h|4|10|15 RUE SUFFREN|11100||1f6|1mf
+Centre International de Sejour|ac||32|Place Salengro|11100||1fj|1kf|
+Hôtel de la Clape|h|3|30|4 rue des Fleurs|11100||189|2tq|
+Hôtel la Résidence|h|3|26|6 rue du 1er Mai|11100||1fe|1k4|
+Hôtel de Paris|h|1|19|2 rue du Lion d'or|11100||1f9|1k7|
+Hôtel l'Alsace|h|2|19|2 avenue Carnot|11100||1gv|1lc|
+Hôtel de la Plage|h|2|15|Place des Karantes|11100||1ad|2wl|
+Hôtel le Mosaïque|h|4|15|21 rue Mosaïque|11100||1es|1m0|
+Hôtel de France|h|2|12|6 rue Rossini|11100||1e7|1ld|
+Le C Boutique Hôtel|h|4|10|15 RUE SUFFREN|11100||1f6|1mf|
 Hôtel Château Capitoul|h|4|8|Route de Gruissan|11100||190|1ww
-Hôtel Galla Placidia|h|3|7|21 rue des Colonnes|11100||1gi|1la
+Hôtel Galla Placidia|h|3|7|21 rue des Colonnes|11100||1gi|1la|
 La Maison Gustave|mh||5|Rue Gustave Fabre 5|11100||1f7|1kc|o
 Bed & Breakfast DU TOURNEBELLE|mh||3||11100||u7|1s3|o
 Domaine des Amarats|h||2|Route de Moussan|11100||1kx|1db|o
@@ -51,3 +52,17 @@ Camping les Floralys|cp|2||38 chemin du Maritime|11100||1a8|1u6|m
 Chalet (nom non renseigné)|ch||||11100||176|1hs|mo
 Domaine Du Petit Tournebelle Appartement|ch||||11100||uh|1sm|mo
 Odalys Résidence Beau Soleil|ap|||Chemin de la Falaise|11100||18y|2rz|mo
+CAMPING CAPFUN LA BARBACANE|cp|4||Chaussée de Mandirac|11100||11y|1qq||dt
+CENTRE AVEA BEL HORIZON|vv|||Chemin de la falaise|11100||195|2sf||dt
+L'ART DE VIVRE|h|||Route de Narbonne-Plage Château de l'Hospitalet|11100||1al|2f9||dt
+CAMPING PARADIS SOLEIL D'OC|cp|4||Route de Gruissan Départementale 332|11100||14b|2n3||dt
+CAMPING CLUB LA CÔTE DES ROSES - MS VACANCES|cp|5||Route de Gruissan|11100||13s|2nd||dt
+HÔTEL CHÂTEAU CAPITOUL|h|4||Route de Gruissan|11100||zn|1yv||dt
+CIT'HOTEL DU MIDI|h|2||4 avenue de Toulouse|11100||1eo|1ir||dt
+HÔTEL B&B NARBONNE 2|h|2||Z.I. Plaisance 224 rue d'Espagne|11100||1an|1f7||dt
+DOMAINE DE GRAND BEAUPRÉ - ROUGE|mh|||Domaine de Grand Beaupré route d'armissan|11100||1ip|1sd||dt
+HÔTEL B&B NARBONNE 1|h|2||Z.I. Plaisance 225 route d'Espagne|11100||1as|1ex||dt
+CHÂTEAU L'HOSPITALET|h|5||Route de Narbonne-Plage|11100||1al|2f9||dt
+DOMAINE DE CAPOULADE - CHAMBRE DE LA CAPOULADE|mh|||DOMAINE DE CAPOULADE|11100||1l6|1rq||dt
+LA JOURNÉE|h|||130 rue de l'Hôtellerie Quartier Plaisance|11100||1aq|1fm||dt
+LA BOUCHERIE|h|||Quartier Plaisance 159 rue de l'hôtellerie|11100||1al|1g2||dt

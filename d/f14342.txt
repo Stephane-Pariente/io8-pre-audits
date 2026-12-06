@@ -1,9 +1,12 @@
 @f14342|49.2|-1.3|fr|Isigny-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de France|h|3|19|13 rue Emile Demagny|14230||x3|1jh
 Château de Vouilly|mh|4|||14230||ql|25j|o
-Ferme d'Ervée de Saint-Roch|mh||||14230||qq|1fn|o
-La Ferme Saint-Blaise|mh||||14330||kw|2dd|o
-Les Hirondelles Bleues|mh||||14230||qj|1fb|o
+Ferme d'Ervée de Saint-Roch|ap|4|||14230||qq|1fn|o
+La Ferme Saint-Blaise|mh|2|||14330||kw|2dd|o
+Les Hirondelles Bleues|ap|2|||14230||qj|1fb|o
 Normand'Histoire|mh||||14230||w8|1ic|o
 Camping le Fanal|cp|4||Rue du Fanal|14230||wa|1hk|m
 Home aha|ap||||14230||wg|1iv|mo
+Chambre d'hôtes "La Guilberdière"|mh|||CASTILLY 628 route de la Guilberdière|14230||j3|294||dt
+Le refuge|mh|||4 628 route de la Guilberdière|14330||j3|294||dt

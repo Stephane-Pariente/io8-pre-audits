@@ -1,10 +1,19 @@
 @f40266|43.9|-1.5|fr|Saint-Julien-en-Born
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Enseigne Hôtel de la Plage|h|4|11|62 Avenue de l'océan, lieu-dit CONTIS PLAGE|40170|||
-Hôtel la Canotte|h|2|11|1464 Route des lacs|40170||1ca|22k
-Hôtel Côté Phare|h|3|6|407 avenue de l'Océan|40170||1gt|1eb
-Hôtel de la Plage|h||||40170||1gz|1d7|o
+Hôtel la Canotte|h|2|11|1464 Route des lacs|40170||1ca|22k|
+Hôtel Côté Phare|h|3|6|407 avenue de l'Océan|40170||1gt|1eb|
+Hôtel de la Plage|h|4|||40170||1gz|1d7|o
 Aire Naturelle de Camping la Teouleyre|cp|||468 chemin de Jean de Paul|40170||1c3|20j|m
 Camping Lous Seurrots|cp|5||606 avenue de l'Océan|40170||1gh|1ev|m
 Camping Municipal la Passerelle|cp|2||811 route des Lacs|40170||1at|235|m
 Camping Siblu les Dunes de Contis|cp|4||Route de Contis|40170||1dw|1ve|m
 Camping le Vieux Moulin|cp|3||1349 Route des Lacs|40170||1c2|22e|m
+Siblu Les Dunes de Contis|cp|4||2530 route de Contis|40170||1eh|1u4||dt
+Lou Cabanot|mh|||468 chemin de Jean de Paul|40170||1c1|20l||dt
+La Maison du Courant - Chambre le Courant|mh|||100 rue de la Jetée|40170||1gm|1db||dt
+La ferme du Miouat|mh|||665 Route Océane|40170||1d4|24v||dt
+Camping Le Pont Noir|cp|||1170 route du Sable Blanc|40170||1bm|1z2||dt
+Domaine de Petiosse|mh|||Domaine de Petiosse 506 route de Mène|40170||1ez|2a8||dt
+Camping Soulan|cp|||492 chemin de Soulan|40170||1co|1yl||dt
+Camping Piou de Pelle|cp|||1312 route du sable blanc|40170||1bo|1yl||dt

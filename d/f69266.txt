@@ -1,6 +1,7 @@
 @f69266|45.6|4.7|fr|Villeurbanne
-Hôtel ibis Budget Lyon Villeurbanne|h|2|134|3 rue du 8 mai 1945|69100||1en|1gx
-Hôtel des Congrès|h|3|132|Place du Commandant Rivière|69100||1cz|18w
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Lyon Villeurbanne|h|2|134|3 rue du 8 mai 1945|69100||1en|1gx|
+Hôtel des Congrès|h|3|132|Place du Commandant Rivière|69100||1cz|18w|
 Résidence Appart'city Lyon Villeurbanne|rt|3|104|314 cours Emile Zola|69100||1a8|1ie
 Hôtel Ariana|h|3|99|163 cours émile zola|69100||1b5|1do
 Hôtel Mercure Lyon Charpennes|h|4|98|7 place Charles Hernu|69100||1bh|19d
@@ -8,3 +9,5 @@ Hôtel ibis Styles Lyon Villeurbanne Parc de la Tête d'Or|h|3|79|130 boulevard 
 Hôtel d'Alsace|h||||69100||19j|1bt|o
 Le soufflet|h||||69100||187|1gn|o
 Maison d'hôtes des Toits en Ville|h|||Petite Rue Pasteur 23|69100||19s|1j7|o
+Hôtel Gratte-Ciel Lyon Villeurbanne|h|3||163 cours Emile Zola|69100||1b5|1dn||dt
+NATURALBNB|mh|||56 rue de la Filature|69100||1dc|1ew||dt

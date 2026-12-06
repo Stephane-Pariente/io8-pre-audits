@@ -1,4 +1,5 @@
 @f83101|43.0|6.5|fr|Ramatuelle
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Ferme d'Augustin|h|4|48|Route de Tahiti|83350||1x6|18z
 Hôtel Villa Marie|h|5|45|1100 chemin Val de Rian|83350||1w7|12z
 Hôtel la Réserve Ramatuelle|h|5|40|Chemin de la Quessine|83350||1hf|14z
@@ -27,3 +28,4 @@ Camping les Tournels|cp|5||1510 route de Camarat|83350||1l6|15v|m
 Chalet (nom non renseigné)|ch||||83350||1ve|189|mo
 Maison d'hôtes (nom non renseigné)|mh||||83350||1i3|10m|mo
 Village de Vacances Ramatuelle|vv|3||1332 route de Bonne Terrasse|83350||1mj|17p|m
+Kon Tiki à Ramatuelle|cp|4||4363 Route des Plages Kon Tiki  - Resort & Spa|83350||1sa|17v||dt

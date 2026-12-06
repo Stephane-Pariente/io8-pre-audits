@@ -1,11 +1,11 @@
 @f43091|44.8|4.0|fr|Les Estables
 Hôtel la Découverte|h|3|20|Route des Boutières|43150||su|17s
-La Maison Forestière - Gîte d'étape|mh||4|Route de Peccata|43150||vp|1am|o
-Gîte Des Petits Bonheurs|mh||||43150||w5|vj|o
-L'Escale des Tribus|mh||||43150||ta|17r|o
+La Maison Forestière - Gîte d'étape|ac||4|Route de Peccata|43150||vp|1am|o
+Gîte Des Petits Bonheurs|ac||||43150||w5|vj|o
+L'Escale des Tribus|ac||||43150||ta|17r|o
 La Bartette|mh||||43150||wq|vi|o
-Le Chalet d’Ambre|ah||||43150||sz|16v|o
-Les Chalets du Mézenc|h||||43150||tq|17p|o
+Le Chalet d’Ambre|ac||||43150||sz|16v|o
+Les Chalets du Mézenc|vv||||43150||tq|17p|o
 Gîte Belle Vue|ch||||43150||t9|16c|mo
 Gîte L'Amour est dans le Pré|ch||||43150||o6|zo|mo
 Gîte Le Pied des Pistes|ch||||43150||t8|17c|mo

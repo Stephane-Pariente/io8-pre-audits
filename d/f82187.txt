@@ -1,4 +1,5 @@
 @f82187|44.0|1.7|fr|Varen
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 A La clé des champs|mh||3|Chemin de Malecourse 154|82330||19m|18d|o
 Roulotte Santa Luna|mh||1|Route de Laumière 167|82330||14b|19c|o
 Chalet (nom non renseigné)|ch||5|Chemin de Pech Grimal 58|82330||16d|184|mo
@@ -24,3 +25,4 @@ Camping le Camp|cp|3||842 ROUTE DE LA NAUQUE|82330||16s|14c|m
 Ferme de Quyvie|ch||||82330||18h|183|mo
 Le Mas de Mandirac|ch|||Place de la Halle 52|82330||17v|1ib|mo
 Le causse|ch|||Route du Causse 1513|82330||1ce|1in|mo
+Camping Le Camp|cp|3||Arnac 842 Route de la Nauque|82330||18d|1by||dt

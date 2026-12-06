@@ -1,4 +1,5 @@
 @f05077|44.6|6.7|fr|Molines-en-Queyras
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Spa l'Équipe|h|3|23|ROUTE DE SAINT-VERAN|05350||za|13s
 Hotel le Chamois|h|2|16|40 rue du temple|05350||108|13p
 Hôtel la Lobio|h|2|14|60 rue du vieux coin|05350||z6|1cp
@@ -8,3 +9,6 @@ Chalet d'alpage|ch||||05350||zl|ss|mo
 Chalet le Génépy|ch||||05350||zb|1cr|mo
 La Maison de Pierre la Cime|ch||||05350||z7|1cq|mo
 Les Milles Cols|ch||||05350||zw|143|mo
+La Maison de Gaudissard|h|2||Gaudissard 150 impasse pra passaux|05350||120|12q||dt
+Hôtel SPA l'Equipe|h|3||Route de Saint Véran Clot la Chalp|05350||xx|14y||dt
+Les Mille Cols (anciennement Le Val d'Azur)|ac|||Le Serre 25 rue du Chemin Vieux|05350||zw|143||dt

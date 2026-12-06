@@ -1,11 +1,27 @@
 @f46128|44.6|1.6|fr|Gramat
-Hôtel le Grand Couvent|h|3|39|33 avenue Louis Mazet|46500||1ck|yi
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Grand Couvent|h|3|39|33 avenue Louis Mazet|46500||1ck|yi|
 Hôtel de Bordeaux|h|2|26|17 Avenue du 11 Novembre|46500||1dl|z9
 Hôtel du Centre|h|3|19|Place de la république|46500||1dy|yy
-Hôtel le Relais des Gourmands|h|3|16|2 avenue de la Gare|46500||1ce|y0
-Hôtel le Lion d'Or|h|3|15|8 place de la République|46500||1e0|yz
-Hôtel de l'Europe|h|2|10|8 avenue Louis Mazet|46500||1cz|y9
+Hôtel le Relais des Gourmands|h|3|16|2 avenue de la Gare|46500||1ce|y0|
+Hôtel le Lion d'Or|h|3|15|8 place de la République|46500||1e0|yz|
+Hôtel de l'Europe|h|2|10|8 avenue Louis Mazet|46500||1cz|y9|
 Chez Mumu|mh||||46500||1dv|rg|o
 Les Petits cailloux du chemin|ch||5|1 avenue Louis Mazet|46500||1d7|z0|mo
 Chalet (nom non renseigné)|ch||||46500||1d2|yd|mo
 La Ferme|ch||||46500||1cg|yw|mo
+Aire Naturelle à La Ferme en Paille|cp|||Le Gravier|46500||19o|11a||dt
+Hôtel Restaurant Hostellerie du Causse|h|3||Route de Cahors|46500||1b3|v4||dt
+Restaurant Hostellerie du Causse|h|||Route de Cahors|46500||1dt|yb||dt
+Au Petit Bonheur|mh|||48 rue du chèvrefeuille|46500||1hi|t8||dt
+Hôtel Restaurant Le Centre|h|3||Place de la République|46500||1dv|z5||dt
+Maison Balmelle|mh|||11 Place de la Balmelle|46500||1eb|yt||dt
+Les Roulottes du Lot|mh|||Lieu-dit Saint Chignes|46500||14x|17i||dt
+Reflets de Ferme|cp|||2781 Route de Brive|46500||1dt|yb||dt
+Le Domaine du Gravier|mh|||1103, ROUTE DES CHARDONNERETS|46500||1a1|117||dt
+Le Heurtoir Rouge|mh|||3, rue Notre-Dame|46500||1dp|yl||dt
+Domaine de la Croze|mh|||4, rue Louis Fajolles|46500||1ei|z4||dt
+Le Clos Lotois|mh|||Lieu-dit Marty|46500||1dt|yb||dt
+La Causserie|mh|||Lieu-dit Cavagnac|46500||19q|o5||dt
+Domaine Du Terrou|mh|||Terrou|46500||1cv|193||dt
+Résidence de Tourisme Les Ségalières|vv|||1762 avenue andré malraux|46500||18h|yn||dt

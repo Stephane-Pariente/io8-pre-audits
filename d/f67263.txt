@@ -1,5 +1,6 @@
 @f67263|48.9|7.6|fr|Lembach
-Hôtel Cheval Blanc Lembach|h|4|21|4 Rue de Wissembourg|67510||sq|1gy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Cheval Blanc Lembach|h|4|21|4 Rue de Wissembourg|67510||sq|1gy|
 Hôtel au Heimbach|h|3|14|15 rue de wissembourg|67510||sl|1hd
 Hôtel Gimbelhof|h|2|9|Gimbelhof|67510|||
 Aux Vosges du Nord|h||||67510||ue|1gc|o
@@ -7,3 +8,6 @@ Gite Rural Hoernel|mh||||67510||s5|1fc|o
 Camping du Fleckenstein|cp|2||Lieu-dit Tannenbruk|67510||||m
 Chalet (nom non renseigné)|ch||||67510||rt|1cx|mo
 Refuge de Lembach|ch||||67510||uu|1g7|mo
+Hôtel-Restaurant Au Heimbach|h|3||15 route de Wissembourg|67510||s8|1if||dt
+Hôtel-Restaurant Gimbelhof|h|2||Gimbelhof|67510||14q|1fv||dt
+Camping du Fleckenstein|cp|2||Camping du Fleckenstein|67510||10l|1av||dt

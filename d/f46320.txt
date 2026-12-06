@@ -1,4 +1,10 @@
 @f46320|44.3|1.5|fr|Tour-de-Faure
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Saint Cirq|h|3|36|Le Mas|46330||1c2|1c0
 Hôtel les Gabarres|h|3|28|Le Roucayral|46330|||
 Auberge du Roucayrol|h||||46330||1bp|1fe|o
+Hôtel Les Gabarres|h|3||621 rue Louis Benech|46330||1b8|1ft||dt
+Hôtel Le Saint-Cirq|h|3||Face à Saint-Cirq-Lapopie|46330||1b8|1bt||dt
+La Combe de Redoles|mh|||295 Rue de la Combe de Redoles|46330||1ad|1jm||dt
+Maison Redon|mh|||127 rue Jean Fourgous|46330||1b8|1gs||dt
+Aux Oliviers d'Arthur|mh|||243 impasse garival|46330||1a0|1ko||dt

@@ -1,4 +1,7 @@
 @f57119|48.6|6.9|fr|Buhl-Lorraine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Sarrebourg Buhl|h|2|61|Zone Ariane Plus|57400||10e|1e6
 Ibis Budget Sarrebourg|h|2|61||57400||116|1e8|o
 Ferme de Jungforst|ch||||57400||r0|1bk|mo
+Chambres d'hôtes Le Souffle du Saule|mh|||18 rue de la Bièvre|57400||yi|1dm||dt
+Chambre d'hôtes Chez Clémence et Baptiste|mh|||51 rue d'Ariane|57400||zw|1em||dt

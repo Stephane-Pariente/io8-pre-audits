@@ -1,6 +1,9 @@
 @f64348|43.2|-0.6|fr|Lons
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais|h|3|60|Rue de Strasbourg|64140||zs|1nq
 Brit Hôtel Pau Lons|h|3|38|88 boulevard Charles De Gaulle|64140||uv|1g1
-Brit Hotel|h||||64140||vi|1f8|o
+Brit Hotel|h|3|||64140||vi|1f8|o
 Hôtel Le Fer à Cheval|h||||64140||11p|1p4|o
 Ibis Hotel|h|2|||64140||ww|1cz|o
+Hôtel Le Carré d'As|h|||99 route de Bayonne|64140||up|1g7||dt
+Le Relais|h|||Mail de l'hippodrome Rue de Strasbourg|64140||zv|1ny||dt

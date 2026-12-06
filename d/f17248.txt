@@ -1,2 +1,6 @@
 @f17248|45.3|-0.9|fr|Mortagne-sur-Gironde
-Domaine du Meunier|h||||17120||1d1|sv|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Domaine du Meunier|mh||||17120||1d1|sv|o
+Camping à la Ferme La Gravelle|cp|||8 domaine de la Gravelle|17120||1b2|xx||dt
+Le Clos de Bellevue|mh|||11 rue de la Sauvagette|17120||1fp|v1||dt
+La Longère|mh|||1 route de Royan|17120||1gd|ua||dt

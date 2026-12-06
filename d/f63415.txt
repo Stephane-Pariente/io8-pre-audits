@@ -1,4 +1,6 @@
 @f63415|45.4|3.2|fr|Sauxillanges
-Hôtel Restaurant de l'Abbaye|h|2|16|15 place du 8 mai|63490||163|1c2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant de l'Abbaye|h|2|16|15 place du 8 mai|63490||163|1c2|
 Au Petit Colombier|ch||1||63490||16w|1do|mo
 Camping de l'Eau-mère|cp|3||11 Chemin des Prairies|63490||14i|19n|m
+Camping de l'Eau Mère|cp|3||Chemin des Prairies|63490||156|1ak||dt

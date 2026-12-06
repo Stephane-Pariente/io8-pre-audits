@@ -1,12 +1,27 @@
 @f86066|46.6|0.4|fr|Châtellerault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Châtellerault|h|3|71|10 avenue Camille Pagé|86100||1iw|zj
-Hotel l'Univers|h|3|23|4 Avenue Georges Clemenceau|86100||1oh|14o
-Hôtel Restaurant la Gourmandine|h|3|19|22 AVENUE DU PRéSIDENT WILSON|86100||1nl|139
+Hotel l'Univers|h|3|23|4 Avenue Georges Clemenceau|86100||1oh|14o|
+Hôtel Restaurant la Gourmandine|h|3|19|22 AVENUE DU PRéSIDENT WILSON|86100||1nl|139|
 House of Mailly|mh||4||86100||1is|14x|o
 B&B Hôtel|h|||Espace d'argenson - zi nord|86100||1u5|13m|o
 Greet Hôtel Chatellerault|h|||Rue Charles Nungesser et François Coli 31|86100||1ue|14h|o
 Ibis Budget Châtellerault|h||||86100||1x4|163|o
-La Bergerie|mh||||86100||1lm|188|o
+La Bergerie|ap|3|||86100||1lm|188|o
 Nouvelle Classe|h||||86100||1vc|157|o
-Villa Richelieu|mh||||86100||1pj|11d|o
+Villa Richelieu|ap|4|||86100||1pj|11d|o
 Camping du Chillou d'Ozon|cp|2||17 BIS CHEMIN DU CHILLOU|86100||1iz|140|m
+Hôtel Ibis|h|3||10 avenue Camille Pagé|86100||1jw|zo||dt
+Hôtel B&B|h|||15 rue Nungesser et Coli|86100||1u8|13c||dt
+Hôtel Ibis Budget|h|2||12 allée Argenson|86100||1v5|15b||dt
+Camping le Chillou d'Ozon|cp|2||17 bis Chemin du Chillou|86100||1j0|14q||dt
+Le Clos Gabrielle|mh|||90 Avenue Camille Pagé|86100||1kk|zt||dt
+Chambre Cosy, plein centre-ville|mh|||14 Rue Poulain|86100||1pl|13y||dt
+La Maison Charmante|mh|||77 rue Creuzé|86100||1o2|11q||dt
+Hôtel le Relais de l'Aiguillon|h|||168 route de Richelieu|86100||1r1|zp||dt
+Hôtel le Corby|h|||32 avenue de Corby|86100||1pc|15u||dt
+La Dulcinière|mh|||34 Avenue Clémenceau|86100||1od|158||dt
+La Blanche Maison|mh|||41 Rue Saint Jean|86100||1pc|15u||dt
+Les Acacias|mh|||70 Rue Emile et Marie Rabeau|86100||1kw|xo||dt
+LSquare Résidences|vv|||36 rue du 4 septembre|86100||1nf|111||dt
+Halte Jacquaire de Châtellerault|ac|||14 rue Sully|86100||1nz|13f||dt

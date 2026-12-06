@@ -1,8 +1,9 @@
 @f80228|50.1|1.5|fr|Le Crotoy
-Résidence Pierre & Vacances Premium la Plage|rt|4|79|1 rue du Phare|80550||w2|y3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances Premium la Plage|rt|4|79|1 rue du Phare|80550||w2|y3|
 Résidence Odalys les Villas de la Baie|rt|3|55|Route Départementale 4|80550||zd|12k
 Hôtel-Restaurant les Tourelles|h|3|35|2/4 rue Pierre Guerlain|80550|||
-Hôtel de la Baie de Somme|h|3|29|16 quai Courbet|80550||w0|zu
+Hôtel de la Baie de Somme|h|3|29|16 quai Courbet|80550||w0|zu|
 Auberge de la Dune|h||||80550||1a6|y4|o
 Aux Trois Jean|h||||80550||ws|x6|o
 La Maison Bleue en Baie|mh||||80550||wc|yr|o
@@ -19,3 +20,11 @@ Camping le Ridin|cp|4||Lieu-dit Mayocq|80550||z0|xe|m
 Camping le Tarteron|cp|3||13 route de Rue|80550||xl|10d|m
 Camping les Aubépines|cp|4||800 rue de la maye Saint-Firmin|80550||18o|yd|m
 Camping les Trois Sablières|cp|4||1850 rue de la Maye|80550||15a|rc|m
+Auberge de la Dune|h|3||1352, rue de la Dune ST-FIRMIN-LES-CROTOY|80550||1am|yw||dt
+Yelloh! Village Le Ridin|cp|4||1570, Mayocq|80550||12n|10m||dt
+Camping le Tarteron|cp|3||15 D940|80550||10e|133||dt
+Camping La Ferme de Mayocq|cp|2||BP 60006 7 bis Rue de Mayocq|80550||y1|wr||dt
+La Rose des Vents|mh|||6 avenue Gaston Caudron|80550||ym|w8||dt
+Flower Camping Les Aubépines|cp|4||800, rue de la Maye Saint-Firmin-les-Crotoy|80550||15i|v3||dt
+Résidence Les Villas de la Baie|vv|3||Route départementale 4|80550||vv|z2||dt
+Le Saint Firmin|h|||786, rue Georges Doudoux|80550||15w|xb||dt

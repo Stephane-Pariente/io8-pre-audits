@@ -1,4 +1,5 @@
 @f36088|46.8|1.9|fr|Issoudun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Issoudun|h|3|45|Les Coinchettes|36100||171|vg
 Hôtel Inn Design Issoudun|h|1|38|255 chemin du Postillon|36100||169|ry
 La Cognette|h|4|19||36100||15r|ox|o
@@ -6,3 +7,7 @@ Le Relais Issoldunois|h||16||36100||16v|ui|o
 Hôtel Les 3 Rois|h|3|13||36100||15r|pe|o
 La Locomotive|h||10||36100||15a|o2|o
 Hôtel Sainte-Catherine|h||3||36100||14a|qq|o
+Hôtel Kyriad Issoudun|h|3||RN 151|36100||16k|u0||dt
+Hôtel Inn Design|h|1||33 Chemin du Postillon|36100||16s|th||dt
+Camping municipal Les Taupeaux|cp|||37 route de Reuilly|36100||19m|ox||dt
+Hôtel de la Gare|h|||7 Bd Pierre Favreau|36100||15b|o2||dt

@@ -1,4 +1,7 @@
 @f51649|48.6|4.4|fr|Vitry-le-François
-Hôtel de la Poste|h|3|31|32 Rue de la Petite Sainte|51300||ym|1fw
-Hôtel Tambourin|h|3|28|1 rue Auguste Choisy|51300||yz|1dn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Poste|h|3|31|32 Rue de la Petite Sainte|51300||ym|1fw|
+Hôtel Tambourin|h|3|28|1 rue Auguste Choisy|51300||yz|1dn|
 Hôtel au Bon Sejour|h|2|26|2 Faubourg Léon Bourgeois|51300||y4|1hd
+Hôtel-Restaurant "Au Bon Séjour"|h|2||2 Faubourg Léon Bourgeois|51300||ya|1gn||dt
+L'Eqynox Hôtel|h|||Avenue du Perthois ZI Vitry-Marolles|51300||z5|1me||dt

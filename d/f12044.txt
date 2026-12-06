@@ -1,5 +1,14 @@
 @f12044|43.7|2.7|fr|Camarès
-Hotel Domaine du Rougier|h|2|18|19 avenue de Saint-Affrique|12360||zg|1cx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Domaine du Rougier|h|2|18|19 avenue de Saint-Affrique|12360||zg|1cx|
 Au Prieuré Saint-Jean|mh||5|Route de Camarès à Barre 755|12360||pj|1c8|o
 Chalet (nom non renseigné)|ch|||Route de Camarès à Barre|12360||pb|1ap|mo
 Hôtel (nom non renseigné)|h||||12360||zc|1cn|mo
+Gîtes de Faragous (groupes)|ac|1||Fagarous|12360||18c|1e8||dt
+Hotel-Restaurant Le Pont Vieux|h|||2 Rue du Barry 2 rue du Barry|12360||y4|1dw||dt
+Camping du Rougier|cp|||19 Avenue de Saint Affrique|12360||z9|1cm||dt
+La roulotte du clos Marie|mh|||18 B, Avenue de St-Affrique|12360||zt|1cu||dt
+Gîte de groupe à Riac|ac|||Riac le Haut|12360||ox|19a||dt
+Chambres et table d'hôtes de Magdas|mh|||Magdas|12360||tq|1lj||dt
+Chambres d'hôtes de La Serre|mh|||1425 chemin de la Serre de Rouquette|12360||xq|1kd||dt
+Ferme de Promilhac|ac||||12360||tb|1pn||dt

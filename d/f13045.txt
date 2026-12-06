@@ -1,4 +1,11 @@
 @f13045|43.7|4.6|fr|Graveson
-Hôtel le Mas des Amandiers|h|3|29|112 impasse des Amandiers|13690||18z|1a8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mas des Amandiers|h|3|29|112 impasse des Amandiers|13690||18z|1a8|
 Hôtel du Moulin d'Aure|h|3|19|Route de Saint Remy D5|13690|||
 Camping les Micocouliers|cp|3||445 route de Cassoulen|13690||141|1e8|m
+Le Moulin d'Aure|h|3||112 Route de Cassoulen|13690||14u|1e4||dt
+Le Mas des Chutes|mh|||1 Impasse des Chutes|13690||19n|1fg||dt
+Raio de Sol Provence|mh|||10 Avenue des Félibres|13690||15s|1bd||dt
+Le Mas Ferrand|mh|||7 Avenue Auguste Chabaud|13690||15i|1bo||dt
+Mas Coutard|mh|||6 Route des Palunettes 6 ROUTE DES PALUNETTES|13690||16p|1ds||dt
+Le Clos des Cyprès|mh|||1863 Route de Châteaurenard|13690||164|1ff||dt

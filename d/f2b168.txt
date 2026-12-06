@@ -1,9 +1,14 @@
 @f2b168|42.5|8.8|fr|Monticello
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence de Tourisme les Alizés|rt|3|56|Lotissement Castellaccio|20220|||
 Hotel Benista|h|3|19|BP 125|20220||y9|16o
-Résidence Storia d'Estate|rt|4|18|Lieu-dit Fontana Marina|20220||zd|14c
-Hôtel A Piattatella|h|5|17|275 strada di a piattatella|20220||v6|183
+Résidence Storia d'Estate|rt|4|18|Lieu-dit Fontana Marina|20220||zd|14c|
+Hôtel A Piattatella|h|5|17|275 strada di a piattatella|20220||v6|183|
 Hôtel Casa Paradisu|h|5|17|Cala d'Alivu|20220||117|18d
-Résidence Domaine Villas Celia|rt|4|10|200 STRETTA DI PIGNA|20220||xz|134
+Résidence Domaine Villas Celia|rt|4|10|200 STRETTA DI PIGNA|20220||xz|134|
 Hôtel Minera|h|4|8|Lieu-dit Minera|20220|||
 Domaine Terre d'Oliviers|cp|5||227 strada di bastia|20220||10f|16e|m
+Minera|h|4||Route Territoriale 30 Lieu dit Minera|20220||12a|1br||dt
+La Bergerie|h|3||2881 Strada Di U Munticellu|20220||104|14m||dt
+Benistà|h|3||Route de Monticello|20220||yg|15r||dt
+Casa Paradisu|h|5||15 Lotissement l'Alivu|20220||114|190||dt

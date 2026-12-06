@@ -1,13 +1,18 @@
 @f13117|43.3|5.1|fr|Vitrolles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Western Hôtel Marseille Aéroport|h|4|120|Zone Industrielle la Couperigne|13127|||
-Hôtel ibis Styles Marseille Provence Aéroport|h|3|117|24 rue de Madrid|13127||z9|17u
+Hôtel ibis Styles Marseille Provence Aéroport|h|3|117|24 rue de Madrid|13127||z9|17u|
 Holiday Inn Marseille Airport|h|4|107|ZI Couperigne|13127|||
-Résidence Appart'city Marseille Aéroport|rt|2|95|1 IMPASSE DESCARTES|13127||14w|11d
-Hôtel ibis Budget Marseille Vitrolles|h|2|80|81 boulevard de l'Europe|13127||xq|1ah
+Résidence Appart'city Marseille Aéroport|rt|2|95|1 IMPASSE DESCARTES|13127||14w|11d|
+Hôtel ibis Budget Marseille Vitrolles|h|2|80|81 boulevard de l'Europe|13127||xq|1ah|
 Hôtel Première Classe Marseille Vitrolles Anjoly|h|1|76|3 RUE DE MADRID, ZI DES ESTROUBLANS|13127||z0|16u
-Greet Hôtel Marseille Provence Aéroport|h|3|57|Rue Blaise Pascal|13127||13j|11a
-Hôtel The Originals City Marseille Aéroport|h|2|55|2 avenue de Madrid|13127||yn|15y
-Hôtel Kyriad Vitrolles Aéroport|h|3|50|1 rue de Madrid, ZI des Estroublans|13127||yt|162
-Hôtel Holiday Inn Express Marseille Airport|h|3|46|7 Impasse Pythagore|13127||14j|119
+Greet Hôtel Marseille Provence Aéroport|h|3|57|Rue Blaise Pascal|13127||13j|11a|
+Hôtel The Originals City Marseille Aéroport|h|2|55|2 avenue de Madrid|13127||yn|15y|
+Hôtel Kyriad Vitrolles Aéroport|h|3|50|1 rue de Madrid, ZI des Estroublans|13127||yt|162|
+Hôtel Holiday Inn Express Marseille Airport|h|3|46|7 Impasse Pythagore|13127||14j|119|
 Prime Marseille - Aubagne|h|3|41|708 ROUTE DE LA SEDS|13127||10f|1ck
 Camping Marina Plage|cp|3||Allée David Guillermet|13127||1bd|102|m
+Campanile Hôtel  Marseille Vitrolles-Griffon|h|3||708 Route De la Seds Le Griffon|13127||10f|1ci||dt
+Premiere Classe Marseille Vitrolles-Anjoly|h|1||Z.I. des Estroublans 3 Rue De Madrid|13127||yy|165||dt
+Best Western Hôtel Marseille Provence Aéroport|h|4||Route de l'aéroport|13127||13y|zo||dt
+Paradise Hôtel|h|||Rue Antoine Bourdelle ZAC La Tuilière - Le Griffon|13127||zh|1c0||dt

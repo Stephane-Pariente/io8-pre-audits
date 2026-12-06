@@ -1,3 +1,7 @@
 @f86078|46.0|0.1|fr|Civray
-Hôtel le Cadran|h|2|8|5 rue du Temple|86400||14w|1hi
-Hôtel du Commerce|h|1|7|5 rue du Pont des Barres|86400||14v|1in
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cadran|h|2|8|5 rue du Temple|86400||14w|1hi|
+Hôtel du Commerce|h|1|7|5 rue du Pont des Barres|86400||14v|1in|
+Le Passé Simple|mh|||21 rue Jean Jacques Rousseau|86400||14q|1hh||dt
+La maison au bord de la rivière|mh|||8 boulevard Carnot|86400||14k|1in||dt
+Chambres Moulin Neuf|mh|||4 Rue du Moulin Neuf|86400||14e|1hr||dt

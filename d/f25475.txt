@@ -1,4 +1,7 @@
 @f25475|47.0|5.7|fr|Quingey
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Truite de la Loue|h|3|10|2 route de Lyon|25440||sf|1fg
 L'Orangerie de Malpas|mh||||25440||pp|1gi|o
 Camping les Promenades|cp|3||4 rue des Promenades|25440||sm|1fl|m
+Les Promenades|cp|3||1 Rue des Promenades|25440||sz|1g7||dt
+L'Orangerie de Malpas|mh|||3 Chemin de Malpas|25440||qr|1fe||dt

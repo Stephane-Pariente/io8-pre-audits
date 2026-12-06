@@ -1,8 +1,9 @@
 @f04039|43.7|6.4|fr|Castellane
-Nouvel Hôtel du Commerce|h|3|31|Place Marcel Sauvaire|04120||14p|vf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Nouvel Hôtel du Commerce|h|3|31|Place Marcel Sauvaire|04120||14p|vf|
 Hôtel du Levant|h|2|26|5 place Marcel Sauvaire|04120||14q|ve
-Hôtel Ma Petite Auberge|h|2|15|8 Boulevard de la République|04120||14k|v9
-Hôtel du Roc|h|2|10|3 place de l'Eglise|04120||14q|vj
+Hôtel Ma Petite Auberge|h|2|15|8 Boulevard de la République|04120||14k|v9|
+Hôtel du Roc|h|2|10|3 place de l'Eglise|04120||14q|vj|
 Auberge Bon Accueil|h|||Place Marcel-Sauvaire 5|04120||14q|ve|o
 BNB Castellane|mh|||La Cébière 23|04120||16o|uc|o
 Destination Ailleurs|mh|||Quartier Latinaud Eoulx|04120||ti|14v|o
@@ -27,3 +28,12 @@ Camping les Lavandes|cp|2||Route des Gorges du Verdon|04120||132|p7|m
 Camping les Sirènes|cp|1||Col des Lèques|04120||||m
 Les studios de la Lagne|ap||||04120||13a|134|mo
 Petra Castellana|ch||||04120||131|12d|mo
+Camping Les Sirènes|cp|1||RN 85 Col des Lèques|04120||1a1|hw||dt
+Camping L'EDEN ROAD|cp|2||399 Route de Digne|04120||16i|sz||dt
+Camping Domaine du Verdon - Sandaya|cp|5||Route des Gorges du Verdon|04120||12h|q7||dt
+Camping Huttopia Gorges du Verdon|cp|4||9196 route des Gorges du Verdon|04120||y4|8r||dt
+Chasteuil Verdon Provence|cp|3||RD 952 8129 route des Gorges du Verdon|04120||107|7q||dt
+Camping Castillon de Provence|cp|3||La Baume La Grande Terre|04120||1fg|vz||dt
+Camping La Ferme de Castellane|cp|3||1451 Chemin de Destourbes|04120||12f|13f||dt
+Camping Les Lavandes|cp|2||190 route des Gorges du Verdon|04120||14k|tp||dt
+Hôtel du Levant|h|2||5 place Marcel Sauvaire|04120||14n|v7||dt

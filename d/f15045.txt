@@ -1,5 +1,8 @@
 @f15045|44.7|2.9|fr|Chaudes-Aigues
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Beauséjour|h|2|38|9 avenue georges pompiqou|15110||16a|sp
-Brit Hôtel du Ban|h|2|35|27 avenue Georges Pompidou|15110||15x|sn
+Brit Hôtel du Ban|h|2|35|27 avenue Georges Pompidou|15110||15x|sn|
 Hôtel Sodade|h|4|18|21 AVENUE GEORGES POMPIDOU|15110||165|sn
 Résidence Coin d'Aubrac|rt|4|16|38 avenue Georges Pompidou|15110||15s|sm
+Appart-hôtel - Résidence Antoine Bros|vv|||38 avenue Georges Pompidou|15110||15t|sk||dt
+Le Moulin des Templiers - Gîte de groupe|ac|||Maisonneuve de Jabrun|15110||ue|e0||dt

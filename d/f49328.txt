@@ -1,38 +1,74 @@
 @f49328|47.1|-0.3|fr|Saumur
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Terres de France - Domaine du Golf|rt|3|99|Route des Mortins|49400||1do|1a3
-Hôtel Première Classe Saumur|h|1|70|161 RUE DE L'OREAU|49400||1ds|1rx
-Hôtel ibis Styles Saumur Gare Centre|h|3|63|15 avenue David d'Angers|49400||1ay|1rm
+Hôtel Première Classe Saumur|h|1|70|161 RUE DE L'OREAU|49400||1ds|1rx|
+Hôtel ibis Styles Saumur Gare Centre|h|3|63|15 avenue David d'Angers|49400||1ay|1rm|
 Hôtel Campanile Saumur|h|3|60|Carré Du Bournan|49400|||
-Hôtel Mercure Bords de Loire Saumur|h|4|53|1 rue du Vieux Pont|49400||18z|1rb
+Hôtel Mercure Bords de Loire Saumur|h|4|53|1 rue du Vieux Pont|49400||18z|1rb|
 Hôtel du Parc|h|3|41|169 avenue des Fusillés|49400||1dg|1ve
-Hôtel The Originals Anne d'Anjou|h|4|41|32-33 quai Mayaud|49400||17w|1ro
-Best Western Hôtel Adagio|h|3|39|94 avenue du Général De Gaulle|49400||19w|1re
+Hôtel The Originals Anne d'Anjou|h|4|41|32-33 quai Mayaud|49400||17w|1ro|
+Best Western Hôtel Adagio|h|3|39|94 avenue du Général De Gaulle|49400||19w|1re|
 Best Western Hôtel Adagio|h|3|39|94 av du Général de Gaulle|49400||19w|1re
-Hôtel le Londres|h|3|32|48 Rue d’Orléans|49400||187|1pb
-Hôtel Kyriad Saumur Centre|h|3|29|23 rue Daillé|49400||18i|1pc
-Cristal Hôtel Restaurant|h|2|23|10/12 place de la République|49400||18g|1qh
-Hôtel le Canter|h|2|20|1 place de la Sénatorerie|49400||19v|1jh
+Hôtel le Londres|h|3|32|48 Rue d’Orléans|49400||187|1pb|
+Hôtel Kyriad Saumur Centre|h|3|29|23 rue Daillé|49400||18i|1pc|
+Cristal Hôtel Restaurant|h|2|23|10/12 place de la République|49400||18g|1qh|
+Hôtel le Canter|h|2|20|1 place de la Sénatorerie|49400||19v|1jh|
 Hôtel les Terrasses de Saumur|h|3|20|Chemin de l'Alat|49400||18e|1h8
-Hôtel l'Escale de la Gare|h|2|18|14 Avenue David d'Angers|49400||1ax|1ro
-Hôtel le Volney|h|2|14|1 rue volney|49400||17o|1pf
-Hôtel Saint Pierre|h|4|14|8 rue haute Saint Pierre|49400||180|1qp
+Hôtel l'Escale de la Gare|h|2|18|14 Avenue David d'Angers|49400||1ax|1ro|
+Hôtel le Volney|h|2|14|1 rue volney|49400||17o|1pf|
+Hôtel Saint Pierre|h|4|14|8 rue haute Saint Pierre|49400||180|1qp|
 Hôtel Alcyon|h|2|13|2 bis rue de Rouen|49400||1am|1s6
 Hôtel Chateau la Marquise|h|4|10|53 rue d'alsace|49400||188|1nc
-Hôtel Rive Gauche|h|2|9|1 place Kleber|49400||196|1pc
+Hôtel Rive Gauche|h|2|9|1 place Kleber|49400||196|1pc|
 Le Domaine du Golf|h|3|110|Route des Mortins|49400||1db|1c6|o
 Campanile|h|||Rond-Point de Bournan|49400||12d|1je|o
 Chambre 12|mh||||49400||1d9|1bm|o
 Château de Beaulieu|mh|||Route de Montsoreau 98|49400||155|1yd|o
-Château la Comtesse de Loire|h|||Rue d'Alsace 53|49400||185|1na|o
-Gîte d'Offard|ah|||Boulevard de Verden|49400||18i|1te|o
+Château la Comtesse de Loire|h|4||Rue d'Alsace 53|49400||185|1na|o
+Gîte d'Offard|cp|4||Boulevard de Verden|49400||18i|1te|o
 Hostellerie Excalibur|h|||Rue de Rouen 49|49400||1b8|1ss|o
 La Bouère Salée|mh|||Rue Grange Couronne 80|49400||1cc|1s9|o
 La Croix de la Voulte|mh||||49400||1i8|1he|o
 La Seignière|mh||||49400||12y|24r|o
 Le Jarillais|mh||||49400||1i8|1l3|o
-Le Petit Hureau|mh||||49400||12x|25n|o
+Le Petit Hureau|ap||||49400||12x|25n|o
 Beaulieu La Source|ch|||Rue de Beaulieu 13|49400||14i|20b|mo
 Camping Huttopia Saumur|cp|4||1 chemin Chantepie|49400||||m
 Flower Camping l'Île d'Offard|cp|4||Rue de Verden|49400||18y|1sm|m
 Gite Ami Chenin|ch|||Rue de Beaulieu 37|49400||14l|1zy|mo
 Gîte Prieuré d'Aunis|ch||||49400||11d|205|mo
+London Fizz - Cocktails, Fléchettes, Brunchs|h|||48 rue d'Orléans|49400||186|1p9||dt
+Hôtel du Parc Saumur|h|3||Saint-Lambert-des-Levées 169 avenue des Fusillés|49400||1eg|1wb||dt
+Restaurant du Parc|h|||Saint-Lambert-des-Levées 169 avenue des Fusillés|49400||1eg|1wb||dt
+Hôtel Les Terrasses de Saumur|h|3||2 rue des Lilas Saint-Hilaire-Saint-Florent|49400||195|1ga||dt
+Camping Huttopia Saumur|cp|4||Saint-Hilaire-Saint-Florent 1 chemin de chantepie|49400||1hm|17x||dt
+Hôtel Campanile Saumur|h|3||Bagneux Rond Point de Bournan|49400||13g|1jq||dt
+Bateau écolodge Le Martin Pêcheur|mh|||Quai du Marronnier|49400||18h|1ry||dt
+Restaurant Campanile Saumur|h|||Bagneux Rond point de Bournan|49400||12k|1j5||dt
+Centre International de Séjour – Accueil groupes|ac|||Boulevard de Verden|49400||18x|1sn||dt
+Habitat Jeunes du Saumurois|ac|||3 rue Fourrier|49400||17v|1r5||dt
+Chambre d'hôtes La Table du Château Gratien|mh|||94 route de Montsoreau|49400||158|1y2||dt
+Zenitude Hôtel - Résidence Saumur|ac|||11 rue des Carabiniers de Monsieur|49400||18y|1oy||dt
+Quality Aparthotel Saumur|h|||11 rue des Carabiniers de Monsieur|49400||18y|1oy||dt
+Terres de France - Domaine du Golf|ac|||Saint-Hilaire-Saint-Florent Terres de France|49400||1cx|1bc||dt
+Chambres d'hôtes La Croix de la Voulte|mh|||Saint-Lambert-des-Levées 476 rue de Boumois|49400||1i2|1fk||dt
+Chambres d'hôtes La Seignère|mh|||Dampierre-sur-Loire 14 rue Morains|49400||12t|24r||dt
+Chambres d'hôtes La Maison de Saumur|mh|||9 rue Colbert|49400||18b|1o6||dt
+Chambres d'hôtes Le Bois du Pedillou|mh|||148 route de Montsoreau|49400||14t|1z2||dt
+Chambres d'hôtes Le Lamartine|mh|||483 rue Lamartine|49400||16k|1rz||dt
+La Cédrière|mh|||Saint Hilaire Saint Florent 52 rue Théophile Vaugouin|49400||1b3|1i3||dt
+Chambres d'hôtes Verre chez nous|mh|||Bagneux 1 impasse Jules Duperray|49400||14t|1kl||dt
+Chambres d'hôtes Château des Orchidées|mh|||Saint-Hilaire-Saint-Florent 6 avenue Georges Thoreau|49400||18p|1jk||dt
+Chambres d'hôtes Couette et Café Saumur|mh|||37 rue de Poitiers|49400||16w|1p5||dt
+Chambres d'hôtes Le Patio|mh|||31 quai Mayaud|49400||17w|1rr||dt
+Chambres d'hôtes Les Chambres de Marie|mh|||7 rue  Raoul Benon|49400||15m|1mm||dt
+Chambres d'hôtes Le Clos du Bois Brard|mh|||Saint-Hilaire-Saint-Florent 2 rue de Terrefort|49400||16i|1ls||dt
+Salons Blancler - Maison d'hôtes|mh|||23 place de la Bilange|49400||18o|1pq||dt
+Chambres d'hôtes L'Ile du Saule|mh|||Chemin de l'île du Saule|49400||19k|1ug||dt
+Chambres d'hôtes Bulles de Loire|mh|||9 rue Cendrière|49400||18c|1px||dt
+Chambres d'hôtes La Lambertine & Spa|mh|||Saint-Lambert-des-Levées 23 avenue de la Croix de Guerre|49400||1d6|1op||dt
+Chambres d'hôtes La Tour de Bellevue|mh|||Saint-Hilaire-Saint-Florent 27 route du Poitrineau|49400||1dt|1d7||dt
+Chambres d'hôtes Aux Marquises|mh|||18 rue des Saulaies|49400||18z|1rh||dt
+Chambres d'hôtes de Christèle Nicolas|mh|||104 chemin des Manières|49400||1dv|161||dt
+Chambres d'hôtes Maison Rangel|mh|||8 rue Chanzy|49400||18m|1op||dt
+Chambre d'hôtes Les Landes de Terrefort|mh|||68 Rue des Landes de Terrefort|49400||16n|1ij||dt

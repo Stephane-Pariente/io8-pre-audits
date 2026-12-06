@@ -1,5 +1,6 @@
 @f34270|43.4|3.7|fr|Saint-Jean-de-Védas
-Résidence le Terral|rt|3|125|920 route de sète|34430||1cv|15s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Terral|rt|3|125|920 route de sète|34430||1cv|15s|
 Hôtel Première Classe Montpellier Ouest - Saint Jean de Védas|h|1|71|Allée Jean Monnet|34430||1at|12o
 Hôtel B&B Montpellier 1|h|2|67|Rue Robert Schuman|34430||1ao|129
 Hôtel Kyriad Montpellier Ouest Saint Jean de Vedas|h|3|56|22 Bis Rue Robert Schuman|34430||1an|12e
@@ -12,3 +13,5 @@ Campanile|h|3|48|Rue Robert Schuman|34430||1aj|11l|o
 Fasthôtel|h||||34430||18x|15f|o
 Patio del Sol|h|2|||34430||1d0|15i|o
 Qualys Hôtel|h|3|||34430||1bz|16b|o
+HOTEL B&B MONTPELLIER 2|h|2||Rue Robert Schuman Parc d'Activités la Peyrière|34430||1ao|12p||dt
+KYRIAD DIRECT MONTPELLIER SAINT JEAN DE VEDAS - LA PEYRIERE|h|2||Place de la Méditerranée ZAC de La Peyriere|34430||1ae|11o||dt

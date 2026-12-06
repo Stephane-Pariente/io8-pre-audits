@@ -1,16 +1,17 @@
 @f05023|44.7|6.5|fr|Briançon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Suite-Home Briançon Serre-Chevalier|h|3|96|1 CHEMIN FANTON avenue du dauphiné|05100||1ka|10f
-Garrigae Caserne de Briançon|h|4|83|42 AVENUE RENE FROGER|05100||1iu|10h
+Garrigae Caserne de Briançon|h|4|83|42 AVENUE RENE FROGER|05100||1iu|10h|
 Résidence le Parc & Spa|rt|4|69|Le Parc hôtel|05100|||
-Résidence l'Aigle Bleu|rt|3|57|3 rue René Froger|05100||1ih|10g
-Hôtel Vauban|h|3|40|13 Avenue du Général de Gaulle|05100||1i2|111
-Hôtel Mont-Brison|h|2|39|3 avenue du Général de Gaulle|05100||1ie|112
-Hôtel de Paris|h|2|27|41 avenue du Général de Gaulle|05100||1h7|117
-Hôtel Edelweiss|h|3|20|32 avenue de la république|05100||1j0|12j
-Hôtel le Cristol|h|2|20|6 route d'Italie|05100||1k6|14t
-Hôtel de la Chaussée|h|3|16|4 Rue Centrale|05100||1ik|11g
-Auberge de la Paix|h|3|13|3 rue Porte Méane|05100||1je|13p
-Hôtel Maison Soyeuse|h|4|10|63 grand rue|05100||1j4|13o
+Résidence l'Aigle Bleu|rt|3|57|3 rue René Froger|05100||1ih|10g|
+Hôtel Vauban|h|3|40|13 Avenue du Général de Gaulle|05100||1i2|111|
+Hôtel Mont-Brison|h|2|39|3 avenue du Général de Gaulle|05100||1ie|112|
+Hôtel de Paris|h|2|27|41 avenue du Général de Gaulle|05100||1h7|117|
+Hôtel Edelweiss|h|3|20|32 avenue de la république|05100||1j0|12j|
+Hôtel le Cristol|h|2|20|6 route d'Italie|05100||1k6|14t|
+Hôtel de la Chaussée|h|3|16|4 Rue Centrale|05100||1ik|11g|
+Auberge de la Paix|h|3|13|3 rue Porte Méane|05100||1je|13p|
+Hôtel Maison Soyeuse|h|4|10|63 grand rue|05100||1j4|13o|
 Hôtel de la Gare, Pizzeria|h||15||05100||1go|115|o
 Hôtel Saint-Antoine|h|||Rue Joseph Sylvestre 12|05100||1fw|113|o
 Inter Hôtel|h|||Avenue du Galibier 8|05100||1lb|zu|o
@@ -27,3 +28,7 @@ Camping des 5 Vallées|cp|4||Hameau Saint-Blaise|05100||1d3|vs|m
 Domaine du Prorel|ch||||05100||1lf|yk|mo
 Le Guisanel|ap||||05100||1ic|105|mo
 Panorama Apartment|ap||||05100||1jf|13m|mo
+Camping Les 5 Vallées|cp|4||Saint-Blaise|05100||1cq|vf||dt
+Suite-Home Briançon Serre Chevalier|h|3||1 Chemin Fanton Avenue du Dauphiné|05100||1ks|zv||dt
+Le Relais de Nature - Archipel Accueil International|vv|||La Rura St Blaise Le Relais de Nature|05100||1dg|ux||dt
+Le BodyGo Hostel Briançon|h|||5 Avenue René Froger Au pied de la télécabine du Prorel|05100||1ik|10b||dt

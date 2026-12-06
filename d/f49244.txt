@@ -1,7 +1,8 @@
 @f49244|47.2|-1.0|fr|Mauges-sur-Loire
-Hôtel les Jardins de l'Anjou|h|3|98|9 Chemin du Vaujou, La Pommeraye|49620||18s|145
-Hôtel Auberge de la Loire|h|3|10|2 quai des Mariniers|49570||1hc|12h
-Au bout de l'île|mh||4|La queue de l'Île|49570||1h2|14o|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Jardins de l'Anjou|h|3|98|9 Chemin du Vaujou, La Pommeraye|49620||18s|145|
+Hôtel Auberge de la Loire|h|3|10|2 quai des Mariniers|49570||1hc|12h|
+Au bout de l'île|ap||4|La queue de l'Île|49570||1h2|14o|o
 Chambre d'hôtes Tour de la Gabelle|mh||3|Rue d'Enfer 5|49410||19h|-3w|o
 Aux Lumières de Loire|mh|||Place Jules et Marie Sourice 6|49410||19j|-4y|o
 Le Poisson d'Argent|h||||49410||1j1|mu|o
@@ -9,3 +10,14 @@ Les Ateliers|mh|||Chemin du Ray Granneau 6|49410||1h8|p7|o
 Camping la Guyonnière|cp|3||10 chemin de la guyonnière|49620||19n|12m|m
 Camping la Promenade|cp|4||La promenade|49570||1hc|zp|m
 Hôtel (nom non renseigné)|h||||49620||19c|13v|mo
+Camping Eco Loire|cp|2||SAINT-FLORENT-LE-VIEIL Île Batailleuse|49410||1aa|-3s||dt
+Hôtel L'Hostellerie de la Gabelle|h|||SAINT-FLORENT-LE-VIEIL 10 Quai de la Loire|49410||19j|-3u||dt
+Restaurant Le Relais de la Boule d'Or|h|||6 rue Notre Dame BOURGNEUF-EN-MAUGES|49290||v3|19w||dt
+Chambre d'hôtes La Moutonnerie|mh|||LE MESNIL-EN-VALLEE 13 Cul de Boeuf|49410||1gh|ji||dt
+Chambres d'hôtes De paille et de bois|mh|||La Pommeraye 10 rue de la chapelle|49620||16t|13w||dt
+Chambres d'hôtes Domaine Les Cèdres|mh|||MONTJEAN-SUR-LOIRE 17 Rue du Prieuré|49570||1g4|11q||dt
+Chambre d'hôtes La Sourdrie|mh|||Saint-Florent-le-Vieil 9 Lieu-dit La Sourdrie|49410||17o|p||dt
+Chambres d'hôtes Les 3 Vallées|mh|||SAINT-FLORENT-LE-VIEIL 35 Chemin Saint Nicolas|49410||194|-82||dt
+Chambres d'hôtes Le Clos Beauséjour|mh|||Montjean-sur-Loire 4 square Beauséjour|49570||1fe|13i||dt
+Chambres d'hôtes Aux Préaux|mh|||LA POMMERAYE Les Préaux|49620||1bm|w1||dt
+Chambres d'hôtes Le Clos du Prieuré|mh|||Montjean-sur-Loire 19 rue d'Anjou|49570||1g9|126||dt

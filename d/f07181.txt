@@ -1,4 +1,6 @@
 @f07181|44.6|4.6|fr|Le Pouzin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Loriol le Pouzin|h|3|41|Route départementale 104|07250|||
 Hôtel ibis Budget Loriol le Pouzin|h|2|40|Route Départementale 104 , Zone d'activité Rhône Vallée|07250|||
-Hôtel les Alizés|h|2|13|49 avenue Jean-Claude Depau|07250||160|150
+Hôtel les Alizés|h|2|13|49 avenue Jean-Claude Depau|07250||160|150|
+Hôtel Ibis|h|3||155 Route de Loriol|07250||17g|17m||dt

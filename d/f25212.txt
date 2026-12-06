@@ -1,4 +1,9 @@
 @f25212|47.1|5.8|fr|École-Valentin
-Hôtel Première Classe Besançon École-Valentin|h|1|74|7 Route d'épinal|25480||1bf|1j0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Besançon École-Valentin|h|1|74|7 Route d'épinal|25480||1bf|1j0|
 Hôtel Campanile Besançon Nord École Valentin|h|3|55|1 rue de Châtillon|25480||1de|1hm
-Doubs Hôtel|h|3|43|58 rue des maisonnettes|25480||1be|1i7
+Doubs Hôtel|h|3|43|58 rue des maisonnettes|25480||1be|1i7|
+Ibis Budget Besançon nord|h|||1 rue de la Poste|25480||1dg|1hu||dt
+Villa du Parc|mh|||4 rue du Parc|25480||1b8|1ep||dt
+Campanile Besancon Nord Ecole Valentin|h|||1 rue de Châtillon Espace Valentin|25480||1e8|1hh||dt
+Le Champ Sirebon|mh|||23 rue du Champ Sirebon|25480||1cr|1jt||dt

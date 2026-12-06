@@ -1,2 +1,8 @@
 @f34338|43.5|3.3|fr|Villeneuvette
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Source|h|2|||34800||uk|s0|o
+CHÂTEAU DE MALMONT|ac|||Route de Bédarieux|34800||w0|tz||dt
+CHAMBRE TURQUOISE|mh|||Rue de la Calade|34800||uk|s0||dt
+CHAMBRE BORDEAUX|mh|||Rue de la Calade|34800||uk|s0||dt
+CHAMBRE ROSE|mh|||Rue de la Calade|34800||uk|s0||dt
+CHAMBRE VERTE|mh|||Rue de la calade, 34800 Villeneuvette|34800||ui|ry||dt

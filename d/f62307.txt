@@ -1,7 +1,9 @@
 @f62307|50.8|1.6|fr|Escalles
-Hôtel l'Escale|h|3|42|6 Rue de la Mer|62179||ws|vd
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Escale|h|3|42|6 Rue de la Mer|62179||ws|vd|
 Ferme de l'Église|mh||5|Rue de l'Église 3|62179||wb|v9|o
 Le Cap - Restaurant du Cap|h|||4|62179||wm|vm|o
 Les Mouettes|h|||Route de Peuplingues 3|62179||wp|vo|o
 Camping le Blanc Nez|cp|2||18 rue de la Mer|62179||wz|up|m
 Gîtes de le fermette|ap|||5|62179||wh|vd|mo
+Camping Côte d'Opale Cap Blanc-Nez|cp|2||18 Rue de la Mer|62179||x2|tz||dt

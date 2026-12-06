@@ -1,5 +1,6 @@
 @f10034|48.0|4.2|fr|Bar-sur-Seine
-Hôtel les Tonnelles|h|3|11|1 avenue de la Gare|10110||wd|1ej
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Tonnelles|h|3|11|1 avenue de la Gare|10110||wd|1ej|
 Au petit château|mh|||Faubourg de Troyes 14|10110||we|1c2|o
 Chalet (nom non renseigné)|ch||||10110||ua|1az|mo
 Chalet (nom non renseigné)|ch||||10110||ui|1aw|mo
@@ -7,3 +8,5 @@ Chalet (nom non renseigné)|ch||||10110||ui|1b2|mo
 Chalet (nom non renseigné)|ch||||10110||ud|1au|mo
 Chalet (nom non renseigné)|ch||||10110||u6|1b9|mo
 Chalet (nom non renseigné)|ch||||10110||u9|1b5|mo
+Domaine du Bel Air|vv|||Route Val Saint Bernard|10110||w0|19l||dt
+Seine en bulles|mh|||Chemin de la Sainte Fontaine|10110||tt|1f9||dt

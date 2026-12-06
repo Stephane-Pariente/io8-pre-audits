@@ -1,6 +1,10 @@
 @f33544|45.4|-1.2|fr|Le Verdon-sur-Mer
-Résidence les Alcyons|rt|3|52|Rue du Capitaine Henry de Bournazel|33123||150|10w
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Alcyons|rt|3|52|Rue du Capitaine Henry de Bournazel|33123||150|10w|
 Résidence l'Estuaire|rt|3|44|21 rue de l'Ausone|33123||14h|xd
 Hôtel les Terrasses|h|2|14|66 cours de la république|33123||13w|128
 Camping la Pointe du Médoc|cp|4||18 Rue Ausone|33123||14f|xh|m
 Camping le Royannais|cp|3||88 route de Soulac|33123||133|tg|m
+Camping Homair - La Pointe du Médoc|cp|4||18 rue Ausone|33123||14b|y2||dt
+Hôtel Les Terrasses|h|2||66 cours de la République|33123||13f|ze||dt
+La Maison de Grave|ac|||Chemin Forestier|33123||159|109||dt

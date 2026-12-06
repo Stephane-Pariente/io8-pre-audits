@@ -1,5 +1,7 @@
 @f57350|48.9|5.9|fr|Jouy-aux-Arches
-Hôtel Première Classe Metz Sud Jouy-Aux-Arches|h|1|71|Zone Actisud Saint-Jean|57130||1dk|1j7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Metz Sud Jouy-Aux-Arches|h|1|71|Zone Actisud Saint-Jean|57130||1dk|1j7|
 Hôtel B&B Metz Jouy-Aux-Arches|h|2|69|Parc d'Activités ActiSud|57130|||
-Hôtel Campanile Nature Metz Sud Jouy aux Arches|h|3|59|18 rue en machotte|57130||1ds|1jm
+Hôtel Campanile Nature Metz Sud Jouy aux Arches|h|3|59|18 rue en machotte|57130||1ds|1jm|
 B&B Hôtel|h|2|||57130||1dz|1j9|o
+Hôtel B&B Metz Jouy-aux-Arches|h|2||Lotissement Saint Jean Parc d'Activités Actisud|57130||1di|1i8||dt

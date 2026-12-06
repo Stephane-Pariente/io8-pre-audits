@@ -1,17 +1,27 @@
 @f14715|49.2|-0.1|fr|Trouville-sur-Mer
-Le Beach Hôtel|h|4|125|Quai Albert 1er|14360||1a0|1dg
-Hôtel Thalasso & Spa les Cures Marines|h|5|103|Boulevard de la Cahotte|14360||1a5|1de
-Hôtel Mercure Trouville-Sur-Mer|h|4|80|4 place Foch|14360||1a8|1dz
-Résidence Pierre & Vacances les Tamaris|rt|2|63|11 boulevard Aristide Briand|14360||1bt|1fr
-Best Western Hostellerie du Vallon|h|4|62|12 Rue Sylvestre Lasserre|14360||194|1g9
-Hôtel le Fer à Cheval|h|3|50|11 rue Victor Hugo|14360||1ac|1e7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Beach Hôtel|h|4|125|Quai Albert 1er|14360||1a0|1dg|
+Hôtel Thalasso & Spa les Cures Marines|h|5|103|Boulevard de la Cahotte|14360||1a5|1de|
+Hôtel Mercure Trouville-Sur-Mer|h|4|80|4 place Foch|14360||1a8|1dz|
+Résidence Pierre & Vacances les Tamaris|rt|2|63|11 boulevard Aristide Briand|14360||1bt|1fr|
+Best Western Hostellerie du Vallon|h|4|62|12 Rue Sylvestre Lasserre|14360||194|1g9|
+Hôtel le Fer à Cheval|h|3|50|11 rue Victor Hugo|14360||1ac|1e7|
 Hôtel le Flaubert|h|4|31|Rue Gustave Flaubert|14360|||
-Hôtel Estran|h|2|24|4 place Fernand Moureaux|14360||18v|1fu
-Hôtel les 2 Villas|h|3|24|25 rue Saint-Germain|14360||1ag|1e2
-Hôtel le Central|h|3|22|5/7 rue des Bains|14360||19y|1el
+Hôtel Estran|h|2|24|4 place Fernand Moureaux|14360||18v|1fu|
+Hôtel les 2 Villas|h|3|24|25 rue Saint-Germain|14360||1ag|1e2|
+Hôtel le Central|h|3|22|5/7 rue des Bains|14360||19y|1el|
 Hôtel les Embruns|h|3|22|22 place Foch|14360||1a7|1du
-Hôtel le Trouville|h|2|15|1 Rue de Thiers|14360||1av|1ed
-Hôtel la Maison de la Plage|h|2|10|30 rue de la plage|14360||1al|1dt
-Hôtel Saint James|h|3|9|16 rue de la Plage|14360||1ag|1dr
+Hôtel le Trouville|h|2|15|1 Rue de Thiers|14360||1av|1ed|
+Hôtel la Maison de la Plage|h|2|10|30 rue de la plage|14360||1al|1dt|
+Hôtel Saint James|h|3|9|16 rue de la Plage|14360||1ag|1dr|
 Hôtel Le Reynita|h||||14360||1ah|1dy|o
-Maison Kalbot|ap||4|Rue du Manoir 6b|14360||18n|1gm|mo
+Maison Kalbot|ap|3|4|Rue du Manoir 6b|14360||18n|1gm|mo
+Hôtel Flaubert|h|4||Rue Gustave Flaubert|14360||1ak|1do||dt
+Hôtel Les Embruns|h|3||22 Place Maréchal Foch|14360||1aa|1dm||dt
+Camping - Le Chant des Oiseaux|cp|||11 route d'Honfleur|14360||1df|1hm||dt
+SOWELL RESIDENCES Le Port|vv|||3 Quai Albert 1er|14360||19z|1d6||dt
+Hôtel La Maison Normande|h|||4 place Maréchal de Lattre de Tassigny|14360||1an|1eb||dt
+Mme Zingaro|mh|||5 rue Francis Duriez|14360||1e3|1m1||dt
+L'Antou'Anne|mh|||50 Rue Général de Gaulle|14360||188|1gl||dt
+Mme Joxe|mh|||4 rue Mannheim 18 Rue du Chalet Cordier|14360||1b1|1ev||dt
+Villa Léa, Appart’Hôtel|vv|||11 Rue Victor Hugo|14360||1ac|1e6||dt

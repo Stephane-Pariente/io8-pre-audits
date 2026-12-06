@@ -1,4 +1,10 @@
 @f46293|44.7|1.4|fr|Saint-Sozy
-Hôtel Grangier|h|3|18|20 Rue de l'Occitanie|46200||1e3|19l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Grangier|h|3|18|20 Rue de l'Occitanie|46200||1e3|19l|
 Le Pech Grand|mh||5|Chemin du Pech Grand 4|46200||1em|19p|o
 Camping Village du Port|cp|4||62 rue de l'Occitanie|46200||1dh|1c4|m
+Village du Port|cp|4||58 rue de l'Occitanie|46200||1df|1bi||dt
+La Voulade|mh|||La Voulade|46200||1g6|zv||dt
+Restaurant Grangier|h|||20, rue de l'Occitanie|46200||1i0|sb||dt
+Le Pech Grand|mh|||Le Pech Grand|46200||1fj|189||dt
+Camping Les Borgnes|cp|||Lieu dit "Les Borgnes"|46200||1cw|1c3||dt

@@ -1,6 +1,7 @@
 @f34057|43.5|3.8|fr|Castelnau-le-Lez
-Hôtel Domaine de Verchant|h|5|49|1 Boulevard Philippe Lamour|34170||yr|xs
-Hôtel le Clos de l'Aube Rouge|h|3|45|115 avenue de l'aube Rouge|34170||12e|z6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine de Verchant|h|5|49|1 Boulevard Philippe Lamour|34170||yr|xs|
+Hôtel le Clos de l'Aube Rouge|h|3|45|115 avenue de l'aube Rouge|34170||12e|z6|
 Villa Castelnau|mh||2|Allée des Grives 130|34170||14q|p5|o
 Castle Cottage|mh||||34170||123|rm|o
 Chambres d'Hôtes|mh||||34170||y3|u6|o
@@ -11,3 +12,4 @@ Les terrasses de Castelnau|mh||||34170||116|q7|o
 Mas Notre-Dame|mh||||34170||126|xb|o
 Naima Montpellier|mh||||34170||10c|uy|o
 O Clair Soleil|mh||||34170||14j|rj|o
+LA MAISON VERCHANT|mh|||1 boulevard Philippe Lamour|34170||xz|yh||dt

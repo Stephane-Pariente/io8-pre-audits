@@ -1,4 +1,7 @@
 @f43092|44.8|4.1|fr|Fay-sur-Lignon
-Gîte Les Chênes|mh||1|Route du Puy 2233|43430||1f7|uv|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Les Chênes|ac||1|Route du Puy 2233|43430||1f7|uv|o
 Des Fustes en Pays du Mézenc|ch||||43430||1em|vy|mo
 La Croisée en Auvergne|ch||||43430||1b5|zv|mo
+Camping Municipal « La Ferme de Mathias »|cp|||Ferme de Mathias|43430||1f1|y1||dt
+Gîte La Traverse|ac|||rue de la Tour|43430||1fk|z8||dt

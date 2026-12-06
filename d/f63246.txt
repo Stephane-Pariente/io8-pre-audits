@@ -1,7 +1,10 @@
 @f63246|45.5|2.6|fr|Murat-le-Quaire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Cabanne|h|2|6|1033 Route de la Banne d'Ordanche|63150||so|120
 La Maison de la Fontaine|mh||||63150||r1|11b|o
 Camping Municipal les Couderts|cp|2||Route de la banne d'ordanche|63150||sa|139|m
 Camping le Panoramique ****|cp|4||Le Pessy|63150||qg|156|m
 Camping les Coux|cp|2||14 Avenue du Maréchal Leclerc|63150||q3|17v|m
 Chalet (nom non renseigné)|ch||||63150||q5|173|mo
+Camping Les Couderts|cp|2||Route de La Banne d'Ordanche|63150||rr|11k||dt
+Camping les Coux|cp|2||970 avenue Maréchal Leclerc|63150||q0|16w||dt

@@ -1,9 +1,11 @@
 @f05181|44.9|6.2|fr|Villar-d'Arêne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Agneaux|h|2|18|Route Départementale 1091|05480|||
-Hotel Auberge aux 3 Frênes|h|2|12|Rue des 3 frênes|05480||13h|11t
+Hotel Auberge aux 3 Frênes|h|2|12|Rue des 3 frênes|05480||13h|11t|
 Chambres d'hôtes Aux Grandes Cours|mh|||Hameau des Cours|05480||13q|14w|o
 L'Estable de Marie|mh||||05480||13p|11s|o
 La Roche Méane|mh|||Rue de Fonton|05480||13p|127|o
-Le Faranchin|h||||05480||13x|125|o
+Le Faranchin|h|3|||05480||13x|125|o
 Les Mélèzes|h||||05480||13j|11s|o
 Chalet du Combeynot|ch||||05480||10k|199|mo
+Hôtel Les Agneaux|h|2||D1091 Villar d'Arène - Village|05480||13z|123||dt

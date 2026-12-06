@@ -1,9 +1,10 @@
 @f35049|48.5|-2.0|fr|Cancale
-Résidence le Village Cancalais|rt|3|52|Rue du corsaire|35260||194|10g
-Résidence les Hauts de la Houle|rt|4|48|Rue du commandant charcot|35260||1cb|13l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Village Cancalais|rt|3|52|Rue du corsaire|35260||194|10g|
+Résidence les Hauts de la Houle|rt|4|48|Rue du commandant charcot|35260||1cb|13l|
 Hôtel Nuit et Jour|h|2|32|3 avenue de Scissy|35260||1ct|121
 Brit Hôtel Cancale Alghotel|h|3|30|61 Avenue du Général De Gaulle|35260||1dj|12k
-Auberge Hi Cancale|ac||24|3 rue de Port Picain|35260||1ib|158
+Auberge Hi Cancale|ac||24|3 rue de Port Picain|35260||1ib|158|
 Hôtel la Mère Champlain|h|3|17|1 Quai Administrateur en chef Thomas|35260||1bj|14x
 Hôtel de la Pointe du Grouin|h|3|15|La Pointe du Grouin|35260||1lz|16y
 Hôtel Restaurant le Querrien|h|3|15|7 quai Duguay Trouin|35260||1b7|13s
@@ -15,7 +16,7 @@ La Souricière|mh||4|Rue des Français Libres 57|35260||1al|10t|o
 Auberge de Jeunesse HI Cancale|ah||||35260||1i7|15t|o
 Duguay - Trouin|h||||35260||1b7|13p|o
 Hôtel restaurant de la Plage|h|||Rue Eugène et Auguste Feyen|35260||1jp|15l|o
-La Métairie du Vauhariot|mh|||Rue des Français Libres 66|35260||1ak|10x|o
+La Métairie du Vauhariot|ap|||Rue des Français Libres 66|35260||1ak|10x|o
 La Ville es Gris|mh||||35260||1bn|11f|o
 Le Chatelier|h||||35260||1e0|zo|o
 Le Continental|h|3||Quai de l'Administrateur-en-Chef Thomas 4|35260||1bi|153|o
@@ -32,3 +33,5 @@ Chalet (nom non renseigné)|ch||||35260||1cn|148|mo
 La Maison de Port Briac|ch||||35260||1ej|16j|mo
 Maison d'hôtes (nom non renseigné)|mh||||35260||1id|14t|mo
 les Jean de Mer|ap||||35260||1ja|13k|mo
+Le Chat Perché|mh|||78 rue de Saint-Malo|35260||1dl|136||dt
+Chambres d'Hôtes La Ville Gueurie|mh|||4 passage du champ de la dîme|35260||1f6|112||dt

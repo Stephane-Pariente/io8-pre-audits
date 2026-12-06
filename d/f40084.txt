@@ -1,4 +1,7 @@
 @f40084|43.5|-1.1|fr|Clermont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La forge de Clermont|mh||3||40180||175|1j6|o
-Gîte de Marcadé|ch||||40180||15w|1ds|mo
+Gîte de Marcadé|ch|4|||40180||15w|1ds|mo
 Le Rosseti|ch||||40180||176|1j4|mo
+Camping à la ferme Lagareste|cp|||1173 route Haut de Pouy|40180||16m|1k6||dt
+Camiade|mh|||1152 route de Pomarez|40180||14i|1ij||dt

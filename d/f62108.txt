@@ -1,13 +1,14 @@
 @f62108|50.3|1.4|fr|Berck
-Hôtel Régina|h|3|103|38/40 rue de Lhomel|62600||sh|18z
-Hôtel Neptune|h|3|72|32 Esplanade Parmentier|62600||ua|18t
-Hôtel ibis Budget Berck-Sur-Mer|h|2|63|Boulevard de Paris|62600||sp|1e2
-Hôtel The Originals Access les Iris|h|2|53|33 avenue de verdun|62600||t3|1if
-Hôtel de la Terrasse|h|2|31|1 avenue du Général de Gaulle|62600||ty|1ag
-Résidence Reingam-Park|rt|3|31|Chemin genty|62600||wb|1cb
-Hôtel le Littoral|h|2|20|36 Avenue Marianne Toute Seule|62600||t1|18u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Régina|h|3|103|38/40 rue de Lhomel|62600||sh|18z|
+Hôtel Neptune|h|3|72|32 Esplanade Parmentier|62600||ua|18t|
+Hôtel ibis Budget Berck-Sur-Mer|h|2|63|Boulevard de Paris|62600||sp|1e2|
+Hôtel The Originals Access les Iris|h|2|53|33 avenue de verdun|62600||t3|1if|
+Hôtel de la Terrasse|h|2|31|1 avenue du Général de Gaulle|62600||ty|1ag|
+Résidence Reingam-Park|rt|3|31|Chemin genty|62600||wb|1cb|
+Hôtel le Littoral|h|2|20|36 Avenue Marianne Toute Seule|62600||t1|18u|
 Hôtel Reingam Park|h|3|20|Chemin Genty|62600||wb|1cb
-Hôtel au Gré du Vent|h|2|9|17 rue du Calvaire|62600||tk|18r
+Hôtel au Gré du Vent|h|2|9|17 rue du Calvaire|62600||tk|18r|
 Hôtel Restaurant l'Impératrice|h||||62600||ta|19b|o
 Camping Ami Ami|cp|2||Station des dunes|62600||z5|1b8|m
 Camping Belle Dune|cp|5||202 chemin des Anglais|62600||y8|1ba|m
@@ -19,3 +20,15 @@ Camping de la Pointe 2|cp|1||156 chemin des anglais|62600||xc|1ci|m
 Camping du Halloy|cp|1||Chemin aux raisins|62600||rh|1ax|m
 Camping la Guinguette|cp|2||32 chemin aux raisins|62600||ri|1b2|m
 Village de Vacances Dormio Resort Berck-Sur-Mer|vv|4||41 CHEMIN DES ANGLAIS|62600||vz|1dz|m
+Camping de La Manche|cp|1||Avenue de la République|62600||x5|1aw||dt
+Miny Park|cp|||Chemin Genty|62600||wi|1cj||dt
+Ami-Ami|cp|2||Rue de la Station des Dunes|62600||zj|1bc||dt
+Camping du Halloy|cp|1||2 Chemin aux Raisins|62600||r8|1aa||dt
+Le Grand Bleu|h|||32 Esplanade Parmentier|62600||ua|18t||dt
+Dormio Resort Berck sur Mer|h|4||41 chemin des anglais|62600||w7|1dh||dt
+Parking Camping-Cars|cp|||Chemin aux Raisins|62600||rj|1b3||dt
+Villa Eole|mh|||12 rue Perrochaud|62600||um|19i||dt
+La Villa des Hortensias|mh|||13 chemin de la Rampée|62600||vp|1fy||dt
+Villa Anémone|mh|||120 rue du Docteur Calot|62600||xh|1ae||dt
+Le Cottage des Dunes|vv|||2 Rond-point du cottage|62600||si|1a6||dt
+hôtel Hopalia (Fondation Hopale)|h|||Rue du docteur Calot|62600||wx|1ab||dt

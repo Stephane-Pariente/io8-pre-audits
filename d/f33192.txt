@@ -1,12 +1,14 @@
 @f33192|44.6|-0.8|fr|Gradignan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Bordeaux Talence|h|2|65|7 Allée des Demoiselles|33170||1gm|1j5
 Best Western Hôtel Bordeaux Sud|h|3|61|Avenue de l'Europe|33170||1cd|17i
-Nature Hotel Campanile Bordeaux Gradignan|h|3|48|Allée des Demoiselles|33170||1gm|1j5
+Nature Hotel Campanile Bordeaux Gradignan|h|3|48|Allée des Demoiselles|33170||1gm|1j5|
 The Originals City Hotel Bordeaux Porte du Bassin|h|3|44|3 RUE JEAN MONNET|33170||1cl|17l
 Noemys Gradignan|h|3|40|169 cours du Général de Gaulle|33170||1by|1fk
-Hôtel au Comté d'Ornon|h|3|38|2 allée de mégevie|33170||1cd|18j
+Hôtel au Comté d'Ornon|h|3|38|2 allée de mégevie|33170||1cd|18j|
 Hôtel Novalis|h|3|20|9 avenue de l'hippodrome|33170||1ci|186
 Hôtel le Domaine Moulin de Monjous|h|3|7|145 rue Saint François-Xavier|33170||1dm|1k2
 Quality & Comfort Hotel Bordeaux Sud|h||||33170||1ck|17d|o
 Camping Beau Soleil|cp|2||371 cours du Général de Gaulle|33170||179|1bw|m
 Village de Vacances le Château Moulerens|vv|3||2 Chemin de Pichey|33170||1du|1bl|m
+Château Moulerens|vv|3||2 rue de Pichey|33170||1dl|1ci||dt

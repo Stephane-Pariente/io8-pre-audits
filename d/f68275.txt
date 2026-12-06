@@ -1,7 +1,9 @@
 @f68275|47.7|6.8|fr|Rimbach-près-Masevaux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Ferme Auberge du Belacker|mh||||68290||12c|1h0|o
-Gîte Au pied des lacs|ch||||68290||zc|16g|mo
-Gîte Près des 2 lacs|ch||||68290||x7|12c|mo
-Gîte des Perdrix|ch|||Rue du Pâtre 24|68290||zu|16h|mo
+Gîte Au pied des lacs|ch|3|||68290||zc|16g|mo
+Gîte Près des 2 lacs|ch|3|||68290||x7|12c|mo
+Gîte des Perdrix|ch|3||Rue du Pâtre 24|68290||zu|16h|mo
 Gîtes du Randonneur|ch||||68290||y1|zr|mo
-Gître du Hirtenberg|ch||||68290||zp|16b|mo
+Gître du Hirtenberg|ch|3|||68290||zp|16b|mo
+Chambre d'Hôtes "La Fée des Bois"|mh|||1 Rue d'Ermensbach|68290||ws|135||dt

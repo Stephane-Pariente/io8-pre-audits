@@ -1,72 +1,73 @@
 @f74056|45.8|6.7|fr|Chamonix-Mont-Blanc
-La Folie Douce Hotels Chamonix|h|4|250|823 Allée Recteur Payot|74400||yz|1aq
-Hôtel And Spa Alpina Eclectic Chamonix|h|4|138|79 Avenue du Mont Blanc|74400||ys|1bh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+La Folie Douce Hotels Chamonix|h|4|250|823 Allée Recteur Payot|74400||yz|1aq|
+Hôtel And Spa Alpina Eclectic Chamonix|h|4|138|79 Avenue du Mont Blanc|74400||ys|1bh|
 Hôtel Mercure Chamonix Centre|h|4|132|39 rue des Allobroges|74400||y1|1bw
-Hôtel le Refuge des Aiglons|h|4|107|270 avenue de courmayeur|74400||wh|1al
-Hôtel & Spa Heliopic|h|4|102|50 place de l'Aiguille du Midi|74400||wq|1b7
-Chalet Hôtel le Prieuré|h|4|95|149 allée Recteur Payot|74400||xi|1a3
+Hôtel le Refuge des Aiglons|h|4|107|270 avenue de courmayeur|74400||wh|1al|
+Hôtel & Spa Heliopic|h|4|102|50 place de l'Aiguille du Midi|74400||wq|1b7|
+Chalet Hôtel le Prieuré|h|4|95|149 allée Recteur Payot|74400||xi|1a3|
 Big Sky Hôtel & Spa|h|4|89|59 route de Vers le Nant|74400||s3|10v
-Lizzie Hötel|h|4|79|251 Chemin Saint Roch|74400||16m|1jw
-Hôtel Pointe Isabelle|h|3|72|165 Avenue Michel Croz|74400||y9|1bs
-Hôtel la Couronne|h|3|69|285 rue Charlet Straton|74400||1f4|1qy
-Park Hôtel Suisse & Spa|h|4|68|75 allée du Majestic|74400||y6|1au
-Résidence Odalys Isatis|rt|4|68|25 chemin de Saint Roch|74400||162|1jl
+Lizzie Hötel|h|4|79|251 Chemin Saint Roch|74400||16m|1jw|
+Hôtel Pointe Isabelle|h|3|72|165 Avenue Michel Croz|74400||y9|1bs|
+Hôtel la Couronne|h|3|69|285 rue Charlet Straton|74400||1f4|1qy|
+Park Hôtel Suisse & Spa|h|4|68|75 allée du Majestic|74400||y6|1au|
+Résidence Odalys Isatis|rt|4|68|25 chemin de Saint Roch|74400||162|1jl|
 Résidence Pierre & Vacances la Rivière|rt|3|60|187 promenade Marie Paradis|74400||wu|1a8
-Hôtel le Morgane Chamonix|h|4|56|145 avenue de l'Aiguille du Midi|74400||xa|1at
+Hôtel le Morgane Chamonix|h|4|56|145 avenue de l'Aiguille du Midi|74400||xa|1at|
 Résidence Mgm le Cristal de Jade|rt|5|51|174 Allée des Aiguilles|74400||x7|1au
 Hôtel Plan B|h|3|50|196 avenue de Courmayeur|74400||wn|1ac
-Hôtel Gustavia|h|3|49|272 avenue Michel Croz|74400||y4|1c3
+Hôtel Gustavia|h|3|49|272 avenue Michel Croz|74400||y4|1c3|
 Hôtel le Regina|h|3|45|1354 route des praz|74400||12s|1el
-Hôtel les Grands Montets|h|4|42|340 Chemin des Arbérons, Argentière|74400||1d8|1qm
-Hôtel Mont-Blanc Chamonix|h|5|41|62 allée du Majestic|74400||y7|1at
-Hôtel Aiguille du Midi|h|3|40|479 chemin Napoléon|74400||tb|12m
-Résidence Pierre & Vacances Premium la Ginabelle|rt|4|39|29 passage du Grépon|74400||yc|1cb
-Auberge Hi Chamonix Mont-Blanc|ac||37|127, Montée J. Balmat|74400||u8|16w
-Hôtel de l'Arve|h|3|37|60 impasse des Anémones|74400||yz|1bh
-Hôtel Lyret|h|3|37|96 rue du lyret|74400||xt|1b3
-Hôtel Restaurant le Hameau Albert 1er|h|5|37|38 route du Bouchet|74400||yr|1c8
-Hôtel Croix Blanche|h|2|34|81 rue Joseph Vallot|74400||yh|1b4
-Grand Hôtel des Alpes & Spa|h|5|32|75 Rue du Dr Paccard|74400||xz|1aw
-Hôtel Arveyron|h|3|32|1650 ROUTE DU BOUCHET|74400||11g|1go
-Hôtel le Labrador|h|3|32|101 rue du Golf|74400||13t|1g8
+Hôtel les Grands Montets|h|4|42|340 Chemin des Arbérons, Argentière|74400||1d8|1qm|
+Hôtel Mont-Blanc Chamonix|h|5|41|62 allée du Majestic|74400||y7|1at|
+Hôtel Aiguille du Midi|h|3|40|479 chemin Napoléon|74400||tb|12m|
+Résidence Pierre & Vacances Premium la Ginabelle|rt|4|39|29 passage du Grépon|74400||yc|1cb|
+Auberge Hi Chamonix Mont-Blanc|ac||37|127, Montée J. Balmat|74400||u8|16w|
+Hôtel de l'Arve|h|3|37|60 impasse des Anémones|74400||yz|1bh|
+Hôtel Lyret|h|3|37|96 rue du lyret|74400||xt|1b3|
+Hôtel Restaurant le Hameau Albert 1er|h|5|37|38 route du Bouchet|74400||yr|1c8|
+Hôtel Croix Blanche|h|2|34|81 rue Joseph Vallot|74400||yh|1b4|
+Grand Hôtel des Alpes & Spa|h|5|32|75 Rue du Dr Paccard|74400||xz|1aw|
+Hôtel Arveyron|h|3|32|1650 ROUTE DU BOUCHET|74400||11g|1go|
+Hôtel le Labrador|h|3|32|101 rue du Golf|74400||13t|1g8|
 Chalet Hôtel la Sapinière|h|3|27|102 rue Mummery|74400||zn|1aw
-Hôtel la Vallée Blanche|h|3|26|36 rue du lyret|74400||xz|1b5
-Hôtel le Faucigny|h|3|26|118 place de l'église, Impasse de l'Androsace|74400||ym|1au
-Hôtel la Chaumière Mountain Lodge|h|2|25|322 route des Gaillands|74400||wd|17s
-Hôtel la Verticale|h|2|24|25 passage de l'androsace|74400||yk|1b0
-Hôtel des Lacs|h|2|23|992 Route des Gaillands|74400||w5|15g
-Hôtel le Jeu de Paume|h|4|23|705 route du chapeau|74400||170|1l2
+Hôtel la Vallée Blanche|h|3|26|36 rue du lyret|74400||xz|1b5|
+Hôtel le Faucigny|h|3|26|118 place de l'église, Impasse de l'Androsace|74400||ym|1au|
+Hôtel la Chaumière Mountain Lodge|h|2|25|322 route des Gaillands|74400||wd|17s|
+Hôtel la Verticale|h|2|24|25 passage de l'androsace|74400||yk|1b0|
+Hôtel des Lacs|h|2|23|992 Route des Gaillands|74400||w5|15g|
+Hôtel le Jeu de Paume|h|4|23|705 route du chapeau|74400||170|1l2|
 Chalet Hôtel Hermitage|h|4|22|63 Chemin du Cé|74400||z0|1cz
 Hôtel Vert Lodge|h|2|22|964 route des Gaillands|74400||w7|15k
-Hôtel les Lanchers|h|3|19|1459 route des Praz|74400||12v|1ev
-Hôtel Auberge du Manoir|h|3|17|8 route du Bouchet|74400||ym|1cd
+Hôtel les Lanchers|h|3|19|1459 route des Praz|74400||12v|1ev|
+Hôtel Auberge du Manoir|h|3|17|8 route du Bouchet|74400||ym|1cd|
 Hôtel Cosmiques|h|2|17|37 Impasse des Rhododendrons|74400||yq|1b0
-Hôtel le Dahu|h|2|16|325 rue Charlet Straton, Argentière|74400||1f7|1r0
-Hôtel l'Oustalet|h|3|15|330 rue du lyret|74400||x9|1bc
-Auberge du Bois Prin|h|4|11|69 Chemin de l'Hermine|74400||xo|18b
+Hôtel le Dahu|h|2|16|325 rue Charlet Straton, Argentière|74400||1f7|1r0|
+Hôtel l'Oustalet|h|3|15|330 rue du lyret|74400||x9|1bc|
+Auberge du Bois Prin|h|4|11|69 Chemin de l'Hermine|74400||xo|18b|
 Résidence le Chamois Blanc|rt|2|11|247 AVENUE DE COURMAYEUR|74400||wn|1ai
-Hotel du Clocher|h|3|10|110 PASSAGE DE L'ANDROSACE|74400||yo|1as
-Hôtel l'Aiguille Verte|h|3|10|683 Rue Joseph Vallot|74400||zz|1bh
-Hôtel le Génépy|h|3|10|16 impasse du Génépy|74400||yo|1b3
+Hotel du Clocher|h|3|10|110 PASSAGE DE L'ANDROSACE|74400||yo|1as|
+Hôtel l'Aiguille Verte|h|3|10|683 Rue Joseph Vallot|74400||zz|1bh|
+Hôtel le Génépy|h|3|10|16 impasse du Génépy|74400||yo|1b3|
 Alpenrose|ah|||Route des Pèlerins 1141|74400||v1|173|o
-Auberge La Boerne (gîte d'étape du GR du TMB)|mh||||74400||1i6|1r9|o
+Auberge La Boerne (gîte d'étape du GR du TMB)|ac||||74400||1i6|1r9|o
 Bigsky|h|4||Route de vers le Nant 59|74400||rj|zy|o
 Chalet 4 étoiles "La Tête aux Vents"|mh||||74400||1ep|1re|o
-Chalet Pierre Semard|h|||Chemin des Frasserands 400|74400||1hz|1ru|o
+Chalet Pierre Semard|vv|||Chemin des Frasserands 400|74400||1hz|1ru|o
 Chalet Ski Station|ah||||74400||yd|19b|o
-Chamoniard Volant Hostel|ah|||Route de la Frasse 45|74400||zw|1e7|o
+Chamoniard Volant Hostel|ac|||Route de la Frasse 45|74400||zw|1e7|o
 Excelsior Chamonix Hôtel & Spa|h|4||Chemin de Saint-Roch 251|74400||16m|1jv|o
 Gare des Glaciers|ah||||74400||uy|16v|o
 Gite le Belvedere|ah||||74400||1dz|1q2|o
-Gite le nouveau Grassonnet|mh||||74400||1b8|1o9|o
-Gîte d'étape le Moulin|ah||||74400||1hr|1su|o
+Gite le nouveau Grassonnet|ac||||74400||1b8|1o9|o
+Gîte d'étape le Moulin|ac||||74400||1hr|1su|o
 Hameau de Bec Rouge|h||||74400||1j2|1tt|o
-Hermitage Paccard|h||||74400||yy|1ct|o
+Hermitage Paccard|h|4|||74400||yy|1ct|o
 Hôtel Eden|h||||74400||132|1ga|o
 Hôtel-Restaurant Les Randonneurs|h||||74400||1cz|1p9|o
-L'Olympique|h||||74400||1kk|1ws|o
+L'Olympique|h|1|||74400||1kk|1ws|o
 Le Whymper|mh|||Passage de l'Androsace 76|74400||yn|1av|o
-Les Balcons du Savoy|h|4|||74400||zo|1ak|o
+Les Balcons du Savoy|ap|4|||74400||zo|1ak|o
 Les Ecrins de Soulane|h|||Avenue Ravanel le Rouge 73|74440||xf|1ab|o
 Refuge du Montenvers|h|||Chemin du Montenvers|74400||112|1oc|o
 Tella House|mh||||74400||yt|1cv|o
@@ -83,9 +84,22 @@ Chalet Union|ch|||Chemin des Lupins 91|74400||va|18f|mo
 Frederic Trappier|cp|3||80 route des tissières|74400||sc|123|m
 Hôtel (nom non renseigné)|h|||Rue du Docteur Paccard 228|74400||xr|1ag|mo
 Hôtel (nom non renseigné)|h||||74400||wd|1ao|mo
-Les Jardins du Mont Blanc|ch||||74400||z8|1bk|mo
+Les Jardins du Mont Blanc|ch|2|||74400||z8|1bk|mo
 Maison d'hôtes (nom non renseigné)|mh|||Promenade des Crèmeries 789|74400||10z|1f1|mo
 Village Club Mileade de Chamonix|vv|2||1336 Route des Lacs|74400||15o|1ja|m
 Village de Vacances Chalets des Aiguilles Odcv19|vv|3||213 chemin du Biollay|74400||ya|1dn|m
 Village de Vacances Vtf les Écontres|vv|3||139 ROUTE DES DRUS|74400||11t|1e1|m
 chalet des Bois|ch|||Clos de la Promacha|74400||13k|1hw|mo
+Camping Les Cimes|cp|3||28 rte des Tissières Les Bossons|74400||rs|12t||dt
+Lykke - Slow Hotel and Spa|h|4||Place de la Gare 39  r des Allobroges|74400||xz|1c1||dt
+Hôtel le Chamonix|h|2||11  r de l'Hôtel de Ville|74400||yd|1ax||dt
+Camping les Deux Glaciers|cp|3||80 rte des Tissières Les Bossons|74400||s7|122||dt
+Gîte Le Chalet|ac|||2 Route des Mouilles|74400||zb|1cw||dt
+Chalet Hôtel Le Castel|h|||100 route des Tines Les Praz de Chamonix|74400||134|1g0||dt
+Résidence la Rivière- PV Résidences & Resorts France|vv|||187  promenade Marie Paradis|74400||wu|1ag||dt
+MGM Hôtels & Résidences - Le Cristal de Jade|vv|||174 allée des Aiguilles|74400||wt|1bp||dt
+Centre de vacances UCPA Chamonix|vv|||131 rue du Lyret|74400||xr|1b6||dt
+Centre de Vacances UCPA Argentière -Les Glaciers|vv|||170 rue Charlet Straton|74400||1et|1qw||dt
+Chalet ATC Routes du monde|vv|||132  chemin du Grand Moeu|74400||1ea|1rk||dt
+Chalet le Vieux Grassonnet|ac|||85 chemin des Grassonnets|74400||1b8|1o5||dt
+La Crèmerie Balmat|mh|||749 chemin des Crèmeries|74400||10x|1ew||dt

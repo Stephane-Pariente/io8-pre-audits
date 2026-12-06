@@ -1,5 +1,6 @@
 @f29165|47.6|-4.4|fr|Plobannalec-Lesconil
-Hôtel du Port|h|3|19|4 rue du Port|29740||1iz|1fd
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Port|h|3|19|4 rue du Port|29740||1iz|1fd|
 Grand Hôtel des Dunes|h||||29740||1i2|1e5|o
 Kerleuker|mh||||29740||1jp|1e5|o
 Camping de Keralouet|cp|3||11 rue Eric Tabarly|29740||1kq|1hy|m
@@ -7,3 +8,5 @@ Camping de la Grande Plage|cp|3||71 rue paul langevin|29740||1iz|1bh|m
 Camping des Dunes|cp|3||67 rue Paul Langevin|29740||1is|1bm|m
 Camping l'Océan Breton|cp|5||Route de Kerlut|29740||1n2|1d0|m
 Camping les Sables Blancs|cp|2||21 Lieu-Dit Keralouet|29740||1lb|1hu|m
+Yelloh! Village L'Océan Breton|cp|5||Route de Kerlut|29740||1mx|1dy||dt
+LE DOLMAINE DE LILOU|mh|||21 Lieu-dit Quélarn|29740||1nq|15d||dt

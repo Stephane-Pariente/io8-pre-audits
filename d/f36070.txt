@@ -1,4 +1,5 @@
 @f36070|46.3|1.4|fr|Éguzon-Chantôme
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte La Garenne|ap||14||36270||14t|1f7|mo
 Gîte Le Communal de Chantôme|ap||5||36270||ux|17c|mo
 Gîte Le Haut du Lac|ap||5||36270||11e|1lg|mo
@@ -10,3 +11,6 @@ Base de Plein Air - Lac Éguzon|ap||||36270||11k|1li|mo
 Camping Municipal du Lac les Nugiras|cp|3||ROUTE DE MESSANT|36270||116|1kl|m
 Camping Sun Valley|cp|3||1 Rue Yves Choplin|36270||14g|1ex|m
 Vvf Villages Club Essentiel les Bords du Lac à Éguzon|vv|3||Chambon|36270||114|1ma|m
+Les Nugiras|cp|3||Route de Messant|36270||zp|1j1||dt
+Sun Valley|cp|3||1 rue Yves Choplin|36270||15x|1gl||dt
+VVF Villages Club Essentiel Le Lac à Eguzon|vv|||1 Route du Pont Noyé|36270||11r|1lg||dt

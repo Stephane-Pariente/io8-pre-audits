@@ -1,2 +1,4 @@
 @f25465|47.2|6.2|fr|Pont-les-Moulins
-Hôtel Auberge des Moulins|h|3|9|2 rue de pontarlier|25110||yb|18t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge des Moulins|h|3|9|2 rue de pontarlier|25110||yb|18t|
+Camping de l'Ile|cp|||1 route de Pontarlier|25110||z6|18z||dt

@@ -1,2 +1,6 @@
 @f64314|43.1|-1.2|fr|Larceveau-Arros-Cibits
-Espelletenia Logis Hotel|h|2|13|15 route de garazi|64120||10x|sr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Espelletenia Logis Hotel|h|2|13|15 route de garazi|64120||10x|sr|
+Restaurant Espelletenia|h|||Bourg|64120||10c|tr||dt
+Maison Oyhanartia|mh|||Maison Oyhanartia 655 chemin d'Oihanartia|64120||1mc|75||dt
+Chambres pèlerin Mendi Ondoa|ac|||Maison Mendi Ondoa|64120||10d|ts||dt

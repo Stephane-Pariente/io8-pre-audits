@@ -1,4 +1,10 @@
 @f12077|43.8|3.0|fr|Cornus
-Hôtel du Nord|h|3|8|Avenue Charles Andrieu|12540||so|1do
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Nord|h|3|8|Avenue Charles Andrieu|12540||so|1do|
 Domaine des Grands Causses|h||||12540||pg|16v|o
 Chalet (nom non renseigné)|ch||||12540||120|1bx|mo
+Les gîtes de Tapiès|ac|2||Domaine de Tapiès|12540||cx|1sb||dt
+Le Petit Pailler|cp|||Le Mas Raynal Chemin du Huet|12540||k7|1oa||dt
+Grand Gîte du Larzac|ac|||Le Viala|12540||uv|1dz||dt
+La Chambre Rose|mh|||Canals|12540||nn|1uw||dt
+Le Château de Sorgues|mh|||3696 Route de Sorgues|12540||lk|1kq||dt

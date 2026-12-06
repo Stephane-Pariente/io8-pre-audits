@@ -1,27 +1,33 @@
 @f66053|42.4|2.9|fr|Collioure
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Balcons de Collioure|rt|3|53|28 Route de Port Vendres|66190||yq|1gw
 Hôtel la Casa Païral|h|4|45|4 rue des Palmiers|66190||yz|1eq
 Hôtel des Templiers|h|2|40|12 quai de l'Amirauté|66190||z0|1fa
-Hôtel le Mas des Citronniers|h|3|30|22 avenue de la République|66190||yu|1er
-Hôtel Princes de Catalogne|h|3|30|Rue des palmiers|66190||z0|1eq
-Hôtel la Frégate|h|3|27|24 Boulevard Camille Pelletan|66190||z4|1ew
-Hôtel Madeloc|h|4|26|24 rue Romain Rolland|66190||zs|1dm
-Hôtel le Relais des Trois Mas|h|4|23|Route de Port-Vendres|66190||yh|1gs
+Hôtel le Mas des Citronniers|h|3|30|22 avenue de la République|66190||yu|1er|
+Hôtel Princes de Catalogne|h|3|30|Rue des palmiers|66190||z0|1eq|
+Hôtel la Frégate|h|3|27|24 Boulevard Camille Pelletan|66190||z4|1ew|
+Hôtel Madeloc|h|4|26|24 rue Romain Rolland|66190||zs|1dm|
+Hôtel le Relais des Trois Mas|h|4|23|Route de Port-Vendres|66190||yh|1gs|
 Hôtel Méditerranée|h|3|23|16 Avenue Aristide Maillol|66190||z8|1ea
 Hôtel  Ambeille|h|3|21|Route d'Argelès|66190||z0|1d9
-Hôtel le Bon Port|h|3|20|12 route de Port-Vendres|66190||yh|1gk
-Hôtel les Roches Brunes|h|4|18|Route de Port-Vendres|66190||yh|1gs
-Hôtel Triton|h|2|18|21 rue jean bart|66190||ye|1g1
-Boutique Hôtel Maison Nova|h|5|13|33 Route du Pla de las Fourques|66190||zu|1dv
+Hôtel le Bon Port|h|3|20|12 route de Port-Vendres|66190||yh|1gk|
+Hôtel les Roches Brunes|h|4|18|Route de Port-Vendres|66190||yh|1gs|
+Hôtel Triton|h|2|18|21 rue jean bart|66190||ye|1g1|
+Boutique Hôtel Maison Nova|h|5|13|33 Route du Pla de las Fourques|66190||zu|1dv|
 Villa Miranda|mh||4||66190||za|1ec|o
 Casa Collioura|h||||66190||yb|1g0|o
-Casa Finote|mh||||66190||zh|1fj|o
+Casa Finote|ap|3|||66190||zh|1fj|o
 Hôtel Boramar|h||||66190||yg|1g3|o
 La Bona Casa|h|||Rue de la Republique 20|66190||yv|1er|o
 Le Clos Saint-Elme|mh|||Rue de la Galere 13|66190||y9|1ef|o
-Les Cabanons de l'Ouille|h||||66190||10s|1cn|o
+Les Cabanons de l'Ouille|cp|3|||66190||10s|1cn|o
 Les Suites|h|||Avenue General de Gaulle 16|66190||yj|1er|o
 Apartment L'Origine|ch||||66190||z1|1e1|mo
 Camping les Amandiers|cp|2||Chemin de l'ouille bas|66190||10n|1bj|m
 Love Collioure|ap|3|||66190||xl|1gf|mo
 Refuge Madeloc|ch||||66190||rr|1az|mo
+HOTEL LA CASA PAIRAL|h|4||Impasse des Palmiers|66190||z2|1ej||dt
+HOTEL MEDITERRANEE|h|3||16 avenue Aristide Maillol|66190||za|1e3||dt
+HOTEL AMBEILLE|h|3||Route d'Argelès|66190||z0|1dm||dt
+CAMPING LES AMANDIERS|cp|2||Chemin de l'Ouille|66190||10t|1co||dt
+HOTEL DES TEMPLIERS|h|2||5 Rue Colbert|66190||z7|1f3||dt

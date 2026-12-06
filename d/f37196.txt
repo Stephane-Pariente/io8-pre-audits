@@ -1,3 +1,5 @@
 @f37196|46.9|0.2|fr|Richelieu
-Hôtel le Puits Doré|h|3|25|24 place du marché|37120||v3|yg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Puits Doré|h|3|25|24 place du marché|37120||v3|yg|
 Camping le Cardinal|cp|2||6 AVENUE DE SCHAAFHEIM|37120||tx|xh|m
+Le Jardin Andrinople|mh|||5 rue de l'Hôtel de Ville|37120||vb|yo||dt

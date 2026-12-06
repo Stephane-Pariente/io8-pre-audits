@@ -1,4 +1,9 @@
 @f81193|43.5|2.6|fr|Nages
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Aire Naturelle de Camping les Rives du Lac|cp|||La ferme de Rieumontagné|81320||14t|1d9|m
 Camping Homair Rieumontagné|cp|4||10 route de sélarié|81320||155|1eg|m
 Parc Résidentiel de Loisirs les Rives du Lac du Laouzas|pr|3||Rieumontagné|81320||14t|1d9|m
+Parc Résidentiel de Loisirs Les Rives Du Lac Du Laouzas|pr|3||13 route de Rieumontagné|81320||15e|1cp||dt
+Camping Domaine LaCanal|cp|2||Lieu dit Domaine LaCanal Lacanal|81320||178|1gi||dt
+Homair Camping Rieumontagné|cp|4||Lac du Laouzas D162|81320||150|1dw||dt
+Camping Les Fées du Lac|cp|3||Carlebou Les Fées du Lac|81320||15u|1at||dt

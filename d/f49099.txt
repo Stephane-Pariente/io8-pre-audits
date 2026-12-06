@@ -1,26 +1,40 @@
 @f49099|46.9|-1.1|fr|Cholet
-Park Hôtel Cholet|h|3|72|4 avenue Anatole Manceau|49300||16z|1pb
-Hôtel B&B Cholet Nord|h|2|68|3 RUE DE TERRE NEUVE|49300||1dq|230
-Hôtel Mercure Cholet Centre|h|4|68|81 Place Travot|49300||18x|1oy
-Hôtel ibis Budget Cholet Centre|h|2|66|27-29 RUE DES VIEUX GRENIERS|49300||18m|1p6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Park Hôtel Cholet|h|3|72|4 avenue Anatole Manceau|49300||16z|1pb|
+Hôtel B&B Cholet Nord|h|2|68|3 RUE DE TERRE NEUVE|49300||1dq|230|
+Hôtel Mercure Cholet Centre|h|4|68|81 Place Travot|49300||18x|1oy|
+Hôtel ibis Budget Cholet Centre|h|2|66|27-29 RUE DES VIEUX GRENIERS|49300||18m|1p6|
 Magali Bosse|h|1|62|Z.I. de la Blanchardière - Boulevard de Belgique|49300||1b8|1z4
-Hôtel ibis Styles Cholet|h|3|60|45 avenue d'Angers|49300||1d3|20p
+Hôtel ibis Styles Cholet|h|3|60|45 avenue d'Angers|49300||1d3|20p|
 Hôtel ibis Cholet|h|3|59|Avenue des Sables d'Olonne|49300||12k|1jg
-B&B Hôtel Cholet Sud|h|2|56|4 place Michel Ange|49300||171|1qd
-Hôtel Best Western San Benedetto|h|3|50|26 boulevard Gustave-Richard|49300||19d|1ow
+B&B Hôtel Cholet Sud|h|2|56|4 place Michel Ange|49300||171|1qd|
+Hôtel Best Western San Benedetto|h|3|50|26 boulevard Gustave-Richard|49300||19d|1ow|
 Hôtel Kyriad Cholet|h|2|49|Rue Maisonneuve|49300||15r|1rp
-Hôtel Campanile Cholet|h|3|40|Parc de Carteron|49300||15b|1s2
+Hôtel Campanile Cholet|h|3|40|Parc de Carteron|49300||15b|1s2|
 Hôtel l'Europe|h|2|21|15 place du 77ème régiment d'infanterie|49300||19z|1rn
 Résidence Appart Hôtel Cholet|rt|3|16|1 rue quebec|49300||15a|1rx
-Hotel le Cormier 9|h|2|15|2 rue Monge|49300||10t|1gr
+Hotel le Cormier 9|h|2|15|2 rue Monge|49300||10t|1gr|
 Coclico|h||8||49300||12n|21p|o
 B&B Hotel|h||||49300||1du|232|o
 Château de la Tremblaye|h||||49300||xh|1hf|o
 Hôtel La Godinière|ah||||49300||1ar|1il|o
-Ibis|h||||49300||13r|1jo|o
+Ibis|h|3|||49300||13r|1jo|o
 Les Acacias|h||||49300||19y|1uf|o
-The Originals Access, Hôtel Cholet Gare|h|||Place du 77ᵉ Régiment d’Infanterie 11|49300||19w|1ro|o
+The Originals Access, Hôtel Cholet Gare|h|2||Place du 77ᵉ Régiment d’Infanterie 11|49300||19w|1ro|o
 Chalet (nom non renseigné)|ch||||49300||11n|1z9|mo
 Chalet (nom non renseigné)|ch||||49300||11q|1zc|mo
 Chalet (nom non renseigné)|ch||||49300||11q|1z2|mo
 Quality Suites Cholet|ap|||Rue de la Mutualité 75|49300||17h|1lp|mo
+La Villa des Lys|h|||45 avenue d'Angers|49300||1d8|219||dt
+Camping Capfun - Lac de Ribou|cp|4||Allée Léon Mandin|49300||11y|1zk||dt
+Arcades Hôtel|h|2||194 Rue Nationale|49300||18z|1nx||dt
+Brit Hôtel Essentiel Cholet|h|2||Rue Maisonneuve ZAC du Carteron|49300||15o|1rt||dt
+Centre JF Accueil et Formation|ac|||50 rue Darmaillacq|49300||19p|1qs||dt
+La Vivance|mh|||79 rue de la Vendée La Vivance|49300||qf|1is||dt
+Les Gîtes de l'Etang des Noues|mh|||La Grollerie|49300||1bs|261||dt
+Demeure l'Impériale|mh|||28 rue Nationale|49300||18x|1qn||dt
+Les Chambres du Prieuré Saint Blaise|mh|||Le Pont d'Ouin - Valouin LE PUY-SAINT-BONNET|49300||lf|1m0||dt
+La Maison des Buis|mh|||7 Avenue de l'Orée des Bois|49300||1ee|1lt||dt
+Domaine de la Blanchisserie|mh|||43 rue de la Promenade - LE PUY-SAINT-BONNET La Blanchisserie - Le Chiron|49300||re|1k5||dt
+La Suite 14|mh|||14 Rue de la Filature|49300||19c|1pi||dt
+Résidence Habitat Jeunes -  Les Pâquerettes|ac|||5 rue de la Casse|49300||18u|1rq||dt

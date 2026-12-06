@@ -1,3 +1,8 @@
 @f34175|43.5|3.2|fr|Mourèze
-Auberge de Val Mourèze|h|3|18|56 Route de la Dolomie|34800||wx|16e
-Hôtel les Hauts de Mourèze|h|2|14|Pioch Rascas|34800||wp|17d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de Val Mourèze|h|3|18|56 Route de la Dolomie|34800||wx|16e|
+Hôtel les Hauts de Mourèze|h|2|14|Pioch Rascas|34800||wp|17d|
+VILLA MOUREZEVA|ac|||13 Chemin du Pigeonnier|34800||wk|15b||dt
+CHAMBRES D'HÔTES LES JONCAS - LES PINS|mh|||2 Ter Impasse des Joncas|34800||wi|165||dt
+LE CLOS BAYADÈRE LA CÔTE FLEURIE|mh|||1 Chemin du Pigeonnier|34800||wf|15i||dt
+LES JONCAS - CHAMBRE LE CIRQUE|mh|||2 Ter impasse des Joncas|34800||wm|15z||dt

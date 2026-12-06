@@ -1,4 +1,5 @@
 @f43136|44.8|3.5|fr|Monistrol-d'Allier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gite d'étape "Au ricochet"|ah||||43580||1b6|15a|o
 Le Pain de Sucre|h|||Route du Gévaudan|43580||1b0|153|o
 Le repos du pelerin|mh|||Rue des Jacquets|43580||1au|143|o
@@ -6,3 +7,5 @@ Camping le Vivier|cp|3||Rue du pain de sucre|43580||1az|15o|m
 El Camino|ch||||43580||1ar|13x|mo
 Gite du pont Eiffel|ch|||Rue des Jacquets|43580||1au|149|mo
 La Tsabone|ch|||Montée des Deux Chiens|43580||1am|13o|mo
+Le Ricochet|ac|||Jean de frétât|43580||1b6|16p||dt
+Gîte d'Etape Communal|ac|||Le Vivier Route du Gévaudan|43580||1b5|16p||dt

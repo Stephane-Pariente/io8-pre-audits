@@ -1,8 +1,11 @@
 @f91272|48.5|2.0|fr|Gif-sur-Yvette
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Prime Paris Sud Saclay|h|3|110|3 Ter Rue Joliot Curie|91190||1m9|1aj
 Hôtel B&B Saclay|h|1|47|Plateau du Moulon|91190||1ia|tx
-Hôtel le Village|h|3|31|4 rue neuve|91190||1ka|10q
+Hôtel le Village|h|3|31|4 rue neuve|91190||1ka|10q|
 B&B Hotel|h||||91190||1nl|1bj|o
-Campanile|h||||91190||1m6|1at|o
+Campanile|h|3|||91190||1m6|1at|o
 Le Coupières|h||||91190||1k1|z8|o
 Marie France house|ap||||91190||1l0|tu|mo
+Hôtel B&B Saclay|h|2||RN 118 - Plateau du Moulon rue Francis Perrin|91190||1nq|1bj||dt
+Campanile PRIME - Paris Saclay|h|3||9 ter rue Joliot Curie|91190||1m2|19g||dt

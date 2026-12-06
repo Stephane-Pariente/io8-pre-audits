@@ -1,17 +1,18 @@
 @f64040|42.8|-0.9|fr|Arette
-Résidence Domaine Lapedagne|rt|4|19|100 Rte D’Issor|64570||29x|1fq
-Hotel de l'Ours|h|2|15|1 rue de l'arrou|64570||2a2|1eh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Domaine Lapedagne|rt|4|19|100 Rte D’Issor|64570||29x|1fq|
+Hotel de l'Ours|h|2|15|1 rue de l'arrou|64570||2a2|1eh|
 Hôtel du Pic d'Anie|h|2|14|LA PIERRE SAINT MARTIN|64570||1d5|17b
 Hôtel de l’Ours|h|2|15||64570||2a1|1eg|o
-Arlas|h||||64570||1db|16y|o
-Boticotch|h||||64570||1d0|172|o
-Gîtes les 3 Edelweiss|mh|||Route de Lanne|64570||2ar|1db|o
+Arlas|ap|2|||64570||1db|16y|o
+Boticotch|ap|3|||64570||1d0|172|o
+Gîtes les 3 Edelweiss|ap|3||Route de Lanne|64570||2ar|1db|o
 Les Myrtilles|h||||64570||1d3|176|o
 Les Oursons|h||||64570||1dd|17e|o
 Mahourat|h||||64570||1d9|171|o
-Massaré|h||||64570||1d6|172|o
+Massaré|ap|2|||64570||1d6|172|o
 Pescamou|h||||64570||1dc|16v|o
-Plein Soleil|h||||64570||1d4|172|o
+Plein Soleil|ap|2|||64570||1d4|172|o
 Pyrénéa Campus|h||||64570||29u|1fp|o
 Séguitte|h||||64570||1d8|17a|o
 Camping Arette la Pierre St Martin|cp|2||22 Rue l'Arrou|64570||2aw|1de|m
@@ -38,3 +39,9 @@ Chalet (nom non renseigné)|ch||||64570||1d9|181|mo
 Chalet (nom non renseigné)|ch||||64570||1dd|182|mo
 Chalet (nom non renseigné)|ch||||64570||1d4|17h|mo
 Gîte du Syndicat d'Issaux|ch||||64570||1mr|1ms|mo
+Hôtel du Pic d'Anie|h|2||Résidence du pic d'Anie|64570||1df|16q||dt
+Camping Arette La Pierre St-Martin|cp|2||22 rue L’Arrou|64570||2a0|1f2||dt
+Chambres d'hôtes Chez Valérie|mh|||1 place de la Mairie|64570||2a3|1ey||dt
+Refuge Jeandel|ac|||362 chemin du Refuge|64570||1di|15t||dt
+Atipic Lodge|mh|||Plateau du Pescamou Station de La Pierre Saint-Martin|64570||19v|16l||dt
+Bulle d'oxygène 1650|mh|||3 route des Bourrugues|64570||1de|17q||dt

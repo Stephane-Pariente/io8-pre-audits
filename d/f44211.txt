@@ -1,7 +1,16 @@
 @f44211|47.2|-2.7|fr|La Turballe
-Hôtel les Chants d'Ailes|h|3|19|11 boulevard Bellanger|44420||144|1hg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Chants d'Ailes|h|3|19|11 boulevard Bellanger|44420||144|1hg|
 Maison d'hôtes "Les Buissonnets"|mh|||Rue Ker Cousin 3|44420||14z|1lt|o
 Camping Parc Sainte Brigitte|cp|5||Chemin Des Routes|44420||115|1ll|m
 Camping de la Falaise|cp|4||1 boulevard de Belmont|44420||16o|1er|m
 Camping les Chardons Bleus de la Turballe|cp|4||Boulevard de la grande falaise|44420||108|1jx|m
 Vvf Villages Club Intense les Plages de Guérande|vv|3||Boulevard de la Grande Falaise|44420||108|1jx|m
+Fresanely - Chez Mme Drouet|mh|||11 allée des Peupliers Fresanely|44420||16r|1n1||dt
+Camping - Parc Sainte Brigitte|cp|5||Route de La Turballe Chemin des routes|44420||13h|1re||dt
+VVF Club Intense Les Plages de Guérande|vv|||Boulevard de la Grande Falaise La Croix de l'Anse|44420||zt|1kg||dt
+Centre La Marjolaine - PEP Atlantique - Anjou|ac|||5 rue des Pins|44420||16z|1fv||dt
+Appart' hôtel Les Salines|vv|||47 Chemin de Barbotiin|44420||13y|1nx||dt
+Chambres d'hôtes du Manoir des 4 Saisons|mh|||744 boulevard de Lauvergnac|44420||17s|1kf||dt
+Vitamin Sea|mh|||11 rue Duguay Trouin|44420||15w|1ez||dt
+Camping - Le Segréen|cp|||7 rue du Clos Mora|44420||164|1hy||dt

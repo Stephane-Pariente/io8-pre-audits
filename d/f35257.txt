@@ -1,5 +1,8 @@
 @f35257|48.3|-1.5|fr|Maen Roch
-Hôtel le Lion d'Or|h|3|42|6 RUE CHÂTEAUBRIAND|35460||uv|110
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Lion d'Or|h|3|42|6 RUE CHÂTEAUBRIAND|35460||uv|110|
 Le Pont-Saint-Michel|mh||1|Le Pont-Saint-Michel|35460||tu|1cq|o
 Le Ruffet|ch|||Le Ruffet - Saint-Etienne-en-Coglès|35460||q0|19t|mo
 Manoir du Vaugarny|ch|||Vaugarny|35460||u2|1el|mo
+Le Clos Saint-Brice|mh|||26 Boulevard Leclerc Saint-Brice-en-Cogles|35460||uy|11d||dt
+La Maison Neuve|mh|||1 La Maison Neuve Saint-Etienne-en-Coglès|35460||pm|1dm||dt

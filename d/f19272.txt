@@ -1,5 +1,11 @@
 @f19272|45.1|1.6|fr|Tulle
-Inter Hôtel Tulle Centre|h|3|50|16 QUAI DE LA RÉPUBLIQUE|19000||1a3|1b9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Inter Hôtel Tulle Centre|h|3|50|16 QUAI DE LA RÉPUBLIQUE|19000||1a3|1b9|
 The Originals Hôtel Tulle|h|2|30|Avenue du docteur albert schweitzer|19000||1dc|1ha
 Au Bon Accueil|h|1|||19000||1ap|1c1|o
 Le Royal|h||||19000||198|18w|o
+The Originals Access|h|2||Le Puy Pinçon ZI de Tulle Est Avenue du docteur schweitzer|19000||1cr|1h0||dt
+Manoir XV Domaine de Peyrafort|mh|||6 Chemin de Peyrafort Domaine de Peyrafort|19000||1eo|1bp||dt
+Hôtel Le Royal Tulle|h|||70 avenue Victor Hugo|19000||1a0|1bp||dt
+Hôtel Au Bon Accueil|h|||8-10 rue du Canton|19000||1a0|1bp||dt
+La Maison Blanche|mh|||Maison Blanche 29 Route de Lavergne|19000||1e8|1gp||dt

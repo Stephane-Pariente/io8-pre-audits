@@ -1,8 +1,14 @@
 @f40157|43.9|-1.4|fr|Lit-et-Mixe
-Hôtel l'Escasse|h|2|10|105 rue de l'église|40170||10s|13s
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Escasse|h|2|10|105 rue de l'église|40170||10s|13s|
 Camping Caravaland|cp|2||1029 route des Lacs|40170||ve|11x|m
 Camping Lacoussade|cp|2||2682 route des lacs|40170||rk|10e|m
 Camping Soleil des Landes|cp|4||316 avenue du Marensin|40170||100|13j|m
 Camping du Cap de l'Homy|cp|3||600 avenue de l'Océan|40170||120|i9|m
 Camping les Vignes|cp|5||Route du Cap de l'Homy|40170||y7|zw|m
 Club Atlantique|ch||||40170||114|16f|mo
+La Glory|cp|||Mixe 257 route de Yons|40170||pk|ya||dt
+Camping Homair - Les Vignes|cp|5||1545 Route du Cap de l'Homy|40170||ye|xn||dt
+Sukha Surf Lodge|ah|||279 Rue de la Damiselle|40170||12h|10b||dt
+Camping Lassalle|cp|||205 chemin Lessalle|40170||x2|10n||dt
+Camping Pellica|cp|||884 chemin de Pellica|40170||z0|1by||dt

@@ -1,16 +1,17 @@
 @f82121|43.8|1.2|fr|Montauban
-Hôtel Abbaye des Capucins|h|4|116|6/8 quai de Verdun|82000||1p8|15m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Abbaye des Capucins|h|4|116|6/8 quai de Verdun|82000||1p8|15m|
 Dali Hotel|h|4|100|8 QUAI DE VERDUN|82000||1p8|15m
 Hôtel B&B Montauban|h|2|72|205 Rue Romy Schneider|82000||1uq|1fo
-Hôtel Première Classe Montauban|h|1|71|60 Impasse Louis Lépine, Zone Industrielle ALBASUD|82000||1ev|117
-Hôtel ibis Montauban|h|3|62|50 route de Saint-Martial|82000||1l4|1ev
-Hôtel ibis Styles Montauban|h|3|56|SAS le Castel, 50 route de Saint Martial|82000||1l4|1ev
-Hôtel Kyriad Montauban Sud|h|3|47|Impasse Louis Lépine, Zone industrielle Albasud|82000||1eq|112
-Hôtel Mercure Montauban|h|4|44|12 rue Notre Dame|82000||1nx|174
-Hôtel ibis Budget Montauban les Chaumes|h|2|41|50 route de Saint-Martial|82000||1l4|1ev
+Hôtel Première Classe Montauban|h|1|71|60 Impasse Louis Lépine, Zone Industrielle ALBASUD|82000||1ev|117|
+Hôtel ibis Montauban|h|3|62|50 route de Saint-Martial|82000||1l4|1ev|
+Hôtel ibis Styles Montauban|h|3|56|SAS le Castel, 50 route de Saint Martial|82000||1l4|1ev|
+Hôtel Kyriad Montauban Sud|h|3|47|Impasse Louis Lépine, Zone industrielle Albasud|82000||1eq|112|
+Hôtel Mercure Montauban|h|4|44|12 rue Notre Dame|82000||1nx|174|
+Hôtel ibis Budget Montauban les Chaumes|h|2|41|50 route de Saint-Martial|82000||1l4|1ev|
 Brit Hôtel Montauban|h|3|38|16 Impasse Daguerre|82000||1ec|10a
 Hôtel Kyriad Montauban|h|3|38|1461 route du Nord|82000||1wk|1gu
-George Hôtel|h|3|27|9 place Franklin Roosevelt|82000||1nu|16s
+George Hôtel|h|3|27|9 place Franklin Roosevelt|82000||1nu|16s|
 46fm|mh|||Faubourg du Moustier 46|82000||1n4|17g|o
 Hôtel du Commerce|h||||82000||1nu|16s|o
 Kiriad|h||||82000||1ez|119|o
@@ -19,3 +20,6 @@ Le Restaurant|h||||82000||1f1|11d|o
 Gîte du chemin des Dames|ch|||Chemin des Dames Noires 1005|82000||1gh|1av|mo
 Les Logis du Port|ap||||82000||1lt|12w|mo
 Maison d'hôtes (nom non renseigné)|mh||||82000||1pb|16q|mo
+Hôtel B&B|h|2||205 rue Romy Schneider|82000||1ul|1fm||dt
+Brit Hotel Montauban|h|3||16 impasse Jacques Daguerre Za albasud|82000||1cz|10z||dt
+Unisotel|h|||35 Chemin de mallet|82000||1lp|1fh||dt

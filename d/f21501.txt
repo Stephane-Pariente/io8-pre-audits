@@ -1,5 +1,7 @@
 @f21501|47.1|4.4|fr|Pouilly-en-Auxois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Pouilly en Auxois|h|2|54|Avenue georges besse|21320||193|16u
-Hôtel Restaurant du Commerce|h|2|13|Place Pierre et Marie Curie|21320||190|176
-Hotel de la Poste|h|2|7|Place de la liberation|21320||194|179
+Hôtel Restaurant du Commerce|h|2|13|Place Pierre et Marie Curie|21320||190|176|
+Hotel de la Poste|h|2|7|Place de la liberation|21320||194|179|
 Camping Vert Auxois|cp|3||15 rue du Vert Auxois|21320||1a5|14x|m
+Maison familiale rurale Auxois-sud Morvan|ac|||32, avenue du Général De Gaulle|21320||19n|16o||dt

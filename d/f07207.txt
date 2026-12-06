@@ -1,4 +1,5 @@
 @f07207|44.3|4.1|fr|Saint-Alban-Auriolles
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte Panoramik|mh|||Impasse des Falaises 85|07120||15l|1qj|o
 Gîte de Bousseyron|mh||||07120||128|1nt|o
 La Chandelette|mh||||07120||14s|1os|o
@@ -10,3 +11,4 @@ Camping le Mas du Sartre|cp|3||5 chemin de la vignasse|07120||118|1np|m
 Camping le Ranc Davaine|cp|5||500 chemin du Ranc Davaine|07120||vn|1bi|m
 Hôtel (nom non renseigné)|h||||07120||130|1lw|mo
 Village Rev'ô Thijol Vacances|vv|3||375 route de ruoms|07120||10d|1m2|m
+Rev'ô Thijol Vacances, Village de chalets|ac|||375 Route de Ruoms Authijol|07120||10r|1lw||dt

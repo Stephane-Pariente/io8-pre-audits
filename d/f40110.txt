@@ -1,6 +1,7 @@
 @f40110|43.5|-0.5|fr|Geaune
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Estanquet de la Bastide|mh||5|Rue Gourgues 18|40320||134|y8|o
-Maison Huron|ap||6|Chemin de Pierrine 1013|40320||wu|16c|mo
-Gîte Bacchus|ap||4|Rue de la Poste 3|40320||12y|xb|mo
-La Maison de Demeter|ap||1|Chemin de Paouilhé 1291|40320||123|123|mo
-Les Bastides d'Eugénie|ch|||Rue du Village Neuf 3|40320||139|y1|mo
+Maison Huron|ap|4|6|Chemin de Pierrine 1013|40320||wu|16c|mo
+Gîte Bacchus|ap|3|4|Rue de la Poste 3|40320||12y|xb|mo
+La Maison de Demeter|ap|3|1|Chemin de Paouilhé 1291|40320||123|123|mo
+Les Bastides d'Eugénie|ch|3||Rue du Village Neuf 3|40320||139|y1|mo

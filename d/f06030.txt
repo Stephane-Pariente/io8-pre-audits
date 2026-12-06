@@ -1,10 +1,12 @@
 @f06030|43.4|6.9|fr|Le Cannet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Cannes le Cannet|h|3|80|102 BOULEVARD SADI CARNOT|06110||1ax|wb
 Sas Adonis Cannes|h|3|66|19/27 route de valbonne|06110||1dm|wf
 Résidence le Rachel|rt|4|62|5 rue de cannes|06110||1cj|xt
-Hôtel Resothel|h|3|40|87 Boulevard Sadi Carnot|06110||1bd|wd
+Hôtel Resothel|h|3|40|87 Boulevard Sadi Carnot|06110||1bd|wd|
 Balladins Cannes Le Cannet|h|3|||06110||1bd|vs|o
 Hôtel Thomas|h|3|||06110||1dl|wg|o
 Résidence Le Masséna|h||||06110||19w|wv|o
-Zenitude|h||||06110||1ch|xw|o
+Zenitude|vv||||06110||1ch|xw|o
 Maison d'hôtes (nom non renseigné)|mh||||06110||1ci|ym|mo
+Hôtel Ibis Style Cannes Le Cannet|h|3||102 Boulevard Sadi Carnot|06110||1ag|wb||dt

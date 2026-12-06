@@ -1,6 +1,10 @@
 @f59043|50.6|2.6|fr|Bailleul
-Belle Hôtel|h|3|31|19 rue de Lille|59270||12k|11x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Belle Hôtel|h|3|31|19 rue de Lille|59270||12k|11x|
 L'auberge du Dikke Buuk|h||||59270||12w|11z|o
 Camping de la Ferme des Saules|cp|3||453 Route du Mont-Noir|59270||18x|15i|m
 Chalet (nom non renseigné)|ch||||59270||18p|156|mo
 Gîte rural Le Steent'je|ch||||59270||v1|zw|mo
+Les Chambres de Mélusine|mh|||18 Rue d'Ypres|59270||12q|120||dt
+Côté Cour - Côté Jardin|mh|||827 Eeckelstraete|59270||11x|11o||dt
+Hôtel Fleur de Lys|h|||303 Avenue de l'Europe|59270||yr|11i||dt

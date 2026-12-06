@@ -1,4 +1,11 @@
 @f70451|47.6|6.5|fr|Ronchamp
-Hotel le Rhien|h|3|19|14 rue d'Orière|70250||wl|120
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel le Rhien|h|3|19|14 rue d'Orière|70250||wl|120|
 Le Ronchamp|h|||Rue Neuve 1|70250||qz|12q|o
 Gîte L'Orière des Bois|ch||||70250||vn|108|mo
+CABANE INSOLITE AU BONHEUR COMTOIS|mh|3||1 rue d'Orière|70250||vn|108||dt
+La Maison d'Hôtes du Parc|mh|||14 rue du tram|70250||ra|10a||dt
+Chambres d'Hôtes Au Cœur Vert|mh|||7 Chemin du Vessoux|70250||ud|109||dt
+Les Acacias de Ronchamp|ac|||14 Rue de la Chapelle|70250||ti|yg||dt
+Détente & Spa Du Tram|mh|||2 bis Rue du Tram|70250||ri|10y||dt
+Le Clos de La Filature|mh|||9 Allée du Canal|70250||rp|12j||dt

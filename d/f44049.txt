@@ -1,10 +1,11 @@
 @f44049|47.1|-2.7|fr|Le Croisic
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Vikings|h|4|22|Plage de Port Lin|44490||1fe|1fi
-Hôtel Castel Moor|h|2|18|12 Avenue du Castouillet|44490||1jn|1a8
-Hôtel Restaurant l'Estacade|h|3|14|4 QUAI DU LENIGO|44490||1iv|1fg
+Hôtel Castel Moor|h|2|18|12 Avenue du Castouillet|44490||1jn|1a8|
+Hôtel Restaurant l'Estacade|h|3|14|4 QUAI DU LENIGO|44490||1iv|1fg|
 Hôtel de l'Ocean|h|4|10|Place du Général de Gaulle|44490||1fc|1fu
 Hôtel le Fort de l'Ocean|h|4|9|LA POINTE DU CROISIC|44490|||
-Hôtel Restaurant au Fin Gourmet|h|2|9|1 place du Pilori|44490||1hu|1gi
+Hôtel Restaurant au Fin Gourmet|h|2|9|1 place du Pilori|44490||1hu|1gi|
 Résidence Orfea Le Croisic|h|||Chemin du Pré du Pas 11|44490||1fx|1id|o
 Résidence Pierre et Vacances Saint-Goustan|h||||44490||1jt|1d9|o
 Appartement touristique (nom non renseigné)|ap|||Rue de la Briquerie 1|44490||1jd|1ea|mo
@@ -13,3 +14,16 @@ Camping de la Côte Sauvage|cp|3||46 avenue de la Pierre Longue|44490||1go|18q|m
 Camping du Paradis|cp|2||Chemin de Turballo|44490||1in|198|m
 Camping la Pierre Longue|cp|4||RUE HENRI DUNANT|44490||1hd|1dw|m
 Village de Vacances le Domaine de Port aux Rocs|vv|3||La Côte Sauvage|44490||||m
+Camping - L'Océan|cp|5||BP 15 15 route de la Maison Rouge|44490||1ig|19n||dt
+Les Vénètes|vv|3||Port Lin|44490||1fa|1fl||dt
+Camping - La Pierre Longue|cp|4||Rue Henri Dunant|44490||1he|1d5||dt
+Résidence Saint Goustan - maeva Home|vv|3||6, Place du Tréhic|44490||1jr|1dw||dt
+Camping - Paradis|cp|2||Route du Milieu|44490||1hb|19l||dt
+Au cœur du Croisic|mh|||10 Rue la Chaudronnerie|44490||1i9|1fh||dt
+Grand Hôtel de l'Océan|h|4||Plage de Port Lin|44490||1fp|1ed||dt
+Hôtel - Les Vikings|h|||Plage de Port Lin|44490||1fq|1ee||dt
+Hôtel - Le Fort de l'Océan|h|4||La Pointe du Croisic|44490||1h1|16l||dt
+Les 3B|mh|||12 rue du Pont de Chat|44490||1i5|1fh||dt
+AVMA Domaine de Port aux Rocs® Village et Locations de Vacances|vv|||La Côte Sauvage 44 avenue Port-Val|44490||1hr|16k||dt
+La Luronne|mh|||20 avenue du Maréchal Juin|44490||1en|1he||dt
+La Maison du Traict|mh|||18 rue Saint Yves La Maison du Traict|44490||1ho|1gj||dt

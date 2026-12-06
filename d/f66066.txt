@@ -1,4 +1,5 @@
 @f66066|42.3|1.8|fr|Enveitg
-Appart'hôtel le Mirasol|h|2|5|11 avenue du Belvédère|66760||18n|vg
-L'Auberge Saint-Aoulary|mh||||66760||18a|we|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Appart'hôtel le Mirasol|h|2|5|11 avenue du Belvédère|66760||18n|vg|
+L'Auberge Saint-Aoulary|ac||||66760||18a|we|o
 Camping le Robinson|cp|2||25 avenue de la Gare Internationale|66760||18k|ur|m

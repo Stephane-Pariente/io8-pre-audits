@@ -1,4 +1,6 @@
 @f83016|43.0|5.7|fr|Le Beausset
-Hôtel la Cigalière|h|2|19|537 Chemin Pierre Mouraou|83330||1lt|vw
-Hôtel le Relais de la Calèche|h|2|17|46 route nationale 8|83330||1ih|ti
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Cigalière|h|2|19|537 Chemin Pierre Mouraou|83330||1lt|vw|
+Hôtel le Relais de la Calèche|h|2|17|46 route nationale 8|83330||1ih|ti|
 Hôtel la Cauquière|h|2|10|7 rue Chanoine Boeuf|83330||1is|rz
+Auberge La Cauquière|h|2||7, chemin du Puits d'Isnard|83330||1il|s3||dt

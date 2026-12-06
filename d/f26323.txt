@@ -1,2 +1,4 @@
 @f26323|44.9|5.0|fr|Saint-Paul-lès-Romans
-Hôtel Karène|h|3|36|455 Rue Du Soleil|26750||183|sn
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Karène|h|3|36|455 Rue Du Soleil|26750||183|sn|
+Chambre d'hôtes La Grenette|mh|||La Grenette 80 Chemin de la Forge|26750||1au|11d||dt

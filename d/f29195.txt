@@ -1,6 +1,7 @@
 @f29195|48.5|-4.7|fr|Plouguerneau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Castel Ac'h|h|3|24|Kervenny - Plage de Lilia|29880||tw|16p
-Gîte d'Étape Les Pingouins du Phare|mh||||29880||x4|143|o
+Gîte d'Étape Les Pingouins du Phare|ap||||29880||x4|143|o
 Appartement touristique (nom non renseigné)|ap||||29880||ua|127|mo
 Camping de la Grève Blanche|cp|2||400 la grève blanche|29880||109|1cz|m
 Camping du Phare de l'Île Vierge|cp|3||Meledan Kelerdut|29880||zk|17n|m
@@ -14,3 +15,14 @@ Maison d'hôtes (nom non renseigné)|mh||||29880||zl|17c|mo
 Norzh|ap||||29880||xf|13t|mo
 Ty Rheur|ap||||29880||xl|13i|mo
 Ty Saint-Cav|ap||||29880||wp|12i|mo
+Hôtel - restaurant Le Castel Ac'h|h|3||Kervenni Plage de Lilia|29880||xw|129||dt
+Camping du Vougot|cp|3||1037 route de Prat Ledan Lieu-dit Le Vougot|29880||10c|1x8||dt
+Camping du phare de l'île Vierge|cp|3||466 Lieu-dit Melédan|29880||10z|177||dt
+ABGUILLERM Marie-Jo|mh|||Domaine des Rochers 1169 Kélerdut|29880||zm|17i||dt
+MESSAGER Anne-Marie|mh|||432 Lieu-dit Kervelt Chambres d'hôtes "Kerleone"|29880||xv|157||dt
+CADIOU Bernard|mh|||478 Lieu-dit Kerferé La Chambre D'hotes de la voie Bleue|29880||t6|1fc||dt
+Le Goéland Toqué|mh|||21 Rue de Guissény|29880||tt|1i3||dt
+Les chambres du 407|mh|||407 Lieu-dit Kerferé Les chambres du 407|29880||sz|1f4||dt
+Au gré des marées|mh|||640 Lieu-dit Moguéran Izella|29880||x8|1jp||dt
+GWALARN|mh|||376 Lieu-dit Poull Ar C'Halvez GWALARN|29880||wd|15m||dt
+M. et Mme BLEUVEN Philippe|mh|||60 Lieu-dit Moguéran Uhella|29880||xp|1hf||dt

@@ -1,4 +1,10 @@
 @f24585|44.5|0.9|fr|Villefranche-du-Périgord
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Bastide|h|||Route de Cahors 85|24550||zu|1e6|o
 Camping la Bastide|cp|3||Route de Cahors|24550||zf|1g8|m
 Gîte Nadine|ch||||24550||157|1ed|mo
+Camping La Bastide|cp|3||Route de Cahors|24550||zi|1eo||dt
+B&B Chez Carolyn|mh|||Rue de la Résistance|24550||10h|1bv||dt
+La Petite Auberge|mh|||Les Peyroulières|24550||10o|1fy||dt
+Eden Auberge|h|||6-8 Place de la liberté|24550||10b|1ct||dt
+Camping Le Peyret Bas|cp|||Le Peyret Bas|24550||150|1fq||dt

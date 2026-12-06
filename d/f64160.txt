@@ -1,16 +1,27 @@
 @f64160|43.2|-1.6|fr|Cambo-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Levant|rt|3|153|5 Avenue des Thermes|64250||16w|1ly
-Hôtel la Villa Bleue|h|3|16|31-33 allée Anne de Neubourg|64250||17w|1kn
-Hôtel Ursula|h|3|14|37 Route Du Bas Cambo|64250||1b3|1jm
-Hôtel du Trinquet|h|3|12|Rue du Trinquet|64250||18x|1ji
-Hostellerie du Parc|h|2|11|Avenue de la Mairie|64250||18q|1jv
+Hôtel la Villa Bleue|h|3|16|31-33 allée Anne de Neubourg|64250||17w|1kn|
+Hôtel Ursula|h|3|14|37 Route Du Bas Cambo|64250||1b3|1jm|
+Hôtel du Trinquet|h|3|12|Rue du Trinquet|64250||18x|1ji|
+Hostellerie du Parc|h|2|11|Avenue de la Mairie|64250||18q|1jv|
 Bellevue|h||||64250||195|1j5|o
 Le café des Allées|mh||||64250||18i|1ju|o
 Arroka au BaskoParadis|ap||1||64250||17d|1gd|mo
-Ilona au BaskoParadis|ap||1|Avenue Bordart 21|64250||186|1ko|mo
+Ilona au BaskoParadis|ap|3|1|Avenue Bordart 21|64250||186|1ko|mo
 Camping Bixta Eder|cp|3||52 avenue d'Espagne|64250||179|1fl|m
 Camping Ur-Hegia|cp|1||Route des 7 chènes|64250||1c5|1kw|m
 Chalet (nom non renseigné)|ch||||64250||19y|1f7|mo
 Chalet (nom non renseigné)|ch||||64250||19z|1fd|mo
 Chalets Oussia|ch||||64250||19x|1f9|mo
 Gites de France|ch||||64250||19o|1er|mo
+Résidence Le Levant|vv|3||5 avenue des Thermes Domaine Thermal|64250||175|1mx||dt
+Camping Ur Hegia|cp|1||Bas Cambo Route des 7 chênes|64250||1bl|1kj||dt
+Village Club Miléade|vv|3||7 avenue du Dr Alexandre Camino|64250||1a7|1en||dt
+Résidence les Jardins de Chantecler|vv|||8 allée des Marronniers|64250||18d|1i6||dt
+Camping Bixta Eder|cp|3||52 avenue d'Espagne|64250||17n|1fk||dt
+Résidence le Bellevue|vv|||30 Allée Edmond Rostand|64250||18y|1j1||dt
+Résidence Adiskideak|vv|||Quartier du Bas Cambo Chemin Burdin|64250||1al|1k7||dt
+Les Chalets Oussia|cp|||375 avenue Dr. Alexandre Camino|64250||19z|1fx||dt
+Résidence Ker Enia|vv|||9 rue de la Bergerie|64250||17x|1in||dt
+Auberge Chez Tante Ursule|h|||Bas Cambo 5 place du fronton|64250||1b8|1jr||dt

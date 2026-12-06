@@ -1,7 +1,11 @@
 @f43172|45.0|4.3|fr|Saint-Bonnet-le-Froid
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Hob Fort du Pré|h|3|29|Lieu-dit Le Fort du Pré|43290|||
-Auberge des Myrtilles|h|2|5|Les Gorses|43290||17v|129
+Auberge des Myrtilles|h|2|5|Les Gorses|43290||17v|129|
 Gite d’étape Les Genêts d’Or|ah||||43290||13j|11j|o
 Hôtel Clos des Cimes|h||||43290||13f|11w|o
 Le Fort du Pré|h|3|||43290||12i|xm|o
 Le Domaine de Larssialas|ch|||Chemin du Fanget|43290||12y|128|mo
+Hôtel la Découverte|h|3||2 Chemin du Fanget|43290||13f|11s||dt
+Hôtel Marcon|h|||Larsiallas, 18 Chemin de Brard|43290||12i|117||dt
+Les Herbes de la Saint-Jean|ac|||10 rue du Vivarais|43290||13j|11q||dt

@@ -1,16 +1,17 @@
 @f44132|47.1|-2.5|fr|Pornichet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Pierre & Vacances Domaine du Bois de la Grée|rt|3|139|Route villes Mahaud|44380||193|1ff
-Hôtel Relais Thalasso Château des Tourelles|h|4|105|1 avenue Léon Dubas|44380||17g|18w
-Hôtel Escale Océania Pornichet la Baule|h|3|95|50 avenue de la Plage|44380||18n|18h
-Hôtel ibis la Baule Pornichet Plage|h|3|88|66 boulevard des Océanides|44380||19w|175
-Résidence Odalys de la Plage|rt|4|68|70 boulevard des Océanides|44380||1a0|16z
-Hôtel Ker Juliette|h|3|60|2 avenue des Bleuets|44380||14d|1fc
+Hôtel Relais Thalasso Château des Tourelles|h|4|105|1 avenue Léon Dubas|44380||17g|18w|
+Hôtel Escale Océania Pornichet la Baule|h|3|95|50 avenue de la Plage|44380||18n|18h|
+Hôtel ibis la Baule Pornichet Plage|h|3|88|66 boulevard des Océanides|44380||19w|175|
+Résidence Odalys de la Plage|rt|4|68|70 boulevard des Océanides|44380||1a0|16z|
+Hôtel Ker Juliette|h|3|60|2 avenue des Bleuets|44380||14d|1fc|
 Résidence Ker Juliette|rt|3|55|2 avenue des Bleuets|44380||14d|1fc
 Résidence Igesa|rt|2|35|188 Boulevard des Océanides|44380||1bs|14e
-Hôtel Sud Bretagne|h|4|30|42 boulevard de la République|44380||18g|199
-Hôtel Citotel Normandy|h|2|21|120 avenue de Mazy|44380||1b5|174
-Hôtel le Sainte Marguerite|h|2|16|26 avenue des Pins|44380||14s|1et
-Hôtel le Danicheff|h|1|9|45 avenue du Général de Gaulle|44380||1ak|17z
+Hôtel Sud Bretagne|h|4|30|42 boulevard de la République|44380||18g|199|
+Hôtel Citotel Normandy|h|2|21|120 avenue de Mazy|44380||1b5|174|
+Hôtel le Sainte Marguerite|h|2|16|26 avenue des Pins|44380||14s|1et|
+Hôtel le Danicheff|h|1|9|45 avenue du Général de Gaulle|44380||1ak|17z|
 Le Marina|h|2|16|Avenue des Pins 26|44380||14r|1et|o
 Igesa|h||||44380||1b3|17b|o
 L'Océan|h|||Boulevard des Océanides 130|44380||1aw|15x|o
@@ -19,5 +20,22 @@ Camping Gcu Pornichet|cp|1||38 avenue des Bleuets Sainte-Marguerite|44380||154|1
 Camping du Bugeau|cp|3||33 avenue des Loriettes|44380||16g|1e7|m
 Camping les Forges|cp|3||98 route de la villès blais|44380||1b8|1li|m
 Camping les Trois Chênes|cp|2||Route de la Villès Hérioux|44380||1bs|1he|m
-Gîte de l'Imprévu|ch||||44380||161|1eu|mo
+Gîte de l'Imprévu|ch|3|||44380||161|1eu|mo
 Village de Vacances Azureva Pornichet Baie de la Baule|vv|2||40 avenue des Bleuets|44380||159|1fx|m
+Hôtel Villa Flornoy|h|3||7 avenue Flornoy|44380||19m|18q||dt
+Les Forges ***|cp|3||98 route de la Villès Blais|44380||1ag|1kn||dt
+La maison Régent|mh|||150 boulevard des Océanides|44380||1b1|15g||dt
+Camping Les Trois Chênes Clicochic|cp|2||1200 route de la Villès Hérioux|44380||1de|1il||dt
+Escale Oceania ***|vv|3||50 avenue de la Plage|44380||19j|17o||dt
+Du Bugeau ***|cp|3||33 avenue des Loriettes|44380||16c|1ee||dt
+Camping Bel Air|cp|4||165 avenue de Bonne Source|44380||15j|1di||dt
+Le Bel Air ****|cp|4||165 avenue de Bonne Source|44380||157|1cz||dt
+Ibis Thalasso***|h|3||66 boulevard des Océanides|44380||19z|171||dt
+Résidence Pierre & Vacances Domaine du Bois de la Grée|ac|||46 Route de la Villès Mahaud|44380||19b|1fv||dt
+Cap West|vv|1||22 avenue du Gulf Stream Parc d'Activités Pornichet Atlantique|44380||185|1id||dt
+HÔTEL & SPA MARIN CHÂTEAU DES TOURELLES ****|h|4||Pointe du Bé 1 avenue Léon Dubas|44380||17j|17x||dt
+Chez Thelma et Louis|mh|||30 avenue Collet|44380||1am|16n||dt
+Chez Anne-Marie et Constant|mh|||8 Bis Chemin des Foins|44380||1c8|1l7||dt
+Résidence Seniors Espace et Vie Pornichet|ac|||44 avenue de l'Hippodrome|44380||17y|1c6||dt
+Crystal Love Appart|mh|||2 avenue de la Mer|44380||1an|16d||dt
+Adonis Budget Pornichet|h|||Parc d'Activités Pornichet-Atlantique 5 avenue du Gulfstream|44380||181|1hu||dt

@@ -1,4 +1,5 @@
 @f37031|47.1|0.0|fr|Bourgueil
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Écu de France|h||||37140||1ef|1ba|o
 Les Capucines|mh||||37140||1o7|1eo|o
 Les Lilas|h||||37140||1f5|1b6|o
@@ -9,3 +10,5 @@ Brume de Loire|ch||||37140||1eu|1a7|mo
 Camping Municipal de Bourgueil|cp|3||31 avenue du Général De Gaulle|37140||1b7|1ay|m
 Chalet (nom non renseigné)|ch||||37140||1jc|1gq|mo
 Gîte du Temple|ap||||37140||1ek|1b2|mo
+Maison familiale et rurale de Bourgueil|ac|||27 Avenue de Reimlingen|37140||1ep|1dh||dt
+Le Clos des Oliviers|mh|||5 RUE CHAPTAL|37140||1gd|19n||dt

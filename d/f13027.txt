@@ -1,4 +1,13 @@
 @f13027|43.7|4.7|fr|Châteaurenard
-Hôtel Akena City|h|2|31|947 avenue Jean Mermoz|13160||1fm|1b6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Akena City|h|2|31|947 avenue Jean Mermoz|13160||1fm|1b6|
 Le Central|h|||Cours Carnot 27|13160||1ez|16x|o
 Camping la Roquette|cp|3||745 avenue Jean Mermoz|13160||1f3|1ba|m
+Le Mas des Fontaines|mh|||608 chemin de Bigonnet|13160||1b6|zt||dt
+La Sousto|mh|||La Sousto 54 Avenue 1ère DFL|13160||1ct|18i||dt
+Mas Lafleur|mh|||998 Chemin de Rosette Mas Lafleur|13160||1bu|13g||dt
+Chambre Mas Cardinal|mh|||675 A, Route de Tarascon|13160||1dr|12e||dt
+Le Mas des Prévots|mh|||Chemin des Prévost|13160||18c|1dm||dt
+Le Mas des Retrouvailles|mh|||1726 Chemin du Barret|13160||1f3|yh||dt
+Le Jardin des Amandiers|mh|||853 Chemin de la Croix du Vigneron|13160||1cb|1cm||dt
+Mas Di Belugo|mh|||1195 Chemin Saint Gabriel|13160||19z|137||dt

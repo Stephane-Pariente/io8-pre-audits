@@ -1,12 +1,28 @@
 @f24291|44.9|1.0|fr|Montignac-Lascaux
-Résidence le Hameau du Moulin|rt|3|103|19 chemin de gouny|24290||17j|18r
-Hôtel de Bouilhac|h|4|17|Avenue du Professeur Faurel|24290||1a2|18m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence le Hameau du Moulin|rt|3|103|19 chemin de gouny|24290||17j|18r|
+Hôtel de Bouilhac|h|4|17|Avenue du Professeur Faurel|24290||1a2|18m|
 Hôtel le Petit Monde|h|2|15|52/54 rue du 4 septembre|24290||19w|1a9
-Hostellerie la Roseraie|h|3|14|11 place d'Armes|24290||1a7|19e
-Hôtel le Lascaux|h|3|10|23 avenue Jean Jaures|24290||19t|1ba
+Hostellerie la Roseraie|h|3|14|11 place d'Armes|24290||1a7|19e|
+Hôtel le Lascaux|h|3|10|23 avenue Jean Jaures|24290||19t|1ba|
 Château de Puy Robert|mh||||24290||16e|17k|o
-Domaine de Lascaux|mh||||24290||172|1cn|o
+Domaine de Lascaux|ap||||24290||172|1cn|o
 Le Relais du Soleil d'Or|h|3|||24290||19m|190|o
 Camping le Moulin du Bleufond|cp|3||Avenue Aristide Briand|24290||19l|18k|m
 Gîte La Guionie|ch||||24290||15i|18n|mo
 Village de Vacances le Manoir du Chambon|vv|3||Le Manoir du Chambon|24290||1bz|1b1|m
+Centre International de Séjour Montignac Lascaux|ac|||1 chemin du Bleufond|24290||18u|18u||dt
+Chambre d'hôtes La Ferme des Petites Oreilles|mh|||719 route de Fongouge|24290||13r|18p||dt
+Résidence Lagrange vacances - Les Bastides de Lascaux|vv|4||157 chemin des 4 découvreurs|24290||1a2|18q||dt
+Restaurant la Roseraie|h|||11 place d'armes|24290||1a9|19j||dt
+Camping Le Moulin du Bleufond|cp|3||255 route de Valojoulx|24290||18f|183||dt
+Le P'tit Monde|h|2||54 rue du 4 septembre|24290||19w|1a9||dt
+Le Manoir du Chambon|vv|3||Le Chambon|24290||1de|1cb||dt
+Restaurant Le Relais de Montignac|h|||16 Rue du 4 Septembre|24290||19k|191||dt
+Les Picadis|mh|||510 Route des picadis|24290||1c5|15t||dt
+Domaine des Compouzines|vv|||27 Compouzines Hautes|24290||16d|1fi||dt
+O Rez de Jardin|mh|||13 Résidence Léo Peyrat|24290||1af|17x||dt
+Camping Le Sorbier|cp|||828 chemin de la Fontaine|24290||13e|15p||dt
+Restaurant Ro.Bo|h|||Hotel-restaurant de Bouilhac 6 avenue du professeur Faurel|24290||1a0|18i||dt
+ARBOREA|cp|||110 Chemin de la Clairière|24290||18l|14v||dt
+Les Bambous|mh|||60 Avenue Jean Jaurès|24290||19q|1by||dt

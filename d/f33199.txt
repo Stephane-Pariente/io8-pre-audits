@@ -1,6 +1,7 @@
 @f33199|44.5|-1.2|fr|Gujan-Mestras
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Arcachon Gujan Mestras|h|3|77|1 Avenue des Loisirs|33470||w9|ss
-Hôtel ibis Styles Arcachon Gujan Mestras|h|3|60|3 AVENUE DES LOISIRS|33470||wa|sf
+Hôtel ibis Styles Arcachon Gujan Mestras|h|3|60|3 AVENUE DES LOISIRS|33470||wa|sf|
 Résidence Odalys les Greens du Bassin|rt|3|60|Golf de Gujan Mestras|33470||ss|tx
 B&B Hotel|h||77|Avenue des Loisirs 1|33470||wc|sp|o
 Casino|h||||33470||wi|tb|o
@@ -9,3 +10,15 @@ Camping Atc Routes du Monde|cp|2||Allée de l'Infante, La Hume|33470||13z|ny|m
 Camping de Verdalle|cp|2||2 allée de l'Infante|33470||13w|o1|m
 Maison d'hôtes (nom non renseigné)|mh||||33470||12u|yy|mo
 Parc résidentiel de loisir - Le Parc de la Plage|ch||||33470||13o|oy|mo
+Odalys Vacances - Résidence Les Greens du Bassin|vv|3||Route des Lacs Golf de Gujan-Mestras|33470||sl|qx||dt
+Camping municipal de Verdalle|cp|2||La Hume 2 allée de l'Infante|33470||140|ot||dt
+Camping Routes du Monde ATC|cp|2||La Hume Allée de l'Infante|33470||144|nd||dt
+Hôtel Ibis Styles|h|3||3 avenue des Loisirs|33470||wk|rp||dt
+Chambres d'hôtes Les Anthemis|mh|||89 route des Lacs|33470||zu|oy||dt
+Camping Green Village|cp|3||243 route des Lacs|33470||rt|qy||dt
+L'Essentiel|mh|||49 Bis Allée des Corsaires|33470||z8|13w||dt
+Chez Bella Côté Bassin - Chambres d'hôtes|mh|||23 Cours de la Marne|33470||11t|10t||dt
+Fare-Bambou|mh|||Fare-Bambou 31 allée de la Pelouse|33470||12x|pw||dt
+Chambres d'hôtes Chez Lulu|mh|||6 bis Rue Aimé Broustaut|33470||11q|wk||dt
+La Villa du Golf|mh|||137 bis Santa Monica|33470||tq|ur||dt
+Au Bon Passage|mh|||117 Rue de l'Or|33470||zc|yo||dt

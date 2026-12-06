@@ -1,3 +1,8 @@
 @f85244|46.3|-0.9|fr|Saint-Martin-de-Fraigneau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Citotel les Eleïs|h|3|30|58 avenue de la Ville|85200||12w|14e
-Le Colombier|ch||||85200||114|16m|mo
+Le Colombier|ch|3|||85200||114|16m|mo
+Hôtel-Restaurant Les Éléïs|h|3||RN 148 ZA Fief du Quart 58 avenue de la Ville|85200||13a|14r||dt
+Maison Familiale de Puy Sec|ac|||42 route du Château de Puy Sec|85200||zo|yr||dt
+Chambre Océanide|mh|||12 Rue Basse Rue|85200||11o|16p||dt
+Chambre Zen|mh|||12 Rue Basse Rue|85200||11o|16p||dt

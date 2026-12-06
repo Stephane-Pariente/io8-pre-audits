@@ -1,6 +1,10 @@
 @f66082|42.5|1.9|fr|Formiguères
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Esplaneilles|rt|3|21|5 cami de las Ascoumas|66210||vj|1iq
-Ferme Le Calmadou|mh||||66210||w1|1ip|o
-Gîte La Dressère|mh||||66210||w3|1js|o
+Ferme Le Calmadou|ap|3|||66210||w1|1ip|o
+Gîte La Dressère|ac||||66210||w3|1js|o
 Auberge de jeunesse (nom non renseigné)|ah||||66210||vw|1kq|mo
 Camping la Devèze|cp|3||Route de la Devèze|66210||uo|1hp|m
+CHEZ PICHEYRE|h|||2 place de l'Église|66210||vr|1kh||dt
+CAMPING 4 SAISONS LA DEVEZE - GÎTE EQUESTRE|cp|3||19 Route de la Devèze|66210||u3|1gx||dt
+REFUGE DES CAMPORELLS|ac|||Refuge des Camporells|66210||xy|uv||dt

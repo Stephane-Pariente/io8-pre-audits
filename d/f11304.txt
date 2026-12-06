@@ -1,7 +1,10 @@
 @f11304|42.7|2.0|fr|Quillan
-Hôtel Restaurant Cartier|h|3|28|31 boulevard Charles de Gaulle|11500||1ci|1er
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Cartier|h|3|28|31 boulevard Charles de Gaulle|11500||1ci|1er|
 Canal|h|||Boulevard Charles de Gaulle 36|11500||1cs|1em|o
 La Chaumière|h|||Boulevard Charles de Gaulle 25|11500||1cq|1eq|o
 La Pierre Lys|h|||Avenue François Mitterrand|11500||1fr|1h7|o
 Nidelice Chambres d'hotes - B&B|mh||||11500||1ci|1f4|o
 Camping la Sapinette|cp|3||21 Avenue René Delpech|11500||1c8|1cu|m
+DOMAINE DE L'ESPINET|vv|||Rue de l'Espinet|11500||1ir|1hh||dt
+CENTRE DE SÉJOUR LA FORGE|ac|||Route de Perpignan|11500||19b|1g7||dt

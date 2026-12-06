@@ -1,29 +1,42 @@
 @f86062|46.5|0.2|fr|Chasseneuil-du-Poitou
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Altéora|h|3|294|Avenue du Futuroscope, CS 80140|86360||18d|19k
 Hôtel Plaza Site du Futuroscope|h|4|260|Téléport 1|86360||14u|18r
-Hôtel Kyriad Poitiers Jules Verne Futuroscope|h|3|200|3 AVENUE JEAN MONNET|86360||1at|188
-Hôtel Restaurant Campanile Poitiers Futuroscope|h|3|193|10 boulevard René Descartes|86360||1a0|17z
-Hôtel Première Classe Poitiers Futuroscope Chasseneuil|h|1|147|9 allée de la Détente|86360||17z|1b0
+Hôtel Kyriad Poitiers Jules Verne Futuroscope|h|3|200|3 AVENUE JEAN MONNET|86360||1at|188|
+Hôtel Restaurant Campanile Poitiers Futuroscope|h|3|193|10 boulevard René Descartes|86360||1a0|17z|
+Hôtel Première Classe Poitiers Futuroscope Chasseneuil|h|1|147|9 allée de la Détente|86360||17z|1b0|
 Hôtel Novotel Poitiers Site du Futuroscope|h|4|127|Avenue René Monory|86360||1b2|18k
 Hôtel du Parc|h|1|105|29 boulevard René Descartes|86360||1ag|181
-Hôtel ibis Site du Futuroscope|h|3|90|2 avenue Thomas Edison, Bâtiment A|86360||1av|18w
-Hôtel ibis Budget Poitiers Nord Futuroscope|h|2|80|50 allée du Haut Poitou|86360||16i|19k
+Hôtel ibis Site du Futuroscope|h|3|90|2 avenue Thomas Edison, Bâtiment A|86360||1av|18w|
+Hôtel ibis Budget Poitiers Nord Futuroscope|h|2|80|50 allée du Haut Poitou|86360||16i|19k|
 Hôtel Mercure Poitiers Site du Futuroscope|h|4|79|Teleport 3|86360||14u|18r
-Hôtel B&B Poitiers Futuroscope 3|h|2|76|19 AVENUE DES TEMPS MODERNES|86360||19f|1bt
-Hôtel F1 Poitiers Nord  Futuroscope|h|1|76|18, Rue du Commerce Les Portes du Futur|86360||15p|19p
+Hôtel B&B Poitiers Futuroscope 3|h|2|76|19 AVENUE DES TEMPS MODERNES|86360||19f|1bt|
+Hôtel F1 Poitiers Nord  Futuroscope|h|1|76|18, Rue du Commerce Les Portes du Futur|86360||15p|19p|
 Station Cosmos Hôtel|h|4|76|Avenue René Monory|86360||1b2|18k
-Hotel Akena Poitiers Nord Futuroscope|h|3|74|14 rue du commerce|86360||15h|19h
-Kyriad Direct Poitiers Gare du Futuroscope|h|2|71|21 avenue des temps modernes|86360||19i|1c3
-Hôtel B&B Poitiers 1|h|2|70|13 allée de la Détente|86360||182|1b2
+Hotel Akena Poitiers Nord Futuroscope|h|3|74|14 rue du commerce|86360||15h|19h|
+Kyriad Direct Poitiers Gare du Futuroscope|h|2|71|21 avenue des temps modernes|86360||19i|1c3|
+Hôtel B&B Poitiers 1|h|2|70|13 allée de la Détente|86360||182|1b2|
 Hôtel ibis Budget Site du Futuroscope|h|2|43|2 avenue Thomas Edisson|86360||1av|18w
-Hôtel le Château du Clos de la Ribaudière|h|4|41|10 rue du Champ de Foire|86360||15r|1cv
+Hôtel le Château du Clos de la Ribaudière|h|4|41|10 rue du Champ de Foire|86360||15r|1cv|
 LOFTS Emlavie|mh||1|Route d'Avanton|86360||17u|12r|o
 B&B Hôtel|h||||86360||186|1ay|o
 B&B Hôtel|h|||Avenue des Temps Modernes 19|86360||19f|1bo|o
 Hôtel Plaza|h|4|||86360||18c|19h|o
 Hôtel ÉcoLodgee|h||||86360||1ab|197|o
-Mercure|h||||86360||1ax|18c|o
+Mercure|h|4|||86360||1ax|18c|o
 Quality Hotel Alisée Poitiers Nord|h|||Rue du Commerce 14|86360||15e|19t|o
 18MoliereFr Logements|ap|||Rue Molière 18|86360||18t|12s|mo
 Camping Municipal des Écluzelles|cp|3||Rue Leclanché|86360||16f|1d0|m
 Le232Fr|ap|||Route de Saint-Georges 232|86360||13w|1e2|mo
+Hôtel Novotel Poitiers Futuroscope|h|4||BP 30135 Avenue René Monory - BP 30135 - Téléport 4|86960||15v|1ck||dt
+Hôtel Altéora Futuroscope|h|3||Avenue du Futuroscope - CS 80140|86961||180|19w||dt
+Hôtel Ibis Site du Futuroscope|h|3||Téléport 4 2 avenue Thomas Edison|86360||1an|184||dt
+Camping Municipal des Ecluzelles|cp|3||Rue Leclanché|86360||16z|1dc||dt
+Hôtel Plaza Site du Futuroscope|h|4||Avenue du Futuroscope Teleport 1|86960||19c|1af||dt
+Hôtel Station Cosmos Futuroscope|h|4||Boulevard Léonard de Vinci|86360||1al|19f||dt
+Hôtel Ecolodgee Site du Futuroscope|h|||Boulevard Léonard de Vinci|86360||1ak|19d||dt
+La Table de Jules|h|||avenue Jean Monet|86360||1at|18c||dt
+Grand Comptoir - Campanile|h|||10 Boulevard René Descartes|86360||19y|185||dt
+Chez Nadette|mh|||23 route d'Avanton|86360||189|12q||dt
+Les Mondes Gourmands|h|||Hôtel Ibis Futuroscope - 2 avenue Thomas Edison|86360||1an|18q||dt
+La Cuisine de Marie|h|||Hôtel Mercure|86360||1ap|184||dt

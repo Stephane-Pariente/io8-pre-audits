@@ -1,4 +1,9 @@
 @f26085|44.4|4.6|fr|Châteauneuf-du-Rhône
-Hôtel le Mistral|h|3|16|1766 Route Nationale 7|26780||w1|143
-Hôtel Manoir le Roure|h|4|10|4312 route de Saint Paul|26780||v5|17j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mistral|h|3|16|1766 Route Nationale 7|26780||w1|143|
+Hôtel Manoir le Roure|h|4|10|4312 route de Saint Paul|26780||v5|17j|
 Camping de la Graveline|cp|2||1 PLACE DE LA GRANGETTE|26780||o4|wg|m
+L'Oppidum|mh|||1 passage Rue du portail Entrées au numéro 20 si vous venez en vélo, au numéro 32 si vous venez en voiture|26780||nn|wb||dt
+Hôtel-Restaurant Relais RN 7|h|||RN 7 Chemin de Berrières|26780||tv|147||dt
+Camping Le Moulinas|cp|||Le Moulinas 1370  Chemin de la Labre|26780||qg|11t||dt
+Princesse Montpensier|mh|||42 rue du Portail|26780||n6|w9||dt

@@ -1,3 +1,5 @@
 @f52008|48.1|5.1|fr|Andelot-Blancheville
-Hôtel Restaurant le Cantarel|h|3|7|2 Place Cantarel|52700||142|1j4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Cantarel|h|3|7|2 Place Cantarel|52700||142|1j4|
 Camping le Moulin|cp|3||5 Rue du Moulin|52700||150|1in|m
+Camping Le Moulin|cp|3||5 rue du Moulin|52700||162|1j4||dt

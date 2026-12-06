@@ -1,4 +1,5 @@
 @f85164|46.7|-2.3|fr|Notre-Dame-de-Monts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Sherwood|rt|3|17|78 rue de la Braie|85690||13s|18k
 Chambres d'Hôtes Les Alizés|mh||||85690||11m|1br|o
 Camping Beau Séjour|cp|2||4 rue du Bois Soret|85690||14p|1ck|m
@@ -15,3 +16,14 @@ Camping le Grand Jardin|cp|4||50 rue de la Barre|85690||123|1c8|m
 Camping le Lagon Bleu|cp|3||39 route du Fief Bas|85690||165|1cy|m
 Camping le Pont d'Yeu|cp|3||10 rue du Pont d'Yeu|85690||xh|1ac|m
 Camping à la Belle Étoile|cp|2||34 route de la barre|85690||11m|1c2|m
+Domaine le Sherwood & Spa|vv|||78, rue de la Braie|85690||13u|18j||dt
+Centre de vacances Eole Avea La Poste|ac|||8 Rue du Mûrier|85690||z4|1a8||dt
+Camping Le Lagon Bleu|cp|||39 route du Fief Bas|85690||15z|1dw||dt
+Centre du Patrimoine|ac|||50, Avenue Abbé Thibaud|85690||11m|19a||dt
+Centre de vacances Les Courlis|ac|||32 rue de la Renaudière|85690||143|1ar||dt
+Centre de vacances La Colonie Bleue|ac|||47 rue de la Croix Gaillarde|85690||12b|1at||dt
+Ker Morvan|ac|||Mairie - 4 rue de La Barre|85690||zj|190||dt
+Camping La Guillotière|cp|||42 rue de La Barre|85690||133|1cs||dt
+Camping L'Horizon|cp|||133 rue de La Barre|85690||18i|1fg||dt
+Camping Municipal l'Orgatte|cp|||Avenue Abbé Thibaud|85690||12m|18x||dt
+Colonie Total|ac||||85690||zm|1ap||dt

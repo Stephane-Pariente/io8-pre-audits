@@ -1,11 +1,12 @@
 @f17385|45.8|-1.5|fr|Saint-Pierre-d'Oléron
-Hôtel l'Océane|h|3|43|47 route touristique de Matha, La cotinière|17310||vg|1dn
-Hôtel Île de Lumière|h|3|42|Avenue des Pins|17310||xf|195
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Océane|h|3|43|47 route touristique de Matha, La cotinière|17310||vg|1dn|
+Hôtel Île de Lumière|h|3|42|Avenue des Pins|17310||xf|195|
 Hôtel les Jardins d'Oléron|h|2|35|32/34 avenue de Bel Air|17310||12b|1gy
-Hôtel le Square|h|3|28|4 place des anciens combattants|17310||14n|1i6
-Hôtel de la Plage|h|3|22|51 boulevard du Capitaine Leclerc|17310||x7|193
-Hôtel Face aux Flots|h|3|22|24 rue du four|17310||ww|19u
-Atlantic Hôtel|h|3|19|11 rue de la Sablière|17310||125|139
+Hôtel le Square|h|3|28|4 place des anciens combattants|17310||14n|1i6|
+Hôtel de la Plage|h|3|22|51 boulevard du Capitaine Leclerc|17310||x7|193|
+Hôtel Face aux Flots|h|3|22|24 rue du four|17310||ww|19u|
+Atlantic Hôtel|h|3|19|11 rue de la Sablière|17310||125|139|
 Hôtel la Coursive|h|1|9|8 rue du port, la Cotinière|17310||we|1bc
 Au Calme des Figuiers|mh||||17310||13x|1ed|o
 L'écailler|h|3|||17310||w5|1bv|o
@@ -28,3 +29,10 @@ Chalet (nom non renseigné)|ch||||17310||12e|13k|mo
 La Flottille|ch|2|||17310||ww|1am|mo
 Village de Vacances Caes du Cnrs la Vieille Perrotine|vv|1||140 route des Allards|17310||16e|1xa|m
 Village de Vacances du Centre de la Martière|vv|3||La Martière|17310||16k|155|m
+Les Cercelles|cp|3||Le Marais Doux|17310||xe|1me||dt
+La Coursive|h|1||8 rue du Port La Cotinière|17310||wm|1au||dt
+Les Jardins d'Oléron|h|2||32-34 avenue de Bel Air|17310||11z|1hp||dt
+Camping Le Dauphin|cp|2||Boyardville La Perrotine 1 Allée du Fort Royer|17310||19f|1z2||dt
+Les Cupressus|cp|3||La Cotinière 157 route des Grands Coutas|17310||yw|16x||dt
+Fleur d'Oléron|cp|2||1 rue des vignes La Natonnière Le Treuil Foucaud|17310||ww|1k2||dt
+Camping Le Prélong|cp|2||L'Ileau 49 rue de l'Estran|17310||15e|116||dt

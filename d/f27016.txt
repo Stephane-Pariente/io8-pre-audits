@@ -1,10 +1,12 @@
 @f27016|49.1|1.2|fr|Les Andelys
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Iris|h|2|20|8-10 rue Georges Clemenceau|27700||14i|1or
-Hôtel la Chaîne d'Or|h|3|14|25 Rue Grande|27700||13h|1je
-Hôtel de Paris|h|2|8|10 Avenue de la République|27700||14m|1ns
+Hôtel la Chaîne d'Or|h|3|14|25 Rue Grande|27700||13h|1je|
+Hôtel de Paris|h|2|8|10 Avenue de la République|27700||14m|1ns|
 Gîte d'Ètape Saint-Sauveur|mh||1||27700||13h|1jo|o
 ANdelys Hôtel|h|||Rue Georges Clemenceau 8|27700||14i|1or|o
 Gîte l'Eau Vive|mh||||27700||177|1e1|o
 Villa Aliénor|mh||||27700||138|1jm|o
 Camping  l'Île des Trois Rois|cp|3||1 rue Gilles Nicolle|27700||11s|1k0|m
 Hôtel (nom non renseigné)|h||||27700||12h|1jo|mo
+Flower Camping de l'Ile des Trois Rois|cp|3||1 rue Gilles Nicole|27700||11j|1jj||dt

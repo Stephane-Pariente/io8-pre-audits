@@ -1,14 +1,25 @@
 @f46309|44.7|1.3|fr|Souillac
-Hôtel  le Patio de la Dordogne|h|3|55|12 boulevard Jean Malvy|46200||1i0|1dw
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel  le Patio de la Dordogne|h|3|55|12 boulevard Jean Malvy|46200||1i0|1dw|
 Hôtel Belle Vue|h|3|25|68 avenue Jean Jaurès|46200||1ji|1a8
-Hôtel le Quercy|h|3|23|1 RUE DE LA RECèGE|46200||1i6|1ct
+Hôtel le Quercy|h|3|23|1 RUE DE LA RECèGE|46200||1i6|1ct|
 Hôtel le News les Ambassadeurs|h|3|22|21 avenue du général de Gaulle|46200||1j1|1d6
-Hôtel Maison Borreze|h|5|15|24 bis avenue Martin Malvy|46200||1ig|1cd
-Hôtel le Pavillon  Saint-Martin|h|3|11|5 Place Saint-Martin|46200||1hy|1dk
-Hôtel la Vieille Auberge|h|3|9|1 rue de la Recège|46200||1i6|1ct
+Hôtel Maison Borreze|h|5|15|24 bis avenue Martin Malvy|46200||1ig|1cd|
+Hôtel le Pavillon  Saint-Martin|h|3|11|5 Place Saint-Martin|46200||1hy|1dk|
+Hôtel la Vieille Auberge|h|3|9|1 rue de la Recège|46200||1i6|1ct|
 Auberge du Puits|h||9|Place du Puits 5|46200||1i8|1d6|o
 Oustal Laval|mh||3|Avenue de Sarlat 49|46200||1ho|1bw|o
 Le Grand Hotel|h||||46200||1i1|1dp|o
 Le Puy d'Alon|h|3|||46200||1jj|1a2|o
 Camping le Domaine de la Paille Basse|cp|5||La Paille Basse|46200||1wi|12v|m
 Camping les Ondines|cp|4||Rue des Ondines|46200||1go|1dh|m
+Hôtel Restaurant Les Ambassadeurs|h|3||21, avenue du Général de Gaulle|46200||1j0|1da||dt
+Camping La Draille|cp|4||La Draille|46200||1tj|125||dt
+Camping Les Ondines|cp|4||Rue des Ondines|46200||1gp|1ci||dt
+La Bicicleta Ravito|mh|||25, Avenue de Sarlat|46200||1hh|1cu||dt
+Hôtel Belle Vue|h|3||68 avenue Jean Jaurès|46200||1k0|1a9||dt
+Le Prieuré|mh|||104, route du Prieuré|46200||1hp|14w||dt
+Domaine des Catalpas|mh|||38, avenue du Général de Gaulle|46200||1jd|1dg||dt
+Les Tilleuls|mh|||143, route de Sarlat|46200||1i5|15j||dt
+Le Manoir|mh|||85 Impasse de La Forge|46200||1rr|15l||dt
+Le Clos Fleury|mh|||149 Route de Sarlat|46200||1hw|1b7||dt

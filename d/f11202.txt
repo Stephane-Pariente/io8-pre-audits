@@ -1,12 +1,13 @@
 @f11202|42.7|2.9|fr|Leucate
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Carrats|rt|3|178|1480 avenue Pierre Racine|11370||19s|13x
-Résidence Leukos|rt|2|34|151 avenue du Général de Gaullle|11370||1lb|11r
+Résidence Leukos|rt|2|34|151 avenue du Général de Gaullle|11370||1lb|11r|
 Hôtel des 2 Golfs|h|3|30|Rue du Dour|11370||17e|120
-Rev Hotel|h|2|25|35 RUE DU MOULINAS|11370||182|13c
-Hôtel le 19-21|h|4|19|19/21 avenue Francis Vals|11370||1mn|z4
-Hôtel la Côte Rêvée|h|2|10|55 Boulevard du Front de Mer|11370||1kw|179
+Rev Hotel|h|2|25|35 RUE DU MOULINAS|11370||182|13c|
+Hôtel le 19-21|h|4|19|19/21 avenue Francis Vals|11370||1mn|z4|
+Hôtel la Côte Rêvée|h|2|10|55 Boulevard du Front de Mer|11370||1kw|179|
 Maison Picarel|mh||3||11370||1me|zd|o
-Résidence Port -Leucate|h|||Rue de la Prade|11370||187|12c|o
+Résidence Port -Leucate|vv|||Rue de la Prade|11370||187|12c|o
 Bivouac Plage|ch||4||11370||1jz|166|mo
 Camping Cap Leucate|cp|3||Chemin du Mouret|11370||1k6|16i|m
 Camping Gcu Port Leucate|cp|2||Village ulysse|11370||16s|11k|m
@@ -15,3 +16,11 @@ Camping du Cap Blanc|cp|3||Chemin du Grau|11370||1jr|16h|m
 Domaine Presqu'île de la Franqui|cp|5||Chemin Des Coussoules|11370||1vi|zk|m
 Village de Vacances Odcvl les Coussoules|vv|3||7 rue des Corbieres|11370||1th|10b|m
 Village de Vacances Rives des Corbières|vv|3||Rue du Fresquel|11370||15q|13i|m
+CITOTEL HÔTEL DES DEUX GOLFS|h|3||Quai du paurel|11370||17f|11x||dt
+CAMPING MUNICIPAL CAP LEUCATE - MER SABLE SOLEIL|cp|3||Chemin du mouret|11370||1kf|163||dt
+CAMPING MER SABLE SOLEIL|cp|3||Chemin du mouret|11370||1js|16h||dt
+CAMPING RIVES DES CORBIÈRES|cp|3||800 avenue Georges Candilis|11370||15h|132||dt
+DOMAINE LA FRANQUI - SANDAYA|cp|5||Chemin des coussoules|11370||1vm|10l||dt
+RÉSIDENCE GOÉLIA LES CARRATS|vv|3||1480 avenue Pierre Racine|11370||19y|14i||dt
+MAISON MONSIEUR PIERRE - LANGUEDOC|mh|||65 avenue jean Jaures|11370||1mf|zm||dt
+ENTRE MER ET VILLAGE - ENTRE MER ET VILLAGE|mh|||8 Rue des Bétounes|11370||1kz|10s||dt

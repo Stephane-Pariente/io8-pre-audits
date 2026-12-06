@@ -1,8 +1,11 @@
 @f95277|48.8|2.3|fr|Gonesse
-Hotel B&B Paris Nord Gonesse Parc des Expos|h|3|105|Rue Jean Mermoz|95500||1e4|13u
-Hôtel ibis Budget Gonesse|h|2|92|2 rue de Montservon|95500||1b3|19l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel B&B Paris Nord Gonesse Parc des Expos|h|3|105|Rue Jean Mermoz|95500||1e4|13u|
+Hôtel ibis Budget Gonesse|h|2|92|2 rue de Montservon|95500||1b3|19l|
 Hôtel ibis Gonesse|h|3|80|2 rue de Montservon|95500||1b3|19l
-Hôtel Campanile Nature - le Bourget Gonesse|h|3|53|14 RUE AMPERE|95500||1dq|18n
+Hôtel Campanile Nature - le Bourget Gonesse|h|3|53|14 RUE AMPERE|95500||1dq|18n|
 B&B|h||||95500||1e2|13r|o
 Hotel Les Relais Bleus Gonesse|h||||95500||1fi|1c4|o
 Hôtel Les Marroniers|h||||95500||1ig|xo|o
+Kyriad Direct - Gonesse|h|3||ZI SUD - 14 rue Ampère|95500||1dp|18l||dt
+Kyriad Gonesse|h|3||Rond point de Bonneuil Rue Jean Mermoz - ZAC Entree SUD|95500||1f4|18s||dt

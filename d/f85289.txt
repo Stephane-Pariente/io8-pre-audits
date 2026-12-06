@@ -1,3 +1,8 @@
 @f85289|46.5|-0.9|fr|Terval
-Gîte Le Grand Pin|mh|||Le Grand Pin 2|85120||19e|19d|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Le Grand Pin|ap|||Le Grand Pin 2|85120||19e|19d|o
 Camping de la Base de Loisirs de l'Étruyère|cp|3||L'Etruyère|85120||168|1hi|m
+Camping L'Étruyère|cp|3||La Tardière 17 l'Etruyère|85120||17c|1hs||dt
+CHAMBRES D'HÔTES "LES PUVINIÈRES"|mh|||Breuil-Barret 1 les puvinières|85120||11b|1rd||dt
+CHAMBRE D'HÔTES "LA FOLIE DU BREUIL"|mh|||18 rue de la gare Breuil-Barret|85120||15w|1ql||dt
+CHAMBRE D'HÔTES "LE PLESSIS AUX LYS"|mh|||La Chapelle-aux-Lys 29 rue de la petite chapelle|85120||zj|1uk||dt

@@ -1,5 +1,10 @@
 @f67073|48.1|7.2|fr|Châtenois
-Hôtel Restaurant Beysang|h|2|17|36 rue du maréchal foch|67730||1c4|1ja
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Beysang|h|2|17|36 rue du maréchal foch|67730||1c4|1ja|
 Hôtel Dontenville|h|2|14|94 rue du Maréchal Foch|67730||1ba|1jg
 Auberge de Meisenberg|mh||||67730||1bq|1jh|o
-CCA Châtenois - Centre de la Randonnée d'Alsace Centrale|ah||||67730||1b4|1ja|o
+CCA Châtenois - Centre de la Randonnée d'Alsace Centrale|ac||||67730||1b4|1ja|o
+Hôtel-restaurant Dontenville|h|2||94 rue du Maréchal Foch|67730||1bt|1je||dt
+Gîte d'étape|ac|||4 rue Saint Georges|67730||1b1|1jc||dt
+Chambres d'hôtes Mme Brunstein|mh|||7 rue du Pinot|67730||19p|1k1||dt
+Chambre d'hôtes Mme Pissarra|mh|||2 rue de La Montagne|67730||1c5|1j0||dt

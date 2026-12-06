@@ -1,10 +1,28 @@
 @f14191|49.2|-0.6|fr|Courseulles-sur-Mer
-Résidence Pierre & Vacances le Chant des Oiseaux|rt|3|75|Chemin de la tuilerie|14470||10x|11h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Pierre & Vacances le Chant des Oiseaux|rt|3|75|Chemin de la tuilerie|14470||10x|11h|
 Hôtel la Crémaillère II|h|3|42|Avenue de la combattante|14470||11j|14s
-Hôtel de la Plage|h|2|25|14 place du 6 juin|14470||11i|13m
+Hôtel de la Plage|h|2|25|14 place du 6 juin|14470||11i|13m|
 Hôtel l'R du Port|h|1|7|32 rue marechal foch|14470||113|12k
-Hôtel la Pêcherie|h|3|7|7 place du 6 Juin|14470||11h|13l
-Hôtel la Cremaillère|h|3|5|23-25 avenue de la combattante|14470||11n|146
+Hôtel la Pêcherie|h|3|7|7 place du 6 Juin|14470||11h|13l|
+Hôtel la Cremaillère|h|3|5|23-25 avenue de la combattante|14470||11n|146|
 Au P'tit Mousse|h||||14470||117|127|o
-Gîtes les Oblates|ch||4||14470||10h|13w|mo
+Gîtes les Oblates|ch|3|4||14470||10h|13w|mo
 Camping le Donjon de Lars|cp|5||Avenue de la Libération|14470||10w|16s|m
+La Roseraie - Chambre Les Coquelicots|mh|||13 rue de Reviers|14470||yf|144||dt
+La Roseraie - Chambre La Rose de Ronsard|mh|||13 rue de Reviers|14470||xs|13x||dt
+La Roseraie - Chambre Douceur Normande|mh|||13 rue de Reviers|14470||yc|142||dt
+La Roseraie - Chambre Neige d'Avril - Mme Joris|mh|||13 rue de Reviers|14470||yf|144||dt
+Joyeux Réveil - Chambre Anaïs|mh|||10 rue Pierre Villey|14470||10o|13x||dt
+Hôtel La Pêcherie|h|3||14 place du 6 Juin|14470||11a|13l||dt
+La Spiaggia|h|||18 Place du 6 juin|14470||11n|13n||dt
+Mme Michaud|mh|||5 rue des Frênes|14470||za|15h||dt
+Le Maroni - M. Lechartier|mh|||24 rue Amiral Robert|14470||z9|13u||dt
+La Cantellerie-Les Mésanges|mh|||22 rue du Bassin|14470||10r|12z||dt
+La Cantellerie-Les Hirondelles|mh|||22 rue du Bassin|14470||10r|12z||dt
+La Cantellerie-Les Goelands|mh|||22 rue du Bassin|14470||10r|12z||dt
+La Cantellerie-Les Albatros|mh|||22 rue du Bassin|14470||10r|12z||dt
+La Cantellerie-Les Cigognes|mh|||22 rue du Bassin|14470||10r|12z||dt
+Centre PEP50 Les Esnèques|vv|||37 rue Emile Héroult|14470||10e|15x||dt
+Résidence Domitys Seniors "La Plage de Nacre"|vv|||50 Rue du 8 Mai 1945|14470||10z|16d||dt
+Chez Célia|h|||4 quai Ouest|14470||116|125||dt

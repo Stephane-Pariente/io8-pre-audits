@@ -1,4 +1,5 @@
 @f40150|43.7|-1.5|fr|Léon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Fair Play|h|2|10|27 grand'rue|40550||1cq|1ir
 Villa Souvenir|mh|||Rue de Piteou 109|40550||1e1|1kf|o
 Aire Naturelle au Gat|cp|||2714 route de Laguens|40550||17l|1r2|m
@@ -7,3 +8,9 @@ Prl la Forêt Paloma|pr|3||1164 AVENUE DU LAC|40550||1f4|1fu|m
 Village Vacances Sc les Pins|vv|2||2747  avenue de l'océan|40550||19x|1c5|m
 Village de Vacances Association pour la Gestion des Bruyères|vv|2||Les Villages sous les Pins|40550||||m
 Village de Vacances les Genêts Léon|vv|3||Villages sous les Pins|40550||||m
+Surf Sport Lodge|ac|||860 avenue du lac|40550||1ev|1go||dt
+Village vacances Les Genêts|vv|3||Les Genets 2747 avenue de l'Océan Les Villages sous les pins|40550||17v|1dn||dt
+Camping Petit Jean|cp|||2663 route de Laguens|40550||195|1ql||dt
+Les Cottages de Léon|vv|||2747 avenue de l'océan Les Villages sous les Pins "Les Erables"|40550||19s|1co||dt
+Gîtes et Soleil|ac|||1105 route du Puntaou|40550||1ej|1f1||dt
+Les Cabanes du Menoy - Léonie|mh|||68 chemin du Menoy Léonie|40550||1ch|1gg||dt

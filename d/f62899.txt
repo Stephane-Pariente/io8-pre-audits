@@ -1,7 +1,14 @@
 @f62899|50.7|1.5|fr|Wissant
-Hôtel de la Plage|h|1|28|1 place Edouard Houssin|62179||1fu|19f
-Hôtel le Vivier - Centre Village|h|1|18|3 rue Gambetta|62179||1fm|19c
-Hôtel de la Baie de Wissant|h|3|17|Rue Alphonse Daudet|62179||1fv|18c
-Hôtel le Vivier - Vue Mer|h|1|17|34 avenue Victor Hugo|62179||1e8|17w
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Plage|h|1|28|1 place Edouard Houssin|62179||1fu|19f|
+Hôtel le Vivier - Centre Village|h|1|18|3 rue Gambetta|62179||1fm|19c|
+Hôtel de la Baie de Wissant|h|3|17|Rue Alphonse Daudet|62179||1fv|18c|
+Hôtel le Vivier - Vue Mer|h|1|17|34 avenue Victor Hugo|62179||1e8|17w|
 Hôtel Bellevue|h|2|||62179||1g0|1a9|o
 Le Normandy|h||||62179||1fn|198|o
+Camping Municipal de la Source|cp|2||3 rue de la Source|62179||1f1|184||dt
+La Ferme des Blés d'Or|mh|||2 rue des Blés d'Or|62179||1ex|19q||dt
+Wissant l'Opale|mh|||3 rue Raspail|62179||1eo|19u||dt
+Les Moussaillons|mh|||12 rue Gambetta|62179||1fe|19c||dt
+Alhéna|mh|||3 avenue de la Belle Etoile|62179||1f8|16w||dt
+Hôtel Le Vivier Wissant - Rivière|h|||3 rue Jules Guesde|62179||1fn|19i||dt

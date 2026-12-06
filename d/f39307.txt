@@ -1,5 +1,8 @@
 @f39307|46.3|5.5|fr|Maisod
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Relais du Lac|h||||39260||1d4|1h7|o
 Camping Trelachaume|cp|3||50 Route du Mont du Cerf|39260||1ar|1gd|m
 Village de Vacances les Chalets du Lac de Vouglans|vv|3||La Mercantine|39260||19k|1ht|m
 Vvf Jura Lac de Vouglans|vv|3||La Mercantine|39260||19k|1ht|m
+Les chalets du lac de Vouglans|vv|3||La Mercantine 915 route de Moirans|39260||19s|1gc||dt
+VVF Villages La Mercantine|vv|3||La Mercantine|39260||19d|1fx||dt

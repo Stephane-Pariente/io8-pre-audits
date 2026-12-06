@@ -1,4 +1,6 @@
 @f38565|45.1|5.5|fr|Voreppe
-Hôtel Novotel Grenoble Nord Voreppe|h|4|114|1625 route de Veurey|38340||1c2|zz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Grenoble Nord Voreppe|h|4|114|1625 route de Veurey|38340||1c2|zz|
 Hôtel ibis Budget Grenoble Voreppe|h|2|54|42 chemin des mariniers, parc d'activité l'Île Gabourg|38340||1gm|xu
 Hôtel Amys|h||||38340||1go|xr|o
+Ibis Budget Grenoble Voreppe|h|2||42 chemin des Mariniers Ile Gabourg|38340||1g7|xw||dt

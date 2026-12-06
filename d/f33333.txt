@@ -1,5 +1,10 @@
 @f33333|44.7|-1.2|fr|Le Porge
-Hôtel du Porge|h|2|21|30 Avenue du bassin d'Arcachon|33680||1ap|uh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Porge|h|2|21|30 Avenue du bassin d'Arcachon|33680||1ap|uh|
 So Nature et La Molinie|mh|||Route des Lacs 86 D|33680||1gk|of|o
 Camping Municipal la Grigne|cp|3||35 avenue de l'océan|33680||1hq|-18|m
 Parc Résidentiel de Loisirs la Jenny|pr|4||Domaine résidentiel de la Jenny|33680||||m
+Domaine résidentiel naturiste La Jenny|pr|4||Route de la Jenny|33680||15d|-3l||dt
+Aire naturelle de camping Les Prés du Pas du Mas|cp|||50 route des Lacs|33680||1fy|sb||dt
+Aire naturelle de camping Les Noisetiers|cp|||116 avenue du Bassin d'Arcachon Laruau Sud|33680||13i|n6||dt
+Centre de vacances et de loisirs le Bourdiou|vv|||90 route des Lacs|33680||1gw|nq||dt

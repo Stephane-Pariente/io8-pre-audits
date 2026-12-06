@@ -1,4 +1,7 @@
 @f62350|50.4|2.5|fr|Fouquières-lès-Béthune
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Béthune|h|3|58|Allée du Château de Cormont|62232||vp|xy
 Première Classe Béthune|h||||62232||vb|xp|o
 Sunset Price|h||||62232||uv|v4|o
+Hôtel Campanile|h|3||ZAC Actipolis Allée du Château de Cormont|62232||vf|xr||dt
+Première Classe|h|||Zone Actipolis Allée du Chateau de Cormont|62232||vw|y6||dt

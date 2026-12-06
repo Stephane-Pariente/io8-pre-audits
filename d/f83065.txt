@@ -1,9 +1,10 @@
 @f83065|43.1|6.5|fr|Gassin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Kube Hôtel Saint-Tropez|h|5|70|319 route du Littoral|83580||19n|y5
 Hôtel le Domaine de l'Astragale|h|5|54|Chemin de Gassine|83580||19b|y6
 Hôtel Villa Belrose|h|5|39|Boulevard des Crêtes|83580||18d|uf
 Hôtel Brin d'Azur|h|4|30|Route Départementale 98|83580||19c|ui
-Hôtel Capucines|h|4|24|341 allée du domaine du treizain|83580||193|tc
+Hôtel Capucines|h|4|24|341 allée du domaine du treizain|83580||193|tc|
 Hôtel Restaurant le Mas de Chastelas|h|5|23|Quartier Bertaud|83580|||
 Hotel Villa Dune|h|4|19|CHEMIN BONAVENTURE|83990|||
 Hôtel la Bastide d'Antoine|h|4|18|Domaine du Treizain|83580||194|tj
@@ -13,3 +14,6 @@ Camping Parc Montana|cp|4||370 Route du bourrian|83580||132|l3|m
 Camping le Domaine de Verdagne|cp|4||Chemin Du Moulin De Verdagne|83580||x9|l3|m
 La Bastide du Golfe|ap|||Avenue du Rivalet 6|83580||18x|st|mo
 Maison Richard|ap|||Chemin de Carteyron|83580||10u|l5|mo
+Hôtel Le Brin d'Azur|h|4||RD 98 1308 Avenue quartier Malleribes|83580||19e|wi||dt
+Kube Hotel|h|5||Route du Littoral 319 RD 98a|83580||19k|xi||dt
+Hôtel Villa Belrose|h|5||Boulevard des Crêtes Route départementale 98a|83580||18b|ti||dt

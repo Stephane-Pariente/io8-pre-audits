@@ -1,5 +1,6 @@
 @f30276|43.5|4.0|fr|Saint-Laurent-d'Aigouze
-Hôtel Lou Garbin|h|3|20|210 avenue des Jardins|30220||10s|1h6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Lou Garbin|h|3|20|210 avenue des Jardins|30220||10s|1h6|
 Chez Thierry|mh||||30220||za|1he|o
 Le Libournais|mh||||30220||zk|1i5|o
 Le Moulin de Saint-Laurent|mh|||Route de Marsillargues|30220||129|1gy|o
@@ -10,3 +11,4 @@ chambre camargue|mh||||30220||zg|1hz|o
 Camping Fleur de Camargue|cp|4||Départementale 46|30220||113|1im|m
 Le Relais Ôguste|ch||||30220||xl|1k4|mo
 Mas des Vignes Vielles|ch||||30220||13r|1i0|mo
+Camping Fleur de Camargue|cp|4||Route Départementale 46 Ancienne Route d'Aigues-Mortes|30220||ut|1mc||dt

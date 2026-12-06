@@ -1,5 +1,10 @@
 @f50196|49.5|-1.5|fr|Gatteville-le-Phare
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Manoir|mh||||50760||1f2|1p0|o
 Manoir de l'Épine|mh||||50760||1cf|1j6|o
 Camping Municipal la Blanche Nef|cp|3||12 chemin de la masse|50760||1dq|1r2|m
 Camping la Ferme du Bord de Mer|cp|2||43 route du Val de saire|50760||1e2|1qv|m
+Gîtes de France G333175 : Le Clos de l'Abré|mh|||23 rue de la Hougue|50760||1g2|1m5||dt
+Aire naturelle Crabec|cp|||43 rue du Val de Saire|50760||1e3|1qu||dt
+Chambres d'Hôtes > Le Cagnier|mh|||35 route du Val de Saire|50760||1f1|1p7||dt
+Chambres d'hôtes > Domaine de l'O|mh|||3 rue le pont le hot|50760||1a7|1p7||dt

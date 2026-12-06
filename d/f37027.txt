@@ -1,5 +1,11 @@
 @f37027|47.2|0.8|fr|Bléré
-Hôtel le Cheval Blanc|h|3|8|5 place Charles Bidault|37150||zm|1h6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Cheval Blanc|h|3|8|5 place Charles Bidault|37150||zm|1h6|
 La Gloriette|mh||||37150||z2|1gy|o
 Moulin du Fief Gentil|mh|||Rue de Culoison 3|37150||xw|1jh|o
 Camping la Gâtine|cp|3||Rue du Commandant Lemaître|37150||zl|1ie|m
+Chambres d'hôtes - Le Clos de Fontenay|mh|||5 Fontenay|37150||103|18p||dt
+Les Fontaines|mh|||2 Rue des Grandes Fontaines Grandlay|37150||yl|14z||dt
+La Maison Léonard|mh|||22 avenue Carnot|37150||ya|1j6||dt
+La Douce Oasis|mh|||32 Rue Charles Simon|37150||xt|1j3||dt
+La Pomelie|mh|||Vallée de Fontenay|37150||z2|18m||dt

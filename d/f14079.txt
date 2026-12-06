@@ -1,6 +1,8 @@
 @f14079|49.2|-0.1|fr|Blonville-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia le Victoria|rt|4|104|Rue Marcelle Haricot|14910||11g|10o
-Hôtel de la Mer|h|2|20|93  avenue Michel D'Ornano|14910||11y|y9
+Hôtel de la Mer|h|2|20|93  avenue Michel D'Ornano|14910||11y|y9|
 L'Epi d'Or|h|2|||14910||12s|10d|o
 Villa des Fleurs|mh||||14910||12a|101|o
 Camping de la Plage|cp|3||109 avenue Michel d'Ornano|14910||11o|xs|m
+Résidence Goelia - le Victoria|vv|4||Rue Marcelle Haricot|14910||120|zy||dt

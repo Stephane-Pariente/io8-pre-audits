@@ -1,5 +1,15 @@
 @f84089|43.5|5.3|fr|Pertuis
-Hôtel ibis Styles Pertuis Portes du Luberon|h|3|64|355 rue de Gourre d'Aure|84120||1cq|1ip
-Hôtel ibis Budget Pertuis Portes du Luberon|h|2|59|355 rue de Gourde d'Aure|84120||1cq|1ip
-Hôtel Sévan Parc|h|4|44|1862 route de la Bastidonne|84120||1il|1qo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Pertuis Portes du Luberon|h|3|64|355 rue de Gourre d'Aure|84120||1cq|1ip|
+Hôtel ibis Budget Pertuis Portes du Luberon|h|2|59|355 rue de Gourde d'Aure|84120||1cq|1ip|
+Hôtel Sévan Parc|h|4|44|1862 route de la Bastidonne|84120||1il|1qo|
 Camping le Domaine les Pinèdes du Luberon|cp|4||Avenue Pierre Augier|84120||1h8|1nq|m
+Camping Les Pinèdes du Luberon|cp|4||Avenue Pierre Augier|84120||1gs|1qj||dt
+Chambre d'hôtes du Château Grand Callamand Domaine viticole|mh|||Château Grand Callamand 239 Route de la Loubière|84120||1du|1si||dt
+Villa Clairelou|mh|||Chemin du Claux|84120||1hw|1sa||dt
+La Bastide de Pierres|mh|||140 Impasse Notre Dame des Anges|84120||1hx|1fe||dt
+De Bois en Bois|mh|||549 rue Gabriel Turc|84120||1hj|1ts||dt
+Li Bessoun|mh|||326 Rue De la Tour|84120||1il|1kw||dt
+Domaine du Coffre - Chambres d'hôtes|mh|||Domaine du Coffre 2287 route d'Ansouis|84120||1or|1f0||dt
+Les Romarins|mh|||Les Condamines 2582 chemin des condamines|84120||1hz|1k2||dt
+Chambres d’hôtes Terre Luberon|mh|||Coste caoude chemin de la peyriere|84120||1n3|1fu||dt

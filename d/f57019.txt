@@ -1,13 +1,14 @@
 @f57019|49.1|5.9|fr|Amnéville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Amnéville-Les-Thermes|h|2|104|Bois de Coulange|57360||zj|178
 Hôtel Golden Tulip Amnéville|h|4|78|Parc de Coulange|57360||zj|178
 Résidence des Sources|rt|3|67|Bois de Coulanges|57360||zj|178
-Résidence des Grands Chênes|rt|3|59|1 rue de la source|57360||138|1to
+Résidence des Grands Chênes|rt|3|59|1 rue de la source|57360||138|1to|
 Hôtel Marso|h|3|50|Bois de Coulange|57360||zj|178
 Enzo Hotels Metz Amnéville By Kyriad Direct|h|3|46|Rue des thermes|57360||13f|1t1
 Résidence le Pin Sylvestre|rt|3|23|Rue de la source|57360||138|1to
-Résidence des Sources|rt|3|67|Bois de Coulanges|57360||12z|1ti|o
-Hôtel Diane|h||48||57360||13i|1to|o
+Résidence des Sources|vv|3|67|Bois de Coulanges|57360||12z|1ti|o
+Hôtel Diane|h|3|48||57360||13i|1to|o
 Hôtel St Eloi|h||45||57360||13h|1sy|o
 Hôtel Orion|h||||57360||137|1sx|o
 Chalet (nom non renseigné)|ch||||57360||126|1r2|mo
@@ -15,3 +16,11 @@ Chalet (nom non renseigné)|ch||||57360||122|1r1|mo
 Chalet (nom non renseigné)|ch||||57360||11x|1r1|mo
 Chalet (nom non renseigné)|ch||||57360||11t|1r1|mo
 Les Chalets du Lac|pr|1||Lac du Bois de Coulange|57360||zj|178|m
+Hôtel Marso|h|3||Rue de l'Europe La Cité des Loisirs|57360||151|1td||dt
+Hôtel Golden Tulip Amnéville|h|4||Rue de l'Europe La Cité des Loisirs|57360||142|1sh||dt
+Les chalets du lac Amnéville|pr|1||au fond du parking P3 après villa pompéï Le chemin du lac|57360||12a|1r2||dt
+Résidence le pin sylvestre|vv|3||Rue du bon sejour|57360||130|1t4||dt
+Enzo hôtels Saint-Eloy|h|3||Rue des thermes La Cité des Loisirs|57360||13h|1t1||dt
+Enzo hôtels Premier Prix|h|||Rue des thermes La Cité des Loisirs|57360||138|1su||dt
+Residence La Maison|vv|||1500 Rue du bon sejour|57360||130|1t7||dt
+Hôtel B&B Amnéville|h|2|||57360||14s|1ts||dt

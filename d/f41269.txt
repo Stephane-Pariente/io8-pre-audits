@@ -1,8 +1,11 @@
 @f41269|47.6|0.9|fr|Vendôme
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercator|h|3|54|Route nationale 10|41100|||
-Hôtel Vendôme|h|3|31|15 Faubourg Chartrain|41100||1i8|1ao
-Hôtel Capricorne|h|3|29|8 Boulevard de Trémault|41100||1jz|1ao
-Hôtel le Saint Georges|h|3|27|14 rue Poterie|41100||1h9|19p
-Auberge de Jeunesse de Vendôme|ah|||Rue Edouard Branly 12|41100||1lt|1ac|o
+Hôtel Vendôme|h|3|31|15 Faubourg Chartrain|41100||1i8|1ao|
+Hôtel Capricorne|h|3|29|8 Boulevard de Trémault|41100||1jz|1ao|
+Hôtel le Saint Georges|h|3|27|14 rue Poterie|41100||1h9|19p|
+Auberge de Jeunesse de Vendôme|ac|||Rue Edouard Branly 12|41100||1lt|1ac|o
 The Originals Boutique (Qualys)|h|3|||41100||1i8|1ap|o
 Camping au Cœur de Vendôme|cp|3||Rue Geoffroy Martel|41100||1h4|1bx|m
+Le Mercator|h|3||34 Route de Blois|41100||1eg|1c0||dt
+Le Grand Saint-Marc|mh|||2 rue de la Perchaie|41100||1ji|12v||dt

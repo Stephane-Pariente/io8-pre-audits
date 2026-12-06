@@ -1,11 +1,20 @@
 @f85047|46.7|-2.1|fr|Challans
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Inn Design Challans|h|2|38|Boulevard Clémenceau|85300||15s|1nv
-Hôtel du Commerce|h|2|21|1 rue Galiéni|85300||155|1pp
+Hôtel du Commerce|h|2|21|1 rue Galiéni|85300||155|1pp|
 Hôtel le Château de la Vérie|h|3|21|Route de soullans|85300||11s|1h6
-Hôtel le Manoir de l'Antiquité|h|3|20|14 rue Galliéni|85300||156|1pp
-Hôtel le Quai 9|h|2|19|9 Boulevard de la Gare|85300||13z|1r9
+Hôtel le Manoir de l'Antiquité|h|3|20|14 rue Galliéni|85300||156|1pp|
+Hôtel le Quai 9|h|2|19|9 Boulevard de la Gare|85300||13z|1r9|
 L'Eden Naturiste|mh|||Chemin de la Morinière 23|85300||11u|1fj|o
 Le Challans|h|2||Boulevard de la Gare 9|85300||140|1r9|o
 Le Marais|h|||Rue de la Redoute 2 bis|85300||14l|1pi|o
 Camping le Ragis|cp|4||Chemin de la fradinière|85300||xp|1nm|m
 Gîte du Château de la Vérie|ch||||85300||yo|1il|mo
+La Ferme du Préneau|mh|||69 chemin du Préneau|85300||z9|1r2||dt
+LE CHÂTEAU DE LA VÉRIE|h|3||Route de Soullans|85300||yv|1kd||dt
+Hôtel Inn Design|h|2||63 Boulevard Clémenceau|85300||165|1ml||dt
+Le Clos des Chênes|mh|||25 Chemin des Alloues|85300||10u|1le||dt
+Camping le Ragis|cp|4||Chemin du Ragis|85300||x8|1mu||dt
+Ô SENS SPA & MASSAGES|mh|||61A Rue du Moulin des Brefs|85300||10i|1yr||dt
+La Gisière|mh|||11 chemin de la Gisiere Lieu-dit La Gisière|85300||yu|28l||dt
+HOME SWEET HOME|mh||||85300||12r|1mb||dt

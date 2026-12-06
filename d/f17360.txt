@@ -1,4 +1,5 @@
 @f17360|46.0|-1.5|fr|Sainte-Marie-de-Ré
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Atalante|h|4|97|Rue Port Notre Dame|17740||151|1iv
 Hôtel les Grenettes|h|4|49|Route de l'ermitage|17740||185|14s
 Hôtel de Ré|h|3|32|12 rue de la terre rouge|17740||15m|1ih
@@ -286,3 +287,5 @@ Mer & Lumière Gîte SéRénité|ch|||Rue des Parées 10|17740||16o|1d8|mo
 Pinson 1|ch|||Route du Bois 32|17740||19d|16d|mo
 Sauge|ch|||Rue Lucien Favreau 5|17740||16j|1g4|mo
 Vvf Villages Club Essentiel Île de Ré les Dunes|vv|3||2 rue des tamaris|17740||16a|1di|m
+Camping Huttopia - Côte Sauvage|cp|3||Plage de la Basse Benaie|17740||14b|1fd||dt
+Camping Huttopia - Chardons Bleus|cp|3||Route de La Flotte|17740||1a0|19x||dt

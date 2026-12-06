@@ -1,4 +1,5 @@
 @f17369|46.1|-1.5|fr|Saint-Martin-de-Ré
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Pierre & Vacances le Palais des Gouverneurs|rt|3|68|9 rue des Gouverneurs|17410||s6|10c
 Hôtel du Port|h|3|35|29 quai Poithevinière|17410||t3|10f
 Hôtel le Galion|h|3|34|Allée de la Guyane|17410||tm|11d
@@ -213,3 +214,4 @@ Villa Si Dorée|ch|||Rue du Parc 12bis|17410||s0|143|mo
 Villa Thoiras|ap|||Cours Thoiras 11|17410||sg|11t|mo
 Villa des Charitains|ap|||Rue des Charitains 23|17410||s5|11h|mo
 Vue Mer|ap|||Cours Pasteur 41|17410||ta|zm|mo
+Camping Les Maraises|cp|3||7 chemin des Salières|17410||oz|15l||dt

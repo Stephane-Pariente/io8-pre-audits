@@ -1,23 +1,24 @@
 @f38191|44.9|5.9|fr|Huez
-Résidence Prestige l'Éclose|rt|5|277|184 Rue du 93ème RAM|38750||1ge|1bm
-Hôtel les Grandes Rousses|h|5|100|429 route du signal|38750||1ho|1aa
-Hôtel le Pic Blanc|h|4|92|90 rue du Rif Briant|38750||1g8|1d0
-Résidence Pierre et Vacances l'Ours Blanc|rt|2|67|Avenue des Jeux|38750||1h9|1ap
-Résidence le Cristal de l'Alpe|rt|5|65|15 avenue de l'Etendard|38750||1hm|1av
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Prestige l'Éclose|rt|5|277|184 Rue du 93ème RAM|38750||1ge|1bm|
+Hôtel les Grandes Rousses|h|5|100|429 route du signal|38750||1ho|1aa|
+Hôtel le Pic Blanc|h|4|92|90 rue du Rif Briant|38750||1g8|1d0|
+Résidence Pierre et Vacances l'Ours Blanc|rt|2|67|Avenue des Jeux|38750||1h9|1ap|
+Résidence le Cristal de l'Alpe|rt|5|65|15 avenue de l'Etendard|38750||1hm|1av|
 Résidence Daria I Nor|rt|5|48|Zone de l'éclose|38750||1gt|19d
-Résidence Pierre et Vacances les Bergers|rt|3|47|336 AVENUE DES MARMOTTES|38750||1ga|1dd
+Résidence Pierre et Vacances les Bergers|rt|3|47|336 AVENUE DES MARMOTTES|38750||1ga|1dd|
 Hôtel Daria I Nor|h|5|46|Zone de l'éclose|38750||1gt|19d
-Hôtel Royal Ours Blanc|h|4|46|65 avenue des Jeux|38750||1gw|1an
+Hôtel Royal Ours Blanc|h|4|46|65 avenue des Jeux|38750||1gw|1an|
 Hôtel la Vallee Blanche|h|1|43|103 route du Siou Coulet|38750||1gy|1aa
 Hôtel le Petit Prince|h|3|43|Route de la Poste|38750||1h6|19i
-Hôtel au Chamois d'Or|h|5|42|169 rue de fonbelle|38750||1ir|1bi
+Hôtel au Chamois d'Or|h|5|42|169 rue de fonbelle|38750||1ir|1bi|
 Hôtel le Castillan|h|3|38|Route de la Poste|38750||1h6|19i
-Hôtel Eliova le Chaix|h|3|33|112 Rue du Pic Bayle|38750||1i0|1bc
-Hôtel Popalp|h|3|28|1235 Place Joseph Paganon|38750||1gt|19t
-Résidence l'Alpenrose|rt|4|27|150 Chemin de Fond Morelle|38750||1g2|1dm
-Hôtel Alp'azur|h|3|24|Route du Signal|38750||1hq|1a0
+Hôtel Eliova le Chaix|h|3|33|112 Rue du Pic Bayle|38750||1i0|1bc|
+Hôtel Popalp|h|3|28|1235 Place Joseph Paganon|38750||1gt|19t|
+Résidence l'Alpenrose|rt|4|27|150 Chemin de Fond Morelle|38750||1g2|1dm|
+Hôtel Alp'azur|h|3|24|Route du Signal|38750||1hq|1a0|
 Hôtel le Dôme|h|3|23|104 place du Cognet|38750|||
-Hôtel les Bruyères|h|3|16|27 place jean moulin|38750||1hq|1ao
+Hôtel les Bruyères|h|3|16|27 place jean moulin|38750||1hq|1ao|
 Les Horizons d'Huez|h|2|43|Rue des Passeaux 503|38750||1fr|1at|o
 Hôtel Chaumière|h||||38750||1gs|1a7|o
 Hôtel L'Eclose|h||||38750||1gx|1a1|o
@@ -34,3 +35,8 @@ L’Écrin d’Huez|ch||||38750||1g7|1d6|mo
 Village de Vacances Club Med Alpe d'Huez|vv|4||670 route de l'altiport|38750||1gn|1ee|m
 Village de Vacances Mmv les Bergers|vv|4||315 route de l'Altiport|38750||1gm|1dy|m
 Village de Vacances Vtf le Balcon de l'Alpe|vv|3||231 impasse des outaries|38750||1gc|1bv|m
+Daria-I Nor|h|5||Quartier de l'Eclose 140 impasse de l'Ecole|38750||1gd|1aw||dt
+Le Castillan|h|3||268 route de la Poste|38750||1hb|199||dt
+Le Dôme|h|3||104 place Maurice Rajon|38750||1id|1b0||dt
+Résidence Les Bergers / Sunweb|vv|||317 route de l'Altiport|38750||1gq|1ds||dt
+Résidence Prestige Phoenix|vv|||527 route de l'altiport|38750||1gr|1f2||dt

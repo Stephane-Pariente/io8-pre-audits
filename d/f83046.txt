@@ -1,4 +1,7 @@
 @f83046|43.4|6.0|fr|Cotignac
-Hôtel la Falaise|h|3|9|2 Cours Gambetta|83570||z2|15j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Falaise|h|3|9|2 Cours Gambetta|83570||z2|15j|
 Camping Municipal les Pouverels|cp|1||Chemin des Pouverels|83570||11l|16k|m
 Village de Vacances des 2 Tours|vv|1||Chemin des pouverels|83570||11l|16k|m
+Camping Municipal Pouverels|cp|1||3070 chemin Pouverels|83570||11x|15h||dt
+Village Vacances Les 2 Tours|vv|||Les Pouverels|83570||11w|15o||dt

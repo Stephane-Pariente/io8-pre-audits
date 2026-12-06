@@ -1,3 +1,6 @@
 @f59426|50.6|3.0|fr|Neuville-en-Ferrain
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Lille Neuville en Ferrain|h|3|114|4 RUE DU VERTUQUET|59960||17k|198
-Hôtel des Acacias|h|3|42|39 rue du dronckaert|59960||181|159
+Hôtel des Acacias|h|3|42|39 rue du dronckaert|59960||181|159|
+Ibis Styles Lille Neuville-en-Ferrain|h|3||4 rue du Vertuquet|59960||191|17a||dt
+Le Verre Toqué|h|||4 rue du Vertuquet|59960||191|17a||dt

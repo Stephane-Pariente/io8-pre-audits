@@ -1,3 +1,6 @@
 @f10081|48.2|3.9|fr|La Chapelle-Saint-Luc
-Hôtel Akena Troyes|h|3|63|10 Rue de l'Orme de la Croix|10600||u1|ye
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Akena Troyes|h|3|63|10 Rue de l'Orme de la Croix|10600||u1|ye|
 Hôtel Première Classe Troyes la Chapelle Saint-Luc|h|3|42|5 rue rené descartes|10600||yd|103
+Homa Hotel Troyes Nord Aéroport|h|2||6 rue René Descartes|10600||yf|103||dt
+Hôtel Bhoma|h|3||5 rue René Descartes|10600||yb|104||dt

@@ -1,14 +1,22 @@
 @f11076|43.1|1.8|fr|Castelnaudary
-Hôtel ibis Budget Castelnaudary|h|2|73|400 avenue Gérard Rouvière|11400||1h4|166
-Hôtel ibis Styles Castelnaudary|h|3|69|100 rue Gérard Rouviere|11400||1hr|16i
-Hôtel du Canal|h|3|43|88-108 avenue Arnaut Vidal|11400||1nm|15l
-Hôtel Clos Fleuri|h|3|32|134 Avenue Monseigneur de Langle|11400||1m8|1bt
-Hôtel de France|h|3|17|2 Ave Frédéric Mistral|11400||1pa|16p
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Castelnaudary|h|2|73|400 avenue Gérard Rouvière|11400||1h4|166|
+Hôtel ibis Styles Castelnaudary|h|3|69|100 rue Gérard Rouviere|11400||1hr|16i|
+Hôtel du Canal|h|3|43|88-108 avenue Arnaut Vidal|11400||1nm|15l|
+Hôtel Clos Fleuri|h|3|32|134 Avenue Monseigneur de Langle|11400||1m8|1bt|
+Hôtel de France|h|3|17|2 Ave Frédéric Mistral|11400||1pa|16p|
 Hôtel du Centre et du Lauragais|h|3|10|31 cours de la République|11400||1oi|16i
-Hôtel Maison du Cassoulet|h|1|9|24 cours de la république|11400||1og|16j
+Hôtel Maison du Cassoulet|h|1|9|24 cours de la république|11400||1og|16j|
 Aujuseb|mh|||Chemin des Fontanilles 21|11400||1p2|12m|o
 Chez Sarah|mh||||11400||1o7|139|o
 La Malvirade|mh||||11400||1h8|1bq|o
-Le Grand Bassin|mh|||Quai Edmond Combes 301|11400||1n2|175|o
-Le clos d'André|mh|||Impasse des Pins 2|11400||1mm|180|o
+Le Grand Bassin|ap|3||Quai Edmond Combes 301|11400||1n2|175|o
+Le clos d'André|ap|2||Impasse des Pins 2|11400||1mm|180|o
 Camping Municipal la Giraille|cp|2||Chemin des fontanilles|11400||1pg|118|m
+HÔTEL-RESTAURANT LE CENTRE|h|3||31 cours de la République|11400||1oi|16i||dt
+CAMPING DE LA GIRAILLE|cp|2||233 chemin des fontanilles|11400||1p6|11t||dt
+DOMAINE DE LANIS|mh|||1617 route de Saint Papoul|11400||1o3|1fl||dt
+L'OUSTAL DES FONTANILLES|mh|||21 chemin de Fontanilles|11400||1p3|12k||dt
+TWICKENHAM PUB|h|||100 allée Gérard Rouvière|11400||1hu|16k||dt
+CHEZ ALAIN|mh|||9 rue Andréossy|11400||1o2|17k||dt
+RESTAURANT OC'LO|h|||134 avenue Monseigneur de Langle|11400||1m9|1bu||dt

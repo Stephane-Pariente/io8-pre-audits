@@ -1,4 +1,9 @@
 @f13015|43.3|5.2|fr|Bouc-Bel-Air
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Aix les Milles Plan de Campagne|h|3|79|ZAC de la Malle, Quartier des Chabauds|13320|||
-Résidence Suite Home|rt|4|72|184 Route de Calas|13320||16n|1j5
+Résidence Suite Home|rt|4|72|184 Route de Calas|13320||16n|1j5|
 Camping les Collines de la Malle|cp|2||25 impasse des Genévriers|13320||zr|1fh|m
+Les Collines de la Malle|cp|2||La Malle 25 impasse des Genévriers|13320||140|1mu||dt
+Hôtel L'Étape|h|||CD 6 - Quartier la Salle 793 rue Pierre Bellot Route de Gardanne|13320||126|1q8||dt
+Kyriad Aix Les Milles - Plan de Campagne|h|3||Quartier des Chabauds 79 route de Rans|13320||z2|1fo||dt
+Chambre d'hôtes chez Nicole|mh|||lotissement l’Escaillon|13320||157|1qv||dt

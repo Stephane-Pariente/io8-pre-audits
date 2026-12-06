@@ -1,11 +1,12 @@
 @f57672|49.2|6.0|fr|Thionville
-Hôtel B&B Thionville Centre Gare|h|3|76|7 place Simone Veil|57100||173|1ay
-Hôtel Kyriad Design Enzo Thionville|h|3|72|96 route du Buchel|57100||18p|tw
-Ace Hôtel Thionville Porte du Luxembourg|h|3|61|98 route de Buchel|57100||18l|u3
-Hôtel Best Western Plus|h|4|60|9 allée Raymond Poincaré|57100||17i|19k
-Hôtel Mercure Thionville Centre|h|4|53|2 rue Georges Ditsch|57100||17p|1ao
-Hôtel du Parc|h|3|41|10 place de la République|57100||171|195
-Hôtel des Oliviers|h|2|26|1 rue du Four Banal|57100||17u|1a1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Thionville Centre Gare|h|3|76|7 place Simone Veil|57100||173|1ay|
+Hôtel Kyriad Design Enzo Thionville|h|3|72|96 route du Buchel|57100||18p|tw|
+Ace Hôtel Thionville Porte du Luxembourg|h|3|61|98 route de Buchel|57100||18l|u3|
+Hôtel Best Western Plus|h|4|60|9 allée Raymond Poincaré|57100||17i|19k|
+Hôtel Mercure Thionville Centre|h|4|53|2 rue Georges Ditsch|57100||17p|1ao|
+Hôtel du Parc|h|3|41|10 place de la République|57100||171|195|
+Hôtel des Oliviers|h|2|26|1 rue du Four Banal|57100||17u|1a1|
 Premiere Classe|h|2|122|Rue des Frères 29|57100||15b|171|o
 Hôtel Domaine de Volkrange|h|3|42|Rue du Donjon 50|57100||18g|os|o
 Auberge de jeunesse de Thionville|ah|||Place de la Gare 3|57100||175|1b3|o
@@ -14,3 +15,6 @@ Chalet Virginie Ritter|ah||||57100||1fg|io|o
 Fasthôtel|h|||Boucle du Val Marie|57100||185|11f|o
 Hôtel Foch|h|||Boulevard Foch 69|57100||18g|19g|o
 Tulip Inn Résidence|h||||57100||159|170|o
+Camping municipal du Parc Napoléon|cp|||6 rue du parc|57100||18s|1cn||dt
+Gîte chambre d'hôtes sleeping bio tea|mh|||15 Boucle des Semailles|57100||1b1|vw||dt
+Foyer des jeunes travailleurs des 3 Frontières|h|||2 rue Jean Mermoz|57100||1ac|19b||dt

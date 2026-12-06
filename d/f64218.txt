@@ -1,7 +1,11 @@
 @f64218|42.9|-1.3|fr|Estérençuby
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Andreinia|h|3|28|Bourg|64220||1fy|xo
 Hôtel Restaurant les Sources de la Nive|h|2|25|QUARTIER BéHéROBIE|64220|||
 Artzain Etxea|mh||||64220||1di|uj|o
 Gite d'Étape|ah||||64220||1kr|sq|o
 Sources de la Nive|h|2|||64220||1ar|t8|o
 Gite Kaskoleta|ch||||64220||1hd|11o|mo
+Hôtel Andreinia|h|3||35 chemin de Lexardoi|64220||1ls|qv||dt
+La Cabane perchée|mh|||Hôtel Andreinia|64220||1kl|sq||dt
+Restaurant Andreinia|h|||Le Bourg|64220||1kl|sr||dt

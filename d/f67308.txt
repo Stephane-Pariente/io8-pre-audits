@@ -1,3 +1,6 @@
 @f67308|48.8|8.0|fr|Munchhausen
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Oben Am Damm|cp|1||80 rue du Rhin|67470||xg|15d|m
 Camping au Rhin et à la Sauer|cp|1||2 rue de l'étang|67470||ws|16y|m
+Camping au Rhin et à la Sauer|cp|1||2 rue de l'étang|67470||x5|17g||dt
+Gîte d'accueil Au Pays Rhénan|ac|1||75 rue du Rhin|67470||x6|179||dt

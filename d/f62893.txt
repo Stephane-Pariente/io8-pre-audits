@@ -1,9 +1,10 @@
 @f62893|50.6|1.5|fr|Wimereux
-Hôtel Villa des 2 Caps|h|3|28|12 rue Carnot|62930||1ay|uz
-Hôtel Saint Jean|h|3|24|1 RUE GEORGES ROMAIN|62930||1bd|v3
-Hôtel du Centre|h|3|20|78 rue Carnot|62930||1af|uw
-Hôtel Atlantic|h|4|18|6 rue de Notre Dame|62930||1an|tq
-Hôtel le Speranza|h|2|8|43 rue du général de gaulle|62930||1as|tq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Villa des 2 Caps|h|3|28|12 rue Carnot|62930||1ay|uz|
+Hôtel Saint Jean|h|3|24|1 RUE GEORGES ROMAIN|62930||1bd|v3|
+Hôtel du Centre|h|3|20|78 rue Carnot|62930||1af|uw|
+Hôtel Atlantic|h|4|18|6 rue de Notre Dame|62930||1an|tq|
+Hôtel le Speranza|h|2|8|43 rue du général de gaulle|62930||1as|tq|
 Le Spérenza|h|2|8||62930||1ar|tq|o
 Hôtel des Arts|h||7||62930||19q|u5|o
 Villa Trémail - Chambres d'Hôtes|mh||5|Boulevard Alfred Thiriez 1|62930||1a2|tn|o
@@ -12,18 +13,28 @@ Chambres d'hôtes Villa Maëlou|mh||3|Rue Carnot 114|62930||1a1|ug|o
 Chambres d'hôtes Villa Providence|mh||3|Rue Dechesne 2|62930||19j|tu|o
 Villa "La Caravelle"|mh||3|Rue Notre-Dame 3|62930||1ao|tt|o
 Chambres d'hôtes L'Inattendu|mh||2|Rue Jean Moulin 57|62930||1d8|w3|o
-Chambres d'hôtes La Maison de Marie|mh||2|Rue René Cassin 95|62930||1d8|wq|o
+Chambres d'hôtes La Maison de Marie|ap|3|2|Rue René Cassin 95|62930||1d8|wq|o
 Chambre d'hôtes Villa Brise-Vent|mh||1|Rue Calmette 14|62930||1by|u3|o
 Chambres d'hôtes L'Alidade|mh|||Rue Pierre-André Wimet 1|62930||1bg|uq|o
 Gîte de la ronville|mh|||Route de la Ronville|62930||1gb|11b|o
 La Goélette|mh|||Promenade Michel Harriot|62930||1az|tp|o
-Le 1908|mh|||Rue Léon Fayolle 12|62930||1b3|ts|o
-Les Mini Lofts de Paul et Virginie|h||||62930||1ao|ug|o
+Le 1908|ap|||Rue Léon Fayolle 12|62930||1b3|ts|o
+Les Mini Lofts de Paul et Virginie|ap||||62930||1ao|ug|o
 Villa Manon|mh|||Quai Hazebrouck 18|62930||1be|uf|o
 Camping Municipal l'Olympic|cp|3||49 rue de la Libération|62930||18u|ty|m
 Camping l'Été Indien|cp|4||Hameau du honvault|62930||184|vc|m
 Gîte La Pointe aux Oies|ch|||Chemin des Oies 6|62930||1ff|vy|mo
 Gîte de la crèche|ch|||Hameau de Terlincthum 9|62930||14u|th|mo
 Gîtes de la Mer Sarl|ch|||Chemin des Oies 21|62930||1g0|xi|mo
-Le Chalet Théodore|ch|||Rue Calmette 3|62930||1bt|tr|mo
+Le Chalet Théodore|ch|2||Rue Calmette 3|62930||1bt|tr|mo
 Résidence Les Dunes Du Golf|ch|||Rue Saint-Exupéry 1|62930||1ex|ui|mo
+Hôtel de Wimereux|h|3||78 rue Carnot|62930||1ae|uu||dt
+Domaine de la Ronville|mh|2||route de la Ronville|62930||1f8|11e||dt
+Camping de l'été indien|cp|4||Hameau de Honvault|62930||16q|tp||dt
+Hôtel L'Atlantic|h|4||Digue de mer 6 rue Notre Dame|62930||1bf|tp||dt
+Camping Le Napoléon|cp|||Départementale 940 Lieu dit le moulin wibert|62930||1c2|v0||dt
+VILLA LES VOILES|mh|||28 rue de la Libération|62930||196|u3||dt
+Restaurant Le Carnot|h|||12 Rue Carnot|62930||1ay|uy||dt
+VILLA LES PALMIERS|mh|||128 rue Carnot|62930||19o|tx||dt
+Les Nymphéas|mh|||15 rue Guynemer|62930||1dr|v6||dt
+Kyprys - Villa 1930 - Wimereux|mh|||114 rue Carnot|62930||1a1|uf||dt

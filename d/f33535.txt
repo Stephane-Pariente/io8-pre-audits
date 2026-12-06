@@ -1,3 +1,5 @@
 @f33535|44.7|-0.6|fr|Tresses
-Hôtel B&B Bordeaux Est|h|3|66|6 allée Fenelon|33370||133|u3
-Hôtel Logis Bordeaux Est Corintel|h|3|32|14 Avenue Du Périgord|33370||19v|10l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Bordeaux Est|h|3|66|6 allée Fenelon|33370||133|u3|
+Hôtel Logis Bordeaux Est Corintel|h|3|32|14 Avenue Du Périgord|33370||19v|10l|
+Domaine de Lapeyre|mh|||14 Chemin de Lapeyre|33370||17s|11h||dt

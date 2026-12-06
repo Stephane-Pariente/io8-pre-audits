@@ -1,22 +1,23 @@
 @f10387|48.1|3.9|fr|Troyes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Kosy Appart'hotels City And Park|rt|2|110|16 Avenue Chomedey de Maisonneuve|10000||1kg|1cd
-OKKO Hotels Troyes Centre|h|4|106|14 Bd Carnot|10000||1im|1a8
-Hôtel ibis Styles Troyes Centre|h|3|77|Rue Camille Claudel|10000||1hl|1e9
+OKKO Hotels Troyes Centre|h|4|106|14 Bd Carnot|10000||1im|1a8|
+Hôtel ibis Styles Troyes Centre|h|3|77|Rue Camille Claudel|10000||1hl|1e9|
 Hôtel ibis Troyes Centre|h|3|77|Rue Camille Claudel|10000||1hl|1e9
-Hôtel Kyriad Troyes Centre|h|3|77|44 avenue Chomedey de Maisonneuve|10000||1l0|1br
-Hôtel Mercure Troyes Centre|h|4|71|11 rue des Bas Trévois|10000||1hm|1dt
-B&B Hotel Troyes Centre|h|2|59|51 boulevard du Quatorze Juillet|10000||1ho|1cw
+Hôtel Kyriad Troyes Centre|h|3|77|44 avenue Chomedey de Maisonneuve|10000||1l0|1br|
+Hôtel Mercure Troyes Centre|h|4|71|11 rue des Bas Trévois|10000||1hm|1dt|
+B&B Hotel Troyes Centre|h|2|59|51 boulevard du Quatorze Juillet|10000||1ho|1cw|
 La Licorne Hotel & Spa Troyes MGallery|h|5|54|20 bis Quai Dampierre|10000||1jd|1d7
-Royal Hôtel|h|3|42|22 Boulevard Carnot|10000||1if|1ad
-Best Western Hôtel de la Poste|h|4|32|35 rue Emile Zola|10000||1ip|1cv
-Hôtel de la Gare Troyes Centre|h|3|30|8 boulevard Carnot|10000||1io|1a7
-Brit Hôtel les Comtes de Champagne|h|2|25|54/56 rue de la Monnaie|10000||1i9|1b8
-Hôtel de Troyes|h|2|23|168 avenue du Général Leclerc|10000||1lq|17k
-Hôtel du Cirque Troyes|h|2|23|5 BIS RUE DE PREIZE|10000||1jt|1cf
-Hôtel Relais Saint Jean|h|4|23|51 rue Paillot de Montabert|10000||1io|1c5
+Royal Hôtel|h|3|42|22 Boulevard Carnot|10000||1if|1ad|
+Best Western Hôtel de la Poste|h|4|32|35 rue Emile Zola|10000||1ip|1cv|
+Hôtel de la Gare Troyes Centre|h|3|30|8 boulevard Carnot|10000||1io|1a7|
+Brit Hôtel les Comtes de Champagne|h|2|25|54/56 rue de la Monnaie|10000||1i9|1b8|
+Hôtel de Troyes|h|2|23|168 avenue du Général Leclerc|10000||1lq|17k|
+Hôtel du Cirque Troyes|h|2|23|5 BIS RUE DE PREIZE|10000||1jt|1cf|
+Hôtel Relais Saint Jean|h|4|23|51 rue Paillot de Montabert|10000||1io|1c5|
 Hôtel le Splendid|h|2|15|44 boulevard Carnot|10000||1i9|1ag
-Hôtel le Champ des Oiseaux|h|4|12|20 rue Linard Gonthier|10000||1jg|1ei
-Hôtel la Maison de Rhodes|h|5|11|18 rue Linard Gonthier|10000||1jf|1eh
+Hôtel le Champ des Oiseaux|h|4|12|20 rue Linard Gonthier|10000||1jg|1ei|
+Hôtel la Maison de Rhodes|h|5|11|18 rue Linard Gonthier|10000||1jf|1eh|
 Arlequin|h|2|28|Rue de Turenne 50|10000||1hs|1c3|o
 B&B Hôtel|h|2|4|Rue Voltaire 8|10000||1i6|1a5|o
 Foyer La Salle|ah||||10000||1ix|1e9|o
@@ -24,6 +25,16 @@ Le Clos Guivet|h|||Rue Joseph Alexandre Guivet 7|10000||1hv|1bg|o
 Le Vieux Troyes|mh||||10000||1j7|1d1|o
 Zenao Aparthotel|h||||10000||1kt|1dx|o
 Gîte de l'Arquebuse|ap|3||Rue de la Planche Clément 43|10000||1ig|1ev|mo
-La Demeure De Charme|ap|||Rue de la Mission 8|10000||1gg|1cu|mo
+La Demeure De Charme|ap|3||Rue de la Mission 8|10000||1gg|1cu|mo
 Le Zadig|ch|2||Rue Voltaire 8|10000||1i7|1ab|mo
 Studio Deschainets|ap|||Rue Jaillant Deschainets 50|10000||1i9|1ax|mo
+Kosy appart'hôtels Troyes - Résidence City and Park|vv|2||16 avenue Chomedey de Maisonneuve|10000||1k3|1cl||dt
+La Licorne Hôtel &amp; Spa|h|5||20 bis quai Dampierre|10000||1ji|1cz||dt
+Halt'Louis Brisson|mh|||12 rue des Terrasses|10000||1h4|1d9||dt
+Zenao Appart'hôtel Troyes|vv|3||1 Cours Jacquin|10000||1ko|1dz||dt
+La Cabane de Troyes|mh|||88 rue Edmond Fariat|10000||1gk|1k3||dt
+La Maison de Reina|mh|||22 rue de la Paix|10000||1k1|1b3||dt
+La Maison M|mh|||3 Quai La Fontaine|10000||1ir|1ed||dt
+Smart Appart Troyes|vv|||47 rue Louis Mony|10000||1jc|1c6||dt
+Centre Sportif de l'Aube|ac|||5 rue Marie Curie|10000||1bk|1cl||dt
+Kosy appart'hôtels Troyes - Résidence Equalis|vv|||26 avenue Anatole France|10000||1fg|1ca||dt

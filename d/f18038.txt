@@ -1,2 +1,4 @@
 @f18038|46.6|2.3|fr|Bruère-Allichamps
-Hôtel les Tilleuls|h|3|13|45 ROUTE DE NOIRLAC|18200||199|100
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Tilleuls|h|3|13|45 ROUTE DE NOIRLAC|18200||199|100|
+Chambre d'hôtes Noirlac B&B|mh|||Lieu dit Noirlac|18200||14m|189||dt

@@ -1,5 +1,6 @@
 @f37024|47.1|0.1|fr|Benais
-Hôtel Château Royal de Benays|h|4|8|2 Rue Du Château|37140||1i4|vm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château Royal de Benays|h|4|8|2 Rue Du Château|37140||1i4|vm|
 La Sourderie|mh||3||37140||1l9|zv|o
 Le Clos du Coteau|mh||3||37140||1iz|uw|o
 Aux Quatre Vents|ch|3|3||37140||1lp|rk|mo

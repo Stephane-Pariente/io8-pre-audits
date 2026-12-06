@@ -1,3 +1,4 @@
 @f45238|47.4|2.6|fr|Ousson-sur-Loire
-Hôtel Restaurant le Clos du Vigneron|h|2|11|106 GRANDE RUE|45250||1ie|1hm
-Gites de la Ferme du Buisson|mh|||Route d'Ousson|45240||1lc|18q|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Clos du Vigneron|h|2|11|106 GRANDE RUE|45250||1ie|1hm|
+Gites de la Ferme du Buisson|ap|1||Route d'Ousson|45240||1lc|18q|o

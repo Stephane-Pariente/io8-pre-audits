@@ -1,18 +1,19 @@
 @f58194|46.8|3.0|fr|Nevers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercure Nevers Pont de Loire|h|4|59|Quai de Medine|58000||1fl|19y
 Hôtel ibis Nevers|h|3|56|3 rue du Plateau de la Bonne Dame|58000||1ea|182
-Hôtel Kyriad Nevers Centre|h|3|55|35 boulevard Victor Hugo|58000||1ix|16q
+Hôtel Kyriad Nevers Centre|h|3|55|35 boulevard Victor Hugo|58000||1ix|16q|
 Hôtel The Originals City Nevers Centre Gare|h|3|45|5 rue du chemin de fer|58000||1g0|161
 Résidence Zenao Appartements Nevers|rt|3|41|6 B RUE DES RENARDATS|58000||1if|1a8
-Best Western Hôtel de Diane|h|3|29|38 rue du midi|58000||1g7|16r
-Hôtel Villa du Parc|h|2|26|16 ter et 18 rue de Lourdes|58000||1h8|16z
+Best Western Hôtel de Diane|h|3|29|38 rue du midi|58000||1g7|16r|
+Hôtel Villa du Parc|h|2|26|16 ter et 18 rue de Lourdes|58000||1h8|16z|
 Hôtel de Clèves|h|2|19|8 rue Saint-Didier|58000||1g7|176
-Hôtel Clos Sainte-Marie|h|3|17|25 rue du Petit Mouësse|58000||1gn|1b0
+Hôtel Clos Sainte-Marie|h|3|17|25 rue du Petit Mouësse|58000||1gn|1b0|
 Hôtel Beausejour|h|1|16|5 bis rue Saint Gildard|58000||1h5|15u
 Hôtel de Verdun|h|2|16|4 rue de Lourdes|58000||1h7|17k
-Hôtel au Relais Nivernais|h|3|14|85 faubourg du grand mouësse|58000||1gp|1ds
+Hôtel au Relais Nivernais|h|3|14|85 faubourg du grand mouësse|58000||1gp|1ds|
 Café Vélo|mh||3|Place Mossé 7-8|58000||1fg|17n|o
-Brit Hôtel|h||||58000||1g1|162|o
+Brit Hôtel|h|3|||58000||1g1|162|o
 Côté Parc Côté Jardin|mh|||Rue Jeanne d'Arc 24|58000||1h0|16g|o
 Hotel Thermidor|h||||58000||1g9|163|o
 Hôtel La Folie|h||||58000||1c6|10i|o
@@ -22,3 +23,15 @@ Le Cadran des Chauvelles|mh||||58000||1j2|17s|o
 Camping de Nevers|cp|3||Rue de la Jonction|58000||1ei|197|m
 Gîte Saint-Michel|ch||||58000||1hj|15u|mo
 Maison d'hôtes (nom non renseigné)|mh||||58000||1ho|19p|mo
+Camping de Nevers - Onlycamp|cp|3||Rue de la Jonction|58000||1eq|18i||dt
+Hôtel Ibis|h|3||3, Rue du Plateau de la Bonne Dame RN7|58000||1ec|18j||dt
+Hôtel de Clèves|h|2||8 Rue Saint-Didier|58000||1gb|17g||dt
+Hôtel des Ducs|h|2||4 Rue de Lourdes|58000||1h9|17j||dt
+Le Béthel|h|1||5 Bis Rue Saint-Gildard|58000||1h5|15u||dt
+Hôtel Mercure Pont de Loire|h|4||Quai de Médine|58000||1fg|18f||dt
+Bonjour Guesthouse|mh|||6 avenue Marceau|58000||1hb|183||dt
+Au Noeud Vert|mh|||49 Rue de Nievre|58000||1gt|19q||dt
+La Chambre d'Hôte d'Elo|mh|||16 Boulevard Jérôme Trésaguet|58000||1jl|166||dt
+Sanctuaire de Bernadette Soubirous|h|||34 Rue Saint Gildard|58000||1ha|167||dt
+Ô Calme des Ducs de Nevers|mh|||20 Bis Rue du Petit Mouësse|58000||1gn|1b7||dt
+Les chambres du Clos Ligérien|mh|||1 rue du plateau de la bonne dame|58000||1ef|18a||dt

@@ -1,7 +1,9 @@
 @f69244|45.6|4.6|fr|Tassin-la-Demi-Lune
-Prime Hotel Campanile Lyon Tassin|h|3|105|12 Rue de Montribloud|69160||1bd|1h1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Prime Hotel Campanile Lyon Tassin|h|3|105|12 Rue de Montribloud|69160||1bd|1h1|
 Hôtel Holiday Inn Lyon-Vaise|h|4|104|13d Avenue Victor Hugo|69160||1af|1fe
-Hôtel B&B Lyon Ouest Tassin|h|2|102|5 avenue Victor Hugo|69160||1c2|1hd
-Hôtel Première Classe Lyon Ouest Tassin|h|1|87|12 RUE DE MONTRIBLOUD|69160||1bd|1h1
+Hôtel B&B Lyon Ouest Tassin|h|2|102|5 avenue Victor Hugo|69160||1c2|1hd|
+Hôtel Première Classe Lyon Ouest Tassin|h|1|87|12 RUE DE MONTRIBLOUD|69160||1bd|1h1|
 L'Orangerie|mh||4||69160||1b2|17m|o
 Residhotel|h||||69160||1bv|1ha|o
+Holiday Inn Lyon - Vaise|h|4||13 D avenue Victor Hugo|69160||1bs|1h0||dt

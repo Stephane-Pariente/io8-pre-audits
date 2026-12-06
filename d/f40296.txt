@@ -1,8 +1,9 @@
 @f40296|43.5|-1.6|fr|Seignosse
-Hôtel 70 Hectares... & l'Océan|h|4|32|901 avenue du Belvédère|40510||1gz|1h9
-Hôtel la Côte d'Argent|h|2|7|1 Avenue du tuc dous brocs|40510||1gm|1ql
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel 70 Hectares... & l'Océan|h|4|32|901 avenue du Belvédère|40510||1gz|1h9|
+Hôtel la Côte d'Argent|h|2|7|1 Avenue du tuc dous brocs|40510||1gm|1ql|
 Hôtel Villa de l'Étang Blanc|h|3|7|Route de l'Étang Blanc|40510||1jg|1ry
-Secret Wave Surfcamp|h||5||40510||1fl|1b8|o
+Secret Wave Surfcamp|ah||5||40510||1fl|1b8|o
 Belambra Club|h||||40510||1hn|19e|o
 Le Habre|mh||||40510||1gv|1v3|o
 Natural Surf House|mh||||40510||1my|1bl|o
@@ -16,3 +17,15 @@ Village de Vacances Atscaf Seignosse|vv|1||Avenue des Bourdaines|40510||1j1|19k|
 Village de Vacances Belambra Clubs les Estagnots|vv|3||AVENUE DU PERRON|40510||1gr|1aa|m
 Village de Vacances Cap Océan Seignosse|vv|3||7 avenue Jean Moulin|40510||1fn|1ay|m
 Village de Vacances les Deux Étangs|vv|4||1379 route de l'Étang Blanc|40510||1ju|1r7|m
+Hôtel Villa de l'Etang Blanc|h|3||2265 route de l'Etang Blanc D432|40510||1k2|1u6||dt
+Hôtel de plein air Les Maritimes|cp|4||D 79 2338 route de Vieux Boucau|40510||1q5|1fq||dt
+BonjourSauvage Seignosse|cp|3||1379 route de l'Etang Blanc|40510||1ju|1r2||dt
+Belambra Club Les Estagnots|vv|3||Avenue du Penon|40510||1h0|194||dt
+Naturéo Éco-Resort|cp|5||Avenue des Tucs|40510||1hy|1bb||dt
+L'Etang Blanc Vacances André Trigano|cp|3||2 route Louis de Bourmont|40510||1l7|1qj||dt
+Domaine de l'Agréou Vacances Bleues|cp|||Avenue Chambrelent|40510||1ms|1bc||dt
+Surf Camp Mandago Surf Home|ac|||7 Rue Maryse Bastie|40510||1gk|1rq||dt
+Ocean Shelter|mh|||196 route de Vieux Boucau|40510||1tc|1fr||dt
+L'Orée de la Forêt|mh|||536 impasse des Tonnes|40510||1hp|1tx||dt
+Cocooning Tipi|mh|||2 Route Louis de Bourmont Camping L'Étang Blanc Vacances André Trigano|40510||1l9|1qc||dt
+Laguillotte|mh|||2036 Route de l'Étang Blanc|40510||1jv|1to||dt

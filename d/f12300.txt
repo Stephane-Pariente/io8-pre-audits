@@ -1,5 +1,24 @@
 @f12300|44.2|1.9|fr|Villefranche-de-Rouergue
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Balladins Villefranche de Rouergue|h|3|41|3 avenue de Toulouse|12200||11t|sl
-Hôtel les Fleurines|h|3|28|17 boulevard Haute Guyenne|12200||16s|125
+Hôtel les Fleurines|h|3|28|17 boulevard Haute Guyenne|12200||16s|125|
 Hôtel le Relais de Farrou|h|4|25|Farrou|12200||1cd|12j
 Camping du Rouergue|cp|3||Avenue de la Libération|12200||12x|ym|m
+Le Relais De Farrou|h|4||34 Farrou|12200||1f2|13b||dt
+La Maison de Siloé|mh|||7 Rue Mailhes|12200||16a|114||dt
+Camping du Rouergue - Onlycamp|cp|3||Avenue de la libération Le Teulel|12200||13i|z1||dt
+Gîte d'étape de la Gasse|ac|||45 route de la Gasse|12200||143|14t||dt
+Brit Hotel Confort|h|3||Avenue de Toulouse 339 rue Adolphe Bach|12200||18w|10t||dt
+Gites et Chambres du Sénéchal : Chambre Les Pénitents|mh|||31 Chemin du Sénéchal|12200||15u|ye||dt
+La van-life en Aveyron avec la petite vadrouille|cp|||17 boulevard de Haute Guyenne|12200||16r|124||dt
+Centre de vacances F.O.L. Domaine de Laurière|vv|||623 route de Laurière Route de Montauban|12200||174|r6||dt
+Le Clos du Mûrier|mh|||136 chemin de l'Albenque|12200||147|r3||dt
+La Renardiere|mh|||642 Route de Garrials|12200||zj|x3||dt
+Le Rescoundut|mh|||18 chemin du Rescoundut|12200||18b|v1||dt
+Auberge de la Poste - Chambre d'hôtes|mh|||45 rue du Général Prestat 45 Rue du Général Prestat|12200||16j|11i||dt
+Chambres et Table d'hôtes du Calvaire|mh|||Le Calvaire 31 Côte du calvaire|12200||15j|15u||dt
+La Maison des Cassiers|h|||23 rue Saint Jacques|12200||16n|125||dt
+De rêves en chemins|mh|||25 route de la Gasse|12200||14p|14s||dt
+Chambre d'hôtes de Mme Lambert Chantal|mh|||71 côte du Mas de Bonnet|12200||16d|yd||dt
+Chambre d'hôtes de Mme Maurand|mh|||89 avenue de la Libération|12200||124|yk||dt
+Chambre d'hôtes des Garrials|mh|||27, route de Garrials|12200||ze|xq||dt

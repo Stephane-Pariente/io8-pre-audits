@@ -1,5 +1,8 @@
 @f26353|44.5|4.6|fr|Les Tourrettes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Montélimar les Tourrettes|h|1|71|ZA hôtelière|26740|||
 Hôtel B&B Montélimar|h|2|70|650 rue de Berianne|26740||19z|1i5
 Hôtel Campanile Montélimar les Tourrettes|h|3|40|695 rue de berianne|26740||19z|1i5
 B&B Hôtel|h|||Rue de Bérianne 650|26740||1ag|1i8|o
+Hôtel Première Classe Montélimar Nord|h|1||675 rue de Bérianne|26740||19u|1i1||dt
+Hôtel-Restaurant Campanile Montélimar Nord - Les Tourrettes|h|3||695 rue de Bérianne Zone hôtelière commerciale et tertiaire|26740||1ac|1hs||dt

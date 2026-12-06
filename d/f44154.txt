@@ -1,9 +1,10 @@
 @f44154|47.1|-2.3|fr|Saint-Brevin-les-Pins
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Spa du Béryl|h|3|99|55 Boulevard de l'Océan|44250||zw|yc
-Résidence Odalys le Domaine de l'Océan|rt|3|58|Chemin de la Bridelais|44250||111|zg
-Hôtel l'Estuaire|h|2|30|9 rue du Lieutenant Maurice Legris|44250||12r|13u
-Hôtel le Petit Trianon|h|2|18|239 avenue de Mindin|44250||15f|11f
-Hôtel la Villa Rose Marie|h|2|6|1 allée des embruns|44250||zs|yt
+Résidence Odalys le Domaine de l'Océan|rt|3|58|Chemin de la Bridelais|44250||111|zg|
+Hôtel l'Estuaire|h|2|30|9 rue du Lieutenant Maurice Legris|44250||12r|13u|
+Hôtel le Petit Trianon|h|2|18|239 avenue de Mindin|44250||15f|11f|
+Hôtel la Villa Rose Marie|h|2|6|1 allée des embruns|44250||zs|yt|
 La Mamora|mh||4|Chemin des Gatinais 8|44250||16c|18n|o
 Camping de Mindin|cp|3||32 avenue du Bois|44250||19q|10e|m
 Camping la Dune de Jade|cp|4||110 avenue du Maréchal Foch|44250||12b|100|m
@@ -11,4 +12,13 @@ Camping le Fief|cp|5||57 chemin du Fief|44250||11g|10v|m
 Camping le Pas du Gû|cp|1||28 chemin du Pas du Gû|44250||xa|14o|m
 Camping les Pierres Couchées|cp|4||Avenue des Pierres Couchées|44250||t7|14s|m
 Camping les Rochelets|cp|4||Chemin des Grandes Rivières|44250||vs|14k|m
-L'Olivier|ch||||44250||13s|10z|mo
+L'Olivier|ch|2|||44250||13s|10z|mo
+SIBLU LES PIERRES COUCHÉES|cp|4||Avenue des Pierres Couchées|44250||t7|15e||dt
+LE DÉBARCADÈRE|h|||Place Bougainville|44250||1an|10q||dt
+HÔTEL SPA CASINO DE SAINT-BREVIN|h|3||55 Boulevard de l'Océan|44250||zy|ye||dt
+SANDAYA LE FIEF|cp|5||57 Chemin du Fief|44250||11j|110||dt
+FLEUR DE SEL|mh|||4 Avenue de Vila|44250||182|107||dt
+BREVOCEAN|mh|||5 Allée des Pensées|44250||z4|127||dt
+AIRE DE CAMPING LE BRIORD|cp|||Chemin de Briord|44250||14y|14l||dt
+LES RÉSIDENTIELS|vv|||Allée Jean-Claude Brialy|44250||15y|12j||dt
+CENTRE D'HÉBERGEMENT ET DE LOISIRS VINCENT PURKART & JACQUES SECRÉTIN|ac|||14 avenue de la Guerche|44250||13e|12i||dt

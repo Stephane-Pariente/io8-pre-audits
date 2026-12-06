@@ -1,4 +1,8 @@
 @f48104|44.5|2.9|fr|Nasbinals
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Randonnée|h|3|18|Route de la rosée|48260||19v|14q
 Hôtel le Bastide|h|3|16|ROUTE DE MARVEJOLS|48260||182|173
 Hôtel la Route d'Argent|h|2|9|Le Village|48260||14l|14m
+HÔTEL LA RANDONNÉE ***|h|3||Route de la Rosée du Matin|48260||1bi|14s||dt
+HÔTEL-RESTAURANT LA ROUTE D'ARGENT|h|2||rue Principale|48260||196|14e||dt
+HÔTEL LE BASTIDE ***|h|3||20 route de Marvejols|48260||181|16e||dt

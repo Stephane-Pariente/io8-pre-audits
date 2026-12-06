@@ -1,4 +1,9 @@
 @f45254|47.5|2.5|fr|Poilly-lez-Gien
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Villa Hotel|h|2|24|2 rue des Grives|45500||1a0|v3
 Camping Domaine les Bois du Bardelet|cp|5||Le Petit Bardelet|45500||15f|um|m
 Camping Touristique de Gien|cp|3||1 rue des Iris|45500||1ek|ya|m
+Villa Hôtel|h|2||2 rue des Grives|45500||1a8|up||dt
+Domaine Les Bois du Bardelet|cp|5||Lieu-dit Le Petit Bardelet|45500||138|vy||dt
+Roulottes Insolites des bords de Loire|ac|||Rue des Iris Camping Touristique de Gien|45500||1ep|y7||dt
+Tente le Nid Insolite des bords de Loire|ac|||Rue des Iris Camping Touristique de Gien|45500||1ep|y7||dt

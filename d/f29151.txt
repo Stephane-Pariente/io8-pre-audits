@@ -1,11 +1,20 @@
 @f29151|48.4|-4.0|fr|Morlaix
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de l' Europe|h|3|58|1 rue d'aiguillon|29600||1dc|1bw
-Hôtel ibis Budget Morlaix|h|2|52|400 RUE CAROLINE AIGLE|29600||1ij|1fb
+Hôtel ibis Budget Morlaix|h|2|52|400 RUE CAROLINE AIGLE|29600||1ij|1fb|
 Hôtel l'Albatros|h|3|42|Coat Menguy|29600||1iu|1gn
 Hôtel Fontaine|h|2|38|7 rue Jean-Francois Périou, La Boissière|29600||1hs|1en
-Hôtel du Port|h|2|25|3 quai du léon|29600||1el|1ac
+Hôtel du Port|h|2|25|3 quai du léon|29600||1el|1ac|
 Hôtel de la Gare|h|1|9|25 place Saint-Martin|29600||1d1|1ap
 Appart'Hotel de la Mairie|ap||||29600||1dc|1bj|o
 Duc de Bretagne Luxury Apparthotel|ap|4||Rampe Saint-Melaine 3|29600||1dl|1bl|o
 Ty Pierre chambres d'hôtes|mh||||29600||1d9|1c8|o
 Gîtes de Charme Coat Amour|ch||||29600||1cs|1g3|mo
+Grand Hôtel de l'Europe|h|3||1 rue d'Aiguillon|29600||1fv|1am||dt
+La Passerelle|mh|||12 Bis Rue Albert Le Grand|29600||1dp|1a2||dt
+Chambre d'Hôtes Ti Gwenn|mh|||9 Rue Général Tromelin|29600||1gb|19g||dt
+Ty Namonaki|mh|||2 Venelle aux Pipes|29600||1e6|19u||dt
+Chambres d'hôtes de la Boissière|mh|||29 avenue de Truro|29600||1g4|1d0||dt
+HELOCAR|mh|||36 Rue des Brebis|29600||1c1|1cl||dt
+Maison Avel Glaz|mh|||12 Rue de Pors Land|29600||1ms|18n||dt
+La Maison Serrurier - Chambres d'Hôtes|mh|||48 Rue de Brest|29600||1cn|1b7||dt

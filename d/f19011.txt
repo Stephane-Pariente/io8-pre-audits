@@ -1,2 +1,5 @@
 @f19011|45.2|1.2|fr|Arnac-Pompadour
-Parc Hôtel Pompadour|h|3|15|1 place du Vieux Lavoir|19230||1j6|1et
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Parc Hôtel Pompadour|h|3|15|1 place du Vieux Lavoir|19230||1j6|1et|
+Chambre d'hôtes Mme Ragu|mh|||6 Rue d'Arnac|19230||1j9|1e8||dt
+Hôtel Auberge de la Marquise|h|||4 avenue des Ecuyers|19230||1i7|1fs||dt

@@ -1,5 +1,8 @@
 @f07023|44.4|4.2|fr|Balazuc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château de Balazuc|mh||||07120||uj|1bq|o
 Camping le Retourtier|cp|3||Lieu-Dit le Retourtier|07120||tu|1eq|m
 Camping le Servière|cp|2||Servière|07120||v4|1di|m
 Le Frigoulet|ch||||07120||te|1ci|mo
+Camping le Servière|cp|2||373 chemin de Servières|07120||v8|1ct||dt
+Village de gîtes Le Frigoulet|ac|||110 impasse du frigoulet 07120 Balazuc|07120||t5|1ai||dt

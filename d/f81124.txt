@@ -1,4 +1,7 @@
 @f81124|43.6|2.5|fr|Lacaune
-Hôtel le Relais de Fusies|h|3|30|2 rue République|81230||tq|1hc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais de Fusies|h|3|30|2 rue République|81230||tq|1hc|
 À la Maison|h|2|||81230||th|1gy|o
 Camping des Sources Chaudes|cp|4||Domaine de Saint-Michel|81230||||m
+Camping des Sources Chaudes|cp|4||Domaine de Saint Michel|81230||ug|1ln||dt
+Château de Calmels|ac|||. Château de Calmels|81230||ud|1hr||dt

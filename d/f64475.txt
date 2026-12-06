@@ -1,5 +1,10 @@
 @f64475|42.8|-1.0|fr|Sainte-Engrâce
-Ainerak|mh||3|Maison Jaureguia, Bourg|64560||1iq|1cx|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Ainerak|ap|3|3|Maison Jaureguia, Bourg|64560||1iq|1cx|o
 La cascade|ah||||64560||1j6|189|o
 Accoce|ch||||64560||1nm|166|mo
 Camping Ibarra|cp|2||3030 route de St Engrace|64560||1o9|12m|m
+Camping Ibarra|cp|2||3030 route de Sainte-Engrâce|64560||1is|1d0||dt
+Chambres Elichalt|mh|||Maison Elichalt|64560||1ie|1gp||dt
+Gîte BERRIEX|ac||||64560||1ij|1ie||dt
+Gîte de groupe Burguburu|ac||||64560||1ie|1gs||dt

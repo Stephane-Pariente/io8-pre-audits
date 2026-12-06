@@ -1,8 +1,14 @@
 @f63178|45.4|3.1|fr|Issoire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Issoire|h|2|75|4 rue du Docteur Bienfait|63500||16m|1bt
 Ace Hôtel Issoire|h|3|54|RUE DU DOCTEUR BIENFAIT|63500||16m|1bt
 Hôtel le Pariou|h|3|54|18 boulevard John Kennedy|63500|||
 Hôtel ibis Issoire|h|3|50|Rue jean bigot|63500||15c|1a0
-Hôtel Campanile Clermont-Ferrand Sud Issoire|h|3|43|Rue Robert Schuman|63500||16e|19t
+Hôtel Campanile Clermont-Ferrand Sud Issoire|h|3|43|Rue Robert Schuman|63500||16e|19t|
 Camping Municipal du Mas|cp|3||Rue du docteur Bienfait|63500||16m|1bt|m
 Le Clos du Grand Mas|ch||||63500||15t|1bq|mo
+Ibis budget|h|2||4 avenue du docteur Bienfait|63500||162|1b6||dt
+Ace hôtel|h|3||2 avenue du Docteur Bienfait|63500||165|1bb||dt
+Ibis|h|3||Rue Jean Bigot|63500||152|1ao||dt
+Hôtel Le Pariou|h|3||18 avenue John Fitzgerald Kennedy|63500||15c|15q||dt
+Camping municipal du Mas|cp|3||14 avenue du Docteur Bienfait|63500||15y|1ch||dt

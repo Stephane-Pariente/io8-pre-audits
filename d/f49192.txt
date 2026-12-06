@@ -1,4 +1,5 @@
 @f49192|46.8|-0.9|fr|Maulévrier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Restaurant Gastronomique Le Stofflet|ah|||Place du Château Colbert|49360||1lb|16h|o
 Camping les Logis de l'Oumois|cp|2||L'oumois|49360||1jd|131|m
 Chalet (nom non renseigné)|ch||||49360||1jg|13j|mo
@@ -6,3 +7,4 @@ Chalet (nom non renseigné)|ch||||49360||1j8|138|mo
 Chalet (nom non renseigné)|ch||||49360||1j3|138|mo
 Chalet (nom non renseigné)|ch||||49360||1j4|13d|mo
 Chalet (nom non renseigné)|ch||||49360||1j0|13i|mo
+Château Colbert|h|||1 ter Place du Château|49360||1lb|16h||dt

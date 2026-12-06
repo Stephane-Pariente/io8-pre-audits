@@ -1,7 +1,10 @@
 @f58205|47.0|3.8|fr|Ouroux-en-Morvan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Lion d'Or|h|2|9|6 rue du Marché|58230||1fn|147
-Ambiance Morvan|mh||5|3|58230||1fk|14n|o
-Gite de groupe de la Loutière|ah||||58230||1fg|14u|o
+Ambiance Morvan|cp||5|3|58230||1fk|14n|o
+Gite de groupe de la Loutière|ac||||58230||1fg|14u|o
 Gites de France Bartelse|mh||||58230||1ac|14f|o
 La Poirotine|mh|||390|58230||187|1e9|o
 Camping les Genêts du Morvan|cp|3||2 route des genêts|58230||1ge|12n|m
+Hôtel Le Lion d'Or|h|2||6, Rue du Marché|58230||1fg|14s||dt
+Chambre d'hôtes Savaul'détour|mh|||1 place de l'école Savault|58230||1nx|1cl||dt

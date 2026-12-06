@@ -1,14 +1,17 @@
 @f44026|47.1|-1.6|fr|Carquefou
-Résidence Appart'city Nantes Carquefou|rt|3|109|7 bis rue de l'hôtellerie|44470||1az|w7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Appart'city Nantes Carquefou|rt|3|109|7 bis rue de l'hôtellerie|44470||1az|w7|
 Hôtel Maubreuil Seminaires|h|3|102|12 allée de Maubreuil|44470||1is|11z
 Résidence Westotel Life Nantes Carquefou|rt|4|99|1 allée de Maubreuil|44470||1hm|104
-Hôtel Novotel Nantes Carquefou|h|4|92|4 allée des Sapins|44470||1f2|147
+Hôtel Novotel Nantes Carquefou|h|4|92|4 allée des Sapins|44470||1f2|147|
 Résidence Cap West Carquefou Belle Étoile 1|rt|1|63|5 bis rue Antarès|44470||1f6|150
-Hôtel The Originals City Nantes Est Novella Suites|h|3|48|8 rue de l'Hôtellerie|44470||1at|w2
-Hotel Inn Design Nantes Est Carquefou|h|2|42|4 rue de l'hôtellerie|44470||1az|vv
-Hôtel The Originals Access Nantes Est Novella Confort|h|2|40|6 rue de l'Hôtellerie|44470||1av|w0
+Hôtel The Originals City Nantes Est Novella Suites|h|3|48|8 rue de l'Hôtellerie|44470||1at|w2|
+Hotel Inn Design Nantes Est Carquefou|h|2|42|4 rue de l'hôtellerie|44470||1az|vv|
+Hôtel The Originals Access Nantes Est Novella Confort|h|2|40|6 rue de l'Hôtellerie|44470||1av|w0|
 Résidence Cap West Carquefou Belle Étoile 2|rt|1|30|3 rue Jupiter|44470||1fg|14d
 Hôtel le Château de Maubreuil|h|5|17|6 allée de Maubreuil|44470||1if|10s
 Balladins - Carquefou|h||||44470||1at|vv|o
 InterHotel Novella|h||||44470||1ar|vx|o
 Résidence Cap West|ap||111|Allée de Maubreuil 5|44470||1hx|zn|mo
+HÔTEL RESTAURANT CHATEAU DE MAUBREUIL|h|5||12 allée de Maubreuil|44470||1is|11f||dt
+Westotel Life Appart’hôtels Carquefou - Résidence 4*|vv|4||Avenue Joseph Cugnot 1 Allée de Maubreuil|44470||1hx|zn||dt

@@ -1,5 +1,9 @@
 @f71419|46.6|5.1|fr|Saint-Germain-du-Bois
-Hostellerie Bressane|h|3|8|2 route de Sens|71330||16e|13v
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie Bressane|h|3|8|2 route de Sens|71330||16e|13v|
 Camping de l'Étang Titard|cp|2||100 route de Louhans|71330||150|14d|m
 Hôtel (nom non renseigné)|h||||71330||16k|13c|mo
 La Petite Ferme du Marais|ch|||Balosle 17|71330||v8|1bi|mo
+La Distillerie|mh|||36, place du 11 Novembre 1918|71330||16g|135||dt
+Domaine des Anatides|mh|||11 Condé|71330||11c|1c2||dt
+Chambre d'Hôtes "La Chanée"|mh|||21 Rue de la Chanée|71330||17f|11j||dt

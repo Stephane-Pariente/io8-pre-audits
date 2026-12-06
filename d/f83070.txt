@@ -1,36 +1,37 @@
 @f83070|43.0|6.2|fr|Le Lavandou
-Résidence Kaliope|rt|4|76|533  av président auriol|83980||10q|19f
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Kaliope|rt|4|76|533  av président auriol|83980||10q|19f|
 Résidence Goélia le Domaine de la Pinède|rt|3|69|Avenue du cap nègre, Pramousquier|83980||16f|1tw
 Hôtel Cavalière sur Plage|h|4|58|2 Avenue du Cap Nègre|83980||163|1qq
-Hôtel les Flots Bleus|h|3|47|Plage de Saint Clair|83980||13w|1e3
+Hôtel les Flots Bleus|h|3|47|Plage de Saint Clair|83980||13w|1e3|
 Hôtel Tamaris|h|3|42|Place de saint-clair|83980||13w|1e3
 Hôtel les Roches|h|5|39|1 Avenue des 3 Dauphins|83980||158|1jq
-Hôtel le Club de Cavalière|h|5|37|30 avenue du Cap Nègre|83980||15y|1t8
+Hôtel le Club de Cavalière|h|5|37|30 avenue du Cap Nègre|83980||15y|1t8|
 Hôtel 83|h|3|30|Avenue du Levant|83980||14j|1hu
-Hôtel Cap Nègre|h|3|30|745 avenue du Cap Nègre|83980||164|1t3
+Hôtel Cap Nègre|h|3|30|745 avenue du Cap Nègre|83980||164|1t3|
 Hôtel la Piscine|h|4|29|Avenue du Levant|83980||14j|1hu
-Roc Hôtel|h|4|29|5 rue des Dryades|83980||13y|1f2
+Roc Hôtel|h|4|29|5 rue des Dryades|83980||13y|1f2|
 Hotel  Kaliope|h|3|28|533  av président auriol|83980||10q|19f
 Hôtel Beau Site|h|3|28|Pramousquier plage|83980||16a|1w6
-Hôtel Beau Rivage|h|3|27|18 Avenue du Général Bouvet|83980||11r|1ac
-Hôtel de la Plage|h|3|27|14 AVENUE DES TROIS DAUPHINS|83980||15j|1k1
-Grand Hôtel Moriaz|h|3|26|4 avenue du Cap Nègre|83980||163|1qu
+Hôtel Beau Rivage|h|3|27|18 Avenue du Général Bouvet|83980||11r|1ac|
+Hôtel de la Plage|h|3|27|14 AVENUE DES TROIS DAUPHINS|83980||15j|1k1|
+Grand Hôtel Moriaz|h|3|26|4 avenue du Cap Nègre|83980||163|1qu|
 Hôtel California|h|2|25|Avenue de Provence|83980||12k|1av
-Hôtel Anglade|h|3|24|10 avenue du Général de Gaulle|83980||12b|1am
+Hôtel Anglade|h|3|24|10 avenue du Général de Gaulle|83980||12b|1am|
 Hôtel Azur|h|3|24|CHEMIN DE L'ARAGAIL|83980||17w|1qn
 Hôtel les Alcyons|h|4|24|Avenue des 3 dauphins|83980||15h|1kg
-Hôtel Espadon|h|3|22|2 Place Ernest Reyer|83980||12e|1b2
-Hôtel la Petite Bohème|h|3|20|5 avenue Franklin Roosevelt|83980||12y|1ba
+Hôtel Espadon|h|3|22|2 Place Ernest Reyer|83980||12e|1b2|
+Hôtel la Petite Bohème|h|3|20|5 avenue Franklin Roosevelt|83980||12y|1ba|
 Hôtel Belle Vue|h|3|19|Chemin du four des Maures|83980||14w|1g8
-Hôtel la Bastide|h|2|19|Place des Pins Penchés|83980||13a|1e4
-Hôtel Méditerranée|h|3|19|5 rue des Dryades|83980||13y|1f2
-Hôtel l'Oustaou|h|2|18|20 avenue Général de Gaulle|83980||12f|1au
-Hôtel le Grand Pavois|h|3|18|AVENUE DES 3 DAUPHINS|83980||15h|1kg
+Hôtel la Bastide|h|2|19|Place des Pins Penchés|83980||13a|1e4|
+Hôtel Méditerranée|h|3|19|5 rue des Dryades|83980||13y|1f2|
+Hôtel l'Oustaou|h|2|18|20 avenue Général de Gaulle|83980||12f|1au|
+Hôtel le Grand Pavois|h|3|18|AVENUE DES 3 DAUPHINS|83980||15h|1kg|
 Rocher|h|3|18|2 rue Rabelais|83980||12e|1bp
-Hôtel de la Fossette|h|4|17|16 avenue du capitaine Thorel|83980||14r|1i7
-Hôtel l'Ilôt Fleuri|h|2|17|11 rue jean-charles Cazin|83980||128|1ak
-Hôtel Restaurant Beau Soleil|h|3|17|Avenue des 3 dauphins|83980||15h|1kg
-Hôtel l'Escapade|h|3|16|1 chemin de Vannier|83980||12n|1be
+Hôtel de la Fossette|h|4|17|16 avenue du capitaine Thorel|83980||14r|1i7|
+Hôtel l'Ilôt Fleuri|h|2|17|11 rue jean-charles Cazin|83980||128|1ak|
+Hôtel Restaurant Beau Soleil|h|3|17|Avenue des 3 dauphins|83980||15h|1kg|
+Hôtel l'Escapade|h|3|16|1 chemin de Vannier|83980||12n|1be|
 Hôtel Baptistin|h|3|14|Quai Baptistin Pins|83980||12d|1bz
 Hôtel l'Orangeraie|h|3|14|Avenue André Gide|83980||135|1dr
 Hôtel Astria|h|3|13|34 boulevard de la Baleine|83980||13b|1ef
@@ -42,3 +43,18 @@ Camping les Mimosas|cp|3||468 Boulevard de l'Hubac du Bleu|83980||17f|1rm|m
 Parc Camping de Pramousquier|cp|2||Chemin de la Faverolle|83980||17h|1wy|m
 Village de Vacances Club l'Oustal Del Mar|vv|4||Avenue Vincent Auriol|83980||110|19p|m
 Village de Vacances la Grande Bastide|vv|3||Avenue de la Grande Bastide|83980||111|174|m
+Hôtel Baptistin|h|3||Centre-ville Quai Baptistin Pins|83980||12c|1cb||dt
+Hôtel Les Alcyons|h|4||Aiguebelle Avenue des Trois Dauphins|83980||15n|1k3||dt
+Hôtel California|h|2||Centre-ville Avenue de Provence 2 Chemin du Pérussier|83980||12n|1bm||dt
+Hôtel Tamaris|h|3||Saint-Clair 543 Boulevard de la Baleine|83980||13w|1el||dt
+Hôtel Belle Vue|h|3||Saint-Clair 103 Chemin du Four des Maures|83980||14b|1fd||dt
+Hôtel Beau Site|h|3||RD 559 Pramousquier Avenue du Cap Nègre|83980||177|1wi||dt
+Hôtel l'Orangeraie|h|3||Saint-Clair Avenue André Gide|83980||13v|1du||dt
+Hôtel Le Rabelais|h|3||Centre-ville Quai Baptistin Pins 2 Rue Rabelais|83980||12e|1br||dt
+Camping l'Hubac du Bleu|cp|2||Cavalière chemin de l'Hubac du Bleu|83980||18w|1tb||dt
+Hotel Astria|h|3||Saint-Clair 95 boulevard de la Baleine|83980||12o|1e9||dt
+Hôtel Restaurant La Piscine|h|4||Aiguebelle 2 Rue Ferrandin|83980||15s|1jx||dt
+Azur Hôtel|h|3||Cavalière 2, Chemin de l'Aragail|83980||17y|1qe||dt
+Camping Les Citronniers|cp|2||Centre-ville 542 Avenue de la Grande Bastide|83980||119|16m||dt
+Domaine d'Aiguebelle - USSIM|vv|||Aiguebelle 29 Avenue des Plombagos|83980||158|1jg||dt
+Villa Thalassa - Chambre Levant|mh|||Saint-Clair Villa Thalassa Chemin de la Fouasse|83980||15o|1ef||dt

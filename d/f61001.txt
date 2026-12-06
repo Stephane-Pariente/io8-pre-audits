@@ -1,7 +1,8 @@
 @f61001|48.3|-0.1|fr|Alençon
-Brit Hotel Alencon|h|3|56|187 avenue du général Leclerc|61000||uu|1gs
-Hôtel ibis Alençon|h|3|52|13 place auguste poulet malassis|61000||10r|1gf
-Hôtel des Ducs|h|3|28|50 avenue Wilson|61000||117|1iv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hotel Alencon|h|3|56|187 avenue du général Leclerc|61000||uu|1gs|
+Hôtel ibis Alençon|h|3|52|13 place auguste poulet malassis|61000||10r|1gf|
+Hôtel des Ducs|h|3|28|50 avenue Wilson|61000||117|1iv|
 Hôtel de Normandie|h||||61000||11a|1iu|o
 Hôtel de Paris|h|||Rue Denis Papin 26|61000||116|1ix|o
 Le Chapeau Rouge|h||||61000||10l|1c9|o
@@ -9,3 +10,13 @@ Le Hussard|h|||Place du Général de Gaulle 20|61000||116|1hy|o
 Camping de Guéramé|cp|1||65 rue de Guéramé|61000||yz|1c1|m
 L'Abricyclette|ch|||Rue des Châtelets 49|61000||12e|1ay|mo
 Yoco Gîte|ap||||61000||113|1i1|mo
+Hôtel B&B Alençon Nord|h|2||Rue François Arago - Valframbert|61000||14z|1i5||dt
+Campanile Nature Alencon|h|3||CERISE ZAT du Londeau - Rue de l'Industrie|61000||14n|1nv||dt
+Hôtel Inn Design - Resto Novo|h|2||Rue de Gatel - D 438 - Valframbert|61000||157|1j6||dt
+Chambres d'hôtes Château des Requêtes|mh|||Château des Requêtes VALFRAMBERT|61000||16l|1mw||dt
+Chambres d'hôtes La Hulotte et Grand Duc|mh|||ALENCON 47 rue Albert 1er|61000||zj|1dq||dt
+Auberge Collective L'Abri'Cyclette|ac|||49 chemin des Châtelets|61000||12d|1au||dt
+La Maison d'Hélios|mh|||75 Rue Cazault|61000||10a|1hi||dt
+Les Deux Marguerite|mh|||18 Rue de la Porte de la Barre|61000||zn|1ew||dt
+Le Hussard|h|||20 place du Général de Gaulle|61000||119|1hq||dt
+Hotel Restaurant Campanile|h|||ZAT du Londeau - Rue de l'Industrie|61000||14r|1o6||dt

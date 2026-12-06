@@ -1,2 +1,5 @@
 @f95150|49.0|1.5|fr|Chaussy
-Le Domaine d'Athéna|mh|||Route de Bray et Lû 4|95710||y0|1h7|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Domaine d'Athéna|ap|||Route de Bray et Lû 4|95710||y0|1h7|o
+Au Relais de Chaussy|mh|||4 Grande Rue|95710||xu|1hp||dt
+La Moinerie - Bergerie de Villarceaux|ac|||Bergerie de Villarceaux|95710||wx|1nc||dt

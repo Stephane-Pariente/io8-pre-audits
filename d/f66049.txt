@@ -1,4 +1,5 @@
 @f66049|42.3|2.6|fr|Céret
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Ceretan|h|2|16|7 rue de la république|66400||1fo|14u
 L'Escalivade|mh||5||66400||1gl|14y|o
 Hôtel Vidal|h||||66400||1fg|159|o
@@ -15,3 +16,6 @@ Duplex 77|ch||||66400||1g5|14s|mo
 La Ballne Aire Club|ap||||66400||1ef|12p|mo
 Sarl Camping de Nogarede|cp|3||36 avenue d espagne|66400||1f7|183|m
 Villa Alosa|ch||||66400||1h5|12p|mo
+CAMPING MAS D'EN MAS|cp|3||Allée du Château d'Aubiry|66400||1lp|1an||dt
+CAMPING SAINT MARTIN|cp|4||Route de Maureillas, D 618|66400||1hb|1eh||dt
+CAMPING LES CERISIERS|cp|3||Mas de la Toure|66400||1gq|19a||dt

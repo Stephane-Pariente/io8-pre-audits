@@ -1,7 +1,11 @@
 @f50066|48.6|-1.7|fr|Jullouville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Rigot|cp|2||Route de Granville|50610||1fc|10z|m
 Camping de Jullouville les Pins|cp|4||9 avenue du Ruet|50610||1d6|113|m
 Camping la Chaumière|cp|3||680 chemin de la grande ferrière, saint-michel-des-loups|50610||192|1e5|m
 Camping le Domaine du Hamel|cp|3||197 route de Carolles|50610||1b5|16f|m
 Camping le Soleil Levant|cp|1||353 chemin des monts|50610||1bf|15i|m
 Camping le Val Ombré|cp|2||166 Route de Boislerey|50610||1bx|16l|m
+Chambres d'hôtes > La Ferme de Cheux|mh|||SAINT-MICHEL-DES-LOUPS 660 chemin de Cheux|50610||1bl|1j6||dt
+Chambres d'Hôtes > La Maison de Jane|mh|||212 route du Rainfray Résidence Le Manoir n° 16|50610||1bp|17n||dt
+Hôtel des Pins|h|||38 avenue de la Libération|50610||1cy|10r||dt

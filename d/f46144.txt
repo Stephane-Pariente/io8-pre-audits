@@ -1,5 +1,13 @@
 @f46144|44.7|1.4|fr|Lacave
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Château de la Treyne|h|5|18|Lieu-dit La Treyne|46200|||
 Hôtel le Pont de l'Ouysse|h|4|14|Le pont de l'Ouysse|46200||12w|16u
 Camping Lodg'ing Nature Camp Vallée de la Dordogne|cp|2||La Borgne|46200||18f|18o|m
 Camping la Rivière|cp|3||Le Bougayrou|46200||||m
+Hôtel Restaurant Le Pont de l'Ouysse|h|4||Le Pont de l'Ouysse|46200||142|15t||dt
+Hôtel Restaurant Le Château de la Treyne|h|5||3135 Route des Deux Châteaux|46200||141|17p||dt
+Camping La Rivière|cp|3||Le Bougayrou|46200||18w|18c||dt
+Lodg'ing - Nature Camp Lodg'ing|cp|2||306 route du pas de buis|46200||19m|18b||dt
+Du Domaine De Lacave|mh|||Le Bourg|46200||141|17p||dt
+Le Chant du Coq|mh|||15 Impasse du chant du coq|46200||xq|1bn||dt
+Restaurant Le Château de la Treyne|h|||3135 routes de deux châteaux|46200||15i|yt||dt

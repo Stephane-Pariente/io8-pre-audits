@@ -1,5 +1,7 @@
 @f10123|48.2|4.4|fr|Dienville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping  Lac Amance|cp|3||Route de la Fontaine du Mont|10500||154|zv|m
 Camping le Colombier|cp|4||8 avenue Jean Lanez|10500||159|10r|m
 Gîte "La Simonette"|ch|||Rue de la Pellière 38|10500||145|114|mo
 La Grapperie|ch|||Rue de la Pellière 3|10500||159|106|mo
+Camping Le Lac Amance|cp|3||Route de Radonvilliers|10500||15f|zj||dt

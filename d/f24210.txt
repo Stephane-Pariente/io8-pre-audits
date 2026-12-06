@@ -1,4 +1,12 @@
 @f24210|45.1|1.0|fr|Hautefort
-Hôtel au Perigord Noir|h|2|25|395 route de la Genèbre|24390||161|xv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel au Perigord Noir|h|2|25|395 route de la Genèbre|24390||161|xv|
 Mirabelle|mh||||24390||13t|u3|o
 Les Sources|ch||||24390||163|zr|mo
+Camping du Coucou|cp|3||Les Bois du Coucou|24390||14y|12f||dt
+Les Cyclamens|mh|||100 Rue du Chanoine Goumet|24390||189|151||dt
+Auberge du Parc|h|||Place René Lavaud|24390||18c|13q||dt
+Les Voyageurs "Coco Pat"|h|||St Agnan|24390||19v|zq||dt
+Mon Havre de Paix|mh|||Las Bouygeas|24390||18o|14t||dt
+Au détour d'hôtes forts|mh|||Saint-Agnan 1279 av de l'Europe a saint agnan 1279 Avenue de l'Europe|24390||19h|zm||dt
+La Chartreuse de Hautefort|ac||||24390||197|z8||dt

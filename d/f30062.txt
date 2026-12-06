@@ -1,7 +1,9 @@
 @f30062|43.6|4.0|fr|Calvisson
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Burckel de Tell|mh||||30420||1f9|1h1|o
 Le Baratier|mh||||30420||1fl|1hh|o
 Camping Mer et Camargue|cp|4||Chemin d'aiguës vives|30420||18g|1k4|m
 Camping les Lodges du Lagon|cp|3||210 route d'aigues Vives|30420||18g|1k4|m
 Parc Résidentiel de Loisirs  Villa Occitana|pr|5||108 Route d'Aigues Vives|30420||18g|1k4|m
 Résidence Odalys Le Mas des Vignes|ap|||Route d'Aigues Vives 675|30420||18f|1i1|mo
+Camping Mer et Camargue|cp|4||Chemin d'Aigues Vives Mas de Cabanis|30420||196|1jf||dt

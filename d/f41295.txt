@@ -1,5 +1,10 @@
 @f41295|47.4|1.2|fr|Vineuil
-Hôtel B&B Blois|h|2|63|100 RUE LAVOISIER|41350||1cd|1bg
-Hôtel Kyriad Blois Sud Vineuil|h|3|55|48 rue des 4 vents|41350||1f0|1ai
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Blois|h|2|63|100 RUE LAVOISIER|41350||1cd|1bg|
+Hôtel Kyriad Blois Sud Vineuil|h|3|55|48 rue des 4 vents|41350||1f0|1ai|
 La Vigneronne|mh||||41350||1ec|1ln|o
 Camping Val de Blois|cp|3||Route Départementale 951|41350||1c3|1b3|m
+Camping "Val de Blois"|cp|3||Lac de Loire|41350||1l6|1cq||dt
+Le Clos des Noëls|mh|||14 rue Guignard|41350||1k8|1ia||dt
+Le Clos des Péziers|mh|||26 chemin des pioches|41350||1ca|1ez||dt
+Les 4 Vents|mh|||13 Rue des 4 Vents|41350||1e4|1bp||dt

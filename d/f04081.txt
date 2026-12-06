@@ -1,6 +1,9 @@
 @f04081|43.6|5.8|fr|Esparron-de-Verdon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Verdon Provence|cp|4||Chemin de l'Adrech du Deffends|04800||16h|19o|m
 Camping la Beaume|cp|4||Route d'Albiosc|04800||138|1gi|m
 Camping la Grangeonne|cp|3||Route de Quinson|04800||12h|1e9|m
 Camping le Lavandin|cp|3||Albiosc|04800||138|1gi|m
 Camping le Soleil|cp|4||1000 chemin de la Tuilière|04800||11b|1bg|m
+La Grangeonne|cp|3||180, Chem. de la Grangeonne|04800||12e|1eo||dt
+Le Lavandin|cp|3||Albiosc 591 Route de la Distillerie|04800||11j|1pb||dt

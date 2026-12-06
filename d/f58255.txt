@@ -1,5 +1,8 @@
 @f58255|47.2|3.7|fr|Saint-Martin-du-Puy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Grande Maison du Morvan|mh||5||58140||y3|125|o
-Gite de France "l'Isba"|mh||||58140||sz|1kl|o
+Gite de France "l'Isba"|ap||||58140||sz|1kl|o
 Maison Jarso|mh||||58140||z7|145|o
-Les 4 saisons en Morvan|ch||||58140||13h|1hb|mo
+Les 4 saisons en Morvan|ch|3|||58140||13h|1hb|mo
+Camping l'Evasion|cp|||34 Route de Chaumecon|58140||sf|1mz||dt
+Chez Colette|mh|||Rincieux|58140||z8|14d||dt

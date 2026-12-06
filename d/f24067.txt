@@ -1,9 +1,15 @@
 @f24067|44.7|0.8|fr|Le Bugue
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia le Hameau de la Vézère|rt|3|80|Le Côteau de la Terrasse|24260||1jf|10q
 Hôtel Royal Vézère|h|3|53|Place de l'Hôtel de Ville|24260||1om|zb
-Hôtel de Paris|h|2|17|14 rue de Paris|24260||1ox|z7
-Hôtel Restaurant le Cygne|h|2|11|2 rue du cingle|24260||1os|yk
+Hôtel de Paris|h|2|17|14 rue de Paris|24260||1ox|z7|
+Hôtel Restaurant le Cygne|h|2|11|2 rue du cingle|24260||1os|yk|
 Vézère Lodge|h|||Route de Campagne 10|24260||1lb|14h|o
 Camping du Bournat|cp|3||Allée Paul Jean Souriau|24260||1ms|10j|m
 Camping la Linotte|cp|4||La Linotte|24260||1ta|11u|m
 Camping le Rocher de la Granelle|cp|3||Lieu-dit La Borie|24260||1nb|xi|m
+Goélia Le Hameau de la Vézère|vv|3||La Terrasse - Les Fromentals 512 rue du Gouffre|24260||1k2|10x||dt
+Chambres d'hôtes Maison Oléa|mh|||Le bois malade 443 Impasse du Peuch|24260||1o0|136||dt
+Camping du Bournat|cp|3||725 Allée Paul-Jean Souriau|24260||1m3|10p||dt
+Camping Le Rocher de la Granelle|cp|3||1078 route de la Borie|24260||1mp|w6||dt
+Chambre d'hôtes Le clos des étoiles|mh|||La Mouthe 407 route de la Mouthe|24260||1pr|11a||dt

@@ -1,4 +1,7 @@
 @f72213|47.8|0.1|fr|Mulsanne
-Hôtel ibis Styles le Mans Sud Mulsanne|h|3|70|RUE DES PINS|72230||ui|14r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles le Mans Sud Mulsanne|h|3|70|RUE DES PINS|72230||ui|14r|
 Hotel Arbor|h|3|44|158 route de Tours|72230||106|12x
 Ibis Styles|h||||72230||vb|147|o
+Hôtel Arbor|h|3||158 Route de Tours 158 ROUTE DE TOURS|72230||z4|13n||dt
+Gîte de groupe Domaine de l'Oiselière|ac|||l'Oiselière Les Oiselières|72230||rn|12p||dt

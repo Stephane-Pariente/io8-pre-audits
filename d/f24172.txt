@@ -1,16 +1,17 @@
 @f24172|44.8|0.9|fr|Les Eyzies
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Clos du Rocher|rt|3|116|Avenue du Cingle|24620||10j|ut
-Hôtel des Roches|h|3|41|15 avenue de la Forge|24620||11h|wl
-Hôtel Restaurant les Glycines|h|4|22|4 Avenue de Laugerie|24620||135|tw
+Hôtel des Roches|h|3|41|15 avenue de la Forge|24620||11h|wl|
+Hôtel Restaurant les Glycines|h|4|22|4 Avenue de Laugerie|24620||135|tw|
 Moulin de la Beune|h|3|20|02 rue du moulin bas|24620||11j|vw
-Hostellerie du Passeur|h|3|19|1 PLACE DE LA MAIRIE|24620||11s|vb
-Hôtel du Centenaire|h|4|19|2 avenue du Cingle|24620||119|w2
-Hôtel le Cro-Magnon|h|3|15|54 Avenue de la préhistoire|24620||12u|ul
+Hostellerie du Passeur|h|3|19|1 PLACE DE LA MAIRIE|24620||11s|vb|
+Hôtel du Centenaire|h|4|19|2 avenue du Cingle|24620||119|w2|
+Hôtel le Cro-Magnon|h|3|15|54 Avenue de la préhistoire|24620||12u|ul|
 Hôtel la Rivière|h|2|6|3 route du Sorcier|24620||11x|tj
 B&B Ferme de Tayac|mh||||24620||142|t3|o
 Hôtel De France|h|||Rue du Moulin 1|24620||11t|vr|o
 L'Auberge de l'Étang Joli|mh||||24620||vt|un|o
-Le Queylou|ch||1||24620||y9|st|mo
+Le Queylou|ch|2|1||24620||y9|st|mo
 Camping au Brin d'Amour|cp|3||Lieu-Dit FONVIDAL|24260||13y|h2|m
 Camping la Rivière|cp|4||3 route du Sorcier|24620||11x|tj|m
 Camping le Mas de Sireuil|cp|3||Le mas de sireuil|24620||12b|1ex|m
@@ -18,4 +19,20 @@ Camping le Pech Charmant|cp|4||Le Pech|24620||yg|zk|m
 Gite de Pagenal|ch||||24620||wy|r6|mo
 Gîte le Grabou|ch||||24620||xm|xx|mo
 Gîtes Accromagnon|ch||||24620||vo|wk|mo
-Maison d'hôtes (nom non renseigné)|mh||||24620||12f|1ev|mo
+Maison d'hôtes (nom non renseigné)|mh|3|||24620||12f|1ev|mo
+Vacancéole Le Clos du Rocher|vv|3||Avenue du Cingle 1 chemin de la Gaubert|24620||11a|w8||dt
+Cap Sireuil Village- Association|ac|||Sireuil 2 Place de la Caminade|24620||130|1cd||dt
+Restaurant Le 1862|h|||4 avenue de Laugerie|24620||134|tu||dt
+Bistrot des Glycines|h|||4 avenue de Laugerie|24620||134|tu||dt
+Camping Brin d'Amour|cp|3||550 Route Fonvidal|24620||149|gn||dt
+Hôtel La Rivière|h|2||3 route du Sorcier|24620||12f|tc||dt
+Le Ménestrel|mh|||1 Avenue de Laugerie|24620||12v|ud||dt
+Les Eaux Vives|mh|||1199 Route de Pataye Lieu dit Pataye|24620||17u|l0||dt
+Camping La Combe|cp|||La Combe|24620||vi|w3||dt
+Chambres Le Prehisto|mh|||5 avenue de la Forge|24620||11g|wd||dt
+Madame et Monsieur Evelyne et Yves POUGET|mh|||12 rue du moulin|24620||11s|vz||dt
+Restaurant du Passeur|h|||1, place de la mairie|24620||11r|vd||dt
+Chez Chloé|h|||2 Avenue du cingle|24620||11d|w5||dt
+Chambres Les Falaises|mh|||35 Avenue de la Préhistoire|24620||125|v5||dt
+Lou Esquirol|mh|||Lieu-dit Le Repaire|24620||12x|1d9||dt
+Au Cerf Blanc|mh|||25 route de Légal|24620||11f|sq||dt

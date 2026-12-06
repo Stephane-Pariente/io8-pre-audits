@@ -1,3 +1,8 @@
 @f49138|47.3|-0.3|fr|Les Bois d'Anjou
-Malvacées|mh||1|Rue Guérin des Fontaines 6 BIS|49250||1g4|un|o
-Le Logis du Pressoir|mh|||Villeneuve|49250||14y|132|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Malvacées|ap||1|Rue Guérin des Fontaines 6 BIS|49250||1g4|un|o
+Le Logis du Pressoir|ap|||Villeneuve|49250||14y|132|o
+Camping Domaine des Bois d'Anjou|cp|||Fontaine-Guérin 80 impasse Yvon Péan|49250||1fw|um||dt
+Chambres d'hôtes La Chouannière|mh|||Brion Domaine des hayes|49250||12c|1a4||dt
+Chambres d'hôtes Domaine du Château de La Mothaye|mh|||Brion Lieu dit La Mothaye|49250||11w|12d||dt
+Chambre d'hôtes Le Logis du Pressoir|mh|||Brion villeneuve|49250||1f1|vk||dt

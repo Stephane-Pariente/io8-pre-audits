@@ -1,8 +1,10 @@
 @f83050|43.4|6.3|fr|Draguignan
-Hotel Provence|h|3|38|11 Bd Georges Clemenceau, Hôtel Provence|83300||11z|19i
-Hôtel le Col de l'Ange|h|3|29|1308 Avenue de Tuttlingen|83300||zr|12l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Provence|h|3|38|11 Bd Georges Clemenceau, Hôtel Provence|83300||11z|19i|
+Hôtel le Col de l'Ange|h|3|29|1308 Avenue de Tuttlingen|83300||zr|12l|
 Hôtel Rabiega Sales|h|4|26|516 Chemin du Cros d'Aimar|83300||ww|yd
-Hôtel du Parc|h|3|19|21 boulevard de la Liberté|83300||12t|19d
-Hôtel Victoria|h|3|18|52-54 avenue lazare carnot|83300||119|1aq
-Hôtel les Oliviers|h|2|12|815 Chemin Du Baguier|83300||zo|10f
+Hôtel du Parc|h|3|19|21 boulevard de la Liberté|83300||12t|19d|
+Hôtel Victoria|h|3|18|52-54 avenue lazare carnot|83300||119|1aq|
+Hôtel les Oliviers|h|2|12|815 Chemin Du Baguier|83300||zo|10f|
 Camping de la Foux|cp|3||933 chemin saint jean de la foux|83300||x1|1du|m
+Hôtel Clos Dière - Domaine Rabiega|h|4||735 Chemin Saint Joseph|83300||xt|ym||dt

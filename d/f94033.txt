@@ -1,6 +1,8 @@
 @f94033|48.7|2.3|fr|Fontenay-sous-Bois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercure Paris Val de Fontenay|h|4|133|Avenue des Olympiades|94120||176|1fg
-Hôtel ibis Styles Paris Val de Fontenay|h|3|100|2 - 4 AVENUE DU VAL DE FONTENAY|94120||16m|1g3
-Novotel Val de Fontenay|h|4|90|2/4 AVENUE VAL DE FONTENAY|94120||16m|1g3
+Hôtel ibis Styles Paris Val de Fontenay|h|3|100|2 - 4 AVENUE DU VAL DE FONTENAY|94120||16m|1g3|
+Novotel Val de Fontenay|h|4|90|2/4 AVENUE VAL DE FONTENAY|94120||16m|1g3|
 Hôtel Mijo's|h|3|20|20 avenue Victor Hugo|94120||172|1bi
 Green Hotel|h||||94120||167|1dj|o
+Mijo's Appartement Hotel***|h|3|||94120||15o|1c7||dt

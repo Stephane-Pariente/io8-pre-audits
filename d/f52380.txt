@@ -1,4 +1,7 @@
 @f52380|47.7|5.2|fr|Peigney
-Hôtel les Voiliers|h|2|10|1 rue des Voiliers|52200||1at|1bs
-airbnb Chalet du femme du pêcheur|mh||||52200||1c5|1gx|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Voiliers|h|2|10|1 rue des Voiliers|52200||1at|1bs|
+airbnb Chalet du femme du pêcheur|ap||||52200||1c5|1gx|o
 Camping Lac de la Liez|cp|5||Rue des Voiliers|52200||1b7|1d4|m
+Camping Ciela Village de la Liez|cp|5||Rue des Voiliers Lac de la Liez|52200||1bl|1dt||dt
+Centre Culturel Haut-Marnais - Liez|ac|||9, rue de la Plage|52200||1bd|1ee||dt

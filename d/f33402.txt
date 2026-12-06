@@ -1,4 +1,9 @@
 @f33402|44.7|0.1|fr|Sainte-Foy-la-Grande
-Grand Hôtel de Sainte Foy|h|3|18|117 rue de la République|33220||13i|wz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel de Sainte Foy|h|3|18|117 rue de la République|33220||13i|wz|
 Hôtel de la Gare|h||||33220||125|xp|o
 Hôtel (nom non renseigné)|h||||33220||12n|wo|mo
+Le Victor Hugo - LVH|h|||101 rue Victor Hugo|33220||12o|wp||dt
+Le Cerisier|mh|||27 Rue Chanzy|33220||134|wc||dt
+L'Esprit d'Enzam|ac|||8 place Jean Jaurès|33220||136|vk||dt
+Chez Inès|ac|||14 rue Mathieu|33220||12f|y0||dt

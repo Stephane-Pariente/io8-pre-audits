@@ -1,5 +1,8 @@
 @f35085|48.3|-1.9|fr|Combourg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant du Château|h|3|32|1 Place Châteaubriand|35270||tq|14h
-Hôtel du Lac|h|2|28|2 place châteaubriand|35270||tp|14n
+Hôtel du Lac|h|2|28|2 place châteaubriand|35270||tp|14n|
 Maison de Luciné|mh|||La Magdelaine 8|35270||r6|150|o
 Camping Municipal du Vieux Châtel|cp|2||Avenue de Waldmünchen|35270||t2|166|m
+Hôtel du Château|h|3||1 place Chateaubriand|35270||uu|160||dt
+Camping Municipal Le Vieux Chatel|cp|2||1 avenue de Waldmünchen|35270||t5|171||dt

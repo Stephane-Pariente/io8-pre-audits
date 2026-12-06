@@ -1,5 +1,13 @@
 @f67010|48.2|7.3|fr|Andlau
-Hôtel Restaurant le Kastelberg|h|3|29|10 rue Général Koenig|67140||1g4|xi
-Au Canon|h||||67140||1fx|x2|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Kastelberg|h|3|29|10 rue Général Koenig|67140||1g4|xi|
+Au Canon|mh||||67140||1fx|x2|o
 Hôtel Zinck|h||||67140||1fp|y3|o
 Résidence Froehn|ap|||Rue Saint-André 11|67140||1f0|yh|mo
+Chambre d'hôtes des Marronniers|mh|||5 rue de la Commanderie|67140||1fo|yi||dt
+Hôtel La Bonneterie|h|||13 rue de la Marne|67140||1fp|y2||dt
+Chambres d'hôtes Maison Efftermatten|mh|||Maison forestière Efftermatten|67140||1i7|fy||dt
+Chambres d'hôtes Amandine Grumbach|mh|||4 rue des Moulins|67140||1hd|ug||dt
+Chambres d'hôtes Lilsbach|mh|||Route du Hohwald|67140||1hu|eh||dt
+Le maison des oeuvres|mh|||1 cour de l'abbaye|67140||1ga|w1||dt
+Chambre d'hôtes - BOUCKENHEIMER Gaelle|mh|||44 rue Clémenceau|67140||1gx|uy||dt

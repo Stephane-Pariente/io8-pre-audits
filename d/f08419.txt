@@ -1,4 +1,9 @@
 @f08419|49.5|4.3|fr|Signy-l'Abbaye
-Hôtel Auberge de l'Abbaye|h|3|13|2 place Aristide Briand|08460||1j2|wz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Auberge de l'Abbaye|h|3|13|2 place Aristide Briand|08460||1j2|wz|
 Le Chêne Perché|mh||||08460||1ks|so|o
 Camping Arden Parks Signy l'Abbaye|cp|1||La Venerie|08460||1iq|un|m
+Arden Parks Signy l'Abbaye|cp|||20 Route de la Vénerie|08460||1kl|sq||dt
+Le Gibergeon - Hotêl|h|||7, rue de l'Eglise|08460||1ir|xm||dt
+Chez Anne-Marie - Chambres d'hôtes|mh|||25, rue Lagasse|08460||1i5|wo||dt
+Camperplaats / Aire de camping-car - La Fosse Bleue|cp|||Chemin de la Fosse bleue|08460||1na|vg||dt

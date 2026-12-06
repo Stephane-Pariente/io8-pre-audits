@@ -1,4 +1,5 @@
 @f73173|45.1|6.3|fr|Montricher-Albanne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Gamelle|h||||73870||td|x9|o
 Arc en Ciel - Cap France|ap||||73870||zv|sf|mo
 Arc-En-Ciel les Karellis|vv|3||Les Karellis|73870||14i|v1|m
@@ -14,3 +15,7 @@ Village de Vacances Club du Soleil les Karellis|vv|3||Station Les Karellis|73870
 Village de Vacances Odésia les Karellis|vv|2||Station les Karellis|73870||14i|v1|m
 Village de Vacances les Balcons de Maurienne|vv|3||Les Karellis|73870||14i|v1|m
 Village de Vacances les Carlines|vv|3||Les Karellis|73870||14i|v1|m
+Auberge les Sorbiers|h|1||110 route du Mollard-Long|73870||11q|w0||dt
+Village de Vacances les Carlines|vv|||Montricher-Albanne|73870||zo|t0||dt
+Alésina Lodge|ac|||Le Grand Chemin|73870||th|xc||dt
+Village de Vacances Odesia|vv||||73870||zj|tm||dt

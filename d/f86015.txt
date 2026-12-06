@@ -1,3 +1,6 @@
 @f86015|46.0|0.5|fr|Availles-Limouzine
-Hôtel Restaurant la Chatellenie|h|3|8|1 rue du commerce|86460||xn|17b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Chatellenie|h|3|8|1 rue du commerce|86460||xn|17b|
 Camping le Parc|cp|3||Les places|86460||z6|16b|m
+Camping Le Parc|cp|3||Les Places|86460||ye|18a||dt
+La Source|mh|||3 rue principale|86460||xj|17h||dt

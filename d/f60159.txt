@@ -1,16 +1,25 @@
 @f60159|49.2|2.6|fr|Compiègne
-Hôtel B&B Compiègne|h|3|87|10 Avenue Marcellin Berthelot|60200||1fz|1fh
-Hôtel ibis Compiègne|h|3|78|18 rue Édouard Branly|60200||1io|1gx
-Hôtel Kyriad Prestige Compiègne|h|4|64|10 avenue Marcelin Berthelot|60200||1fz|1fh
-Alfred Hotels 60.01 Compiègne|h|3|56|33 COURS GUYNEMER|60200||1p4|1qg
-Hôtel Campanile Compiègne|h|3|51|70 avenue de Huy|60200||1iq|1m0
-Hôtel ibis Budget Compiègne Centre Ville|h|2|48|1 rue Pierre Sauvage|60200||1p2|1qk
-Hôtel du Nord|h|3|20|1 place de la gare|60200||1ph|1q6
-Hôtel de Harlay|h|3|17|3 rue de Harlay|60200||1ox|1q3
-Hostellerie du Royal Lieu|h|3|15|9 rue de Senlis|60200||1iq|1kr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Compiègne|h|3|87|10 Avenue Marcellin Berthelot|60200||1fz|1fh|
+Hôtel ibis Compiègne|h|3|78|18 rue Édouard Branly|60200||1io|1gx|
+Hôtel Kyriad Prestige Compiègne|h|4|64|10 avenue Marcelin Berthelot|60200||1fz|1fh|
+Alfred Hotels 60.01 Compiègne|h|3|56|33 COURS GUYNEMER|60200||1p4|1qg|
+Hôtel Campanile Compiègne|h|3|51|70 avenue de Huy|60200||1iq|1m0|
+Hôtel ibis Budget Compiègne Centre Ville|h|2|48|1 rue Pierre Sauvage|60200||1p2|1qk|
+Hôtel du Nord|h|3|20|1 place de la gare|60200||1ph|1q6|
+Hôtel de Harlay|h|3|17|3 rue de Harlay|60200||1ox|1q3|
+Hostellerie du Royal Lieu|h|3|15|9 rue de Senlis|60200||1iq|1kr|
 Armor Hôtel|h||||60200||1oy|1q5|o
-COWOOL Compiègne|h||||60200||1jj|1kq|o
+COWOOL Compiègne|vv||||60200||1jj|1kq|o
 Hôtel de Flandre|h|2|||60200||1pd|1pz|o
 La Parenthèse du Rond Royal|mh||||60200||1mm|1tt|o
 Le Vega|h|||Rue du Général Leclerc 4|60200||1ot|1q8|o
 Les Jardins Carnot|ch|||Rue Carnot 92|60200||1m4|1ro|mo
+Hôtel du Nord|h|||1 Place de la Gare|60200||1pi|1pw||dt
+Le moulin de l'Ortille|mh|||2 VC Le moulin de l'ortille|60200||1ly|2fj||dt
+Les Charmes - Péniche privée|mh|||Cours Guynemer|60200||1pk|1rc||dt
+Kyriad Prestige|h|||10, avenue Marcelin Berthelot|60200||1h2|1ga||dt
+Maison Héronnière|mh|||169 boulevard des Etats- Unis|60200||1l7|1to||dt
+Résidence La Buissonière|vv|||18 Rue du Petit Château|60200||1p6|1to||dt
+Le Quatorze|mh|||14 Rue Notre-Dame de Bon Secours|60200||1nq|1pb||dt
+La Maison de Ville|mh|||17 Rue des Veneurs|60200||1mo|1rz||dt

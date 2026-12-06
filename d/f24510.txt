@@ -1,5 +1,12 @@
 @f24510|44.7|1.0|fr|Saint-Vincent-de-Cosse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Domaine du Château de Monrecour|h|4|40|Lieu-dit Monrecour|24220||137|x1
 La Ferme du Port d'Envaux|ah||||24220||yu|rz|o
 Camping le Tiradou|cp|3||Camping Le Tiradou|24220||131|wc|m
-Le Clos des Rives|ap||||24220||z4|qw|mo
+Le Clos des Rives|ap|1|||24220||z4|qw|mo
+Domaine de Monrecour|h|4||129 route de Monrecour|24220||12n|xc||dt
+Les Hauts de Saint Vincent|mh|||Lieu-dit Le Pech 301 chemin de Beringot|24220||12i|ze||dt
+Camping Le Tiradou|cp|3||208 route de Combejolie|24220||127|vd||dt
+Chambres d'Hôtes Le Moulin|mh|||Le Moulin du Birat|24220||132|w6||dt
+La Ferme du Port d'Enveaux|mh|||1189 Route d'Enveaux|24220||13b|x8||dt
+La Table de Monrecour|h|||Lieu-dit Monrecour|24220||12k|x4||dt

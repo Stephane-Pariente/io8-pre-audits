@@ -1,13 +1,24 @@
 @f67210|48.3|7.2|fr|Le Hohwald
-Hôtel l'Ermitage|h|2|20|34 rue du Wittertalhof|67140||rt|vz
-Hôtel la Petite Auberge|h|3|7|6 rue Principale|67140||sj|10d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Ermitage|h|2|20|34 rue du Wittertalhof|67140||rt|vz|
+Hôtel la Petite Auberge|h|3|7|6 rue Principale|67140||sj|10d|
 Tillys Bed and Breakfast|mh||7|Rue Principale 28|67140||sq|z9|o
 Auberge du Zundelkopf|mh||||67140||pn|qp|o
 Chambres d'hôtes La Forestière|mh||||67140||qy|yu|o
 Ferme auberge Le Kreuzweg|mh|||Route du Kreuzweg 21|67140||oj|qb|o
 Grand Hotel|h||||67140||sw|101|o
 Hôtel Marchal|h||||67140||rz|zt|o
-L'Instant|h|||Rue du Eck 39|67140||qs|zw|o
+L'Instant|mh|||Rue du Eck 39|67140||qs|zw|o
 Villa Louisenthal|h||||67140||ud|yi|o
 Camping Intercommunal du Herrenhaus|cp|2||28 rue du Herrenhaus|67140||v5|vg|m
 La Lindenhutte|ch||||67140||rk|rq|mo
+Chambres d'hôtes DEISSLER Vincent|mh|||11 route du Kreuzweg|67140||rq|u8||dt
+Camping du Herrenhaus|cp|2||28 rue du Herrenhaus|67140||tj|y9||dt
+Chambres d'hôtes - La Maison d'Ange|mh|||17 chemin du Eck|67140||rh|zc||dt
+Chambres d'hôtes Ganesh|mh|||14 rue Sperberbaechel|67140||qk|12v||dt
+Gîte communal|ac|||7 rue Sainte Odile|67140||t3|10i||dt
+Chalet des Amis de la Nature : La Chaume des Veaux|ac|||3 La Chaume des Veaux|67140||pp|mf||dt
+Chambre d'hôtes - La Vieille église|mh|||4 route du Kreuzweg|67140||ro|u7||dt
+Hohwaldhütte|ac|||14 chaume des veaux|67140||oj|mz||dt
+Chambres d'hôtes - Auberge La Tête en l'Air|mh|||2 Rue du Zundelkopf|67140||pn|qn||dt
+Chalet Evasion nature|mh|||32 route du Kreuzweg|67140||pc|q0||dt

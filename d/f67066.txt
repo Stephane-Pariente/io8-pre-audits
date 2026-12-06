@@ -1,8 +1,11 @@
 @f67066|48.3|7.0|fr|La Broque
-Hôtel Restaurant Neuhauser|h|3|17|Les Quelles|67130||15d|17g
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Neuhauser|h|3|17|Les Quelles|67130||15d|17g|
 La Rubanerie|h|3|11|Rue des Jardins 14|67130||18r|1ld|o
 Foyer d'Amitié Internationale La Claquette|ah||||67570||18r|1kw|o
 Gîte "La bruche"|mh|||Rue du Général de Gaulle 20|67130||1d2|1o4|o
 Logis Hôtel Neuhauser|h|||Route Forestière des Quelles|67130||15b|170|o
 Chez Rosabelle|ch|||Rue de la Chapelle 10|67130||1bp|1ef|mo
 Les Amis de la Nature|ch|||Rue Principale 33|67130||1bw|1dr|mo
+Refuge du club Touristique Edelweiss|ac||||67130||180|15y||dt
+Chez Mimine|mh||||67130||17y|15n||dt

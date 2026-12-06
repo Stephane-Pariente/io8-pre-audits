@@ -1,7 +1,10 @@
 @f39258|46.4|5.7|fr|Grande-Rivière Château
-Centre de vacances des Mussillons|ah||23||39150||15e|1s8|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Centre de vacances des Mussillons|vv||23||39150||15e|1s8|o
 Henon Philippe|mh|||Hameau des Bez 5|39150||zz|1j0|o
 Hôtel de l'Abbaye|h||||39150||10i|1oj|o
 L'esca'lac|mh||||39150||zl|1j9|o
 Lou Granva|h|||Hameau de L'Abbaye 23|39150||12b|1ox|o
-Le Nordic|ap||2||39150||yw|1mk|mo
+Le Nordic|ap|3|2||39150||yw|1mk|mo
+L'Ermitage des Frasses|ac|||Les Frasses en Haut|39150||vw|1rl||dt
+Centre de vacances - Le Chalet des Cernois|vv|||1 Les Cernois|39150||z0|1s5||dt

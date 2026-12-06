@@ -1,16 +1,22 @@
 @f02408|49.4|3.5|fr|Laon
-Hôtel ibis Laon|h|3|72|1134 avenue Georges Pompidou|02000||15q|x2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Laon|h|3|72|1134 avenue Georges Pompidou|02000||15q|x2|
 Hôtel Kyriad Direct Laon|h|2|47|Avenue Charles de Gaulle|02000||1b4|130
 Hôtel Kyriad Laon|h|3|47|111 avenue Charles de Gaulle|02000||1as|15k
 Hôtel Inn Laon|h|1|37|1115 avenue Georges Pompidou|02000||15s|x5
-Hôtel du Tramway|h|3|21|11 place des Droits de l'Homme|02000||1b9|ye
-Hôtel de la Bannière de France|h|3|13|11 rue Franklin Roosevelt|02000||19v|xb
+Hôtel du Tramway|h|3|21|11 place des Droits de l'Homme|02000||1b9|ye|
+Hôtel de la Bannière de France|h|3|13|11 rue Franklin Roosevelt|02000||19v|xb|
 Les Hôtes D'Éloïse|mh||3|Rue du Cloître 13|02000||19k|z3|o
 Campanile|h||||02000||1ap|176|o
 Hôtel Première Classe|h||||02000||1as|174|o
 Hôtel Saint-Vincent|h||||02000||1ar|16j|o
 La maison des 3 rois|mh||||02000||19h|w1|o
 Les chambres Boufflet|mh||||02000||19q|wy|o
-Résidence le clos Saint-Martin|mh||||02000||191|v4|o
+Résidence le clos Saint-Martin|ap||||02000||191|v4|o
 Camping de la Chênaie|cp|3||Allée de la Chênaie|02000||181|rr|m
 Hôtel (nom non renseigné)|h||||02000||1dl|17w|mo
+Hôtel Inn Design Laon|h|1||ZAC Ile de France 1115 Avenue Georges Pompidou|02000||16f|y5||dt
+Hôtel Kyriad-Direct Laon|h|2||7 RUE NICOLAS APPERT|02000||1an|17b||dt
+Hôtel Kyriad Laon|h|3||111 avenue Charles de Gaulle|02000||1aq|16o||dt
+Camping la Chênaie|cp|3||Allée de la Chênaie|02000||19a|q8||dt
+Chambre d'hôtes La Belle au Bois Dormant à Laon|mh|||37 Rue Léon Nanquette|02000||1at|wn||dt

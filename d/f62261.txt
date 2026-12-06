@@ -1,11 +1,22 @@
 @f62261|50.3|1.5|fr|Cucq
-B&B Hôtel le Touquet|h|3|79|460 avenue de l'Europe|62780||1m8|yq
-Hôtel Cocoon Inn|h|3|28|20 place Verte|62780||1ea|ye
-Hôtel les Jardins d'Ulysse|h|3|12|162 rue Evariste Dusannier|62780||1j9|111
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+B&B Hôtel le Touquet|h|3|79|460 avenue de l'Europe|62780||1m8|yq|
+Hôtel Cocoon Inn|h|3|28|20 place Verte|62780||1ea|ye|
+Hôtel les Jardins d'Ulysse|h|3|12|162 rue Evariste Dusannier|62780||1j9|111|
 Les Sables d'or|h|2|36|Avenue de la Concorde 1184|62780||1ez|pa|o
-Stella Maris|h||||62780||1dy|u3|o
+Stella Maris|vv|3|||62780||1dy|u3|o
 Camping Domaine de l'Abri Côtier|cp|3||1040 boulevard de France|62780||1d5|th|m
 Camping Pomme de Pin|cp|3||396 boulevard de France|62780||1d3|vy|m
 Camping de la Mer|cp|2||Cours des Champs Elysées|62780||1dd|lj|m
 Camping la Forêt|cp|3||149 boulevard de Berck|62780||1c7|pj|m
 Camping le Côte d'Opale|cp|2||Rue Roger Salengro|62780||1h3|wo|m
+La Forêt - Stella-Plage|cp|3||149 bd. de Berck|62780||1c8|ph||dt
+La Chambre des Pelouses|mh|||596 Bd Edmond Labrasse|62780||1er|rr||dt
+Welcome|mh|||47 Avenue des Peupliers, Parc Soleil|62780||1i1|xe||dt
+La Cabane du Pêcheur|mh|||402, bld victor poulain|62780||1cy|r9||dt
+Côté Mer|mh|||523, rue de Douai|62780||1cl|ol||dt
+Villa des Dunes|mh|||1450 bd. d'Angleterre|62780||1dm|ms||dt
+L'imprévu|mh|||291 allée des Jonquilles|62780||1hq|wq||dt
+Le Cadran|mh|||547, Avenue des Etats-Unis|62780||1df|op||dt
+Dunea|mh|||260 av. de Lyon|62780||1es|mb||dt
+La Pontoise|mh|||329 Avenue Maxence Van Der Meersch|62780||1ii|yn||dt

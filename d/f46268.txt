@@ -1,5 +1,17 @@
 @f46268|44.3|1.4|fr|Saint Géry-Vers
-Hôtel la Truite Dorée|h|3|28|Rue de la Barre|46090||1fc|16a
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Truite Dorée|h|3|28|Rue de la Barre|46090||1fc|16a|
 Domaine du Porche|mh||||46330||1dn|1ek|o
 Gite d'étape Le Monde allant Vers|mh||||46090||1fh|16k|o
 Village de Vacances le Domaine du Mas de Saboth|vv|4||Mas de Saboth|46090||1fy|16p|m
+Les Hauts de Saulies|mh|||89 Impasse de Sauliès|46090||1mi|12h||dt
+Camping La Chêneraie|cp|4||422, chemin du Cuzoul Haut|46090||1bl|14k||dt
+Village de Vacances La Chêneraie|vv|||422, chemin du Cuzoul Haut|46090||1bi|14l||dt
+Village de Vacances Domaine du Mas de Saboth|vv|||Domaine du Mas de Saboth|46090||1dv|141||dt
+Moulin de Benedicty|mh|||route de Figeac|46090||1b6|ct||dt
+Camping l'Arquette à Vers|cp|||Mairie|46330||1fd|176||dt
+Camping Municipal La Peupleraie|cp|||Avenue de l'Europe|46330||1az|1fv||dt
+Le Clos des Dryades|mh|||869 Chemin du bois noir|46090||1jg|yl||dt
+Le Mas de la Pommeraie|mh|||260 Rue du Vieux Quartier|46330||1b7|1k1||dt
+Un nid pour la nuit|mh|||860 Avenue de l'Europe|46330||1dm|1da||dt
+Studio|mh|||304 Rue Montois|46330||1fq|17b||dt

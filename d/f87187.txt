@@ -1,4 +1,14 @@
 @f87187|45.4|1.1|fr|Saint-Yrieix-la-Perche
-Brit Hôtel Confort la Tour Blanche|h|3|23|7 Rue des Palloux|87500||100|ts
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel Confort la Tour Blanche|h|3|23|7 Rue des Palloux|87500||100|ts|
 3Bs Biking|mh||||87500||ni|it|o
 Camping Municipal d'Arfeuille|cp|3||Route du Viaduc|87500||y1|s4|m
+Chambres d'hôtes Référence Maison du Bois charmant|mh|||2 rue du Bois Charmant|87500||ux|tv||dt
+Camping du lac d'Arfeuille|cp|3||4 Allée du Lac d'Arfeuille|87500||zr|s0||dt
+Chambres d'hôtes Veyrinas 43|mh|||Route de Veyrinas 43|87500||nk|iq||dt
+Hôtel Les Platanes|h|||40 place de la Nation|87500||un|s8||dt
+Chambre d'hôte Chez les Arédiens|mh|||28 Route de Montluc|87500||x9|qo||dt
+Chambres d'hôtes Maison Marcal|mh|||5 place du Moustier|87500||vw|se||dt
+Maison d'hôtes : Il était une fois|mh|||40 route du pont des Farges Nouzilleras|87500||19a|mi||dt
+Chambre d'hôtes Domaine du Vert tendre : Le Cocon|mh|||4 Chemin de la Ribière Le Cocon 1e etage|87500||1bt|r8||dt
+Le clos du Moulin|mh||||87500||pj|fk||dt

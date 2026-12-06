@@ -1,6 +1,10 @@
 @f41025|47.4|1.4|fr|Bracieux
-Hôtel l'Orée des Châteaux|h|2|21|9 bis route de Blois|41250||16j|12f
-Hôtel du Cygne|h|3|19|5 rue René Masson|41250||155|137
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Orée des Châteaux|h|2|21|9 bis route de Blois|41250||16j|12f|
+Hôtel du Cygne|h|3|19|5 rue René Masson|41250||155|137|
 Hôtel de la Bonn'heure|h|2|14|9 bis rue René Masson|41250||154|138
 Hôtel de la Bonheure|h|||9 bis|41250||150|130|o
 Camping Huttopia les Châteaux|cp|3||11 rue Roger Brun|41250||15k|11x|m
+La Bonnheure|h|2||9 bis rue René Masson|41250||153|139||dt
+Camping Huttopia Les Châteaux|cp|3||131 impasse des guernazelles|41250||15w|12b||dt
+Les Etangs|mh|||50 RUE DE SULLY|41250||16h|15a||dt

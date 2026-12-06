@@ -1,10 +1,15 @@
 @f21584|47.1|4.1|fr|Saulieu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais Bernard Loiseau|h|5|33|2 rue d'Argentine|21210||1dp|z1
 Hostellerie de la Tour d'Auxois|h|3|29|Square Alexandre Dumaine|21210|||
-Hôtel de Bourgogne|h|3|14|9 rue Courtépée|21210||1en|zt
+Hôtel de Bourgogne|h|3|14|9 rue Courtépée|21210||1en|zt|
 Aux Quatre Vents|h||||21210||1cp|yr|o
 Hôtel de la Poste|h||||21210||1dv|10t|o
 Hôtel du Lion d'Or|h||||21210||1ek|zt|o
 Hôtel la Tour d'Auxois|h||||21210||1e0|10j|o
 La Borne Impériale|h|2|||21210||1e9|10i|o
 La Petite Maison de Saulieu|ch||||21210||1cd|11s|mo
+Hostellerie de La Tour d'Auxois|h|3||Square Alexandre Dumaine|21210||1eg|zm||dt
+Camping de Saulieu|cp|3||Le Perron - route de Paris|21210||1hw|ws||dt
+Le Relais Bernard Loiseau|h|5||2 avenue Bernard Loiseau|21210||1e2|10o||dt
+Chambre de charme à Saulieu|mh|||12 Rue Danton|21210||1df|10d||dt

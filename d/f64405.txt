@@ -1,6 +1,9 @@
 @f64405|43.2|-0.4|fr|Morlaàs
-Hôtel l'Amandier|h|3|20|6 Place de la Hourquie|64160||133|11i
-Hôtel Bourgneuf|h|2|12|3 rue du Bourgneuf, Rue de la bastide|64160||152|12e
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Amandier|h|3|20|6 Place de la Hourquie|64160||133|11i|
+Hôtel Bourgneuf|h|2|12|3 rue du Bourgneuf, Rue de la bastide|64160||152|12e|
 Chez Curon|h|||Place de la Hourquie|64160||13i|11o|o
 Hôtel de France|h|||Place Sainte-Foy 15|64160||14e|11z|o
 Camping Municipal de Morlaàs|cp|2||Rue de la bastide|64160||15a|12a|m
+Refuge Saint-Jacques|ac|||Camping Municipal Rue Bastide|64160||15j|126||dt
+Chambre d'hôtes Camino des Moulins|mh|||1 chemin des Moulins|64160||13w|14w||dt

@@ -1,14 +1,18 @@
 @f67313|48.4|7.3|fr|Mutzig
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Zénitude les Portes d'Alsace|rt|3|84|2 rue des puits|67190||12t|15p
-Hôtel l'Ours de Mutzig|h|3|47|24 Place de la Fontaine|67190||12j|17f
+Hôtel l'Ours de Mutzig|h|3|47|24 Place de la Fontaine|67190||12j|17f|
 Hostellerie Petit Dragon|h|2|17||67190||12j|179|o
-Maison d'accueil des Sportifs|ah|||Rue du Docteur Schweitzer 17|67190||128|142|o
+Maison d'accueil des Sportifs|ac|||Rue du Docteur Schweitzer 17|67190||128|142|o
 Meublé Le jardin de Hermolsheim|ap||2||67190||110|17e|mo
-Gîte en Alsace|ap||||67190||108|18a|mo
+Gîte en Alsace|ap|3|||67190||108|18a|mo
 Meublé Chez vous|ap||||67190||12x|17e|mo
 Meublé Eben|ap||||67190||12b|16w|mo
 Meublé Hermanns|ap||||67190||12h|13w|mo
 Meublé Jardin Fleuri|ap||||67190||12w|178|mo
 Meublé L'Adret|ap||||67190||137|17f|mo
-Meublé Les Lavoirs|ap||||67190||125|17f|mo
+Meublé Les Lavoirs|ap|3|||67190||125|17f|mo
 Meublé Villa Justine|ap||||67190||13u|18e|mo
+Zenitude Hôtel Résidences Mutzig|vv|3||2 rue des puits|67190||12u|15n||dt
+Chambre le hameau - Fellerath Christian|mh|||5 C rue de l'Hôpital|67190||12n|187||dt
+Chambre d'hôtes Le 8|mh|||8 rue chassepot|67190||12c|161||dt

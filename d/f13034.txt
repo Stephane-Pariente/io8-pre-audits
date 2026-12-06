@@ -1,8 +1,15 @@
 @f13034|43.6|4.8|fr|Eygalières
-Hôtel Domaine la Pierre Blanche|h|4|15|2950 route d'Orgon|13810||1b7|1fo
-Hôtel la Bastide d'Eygalières|h|4|15|765 Chemin de Pestelade|13810||16y|18n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Domaine la Pierre Blanche|h|4|15|2950 route d'Orgon|13810||1b7|1fo|
+Hôtel la Bastide d'Eygalières|h|4|15|765 Chemin de Pestelade|13810||16y|18n|
 Mas de Val Ample|mh||||13810||176|18x|o
 Mas de la Brune|h||||13810||1bu|14b|o
 Villa Dolce Vita Fifth Season|ap||7|Impasse Perdigau 232|13810||17a|19n|mo
 Camping le Pesquie|cp|1||Route du Mas d'Aubergue|13810||1cr|11q|m
 Camping les Oliviers|cp|1||114 avenue jean jaurès|13810||18m|164|m
+Mas Grimaud|mh|||Quartier Papabiou|13810||1fq|10n||dt
+Camping Le Pesquié|cp|1||Route du Mas d'Aubergue|13810||1d2|115||dt
+Maison Paulette|mh|||135 rue de la République|13810||18x|15f||dt
+Mas Notre Dame|mh|||995, Chemin du Bagna|13810||187|1a3||dt
+Mas de l'Évidence|mh|||415 Chemin Du Mas Crema|13810||1gw|13s||dt
+Le Mas des Fées|mh|||261, Avenue de la Leque Le Mas des Fées|13810||17w|161||dt

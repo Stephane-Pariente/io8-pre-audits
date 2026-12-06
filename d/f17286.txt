@@ -1,4 +1,5 @@
 @f17286|46.1|-1.7|fr|Les Portes-en-Ré
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Jardin des Portes|mh||3|Route du Fier 32|17880||147|1o2|o
 Appartement touristique (nom non renseigné)|ap||9|Rue de la Trousse Chemise 35|17880||15m|1ky|mo
 Villa Les Amazones|ap||8|Route de la Lieutenande 10|17880||17l|1jz|mo
@@ -184,3 +185,5 @@ La Lousse|ch|||Avenue des Salines 71|17880||14s|1jk|mo
 Le Clos Ste Marie|ap|||Route du Champ Cloppé 17|17880||109|1mu|mo
 Le Coube|ch|||Avenue des Salines 71|17880||14s|1jk|mo
 Villa Nomade|ap|||Allée de la Ravalée 7|17880||129|1my|mo
+Camping Seasonova Île de Ré|cp|3||Route de la Pointe à Chabot|17880||152|1m0||dt
+Hôtel de plein air Le Phare|cp|4||Route du Fier|17880||14u|1nf||dt

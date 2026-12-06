@@ -1,6 +1,9 @@
 @f49253|47.0|-0.4|fr|Le Puy-Notre-Dame
-Hôtel Chai de la Paleine|h|3|12|10 place Jules Raimbault|49260||zj|18z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Chai de la Paleine|h|3|12|10 place Jules Raimbault|49260||zj|18z|
 L'Amandier|mh|||Rue de la Mairie 20|49260||ys|1ag|o
 La Grande Maison Loire Wine Tours|mh||||49260||13r|12c|o
 Refuge de la Collégiale|mh||||49260||yp|19o|o
 Le Clos de la Rose|ch|||Rue de la Basse Paleine 7|49260||z6|18q|mo
+Chambres d'hôtes Le Puy à Vins|mh|||10 rue des hôtels|49260||yu|19w||dt
+Chambres d'hôtes La Fée Verte|mh|||3 rue du Château|49260||wt|1hw||dt

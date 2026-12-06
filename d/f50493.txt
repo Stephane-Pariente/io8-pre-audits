@@ -1,8 +1,9 @@
 @f50493|48.7|-1.6|fr|Saint-Jean-des-Champs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Location Maison Granville|ch||4||50320||16g|128|mo
 Location saisonnière|ch||3||50320||wb|11f|mo
 Gîte|ch||2||50320||x0|121|mo
-La Petite Maison|ch||2||50320||13k|zt|mo
+La Petite Maison|ch|3|2||50320||13k|zt|mo
 Le Relais de la Vaudonnière|ch||1||50320||112|13l|mo
 Hestia Conciergerie|ap||||50320||sc|18b|mo
 L'Escale Normande|ap||||50320||13e|w9|mo

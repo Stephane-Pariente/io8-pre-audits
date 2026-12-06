@@ -1,30 +1,31 @@
 @f74080|45.7|6.3|fr|La Clusaz
-Résidence Odalys Mendi Alde|rt|4|187|180 route de la Grallière|74220||1lh|110
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys Mendi Alde|rt|4|187|180 route de la Grallière|74220||1lh|110|
 Hôtel Alpen Roc|h|3|108|388 route des grandes alpes|74220||1l9|yz
 Hôtel Beauregard|h|4|93|90 sentier du Bossonnet|74220||1l0|10i
-Hôtel au Coeur du Village|h|5|61|26 Montée du Château|74220||1kw|y5
-Hôtel Beaulieu|h|3|56|88 chemin des Éboulis|74220||1lk|zh
+Hôtel au Coeur du Village|h|5|61|26 Montée du Château|74220||1kw|y5|
+Hôtel Beaulieu|h|3|56|88 chemin des Éboulis|74220||1lk|zh|
 Saint Alban Hôtel & Spa|h|4|48|195, route de la piscine|74220||1lj|zx
 Hôtel Odalys le Chamois|h|4|41|180 route de la Grallière|74220||1lh|110
-Hôtel Carlina|h|3|39|138 chemin des Éboulis|74220||1lj|z9
+Hôtel Carlina|h|3|39|138 chemin des Éboulis|74220||1lj|z9|
 Résidence les Grandes Alpes|rt|4|38|516 route des Grandes Alpes|74220||1l8|yk
 Hôtel Bellachat|h|3|30|3815 route des confins|74220||1nl|1b3
-Hôtel la Montagne|h|2|27|9 route de la Piscine|74220||1lc|za
+Hôtel la Montagne|h|2|27|9 route de la Piscine|74220||1lc|za|
 Résidence Azureva les Aravis|rt|1|27|1990 route de l'Etale|74220||1gj|zc
-Hôtel Christiania|h|3|26|77 route du col des Aravis|74220||1l1|yr
+Hôtel Christiania|h|3|26|77 route du col des Aravis|74220||1l1|yr|
 Hôtel les Sapins|h|3|24|105 chemin des riffroids|74220||1ko|xj
-Auberge Hi la Clusaz|ac||19|007, route du Col de Croix Fry - Les Etages|74220||1et|10z
+Auberge Hi la Clusaz|ac||19|007, route du Col de Croix Fry - Les Etages|74220||1et|10z|
 Hôtel le Floralp|h|2|19|79 chemin du pré de foire|74220||1l1|xw
 Hôtel Alp'hôtel la Clusaz|h|3|15|192 route du Col des Aravis|74220||1l3|z6
 Hôtel Borderan|h|3|15|3190 route du Col des Aravis|74220||1fp|111
-Hôtel du Lac des Confins|h|2|15|4416 route des confins|74220||1ok|1cj
+Hôtel du Lac des Confins|h|2|15|4416 route des confins|74220||1ok|1cj|
 Hôtel les Airelles|h|2|13|33 place de l'Église|74220||1ky|ya
 Résidence les Cimes|rt|5|13|46 route de la Graillière|74220||1la|10z
-Hôtel la Ferme|h|2|12|1078 route du Col des Aravis|74220||1k8|yv
+Hôtel la Ferme|h|2|12|1078 route du Col des Aravis|74220||1k8|yv|
 Hôtel Chalet Alpage|h|3|10|1872 route du col de la Croix Fry|74220||1e5|ye
-Hôtel U'fredy|h|2|10|2878 route de l'étale|74220||1ey|11c
+Hôtel U'fredy|h|2|10|2878 route de l'étale|74220||1ey|11c|
 Hôtel le Vieux Chalet|h|4|7|309 route du Crêt du merle|74220||1k5|zp
-Hôtel les Chalets de la Serraz|h|4|7|3862 route du Col des Aravis|74220||1er|12s
+Hôtel les Chalets de la Serraz|h|4|7|3862 route du Col des Aravis|74220||1er|12s|
 Hôtel Prestige Odalys Le Chamoix|h|3|39||74220||1lc|119|o
 L'Etale|h|||Route du Col des Aravis 359|74220||1l8|zp|o
 Le Crêt du Loup|h|||Route du Col des Aravis 522|74220||1l6|105|o
@@ -38,3 +39,5 @@ Mme Isabelle Dhaussy|cp|4||1800 route des confins|74220||1m6|168|m
 Patagonia|ch||||74220||1lk|152|mo
 Village de Vacances Azureva la Clusaz les Confins|vv|2||3739 route des Confins|74220||1nj|1au|m
 Village de Vacances Chalet Sunset|vv|2||96 route des Fiaux|74220||1iv|zl|m
+Capfun - Plan du Fernuy|cp|4||1800 route des Confins|74220||1m6|16b||dt
+Hôtel St-Alban Hôtel & Spa|h|4||195 route de la Piscine|74220||1lj|zx||dt

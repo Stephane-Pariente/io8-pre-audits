@@ -1,5 +1,9 @@
 @f68335|48.1|7.1|fr|Thannenkirch
-Hôtel & Spa  le Clos des Sources|h|3|33|2 rue rodern|68590||10b|1k7
-Auberge la Meunière|h|3|25|30 rue Sainte Anne|68590||102|1ki
-Hôtel Haut-Koenigsbourg|h|3|9|9 rue de Rodern|68590||10k|1k6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel & Spa  le Clos des Sources|h|3|33|2 rue rodern|68590||10b|1k7|
+Auberge la Meunière|h|3|25|30 rue Sainte Anne|68590||102|1ki|
+Hôtel Haut-Koenigsbourg|h|3|9|9 rue de Rodern|68590||10k|1k6|
 Auberge le Melkerhof|h|2|8|10 lieu-dit le melkerhof|68590||10w|1gp
+Hôtel Auberge Le Melkerhof|h|2||10 lieu-dit 'Le Melkerhof'|68590||10h|1hl||dt
+Maison d'hôtes de M. VENIEL Arnaud et Christine|mh|||19 rue du Haut-Koenigsbourg|68590||11g|1ld||dt
+La maison des promeneurs - Maison d'hôtes de M. HERRMANN Bernard|mh|||1 chemin du Lecotte|68590||10c|1jx||dt

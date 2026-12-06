@@ -1,4 +1,7 @@
 @f40250|43.8|-0.6|fr|Saint-Avit
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe Mont-De-Marsan Saint-Avit|h|2|70|71 allée Mamoura|40090||wp|161
 Hôtel B&B Mont de Marsan|h|2|62|111 allée Mamoura|40090||wq|162
 B&b Hôtel|h|||Allée Mamoura 111|40090||ws|15x|o
+Kyriad Direct|h|2||71, allée Mamoura|40090||wn|15y||dt
+Hôtel B&B|h|2||111, allée de Mamoura|40090||ws|15x||dt

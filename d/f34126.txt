@@ -1,12 +1,17 @@
 @f34126|43.4|2.9|fr|Lamalou-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence le Bois de Lon|rt|3|75|Boulevard du Mourcairol|34240||1jp|1f2
-Hôtel Belleville|h|3|47|1 avenue Charcot|34240||1i9|1en
+Hôtel Belleville|h|3|47|1 avenue Charcot|34240||1i9|1en|
 Résidence Ambroise Paré|rt|4|41|1 Avenue Clémenceau|34240||1hk|1ei
 Hôtel des Thermes|h|3|32|18 rue Alphonse Daudet|34240||1i8|1e9
-Hôtel Galimar|h|2|23|17 boulevard Saint-Michel|34240||1h5|1fd
-Rêv' Hôtel|h|2|16|2 avenue du Docteur Ménard|34240||1ib|1eo
+Hôtel Galimar|h|2|23|17 boulevard Saint-Michel|34240||1h5|1fd|
+Rêv' Hôtel|h|2|16|2 avenue du Docteur Ménard|34240||1ib|1eo|
 Youkali|mh||2||34240||1gl|1dj|o
 Hôtel de Ma Tante|h||||34240||1he|1en|o
 La Chemin'Hôte|mh||||34240||1g7|1e9|o
-Le cocon des arts|ap||2|Impasse de Saint-Pierre de Rhèdes 2|34240||1g2|1e3|mo
+Le cocon des arts|ap|3|2|Impasse de Saint-Pierre de Rhèdes 2|34240||1g2|1e3|mo
 Le Serpent d'étoiles|ch||||34240||1ml|131|mo
+RESIDENCE DU BOIS DE LON|h|3||Boulevard Mourcayrol Chaîne Thermale du soleil|34240||1j3|1ex||dt
+L'HÔTEL DES THERMES|h|3||6 rue du Docteur Privat|34240||1i0|1e7||dt
+AU CLOS JOLY - CHAMBRE CIGALE|mh|||46 rue de villecelle|34240||1k8|1cw||dt
+VILLA OASIS - CHAMBRE MOON|mh|||23 Avenue de la République|34240||1jc|1dz||dt

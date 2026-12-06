@@ -1,6 +1,10 @@
 @f06103|43.9|7.2|fr|Roquebillière
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Pure Thermal Residence|rt|3|49|Route de BERTHEMONT|06450||vh|u5
 Hôtel Saint Sébastien|h|2|20|Avenue de Verdun, Route de Saint Martin Vésubie|06450||v2|va
-Ostan Hôtel|h|3|8|1 Place Corniglion Molinier|06450||v7|u1
+Ostan Hôtel|h|3|8|1 Place Corniglion Molinier|06450||v7|u1|
 Camping les Templiers|cp|3||Quartier la Bourgade|06450||wo|ui|m
 Village Vacances Cap France les Portes du Mercantour|vv|3||Berthemont-les-Bains|06450||118|rl|m
+Hôtel - Restaurant Saint-Sébastien|h|2||Avenue de Verdun|06450||y5|uk||dt
+Village Vacances Les Portes du Mercantour|vv|||Berthemont-les-Bains Villages Vacances la Semeuse|06450||13o|rp||dt
+Pure Thermal Residence|vv|||Berthemont-les-Bains Thermes de Roquebillière Route de Berthemont|06450||14c|rs||dt

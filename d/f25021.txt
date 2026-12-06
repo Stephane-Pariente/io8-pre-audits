@@ -1,9 +1,12 @@
 @f25021|46.9|5.6|fr|Arc-et-Senans
-Hôtel de la Saline Royale|h|3|31|Grande Rue|25610||10r|1dm
-Restaurant Hôtel Vertfeuille|h|3|7|9 place de l'église|25610||11x|1ga
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Saline Royale|h|3|31|Grande Rue|25610||10r|1dm|
+Restaurant Hôtel Vertfeuille|h|3|7|9 place de l'église|25610||11x|1ga|
 Arc en Sel|mh||||25610||10h|1d7|o
 Château de Roche|mh||||25610||13j|1ih|o
 Le Relais d'Arc & Senans|h|||Place de l'Église 9|25610||11z|1g9|o
 Pavillon de la Gabelle|h||||25610||117|1dp|o
 Camping la Saline les Bords de Loue|cp|3||18 rue des graduations|25610||10g|1fi|m
 Hôtel (nom non renseigné)|h||||25610||10u|1cy|mo
+La Saline - Les Bords de Loue|cp|3||32 rue des Graduations|25610||zr|1i0||dt
+Le Petit Roche|mh|||Rue des Forges|25610||11a|1i6||dt

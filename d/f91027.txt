@@ -1,5 +1,7 @@
 @f91027|48.6|2.2|fr|Athis-Mons
-Hôtel Kyriad Orly Aéroport Athis-Mons|h|3|103|5 rue Paul Demange|91200||w4|1b8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Orly Aéroport Athis-Mons|h|3|103|5 rue Paul Demange|91200||w4|1b8|
 Hôtel Orly Superior|h|2|47|7 Rue Paul Demange|91200||w6|1b0
 Hôtel de la Gare - Meublés|h|||Place Rothenburg-Ob-der-Tauber 1|91200||v8|1k9|o
 Hôtel la Rotonde|h||||91200||sy|1cf|o
+Hôtel Orly Supérieur**|h|2||7 rue Paul Demange|91200||w8|1b0||dt

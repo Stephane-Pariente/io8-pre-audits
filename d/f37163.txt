@@ -1,7 +1,13 @@
 @f37163|47.3|0.8|fr|Nazelles-Négron
-Hôtel Château de Perreux|h|4|16|36 rue de Pocé|37530||11u|1ad
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château de Perreux|h|4|16|36 rue de Pocé|37530||11u|1ad|
 Hôtel Château de la Huberdière|h|3|10|La huberdière|37530||14o|122
 Amboise Troglodyte|mh|||Rue Camille Breton 19b|37530||10t|16f|o
 Château de Nazelles|mh||||37530||10n|15o|o
 Le Petit Lussault|h||||37530||ub|14n|o
 Camping les Pâtis|cp|3||Rue Camille Breton|37530||10s|16m|m
+La Source|mh|||56 Vallée de Vaugadeland|37530||13k|12v||dt
+Le Manoir de la Guépière|mh|||2 coteau de la Guépière|37530||za|z4||dt
+Château de la Huberdière - Dolcevita au château|h|3||10 La Huberdiere|37530||14p|11h||dt
+Le Moulin de Moquesouris|mh|||21 ROUTE DE NOIZAY|37530||z2|117||dt
+Hôtel l'Aérogare|h|||4 chemin des Sables|37530||110|15e||dt

@@ -1,5 +1,7 @@
 @f83007|43.5|6.1|fr|Aups
-Le Grand Hôtel Aups|h|2|6|2 rue gendarme Duchatel|83630||zh|ya
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Grand Hôtel Aups|h|2|6|2 rue gendarme Duchatel|83630||zh|ya|
 Camping International|cp|4||495 route de Fox-Amphoux|83630||ys|we|m
 Camping Saint-Lazare|cp|3||1124 route de Moissac|83630||11u|tt|m
 Camping l'Oasis du Verdon|cp|4||181 carraire n°1|83630||||m
+L'Oasis du Verdon|cp|4||181 Carraire n°1 Route de Tourtour|83630||ye|zw||dt

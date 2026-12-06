@@ -1,6 +1,8 @@
 @f66034|42.5|2.2|fr|Campôme
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Col de Jau|ap|||Route de la Castellane|66500||15s|1cd|mo
-Gîte Saint Esteve|ap|||Rue d'Alger|66500||160|1cx|mo
+Gîte Saint Esteve|ap|2||Rue d'Alger|66500||160|1cx|mo
 Gîte Tramontane|ap|||Rue de la Tramontane|66500||15u|1cp|mo
 Gîte de la Fontaine|ap|||Rue de la Fontaine|66500||15u|1cy|mo
 Sitja Laetitia|ap|||Rue d'Alger 12|66500||15x|1cw|mo
+GÎTE DE GROUPES "LA VELLA ESCOLA"|ac|||360 Route de la Castellane|66500||15w|1cp||dt

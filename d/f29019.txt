@@ -1,4 +1,5 @@
 @f29019|48.2|-4.7|fr|Brest
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Center Brest|h|3|140|4 boulevard Léon Blum|29200||1k1|1ny
 Résidence Appart'city Brest Place de Strasbourg|rt|3|110|16/18 rue du Vercors|29200||1k7|1s2
 Résidence Barracuda And Spa|rt|4|90|32 QUAI COMMANDANT MALBERT|29200||1ea|1mt
@@ -36,3 +37,4 @@ Hôtel Little Lodge|h|2|||29200||1hu|1lh|o
 Hôtel de la Corniche|h|3||Rue Amiral Nicol 1|29200||1dg|1en|o
 Ostal Brest|ah|||Rue de Kerbriant 5|29200||1hz|21i|o
 Camping du Goulet|cp|4||Chemin de Lanhouarnec|29200||19z|18a|m
+HPA TEST EXTRANET|cp|||Place de la Liberté|29200||1gz|1ni||dt

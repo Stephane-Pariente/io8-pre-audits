@@ -1,3 +1,6 @@
 @f44209|47.1|-1.7|fr|Treillières
-Hotel ibis Nantes Nord Treillieres|h|3|70|1 RUE LAVOISIER|44119||1dd|t2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel ibis Nantes Nord Treillieres|h|3|70|1 RUE LAVOISIER|44119||1dd|t2|
 Hôtel ibis Budget Nantes Nord Treillières|h|2|51|1 rue Lavoisier|44119||1dd|t2
+La Clairière aux Chênes|mh|||7 La Barnais|44119||1lr|qa||dt
+RESTAURANT  ALBERT'S PLACE|h|||1, rue Lavoisier|44119||1dh|t3||dt

@@ -1,7 +1,18 @@
 @f40001|43.6|-0.4|fr|Aire-sur-l'Adour
-N'atura Hôtel|h|2|31|28 Avenue du 4 Septembre|40800||t1|134
-Hôtel Restaurant les Platanes|h|2|9|2/4 place de la liberté|40800||t0|12s
-Au passage de l'Adour|mh|||Rue Césaire Daugé 30|40800||sp|110|o
-La Maison des Pèlerins|mh|||Rue du Général Labat 4|40800||s1|11i|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+N'atura Hôtel|h|2|31|28 Avenue du 4 Septembre|40800||t1|134|
+Hôtel Restaurant les Platanes|h|2|9|2/4 place de la liberté|40800||t0|12s|
+Au passage de l'Adour|ac|||Rue Césaire Daugé 30|40800||sp|110|o
+La Maison des Pèlerins|ah|||Rue du Général Labat 4|40800||s1|11i|o
 Auberge de jeunesse (nom non renseigné)|ah||||40800||rm|10y|mo
 Camping les Ombrages de l'Adour|cp|2||10 rue des graviers|40800||sh|13t|m
+Ô Thil|mh|||54 Rue Paul Duthil|40800||ty|12q||dt
+Le Mas chambres et table d'hôtes - Chambre St Mont|mh|||Le Mas 17 rue du Château|40800||rj|10h||dt
+Le Jardin sur l'eau|mh|||25 Rue Carnot|40800||s4|120||dt
+L'Aire de Repos|ac|||25 Rue Carnot|40800||s4|120||dt
+Au gré de l'Adour|ac|||24 route de Duhort|40800||tb|10f||dt
+La chapelle des Ursulines|ac|||40 rue Félix Despagnet|40800||r5|10d||dt
+A la maison|ah|||13 Rue Félix Despagnet|40800||rq|113||dt
+Le Relais de la Coquille|ah|||21 Rue Félix Despagnet|40800||rl|10x||dt
+Hôtellerie du Carmel Saint Joseph d’Aire|ac|||6 Rue Maubec|40800||s6|12h||dt
+Hébergement collectif associatif|ac|||38 Bis Rue des Maraîchers|40800||r8|15h||dt

@@ -1,5 +1,8 @@
 @f40131|43.8|-0.3|fr|Labastide-d'Armagnac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Chalet chez Françoise|mh||6|Cours Maubec 12|40240||1az|vg|o
 Château du Prada|mh|||Cours Maubec|40240||1aq|vr|o
 Villa des Remparts|mh||||40240||1bh|vo|o
-Le Clos Bleu|ch|||Place Royale 19|40240||1b7|vo|mo
+Le Clos Bleu|ch|4||Place Royale 19|40240||1b7|vo|mo
+Au Relais Gascon|h|||25 cours Maubec|40240||1b4|v7||dt
+Les Chambres de Labastide|mh|||200 route du Frêche|40240||1b5|vr||dt

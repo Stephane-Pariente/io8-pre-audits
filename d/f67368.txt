@@ -1,10 +1,16 @@
 @f67368|48.3|7.3|fr|Ottrott
-Hôtel Restaurant du Mont Sainte Odile|h|2|71|Mont Sainte-Odile|67530||124|sw
-Hostellerie des Châteaux & Spa|h|4|64|11 rue des Châteaux|67530||17m|y0
-Hôtel le Clos des Délices|h|4|35|17 route de Klingenthal|67530||19h|y9
-Hôtel l'Ami Fritz|h|3|26|8 rue des Châteaux|67530||17k|y5
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant du Mont Sainte Odile|h|2|71|Mont Sainte-Odile|67530||124|sw|
+Hostellerie des Châteaux & Spa|h|4|64|11 rue des Châteaux|67530||17m|y0|
+Hôtel le Clos des Délices|h|4|35|17 route de Klingenthal|67530||19h|y9|
+Hôtel l'Ami Fritz|h|3|26|8 rue des Châteaux|67530||17k|y5|
 Résidence des Châteaux|h|3|18|Place de l'Église|67530||17o|yh
 6717|h|4||Route de Klingenthal 17|67530||19n|y2|o
 Aux Chants des Oiseaux|h||||67530||16z|100|o
 Domaine Le Moulin|h||||67530||19p|y6|o
 Village de Vacances le Domaine Saint-Jacques|vv|3||Route du Mont Sainte-Odile|67530||1ac|u7|m
+Hôtel La résidence des Châteaux|h|3||11 rue des châteaux|67530||17n|xw||dt
+Les chambres chez Christine|mh|||1 rue du Schliffweg|67530||18y|109||dt
+Chambres d'hôtes chez Mado MAURER|mh|||11 rue du Roedel|67530||18q|11r||dt
+Hôtel Aux Chants des Oiseaux|h|||6 rue du Vignoble|67530||179|ze||dt
+Chambre d'hôtes Chez Valérie|mh|||9 rue du stade|67530||18c|116||dt

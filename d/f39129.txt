@@ -1,4 +1,10 @@
 @f39129|46.5|5.8|fr|Chaux-des-Crotenay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chalet (nom non renseigné)|ch||||39150||181|1bs|mo
-Gîte Haut Jura|ch||||39150||18b|1cb|mo
+Gîte Haut Jura|ch|3|||39150||18b|1cb|mo
 Gîtes les Cornouillers|ch||||39150||19c|18g|mo
+Camping Le Bois Joli|cp|||Route de la Piscine|39150||18m|198||dt
+Les Cyclamens|vv|||1 rue des Vignes|39150||17x|1br||dt
+Hôtel-Restaurant des Lacs|h|||Pont de la Chaux 9  route de Genève|39150||16y|138||dt
+Les Carmias|ac|||grande rue|39150||188|1bn||dt
+Les Gentianes|ac|||1 rue des vignes|39150||183|1bt||dt

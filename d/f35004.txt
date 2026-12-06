@@ -1,14 +1,19 @@
 @f35004|48.3|-1.7|fr|Val-Couesnon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Morissais|mh||5|La Morissais|35460||1cu|1sb|o
 Les Marches du Mont|mh||5|Le Guiborel|35460||10p|223|o
 Ô Jardin Sakura|mh||3|Rue de la Libération 4|35460||y1|1qw|o
 Le Guiborel|mh||2|Le Guiborel|35460||11n|22n|o
 Les Pommiers|mh||2|Rue des Pommiers 3|35460||xj|1qz|o
-Cosy Er Lann|mh|||Rue de Pontorson 25|35560||18x|1o2|o
-Ker-Loën|mh||||35560||198|1pe|o
-Roc'Land|h|||La Lande|35460||z4|1o8|o
+Cosy Er Lann|ap|||Rue de Pontorson 25|35560||18x|1o2|o
+Ker-Loën|ap||||35560||198|1pe|o
+Roc'Land|h|2||La Lande|35460||z4|1o8|o
 L'Abri du Pèlerin|ch|||Rue de la Filandrie|35560||18n|1ny|mo
 La Coquillonnaie|ch|||La Coquillonnaie|35460||xf|1xg|mo
 La Mahommerie|ch|||La Mahommerie|35460||z3|1ip|mo
 Le Moulin de Babel|ch|||Le Vieux Moulin 376|35560||1ee|1m3|mo
 Les Camélias|ch|||Le Guiborel|35460||11p|22n|mo
+Camping Les Jardins des Coccinelles|cp|||Saint-Ouen-la-Rouërie 101 Neuville|35460||12n|29b||dt
+Chambres d'hôtes Le 1900|mh|||Antrain 15 rue René Le Hérissé|35560||18j|1o3||dt
+An Ti Kozh|mh|||La Fontenelle 370 La Dalimeraie|35560||1dj|1k7||dt
+La Maison de Claire|mh|||Antrain 2 rue du Couesnon|35560||18v|1nd||dt

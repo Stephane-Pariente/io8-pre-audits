@@ -1,10 +1,27 @@
 @f71014|46.8|4.1|fr|Autun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Autun|h|3|46|3 RUE LOUIS ARAGON|71400||16n|1pc
-Hôtel le Terminus|h|3|23|22 avenue de la République|71400||16x|1hr
-Hôtel de la Gare|h|3|21|18, avenue de la République|71400||16v|1hm
+Hôtel le Terminus|h|3|23|22 avenue de la République|71400||16x|1hr|
+Hôtel de la Gare|h|3|21|18, avenue de la République|71400||16v|1hm|
 Hôtel Restaurant les Jardins du Lac|h|2|20|1 rue Louis Aragon|71400||16r|1pd
-Hôtel Restaurant du Commerce|h|3|19|20 Avenue de la république|71400||16w|1hp
+Hôtel Restaurant du Commerce|h|3|19|20 Avenue de la république|71400||16w|1hp|
 Hostellerie du Vieux Moulin|h||||71400||18u|1hr|o
 Hôtel le Grand Café|h||||71400||15p|1jg|o
 Hôtel-Restaurant Ibis|h|3|||71400||16o|1pn|o
 Camping d'Autun|cp|3||Les Chaumottes|71400||||m
+Chambres d'Hôtes "Moulin Renaudiots"|mh|||1 Chemin du Vieux Moulin|71400||161|1wx||dt
+Camping d'Autun|cp|3||6 Rue du Traité d'Anvers|71400||19q|1hb||dt
+Centre International de Séjour - Espace Saint EX|vv|||BP 123 1 et 3 Rue Saint-Exupéry|71400||167|1gj||dt
+Hôtel-Restaurant Les Jardins du Lac|h|2||Plan d'Eau du Vallon|71400||16m|1nv||dt
+Le Domaine|mh|||1 Chemin du Cerveau|71400||165|1sm||dt
+Appart'hôtel Le Pied à Terre|h|||56, rue de la Grille|71400||16t|1hs||dt
+Chambre d'Aut|mh|||6 Rue du Faubourg Saint Pancrace|71400||14e|1kr||dt
+Maison Sainte-Barbe - Marie-Luce Lequime|mh|||7 Place Sainte-Barbe|71400||146|1jo||dt
+Gîte La Mine|mh|||1 Route de la Chicole et de Montjeu|71400||12c|1ka||dt
+Hostellerie du Vieux Moulin|h|||4 chemin Philip Gilbert Hamerton|71400||15x|1k0||dt
+Chambre d'hôtes " L' Annexe "|mh|||Fragny 2 BIS Rue de la Garenne Bretin|71400||tm|1uk||dt
+Panoramique|mh|||15 rue de planoise|71400||134|1mu||dt
+Chez Rosa 1|mh|||2 Rue Sainte-Barbe|71400||146|1jm||dt
+Villa Saint-Lazare|h|||16 Rue aux Raz|71400||14t|1iz||dt
+Maison Luisa|h|||7 Avenue Charles de Gaulle|71400||15u|1j2||dt
+L'Arbre Voyageur|h|||7 Avenue Charles de Gaulle|71400||15u|1j2||dt

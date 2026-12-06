@@ -1,4 +1,5 @@
 @f88447|47.8|6.6|fr|Saulxures-sur-Moselotte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Croisée Pierre|mh||6||88290||1b1|1es|o
 Villa Granité|mh|3|3|254|88290||15w|1aj|o
 Chambre d'hôtes - M. Mme Viant|mh|3|1||88290||15y|1fz|o
@@ -8,7 +9,7 @@ La Ferme De Jean|mh||||88290||1d1|1ir|o
 La Calècherie|ch|4|6||88290||1a1|1cz|mo
 Chalet du Lac|ch|3|5||88290||16o|162|mo
 Les Trésanes|ch|5|5||88290||15y|17w|mo
-Chalet Les Brimbelles|ch||4||88290||16z|15s|mo
+Chalet Les Brimbelles|ch|2|4||88290||16z|15s|mo
 La Retorderie|ch||4||88290||18t|1fr|mo
 Le Bien'Hêtre|ch||4||88290||17q|13v|mo
 Les Douze Mulets|ch||4||88290||161|17w|mo
@@ -20,16 +21,20 @@ Chalet Desilvestre|ch||2||88290||15x|1ab|mo
 Chalet Lordier|ch||2||88290||167|1e6|mo
 L'Atelier|ch||2||88290||17s|13w|mo
 Le Logis du Grettery|ch||2||88290||15d|17m|mo
-Gîte de Grettery|ap||1||88290||14w|16t|mo
+Gîte de Grettery|ap|2|1||88290||14w|16t|mo
 Les Hangars|ch|4|1||88290||15q|19a|mo
 Camping Base de Loisirs du Lac de la Moselotte|cp|4||336 route de Amias|88290||16g|16c|m
 Chalet (nom non renseigné)|ch|||4226|88290||1ca|1ie|mo
 Chalet (nom non renseigné)|ch||||88290||1bi|1lr|mo
 Domaine de la Cascade|ch||||88290||16w|144|mo
 Ecole des Tayeux|ap||||88290||1as|1bp|mo
-Gites de la Génitraie|ch||||88290||1b9|1ch|mo
-Gîte Viaux-Fontaine|ch||||88290||1br|1dh|mo
+Gites de la Génitraie|ch|2|||88290||1b9|1ch|mo
+Gîte Viaux-Fontaine|ch|2|||88290||1br|1dh|mo
 Gîte de Laubet|ch||||88290||1bf|1bh|mo
 Gîte de groupe "Les Récès"|ch|||3390|88290||1ba|1ha|mo
 Le Refuge de Création|ap|2|||88290||18p|1ek|mo
 L’Étang des Sapins|ch|||311|88290||1a0|1d2|mo
+Locatifs de plein air au camping du lac|pr|||Les Amias|88290||17r|1cb||dt
+Gîte de groupe basinroche|ac|||29 Chemin du Bois Lasau|88290||15d|1gb||dt
+Gîte de groupe de la moselotte|ac|||105 Rue Jules Ferry|88290||164|1du||dt
+Gîte de groupe "la calècherie"|ac|||311 Traverse des Tayeux|88290||1at|1d4||dt

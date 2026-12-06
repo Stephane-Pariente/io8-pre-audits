@@ -1,8 +1,23 @@
 @f13065|43.5|4.7|fr|Mouriès
-Résidence Goélia le Mas des Arènes|rt|3|53|Impasse des Arènes|13890||1go|1cl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia le Mas des Arènes|rt|3|53|Impasse des Arènes|13890||1go|1cl|
 Hôtel Terriciaë|h|3|31|84 Route de Maussane|13890||1hq|173
 Hôtel Restaurant le Vallon de Gayet|h|3|29|Route de servanes|13890||1iz|1ac
 Chateau de Servanes|h|3|16|Domaine DE SERVANES|13890||1ky|1a6
 Le Vallon de Gayet|h|3|||13890||1jh|19f|o
 Autour du Mas|ch|||Chemin du Mas Saint-Paul|13890||1dg|1nh|mo
 Mas Aïgo Claro|ap||||13890||1dy|16a|mo
+Château de Servanes|h|3||Domaine de Servanes|13890||1ij|1ew||dt
+Hôtel Terriciaë|h|3||14 route de Maussane|13890||1ia|16h||dt
+Les Amandaies|cp|||Mas Bou Malek - D17 MOURIES chemin du mas saint paul|13890||1el|1of||dt
+Mas du Brau - Mme Zimmermann|mh|||Chemin du Mas de Brau|13890||1gu|18t||dt
+La Bastide de la Luciole des Alpilles|mh|||4 espace société philomene|13890||1g2|19c||dt
+Mas de la Coussoulade - Chambre|mh|||5 ch du Mas St Paul|13890||1ep|1jv||dt
+Lou Ventoulet|mh|||6037 route du Férigoulas|13890||1jp|16t||dt
+Mas de Vincent|mh|||Le Coussoul|13890||1fh|1fn||dt
+Maison de Famille - Mme Besson|mh|||35 Cours Paul Revoil|13890||1ij|1ew||dt
+Cigales sous oliviers - Mme Ramel|mh|||16 avenue des Alpilles|13890||1ij|1ew||dt
+Aqui sian bèn|mh|||38 Les Villas l'Espigoulier Les lotissements communaux|13890||1ij|1ew||dt
+La Bergerie de Cigalon - Mme Cantet|mh|||45 avenue des Alpilles|13890||1ij|1ew||dt
+Mas des Artistes - M Jeanne|mh|||1 route de Servanes|13890||1gi|1bm||dt
+Mas l'Aigo Claro|mh||||13890||1gu|1bk||dt

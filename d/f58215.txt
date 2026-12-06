@@ -1,8 +1,10 @@
 @f58215|47.1|2.8|fr|Pouilly-sur-Loire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant le Relais de Pouilly|h|3|23|QUAI DE LOIRE|58150||19s|1ed
-Hôtel Relais les 200 Bornes|h|3|11|1 avenue de la Tuilerie|58150||1bh|1df
-Hôtel Restaurant le Coq Hardi|h|3|11|42 avenue de la tuilerie|58150||1d3|1ab
+Hôtel Relais les 200 Bornes|h|3|11|1 avenue de la Tuilerie|58150||1bh|1df|
+Hôtel Restaurant le Coq Hardi|h|3|11|42 avenue de la tuilerie|58150||1d3|1ab|
 Babette|mh|||Quai Marcel Demarqui|58150||1dt|186|o
-La Pouillyzotte|mh|3||Rue de Charenton|58150||1b4|1e9|o
+La Pouillyzotte|ap|3||Rue de Charenton|58150||1b4|1e9|o
 Relais de Pouilly|h|3|||58150||17m|1fv|o
 Camping le Malaga|cp|3||Route des Loges|58150||1kk|z4|m
+Camping Le Malaga|cp|3||Quai de Loire Route des Loges|58150||1g3|144||dt

@@ -1,3 +1,7 @@
 @f21128|47.1|4.3|fr|Chailly-sur-Armançon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Golf Château de Chailly|h|4|45|Allée du château|21320||1ce|1fx
-Le jardin des sens|mh||||21320||1jr|1ei|o
+Le jardin des sens|ap||||21320||1jr|1ei|o
+Hôtel Golf Château de Chailly|h|4||Allée du Château|21320||1c0|1gc||dt
+Aux blés d'Or|mh|||14 Rue du Champ de Foire|21320||1cj|1gb||dt
+Chez Françoise|mh|||14 Grande Rue|21320||1c9|1fy||dt

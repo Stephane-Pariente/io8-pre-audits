@@ -1,6 +1,10 @@
 @f14162|48.8|-0.6|fr|Clécy
-Hôtel au Site Normand|h|3|17|2 rue des châtelets|14570||wd|wj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel au Site Normand|h|3|17|2 rue des châtelets|14570||wd|wj|
 Domaine du Golf de Clécy|h|3|||14570||qg|oo|o
 Le Manoir de Placy|mh||||14570||x3|y8|o
 Le Pont du Vey|mh||||14570||wc|yd|o
 Le Relais du Grand Camp|ch||||14570||vl|ty|mo
+Domaine du Golf de Clécy|h|||Manoir de Cantelou|14570||pu|p4||dt
+CAPA'VENTURE Gîte de groupe week-end|vv|||1 rue de la Faverie|14570||u4|zj||dt
+Hébergement de groupe - Centre de Pleine Nature Lionel Terray|ac|||1 Le Viaduc|14570||ub|108||dt

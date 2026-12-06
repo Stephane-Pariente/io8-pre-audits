@@ -1,3 +1,6 @@
 @f13083|43.7|4.7|fr|Rognonas
-Hôtel l'Escale des Alpilles|h|3|14|20 Boulevard des  Arènes|13870||1iv|s8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Escale des Alpilles|h|3|14|20 Boulevard des  Arènes|13870||1iv|s8|
 Mad de Rey|h||||13870||1fh|rh|o
+Mas de Rey|mh|||980, Route du Mas de Rey|13870||1fh|rh||dt
+Mas Paloma|mh|||60 Chemin des Limites|13870||1ez|rb||dt

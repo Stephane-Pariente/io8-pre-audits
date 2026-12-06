@@ -1,5 +1,6 @@
 @f40187|43.7|-1.5|fr|Moliets-et-Maa
-Résidence Goelia les Terrasses de l'Océan|rt|3|73|Place de la Bastide|40660||157|vl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goelia les Terrasses de l'Océan|rt|3|73|Place de la Bastide|40660||157|vl|
 Hôtel de l'Océan|h|3|16|Rue de la Balise|40660||16h|ux
 Souvenirs d'enfance|mh||2|Impasse de la Louvine 6|40660||197|14e|o
 Le Chill|h|||Avenue des Lacs 160|40660||14g|12u|o
@@ -10,3 +11,12 @@ Chalet (nom non renseigné)|ch||||40660||17b|v8|mo
 Chalet (nom non renseigné)|ch||||40660||16c|v2|mo
 Village de Vacances Land'island|vv|3||1010 rue des Templiers|40660||19n|16i|m
 Vvf Villages Club Intense les Plages des Landes|vv|3||Rue chambrelent|40660||14m|zn|m
+Camping Les Cigales Vagues Océanes|cp|3||Départementale 117 2290 avenue de l'Océan|40660||167|wb||dt
+Camping Le Saint Martin|cp|5||2655 Avenue de l'Océan|40660||16g|v9||dt
+Camping Landisland|cp|5||1010 Rue des Templiers|40660||19d|177||dt
+Résidence Lagrange Vacances La Clairière aux Chevreuils|vv|||Rue des Craquillots Clairière aux Chevreuils - Lagrange|40660||135|z3||dt
+Résidence Pierre et Vacances|vv|||Rue Brémontier|40660||13w|xy||dt
+Les  Chambres du Houron|mh|||12 Allée du Houron|40660||16l|zd||dt
+Madame Vacances Résidence du Golf|vv|||Avenue du Tuc|40660||14t|w5||dt
+Villas Madame Vacances Club Royal|vv|||Rue Aliénor d'Aquitaine|40660||13e|xl||dt
+Le Grand Yote|mh|||1554 Avenue des Lacs|40660||159|13i||dt

@@ -1,15 +1,19 @@
 @f48027|44.4|3.5|fr|Mont Lozère et Goulet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Chemins Francis|h|2|32|9 place du Pont|48190||tp|19a
 Les Chalets Du Goulet|mh||14|Route du Goulet 2101|48190||u6|1uz|o
 Gîte d'étape "le Poulitou"|mh|||Rue Principale 32|48190||o7|1th|o
 Gîte et Table d'Hôtes "Les Airelles"|ah||||48250||16k|2li|o
-Gîte et Table d'Hôtes de l'Estampe|ah||||48250||13g|2bx|o
+Gîte et Table d'Hôtes de l'Estampe|ap|2|||48250||13g|2bx|o
 Hôtel restaurant Les Sources|h||||48250||15p|2jz|o
 Le Malmont|h|2||Avenue du Pont 1|48190||tw|19o|o
 Modern'Hôtel|h|2||Place du Pont 9|48190||tl|19t|o
 Relais de Modestine|mh||||48250||15w|2ih|o
 Auberge de jeunesse (nom non renseigné)|ah||||48250||15c|2fe|mo
-Gîte de l'Escoutal|ch||||48190||ws|1zb|mo
+Gîte de l'Escoutal|ch|2|||48190||ws|1zb|mo
 Maison d'hôtes (nom non renseigné)|mh||||48250||164|2if|mo
 Maison d'hôtes (nom non renseigné)|mh||||48190||ub|1uw|mo
 Village de Vacances le Bleymard|vv|3||Route du Mont Lozère|48190||qr|1ul|m
+HOTEL LA REMISE|h|2||Le Bleymard Quartier de la Remise|48190||p3|1uh||dt
+HOTEL DU PONT|h|||7 place du Pont|48190||tj|19r||dt
+CHEZ LIONEL|ac|||St Jean du Bleymard 17 Lotissement Les Estremières|48190||pt|1tj||dt

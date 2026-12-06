@@ -1,3 +1,6 @@
 @f15189|44.8|2.1|fr|Saint-Gérons
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Domaine la Plage du Garoustel|cp|3||Lieu-dit Rénac|15150||11s|wb|m
 Camping les Rives du Lac Cantalès|cp|3||Lieu-dit Espinet|15150||13i|tj|m
+Camping Les Rives du Lac|cp|3||Plage d'Espinet|15150||11m|10b||dt
+Domaine La Plage du Garoustel|cp|3||1 Route de Rénac-Plage|15150||12d|w1||dt

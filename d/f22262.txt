@@ -1,3 +1,6 @@
 @f22262|48.3|-3.1|fr|Quintin
-Hotel du Commerce|h|1|10|2 rue rochonen|22800||s9|1gc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel du Commerce|h|1|10|2 rue rochonen|22800||s9|1gc|
 Camping Municipal du Lac|cp|2||Chemin de la côte|22800||tv|1j9|m
+Camping du Lac|cp|2||1 rue du chemin des Côtes|22800||s5|1hn||dt
+Chez Catie|mh|||9 Rue des Douves|22800||sw|1h1||dt

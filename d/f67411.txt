@@ -1,13 +1,17 @@
 @f67411|48.3|7.3|fr|Rosheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hostellerie du Rosenmeer|h|3|20||67560||1kt|1gv|o
 La Rose d'Alsace|mh||4||67560||1i7|1a8|o
 Chambres à louer Nid de Cigognes|mh||2||67560||1j1|1bb|o
 La Paix Saint-Benoît|h||||67560||1hp|19b|o
 Gurzelers Ferienhaus|ap||3||67560||1ii|18h|mo
-Au vieux séchoir|ap||2|Rue de Dorlisheim 7|67560||1kx|1gb|mo
-Aux oiseaux de passage|ap||2||67560||1hb|18t|mo
+Au vieux séchoir|ap|3|2|Rue de Dorlisheim 7|67560||1kx|1gb|mo
+Aux oiseaux de passage|ap|3|2||67560||1hb|18t|mo
 Herr WIPFs Ferienwohnung - 2|ap||2||67560||1is|1aj|mo
 Meublé de Mme Meyer Claire|ap||2||67560||1gq|196|mo
-Les Hauts de Rosheim|ap||1||67560||1ib|16w|mo
+Les Hauts de Rosheim|ap|3|1||67560||1ib|16w|mo
 Herr Rémy Ulmers Ferienwohnungen|ap||||67560||1it|1bw|mo
 Le clos des pommiers|ap||||67560||1gy|196|mo
+Les cigognes de Rosheim|mh|||12 rue du Général de Gaulle|67560||1i3|191||dt
+Au repos des vignes|mh|||4 rue Netter|67560||1il|1ah||dt
+La maisonnette bleue|mh|||21 avenue Clémenceau|67560||1iq|19z||dt

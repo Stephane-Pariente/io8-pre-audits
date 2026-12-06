@@ -1,12 +1,17 @@
 @f40119|43.5|-0.8|fr|Hagetmau
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant des Lacs d'Halco|h|4|19|ROUTE DE CAZALIS|40700||12f|1dn
-Hôtel la Crémaillère|h|2|10|616 avenue du trace|40700||14h|1ht
-Hôtel Restaurant le Jambon|h|3|7|245 Rue Carnot|40700||17a|1lo
+Hôtel la Crémaillère|h|2|10|616 avenue du trace|40700||14h|1ht|
+Hôtel Restaurant le Jambon|h|3|7|245 Rue Carnot|40700||17a|1lo|
 Les Lacs d'Halco|h||19|Route de Cazalis|40700||12g|1aj|o
 Chez Pierre & Blandine BATS|mh||1|Chemin de Bousqueton 56|40700||15w|1iy|o
-Maison Camé - Le Pressoir|ap||4|Route de Lacrabe 261|40700||10a|1mu|mo
+Maison Camé - Le Pressoir|ap|2|4|Route de Lacrabe 261|40700||10a|1mu|mo
 L'écurie de Bidalon|ap||3|Chemin de Bidalon|40700||18e|1jk|mo
 La Gloriette|ap||2|Avenue du Trace 449|40700||14t|1i8|mo
 Madame Marie TASTET|ap||1|Rue Saint-Girons 149|40700||17j|1ko|mo
-Gîte aux fleurs|ap|||Chemin de Labraouste 356|40700||167|1ry|mo
+Gîte aux fleurs|ap|3||Chemin de Labraouste 356|40700||167|1ry|mo
 Relais de Saint-Jacques|ap||||40700||17w|1js|mo
+Laouilleroun|mh|||65 chemin de Laouilleroun|40700||16f|1po||dt
+Le Relais Basque|mh|||3 rue Pascal Duprat|40700||170|1l7||dt
+Complexe d'entraînement sportif international|vv|||BP 26 Cité Verte - Place de Tordesillas|40705||162|1m2||dt
+La Chaise Haute|mh|||857 chemin de Peyroulet|40700||15i|1fk||dt

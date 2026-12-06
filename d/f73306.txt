@@ -1,7 +1,8 @@
 @f73306|45.0|6.3|fr|Valloire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Chalets du Galibier I|rt|4|92|Route du Galibier, Moulin Benjamin|73450||15e|xl
 Résidence Odalys le Hameau et Chalets de la Vallée d'Or|rt|3|80|Chalet Edelweiss|73450|||
-Résidence Goélia les Chalets de Valoria|rt|3|78|Les Charbonnières|73450||1a2|118
+Résidence Goélia les Chalets de Valoria|rt|3|78|Les Charbonnières|73450||1a2|118|
 Résidence les Chalets du Galibier II|rt|4|74|Route du Galibier, Moulin Benjamin|73450||15e|xl
 Résidence le Hameau de Valloire|rt|3|40|Chemin de la Curiaz|73450||1d6|10j
 Hôtel-Club les Essarts|h|2|35|5 rue de Tigny|73450||19h|104
@@ -9,10 +10,10 @@ Hôtel du Centre|h|2|21|Route des Grandes Alpes|73450||19y|zi
 Hôtel Christiania|h|3|19|Avenue de la Vallée d'Or|73450||19l|zk
 Hôtel le Crêt-Rond|h|3|17|Route du Galibier|73450||15e|xl
 Hôtel les Mélèzes|h|3|15|RUE DU TIGNY|73450||19h|104
-Les Cimes d'Aurea Résidence & Spa|rt|4|15|Lieu dit La ruaz|73450||16h|xb
-Hôtel le Tatami|h|2|12|Route des Granges|73450||1cx|11g
-Hôtel les Gentianes|h|1|8|7 route de Villards|73450||1a3|100
-La Pulka Galibier|h||54||73450||15d|xe|o
+Les Cimes d'Aurea Résidence & Spa|rt|4|15|Lieu dit La ruaz|73450||16h|xb|
+Hôtel le Tatami|h|2|12|Route des Granges|73450||1cx|11g|
+Hôtel les Gentianes|h|1|8|7 route de Villards|73450||1a3|100|
+La Pulka Galibier|vv||54||73450||15d|xe|o
 Chalet Les Plans|ah||33||73450||1as|10p|o
 La Joie de Vivre|ah||25|Rue des Moulins 43|73450||1ax|10k|o
 Le Val D'or|ah||11|Chemin de l'Oratoire 59|73450||15e|wl|o
@@ -228,3 +229,7 @@ Village Vacances Chalet du Havre|vv|2||76 Chalet du Havre|73450||||m
 Village de Vacances Néaclub la Pulka Galibier|vv|3||Les Verneys|73450||14j|x7|m
 Virolet|ch|||145|73450||18y|xm|mo
 Vitalis|ap|3|||73450||166|xc|mo
+Hôtel du Centre|h|2||Rue des Grandes Alpes|73450||1a1|zs||dt
+Camping Caravaneige de Sainte-Thècle|cp|2||Route des Villards|73450||1ax|zy||dt
+Hôtel Les Essarts|h|2||Hameau de Tigny|73450||193|104||dt
+Résidence Lagrange - Les Chalets du Galibier 1|vv|||Le Moulin Benjamin Les Chalets du Galibier - Route du Galibier|73450||186|xn||dt

@@ -1,7 +1,8 @@
 @f84017|44.0|5.0|fr|Bédoin
-Hôtel des Pins|h|3|26|171 chemin des crans|84410||ul|1f4
-Hôtel la Garance|h|2|17|3863 route du Mont Ventoux|84410||xh|1q6
-Hôtel Restaurant l'Escapade|h|2|10|83 rue du marché aux raisins|84410||yu|1du
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Pins|h|3|26|171 chemin des crans|84410||ul|1f4|
+Hôtel la Garance|h|2|17|3863 route du Mont Ventoux|84410||xh|1q6|
+Hôtel Restaurant l'Escapade|h|2|10|83 rue du marché aux raisins|84410||yu|1du|
 Hôtel le Guintrand|h|2|6|3807 route du Mont Ventoux|84410||xh|1q3
 Domaine le Van|mh||||84410||uk|1c4|o
 Gîte de Sugarin|mh|||Chemin des Febriers et du Ventoux 27|84410||xk|1pu|o
@@ -20,3 +21,5 @@ Maison d'hôtes (nom non renseigné)|mh||||84410||10v|1n8|mo
 Maison d'hôtes calme proche village|ap||||84410||uu|1ew|mo
 Nautilhomes|ch||||84410||10l|1ff|mo
 Village de Vacances Tourisme Famille les  Florans|vv|3||Chemin des Florans|84410||z5|1df|m
+Camping la Garenne|cp|2||120 Chemin de l'ancien stade|84410||x1|1el||dt
+Chambres d'hôtes Ventoux Cocoon|mh|||33 Chemin la Grand Côte|84410||z7|1fs||dt

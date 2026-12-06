@@ -1,6 +1,8 @@
 @f37042|47.1|-0.1|fr|Candes-Saint-Martin
-Residence Chateau de Candes Art And Spa|rt|4|21|46 ROUTE DE COMPOSTELLE|37500||vp|1ap
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Residence Chateau de Candes Art And Spa|rt|4|21|46 ROUTE DE COMPOSTELLE|37500||vp|1ap|
 Ancien Hôtel de la Prévôté|h||||37500||us|1c6|o
 Château de Candes|h|||Rue Trochet 11|37500||uu|1bt|o
 La Basinierre|mh||||37500||vn|1al|o
 Camping les Terres de Belle Rive|cp|2||2 route de Chinon|37500||tf|1es|m
+Camping Les terres de Belle Rive|cp|2||2 route de Chinon|37500||tz|1e8||dt

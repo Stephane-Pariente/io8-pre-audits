@@ -1,6 +1,7 @@
 @f40126|43.6|-1.1|fr|Hinx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Flodo Isca|ch||2|Route de Dax|40180||s9|1c0|mo
-Gite Laplante, ferme chevaux|ch||||40180||xb|189|mo
+Gite Laplante, ferme chevaux|ch|3|||40180||xb|189|mo
 Gîte d'Arriguepeou|ch||||40180||v6|16s|mo
-La Maison du Meunier|ch||||40180||x9|1ap|mo
-Le chalet|ch||||40180||x6|1ao|mo
+La Maison du Meunier|ch|3|||40180||x9|1ap|mo
+Le chalet|ch|2|||40180||x6|1ao|mo

@@ -1,6 +1,15 @@
 @f08363|49.8|4.5|fr|Revin
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Au point du jour|mh|||Avenue Danton 13|08500||12j|12y|o
 Auberge "Ferme du Malgré Tout"|ah||||08500||14z|1f0|o
 Le François 1er|h|||Quai Camille Desmoulins 46|08500||13y|12x|o
 Camping les Bateaux|cp|3||95 quai Edgar Quinet|08500||141|113|m
-Le Relais de Victor|ch|||Rue Victor Hugo 3|08500||13y|128|mo
+Le Relais de Victor|ch|3||Rue Victor Hugo 3|08500||13y|128|mo
+Camping Les bateaux - Revin|cp|3||95 Quai Edgar Quinet|08500||140|10d||dt
+Chambre d'hôtes "Entre Meuse et Forêt"|mh|||71 avenue du Général de Gaulle|08500||10m|11q||dt
+Aire de camping-car - Revin|cp|||Parking du Port|08500||13f|124||dt
+Le wigwam|h|||31 rue Gambetta|08500||13e|12w||dt
+Auberge du Mont Malgré Tout|h|||Route des Hauts Buttés|08500||10w|1dx||dt
+Gîte "Au bord de Meuse"|ac|||La Petite Commune|08500||tm|1lf||dt
+Chambres d'hôtes la bonne source|mh|||187 rue Waldeck Rousseau|08500||12z|112||dt
+Chambres d'hôtes "Les écureuils"|mh|||812 rue Jean Macé|08500||12p|z6||dt

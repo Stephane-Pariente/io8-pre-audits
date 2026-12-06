@@ -1,3 +1,6 @@
 @f15268|44.7|2.1|fr|Le Rouget-Pers
-Hôtel des Voyageurs|h|3|23|20 avenue du 15 septembre 1945|15290||174|11b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Voyageurs|h|3|23|20 avenue du 15 septembre 1945|15290||174|11b|
 Camping du Viaduc|cp|3||Le Ribeyrès|15290||1a8|14t|m
+Camping de la Ferme de Viescamp|cp|3||Pers 15 avenue des Tilleuls|15290||1gl|124||dt
+Camping du Viaduc|cp|3||Pers 12 rue du Viaduc Le Ribeyrès|15290||1l6|176||dt

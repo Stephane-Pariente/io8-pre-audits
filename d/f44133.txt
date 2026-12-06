@@ -1,2 +1,7 @@
 @f44133|47.0|-1.9|fr|Port-Saint-Père
-Best Western Hôtel Nuit de Retz|h|3|43|Rue du Grand Pré|44710||10h|17t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel Nuit de Retz|h|3|43|Rue du Grand Pré|44710||10h|17t|
+Camping de la Morinière|cp|1||17 rue de la Morinière|44710||11a|179||dt
+Les Chambres de Tartifume|mh|||Tartifume|44710||11w|115||dt
+Le Nid - la Cabane|mh|||4 rue de Beauvais|44710||11m|14x||dt
+Le Grand Jardin|mh|||Le Brandais|44710||xw|10i||dt

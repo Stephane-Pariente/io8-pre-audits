@@ -1,4 +1,7 @@
 @f56263|47.6|-3.1|fr|Sainte-Anne-d'Auray
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kara|h|3|24|25 rue de Vannes|56400||sw|15x
-Hôtel l'Auberg'ine|h|3|24|8 rue de Vannes|56400||su|14h
-Hôtel l'Auberge|h|3|16|56 route de Vannes|56400||sv|15z
+Hôtel l'Auberg'ine|h|3|24|8 rue de Vannes|56400||su|14h|
+Hôtel l'Auberge|h|3|16|56 route de Vannes|56400||sv|15z|
+Camping du Motten|cp|||6 Allée des Pins|56400||rq|11z||dt
+Pause harmonique chez Carole|mh|||7 Rue Jef Le Penven|56400||rl|15f||dt

@@ -1,4 +1,5 @@
 @f29236|47.7|-3.8|fr|Riec-sur-Bélon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de Keristinec|h|3|18|Lieu-dit Kéristinec|29340||z7|103
 Hôtel le Ty Ru Sas|h|2|12|10, rue François Cadoret|29340||13q|to
 Domaine de Kerstinec|h|3|18|Route de Moëllan|29940||zc|10b|o
@@ -7,3 +8,9 @@ Camping Château de Bélon|cp|2||Port de bélon|29340||||m
 Gîte de Boutrec|ch||||29340||y2|i8|mo
 Gîte de Questélan - La Maison Bleue|ch|||2|29340||vm|ni|mo
 Village de Vacances Vtf Ker Belen|vv|3||Lanneguy|29340||y2|uo|m
+Camping du Château de Bélon|cp|2||Rive Droite Port de Bélon|29340||wm|pn||dt
+Camping la Porte Neuve|cp|||25 Porte Neuve|29340||z3|vo||dt
+Kercris - Madame Montigny|mh|||8 rue des Chaumières|29340||zu|in||dt
+Ty Couz Penfeunten|mh|||13, Lieu-dit Penfeunteun|29340||139|r1||dt
+Mme Claude GORGE|mh|||3 Lieu-dit Louanic Louanic|29340||14h|110||dt
+Mme Janine SHAW|mh|||Lieu-dit Kervégant|29340||109|13v||dt

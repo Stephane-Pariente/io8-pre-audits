@@ -1,10 +1,19 @@
 @f64204|42.8|-0.5|fr|Eaux-Bonnes
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Iskö Basecamp & Hotel|rt|4|45|711 route de Gourette|64440||19r|18z
-Hôtel Richelieu|h|2|32|35 rue Louis Barthou|64440||1bs|u9
+Hôtel Richelieu|h|2|32|35 rue Louis Barthou|64440||1bs|u9|
 Hôtel la Boule de Neige|h|2|22|Lieu-dit Gourette|64440||1at|106
 Hôtel l'Amoulat|h|2|12|Route de l'Aubisque|64440||18b|1an
 Hôtel le Glacier|h|2|8|Route du Col d'Aubisque|64440||18b|1an
-Hôtel le Tremplin|h|1|6|Place Sarrière|64440||17t|1ae
-Le Chalet|h||||64440||17x|1ac|o
+Hôtel le Tremplin|h|1|6|Place Sarrière|64440||17t|1ae|
+Le Chalet|ap|2|||64440||17x|1ac|o
 Résidence Le Gourzy|ap||||64440||1c6|tq|mo
 Village de Vacances Belambra Clubs Lou Sarri|vv|3||Route du col de l'Aubisque|64440||18b|1an|m
+Iskö Chalets - Hötel|vv|4||Gourette|64440||19r|190||dt
+Chalet Club Alpin Français|ac|||Gourette|64440||18c|1a4||dt
+Hôtel Amoulat|h|2||26 route du Col d’Aubisque|64440||18g|1as||dt
+Résidence le Portillo|vv|||12 Route du Col d’Aubisque|64440||183|1aj||dt
+Nuit insolite en Igloo|mh|||Plateau de Bézou|64440||154|195||dt
+Camping Iscoo|cp|||Route de Gourette Quartier Aas|64440||1b0|wq||dt
+Belambra Club "Lou Sarri"|vv|3|||64440||181|1b2||dt
+Hôtel La Boule de Neige|h|2|||64440||17l|1a9||dt

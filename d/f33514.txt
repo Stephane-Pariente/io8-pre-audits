@@ -1,7 +1,8 @@
 @f33514|45.3|-1.3|fr|Soulac-sur-Mer
-Résidence Goélia le Cordouan|rt|3|96|66/72 route des Lacs|33780||1i8|1e4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia le Cordouan|rt|3|96|66/72 route des Lacs|33780||1i8|1e4|
 Résidence Pierre & Vacances les Dunes du Médoc|rt|3|72|67 boulevard Marsan de Montbrun|33780||1k4|1aj
-Hôtel des Pins|h|3|33|92 Boulevard de l'amélie|33780||1fi|164
+Hôtel des Pins|h|3|33|92 Boulevard de l'amélie|33780||1fi|164|
 Hôtel la Pinède|h|3|22|116 Terrier Blanc|33780||1gf|1bt
 Hôtel Michelet Plage|h|2|20|1 rue Baguenard|33780||1nl|1c0
 Hôtel l'Ecume des Jours|h|2|11|4 rue du Perier de Larsan|33780||1n3|1dl
@@ -26,3 +27,8 @@ Camping les Sables d'Argent|cp|3||39/42 boulevard de l'Amélie|33780||1j8|194|m
 Domaine Les Carrelets de Soulac|ch|5|||33780||1et|1ep|mo
 Maison d'hôtes (nom non renseigné)|mh||||33780||1m5|1de|mo
 Village de Vacances Vvf Club Intense les Plages du Médoc|vv|3||2 boulevard d'Ospedaletti|33780||1la|1ac|m
+Au Jardin des Libellules|mh|||13 boulevard Guy Albospeyre|33780||1f7|171||dt
+Sandaya Camping Soulac Plage|cp|4||Amélie Plage 62 allée de la Négade|33780||1bl|15h||dt
+Camping municipal Les Oyats|cp|2||Boulevard Guy Albospeyre L'Amélie|33780||1ez|18k||dt
+Hôtel La Pinède|h|3||L'Amélie 116 Terrier Blanc|33780||1ep|15e||dt
+Centre de séjour des MJC du Tarn|vv|||19 boulevard de l’Amélie|33780||1kg|19y||dt

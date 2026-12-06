@@ -1,3 +1,6 @@
 @f86294|46.5|0.0|fr|Vouillé
-Hôtel le Château de Périgny|h|3|42|40 rue des Coteaux|86190||11o|1im
-Hôtel Restaurant le Cheval Blanc et le Clovis|h|3|42|3 rue de la barre|86190||12s|19y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Château de Périgny|h|3|42|40 rue des Coteaux|86190||11o|1im|
+Hôtel Restaurant le Cheval Blanc et le Clovis|h|3|42|3 rue de la barre|86190||12s|19y|
+Camping municipal de la Gorande|cp|||Chemin de la Piscine|86190||12l|19i||dt
+Dodo et Compagnie|mh|||17 Rue de la Grand Maison|86190||137|19g||dt

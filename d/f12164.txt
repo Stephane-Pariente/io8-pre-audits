@@ -1,2 +1,7 @@
 @f12164|44.7|2.5|fr|Mur-de-Barrez
-Hotel Auberge du Barrez|h|3|18|Avenue du carladez|12600||12x|19a
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Auberge du Barrez|h|3|18|Avenue du carladez|12600||12x|19a|
+La Forge de Milou - Chambres d'hôtes|mh|||Brommes|12600||1er|1b4||dt
+Camping de Trionac|cp|||Taussac|12600||1au|11s||dt
+Gîte d'étape de Mur-de-Barrez|ac|||103 rue des écoliers|12600||13u|18w||dt
+Velo Inn Mur - Rando Inn Mur|mh|||54, rue de la Berque|12600||14o|18m||dt

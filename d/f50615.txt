@@ -1,5 +1,10 @@
 @f50615|49.4|-1.6|fr|Valognes
-Oxxotel|h||8||50700||ty|10v|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Oxxotel|vv||8||50700||ty|10v|o
 Hôtel de la Haulle|mh|||Rue Barbey d'Aurevilly 1|50700||tn|zy|o
 L'Agriculture|h||||50700||u1|zd|o
 La closerie d'Azélie|mh||||50700||ul|zt|o
+Hôtel L'Epicurien|h|||16 rue Léopold Delisle|50700||u0|zf||dt
+Camping municipal Le Bocage|cp|||2 rue Neuve|50700||v0|ym||dt
+Chambre d'hôtes > Khosh Amadid (Bienvenue en persan)|mh|||16, allée des Jardins|50700||v1|z4||dt
+Gîtes de France G333152 : L'Echappée Belle|mh||||50700||sr|wv||dt

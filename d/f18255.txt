@@ -1,7 +1,11 @@
 @f18255|46.9|2.1|fr|Le Subdray
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Bourges|h|4|93|Route de Châteauroux|18570|||
 Hôtel ibis Budget Bourges|h|2|75|Rue de Suède|18570||uq|1hr
 Hotel F1 Bourges|h|1|72|ZAC LE CESAR|18570|||
 Château de Sollier|h||10|Le Sollier 110|18570||y6|1jg|o
 Mister Bed|h||||18570||149|1rr|o
 Novotel|h||||18570||141|1se|o
+Novotel Bourges|h|4||Route de Châteauroux|18570||ur|1hs||dt
+Ibis Budget|h|2||ZAC César|18570||148|1si||dt
+Formule 1 Premium|h|1||ZAC Le César|18570||158|1q4||dt

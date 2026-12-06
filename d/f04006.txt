@@ -1,4 +1,5 @@
 @f04006|44.1|6.5|fr|Allos
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence les Cimes du Val d'Allos|rt|3|105|Lieu-Dit LA Sestrière|04260|||
 Hôtel du Hameau|h|3|36|Val D'Allos|04260|||
 Hotel Restaurant la Source|h|2|15|Les pointus|04260|||
@@ -6,7 +7,9 @@ Hôtel Plein Soleil|h|3|12|Route du brec|04260||14b|10w
 Chez Franz|h||||04260||133|wc|o
 Hôtel Pascal|h||||04260||131|zl|o
 L'Ours Blanc|h||||04260||13e|w9|o
-La Source|h|||Route les Sources du Verdon 1259|04260||1gx|jt|o
+La Source|h|2||Route les Sources du Verdon 1259|04260||1gx|jt|o
 Le Beau Site|h||||04260||13k|z0|o
 Le Sestrière|h||||04260||1il|j3|o
 Le Toukal|h|||Route les Sources du Verdon 897|04260||1gp|j3|o
+Hôtel Plein Soleil|h|3||Super Allos Val d'Allos - le Village route du Brec|04260||13w|ze||dt
+Résidence de tourisme les Cimes du Val d'Allos|vv|||lieu dit la sestrière Val d'Allos - la Foux route du col d'Allos|04260||1iy|j7||dt

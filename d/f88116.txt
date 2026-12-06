@@ -1,5 +1,6 @@
 @f88116|47.8|6.7|fr|Cornimont
-Gîte du Montagnard|mh||11|Route de Ventron 1|88310||145|117|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte du Montagnard|ac||11|Route de Ventron 1|88310||145|117|o
 Goutte à Goutte|mh|||Chemin des Gouttes 7|88310||1bi|vz|o
 La Beuratte|mh||||88310||1bh|1an|o
 Villa Sportive chambres d'hôtes|mh|||Rue de la Sportive 10|88310||19o|129|o
@@ -8,3 +9,5 @@ Chalet de la Braye|ap||||88310||1du|193|mo
 Clos de Hargoty|ch||||88310||196|100|mo
 Gîte Du Brabant|ap||||88310||1f3|1ah|mo
 Gîte du Jardin de Bonnegoutte|ch||||88310||136|10r|mo
+Chambres d'hôtes la Ferme sous les Hiez|mh|||6 Chemin dessous les Hiez|88310||1ew|13l||dt
+Gîte de la source|ac|||40 Route de Lansauchamp|88310||1gk|147||dt

@@ -1,11 +1,12 @@
 @f71543|46.4|4.8|fr|Tournus
-Hôtel Village Motel|h|2|41|19 rue des Lauriers|71700||1c5|sp
-Hotel les Sept Fontaines|h|4|39|1 AVENUE DE LA RESISTANCE|71700||19p|tv
-Hôtel Restaurant le Rempart|h|3|34|2/4 avenue Gambetta|71700||19t|tz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Village Motel|h|2|41|19 rue des Lauriers|71700||1c5|sp|
+Hotel les Sept Fontaines|h|4|39|1 AVENUE DE LA RESISTANCE|71700||19p|tv|
+Hôtel Restaurant le Rempart|h|3|34|2/4 avenue Gambetta|71700||19t|tz|
 Hôtel le Kolibri|h|2|31|Rue Georges Mazoyer|71700||1cr|s6
-Hôtel le Sauvage|h|3|28|15 place du champ de mars|71700||19l|u5
+Hôtel le Sauvage|h|3|28|15 place du champ de mars|71700||19l|u5|
 Hôtel le Clos Mouron|h|2|20|AVENUE DU CLOS MOURON|71700||1bp|t3
-Hôtel Restaurant aux Terrasses|h|4|20|18 avenue du 23 Janvier|71700||186|vs
+Hôtel Restaurant aux Terrasses|h|4|20|18 avenue du 23 Janvier|71700||186|vs|
 Hôtel de Greuze|h|4|19|5 et 6 place de l'Abbaye|71700||1a5|u5
 A-Mi-Chemin|mh|||Place Carnot 2|71700||19d|v0|o
 Hôtel-Restaurant de la Paix|h|2|||71700||19i|v1|o
@@ -13,7 +14,14 @@ La Maison de Marion|mh|||Rue Gabriel Jeanton 9|71700||19y|u5|o
 Le Clos du Mouron|h|2||Avenue du Clos Mouron 43|71700||1cg|sv|o
 Le Terminus|h|3||Avenue Gambetta 21|71700||1a9|ts|o
 Les 7 Fontaines|h||||71700||19k|tv|o
-Les Jardins de la Saône|h|2||Quai Georges Bardin 4|71700||18r|wn|o
+Les Jardins de la Saône|ap|2||Quai Georges Bardin 4|71700||18r|wn|o
 Saint-Philibert|h|2||Avenue Gambetta 19|71700||1a7|tt|o
 Tournus Castrum Romain - Duplex|mh|||Rue Blanche 3|71700||18r|vh|o
 Camping de Tournus|cp|3||14 rue des Canes|71700||1ca|ue|m
+Des Histoires d'Anges Côté Jardin|mh|||917 Avenue Gabriel Voisin|71700||19c|p0||dt
+Hôtel de Greuze|h|4||12, avenue Gambetta|71700||1a0|tx||dt
+Le Kolibri|h|2||Rue Georges Mazoyer ZI de la Grande Condemine|71700||1d3|rj||dt
+Hôtel-Restaurant Le Relais de l'Abbaye|h|||1 Avenue Pasteur|71700||1aj|tu||dt
+Maison des Arts|mh|||10 Place des Arts|71700||1a2|uh||dt
+Hôtel-Restaurant "Les Jardins de la Saône"|h|||Rive Gauche|71700||149|14a||dt
+Le Clos des 3 Artistes|mh|||Chemin de Velnoux|71700||1f4|ra||dt

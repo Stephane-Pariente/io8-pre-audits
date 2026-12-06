@@ -1,6 +1,13 @@
 @f61006|48.6|-0.2|fr|Argentan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Ariès|h|2|43|La Beurrerie|61200||10n|19b
 Hostellerie de la Renaissance|h|3|18|20 AVENUE DE LA 2 èME DB|61200||12n|1bn
 Le Normandy|h||||61200||127|1ba|o
 Le Refuge du P'tit Fischer|h|2|||61200||15a|1fh|o
 Sure Hotel|h|2|||61200||12j|1d0|o
+Hôtel-restaurant la Renaissance|h|3||20 avenue de la 2ème D.B. 20 avenue de la 2 eme db|61200||12p|1bi||dt
+Brit Hôtel|h|2||La Beurrerie Rocade Ouest|61200||10s|19i||dt
+73 rue de Mauvaisville|ac|||73 rue de Mauvaisville|61200||v5|1ga||dt
+Voyageurs|h|||6 Boulevard Carnot 6 bd carnot|61200||12k|1d1||dt
+Camping municipal de la Noé|cp|||34 rue de la Noë|61200||136|1eq||dt
+Chambre d'hôtes La Poudrière|mh|||22 rue de la poudrière|61200||14g|1iq||dt

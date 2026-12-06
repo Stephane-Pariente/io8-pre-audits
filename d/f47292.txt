@@ -1,11 +1,12 @@
 @f47292|44.4|0.9|fr|Sauveterre-la-Lémance
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 A l’orée du Bois|mh||||47500||1gr|wh|o
 Chalet (nom non renseigné)|ch||||47500||1dk|14o|mo
 Chalet (nom non renseigné)|ch||||47500||1lq|v7|mo
 Chalet (nom non renseigné)|ch||||47500||1b8|117|mo
 Gite le Cedre|ap|||As Cambous|47500||1h1|uw|mo
 Gites des Rois-Ducs|ch|||205|47500||1h3|xi|mo
-Gîte de l'ébéniste|ch||||47500||1fd|x7|mo
+Gîte de l'ébéniste|ch|3|||47500||1fd|x7|mo
 La Vieille Grange Peyrelevade|ch||||47500||1fx|1ae|mo
 Les Loubejac|ap||||47500||1go|wj|mo
 Mayne Tournière|ch|||Chemin des Mouzillous 259|47500||1ff|19b|mo

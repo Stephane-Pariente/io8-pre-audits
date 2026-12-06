@@ -1,10 +1,24 @@
 @f85146|46.8|-1.5|fr|Montaigu-Vendée
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relax|h|3|27|Les Landes de Roussais|85600||1sw|13g
-Hôtel les Voyageurs|h|3|23|9 avenue Villebois Mareuil|85600||1dh|1fg
-Hôtel Restaurant le Pont de Senard|h|3|23|Le moulin de senard|85600||1lw|136
+Hôtel les Voyageurs|h|3|23|9 avenue Villebois Mareuil|85600||1dh|1fg|
+Hôtel Restaurant le Pont de Senard|h|3|23|Le moulin de senard|85600||1lw|136|
 Gîte Le Clos de La Métairie|mh||||85600||14p|1mp|o
 Le Céladon|mh|||Place du Champ de Foire 13|85600||1dj|1ft|o
 Le Relax|h|2||Rue Jean Perrin 2|85600||1pl|170|o
 Les Cèdres|mh||||85600||1cx|1fh|o
 Camping du Lac de la Chausselière|cp|4||Route des Herbiers|85600||1ai|1xt|m
 Chalet (nom non renseigné)|ch||||85600||1eh|1j3|mo
+Chambres d'Hôtes du Château de la Preuille|mh|||Saint Hilaire de Loulay Chateau de la Preuille (Saint-Hilaire-de-Loulay) 2, La Preuille|85600||1u8|19m||dt
+Chambres d'Hôtes du Château du Hallay|mh|||Boufféré Le Hallay|85600||12o|156||dt
+Hôtel The Originals Saint James|h|||Boufféré Parc Vendée Sud Loire 1 93 rue du Fléchet|85600||17l|15l||dt
+Chambres d'Hôtes Le Domaine des Ecoliers - Au Clair de la Lune|mh|||Boufféré 21 Rue Saint Joseph|85600||18z|18g||dt
+Hôtel Saint-Augustin - Le Relax|h|||2 rue Jean Perrin Saint Hilaire de Loulay|85600||1po|16s||dt
+Flower Camping Lac de la Chausselière|cp|||La Guyonniere Route des Herbiers|85600||13w|2fc||dt
+Chambres d'Hôtes Domus 26|mh|||Montaigu 26 Rue de la Marine Royale|85600||1dh|1hf||dt
+B&B Montacutin|mh|||Rue de Matifeux|85600||1ez|1la||dt
+Les Chambres d'Hôtes du Val d'Asson|mh|||1 Rue Chèvrefeuille|85600||1cd|1in||dt
+Chambre d'Hôtes Durivum|mh|||Saint Georges de Montaigu 15 Rue Durivum|85600||15y|1j8||dt
+Hôtel le Pont de Sénard|h|||Saint Hilaire de Loulay Le Moulin de Sénard|85600||1mj|13j||dt
+Chambres d'Hôtes La Ferme des Noues|mh|||Saint Hilaire de Loulay La Ferme des Noues|85600||1fj|17l||dt
+Camping de la Maison Neuve|cp|||La Maison Neuve Boufféré|85600||18f|1cn||dt

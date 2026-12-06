@@ -1,6 +1,10 @@
 @f56233|47.4|-3.1|fr|Saint-Philibert
-Hôtel & Spa le Galet|h|3|21|24 le Congre|56470||1ie|sj
-Hôtel  la Villa Bel Ange|h|3|9|25 route des plages|56470||1em|sg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel & Spa le Galet|h|3|21|24 le Congre|56470||1ie|sj|
+Hôtel  la Villa Bel Ange|h|3|9|25 route des plages|56470||1em|sg|
 Camping les Palmiers|cp|3||2 lieu-dit Kernivilit|56470||1ga|nd|m
 Camping l’Évasion|cp|3||Lieu-Dit Le Congre|56470||1i6|rv|m
 Chalet (nom non renseigné)|ch||||56470||1dy|rm|mo
+Flower Camping Le Kerarno|cp|4||Route des Plages Kerarno|56470||1dt|rx||dt
+Camping l'Evasion|cp|3||22 Lieu-dit Le Congre|56470||1id|sd||dt
+Escale Mane Braz|mh|||14 Route de Quéhan|56470||1hx|no||dt

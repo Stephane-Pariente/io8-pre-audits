@@ -1,19 +1,26 @@
 @f67348|48.3|7.3|fr|Obernai
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Oneloft Hôtel|h|3|69|35 rue du Général Leclerc|67210||1an|1ha
-Hôtel le Colombier|h|4|53|6-8 rue Dietrich|67210||18t|1em
-Hôtel à la Cour d'Alsace|h|4|51|3 rue du Gail|67210||18u|1dw
+Hôtel le Colombier|h|4|53|6-8 rue Dietrich|67210||18t|1em|
+Hôtel à la Cour d'Alsace|h|4|51|3 rue du Gail|67210||18u|1dw|
 Hôtel Yona|h|4|48|33 Rue Mont Saint Jean|67210||18y|1br
-Hôtel les Jardins d'Adalric|h|3|46|19 Rue du Maréchal Koenig|67210||17y|1i8
-Hôtel le Gouverneur|h|3|34|13 rue de Sélestat|67210||18s|1f7
-Hôtel la Diligence|h|4|33|23 Place du Marché|67210||190|1em
+Hôtel les Jardins d'Adalric|h|3|46|19 Rue du Maréchal Koenig|67210||17y|1i8|
+Hôtel le Gouverneur|h|3|34|13 rue de Sélestat|67210||18s|1f7|
+Hôtel la Diligence|h|4|33|23 Place du Marché|67210||190|1em|
 Résidence Oneloft|rt|3|22|2 Rue de Pully|67210||1ah|1gz
-Hotel Sainte Odile|h|2|20|9 RUE DU MARCHE|67210||18z|1f1
-Hôtel de la Cloche|h|3|20|90 Rue du Général Gouraud|67210||194|1ei
-Hôtel des Vosges|h|2|20|5 Place de la gare|67210||191|1gd
+Hotel Sainte Odile|h|2|20|9 RUE DU MARCHE|67210||18z|1f1|
+Hôtel de la Cloche|h|3|20|90 Rue du Général Gouraud|67210||194|1ei|
+Hôtel des Vosges|h|2|20|5 Place de la gare|67210||191|1gd|
 Zum Schnogaloch|h|2|9||67210||199|1e0|o
 Appart Hôtel La Villa Bel-Air|h||6||67210||1aj|1cy|o
 Hôtel Le Pavillon 7|h|3|6|Rue Dietrich 7|67210||18w|1ej|o
 La Villa du Coteau|mh||||67210||19p|1fj|o
-VVF Village Vacances Famille Plaine d'Alsace Obernai Strasbourg|h||||67210||19x|1ao|o
+VVF Village Vacances Famille Plaine d'Alsace Obernai Strasbourg|vv|3|||67210||19x|1ao|o
 Hôtel (nom non renseigné)|h||||67210||11j|x2|mo
 Vvf Villages Club Intense la Plaine d'Alsace à Obernai|vv|3||2 Rue de Berlin|67210||19r|1an|m
+One Loft Hôtel|h|3||1 rue de Gengenbach|67210||1al|1h7||dt
+Yona SPA Hôtel|h|4||33 rue Mont-Saint-Jean|67210||195|1bm||dt
+Camping municipal Le Vallon de l'Ehn|cp|3||1 rue de Berlin|67210||19r|1aj||dt
+Chambres La Cour des Hôtes|mh|||6 rue du Marché|67210||18v|1f6||dt
+Les Chambres d'Obernai - Chez Vedat|mh|||128 rue du Général Gouraud|67210||191|1du||dt
+Chambres chez l'habitant à L'Ecurie|mh|||57 rue de Sélestat|67210||18b|1eu||dt

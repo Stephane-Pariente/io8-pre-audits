@@ -1,6 +1,11 @@
 @f28110|48.3|1.4|fr|Le Coudray
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Chartres le Coudray|h|2|70|1 rue de la Maladrerie|28630||101|ur
-Ace Hôtel Chartres|h|3|64|Rue de la Maladrerie|28630||zu|uz
+Ace Hôtel Chartres|h|3|64|Rue de la Maladrerie|28630||zu|uz|
 Hôtel B&B Chartres le Forum|h|2|60|3 lotissement le Forum|28630|||
-Hôtel ibis Styles Chartres|h|3|50|5 Le Forum|28630||zd|vj
+Hôtel ibis Styles Chartres|h|3|50|5 Le Forum|28630||zd|vj|
 B&B Hôtel|h|||Rue de la Maladrerie N° 3 Le Forum|28630||zh|va|o
+B&B Hotels Chartres Le Coudray|h|2||Rue de la Maladrerie|28630||zo|v8||dt
+B&B Hotels Chartres le Forum|h|2||Rue de la Maladrerie|28630||zr|v5||dt
+Hôtel F1|h|1||Z.A.C Le Coudray|28630||zk|vs||dt
+Couette et café crème|mh|||3 rue des gages|28630||yw|qy||dt

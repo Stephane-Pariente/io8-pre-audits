@@ -1,9 +1,12 @@
 @f67165|48.3|7.0|fr|Grandfontaine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Velleda|h||49||67130||1lm|14v|o
 Brasserie Thom’s|h|3|||67130||1l9|13j|o
 Hôtel du Donon|h|3|||67130||1l8|13j|o
 Les Cabanes du Goutty|mh|||Rue du Haut Fourneau 31a|67130||1dr|17d|o
-Maison de vacances Salm|mh||||67130||16z|105|o
+Maison de vacances Salm|vv||||67130||16z|105|o
 Au pied du Donon|ch|||Rue Principale 19|67130||1gy|18r|mo
 La Demeure des Forges|ap||||67130||1ff|1a2|mo
 Maison d'hôtes (nom non renseigné)|mh||||67130||1lt|155|mo
+Chambres d'hôtes de Catherine Diniz-Monteiro|mh|||15 rue de la Fontaine|67130||1fl|1g2||dt
+Gîte du Donon|ac|||Col du Donon|67130||1lp|14s||dt

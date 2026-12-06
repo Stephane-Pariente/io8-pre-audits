@@ -1,4 +1,10 @@
 @f70561|47.4|6.3|fr|Villersexel
-Hôtel Restaurant Spa le Relais des Moines|h|3|13|1 RUE DU 13 SEPTEMBRE 1944|70110||15x|11e
-Hôtel Auberge de la Terrasse|h|3|11|1 RUE DU QUAI MILITAIRE|70110||17c|11k
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Spa le Relais des Moines|h|3|13|1 RUE DU 13 SEPTEMBRE 1944|70110||15x|11e|
+Hôtel Auberge de la Terrasse|h|3|11|1 RUE DU QUAI MILITAIRE|70110||17c|11k|
 Camping le Chapeau Chinois|cp|3||92 ru du chapeau chinois|70110||187|11m|m
+Chambres d'hotes manoir saint pierre|mh|||23 Rue François de Grammont|70110||164|10s||dt
+Chambre d'hôtes La Charmante|mh|||47 Rue François de Grammont|70110||164|10v||dt
+Chambres d'hotes au chateau de villersexel|mh|||63 place de l'hôtel de ville|70110||163|10o||dt
+Chambres d'hôtes Foyer St Joseph|mh|||871 rue de l'Hermitage|70110||18b|14o||dt
+Le Manoir des vieilles vignes|mh|||Rue de l'Hôpital|70110||16e|12i||dt

@@ -1,11 +1,12 @@
 @f32096|43.8|-0.2|fr|Cazaubon
-Résidence des Mousquetaires|rt|3|50|Rue de la Tour|32150||16g|16o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence des Mousquetaires|rt|3|50|Rue de la Tour|32150||16g|16o|
 Hôtel la Bastide en Gascogne|h|5|25|Avenue des Thermes|32150||15o|17c
-Hôtel Restaurant de la Paix|h|3|25|24 AVENUE DES THERMES|32150||15u|17a
-Château Bellevue|h|3|19|19 rue Joseph Cappin|32150||11f|yr
-Hostellerie de la Roseraie|h|2|18|2 rue de l'Abbé Escarnot|32150||16a|186
-Hôtel Aubergade|h|2|17|13 avenue des Thermes|32150||156|16p
-A l'Oustal|h|2|6|1 avenue des thermes|32150||14w|16b
+Hôtel Restaurant de la Paix|h|3|25|24 AVENUE DES THERMES|32150||15u|17a|
+Château Bellevue|h|3|19|19 rue Joseph Cappin|32150||11f|yr|
+Hostellerie de la Roseraie|h|2|18|2 rue de l'Abbé Escarnot|32150||16a|186|
+Hôtel Aubergade|h|2|17|13 avenue des Thermes|32150||156|16p|
+A l'Oustal|h|2|6|1 avenue des thermes|32150||14w|16b|
 Belliette|mh||||32150||nr|1f6|o
 Résidence Henry IV|mh|||Rue du Vert Galant 4|32150||157|16l|o
 Résidence du Château de Bégué|h||||32150||129|12o|o
@@ -19,3 +20,4 @@ Résidence Les Lotus 2|ap||||32150||16t|19q|mo
 Résidence Les Palmiers|ap||||32150||16n|191|mo
 Résidence Saskia|ap||||32150||16q|1a8|mo
 Résidence du Soleil d'Oc|ap||||32150||16v|19j|mo
+Camping Huttopia Lac de l'Uby|cp|4||Avenue du Lac Lac de l'Uby|32150||12w|175||dt

@@ -1,5 +1,6 @@
 @f57089|48.9|7.3|fr|Bitche
-Hôtel le Relais des Châteaux Forts|h|3|26|6 quai Edouard Branly|57230||15o|116
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais des Châteaux Forts|h|3|26|6 quai Edouard Branly|57230||15o|116|
 Hôtel-Restaurant Le Strasbourg|h|3|13|Rue Colonel Teyssier 24|57230||16f|zb|o
 1|ch|||1 1|57230||131|12w|mo
 10|ch|||10 10|57230||132|12u|mo
@@ -26,3 +27,7 @@ Hôtel-Restaurant Le Strasbourg|h|3|13|Rue Colonel Teyssier 24|57230||16f|zb|o
 Chalet (nom non renseigné)|ch|||20|57230||139|12w|mo
 Chalet (nom non renseigné)|ch|||30|57230||134|12y|mo
 Vvf Villages Club Intense le Parc des Vosges du Nord|vv|3||Étang de Hasselfurth|57230||||m
+VVF villages Club intense le Parc des Vosges du Nord|vv|3||Allée Jean Goss Étang de Hasselfurth|57230||130|135||dt
+Chambre d'hôtes Anita Prinz|mh|||12 rue de Sarreguemines|57230||16d|yr||dt
+Chambres d'hôtes Little Cloud - moulin de Ramstein|mh|||Moulin de Ramstein Au Wiesental|57230||193|za||dt
+Chambre d'hôtes Annie Becker|mh|||63 rue Saint-Sébastien|57230||185|yz||dt

@@ -1,2 +1,6 @@
 @f87110|45.8|0.9|fr|Oradour-sur-Glane
-Hôtel de la Glane|h|3|12|8 Rue de la mairie|87520||10f|10y
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Glane|h|3|12|8 Rue de la mairie|87520||10f|10y|
+L'Ancienne Epicerie|mh|||Les Bordes 3 rue de l'épicerie|87520||125|18t||dt
+Hôtel restaurant Au Bon Accueil|h|||2 Place du général De gaulle|87520||10i|10t||dt
+La croix de Camargue|mh|||2 rue de l'épicerie|87520||124|18s||dt

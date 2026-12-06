@@ -1,8 +1,19 @@
 @f22055|48.4|-3.0|fr|Binic-Étables-sur-Mer
-Brit Hôtel le Galion&spa|h|3|40|IMPASSE DES FONTAINES GICQUEL|22520||1my|1ab
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel le Galion&spa|h|3|40|IMPASSE DES FONTAINES GICQUEL|22520||1my|1ab|
 Hôtel de la Plage - Binic|h|3|39|Avenue de Bernains|22520||1if|1d3
-Hôtel Heod|h|2|28|Allée Paul Vatine|22680||1uv|19t
-Hôtel le Benhuyc|h|3|23|1 quai Jean Bart|22520||1jz|1ct
+Hôtel Heod|h|2|28|Allée Paul Vatine|22680||1uv|19t|
+Hôtel le Benhuyc|h|3|23|1 quai Jean Bart|22520||1jz|1ct|
 Camping des Fauvettes|cp|2||13 rue des Fauvettes|22520||1l8|1de|m
 Camping le Panoramic|cp|4||6 rue gasselin|22520||1h9|1ct|m
 Glamping Terre & Mer|cp|4||Rue de la Ville Rouxel|22680||1t3|1a3|m
+Hôtel de La Plage Miléade|h|3||Avenue des Bernains|22520||1ie|1d2||dt
+Les Chambres de L'Opaline|h|||1 rue Joffre|22520||1k0|1cp||dt
+Chambres d'hôtes La Korrigane, vue mer (avec un espace privé cuisine/salon)|mh|||48 boulevard Legris|22680||1q2|1c4||dt
+2 chambres d'hôtes à 800 m de la mer|mh|||10 impasse des Villes Allain|22520||1jh|1ai||dt
+Maison d’hôtes chaleureuse, propice à la reconnexion|mh|||26 ter Rue Wilson|22520||1kf|1cn||dt
+Chambre d'hôtes pour 2 ou 4 personnes|mh|||13 allée Eugène Anthiome Les Jardins des Cap-horniers|22680||1oo|1b0||dt
+Les chambres d'hôtes Ker Embellie, pour un séjour de pure détente|mh|||2 Rue du Château Croc|22520||1gu|1b4||dt
+2 chambres d'hôtes pour 2 ou 4 personnes|mh|||1 Rue des Macareux|22520||1h6|1bd||dt
+La Chouetterie|mh|||13 Rue des Étoiles|22520||1m9|1ct||dt
+Chambre d’hôtes « Petite Escale Tagarine »|mh|||2 Rue du Four à Pain|22680||1sx|15j||dt

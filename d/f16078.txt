@@ -1,7 +1,10 @@
 @f16078|45.5|0.0|fr|Champniers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel F1 Angoulême|h|1|69|210 rue des Meneaux|16430||1hq|1dj
-ibis Styles Angouleme Nord|h|3|64|122 rue des Meneaux|16430||1hq|1dk
-Hôtel ibis Angoulême Nord|h|3|62|46 rue des Meneaux|16430||1ho|1do
+ibis Styles Angouleme Nord|h|3|64|122 rue des Meneaux|16430||1hq|1dk|
+Hôtel ibis Angoulême Nord|h|3|62|46 rue des Meneaux|16430||1ho|1do|
 Hôtel ibis Budget Angoulême Nord|h|2|45|179 rue des Meneaux|16430||1hp|1dl
-Hôtel Kyriad Angoulême Nord Champniers|h|3|44|184 route des Platanes|16430||1nd|1f0
+Hôtel Kyriad Angoulême Nord Champniers|h|3|44|184 route des Platanes|16430||1nd|1f0|
 hotelF1|h|1||Rue des Meneaux 210|16430||1hy|1dh|o
+Les Pierres Douces|mh|||105 Rue des Petits Ducs|16430||1nw|1jh||dt
+Hôtel Formule 1|h|1||210 rue des Meneaux|16430||1hu|1dq||dt

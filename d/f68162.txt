@@ -1,9 +1,10 @@
 @f68162|48.0|7.1|fr|Kaysersberg Vignoble
-Hôtel les Remparts|h|3|44|4 rue de la Flieh|68240||13l|18k
-Hôtel le Chambard|h|5|33|9-13 rue du Général de Gaulle|68240||12m|1a0
-Hôtel l'Abbaye d'Alspach|h|3|31|2 rue du Maréchal Foch|68240||11x|1fj
-Hostellerie Schwendi|h|3|29|2 place Schwendi|68240||11u|1g5
-Hôtel Kle|h|4|22|10 rue du Père Kohlmann|68240||12i|197
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Remparts|h|3|44|4 rue de la Flieh|68240||13l|18k|
+Hôtel le Chambard|h|5|33|9-13 rue du Général de Gaulle|68240||12m|1a0|
+Hôtel l'Abbaye d'Alspach|h|3|31|2 rue du Maréchal Foch|68240||11x|1fj|
+Hostellerie Schwendi|h|3|29|2 place Schwendi|68240||11u|1g5|
+Hôtel Kle|h|4|22|10 rue du Père Kohlmann|68240||12i|197|
 Les Loges du Capucin|mh||5|Rue du Général de Gaulle 60|68240||12m|18v|o
 Belle Promenade|h|3||Place Gouraud 5|68240||13c|187|o
 Chez Laurence|mh|||Rue du Général de Gaulle 115|68240||12x|18g|o
@@ -21,3 +22,6 @@ Gîte du Bien Être|ap|||Rue des Forgerons 16|68240||135|18r|mo
 Le Joyau de Kaysersberg|ch|||Rue Jérôme Gebwiller 7|68240||12z|185|mo
 Les toits du tonnelier|ch|||Rue du Général de Gaulle 36|68240||12j|19a|mo
 Village de Vacances Ccas-Kaysersberg|vv|1||3 rue rené Leguen|68240||14c|167|m
+Madame PICAVET Marie-Thérèse - Chambres d'hôtes Les Cèdres|mh|||104 Route de Lapoutroie|68240||15r|14r||dt
+Madame DONATTI Marcia - Chambres d'hôtes|mh|||3 Rue des Aulnes|68240||15u|15z||dt
+Madame et Monsieur CARABIN - Chambres Les Lanternes|mh|||25b rue de la Flieh|68240||142|186||dt

@@ -1,11 +1,12 @@
 @f64495|43.2|-1.8|fr|Saint-Pée-sur-Nivelle
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Bonnet|h|3|61|Route d'Ahetze|64310||199|1sg
 Hôtel Pyrénées Atlantique|h|3|34|Quartier Helbarron|64310||18x|1hz
 Hôtel Trinquet|h|3|29|Quartier Amotz|64310||11t|1yw
 Hôtel Mendionde|h|3|23|Quartier Amotz|64310||11t|1yw
-Hôtel de la Nivelle|h|3|19|158 rue Karrika|64310||172|1xa
+Hôtel de la Nivelle|h|3|19|158 rue Karrika|64310||172|1xa|
 Hôtel l'Auberge Basque|h|4|12|Vieille Route de Saint-Jean-de-Luz|64310||17y|1p6
-Hôtel Lo Berge|h|3|10|151 Rue Butrun|64310||17f|1x1
+Hôtel Lo Berge|h|3|10|151 Rue Butrun|64310||17f|1x1|
 Gite des pèlerins 'Jakobia Senpere'|ah|||Rue Karrika 9|64310||177|1xd|o
 La ferme Ostalapia|mh|||Chemin d'Ostalapea 2621|64210||1jo|1kd|o
 Uxondoa|mh|||Chemin Karika Zaharra 335|64310||18m|1n5|o
@@ -17,3 +18,22 @@ Camping Goyetchea|cp|4||Quartier Ibarron|64310||187|1th|m
 Camping Manex|cp|2||Chemin d'Inarga Bidea|64310||17y|211|m
 Camping d'Ibarron|cp|3||Quartier ibarron|64310||187|1th|m
 Hôtel (nom non renseigné)|h||||64310||17g|1xc|mo
+La Table de l'Auberge Basque|h|||745 vieille route de Saint-Pée - Helbarron|64310||1ak|1nt||dt
+Camping Antton|cp|3||Quartier Amotz Route de Sare|64310||11x|1xs||dt
+Aire Naturelle Donamartia|cp|||Quartier Amotz Route de Sare|64310||13x|1x5||dt
+Camping Arotxa Karrita|cp|3||Route Arotxa - 639 Chemin d'Olhaso|64310||16n|1zh||dt
+Hôtel Pyrénées-Atlantique|h|3||RD 918 Quartier Helbarron|64310||18i|1g7||dt
+Hôtel Bonnet|h|3||RD 918 Quartier Ibarron|64310||17j|1s3||dt
+Ferme Elhorga|mh|||Chemin d'Elhorga|64310||18u|1lk||dt
+Hôtel Mendionde|h|3||Quartier Amotz|64310||11j|1xw||dt
+Hôtel Trinquet|h|3||Quartier Amotz|64310||11j|1xw||dt
+Camping Goyetchea|cp|4||Quartier Ibarron Route d'Ahetze|64310||197|1t2||dt
+Camping Manex|cp|2||Chemin d'Inarga Quartier Hergaray|64310||18d|22v||dt
+Camping Ibarron|cp|3||Za de Lizardia 1321 RD 918|64310||17x|1qp||dt
+Restaurant Pyrénées Atlantiques|h|||Quartier Helbarron|64310||18g|1g0||dt
+Ganbara|mh|||Ama Lur 212 Chemin de Larregia Route de Bayonne - RD3|64310||19w|203||dt
+Sorro Chokoa|mh|||Quartier Ibarron Route de St Jean de Luz|64310||17o|1qv||dt
+Cabane perchée|mh|||Camping Manex Chemin d'Inarga Quartier Hergaray|64310||19c|24p||dt
+MAISON HARIZTEGIA|mh|||Chemin De Bordaxuenia|64310||165|1fa||dt
+Huilerie Errota - La Noisette Basque|mh|||Impasse Yalaria|64310||191|1ox||dt
+Gîte d'étape des pélerins|ac|||Presbytère 91 rue Karrika|64310||177|1xe||dt

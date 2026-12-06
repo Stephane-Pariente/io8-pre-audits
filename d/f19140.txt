@@ -1,4 +1,5 @@
 @f19140|44.9|1.7|fr|Monceaux-sur-Dordogne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Europe|cp|3||Le chambon|19400||1d7|1rm|m
 Camping au Soleil d'Oc|cp|4||Escourbaniez|19400||1cn|1oi|m
 Camping l'Écho du Malpas|cp|4||40/42 Le Chambon|19400||1d7|1rm|m
@@ -6,3 +7,8 @@ Camping le Saulou|cp|3||Vergnolles|19400||1am|1o0|m
 Camping le Vaurette|cp|4||Lieu-Dit Vaurette|19400||14m|1f2|m
 La Grange aux Noix|ch|4|||19400||19r|1nq|mo
 Le Bellet|ch|||Le Bellet 1|19400||19z|15u|mo
+Camping Le Saulou|cp|3||Vergnolles|19400||17n|1ne||dt
+Camping Europe|cp|3||36 Le Chambon|19400||1d4|1s8||dt
+Le Pradel chambres d'hôtes de charme|mh|||Le Pradel|19400||1az|1po||dt
+Camping L'Echo du Malpas|cp|4||40 le chambon|19400||1ed|1rw||dt
+Chambre d'Hôtes de Saulières|mh|||Saulières|19400||175|1le||dt

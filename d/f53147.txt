@@ -1,8 +1,15 @@
 @f53147|48.1|-0.8|fr|Mayenne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Brit Hotel Mayenne|h|3|37|2 ROUTE DE SAINT BAUDELLE|53100||1ek|1c5
-Le Grand Hôtel de Mayenne|h|3|24|2 rue Ambroise de Loré|53100||1kx|1f9
+Le Grand Hôtel de Mayenne|h|3|24|2 rue Ambroise de Loré|53100||1kx|1f9|
 Hôtel L'Entracte|h||||53100||1kc|1dz|o
 Hôtel des Voyageurs|h||||53100||1ke|1e2|o
 La Tour des Anglais|h|||Place Juhel 13 bis|53100||1k4|1e8|o
 Le Clos des Laurentides|mh|||Le Clos des Laurentides 1|53100||1or|1k2|o
 Camping du Gué Saint-Léonard|cp|3||818 rue Saint Léonard|53100||1nk|1fm|m
+*HOTEL LA TOUR DES ANGLAIS|h|||13 B Place Juhel|53100||1l9|1dr||dt
+HOTEL*** RESTAURANT BRIT HOTEL|h|3||ZA de l'Huilerie 2 route de Saint-Baudelle|53100||1em|1ca||dt
+CHAMBRES D'HOTES LE LOGIS DE LA VANNERIE|mh|||20 Résidence de La Vannerie|53100||1ia|1bv||dt
+CHAMBRE D'HÔTES LA MAISON D’HERCULE|mh|||93 Rue Charles de Gaulle|53100||1l1|1eg||dt
+HOTEL RESTAURANT LA CROIX COUVERTE|h|||Croix couverte - 661 route de paris|53100||1nq|1jy||dt
+CHAMBRE D'HOTES - L'HÔTEL DE HERCÉ|mh|||19 Place Cheverus|53100||1ld|1d5||dt

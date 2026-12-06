@@ -1,3 +1,10 @@
 @f12052|44.4|1.9|fr|Capdenac-Gare
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Auberge la Diege|h|2|28|Saint-julien d'empare|12700||18d|1bh
 Hôtel Café de Paris|h|2|14|12 avenue gambetta|12700||1d6|1cq
+Les chalets d'Olt|cp|||Boulevard Paul Ramadier|12700||1bo|1eg||dt
+HOTEL-RESTAURANT AUBERGE LA DIEGE|h|2||Route de la Diège Saint Julien d'Empare|12700||17u|1cm||dt
+HOTEL CAFE DE PARIS|h|2||12 avenue Gambetta|12700||1cg|1co||dt
+Château du Saulou|mh|||Livinhac le Bas|12700||1c6|17h||dt
+Chambres d'Hôtes le Relais du Chien Bleu|mh|||41 avenue Gambetta|12700||1bo|1eg||dt
+L'Echappée Belle|mh|||43 avenue Albert Thomas|12700||1bo|1eg||dt

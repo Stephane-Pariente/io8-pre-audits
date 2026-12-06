@@ -1,4 +1,5 @@
 @f64477|43.0|-1.5|fr|Saint-Étienne-de-Baïgorry
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Arcé|h|4|20|Route du Col D'Ispéguy|64430|||
 Hôtel Juantorena|h|2|15|Route de Banca|64430||1h7|1b3
 Hôtel Manechenea|h|2|8|Quartier Urdos|64430||1h7|1b3
@@ -14,3 +15,12 @@ Gîte Gaineko Karrikan|ch|||Gaineko karrika 882|64430||1cg|164|mo
 Gîte de Groupes Domaine d'Oronozia|ch|||Tokilepoko bidea 156|64430||1cf|1b8|mo
 Hôtel (nom non renseigné)|h||||64430||1ce|163|mo
 Vvf Villages Club Essentiel les Crêtes Basques|vv|3||Route d'Irube|64430||1fd|174|m
+Restaurant Juantorena|h|||913 Gaineko Karrika|64430||1ce|163||dt
+Restaurant Arcé|h|||Route du col d'Ispéguy 630 Mixeleneko Bidea|64430||1cq|161||dt
+Monsieur Pantxo FLORES|mh|||Maison Agorerreka 5645 Bankako Errepidea|64430||15y|123||dt
+Camping Municipal Irouleguy|cp|2||Borciriette 166 Sotoreko borda|64430||1f2|19m||dt
+Domaine  Oronozia|vv|||156 Tokilepoko bidea Quartier Oronozalde|64430||1cu|1b4||dt
+Village de Vacances VVF "Les Crêtes Basques"|vv|3||185 Route d'Irube|64430||1ej|17z||dt
+Chambres d'hôtes Idiartekoborda|mh|||Maison Idiartekoborda 335 Idiartekoborda bidea|64430||181|15v||dt
+Chambres d'hôtes Graciateguy|mh|||Behereko karrika Maison Graciateguy 62 Place de la mairie|64430||1dn|188||dt
+Gite de Maritxu|ac|||88 place du fronton|64430||1is|2do||dt

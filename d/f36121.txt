@@ -1,3 +1,5 @@
 @f36121|46.7|1.8|fr|Meunet-Planches
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge des Rabouilleux|h||4||36100||12d|17k|o
-Parc de Lesseps|h||||36100||za|17p|o
+Parc de Lesseps|ap|3|||36100||za|17p|o
+La Maison de Charlotte|mh|||Saint-Léger 7|36100||1bx|160||dt

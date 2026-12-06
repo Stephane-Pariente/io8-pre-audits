@@ -1,10 +1,13 @@
 @f66149|42.5|2.3|fr|Prades
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Western Hôtel le Vauban|h|4|39|Avenue du festival|66500||xv|z7
-Alberg Pau Casals - Canigó|ah|||Rue du Grand Saule 9|66500||vq|wl|o
+Alberg Pau Casals - Canigó|ac|||Rue du Grand Saule 9|66500||vq|wl|o
 Hostalrich|h|||Avenue du Général de Gaulle 158|66500||wc|y4|o
-La Belle d'Âme|mh|||Avenue du Général de Gaulle 66|66500||wm|z8|o
+La Belle d'Âme|ap|||Avenue du Général de Gaulle 66|66500||wm|z8|o
 Les Glycines|h||||66500||wa|yi|o
 Maison 225|mh||||66500||w4|wy|o
 Villa Lafrabrègue|mh||||66500||wh|wl|o
-Villa du Parc|mh|||Route de Ria 49|66500||vp|vg|o
+Villa du Parc|ap|||Route de Ria 49|66500||vp|vg|o
 Camping les Portes du Canigou|cp|3||Chemin du gaz|66500||xe|xz|m
+BEST WESTERN LE VAUBAN|h|4||Avenue du Festival, La Rocade|66500||yd|zh||dt
+REFUGE DU CLUB ALPIN FRANÇAIS DES CORTALETS|ac|||42 rue San Juan de Porto Rico|66500||9i|19w||dt

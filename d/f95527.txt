@@ -1,43 +1,47 @@
 @f95527|48.8|2.4|fr|Roissy-en-France
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Paris Cdg Airport|h|3|772|Roissy Pôle Est|95700||1kq|we
 Zenitude Hôtel & Résidences Roissy Charles de Gaulle|rt|4|450|8 allée du Verger|95700||1jm|x4
 Van Der Valk Hotel Paris Cdg Airport|h|4|388|351 Avenue du Bois de la Pie|95912|||
 Hôtel Mercure Paris Charles de Gaulle Airport Convention|h|4|345|Route de la commune Roissy Pôle Ouest|95700|||
-Hôtel Hyatt Place Paris Charles de Gaulle Airport|h|4|309|241 rue de la Belle Étoile|95700||1fp|um
-Hôtel ibis Styles Paris Roissy Cdg|h|3|309|2 avenue Heinz Gloor|95700||1lf|xe
-Hôtel Holiday Inn Express Paris Cdg Airport|h|3|305|5 rue du Voyageur|95700||1ly|151
+Hôtel Hyatt Place Paris Charles de Gaulle Airport|h|4|309|241 rue de la Belle Étoile|95700||1fp|um|
+Hôtel ibis Styles Paris Roissy Cdg|h|3|309|2 avenue Heinz Gloor|95700||1lf|xe|
+Hôtel Holiday Inn Express Paris Cdg Airport|h|3|305|5 rue du Voyageur|95700||1ly|151|
 Hôtel ibis Styles Paris Charles-De-Gaulle Airport|h|3|305|1 bis rue de la Haye|95700||1jw|vg
-Hôtel Marriott Paris Charles de Gaulle Airport|h|4|300|5 allée du Verger|95700||1ki|xg
-Hôtel Novotel Paris Roissy Cdg Convention|h|4|295|10 allée du Verger|95700||1j7|ws
+Hôtel Marriott Paris Charles de Gaulle Airport|h|4|300|5 allée du Verger|95700||1ki|xg|
+Hôtel Novotel Paris Roissy Cdg Convention|h|4|295|10 allée du Verger|95700||1j7|ws|
 Moxy Paris Charles de Gaulle|h|3|292|5 rue du signe|95700||1hw|xk
 City Residence Paris Cdg Airport|rt|4|269|14 allée du Verger|95700||1j6|vn
 Hôtel Campanile Roissy|h|3|269|Allée des Vergers|95700||1ju|wv
-Hôtel Innside Paris Charles de Gaulle|h|4|266|9 rue du voyageurs|95700||1lz|15c
-Appart'city Collection Paris Roissy Cdg Airport|rt|4|257|8 RUE DE L'ESPERANCE|95700||1jk|ug
+Hôtel Innside Paris Charles de Gaulle|h|4|266|9 rue du voyageurs|95700||1lz|15c|
+Appart'city Collection Paris Roissy Cdg Airport|rt|4|257|8 RUE DE L'ESPERANCE|95700||1jk|ug|
 Sheraton Paris Charles de Gaulle Airport Hotel|h|4|252|Aérogare 2|95700||1j9|uw
-Hôtel Holiday Inn Paris Cdg Airport|h|4|250|61 Rue Houdart|95700||1ly|w7
-Hôtel ibis Budget Roissy Paris Nord II|h|2|250|335 Rue de la Belle Etoiles|95700||1gh|vq
-Hôtel Inn Paris Cdg Airport|h|4|244|1 allée du Verger|95700||1l8|xp
-Hôtel Première Classe Roissy Charles de Gaulle Paris Nord 2|h|2|231|309 rue de la belle étoile|95700||1gf|v7
+Hôtel Holiday Inn Paris Cdg Airport|h|4|250|61 Rue Houdart|95700||1ly|w7|
+Hôtel ibis Budget Roissy Paris Nord II|h|2|250|335 Rue de la Belle Etoiles|95700||1gh|vq|
+Hôtel Inn Paris Cdg Airport|h|4|244|1 allée du Verger|95700||1l8|xp|
+Hôtel Première Classe Roissy Charles de Gaulle Paris Nord 2|h|2|231|309 rue de la belle étoile|95700||1gf|v7|
 Courtyard By Marriott Paris Charles de Gaulle Central Airport Hotel|h|4|229|12 rue du voyageur|95700||1lz|156
-Hôtel B&B Roissy Cdg|h|2|226|17 allée du verger|95700||1j1|vw
-Hôtel Mercure Roissy-Charles-De-Gaulle|h|4|202|3 allée du Verger|95700||1ks|xk
+Hôtel B&B Roissy Cdg|h|2|226|17 allée du verger|95700||1j1|vw|
+Hôtel Mercure Roissy-Charles-De-Gaulle|h|4|202|3 allée du Verger|95700||1ks|xk|
 Hôtel Novotel Paris Cdg Terminal|h|4|201|Route de l'épinette|95700||1kf|w6
-Hôtel Pentahotel Paris Cdg|h|4|186|12 allée du Verger|95700||1j5|wa
-Zenitude Roissy Village|rt|3|176|4 avenue de Montmorency|95700||1l0|uq
-Hôtel Novotel Suites Paris Cdg Airport Villepinte|h|4|172|335 rue de la Belle Etoile|95700||1gh|vq
-Hôtel Hampton By Hilton Charles de Gaulle Airport|h|4|157|2 avenue Heinz Gloor|95700||1lf|xe
-Hôtel Golden Tulip Paris Cdg Airport Villepinte|h|4|153|11 allée du Verger|95700||1j3|wf
-Hotel F1 Roissy Cdg|h|1|143|335 Rue de la belle étoile|95700||1gh|vq
-B&B Hôtel Paris Nord 2 Cdg Aéroport|h|3|134|335 rue de la Belle Étoile|95700||1gh|vq
+Hôtel Pentahotel Paris Cdg|h|4|186|12 allée du Verger|95700||1j5|wa|
+Zenitude Roissy Village|rt|3|176|4 avenue de Montmorency|95700||1l0|uq|
+Hôtel Novotel Suites Paris Cdg Airport Villepinte|h|4|172|335 rue de la Belle Etoile|95700||1gh|vq|
+Hôtel Hampton By Hilton Charles de Gaulle Airport|h|4|157|2 avenue Heinz Gloor|95700||1lf|xe|
+Hôtel Golden Tulip Paris Cdg Airport Villepinte|h|4|153|11 allée du Verger|95700||1j3|wf|
+Hotel F1 Roissy Cdg|h|1|143|335 Rue de la belle étoile|95700||1gh|vq|
+B&B Hôtel Paris Nord 2 Cdg Aéroport|h|3|134|335 rue de la Belle Étoile|95700||1gh|vq|
 Hôtel Hyatt House Paris Charles de Gaulle Airport|h|4|121|241 rue de la Belle Étoile|95700||1fp|um
 L'esprit Libre Hôtel Paris Roissy|h|4|120|4 allée des Vergers|95700||1ko|xh
 Kyriad Eco Hotel Première Classe Roissy Cdg|h|2|114|15 allée des vergers|95700||1j2|w4
-Résidence Inn By Marriott Roissy Charles de Gaulle Central Airport Hotel|h|4|106|10 Rue du Voyageur|95700||1lz|156
+Résidence Inn By Marriott Roissy Charles de Gaulle Central Airport Hotel|h|4|106|10 Rue du Voyageur|95700||1lz|156|
 Résidence Standing Hôtel Suites By Actisource|rt|4|101|9 Allée des vergers|95700||1jr|x7
 B&B Hotel|h|||Allée du Verger 7|95700||1k0|xc|o
 B&B Hotel|h|||Rue de la Belle Etoile 335|95700||1gi|vd|o
-Clarion Paris CDG Airport|h|||Allée du Verger 8|95700||1jq|wz|o
+Clarion Paris CDG Airport|vv|||Allée du Verger 8|95700||1jq|wz|o
 Eklo Roissy Hôtel Restaurant|h||||95700||1jq|uj|o
 Formule 1 Roissy|h|||Rue de la Belle Etoile 335|95700||1gh|vi|o
-Millennium Hotel Paris Charles De Gaulle|h|||Allée du Verger 2|95700||1l2|xh|o
+Millennium Hotel Paris Charles De Gaulle|h|4||Allée du Verger 2|95700||1l2|xh|o
+Van der Valk Hotel Paris CDG Airport|h|4||351 avenue du Bois de la Pie - CS 42048 Paris Nord 2|95912||1h2|w0||dt
+Hôtel  Première Classe Roissy - Aéroport Charles De Gaulle|h|2||15 allée du Verger|95700||1j1|w5||dt
+Hôtel Moxy Paris Charles de Gaulle Airport|h|3||5 rue du Signe|95700||1lm|14x||dt

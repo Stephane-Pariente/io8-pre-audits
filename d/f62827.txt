@@ -1,3 +1,8 @@
 @f62827|50.7|1.9|fr|Tournehem-sur-la-Hem
-Hôtel Bal|h|3|22|500 rue du vieux château|62890||u7|179
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Bal|h|3|22|500 rue du vieux château|62890||u7|179|
 Camping Bal|cp|3||500 rue de vieux château|62890||u7|179|m
+Camping Bal|cp|3||500 Rue du Vieux Château|62890||u1|16k||dt
+Comme une envie d'Air|mh|||51 Chem. de la Metz|62890||u0|12v||dt
+Camping Domanial|cp|||178 Rue du Mont Saint-Louis|62890||s1|10y||dt
+CHEZ DENISE LYSENSOONE|mh|||30 Rue de Valenciennes|62890||t2|156||dt

@@ -1,4 +1,5 @@
 @f35273|48.2|-1.4|fr|Saint-Germain-en-Coglès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 10 cité de Bellevue|mh||2|Cité de Bellevue 10|35133||1kd|128|o
 Roulotte "Dame Nature"|mh||1|Heussé|35133||1my|144|o
 L'Aubriais|ch|||L'Aubriais|35133||1gt|zh|mo
@@ -9,3 +10,4 @@ Le Chalet|ch|||Heussé|35133||1mx|146|mo
 Le Petit Courtoux|ch|||Le Petit Courtoux|35133||1dj|uw|mo
 Le Tertrais|ch|||Le Tertrais|35133||1kb|sn|mo
 Le nid d'Ange|ch|||Heussé|35133||1mt|13v|mo
+Camping Entre Pierres et Collines|cp|||Heussé|35133||1mz|13z||dt

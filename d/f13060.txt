@@ -1,5 +1,10 @@
 @f13060|43.3|5.4|fr|Meyreuil
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hôtel Aix-En-Provence Meyreuil Sainte-Victoire|h|2|82|La Garderine|13590||1h5|10r
 Hôtel F1 Aix en Provence|h|1|72|Route Nationale 7|13590||1k4|vb
 Hôtel ibis Budget Aix en Provence Est le Canet|h|2|68|Lieu-dit le Canet|13590||1hu|yq
 Nature Hotel Campanile Aix Meyreuil|h|3|48|P.A Technologiques de la Sainte Victoire|13590|||
+Hôtel F1 Aix-en-Provence Sainte Victoire|h|1||RN 7 Lieu-dit le Canet|13590||1gy|z1||dt
+Hôtel Restaurant Campanile Aix Meyreuil|h|3||Parc technologique de la Sainte-Victoire 1 route de valbrillant bat 11|13590||1h4|yi||dt
+B&B Hôtel Aix-en-Provence Meyreuil Sainte-Victoire|h|2||Lieu dit le Canet Chemin de la Garderine|13590||1hb|zz||dt
+Ibis Budget Aix-en-Provence Est Le Canet|h|2||Impasse des Carrés de l'Arc Rond point du Canet|13590||1h4|z1||dt

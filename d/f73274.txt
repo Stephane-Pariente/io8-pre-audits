@@ -1,4 +1,5 @@
 @f73274|45.2|5.7|fr|Saint-Pierre-d'Entremont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge le Chalet du Cirque|ac||13|37 place des coeurs insoumis|73670||1jc|1h7
 Le cottage sous l'Truc|mh|||91|73670||1qe|1fa|o
 Au Confluent|ch|||Route des Entremonts 93|73670||1oe|16x|mo
@@ -6,3 +7,4 @@ Camping Municipal le Cozon|cp|2||34 chemin de la fruitière|73670||1p5|181|m
 Gîte d'étape La Michelinne|ch||||73670||1k8|1gm|mo
 La grange et l'arrosoir|ch|||11|73670||1qk|1f3|mo
 Le Moulin des Chartreux 1733|ch||||73670||1no|175|mo
+L'ancienne école du Villard|mh|||Le Villard 2373 Route du Planolet|38380||1j2|13y||dt

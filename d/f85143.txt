@@ -1,4 +1,8 @@
 @f85143|46.4|-0.9|fr|Mervent
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping de la Jamonière|cp|1||129 route de la Bironnière|85200||11j|1ae|m
 Camping la Joletière|cp|3||La Joletière|85200||xq|10d|m
 L'arbre Dort|ch||||85200||xl|zu|mo
+Camping de La Joletière|cp|3||La Joletière|85200||xl|zs||dt
+Hébergement de groupe - Base de Loisirs|ac|||150 route touristique|85200||x1|153||dt
+Camping de La Grande Perrure|cp|||La Grande Perrure|85200||vl|18p||dt

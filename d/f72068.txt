@@ -1,4 +1,7 @@
 @f72068|47.6|0.4|fr|La Chartre-sur-le-Loir
-Hôtel de France|h|3|25|20 place de la République|72340||zi|1cr
-Le Grand Moulin|mh||||72340||zj|1d4|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de France|h|3|25|20 place de la République|72340||zi|1cr|
+Le Grand Moulin|mh|4|||72340||zj|1d4|o
 Camping du Vieux Moulin|cp|3||Chemin des bergivaux|72340||10s|1bv|m
+Camping du Vieux Moulin|cp|3||Chemin des Bergivaux|72340||zt|1ca||dt
+Chambres d'hôtes La Fontaine|mh|||4, rue des caves|72340||zd|1fd||dt

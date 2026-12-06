@@ -1,5 +1,6 @@
 @f38442|45.2|5.7|fr|Saint-Pierre-de-Chartreuse
-Hôtel le Beau Site|h|3|24|Place de l’église|38380||13g|vg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Beau Site|h|3|24|Place de l’église|38380||13g|vg|
 Ô Caprices du Guiers|h|2|7||38380||12v|u2|o
 Âtre Fleuri|mh||5|Route du Col de Porte 1977|38380||yw|qy|o
 Gîte de Beauregard|mh|3|2||38380||13z|wb|o
@@ -15,3 +16,4 @@ La Chouette Parenthèse|ch||||38380||146|up|mo
 Le petit chartreux|ch||||38380||13e|vx|mo
 Les chalets de Saint-Hugues|ch||||38380||xv|t3|mo
 Notre Dame de Vette|ch||||38380||v4|ts|mo
+Les Ateliers du Cucheron|mh|||7750 route du Cucheron Col du Cucheron - Le Planolet|38380||19z|117||dt

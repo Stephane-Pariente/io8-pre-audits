@@ -1,3 +1,7 @@
 @f10357|48.1|4.0|fr|Saint-Parres-aux-Tertres
-Hôtel ibis Budget Troyes Est|h|2|83|3 Rue des Perrières|10410||1hx|11t
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Troyes Est|h|2|83|3 Rue des Perrières|10410||1hx|11t|
 Hôtel B&B Troyes Saint-Parres-Aux-Tertres|h|2|69|Chemin départemental 147|10410||1je|wu
+Hôtel B &amp; B Troyes Saint-Parres|h|2||Chemin Départemental 147|10410||1is|11m||dt
+Le Domaine de la Tuilerie|mh|||8 rue Jean Jaurès|10410||1ja|ul||dt
+Un Verger dans la Ville|mh|||46 avenue du Général de Gaulle|10410||1is|yp||dt

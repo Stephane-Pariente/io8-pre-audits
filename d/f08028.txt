@@ -1,2 +1,4 @@
 @f08028|50.0|4.6|fr|Aubrives
-Hôtel l'Ameriviere|h|3|7|2 place Louis Debette|08320||sn|198
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Ameriviere|h|3|7|2 place Louis Debette|08320||sn|198|
+Chambres d'hôtes "Les Tilleuls"|mh|||48 rue du Général Sarrail|08320||tt|19p||dt

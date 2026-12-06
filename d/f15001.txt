@@ -1,2 +1,4 @@
 @f15001|45.1|2.8|fr|Allanche
-Hôtel le Relais des Remparts|h|2|12|5 AVENUE RENÉ ROLLIER|15160||105|118
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais des Remparts|h|2|12|5 AVENUE RENÉ ROLLIER|15160||105|118|
+L'Eau Berge|mh|||1 place de l'Eglise|15160||101|117||dt

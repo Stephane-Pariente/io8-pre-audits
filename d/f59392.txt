@@ -1,5 +1,10 @@
 @f59392|50.1|3.8|fr|Maubeuge
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Maubeuge Gare|h|3|90|Avenue de la Gare|59600||1c3|1be
-Best Western Hôtel Atelier 117|h|3|42|117 avenue Jean Jaurès|59600||1ei|17j
+Best Western Hôtel Atelier 117|h|3|42|117 avenue Jean Jaurès|59600||1ei|17j|
 Hôtel Campanile Maubeuge|h|3|40|Avenue Jean Jaurès|59600||1ef|15e
-Le Grand Hôtel|h|3|28|1 porte de Paris|59600||1c3|1bv
+Le Grand Hôtel|h|3|28|1 porte de Paris|59600||1c3|1bv|
+Hôtel Restaurant Campanile|h|3||Avenue Jean Jaurès|59600||1en|1bn||dt
+B&B HOTEL Maubeuge|h|3||Avenue de la Gare|59600||1c4|1b5||dt
+Campanile Maubeuge|h|3||117 avenue Jean Jaurès|59600||1eg|17f||dt
+Résidence Domitys Le Carillon d'Or|vv|||1 Rue de Mairieux|59600||1fo|12w||dt

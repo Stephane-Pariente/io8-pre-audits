@@ -1,7 +1,8 @@
 @f05046|44.4|6.3|fr|Embrun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel-Restaurant & Spa la Robéyère|h|4|40|Quartier Robéyère|05200|||
-Hôtel Restaurant le Lac|h|3|36|7 avenue du Lac|05200||15s|1eo
-Hôtel de la Mairie|h|3|29|Place Barthelon|05200||19l|1if
+Hôtel Restaurant le Lac|h|3|36|7 avenue du Lac|05200||15s|1eo|
+Hôtel de la Mairie|h|3|29|Place Barthelon|05200||19l|1if|
 Hôtel du tourisme|h||||05200||19z|1iu|o
 Camping de la Clapière|cp|4||Avenue du lac|05200||15z|1e7|m
 Camping de la Vieille Ferme|cp|4||6 chemin sous le roc|05200||16x|1fs|m
@@ -11,3 +12,9 @@ Camping la Tour|cp|2||Route de la Madeleine|05200||16x|1kz|m
 Camping les Esparons|cp|2||Route de la madeleine|05200||16x|1kz|m
 Camping les Grillons|cp|3||Lieu-Dit La Madeleine|05200||16x|1kz|m
 Le Nid des Fauvettes|ap|||Allée des Fauvettes 2|05200||19y|1gh|mo
+Camping municipal de la Clapiére|cp|4||Avenue du Lac|05200||15z|1dd||dt
+Camping Les Esparons|cp|2||344 route de la Madeleine|05200||148|1j8||dt
+Camping Les Grillons|cp|3||Route de la Madeleine|05200||157|1il||dt
+Chadenas et Spas - Ternelia|vv|||489 chemin de Chadenas|05200||14t|18k||dt
+Camping Club Nautique Alpin Serre-Ponçon|cp|3||Le Plan d'Eau 9 Chemin de Chadenas|05200||159|1ab||dt
+Hôtel Restaurant & Spa la Robéyère|h|4||Hôtel La Robéyère|05200||186|1fx||dt

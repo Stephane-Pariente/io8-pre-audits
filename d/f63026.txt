@@ -1,5 +1,6 @@
 @f63026|45.5|2.8|fr|Aydat
-Hôtel le Marius|h|3|9|13 boulevard du Lac|63970||1a4|1em
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Marius|h|3|9|13 boulevard du Lac|63970||1a4|1em|
 Camping et Chalets du Lac d'Aydat|cp|3||16 boulevard du Lac|63970||1b4|1gm|m
 Camping la Clairière|cp|4||Rouillas-bas|63970||1d1|1j9|m
 Camping les Volcans|cp|3||11 chemin de la Rodde|63970||18r|14v|m

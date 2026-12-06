@@ -1,5 +1,6 @@
 @f05101|44.7|6.3|fr|Vallouise-Pelvoux
-Hôtel Restaurant les Vallois|h|2|17|Rière pont|05290||14m|1gv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant les Vallois|h|2|17|Rière pont|05290||14m|1gv|
 Auberge st Antoine|h||||05290||1az|1fw|o
 B&B La Borella Casa Conti|mh||||05290||10c|1mb|o
 Chalet Hôtel d'Ailefroide|h|2|||05290||1fz|14n|o
@@ -10,3 +11,4 @@ Le Clot Saint-Joseph|h||||05340||181|1h9|o
 Les clouzis|mh||||05290||1fy|150|o
 Camping Huttopia Vallouise|cp|3||Chemin des Chambonnettes|05290||148|1gg|m
 Chalet au fil de l'Onde|ch||||05290||12o|1gc|mo
+Camping d'Ailefroide|cp|1||Pelvoux 3405 Route d'Ailefroide|05340||1fh|14i||dt

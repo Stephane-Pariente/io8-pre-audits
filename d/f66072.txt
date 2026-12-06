@@ -1,4 +1,7 @@
 @f66072|42.3|1.8|fr|Estavar
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping l'Enclave|cp|4||2 carrer Dels VIignals|66800||1b0|1jd|m
 Camping les Jardins d'Estavar|cp|3||9 carrer Dels Vinyals|66800||1bb|1ji|m
 Prl l'Escapade|pr|4||Cami Del Segre|66800||1ap|1ia|m
+CAMPING LES JARDINS D'ESTAVAR|cp|3||9 carrer dels Vinyals|66800||1aw|1j4||dt
+PARC RÉSIDENTIEL DE LOISIRS L'ESCAPADE|pr|4||Cami del Sègre|66800||18y|1jd||dt

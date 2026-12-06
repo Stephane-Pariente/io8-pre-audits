@@ -1,9 +1,15 @@
 @f29176|48.0|-4.4|fr|Plonévez-Porzay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Plage|h|4|19|Sainte-Anne la Palud|29550||119|132
 Hôtel le Manoir de Moëllien|h|3|18|Moëllien|29550||wv|1ay
-Hôtel Relais de Trefeuntec|h|2|12|6 rue Jean Marie Le Bris|29550||zt|10v
+Hôtel Relais de Trefeuntec|h|2|12|6 rue Jean Marie Le Bris|29550||zt|10v|
 Hôtel de la Plage|h|||Sainte Anne la Palud|29550||113|10e|o
 Camping Domaine de Kervel|cp|5||Lieu-dit Kervel|29550||w5|yz|m
 Camping Pré de la Mer|cp|2||Lieudit kervel|29550||wg|116|m
 Camping Trezmalaouen|cp|3||20 route de la Baie|29550||up|xe|m
 Camping la Plage de Tréguer|cp|4||Plage de Sainte-Anne la Palud, lieu-dit Tréguer|29550||119|132|m
+Hôtel - Restaurant de la Plage|h|4||Sainte-Anne La Palud|29550||11k|129||dt
+Camping la Plage de Tréguer|cp|4||Plage de Sainte-Anne-la-Palud|29550||13z|10o||dt
+Camping Trezmalaouen|cp|3||20 route de la Baie|29550||ud|x4||dt
+Camping Pré de la Mer|cp|2||6, route de kervel|29550||w9|z5||dt
+Camping de la ville d'Ys|cp|||16 route de kervel|29550||w5|xb||dt

@@ -1,5 +1,9 @@
 @f15192|44.9|2.6|fr|Saint-Jacques-des-Blats
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Chazes|h|3|15|Les Chazes|15800||1bn|x2
-Hôtel l'Escoundillou|h|2|12|Route de la gare|15800||15g|vj
+Hôtel l'Escoundillou|h|2|12|Route de la gare|15800||15g|vj|
 Camping des Blats|cp|3||Route de la Gare|15800||15g|vj|m
 Vvf Villages Club Intense Hauts du Roy|vv|3||Station du Lioran|15800||1dy|10p|m
+Camping des Blats|cp|3||Route de la Gare|15800||16d|vk||dt
+Les Chazes|h|3||Les Chazes chemin de la Chazette|15800||1b4|x1||dt
+La Grange du Devezou|ac|||715 route du plomb du Cantal|15800||181|w7||dt

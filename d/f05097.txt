@@ -1,6 +1,8 @@
 @f05097|44.2|5.5|fr|Orpierre
-Le Moulin|h||||05700||w0|1mk|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Moulin|ac||||05700||w0|1mk|o
 Ucpa|h||||05700||vf|1ht|o
 Camping  les Noyers|cp|1||Chemin Flonsaine|05700||ve|1jp|m
 Camping les Princes d’Orange|cp|4||Le Flonsaine|05700||ve|1jp|m
 Gîte de la Fontronde Bergerie|ap||||05700||vf|1ha|mo
+Camping des Princes d'Orange|cp|4||185 chemin des bouissettes|05700||uu|1in||dt

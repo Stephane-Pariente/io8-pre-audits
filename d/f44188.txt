@@ -1,4 +1,7 @@
 @f44188|46.9|-1.8|fr|Saint-Philbert-de-Grand-Lieu
-Hôtel la Bosselle|h|2|14|12 rue du port|44310||12p|182
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bosselle|h|2|14|12 rue du port|44310||12p|182|
 Château des Marais|h||||44310||134|ua|o
 Camping les Rives de Grand Lieu|cp|3||1 avenue de Nantes|44310||13g|18a|m
+CHAMBRE D'HOTES LA GRENOUILLERE|mh|||106 le Clos Papin|44310||zi|15p||dt
+CHAMBRES D'HOTES DU HARAS|mh|||360 Chemin du Haras|44310||17l|1go||dt

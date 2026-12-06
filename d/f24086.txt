@@ -1,3 +1,7 @@
 @f24086|44.7|1.0|fr|Castelnaud-la-Chapelle
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Lou Castel|cp|4||Prente garde|24250||xt|yb|m
 Camping Maisonneuve|cp|4||Maisonneuve|24250||sr|102|m
+Camping Maisonneuve|cp|4||Chemin de maisonneuve|24250||t7|180||dt
+La Tour de Cause|mh|||Pont de Cause|24250||qt|18d||dt
+Au bonheur d'Angeline|mh|||1289 Route de Carpignac|24250||oo|10y||dt

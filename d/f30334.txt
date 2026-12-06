@@ -1,12 +1,14 @@
 @f30334|43.9|4.3|fr|Uzès
-Hôtel le Patio de Violette|h|3|25|8 CHEMIN DE TRINQUELAIGUES|30700||zt|x4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Patio de Violette|h|3|25|8 CHEMIN DE TRINQUELAIGUES|30700||zt|x4|
 Hôtel le Saint Geniès|h|3|20|Chemin de Saint-Geniès|30700||yv|x7
-Boutique Hôtel Entraigues|h|4|19|8 rue de la calade|30700||v8|xq
+Boutique Hôtel Entraigues|h|4|19|8 rue de la calade|30700||v8|xq|
 Hôtel Auberge d'Uzès|h|2|10|Pont des charrettes|30700|||
-Hostellerie Provençale|h|3|9|1-3 rue Grande Bourgade|30700||ul|wh
-Hôtel la Maison d'Uzès|h|5|9|18 rue du Docteur Blanchard|30700||vc|xn
-Hôtel la Taverne de Sophie|h|2|9|4 rue Xavier Sigalon|30700||vo|x9
+Hostellerie Provençale|h|3|9|1-3 rue Grande Bourgade|30700||ul|wh|
+Hôtel la Maison d'Uzès|h|5|9|18 rue du Docteur Blanchard|30700||vc|xn|
+Hôtel la Taverne de Sophie|h|2|9|4 rue Xavier Sigalon|30700||vo|x9|
 Logis Hôtel Uzès Pont du Gard|h|3|65|Rue de l'Émeraude 2 Bis|30700||se|wa|o
 Moulin de Carrière|mh||4|Chemin de Bargeton|30700||sl|yl|o
 Château Bérard|h||||30700||se|yz|o
 Gîte d’étape équestre Haras national d'Uzès|ch|||Chemin du Mas des Tailles|30700||vm|qq|mo
+Hôtel Auberge d'Uzès|h|2||D981 Pont des charrettes|30700||pr|ya||dt

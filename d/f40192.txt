@@ -1,20 +1,29 @@
 @f40192|43.7|-0.7|fr|Mont-de-Marsan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Zenitude Mont de Marsan|rt|3|104|465 Avenue du peyrouat|40000||1jh|1gm
-Hôtel ibis Budget Mont-De-Marsan|h|2|68|1765 avenue du Maréchal Juin|40000||1ln|1ro
-Nature Hotel Campanile Mont de Marsan|h|3|51|1410 avenue du Maréchal Juin|40000||1l4|1qt
-Hôtel le Renaissance|h|3|30|225 avenue de Villeneuve|40000||1h4|1p2
+Hôtel ibis Budget Mont-De-Marsan|h|2|68|1765 avenue du Maréchal Juin|40000||1ln|1ro|
+Nature Hotel Campanile Mont de Marsan|h|3|51|1410 avenue du Maréchal Juin|40000||1l4|1qt|
+Hôtel le Renaissance|h|3|30|225 avenue de Villeneuve|40000||1h4|1p2|
 Fast Hôtel|h|2|28|801 avenue du Maréchal Juin|40000||1k9|1p3
 Hôtel des Pyrénéees|h|3|24|20 avenue du 34ème régiment d'infanterie|40000||1fv|1ji
 Hôtel Restaurant Richelieu|h|3|20|3 Rue Wlérick|40000||1hh|1j7
 Hôtel Restaurant de la Gare|h|2|9|229 avenue du 34ème Régiment d'Infanterie|40000||1fd|1j9
-Hôtel Villa Mirasol|h|4|7|2 boulevard Ferdinand de Candau|40000||1h3|1ii
-Le Logis d'Augustin|mh||6|Rue Augustin Lesbazeilles 55|40000||1gv|1jj|o
+Hôtel Villa Mirasol|h|4|7|2 boulevard Ferdinand de Candau|40000||1h3|1ii|
+Le Logis d'Augustin|ap||6|Rue Augustin Lesbazeilles 55|40000||1gv|1jj|o
 Hestia|h||||40000||1j3|1n4|o
 Hexagone|h||||40000||1ka|1p0|o
 Hôtel Zanchettin|h|||Avenue de Villeneuve 1565|40000||1gk|1ts|o
 La Maison Florence|mh||||40000||1fx|1jv|o
 La Siesta|h|||Avenue du Président John F. Kennedy|40000||1ft|1jr|o
 Le Sablar|h|||Place Jean Jaurès 3|40000||1g1|1jp|o
-Les Pyrénées|h|||Avenue du Trente Quatrième Régiment d'Infanterie|40000||1fv|1jh|o
+Les Pyrénées|h|3||Avenue du Trente Quatrième Régiment d'Infanterie|40000||1fv|1jh|o
 Refuge pèlerins de Mont-de-Marsan|ah|||Rue Augustin Lesbazeilles 2|40000||1gt|1kb|o
 City Break Landes - Gîtes de France|ch|||Impasse Yvonne Isidore 10|40000||1fu|1qp|mo
+Le Bistrot 1912|h|||Villa Mirasol 2, boulevard Ferdinand de Candau|40000||1h4|1ik||dt
+Table Mirasol|h|||Villa Mirasol 2, boulevard Ferdinand de Candau|40000||1h4|1ik||dt
+La Belle Chaumière|mh|||1728 route de Grenade|40280||12g|1rd||dt
+Fasthotel|h|2||801, avenue du Maréchal Juin|40000||1k9|1oz||dt
+La Maison VH|mh|||17 rue Victor Hugo|40000||1hn|1js||dt
+Domitys|vv|||6 Rue de la Croix Blanche|40000||1gm|1k5||dt
+Chez Valou et Micka|mh|||9, avenue le Corbusier|40000||1jt|1q7||dt
+Les Chambres de Titou|mh|||5, impasse du Docteur René Augistrou|40000||1gn|1vh||dt

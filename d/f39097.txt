@@ -1,5 +1,8 @@
 @f39097|46.6|5.8|fr|Champagnole
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Bois Dormant|h|3|48|443 Route de Pontarlier|39300||14z|z7
 Hôtel de la Londaine|h||15||39300||14q|u1|o
 La Chaumière|h||||39300||13s|vw|o
 Camping de Boyse|cp|4||20 rue Georges Vallerey|39300||14s|rl|m
+Hôtel-Restaurant Le Bois Dormant|h|3||443 route de Pontarlier|39300||15e|yv||dt
+La Base de la Roche|ac|||route de syam|39300||y1|15l||dt

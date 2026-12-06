@@ -1,2 +1,6 @@
 @f64433|42.8|-0.8|fr|Osse-en-Aspe
-Gîte Chaneü|mh||5|Rue du Temple 10|64490||1if|1ey|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Chaneü|ac||5|Rue du Temple 10|64490||1if|1ey|o
+La Maison de Jeanne|mh|||Route de Lees Athas 12 route d'Espagne|64490||1i0|1iz||dt
+SCI Izarda|ac|||6 rue du Casteth|64490||1ig|1ex||dt
+Aire Naturelle de Camping d'Osse en Aspe|cp||||64490||1ih|1ee||dt

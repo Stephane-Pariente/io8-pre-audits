@@ -1,3 +1,7 @@
 @f19178|45.1|1.4|fr|Sadroc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais du Bas Limousin|h|3|22|2596 route d’Uzerche|19270||1da|19f
-Source de la Vallée|h||||19270||19s|160|o
+Source de la Vallée|mh||||19270||19s|160|o
+Hôtel Restaurant Relais du Bas Limousin|h|3||2596 route d'Uzerche Lieu Dit LAFONSALADE|19270||1bu|19k||dt
+Escale en Corrèze|mh|||8 Route de Mons 8 route de Mons|19270||1jg|18h||dt
+La Grange de Louvadour|mh|||11 Lieu-dit Louvadour Louvadour|19270||1ev|15g||dt

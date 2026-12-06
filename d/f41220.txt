@@ -1,7 +1,10 @@
 @f41220|47.6|1.4|fr|Saint-Laurent-Nouan
-Hôtel le Verger|h|2|17|14 rue du Port Pichard|41220||tt|1h3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Verger|h|2|17|14 rue du Port Pichard|41220||tt|1h3|
 L'Intemporelle|mh||5|Les Chabottes|41220||og|1g3|o
 Le Clos Elisa|mh||2|17|41220||wt|1mx|o
 Château de Bois Renard|h||||41220||iz|1dh|o
 Camping Municipal de l'Amitié|cp|3||Rue du camping|41220||nu|188|m
 Le Trigan|ch|||Grande rue 9|41220||qj|1bo|mo
+Camping de L'Amitié|cp|3||17 Rue du camping|41220||m8|15o||dt
+Chambres d'hôtes La Barboire Campagne|mh|||Barboire|41220||sl|1m4||dt

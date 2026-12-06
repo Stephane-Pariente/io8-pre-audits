@@ -1,6 +1,7 @@
 @f39435|46.4|5.5|fr|Pont-de-Poitte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant de l'Ain|h|2|8|18 place de la Fontaine|39130||1fy|1i9
-Hôtel de l'Ain|h||7||39130||1fk|1j4|o
+Hôtel de l'Ain|h|2|7||39130||1fk|1j4|o
 Appartement touristique (nom non renseigné)|ap||2|Route d'Orgelet 21|39130||1f8|1ig|mo
 Appartement touristique (nom non renseigné)|ap||2|Route de la Saisse 15|39130||1ei|1hw|mo
 Chalet (nom non renseigné)|ch||2||39130||1f2|1jk|mo
@@ -11,8 +12,9 @@ Camping des Pêcheurs|cp|3||9 CHEMIN DE LA PLAGE|39130||1g2|1ii|m
 Chalet (nom non renseigné)|ch||||39130||1cq|1h6|mo
 Chalet bleu|ch||||39130||1ex|1j9|mo
 Gîte de Pêche|ch||||39130||1f7|1im|mo
-La Saisse|ch||||39130||1ea|1hx|mo
+La Saisse|ch|2|||39130||1ea|1hx|mo
 Le Tacot|ch|||64|39130||1fq|1ib|mo
 Les Gîtes de la Saisse|ap||||39130||1dy|1k3|mo
 Les Marmites|ch||||39130||1eb|1hx|mo
 RVvacances Jura|ap||||39130||1du|1ii|mo
+Le Monthiou|mh|||13 rue du Château d'Eau|39130||1cp|1i5||dt

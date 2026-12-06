@@ -1,6 +1,9 @@
 @f34157|43.3|3.4|fr|Mèze
-Hôtel de la Pyramide|h|3|27|8 promenade sergent Jeans-Louis Navarro|34140||wl|1in
-Hôtel du Port|h|3|9|36 boulevard du port|34140||yj|1lc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Pyramide|h|3|27|8 promenade sergent Jeans-Louis Navarro|34140||wl|1in|
+Hôtel du Port|h|3|9|36 boulevard du port|34140||yj|1lc|
 Domaine Sesquier|mh||||34140||146|1hh|o
 Les Palmiers|mh||||34140||zr|1le|o
 Appartement touristique (nom non renseigné)|ap||||34140||xs|1kg|mo
+CAMPING BEAU RIVAGE – CIELA VILLAGE|cp|4||RD 613 40 Route de Montpellier|34140||106|1mi||dt
+CENTRE D'ACCUEIL ET DE RESTAURATION LE TAURUS|vv|||15 rue de la Méditerranée|34140||x9|1jp||dt

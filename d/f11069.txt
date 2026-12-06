@@ -1,66 +1,89 @@
 @f11069|43.0|2.2|fr|Carcassonne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Zenitude Carcassonne Nord|rt|3|117|190 route de Villemoustaussou|11000||1tw|19h
 Hôtel les Chevaliers|h|4|90|2 RUE DU PONT VIEUX|11000||1mi|17u
-Hôtel du Roi & Spa|h|5|88|2 Rue Des Calquières|11000||1mm|17y
-Hôtel Campanile Carcassonne Est la Cité|h|3|81|6 rue Camille Flammarion|11000||1m3|1fw
-Hôtel Mercure Carcassonne la Cité|h|4|80|18 rue Camille Saint-Saëns|11000||1lh|1b5
-Hôtel Kyriad Carcassonne - Aéroport|h|3|78|Allée Gilles Personnier de Roberval|11000||1lv|vc
+Hôtel du Roi & Spa|h|5|88|2 Rue Des Calquières|11000||1mm|17y|
+Hôtel Campanile Carcassonne Est la Cité|h|3|81|6 rue Camille Flammarion|11000||1m3|1fw|
+Hôtel Mercure Carcassonne la Cité|h|4|80|18 rue Camille Saint-Saëns|11000||1lh|1b5|
+Hôtel Kyriad Carcassonne - Aéroport|h|3|78|Allée Gilles Personnier de Roberval|11000||1lv|vc|
 Résidence Cerise Carcassonne Sud|rt|3|76|1 rue Darius Milhaud|11000||1lm|1c1
-Hôtel ibis Budget Carcassonne la Cité|h|2|75|211 Avenue du Général Leclerc|11000||1lq|1dn
+Hôtel ibis Budget Carcassonne la Cité|h|2|75|211 Avenue du Général Leclerc|11000||1lq|1dn|
 Hôtel ibis Budget Carcassonne Aéroport|h|2|74|Rue Alessandro Volta|11000||1kv|u4
-Hôtel Premiere Classe|h|1|73|155 allée gutenberg|11000||1le|vc
+Hôtel Premiere Classe|h|1|73|155 allée gutenberg|11000||1le|vc|
 Hôtel B&B Carcassonne Rocadest la Cite|h|3|70|17 Rue Josephine Baker|11000||1m2|1hj
-Hôtel Tribe Carcassonne|h|4|70|2 Rue des trois Couronnes|11000||1mf|17t
-Hôtel ibis Styles Carcassonne la Cité|h|3|60|2 rue Darius Milhaud|11000||1lo|1c0
-Hôtel de la Cité Carcassonne MGallery|h|5|59|Place Auguste Pierre Pont|11000||1l2|19a
+Hôtel Tribe Carcassonne|h|4|70|2 Rue des trois Couronnes|11000||1mf|17t|
+Hôtel ibis Styles Carcassonne la Cité|h|3|60|2 rue Darius Milhaud|11000||1lo|1c0|
+Hôtel de la Cité Carcassonne MGallery|h|5|59|Place Auguste Pierre Pont|11000||1l2|19a|
 Hôtel ibis Carcassonne Est la Cité|h|3|54|Rue Camille Flammarion|11000||1ly|1fz
-Hôtel The Originals City Carcassonne Pont Rouge|h|3|50|110 Yves de Kerguelen|11000||1t1|1b5
+Hôtel The Originals City Carcassonne Pont Rouge|h|3|50|110 Yves de Kerguelen|11000||1t1|1b5|
 Fasthôtel Carcassonne|h|2|48|Zone industrielle de la Bouriette|11000|||
-Hôtel Espace Cité|h|2|48|132 rue Trivalle|11000||1lx|1am
-Hôtel ibis Carcassonne Centre la Cité|h|3|48|5 square Gambetta|11000||1ms|17q
-Hôtel le Donjon|h|4|43|2 Rue du comté Roger|11000||1lc|19j
+Hôtel Espace Cité|h|2|48|132 rue Trivalle|11000||1lx|1am|
+Hôtel ibis Carcassonne Centre la Cité|h|3|48|5 square Gambetta|11000||1ms|17q|
+Hôtel le Donjon|h|4|43|2 Rue du comté Roger|11000||1lc|19j|
 Hôtel Audôtel Carcassonne|h|2|42|113 Route Nationale|11000||1kw|1j7
-Hôtel l'Étoile|h|2|35|3 Allée gilles Personnier de Roberval|11000||1lw|vc
-Hôtel l'Aragon|h|3|33|15 Montée Gaston Combéléran|11000||1lr|1ah
-Hôtel Montmorency|h|3|30|11 rue Camille Saint Saëns|11000||1lm|1ai
-Brit Hôtel Bosquet Carcassonne|h|3|27|8 rue des Côteau de Pech Mary|11000||1le|1f4
-Hôtel de la Bastide|h|2|23|81 rue de la Liberté|11000||1nx|15l
-Hôtel Octroi|h|3|21|143 rue Trivalle|11000||1lz|1ar
-Hôtel Astoria|h|2|19|18 RUE TOURTEL|11000||1of|16u
-Hôtel du Pont Vieux|h|3|19|32 rue trivalle|11000||1m1|18w
+Hôtel l'Étoile|h|2|35|3 Allée gilles Personnier de Roberval|11000||1lw|vc|
+Hôtel l'Aragon|h|3|33|15 Montée Gaston Combéléran|11000||1lr|1ah|
+Hôtel Montmorency|h|3|30|11 rue Camille Saint Saëns|11000||1lm|1ai|
+Brit Hôtel Bosquet Carcassonne|h|3|27|8 rue des Côteau de Pech Mary|11000||1le|1f4|
+Hôtel de la Bastide|h|2|23|81 rue de la Liberté|11000||1nx|15l|
+Hôtel Octroi|h|3|21|143 rue Trivalle|11000||1lz|1ar|
+Hôtel Astoria|h|2|19|18 RUE TOURTEL|11000||1of|16u|
+Hôtel du Pont Vieux|h|3|19|32 rue trivalle|11000||1m1|18w|
 Hôtel le Domaine d'Auriac|h|5|19|Route de Saint-Hilaire|11000||1jh|17c
-Hôtel Montségur|h|3|18|1 avenue Bunau Varilla|11000||1mz|148
-Hôtel du Château|h|4|17|2 rue Camille Saint-saëns|11000||1lj|1ab
+Hôtel Montségur|h|3|18|1 avenue Bunau Varilla|11000||1mz|148|
+Hôtel du Château|h|4|17|2 rue Camille Saint-saëns|11000||1lj|1ab|
 Hôtel la Bastide Saint-Martin|h|3|15|Avenue de Saint-Martin|11000||1rp|1fx
 Hôtel Pont Levis By Franck Putelat|h|4|12|40 chemin des anglais|11000||1km|19q
-Hotel le Meez|h|4|10|290 avenue du General Leclerc|11000||1lh|1em
+Hotel le Meez|h|4|10|290 avenue du General Leclerc|11000||1lh|1em|
 Hôtel le Parc|h|5|7|80 Chemin des Anglais|11000||1ka|195
 La Cour Carrée|mh||5||11000||1ml|15p|o
 SalutBB Chambre d'hote|mh||5|Boulevard Marcou 19|11000||1mr|14n|o
-Auberge de Jeunesse Coeur de Cité|ah|||Rue Raymond Roger Trencavel 8|11000||1ld|19l|o
+Auberge de Jeunesse Coeur de Cité|ac|||Rue Raymond Roger Trencavel 8|11000||1ld|19l|o
 B&B Hotel|h||||11000||1m1|1gq|o
 Betty's sous les remparts|mh||||11000||1l5|18p|o
 Chambre de Hôtes - Côte Cité|h||||11000||1m6|19n|o
 Domaine de Marseillens|mh||||11000||1hg|1ih|o
 Entre Bastide et Cité|mh|||Rue du Manège 19|11000||1lt|16s|o
-Hotel Audotel|h|||Route Nationale 113|11000||1l2|1lp|o
+Hotel Audotel|h|2||Route Nationale 113|11000||1l2|1lp|o
 Hôtel Good Knight|h||||11000||1lp|1ag|o
 Hôtel Le Bistrol|h|||Avenue Maréchal Foch 7|11000||1ob|16d|o
 Hôtel Townhouse|h||||11000||1mb|17l|o
-Ibis|h||||11000||1mc|1fn|o
+Ibis|h|3|||11000||1mc|1fn|o
 Ibis Budget Carcassonne Salvaza|h|1|||11000||1ku|un|o
 La Maison Vieille|mh||||11000||1m8|18q|o
-Lamourelle Centre international de séjour|h|||20|11000||1ns|14r|o
+Lamourelle Centre international de séjour|ac|||20|11000||1ns|14r|o
 Le Central|h|2||Boulevard Jean Jaurès 27|11000||1ng|170|o
-Le Couvent|h|||Rue du Quatre Septembre 31|11000||1np|163|o
+Le Couvent|ah|||Rue du Quatre Septembre 31|11000||1np|163|o
 Le Domaine Du Chapitre|mh||||11000||1gq|we|o
 Le Grand Puits|mh||||11000||1lm|19p|o
 Le logis des remparts|h||||11000||1lt|19l|o
 Les Balcons de Maragon|mh||||11000||1g1|14g|o
 Notre-Dame de L'Abbaye|ah|||Rue Trivalle 103|11000||1m5|1a4|o
 Royal Hotel|h|2||Boulevard Jean Jaurès 22|11000||1nd|178|o
-Résidence Adonis - La Barbacane|h|3||Rue de la Barbacane 15|11000||1kw|18i|o
+Résidence Adonis - La Barbacane|vv|3||Rue de la Barbacane 15|11000||1kw|18i|o
 Stan’s|mh||||11000||1ls|15q|o
 Épanchoir de Foucaud|mh||||11000||1r5|xd|o
 Camping de la Cité|cp|4||Chemin Bernard Délicieux|11000||1jd|14l|m
 Domaine de Poulharies|ap|||Chemin des Félines|11000||1rp|xc|mo
+LE RELAIS DE LA CAVAYÈRE|mh|||Chemin des Bartavelles|11000||1gx|1hd||dt
+LA BARBACANE|h|||La Cité Place Auguste-Pierre Pont|11000||1l4|197||dt
+LA TABLE DE L'OLIVIER|h|||18 rue Camille Saint Saëns|11000||1lk|1b4||dt
+LE HEAUME|h|||2 rue Darius Milhaud|11000||1lo|1bz||dt
+SOWELL HÔTELS LES CHEVALIERS|h|4||2 rue des Calquières|11000||1mp|17x||dt
+LE TROUBADOUR|h|||2 rue des Calquières|11000||1mp|180||dt
+ZENITUDE HOTEL RESIDENCES CARCASSONNE|vv|3||14 route de Villemoustaussou|11000||1rg|18i||dt
+CAMPING DE LA CITÉ|cp|4||Chemin Bernard Délicieux|11000||1jn|16o||dt
+PONT LEVIS HÔTEL BY FRANCK PUTELAT|h|4||40 chemin des anglais|11000||1l5|1ae||dt
+HÔTEL LE PARC|h|5||80 chemin des Anglais|11000||1jy|18k||dt
+LA TABLE DE FRANCK PUTELAT|h|2||80 chemin des Anglais|11000||1jx|18g||dt
+CERISE CARCASSONNE SUD|vv|3||1 rue Darius Milhaud|11000||1lp|1cq||dt
+LE DOMAINE D'AURIAC|h|5||BP 554 2535 Route de Saint-Hilaire|11000||1hb|120||dt
+LES ECURIES DE SAINTE-CROIX - CÉLADON - CÉLADON|mh|||LES ECURIES DE SAINTE CROIX|11000||1hs|1ed||dt
+CHAMBRE AVEC VUE - JADE|mh|||46 RUE BUFFON|11000||1ps|16v||dt
+LE 9 DE COUR|mh|||9 boulevard Camille Pelletan|11000||1my|174||dt
+BASTIDE SAINT MARTIN|h|3||Hameau de Montredon Avenue Saint-Martin|11000||1r4|1ik||dt
+FASTHOTEL|h|2||Allée Gilles de Roberval Zone industrielle la Bouriette|11000||1m3|vg||dt
+HÔTEL B&B CARCASSONNE ROCADEST LA CITÉ|h|3||16 rue Joséphine Baker|11000||1ll|1hd||dt
+MAISON MIGNARDISE - SUITE TROPICALE|mh|||27 RUE CAMILLE SAINT-SAËNS|11000||1lm|1bc||dt
+MAISON MIGNARDISE - CÔTÉ VIGNE|mh|||27 RUE CAMILLE SAINT-SAËNS|11000||1lm|1bc||dt
+LE MAGNOLIA|mh|||59 rue d'Alsace|11000||1nv|178||dt

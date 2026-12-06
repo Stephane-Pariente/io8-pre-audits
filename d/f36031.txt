@@ -1,4 +1,7 @@
 @f36031|46.7|1.3|fr|Buzançais
-Hôtel l'Hermitage|h|3|11|1 chemin de Vilaine|36500||1i6|x0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel l'Hermitage|h|3|11|1 chemin de Vilaine|36500||1i6|x0|
 Au Croissant|h||||36500||1gv|yg|o
 Camping de la Tête Noire|cp|3||Allée des sports|36500||1hl|wr|m
+Hébergements insolites au camping de la Tête Noire|ac|||Allée des Sports|36500||1gg|xl||dt
+Château du Boisrenault|mh|||Le Boisrenault Route de Levroux|36500||1jq|181||dt

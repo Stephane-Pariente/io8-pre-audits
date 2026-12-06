@@ -1,6 +1,8 @@
 @f91534|48.6|2.0|fr|Saclay
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Western Plus Hôtel Paris Saclay|h|4|144|2 route d'Orsay|91400||168|1ax
 Hôtel Novotel Paris Saclay|h|4|139|Rue Charles Thomassin|91400||10l|1br
 Bâtiment X|h||||91400||17g|1bc|o
 Hôtel Best Western Val de Bièvres|h||||91400||17c|1bd|o
 Novotel Saclay|h|3||Rue Charles Thomassin|91400||10t|1b4|o
+Best Western Plus Paris Saclay|h|4||2 route d'Orsay|91400||17c|1bf||dt

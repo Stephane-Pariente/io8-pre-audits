@@ -1,4 +1,6 @@
 @f03254|46.2|3.1|fr|Saint-Pourçain-sur-Sioule
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Saint-Pourçain-Sur-Sioule|h|2|72|ZAC les Jalfrettes|03500||vb|1dy
 Hôtel du Chêne Vert|h|2|||03500||u2|1h9|o
-Ibis Budget|h|||Rue Jean Jaurès 10|03500||vd|1nv|o
+Ibis Budget|h|2||Rue Jean Jaurès 10|03500||vd|1nv|o
+Les Lys|ac|||10 Rue de la Pelouse|03500||10d|1uq||dt

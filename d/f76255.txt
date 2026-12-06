@@ -1,7 +1,17 @@
 @f76255|49.9|1.3|fr|Eu
-Hôtel Mayrena|h|3|29|20 avenue de la gare|76260||16q|wj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mayrena|h|3|29|20 avenue de la gare|76260||16q|wj|
 Hôtel The Originals City la Cour Carrée|h|3|28|Rue de Dieppe|76260||13c|wn
 Hôtel Domaine de Joinville|h|3|27|95 route du Tréport|76260||15h|t1
 Le Relais|h||||76260||17f|yl|o
-MJC d'Eu / Centre des Fontaines|ah|||Rue des Fontaines|76260||15k|x0|o
+MJC d'Eu / Centre des Fontaines|ac|||Rue des Fontaines|76260||15k|x0|o
 Manoir de Beaumont|h||||76260||zx|13s|o
+Camping Municipal du Parc du Château|cp|2||Parc du Château Rue des Fontaines|76260||15z|u9||dt
+Domaine de Joinville|h|3||95 route du Tréport|76260||158|rt||dt
+The Originals City La Cour Carrée|h|3||D 925 Route de Dieppe - Le Briquet|76260||117|sn||dt
+O DELA DE L'O, le 64|mh|||64 Rue de la République|76260||157|xy||dt
+Restaurant "Françoise"|h|||20 Avenue de la Gare|76260||16q|wj||dt
+Maison K|mh|||10 Rue Octave Leconte|76260||14q|xk||dt
+Le Relais de la Reine Mathilde|mh|||12 rue de la Reine Mathilde|76260||14z|xb||dt
+Le Clos Marin|mh|||47 rue Déménitroux|76260||16c|qt||dt
+Le Clos Sainte Anne|mh|||6 rue Ste Anne|76260||14e|wz||dt

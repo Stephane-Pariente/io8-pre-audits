@@ -1,11 +1,15 @@
 @f06127|43.9|7.1|fr|Saint-Martin-Vésubie
-Hôtel la Bonne Auberge|h|3|12|98 allée de Verdun|06450||1bg|175
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bonne Auberge|h|3|12|98 allée de Verdun|06450||1bg|175|
 Hotel Le Chalet|mh||||06450||1bh|171|o
 Hôtel des Alpes|h||||06450||1b6|17i|o
 La Châtaigneraie|h||||06450||1bm|16z|o
 La maison du Petit Bois|mh|||Avenue Charles de Caqueray 807|06450||1a0|17s|o
 Le Gelas|h||||06450||1ao|178|o
 Le Grand Hôtel du Boréon|h||||06450||1no|1eo|o
-Pure Montagne Resort|h||||06450||1by|188|o
+Pure Montagne Resort|vv||||06450||1by|188|o
 Le Chalet Horse & Ventures|ch|||Promenade du Lac du Boréon 239|06450||1n5|1fu|mo
 Parc Alpha (Loups)|ch|||Chalet d'Accueil du Boréon - RD 89|06450||1n1|1il|mo
+Camping à la Ferme Saint-Joseph|cp|||Chemin du Stade Quartier Saint Joseph|06450||19q|17n||dt
+Gite d'étape La Rouguière -|ac|||6 avenue Kellermann|06450||1b4|17d||dt
+Hôtel Relais Saint-Louis|h|||Allée de Verdun|06450||1bi|16y||dt

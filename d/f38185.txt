@@ -1,39 +1,40 @@
 @f38185|45.0|5.6|fr|Grenoble
-Hôtel OKKO Grenoble Jardin Hoche|h|4|138|23 rue hoche|38000||1fe|z3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel OKKO Grenoble Jardin Hoche|h|4|138|23 rue hoche|38000||1fe|z3|
 Hôtel The Babel Community – Grenoble|h|1|137|15 RUE MAURICE GIGNOUX|38000||1ia|yz
 Hôtel B&B Grenoble Centre Alpexpo|h|2|129|31 Avenue de l'Europe|38000||1fx|w8
 Résidence Appartéa Grenoble Alpexpo|rt|2|126|41 Rue Maurice Dodero|38000||1i3|yw
-Résidence Privilodges le Hüb Grenoble|rt|3|120|25 avenue Doyen Louis Weil|38000||1hm|v4
-Hôtel Novotel Grenoble Centre|h|4|118|5 place Robert Schuman|38000||1h2|vi
-Apparthotel Adagio Grenoble Centre|rt|3|111|6 rue Auguste Génin|38000||1go|v6
-Hôtel Rockypop Grenoble|h|4|109|9-11 rue de Strasbourg|38000||1fv|10j
-Hôtel Mercure Grenoble Centre Porte des Alpes|h|4|105|11 rue Général Mangin|38100||1do|xf
-Hôtel Ysotop|h|4|103|8, Place Nelson Mandela|38000||1j4|ui
+Résidence Privilodges le Hüb Grenoble|rt|3|120|25 avenue Doyen Louis Weil|38000||1hm|v4|
+Hôtel Novotel Grenoble Centre|h|4|118|5 place Robert Schuman|38000||1h2|vi|
+Apparthotel Adagio Grenoble Centre|rt|3|111|6 rue Auguste Génin|38000||1go|v6|
+Hôtel Rockypop Grenoble|h|4|109|9-11 rue de Strasbourg|38000||1fv|10j|
+Hôtel Mercure Grenoble Centre Porte des Alpes|h|4|105|11 rue Général Mangin|38100||1do|xf|
+Hôtel Ysotop|h|4|103|8, Place Nelson Mandela|38000||1j4|ui|
 Résidence Kosy Appart'hôtels les Cèdres|rt|3|100|13-15 avenue Marcellin Berthelot|38100||1dp|10n
 Résidence Residhome Grenoble Caserne de Bonne|rt|4|100|21 rue Lazare Carnot|38100|||
-B&B Hotel Grenoble Centre Verlaine|h|2|98|1 Avenue Paul Verlaine|38100||191|vy
-Hôtel Mercure Grenoble Centre Alpotel|h|4|88|12 boulevard Maréchal Joffre|38000||1ev|zy
-Hôtel Europole Brasserie du Palais|h|3|71|29 rue pierre semard|38000||1gv|va
-Hôtel ibis Grenoble Centre Bastille|h|3|71|5 rue de Miribel|38000||1gv|yz
-Résidence Residhotel Grenoble le Central Gare|rt|3|68|8 Place de la Gare|38000||1h0|w5
-Greet Hôtel Grenoble Centre Gare|h|3|67|45 AVENUE FELIX VIALLET|38000||1gx|wh
-Grand Hotel Grenoble|h|4|66|5 RUE DE LA REPUBLIQUE|38000||1h0|zp
-Résidence Residhotel Grenoble Grenette|rt|3|65|12 rue de Palanka|38000||1gy|yl
-Hôtel Campanile Grenoble Centre Gare|h|3|63|6 place de la gare|38000||1gy|w6
-Hôtel d'Angleterre Grenoble Hyper Centre|h|3|60|5 place Victor Hugo|38000||1gk|yu
-Hôtel Kyriad Grenoble Centre|h|3|56|116 cours de la Libération|38100||1aq|v5
-Hôtel ibis Styles Grenoble Centre Gare|h|3|54|25 avenue Félix Viallet|38000||1h1|x8
-Hôtel Maison Barbillon|h|3|48|10 Rue Louis Barbillon|38000||1h0|wf
-Park Hôtel Grenoble|h|4|43|10 Place Paul Mistral|38000||1f5|10y
+B&B Hotel Grenoble Centre Verlaine|h|2|98|1 Avenue Paul Verlaine|38100||191|vy|
+Hôtel Mercure Grenoble Centre Alpotel|h|4|88|12 boulevard Maréchal Joffre|38000||1ev|zy|
+Hôtel Europole Brasserie du Palais|h|3|71|29 rue pierre semard|38000||1gv|va|
+Hôtel ibis Grenoble Centre Bastille|h|3|71|5 rue de Miribel|38000||1gv|yz|
+Résidence Residhotel Grenoble le Central Gare|rt|3|68|8 Place de la Gare|38000||1h0|w5|
+Greet Hôtel Grenoble Centre Gare|h|3|67|45 AVENUE FELIX VIALLET|38000||1gx|wh|
+Grand Hotel Grenoble|h|4|66|5 RUE DE LA REPUBLIQUE|38000||1h0|zp|
+Résidence Residhotel Grenoble Grenette|rt|3|65|12 rue de Palanka|38000||1gy|yl|
+Hôtel Campanile Grenoble Centre Gare|h|3|63|6 place de la gare|38000||1gy|w6|
+Hôtel d'Angleterre Grenoble Hyper Centre|h|3|60|5 place Victor Hugo|38000||1gk|yu|
+Hôtel Kyriad Grenoble Centre|h|3|56|116 cours de la Libération|38100||1aq|v5|
+Hôtel ibis Styles Grenoble Centre Gare|h|3|54|25 avenue Félix Viallet|38000||1h1|x8|
+Hôtel Maison Barbillon|h|3|48|10 Rue Louis Barbillon|38000||1h0|wf|
+Park Hôtel Grenoble|h|4|43|10 Place Paul Mistral|38000||1f5|10y|
 Hôtel Terminus|h|3|41|10 place de la gare|38000||1h4|w4
-Hôtel de l'Europe|h|3|39|22 place grenette|38000||1gw|zd
-1924 Hôtel|h|3|37|2 Rue Gabriel Péri|38000||1gl|wy
-Hôtel ibis Grenoble Gare|h|3|36|27 quai Claude Bernard|38000||1hl|wl
-Hôtel Gloria|h|2|29|12 Rue Aristide Bergès|38000||1h6|wx
-Hôtel Lux|h|1|27|6 rue Crepu|38000||1gn|wa
+Hôtel de l'Europe|h|3|39|22 place grenette|38000||1gw|zd|
+1924 Hôtel|h|3|37|2 Rue Gabriel Péri|38000||1gl|wy|
+Hôtel ibis Grenoble Gare|h|3|36|27 quai Claude Bernard|38000||1hl|wl|
+Hôtel Gloria|h|2|29|12 Rue Aristide Bergès|38000||1h6|wx|
+Hôtel Lux|h|1|27|6 rue Crepu|38000||1gn|wa|
 Hôtel Lesdiguières|h|4|20|122 Cours de la Libération et du Général de Gaulle|38000|||
 Appart-hôtel Tempologis Grenoble Centre|h|||Rue Germain 8|38100||1du|11c|o
-Appartéa Grenoble Alpexpo|h||||38100||18g|10g|o
+Appartéa Grenoble Alpexpo|vv||||38100||18g|10g|o
 B&B Hôtel|h|||Avenue Paul Verlaine 1|38100||18z|vw|o
 Cowool|h||||38100||181|11c|o
 Hôtel Abbatiale|h|3|||38100||18c|ua|o
@@ -41,3 +42,6 @@ Hôtel Victoria|h|2|||38000||1g2|xr|o
 Maison du Chercheur|mh||||38000||1lf|qp|o
 Mercure Grenoble Grand Hôtel Président|h||||38100||1dk|xd|o
 Urban Park|ap||||38100||1bp|10a|mo
+B&B Hôtel Grenoble Centre Alpexpo|h|2||31, Avenue de l'Europe|38000||186|119||dt
+Hôtel Restaurant Lesdiguières|h|4||122 cours de la Libération|38000||1a9|ux||dt
+Résidhome Caserne de Bonne|vv|||21 rue Lazare Carnot|38000||1ey|yj||dt

@@ -1,7 +1,21 @@
 @f12168|43.8|3.1|fr|Nant
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Gare aux Ânes|h||||12230||19e|1oo|o
 Camping des Deux Sequoias|cp|1||Les maillacs bas|12230||1m2|1mk|m
 Camping le Roc Qui Parle|cp|3||Les Cuns|12230||1tv|1ei|m
 Camping le Vialaret|cp|2||Route de Millau|12230||1qh|1jc|m
 Camping les 2 Vallées|cp|3||Route de l'estrade basse|12230||1o3|1k1|m
 Village de Vacances le Domaine du Roc Nantais|vv|3||Faubourg Bas|12230||1os|1kn|m
+Camping à la ferme de Castelnau|cp|||Castelnau|12230||1n8|1p7||dt
+Camping le Vialaret|cp|2||Le Vialaret|12230||1ra|1is||dt
+Camping Le Roc qui Parle|cp|3||Les Cuns|12230||1tr|1h3||dt
+Camping des 2 Séquoias|cp|1||La Mouline Les Maillacs Bas|12230||1my|1lw||dt
+Camping à la ferme L'Aubiguier|cp|||Ferme de l'Aubiguier|12230||1ze|1cn||dt
+Domaine du Roc Nantais Capfrance (groupes)|vv|3||Faubourg Bas|12230||1pe|1ki||dt
+La Casalissa|mh|||Cantobre|12230||1zi|1kx||dt
+Chambres d'hôtes - Le Camarat|mh|||Le Camarat Route du Durzon|12230||1ka|1g8||dt
+L'Hermitage de la Dourbie|h|||Hermitage St-Pierre|12230||28v|19h||dt
+Camping Les Vernèdes|cp|||Route du Durzon|12230||1pc|1hw||dt
+Hôtel des Voyageurs|h|||Place Saint Jacques|12230||1pt|1jo||dt
+Les Terrasses du Durzon|h|||9 Route du Durzon|12230||1p0|1he||dt
+Ecogîte L'Hébergerie de Loulette|ac||||12230||1xl|18q||dt

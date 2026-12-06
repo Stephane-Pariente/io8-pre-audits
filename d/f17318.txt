@@ -1,4 +1,5 @@
 @f17318|46.1|-1.7|fr|Saint-Clément-des-Baleines
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Chat Botté|h|3|25|Place de l'église|17590||zo|17u
 La Côte Ouest|mh|||Rue de l'Armandel 57|17590||za|17e|o
 Appartement touristique (nom non renseigné)|ap||7|Allée du Clos 111|17590||zm|188|mo
@@ -108,3 +109,4 @@ Villa La Salière|ap|||Rue du Centre 128|17590||zl|182|mo
 Villa des Baleines|ap|||Rue du Chaume 206|17590||12x|151|mo
 Villa du Phare|ap|||Rue des Volées 391|17590||104|15e|mo
 Village de Vacances du Phare Odésia|vv|3||681 route du Grand Fossé|17590||12v|16g|m
+Camping Les Baleines|cp|4||Le Gillieux Chemin de la Devaude|17590||12v|12x||dt

@@ -1,4 +1,5 @@
 @f24587|44.7|1.1|fr|Vitrac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Domaine de Rochebois|h|4|40|2 route du château de montfort|24200||123|140
 Hôtel Plaisance|h|3|40|Le Port|24200||z7|xi
 Hôtel la Treille|h|2|7|Le Port|24200||z7|xi
@@ -9,3 +10,21 @@ Rochebois|h||||24200||10j|12p|o
 Camping de Domaine Soleil Plage|cp|5||Route de la plage de Caudon|24200||100|159|m
 Camping la Bouysse|cp|3||Lieu-dit Caudon|24200||||m
 Camping la Sagne|cp|3||1084 route de Caudon|24200||z1|13q|m
+Camping Homair - Domaine de Soleil Plage|cp|5||1593 Route de la Plage de Caudon Lieu-dit Caudon|24200||yx|14e||dt
+Hôtel Restaurant Plaisance|h|3||272 route du port|24200||zf|y5||dt
+Camping à la ferme Borie de Bar|cp|||BORIE DE BAR|24200||16x|xr||dt
+La Treille|h|||le Port|24200||za|y5||dt
+La Roseraie|mh|||1283 route de la plage de Caudon|24200||yv|153||dt
+La Bouysse|cp|3||1583 route de la plage de Caudon|24200||yc|15y||dt
+Hôtel Domaine de Rochebois|h|4||Route du Château de Montfort|24200||11v|13f||dt
+Le M|h|||Route du Château de Montfort|24200||11u|13f||dt
+L'Ombrière|mh|||Montfort|24200||12s|159||dt
+La Barde Montfort|mh|||Montfort 135 route de la plage de Caudon|24200||yt|152||dt
+La Maison de Tari|mh|||1580 route de Combelongue|24200||14e|10g||dt
+Le Pech de Malet|h|||763 Chemin de Pech de Malet|24200||zn|161||dt
+Le Domaine de Malet|h|||763 Chemin de Pech de Malet|24200||zn|160||dt
+Hameau de Cureboursil|vv|||380 Chemin de Cureboursil Gîtes Jalès|24200||154|zq||dt
+La 360|h|||Route du Château de Montfort Domaine de Rochebois|24200||10l|12n||dt
+Le Manoir Majoral|mh|||339 Route de la Plage de Caudon|24200||10y|152||dt
+L'Écurie de L'étrier|ah|||Chemin de l'Étrier|24200||191|x6||dt
+Maison Cistus|mh|||1094 Route des Crochets|24200||15z|tq||dt

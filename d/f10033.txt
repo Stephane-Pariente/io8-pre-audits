@@ -1,5 +1,7 @@
 @f10033|48.1|4.6|fr|Bar-sur-Aube
-Hôtel le Saint Nicolas|h|3|27|2 Rue du Général De Gaulle|10200||11k|t9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Saint Nicolas|h|3|27|2 Rue du Général De Gaulle|10200||11k|t9|
 La Pomme d'Or|h||28|Faubourg de Belfort 79|10200||10a|us|o
 Chez Anna|mh||2|Rue Louis Desprez 1b|10200||zq|w3|o
-Le Quai de St Pierre|ch|||Impasse Général Vouillemont 5|10200||110|uf|mo
+Le Quai de St Pierre|ch|4||Impasse Général Vouillemont 5|10200||110|uf|mo
+Maison Qualisterra/Domaine Les Echalas|mh|||Maison d’hôtes et vignoble Bio-inspirant|10200||10m|t3||dt

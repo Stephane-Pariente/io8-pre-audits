@@ -1,8 +1,9 @@
 @f29259|48.5|-4.1|fr|Saint-Pol-de-Léon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goelia les Roches|rt|3|110|31 rue de l'Estran|29250||1eh|y1
 Hôtel Logis le Passiflore|h|2|24|28 rue pen ar pont|29250||1dm|uv
-Hôtel du Cheval Blanc|h|2|19|6 rue au Lin|29250||1f7|v4
-Hôtel de France|h|3|18|29 rue des Minimes|29250||1f1|vu
+Hôtel du Cheval Blanc|h|2|19|6 rue au Lin|29250||1f7|v4|
+Hôtel de France|h|3|18|29 rue des Minimes|29250||1f1|vu|
 Les Hauts Vents|mh||3||29250||1g8|r2|o
 Gites de France|mh||||29250||15x|13j|o
 Location Tromeal Lasalle|ap||2|1|29250||1jp|y1|mo
@@ -13,3 +14,10 @@ Camping Ar Kleguer|cp|4||Le Vrennit|29250||1h1|10h|m
 Camping la Baie de Saint Pol|cp|4||Grève du Man|29250||1hq|10a|m
 Chalet (nom non renseigné)|ch||||29250||1el|y8|mo
 Chalet (nom non renseigné)|ch||||29250||1en|y1|mo
+Camping Sunêlia Baie de Saint Pol|cp|4||Grève du Man|29250||1ha|10p||dt
+Hôtel de la Mairie|h|2||28 rue Pen ar Pont|29250||1dn|uv||dt
+Résidence Goélia Les Roches|vv|||31 rue de l'Estran|29250||1ff|vj||dt
+Monique SAILLARD|mh|||21 rue de Lantrennou|29250||1c7|uj||dt
+Giuseppe GIUDICE|mh|||8 rue de Kerenec|29250||1cx|sp||dt
+Château de Kersaliou - Rêves de Mer|ac||||29250||1ib|v5||dt
+Accueil de Groupe au Lycée du Kreisker|ac||||29250||1es|vd||dt

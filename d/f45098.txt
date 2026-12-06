@@ -1,5 +1,8 @@
 @f45098|47.7|1.6|fr|Cléry-Saint-André
-Hôtel la Villa des Bordes|h|3|9|9 rue des Bordes|45370||x2|18c
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Villa des Bordes|h|3|9|9 rue des Bordes|45370||x2|18c|
 Clos Q'Hâtre|mh|||Rue du Hâtre|45370||11g|1al|o
 Le Clos Tilia|mh|||Rue de Meung 8|45370||xo|170|o
 Hôtel (nom non renseigné)|h|||Rue du Maréchal Foch 74|45370||x9|16z|mo
+Camping de la Ferme du petit Gué du Roi|cp|||Lieu-dit Le Gué du Roi|45370||xk|1dd||dt
+Roulotte du Gué du Roi|ac|||Chemin du Gué du Roi|45370||x8|1cp||dt

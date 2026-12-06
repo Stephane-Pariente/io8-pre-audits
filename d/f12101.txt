@@ -1,2 +1,7 @@
 @f12101|44.5|2.1|fr|Flagnac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping le Port de Lacombe|cp|3||Rue Lacombe|12300||tr|129|m
+Camping du Port de Lacombe|cp|3||route du Port de Lacombe|12300||ue|11t||dt
+Aire de stationnement de camping-car|cp|||1 rue de la Poste|12300||tw|165||dt
+Chez Irène|mh|||9 rue du lavoir|12300||tw|165||dt
+Chambre d'hôtes Les Mésanges|mh|||681 route de Merle|12300||tw|165||dt

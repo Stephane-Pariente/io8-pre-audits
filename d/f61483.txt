@@ -1,15 +1,16 @@
 @f61483|48.4|-0.6|fr|Bagnoles de l'Orne Normandie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence B'o Cottage|rt|4|158|Boulevard de la Gatinière|61140||15l|1gz
 Hôtel Spa du Beryl|h|3|75|1 rue des casinos|61140||17n|1fo
-Brit Hôtel & Spa le Roc au Chien|h|3|34|16-20 Avenue des Thermes|61140||176|1eg
-Hôtel de Tessé|h|3|34|1 avenue de la Baillée|61140||147|1bn
+Brit Hôtel & Spa le Roc au Chien|h|3|34|16-20 Avenue des Thermes|61140||176|1eg|
+Hôtel de Tessé|h|3|34|1 avenue de la Baillée|61140||147|1bn|
 Le Nouvel Hôtel|h|3|30|8 avenue du docteur Pierre Noal|61140||15n|1cw
 Hôtel Restaurant le Manoir du Lys|h|4|27|La croix Gauthier|61140||14z|1dj
-Hôtel le Normandie|h|3|21|2 avenue du Docteur Paul Lemuet|61140||17k|1g4
-Bagnoles Hôtel|h|3|20|6 place de la République|61140||17m|1ft
-Hôtel Bois Joli|h|3|20|12 avenue Philippe du Rozier|61140||18c|1f8
-Hôtel les Camélias|h|2|20|6 avenue du château de couterne|61140||15i|1eq
-Hôtel Restaurant Ô Gayot|h|3|16|2 Avenue de La Ferté-Macé|61140||17o|1fy
+Hôtel le Normandie|h|3|21|2 avenue du Docteur Paul Lemuet|61140||17k|1g4|
+Bagnoles Hôtel|h|3|20|6 place de la République|61140||17m|1ft|
+Hôtel Bois Joli|h|3|20|12 avenue Philippe du Rozier|61140||18c|1f8|
+Hôtel les Camélias|h|2|20|6 avenue du château de couterne|61140||15i|1eq|
+Hôtel Restaurant Ô Gayot|h|3|16|2 Avenue de La Ferté-Macé|61140||17o|1fy|
 Hôtel Bellevue|h|2|9|22 avenue du docteur Joly|61140||15v|1do
 Hôtel de la Potinière du Lac|h||12|Avenue de L'Hippodrome 3|61140||17q|1fc|o
 Brit Hotel|h||||61140||15m|1cx|o
@@ -23,8 +24,16 @@ Le Christol|h||||61140||17e|1fx|o
 Le Clairmont|mh||||61140||14o|1cp|o
 Le Clos Joli|h||||61140||14s|1ca|o
 Les Bougainvillées - Meublés|mh||||61140||16a|1eo|o
-Les Hirondelles|mh||||61140||15t|1dn|o
+Les Hirondelles|ap||||61140||15t|1dn|o
 Manoir de la Prise Tarot|mh||||61140||16t|1ch|o
 Villa Matignon|mh||||61140||166|1hd|o
 Camping de la Vée|cp|3||5 rue du Président Coty|61140||15e|1eb|m
 Chalet (nom non renseigné)|ch||||61140||16s|1a3|mo
+La Pommeraie - Hôtel & Spa Le Beryl|h|||BAGNOLES DE L ORNE Rue des Casinos|61140||17k|1f1||dt
+Chambres d'hôtes Château du Gué aux Biches|mh|||Bagnoles de l'Orne Château du Gué aux Biches|61140||1ai|19i||dt
+B'O Résidence des Thermes|vv|3||Rue du Professeur Louvel BAGNOLES-DE-L'ORNE|61140||173|1f4||dt
+Hôtel & Spa Le Beryl|h|3||Rue des Casinos Bagnoles de l'Orne|61140||17n|1f9||dt
+B'O Cottage Résidence|vv|4||BAGNOLES-DE-L'ORNE Boulevard de la Gatinière|61140||15j|1g6||dt
+La Belle Epoque - Roc au Chien|h|||BAGNOLES DE L ORNE 20 avenue des Thermes|61140||15v|1ev||dt
+Chambres d'hôtes La Grange Bagnolaise|mh|||Bagnoles de l'Orne 9, Allée de La Veschère|61140||13n|1ak||dt
+B'O Restaurant|h|||BP 33 BAGNOLES DE L ORNE Rue du Professeur Louvel|61140||16t|1ev||dt

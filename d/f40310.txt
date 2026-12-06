@@ -1,4 +1,5 @@
 @f40310|43.6|-1.6|fr|Soustons
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Club Soleil Vacances la Pignada|rt|3|111|Allée du Lac Marin|40140||1dw|1j3
 Hôtel Bar du Centre|h|2|10|2 place Robert Lassalle|40140||16p|23l
 Auberge Batby|h|3|6|63 avenue de galleben|40140||180|210
@@ -6,15 +7,23 @@ Nature et bien-être|mh||4|Route de l'Homme 750|40140||101|2gw|o
 Club Framissima Landes 3|h||||40140||1dm|1j9|o
 Dehiou|h|||Chemin de Dehiou 90|40140||1ad|2hb|o
 Domaine Baruteau|mh||||40140||15h|2bb|o
-HBC Hôtel|h|||Place Robert Lassalle 2|40140||16p|23l|o
+HBC Hôtel|h|2||Place Robert Lassalle 2|40140||16p|23l|o
 L'ermitage du lac d'azur|mh|||Impasse de Dehiou 145|40140||1a5|2h0|o
 Le Clos de Millon|mh|||Route de Millon|40140||11f|2gr|o
-Natural Surf Lodge|mh|||Chemin de Bathurt 280|40140||wt|1wl|o
-Villages Clubs du Soleil Soustons|h|||Avenue de la Pêtre|40140||1cf|1j2|o
+Natural Surf Lodge|ah|||Chemin de Bathurt 280|40140||wt|1wl|o
+Villages Clubs du Soleil Soustons|vv|3||Avenue de la Pêtre|40140||1cf|1j2|o
 domaine de Millon|mh||||40140||11f|2h4|o
 Camping Sandaya Soustons Village|cp|5||63 avenue du Port d'Albret|40140||164|1yt|m
 Camping l'Airial|cp|4||61 avenue de port d'Albret|40140||16x|1x4|m
 Maison d'hôtes (nom non renseigné)|mh||||40140||11r|1xz|mo
-Villa Momentum|ch|||Chemin de Bathurt 659|40140||xp|1w0|mo
+Villa Momentum|ch|3||Chemin de Bathurt 659|40140||xp|1w0|mo
 Village Club du Soleil Souston|vv|3||Avenue de la Pètre|40140||1cl|1hv|m
 Village de Vacances le Lac Marin|vv|3||2 IMPASSE DES AJONCS|40140||1dq|1ks|m
+SOWELL Family Pignada Plage|vv|3||Allée du Lac Marin|40140||1dp|1j0||dt
+Camping rural Bireben|cp|||Quartier Costemale 142  Impasse Miou Maison Bireben|40140||18u|2fp||dt
+Le Chêne Liège|mh|||46 Route du Mora|40140||12z|27j||dt
+Camping Sandaya Soustons Village|cp|5||63 avenue de Port d'Albret|40140||179|1w9||dt
+UCPA Soustons-Plage|vv|||Avenue de la Pêtre|40140||1cl|1hj||dt
+Vacancéole – Sun Hols dans la résidence Les Villas du Lac|vv|||1 Avenue de la Pêtre Résidence Les Villas du Lac|40140||1c5|1kk||dt
+L'Auberge de la Pointe|h|||63 avenue de Galleben|40140||180|210||dt
+Aire naturelle de Bathurt|cp|||BP 81 551 Route de l'Etang Blanc|40140||w2|1wx||dt

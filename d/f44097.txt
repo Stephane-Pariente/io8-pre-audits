@@ -1,5 +1,6 @@
 @f44097|47.3|-2.6|fr|Mesquer
-Hôtel Relais Marine|h|2|16|276 rue centrale|44420||t9|wr
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Relais Marine|h|2|16|276 rue centrale|44420||t9|wr|
 Camping Gcu Mesquer|cp|1||Sorloc'h|44420||||m
 Camping Prad'héol|cp|3||180 rue du moulin à eau|44420||sc|wh|m
 Camping au Soir d'Été|cp|4||401 route de Bel Air|44420||tl|yl|m
@@ -7,3 +8,10 @@ Camping le Beaupré|cp|3||141 route de Kervarin|44420||ud|124|m
 Camping le Château du Petit Bois|cp|4||1820 route de Kerlagadec|44420||rf|zs|m
 Camping le Welcome|cp|3||941 route de bel air|44420||th|10g|m
 Village de Vacances le Château de Treambert|vv|3||1900 route de Kerlagadec|44420||ru|zk|m
+Le Clos de Botelo|mh|||Kercabellec 249 rue des Cap Horniers|44420||tl|122||dt
+Camping - Le Praderoi|cp|3||Quimiac 14 allée des Barges|44420||t7|us||dt
+Camping - GCU Mesquer|cp|2||rue de Kerdandec|44420||w6|zw||dt
+Camping du Petit Bois|cp|4||1820 route de Kerlagadec|44420||r0|zi||dt
+Clos de Botelo|mh|||249 Rue Caps Horniers|44420||rg|12b||dt
+Camping - Village vacances Cévéo Château de Tréambert|cp|3||Château de Tréambert 1900 route de Kerlagadec|44420||r5|yt||dt
+La Cap-Hornière|mh|||170 rue des Caps Horniers|44420||tf|128||dt

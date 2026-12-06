@@ -1,17 +1,22 @@
 @f59009|50.5|3.0|fr|Villeneuve-d'Ascq
-Hôtel The Babel Community Lille|h|1|304|1 RUE PAPIN|59650||151|zh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel The Babel Community Lille|h|1|304|1 RUE PAPIN|59650||151|zh|
 Hôtel Park Inn By Radisson Lille Grand Stade|h|4|127|211 Boulevard de Tournai|59650||v7|zr
 Hotel Cowool Villeneuve d'Ascq|h|3|105|6 avenue HALLEY|59650||10e|14w
 B&B Hotel Lille Grand Stade|h|3|99|217 Boulevard de Tournai|59650||v7|zr
 Adagio Access Lille Est Villeneuve-D’ascq|rt|3|97|161 avenue Le Nôtre|59650||115|195
-Hôtel Kyriad Lille Est Villeneuve-D'ascq|h|3|84|15 avenue de la créativité|59650||12n|14c
-Hôtel The Originals City Ascotel Lille Métropole|h|3|83|7 avenue Paul Langevin|59650||uq|127
+Hôtel Kyriad Lille Est Villeneuve-D'ascq|h|3|84|15 avenue de la créativité|59650||12n|14c|
+Hôtel The Originals City Ascotel Lille Métropole|h|3|83|7 avenue Paul Langevin|59650||uq|127|
 B&B Hotel Lille Villeneuve d'Ascq|h|3|80|Rue du Vercors|59650||xo|10v
-Hôtel F1 Lille - Villeneuve d'Ascq|h|1|78|3 boulevard de Mons|59650||13j|13t
-Hôtel ibis Budget Lille Villeneuve-D'ascq|h|2|76|9 Boulevard de Mons|59650||13v|13o
+Hôtel F1 Lille - Villeneuve d'Ascq|h|1|78|3 boulevard de Mons|59650||13j|13t|
+Hôtel ibis Budget Lille Villeneuve-D'ascq|h|2|76|9 Boulevard de Mons|59650||13v|13o|
 Hôtel Morphée|h|3|68|35 rue de la Cousinerie|59650||13h|14i
-Nature Hotel Campanile Lille Villeneuve d'Ascq|h|3|50|48 avenue du canteleu|59650||12h|15a
+Nature Hotel Campanile Lille Villeneuve d'Ascq|h|3|50|48 avenue du canteleu|59650||12h|15a|
 Park Inn by Radisson|h|4|124||59650||vh|112|o
 Kyriad Direct Lille Est Stade Pierre Mauroy|h|3|84||59650||wd|11i|o
 Ascotel Lille Est Grand Stade|h|3|83|Avenue Paul Langevin 7|59650||ur|123|o
 Formule 1|h|||Boulevard de Mons 3|59650||13i|13t|o
+B&B Lille Villeneuve d'Ascq Grand Stade|h|3||217 Boulevard de Tournai Les Terrasses du Stade|59650||v5|111||dt
+Le Labo Restaurant|h|||7 Avenue Paul Langevin|59650||uq|123||dt
+Cowool Villeneuve d'Ascq|vv|||6 Avenue Halley|59650||tw|16d||dt
+LA TERRASSE DES MOULINS HOTEL KYRIAD LILLE EST|h|||15 avenue de la créativité PARC DES MOULINS|59650||12s|15b||dt

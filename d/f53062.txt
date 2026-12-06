@@ -1,8 +1,20 @@
 @f53062|47.7|-0.9|fr|Château-Gontier-sur-Mayenne
-Hôtel le Clos de l'Orgerie|h|2|26|3 rue de l'Orgerie, Château Gontier|53200||uq|1hi
-Contact Hôtel du Cerf|h|2|21|31 rue Garnier|53200||y8|1ho
-Le Parc Hôtel & Spa|h|3|20|46 avenue Joffre|53200||xp|1hb
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Clos de l'Orgerie|h|2|26|3 rue de l'Orgerie, Château Gontier|53200||uq|1hi|
+Contact Hôtel du Cerf|h|2|21|31 rue Garnier|53200||y8|1ho|
+Le Parc Hôtel & Spa|h|3|20|46 avenue Joffre|53200||xp|1hb|
 Gîte et Chambre d'hôtes Les Perrettes|mh||||53200||11n|1g4|o
 chez moi|mh|||Impasse Christophe Colomb 10|53200||q9|1da|o
 les Perettes|mh|||Chemin les Perrettes|53200||120|1ft|o
 Camping du Parc|cp|3||15 Route de Laval|53200||12k|1jt|m
+Chambres d'hôtes - Aux trois Moulins|mh|||Château-Gontier 10 Quai de Verdun|53200||zv|1io||dt
+Chambres d'hôtes - Clefs du Bonheur|mh|||12, Boulevard Victor Hugo|53200||z7|1g1||dt
+Chambres d'hôtes les Perrettes|mh|||Les Perrettes|53200||11b|1gk||dt
+L'Atelier de Gustave|mh|||9 Rue Élie Lemotheux|53200||yz|1hw||dt
+Chambres d'hôtes du Chêne Vert|mh|||Le Chêne Vert Château-Gontier|53200||v5|1b1||dt
+Chez P'tit Nâne|mh|||8, rue des Alouettes|53200||zp|1f5||dt
+Au 9A|mh|||9,A, RUE PIERRE ET MARIE CURIE|53200||11d|1jp||dt
+Delia Claire Pottier|mh|||11, rue Charles Loyson|53200||z5|1hv||dt
+Chambre d'hôte "Au fil de l'eau"|mh|||Château-Gontier 6, bis, Quai de Verdun|53200||102|1if||dt
+Camping du Golf|cp|||Lieu-dit l'Epinay|53200||pe|1dg||dt
+Chambres d’hôtes de la Capucine|mh|||22 Rue du Petit Pin|53200||10m|1fr||dt

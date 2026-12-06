@@ -1,4 +1,5 @@
 @f05063|44.9|6.1|fr|La Grave
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Castillan|h|3|32|Route Départementale 1091|05320||13z|1ex
 Auberge Edelweiss|h|3|14|Le Village|05320|||
 Hôtel le Sérac|h|2|12|Le Grand Chemin|05320||14g|1l4
@@ -30,3 +31,6 @@ Les Clarines|ch||||05320||15h|1id|mo
 Maison Familiale La Romanche|ch||||05320||17r|1nv|mo
 Maison d'hôtes (nom non renseigné)|mh||||05320||171|1f5|mo
 Maison d'hôtes (nom non renseigné)|mh||||05320||16y|1fc|mo
+Appart hôtel de charme - Panoramic Village|h|3||8 Rue des Balcons Lieu-dit derrière l'église|05320||14a|1jw||dt
+Hôtel Le Serac|h|2||Le Village 2 Rue de Babiole|05320||14q|1lu||dt
+Camping le Gravelotte|cp|2||La Grave - Village 1 dessous Sainte-Anne|05320||13s|1is||dt

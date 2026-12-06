@@ -1,3 +1,6 @@
 @f61214|48.6|0.5|fr|L'Aigle
-Hôtel du Dauphin|h|3|47|Place de la halle, 6/8 Rue Porte Givry|61300||19g|zu
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Dauphin|h|3|47|Place de la halle, 6/8 Rue Porte Givry|61300||19g|zu|
 Hôtel / Restaurant du Cygne|h||||61300||1ah|108|o
+Chambre d'hôtes Le Lierre et la Rose|mh|||Place du Marché aux Chevaux|61300||19e|10b||dt
+Le Piazza Café|h|||7 place Boislandry|61300||19r|yx||dt

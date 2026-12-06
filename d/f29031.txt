@@ -1,6 +1,7 @@
 @f29031|47.6|-3.7|fr|Clohars-Carnoët
-Hotel l'Orée des Plages|h|3|28|71 route de saint maudet|29360||1c4|17h
-Auberge Naeco le Pouldu|ac||22|2 RUE DU KEROU|29360||1b4|12l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel l'Orée des Plages|h|3|28|71 route de saint maudet|29360||1c4|17h|
+Auberge Naeco le Pouldu|ac||22|2 RUE DU KEROU|29360||1b4|12l|
 L'érable|mh||1||29360||1c1|q0|o
 Hôtel-Restaurant du Pouldu|h||||29360||1bh|1ar|o
 La Maison du Haut-Pouldu|ap||2|Les Demeures du Haut Pouldu 36|29360||1b8|14v|mo
@@ -13,3 +14,11 @@ Camping du Quinquis|cp|4||Le Pouldu|29360||1f4|ya|m
 Camping le Kergariou|cp|3||Kervec|29360||1ev|uf|m
 Camping les Embruns|cp|5||2 rue Philosophe Alain|29360||1aq|168|m
 Camping les Grands Sables|cp|3||22 rue Philosophe Alainn, Le Pouldu|29360||1aq|16e|m
+Aire naturelle de camping de la Laïta|cp|||Lieu-dit Kerguilann|29360||1fg|zz||dt
+Camping Paradis du Quinquis|cp|4||Le Pouldu 2 Lieu-dit Le Quinquis|29360||1fu|159||dt
+Camping Eco Luxe Les Embruns|cp|5||Le Pouldu 2 rue du Philosophe Alain|29360||1at|16x||dt
+Camping de Locouarn|cp|2||Le Pouldu 1, lieu dit de Locouarn 1 ld Locouarn|29360||1ey|16c||dt
+Flower Camping Le Kergariou|cp|4||Lieu-dit Kervec|29360||1ey|vg||dt
+Villa Saint Julien - M. BOUTREUX|mh|||Le Pouldu 10 bd de la Laïta|29360||1ah|1a4||dt
+Mme Anne-Marie TANGUY - Ty Sidor|mh|||1 Lieu-dit Petit Lety|29360||1na|14l||dt
+Village Vacances Ker-Ar-Mor|ac||||29360||1ac|14r||dt

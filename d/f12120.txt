@@ -1,4 +1,9 @@
 @f12120|44.2|2.7|fr|Laissac-Sévérac l'Église
-Hôtel Restaurant Cazes Arazat|h|3|13|15 Avenue de la Roque|12310||1ef|yd
-Hôtel Armony|h|3|8|Place Abbé Bessou|12310||1ef|xt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Cazes Arazat|h|3|13|15 Avenue de la Roque|12310||1ef|yd|
+Hôtel Armony|h|3|8|Place Abbé Bessou|12310||1ef|xt|
 Camping la Grange de Monteillac|cp|4||Chemin de Monteillac|12310||19a|16j|m
+Le Clos du Barry|mh|||5, rue du Barry Sévérac-l'Église|12310||192|15h||dt
+Yelloh! Village La grange de Monteillac|cp|4||Sévérac-l'Église|12310||19w|163||dt
+Le Causse Rose|mh|||Séverac-l'Eglise|12310||1e8|y8||dt
+Très Jolie Chambre d'Hôte à Laissac|mh||||12310||1e8|y8||dt

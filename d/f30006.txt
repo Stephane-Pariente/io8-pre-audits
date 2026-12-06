@@ -1,5 +1,6 @@
 @f30006|43.6|4.0|fr|Aimargues
-Hotel ibis Budget Lunel Porte de Camargue|h|2|45|114, Avenue de la Petite Camargue|30470||sb|1hh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel ibis Budget Lunel Porte de Camargue|h|2|45|114, Avenue de la Petite Camargue|30470||sb|1hh|
 Domaine du Grand Malherbes ****|h||||30470||g6|1lh|o
 La Bastide de Diane|mh||||30470||nx|1le|o
 Mas Des Cabanes|mh||||30470||s1|1lx|o
@@ -18,3 +19,4 @@ Le clos andela|ch||||30470||ni|1ly|mo
 Villa Camargues|ch||||30470||ru|1jo|mo
 Village de Vacances Ccas Aimargues|vv|2||Mas de Toras|30470||fa|1no|m
 Villas en Camargue|ch||||30470||s5|1j4|mo
+Camping Bellevue en Camargue|cp|3||Chemin des Sarcelles|30470||mn|1nk||dt

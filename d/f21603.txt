@@ -1,5 +1,12 @@
 @f21603|47.3|4.2|fr|Semur-en-Auxois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hostellerie d'Aussois|h|3|42|Route de Saulieu|21140||1hn|y6
 Hôtel du Commerce|h|3|19|19 rue de la Liberté|21140||1h9|11m
-Hôtel des Cymaises|h|2|18|7 rue du Renaudot|21140||1h9|10w
-Hôtel Relais de la Côte d’Or|h|4|17|1 rue de la Liberté|21140||1h7|118
+Hôtel des Cymaises|h|2|18|7 rue du Renaudot|21140||1h9|10w|
+Hôtel Relais de la Côte d’Or|h|4|17|1 rue de la Liberté|21140||1h7|118|
+Hostellerie d'Aussois|h|3||Route de Saulieu|21140||1ha|xl||dt
+Maison Jazey|mh|||20 Rue de la Liberté|21140||1h6|11d||dt
+Les Terrasses de l'Armançon|mh|||15 rue Pertuisot|21140||1gl|10b||dt
+Les chambres d'hôtes de la porte Guillier|mh|||5 bis rue de l'Ancienne Comédie|21140||1h0|113||dt
+Le Boudoir d'artiste|mh|||3 Rue du Renaudot|21140||1h6|10y||dt
+L'Ancienne Comédie|mh|||6, rue de l'Ancienne Comédie|21140||1h0|116||dt

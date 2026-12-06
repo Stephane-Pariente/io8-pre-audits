@@ -1,7 +1,9 @@
 @f36141|46.4|1.6|fr|Neuvy-Saint-Sépulchre
-L'Etoile de la Fontchevrière|mh||4||36230||1hr|1lx|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+L'Etoile de la Fontchevrière|ap||4||36230||1hr|1lx|o
 La Charrette|h||4||36230||1j1|1l9|o
 Le Relais de la Vieille Route|mh||||36230||1i2|1lj|o
 Aux couleurs de Neuvy|ap||||36230||1ii|1lm|mo
 Camping Municipal les Frênes|cp|2||Route de l'Augère|36230||1hj|1ji|m
 Domaine des Cossères|ap||||36230||1cs|1s9|mo
+Camping municipal "les Frênes"|cp|2||Route de l'Augère|36230||1fo|1d7||dt

@@ -1,19 +1,22 @@
 @f18279|47.1|1.9|fr|Vierzon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Styles Vierzon|h|3|56|Parc Technologique de Sologne|18100|||
 Hôtel Campanile Vierzon|h|3|49|Route de Bourges|18100||vt|1ol
 Enzo Hotels Vierzon By Kyriad Direct|h|3|42|76 ROUTE DE BOURGES|18100||vt|1ol
-Arche Hôtel|h|3|41|13 rue du 11 novembre 1918|18100||xq|1a2
+Arche Hôtel|h|3|41|13 rue du 11 novembre 1918|18100||xq|1a2|
 Hôtel Inn Design Vierzon|h|2|38|99 rue Etienne Marcel|18100||wg|1kj
 Hôtel Continental Vierzon|h|3|37|104 bis avenue Edouard Vaillant|18100||128|18n
-Hôtel le Chalet de la Forêt|h|3|30|143 avenue Edouard Vaillant|18100||13b|18p
+Hôtel le Chalet de la Forêt|h|3|30|143 avenue Edouard Vaillant|18100||13b|18p|
 Break Hôtel|h|3|29|Le Batonnet|18100||14c|1be
 Eden Hôtel|h||5|Rue Pierre Debournou 8|18100||y4|18w|o
 B&B Hotel|h||||18100||14e|1bd|o
 Bonne Nuit|h|1|||18100||yx|18f|o
 Campanile|h||||18100||vs|1ms|o
-Enzo Hotels by Kyriad|h||||18100||vz|1nr|o
-Ibis Styles|h||||18100||14m|1af|o
+Enzo Hotels by Kyriad|h|3|||18100||vz|1nr|o
+Ibis Styles|h|3|||18100||14m|1af|o
 L'Excess Hotel|h|||Avenue Henri Brisson 26|18100||zo|18r|o
 Première Classe|h||||18100||vx|1mc|o
 Résidence Orfea Vierzon|h|||Rue des Ateliers 3|18100||zq|17t|o
 Campovillage Vierzon|cp|3||115 route de Bellon|18100||uh|1ec|m
+CampO'village de Vierzon|cp|3||115 route de Bellon|18100||u8|1e2||dt
+Break Hôtel|h|3||Le Batonnet|18100||14a|1ax||dt

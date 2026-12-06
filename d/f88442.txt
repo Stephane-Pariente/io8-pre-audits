@@ -1,6 +1,8 @@
 @f88442|47.9|6.6|fr|Sapois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Le Grisard|h|||11|88120||13n|193|o
-Le Chalet du Haut du Tôt|h|||Route du Mont Saint-Étienne 8|88120||13k|1a3|o
+Le Chalet du Haut du Tôt|vv|||Route du Mont Saint-Étienne 8|88120||13k|1a3|o
 Chalet-Refuge de la Piste|ch|||6|88120||141|1ei|mo
 Gites du Goté|ch||||88120||11g|1hz|mo
 Les Ménestrels|ch|||1|88120||13e|1c3|mo
+Chambres d'hôtes les Roches Fleuries|mh|||12 route du Bambois|88120||wa|16i||dt

@@ -1,5 +1,7 @@
 @f78466|48.8|1.8|fr|Orgeval
-Hôtel Novotel Poissy Orgeval|h|4|120|482 route de 40 sous|78630||ym|1il
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Novotel Poissy Orgeval|h|4|120|482 route de 40 sous|78630||ym|1il|
 Hôtel B&B Orgeval|h|2|72|1550 route des Quarante Sous|78630||101|1dd
 Hôtel ibis Budget Orgeval|h|2|50|482 route des Quarante Sous|78630||ym|1il
 Le moulin d'Orgeval|h||||78630||ux|190|o
+Hôtel Ibis Budget|h|2||RN 13|78630||z9|1gi||dt

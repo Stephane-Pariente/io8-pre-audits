@@ -1,5 +1,9 @@
 @f67371|48.7|7.2|fr|La Petite-Pierre
-Hôtel Restaurant la Clairière Bio & Spa|h|4|50|63 route d'Ingwiller|67290||17y|12q
-Hôtel Restaurant aux Trois Roses|h|3|34|19 rue Principale|67290||184|xj
-Auberge d'Imstahl|h||||67290||14p|ze|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Clairière Bio & Spa|h|4|50|63 route d'Ingwiller|67290||17y|12q|
+Hôtel Restaurant aux Trois Roses|h|3|34|19 rue Principale|67290||184|xj|
+Auberge d'Imstahl|h|3|||67290||14p|ze|o
 Vacances Ulvf la Petite Pierre|vv|3||37 route d'ingwiller|67290||17u|z8|m
+Spa Hôtel Au Lion d'Or|h|3||15 rue Principale|67290||17u|xg||dt
+Gîte de groupe|ac|||8 rue du Château|67290||17k|wn||dt
+Chambres d'hôtes L'échappée belle|mh|||10 rue de Zittersheim|67290||1aj|wf||dt

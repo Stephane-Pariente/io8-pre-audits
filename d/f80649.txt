@@ -1,6 +1,7 @@
 @f80649|50.2|1.4|fr|Quend
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Augustines|h|3|15|18 route de la Plage Monchaux|80120||xf|1lh
-Hostellerie du Fiacre|h|3|11|6 rue des pommiers|80120||100|1i7
+Hostellerie du Fiacre|h|3|11|6 rue des pommiers|80120||100|1i7|
 Vieille Ecluse|mh||||80120||15g|1mk|o
 Camping de la Motte|cp|4||46 Route de froise|80120||ue|1l1|m
 Camping des 2 Plages|cp|3||13/15 rue des Maisonnettes|80120||yb|1qd|m
@@ -13,3 +14,7 @@ Camping les Vertes Feuilles|cp|4||25 route de la plage|80120||x4|1l8|m
 Domaine de Diane|ch|5|||80120||xr|1eg|mo
 Eco-village de Belledune|ch||||80120||yp|16z|mo
 l'étoile de mer|ap|||Avenue Adéodat Vasseur 31|80120||y4|16c|mo
+Dune - Le Fiacre|h|||Hameau de Routhiauville 6 rue des Pommiers|80120||101|1hv||dt
+Le Bois Dormant|cp|4||10, avenue des Pins|80120||xf|19e||dt
+Les Augustines|h|3||18, route de la Plage Monchaux - Quend Plage|80120||xe|1r2||dt
+Chambres d'hôtes - SPA|mh|||2 avenue des Pins|80120||xi|18m||dt

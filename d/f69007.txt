@@ -1,5 +1,6 @@
 @f69007|45.3|4.7|fr|Ampuis
-Hôtel le Domaine des Vignes|h|3|12|41 route de la Taquière|69420||1g2|rt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine des Vignes|h|3|12|41 route de la Taquière|69420||1g2|rt|
 Bar - Hotel - Restaurant de Provence|h||||69420||1gd|tz|o
 Entre Eau et Vin|mh||||69420||1fa|v6|o
 Les Petites Serines|ch||||69420||1ks|10o|mo

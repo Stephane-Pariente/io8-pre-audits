@@ -1,2 +1,4 @@
 @f15257|44.7|2.4|fr|Vezels-Roussy
-Hôtel Restaurant la Bergerie|h|2|8|Le Bourg|15130||tx|1f2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Bergerie|h|2|8|Le Bourg|15130||tx|1f2|
+Gîte d'étape vélo rando|ac|||27 route des vallées|15130||tp|1ez||dt

@@ -1,5 +1,8 @@
 @f30014|43.9|4.2|fr|Arpaillargues-et-Aureillac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Château d'Arpaillargues|h|4|28|Rue du château|30700||s2|17h
 Camping Mas de Rey|cp|4||Route d'Anduze|30700||s6|1ez|m
 Camping Mas de Rey Nature|cp|4||Chemin du pré des Mières|30700||r5|1f7|m
 Prl Mas de Rey Uzes|pr|4||164 CHEMIN DE PRE DE MIERE|30700||ro|1fj|m
+Camping Le Mas de Rey|cp|4||166 Chemin du Pré de Mière|30700||qi|1ew||dt
+Hôtel Château d'Arpaillargues|h|4||Rue du Château|30700||ri|1c0||dt

@@ -1,6 +1,8 @@
 @f63470|45.7|2.9|fr|Volvic
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Rose des Vents|h|3|30|Luzet|63530|||
-Hôtel du Commerce|h|3|12|3 place de l'église|63530||1bx|12b
+Hôtel du Commerce|h|3|12|3 place de l'église|63530||1bx|12b|
 La Chatellenie|h||||63530||1fi|12r|o
 Les Ombelles|mh||||63530||1ev|uk|o
 Camping Volvic Pierre et Sources|cp|3||Rue de Chancelas|63530||1bv|14m|m
+L’Orée des Sources|h|||16 rue des sources|63530||1ba|10h||dt

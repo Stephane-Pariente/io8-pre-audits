@@ -1,4 +1,5 @@
 @f35284|48.5|-2.1|fr|Saint-Jouan-des-Guérets
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Saint Malo Sud|h|2|72|Avenue du commerce|35430||s8|zs
 Hôtel Première Classe Saint Jouan des Guérets|h|1|71|3 AVENUE DU COMMERCE|35430||so|yw
 Hôtel Campanile Saint-Malo Saint-Jouan-Des-Guérets|h|3|51|Avenue du commerce, ZAC de la Chesnais|35430||s8|zs
@@ -6,3 +7,5 @@ Hôtel & Spa la Malouinière des Longchamps|h|3|9|Les longschamps|35430||sn|13s
 Chambres d'hôtes du Manoir de Blanche Roche|mh||||35430||ur|xm|o
 La Malouinière des Trauchandières|mh||||35430||u6|1ao|o
 Auberge du Clos des Vignes|ch||||35430||r6|uz|mo
+Les Hôtes de la Motte|mh|||1 La Motte aux Anges|35430||sb|10u||dt
+Domaine de L'Aunay-Quinard|mh|||9 Launay Quinard|35430||rt|123||dt

@@ -1,2 +1,5 @@
 @f72364|47.5|0.2|fr|Vaas
-Hôtel le Védaquais|h|3|12|Place de la liberté|72500||1am|wf
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Védaquais|h|3|12|Place de la liberté|72500||1am|wf|
+Camping du Port Liberge|cp|2||14 Rue du Port Liberge|72500||1ai|uw||dt
+La Védaquaise|mh|||29 Rue Léopold Beauté|72500||1aj|vr||dt

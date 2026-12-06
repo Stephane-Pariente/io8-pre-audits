@@ -1,5 +1,9 @@
 @f87011|46.0|0.9|fr|Bellac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Central|h|2|15|7 rue Denfert Rochereau|87300||xt|15m
 Hôtel de la Gare|h||||87300||yi|14k|o
 Hôtel du Parc|h|||Avenue de la Libération 2|87300||xu|16g|o
 Santat|h||||87300||xu|15n|o
+Camping Les Rochettes|cp|||6 Rue des Rochettes|87300||yx|15i||dt
+Les oiseaux chanteurs|mh|||7 rue de Saint Exupéry|87300||y4|16e||dt
+Maison bellachonne|mh|||11 Place de la République|87300||xj|14s||dt

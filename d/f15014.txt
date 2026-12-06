@@ -1,10 +1,18 @@
 @f15014|44.8|2.3|fr|Aurillac
-Grand Hôtel Saint Pierre|h|3|49|16 cours Monthyon|15000||zo|14u
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel Saint Pierre|h|3|49|16 cours Monthyon|15000||zo|14u|
 Hôtel Aurena|h|2|49|41 Avenue Georges Pompidou|15000||vg|177
-Hôtel ibis Aurillac|h|3|49|9 allée Georges Pompidou|15000||ve|14u
-Hôtel Campanile Aurillac|h|3|46|3 rue Louise Michel|15000||vo|140
-Best Western Grand Hôtel de Bordeaux|h|3|36|2 avenue de la république|15000||zn|13j
+Hôtel ibis Aurillac|h|3|49|9 allée Georges Pompidou|15000||ve|14u|
+Hôtel Campanile Aurillac|h|3|46|3 rue Louise Michel|15000||vo|140|
+Best Western Grand Hôtel de Bordeaux|h|3|36|2 avenue de la république|15000||zn|13j|
 The Originals Hotel Access Aurillac|h|2|30|141 avenue de conthe|15000||ud|xr
 Hôtel la Thomasse|h|3|21|28 rue du Docteur Louis Mallet|15000||yd|10u
-Hôtel Zadig|h|3|18|6 rue Beauclair|15000||zz|13k
+Hôtel Zadig|h|3|18|6 rue Beauclair|15000||zz|13k|
 Camping de l'Ombrade|cp|3||12 Rue du Gué Bouliaga|15000||11r|179|m
+Square Hôtel|h|2||15 Place du Square|15000||zi|13p||dt
+La Thomasse|h|3||26  rue du Docteur Louis Mallet|15000||yo|116||dt
+Le Renaissance|h|||13, Place du Square|15000||zj|13p||dt
+Hôtel B&B Aurillac - Le Lioran|h|2||41  avenue Georges Pompidou|15000||vj|17a||dt
+Hôtel des Carmes|h|3||20 rue des Carmes|15000||z8|13r||dt
+Château de la Moissetie|mh|||Chemin La Moissetie|15000||11v|196||dt
+Une Chambre en Ville|mh|||20 rue François Maynard|15000||xc|113||dt

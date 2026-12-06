@@ -1,6 +1,13 @@
 @f79048|46.2|-0.5|fr|La Crèche
-Hôtel ibis Budget Niort Est la Crèche|h|2|61|2 rue Christophe Colomb|79260||15z|170
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Niort Est la Crèche|h|2|61|2 rue Christophe Colomb|79260||15z|170|
 Hôtel Kyriad Niort Est la Crèche|h|3|48|Rue vasco de gama|79260||165|178
 Hôtel Solodge|h|2|30|1 rue Christophe Colomb|79260||15z|173
 Gîte|mh||||79260||19p|1cr|o
 Hôtel 1re Classe|h||||79260||15t|17d|o
+Hôtel Campanile Nature|h|3||Rue de Vasco de Gama|79260||166|178||dt
+Hôtel So'Lodge Niort A83|h|2||1 rue Christophe Colomb ZA de Baussais|79260||15w|175||dt
+La suite Niortaise|mh|3||Ruffigny 4 Chemin des Petites Coites|79260||18c|1cw||dt
+Hôtel Première Classe Niort-La Crèche|h|||ZA de Baussais Rue Jacques Cartier|79260||15u|17d||dt
+LE KYRIAD|h|||rue Vasco de Gama|79260||161|17t||dt
+La Villa Camille|mh|||7 Rue du Marché|79260||18w|1j0||dt

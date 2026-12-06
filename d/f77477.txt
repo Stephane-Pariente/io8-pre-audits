@@ -1,6 +1,8 @@
 @f77477|48.2|2.5|fr|Ury
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Fontainebleau Ury|h|4|126|152 chemin de Melun|77760||153|tp
 L'Escale Bellifontaine|mh||||77760||13y|t3|o
 Le Clos de l'Église|mh||||77760||13p|rh|o
 Les Glycines|mh||||77760||13y|sp|o
 L'îlot au Bonheur|ch||||77760||13n|re|mo
+Novotel Fontainebleau Ury|h|4||RN 152|77760||15l|tm||dt

@@ -1,4 +1,6 @@
 @f21297|47.0|4.8|fr|Gilly-lès-Cîteaux
-Les Sources de Vougeot|h|5|48|2 place du château|21640||1bu|1eg
-Hôtel l'Orée des Vignes|h|3|26|6 route d'Epernay|21640||1c2|1fz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Les Sources de Vougeot|h|5|48|2 place du château|21640||1bu|1eg|
+Hôtel l'Orée des Vignes|h|3|26|6 route d'Epernay|21640||1c2|1fz|
 Château de Gilly|h||||21640||1bn|1em|o
+Les Plumes|mh|||9 rue Grangier|21640||1bq|1fb||dt

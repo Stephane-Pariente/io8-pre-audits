@@ -1,4 +1,7 @@
 @f60584|49.1|2.3|fr|Saint-Leu-d'Esserent
-Hôtel de l'Oise|h|2|17|25 Quai d'Amont|60340||vu|y4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de l'Oise|h|2|17|25 Quai d'Amont|60340||vu|y4|
 Camping Campix|cp|1||Chemin des carrières|60340||xk|z9|m
 Camping de l'Abbatiale|cp|2||39 rue Salvador Allende|60340||uk|sr|m
+Camping de l'Abbatiale|cp|2||39 rue Salvador -Allende|60340||v7|sh||dt
+Campix|cp|1||Chemin des Carrières BP 37|60340||ym|z5||dt

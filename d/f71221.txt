@@ -1,10 +1,16 @@
 @f71221|46.6|4.6|fr|Givry
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Coté park & SPA|mh|||Rue Georges Clémenceau 18|71640||1f9|14u|o
-La Maison Jaune|mh|||Rue Georges Clémenceau 14|71640||1f3|14p|o
-La Petite Maison|mh||||71640||1d6|z0|o
+La Maison Jaune|ap|1||Rue Georges Clémenceau 14|71640||1f3|14p|o
+La Petite Maison|ap|3|||71640||1d6|z0|o
 Le Clos des Langues|mh||||71640||1ca|11h|o
 Moulin Madame|mh|||Rue du Moulin Madame|71640||1f8|1ee|o
 Restaurant-Hôtel Le Raisin|h|||Rue de la République 32|71640||1es|13n|o
-Gîte rural La Planchette|ch||||71640||1bw|yz|mo
+Gîte rural La Planchette|ch|3|||71640||1bw|yz|mo
 Le coeur de Givry|ch|||Rue de Simple Cour 2|71640||1e4|14i|mo
 Maison d'hôtes (nom non renseigné)|mh||||71640||1cq|105|mo
+Chambres d'Hôtes "Moulin Madame"|mh|||Hameau du Moulin Madame|71640||1hj|1bx||dt
+Le Clos des Acacias|mh|||7 Ter Rue des Mouillères|71640||1d3|13w||dt
+Chez Flo|mh|||14, rue de l'Amandier|71640||1d4|130||dt
+Au Petit Pressoir|mh|||15 t Avenue de Chalon|71640||1ek|15v||dt
+Chambres d'hôtes Chalon sur Saône / Givry|mh|||20 Rue de l'Arcy|71640||1dc|14r||dt

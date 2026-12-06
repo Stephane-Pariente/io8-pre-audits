@@ -1,4 +1,5 @@
 @f27375|49.1|1.0|fr|Louviers
-Hôtel le Pré Saint Germain|h|3|34|7 rue Saint Germain|27400||wi|1b8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Pré Saint Germain|h|3|34|7 rue Saint Germain|27400||wi|1b8|
 Hôtel de Rouen|h||||27400||w5|1ap|o
 Résidence L'Etape|mo||||27400||to|1b0|o

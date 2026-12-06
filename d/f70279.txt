@@ -1,5 +1,8 @@
 @f70279|47.3|5.4|fr|Gray
-Hôtel le Fer à Cheval|h|2|45|9 avenue Carnot|70100||159|1ho
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Fer à Cheval|h|2|45|9 avenue Carnot|70100||159|1ho|
 Au Mastroquet|h||||70100||15c|1he|o
 Le Foyer AFSAME|ah|||Rue André Maginot 2|70100||14w|1ix|o
 Camping Longue Rive|cp|3||Rue de la plage|70100||15r|1j6|m
+Camping OnlyCamp Longue Rive|cp|3||Route de la plage|70100||16e|1k5||dt
+La Distillerie|mh|||71 grande rue|70100||14d|1gn||dt

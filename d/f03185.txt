@@ -1,13 +1,21 @@
 @f03185|46.2|2.4|fr|Montluçon
-Hôtel B&B Montluçon Centre|h|2|63|Quai favières|03100||13q|1ju
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Montluçon Centre|h|2|63|Quai favières|03100||13q|1ju|
 Comfort Hotel Montluçon|h|3|50|Centre commercial Saint Jacques, Quai Louis Blanc|03100|||
-Hôtel de l'Univers|h|3|48|38 avenue Marx Dormoy|03100||12g|1ir
+Hôtel de l'Univers|h|3|48|38 avenue Marx Dormoy|03100||12g|1ir|
 Bomotel|h|3|24|2 route de Moulins|03100||13w|1qt
-Hôtel Château Saint Jean|h|5|19|Avenue Henri de la Tourfondue|03100||yj|1l5
+Hôtel Château Saint Jean|h|5|19|Avenue Henri de la Tourfondue|03100||yj|1l5|
 B&B Hotels|h||||03100||13r|1k0|o
 Formule 1|h||||03100||163|1lp|o
 Hôtel Inn Design Montluçon|h|2||Rue Albert Einstein 24|03100||158|1lc|o
 Hôtel de la Gare|h||||03100||12f|1in|o
 Hôtel des Bourbons|h|3|||03100||12b|1it|o
-Le Faisan|h|||Avenue Marx Dormoy 45|03100||12d|1iw|o
+Le Faisan|h|2||Avenue Marx Dormoy 45|03100||12d|1iw|o
 Le grenier à sel|h|3||Rue Sainte-Anne 10|03100||12m|1l0|o
+Comfort Hôtel|h|3||Centre commercial Saint-Jacques Quai Louis Blanc|03100||14h|1jy||dt
+Hôtel INN Design|h|2||24 rue Albert Einstein|03100||15x|1ku||dt
+Hôtel Bomotel|h|3||2 route de Moulins|03100||13q|1qo||dt
+Chambres d'hôtes Charmes en Ville|mh|||19 rue des Rémouleurs|03100||13e|1js||dt
+Chambres d'hôtes La Cantina Treize|mh|||2 avenue de l'Europe|03100||16r|1i5||dt
+Chambres d'hôtes de Madame Morin|mh|||10 chemin des Mallettes|03100||zd|1ph||dt
+Chambre d’hôtes « Atelier Saint-Jean »|mh|||165 Avenue John F Kennedy|03100||z2|1m4||dt

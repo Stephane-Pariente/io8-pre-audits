@@ -1,2 +1,5 @@
 @f71056|46.5|5.0|fr|Branges
-Hôtel le Chapon Bressan|h|1|8|10 PLACE DU 19 MARS 1962|71500||13t|1e1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Chapon Bressan|h|1|8|10 PLACE DU 19 MARS 1962|71500||13t|1e1|
+La Butarde|mh|||400 Rue de la Butarde|71500||16l|191||dt
+Chambre d'hôtes Madame|mh|||375 Route du Bourg|71500||13y|1bi||dt

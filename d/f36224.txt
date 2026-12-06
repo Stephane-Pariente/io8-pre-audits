@@ -1,7 +1,9 @@
 @f36224|46.6|0.8|fr|Tournon-Saint-Martin
-Manoir de Pierre Levée|h|4|6|La Pierre Levée|36220||142|1cv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Manoir de Pierre Levée|h|4|6|La Pierre Levée|36220||142|1cv|
 Pichon - Paris|mh||||36220||11z|1fr|o
 Relais Paysan|ah||||36220||182|1hp|o
 Maison d'hôtes (nom non renseigné)|mh||||36220||zs|16j|mo
 Maison d'hôtes (nom non renseigné)|mh||||36220||116|174|mo
 Maison d'hôtes (nom non renseigné)|mh||||36220||10l|168|mo
+Le Moulin de Chantecreuse|ac|||Rue du Moulin|36220||10k|168||dt

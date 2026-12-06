@@ -1,3 +1,8 @@
 @f26078|44.4|4.8|fr|Charols
-Chateau les Oliviers de Salettes|h|5|29|1205 Route du Château|26450||1g1|1az
-La Barule|mh||5|Rue du Pâtis|26450||1hl|15x|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Chateau les Oliviers de Salettes|h|5|29|1205 Route du Château|26450||1g1|1az|
+La Barule|ap||5|Rue du Pâtis|26450||1hl|15x|o
+Chambre d'hôtes l'Ormeau|mh|||1415 route de La Bégude de Mazenc|26450||1ds|16c||dt
+Les Cigales|mh|||60 chemin de Chagnac|26450||1j0|15q||dt
+Lou Pataclet - Cigalou|mh|||185 impasse du mûrier|26450||1f2|12a||dt
+Les Griottes|mh|||590 Route de Puy Saint Martin|26450||1kk|171||dt

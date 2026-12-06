@@ -1,4 +1,13 @@
 @f85018|46.8|-2.2|fr|Beauvoir-sur-Mer
-Hôtel le Gois|h|3|22|2 rue du Gois|85230||w4|16g
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Gois|h|3|22|2 rue du Gois|85230||w4|16g|
 Casa de Campo|h||||85230||xk|r0|o
 Hôtel Restaurant du Marché|h||||85230||w2|17o|o
+La Filée Douce|mh|||22 Chem. de la Grande Filée|85230||uu|1b7||dt
+LA VALNIÈRE|mh|||316 chemin de la Voie La Valnière|85230||yz|16s||dt
+LA BELVÉRINE|mh|||12 Chemin de la Vallée des Vignes|85230||uq|181||dt
+ALLÉE DES FRÊNES|mh|||Le Ricotreau|85230||kv|1b3||dt
+DOUX SÉJOUR|mh|||5 chemin de la Grande Filée|85230||v6|1au||dt
+LA PERLE DE L'OCÉAN|mh|||Le passage du Gois|85230||xo|qs||dt
+CHAMBRE FLEUR DE SEL|mh|||8 Chemin des Coquelicots|85230||ty|16l||dt
+AUBERGE LES ÉTIERS|mh|||L'Ampan Route de Fromentine|85230||oq|zf||dt

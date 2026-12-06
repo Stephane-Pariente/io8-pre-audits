@@ -1,4 +1,6 @@
 @f47051|44.0|0.5|fr|Castelculier
-Hôtel B&B Agen Castelculier|h|3|44|100 Route du Canal|47240||1cd|1fl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Agen Castelculier|h|3|44|100 Route du Canal|47240||1cd|1fl|
 Hôtel Kyriad Direct Agen Castelculier|h|2|42|17 CHEMIN DES CEDRES|47240||1dq|1d7
 Akena Hotel|h|||Grabissat La Tuque|47240||1cb|1fu|o
+Kyriad Direct Agen Castelculier|h|2||17 chemin des Cèdres|47240||1e0|1ck||dt

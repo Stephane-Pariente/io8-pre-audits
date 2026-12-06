@@ -1,23 +1,27 @@
 @f76217|49.8|0.9|fr|Dieppe
-Hôtel Mercure Dieppe la Présidence|h|4|85|1 boulevard de Verdun|76200||yv|1bn
-Hôtel ibis Budget Dieppe Centre Port|h|2|61|8 boulevard du Général de Gaulle|76200||yd|1dz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Dieppe la Présidence|h|4|85|1 boulevard de Verdun|76200||yv|1bn|
+Hôtel ibis Budget Dieppe Centre Port|h|2|61|8 boulevard du Général de Gaulle|76200||yd|1dz|
 Hôtel de l'Europe|h|3|60|63 Boulevard de Verdun|76200||10b|1er
-Hôtel Aguado|h|3|52|30 boulevard de verdun|76200||zm|1dh
-Hôtel de la Plage|h|3|50|20 boulevard de Verdun|76200||zf|1d2
+Hôtel Aguado|h|3|52|30 boulevard de verdun|76200||zm|1dh|
+Hôtel de la Plage|h|3|50|20 boulevard de Verdun|76200||zf|1d2|
 Brit Hôtel Dieppe|h|3|49|3 rue Jacques Monod|76200||yt|1d6
-Hôtel la Tour aux Crabes|h|4|47|119 quai henri IV|76200||zx|1ez
+Hôtel la Tour aux Crabes|h|4|47|119 quai henri IV|76200||zx|1ez|
 Hôtel ibis Dieppe Val Druel|h|3|45|Rue de la vieille grange|76200||tw|1e5
-Hôtel Windsor|h|3|44|18 Boulevard de Verdun|76200||zd|1cz
-Hôtel l'Échappée|h|4|25|3 boulevard de Verdun|76200||yz|1bx
-Hôtel les Arcades|h|3|21|1 et 3 arcades de la bourse|76200||z7|1du
-Au Grand Duquesne|h|1|10|15 place saint jacques|76200||yt|1d8
+Hôtel Windsor|h|3|44|18 Boulevard de Verdun|76200||zd|1cz|
+Hôtel l'Échappée|h|4|25|3 boulevard de Verdun|76200||yz|1bx|
+Hôtel les Arcades|h|3|21|1 et 3 arcades de la bourse|76200||z7|1du|
+Au Grand Duquesne|h|1|10|15 place saint jacques|76200||yt|1d8|
 Egg Hôtel|h|2|49|Rue Claude Groulard 6|76200||yc|1cj|o
 Ibis|h|3|45|Rue de la Vieille Grange|76200||td|1dn|o
 Au Côte d'Albâtre|h|||Rue Louis Blériot|76370||za|1px|o
-Brit Hotel|h||||76370||xu|1mw|o
+Brit Hotel|h|3|||76370||xu|1mw|o
 Chambres d'hôtes Atypik|mh||||76370||zv|1gy|o
 Grand Hôtel Du Casino De Dieppe|h||||76200||yz|1c2|o
 Hôtel Formule 1 Dieppe|h||||76200||sf|1cq|o
 Les Galets|h||||76200||yz|1ci|o
 Villa des Capucins|mh|||Rue des Capucins 11|76200||z8|1fs|o
 Gîte de la falaise|ap||||76200||10c|1g8|mo
+Hôtel First Eco Dieppe|h|||2 impasse des Rouges Gorges|76200||se|1cr||dt
+Auberge du Vieux Puits|h|||15 Avenue Alexandre Dumas|76200||11l|1m2||dt
+La Villa Castel|mh|||6 rue de Chastes|76200||yi|1bk||dt

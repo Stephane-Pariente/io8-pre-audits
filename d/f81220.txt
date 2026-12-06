@@ -1,4 +1,6 @@
 @f81220|43.7|1.6|fr|Rabastens
-Hôtel Restaurant le 9 en Cuisine|h|2|4|9 place Saint Michel|81800||xz|yg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le 9 en Cuisine|h|2|4|9 place Saint Michel|81800||xz|yg|
 Hôtel de la Poste|h||||81800||xy|yf|o
 Camping les Auzerals|cp|2||Route de grazac|81800||y1|uu|m
+Camping Les Auzerals Camping du Lac|cp|2||route de Grazac|81800||10g|r3||dt

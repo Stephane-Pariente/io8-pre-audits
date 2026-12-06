@@ -1,8 +1,12 @@
 @f21590|46.9|4.7|fr|Savigny-lès-Beaune
-Hôtel B&B Beaune Nord|h|2|70|20 rue du Tacot|21420||13r|150
-Hôtel l'Ouvrée|h|4|12|54 rue de Bourgogne|21420||19x|v8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B Beaune Nord|h|2|70|20 rue du Tacot|21420||13r|150|
+Hôtel l'Ouvrée|h|4|12|54 rue de Bourgogne|21420||19x|v8|
 B&B Hotel|h|||Rue du Tacot 20|21420||13n|156|o
 Le Hameau de Barboron|h|3|||21420||1hn|y0|o
 Le Soleil|h||||21420||193|w4|o
 Lud'hotel|h||||21420||1af|wr|o
 Camping les Premières Vignes|cp|3||Route de Bouilland|21420||1an|tb|m
+Camping Les Premières Vignes|cp|3||Route de Bouilland|21420||1bi|rh||dt
+La Maison du Crémant|mh|||1 rue couturie|21420||19j|vx||dt
+L'ANTRE AMI|mh|||6A Rue Paul Maldant|21420||19i|wn||dt

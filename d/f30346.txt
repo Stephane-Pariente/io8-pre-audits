@@ -1,5 +1,8 @@
 @f30346|43.8|4.4|fr|Vers-Pont-du-Gard
-Hôtel la Bégude Saint-Pierre|h|4|25|295 Chemin des Bégudes|30210||17v|xp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bégude Saint-Pierre|h|4|25|295 Chemin des Bégudes|30210||17v|xp|
 Le Mas de Mon Père|mh||5|Route de Remoulins 399|30210||170|13j|o
-Mas Pépette|mh|||Chemin du Garrege 406|30210||16n|t0|o
+Mas Pépette|ac|||Chemin du Garrege 406|30210||16n|t0|o
 Domaine des Gorges du Gardon|cp|4||762 chemin de la Barque Vieille|30210||17g|v5|m
+Clicochic - Camping Gorges du Gardon|cp|4||762 Chemin Barque Vieille|30210||177|vt||dt
+Villa Retrouvailles|ac|||150 route Misserand|30210||19x|z9||dt

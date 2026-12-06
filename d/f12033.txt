@@ -1,2 +1,5 @@
 @f12033|44.3|2.6|fr|Bozouls
-Hôtel la Route d'Argent|h|3|16|1 route de Gabriac|12340||1b4|106
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Route d'Argent|h|3|16|1 route de Gabriac|12340||1b4|106|
+Les Brunes|mh|||Les Brunes|12340||16c|ro||dt
+Les Terrasses de Majorac|mh|||Gillorgues Majorac Bas|12340||13a|17o||dt

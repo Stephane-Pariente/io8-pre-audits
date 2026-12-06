@@ -1,3 +1,5 @@
 @f10006|48.4|4.0|fr|Arcis-sur-Aube
-Hôtel le Saint-Hubert|h|2|5|2 RUE DE LA MARINE|10700||128|12o
-Le Pont de l'Aube|h||||10700||12a|13i|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Saint-Hubert|h|2|5|2 RUE DE LA MARINE|10700||128|12o|
+Le Pont de l'Aube|h|2|||10700||12a|13i|o
+Villa Primerose|mh|||92 rue Saint Remy 92 Rue Saint Remy|10700||11a|12o||dt

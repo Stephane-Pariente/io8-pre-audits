@@ -1,5 +1,14 @@
 @f19269|45.4|1.7|fr|Treignac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant la Brasserie|h|3|14|La brasserie|19260||11r|sv
 Hôtel restaurant du Lac|h|||30|19260||173|us|o
 RidersRest|mh||||19260||1ea|kf|o
 Camping de la Plage|cp|3||Lac des Bariousses|19260||17w|v8|m
+Flower camping la Plage|cp|3||Lac des Bariousses 27 Route de Guéret|19260||18v|vz||dt
+Hôtel-restaurant La Brasserie|h|3||4 route de Guéret|19260||11q|qf||dt
+Domaine de Treignac|vv|||route du village de vacances|19260||11q|qf||dt
+Gîte d'étape de Treignac|ac|||21 Place du Lieutenant Cramouzeau|19260||11z|qe||dt
+La Maison Chabirande|mh|||3 rue des Bans|19260||129|q4||dt
+Hôtel du Lac|h|||32 Lac des Bariousses|19260||11q|qf||dt
+Maison Grandchamp|mh|||9 Place des Pénitents|19260||11p|qg||dt
+Gîte d'étape 'le Bellevue'|ac|||22 Léon Dessal|19260||131|qh||dt

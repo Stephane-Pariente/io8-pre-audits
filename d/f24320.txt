@@ -1,2 +1,6 @@
 @f24320|45.3|1.1|fr|Payzac
-Hôtel des Voyageurs|h|2|8|5 rue de saint yrieix|24270||s6|x3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Voyageurs|h|2|8|5 rue de saint yrieix|24270||s6|x3|
+Le Moulin du Châtain|cp|||Le Moulin du Châtain 260 route des Belles Dames|24270||pe|15j||dt
+L’Hutel|cp|||La Tuillerie|24270||ss|wn||dt
+SAINT VENANT "chambre d'hôtes"|mh|||Lavaud 988 rue de la Croix du Pin 24270 PAYZAC|24270||up|120||dt

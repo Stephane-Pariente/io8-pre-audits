@@ -1,4 +1,8 @@
 @f89378|47.3|3.8|fr|Sauvigny-le-Bois
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais Fleuri|h|3|48|1 lieu-dit la Cerce|89200||1iu|1ak
 Hôtel Campanile Avallon|h|3|45|La Cerce|89200||1iu|1ak
 Hôtel Première Classe Avallon|h||||89200||1j1|1ab|o
+Hôtel-Restaurant Campanile|h|3||Route nationale 6 La Cerce|89200||1f3|1ic||dt
+Hôtel Première Classe|h|||Route nationale 6 La Cerce|89200||1f3|1ic||dt
+Le Relais Fleuri|h|3||1 Rue de la Cerce|89200||1kc|18k||dt

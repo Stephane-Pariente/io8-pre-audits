@@ -1,2 +1,4 @@
 @f91471|48.6|2.0|fr|Orsay
-Hôtel d'Orsay|h|3|53|2 rue François Leroux|91400||sx|1gg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel d'Orsay|h|3|53|2 rue François Leroux|91400||sx|1gg|
+Résidence étudiante Athéna|ac|||1 Rue Henri Wangari Maathia|91400||uc|1c9||dt

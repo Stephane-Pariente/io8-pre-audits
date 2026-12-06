@@ -1,5 +1,11 @@
 @f62752|50.3|1.5|fr|Saint-Josse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Chambres d'hôtes Le Clos de l'Ermitage|mh||5|Résidence l'Ermitage 5|62170||18u|1do|o
-Chambres d'hôtes La Ferme de Villiers|mh||3|Avenue de la Mer 24|62170||1fq|135|o
+Chambres d'hôtes La Ferme de Villiers|ap||3|Avenue de la Mer 24|62170||1fq|135|o
 Les Contes de ia Bécasse|mh|||Grand Place 13|62170||1b0|19b|o
-Saint-Josse Farmhouse|ch|||Résidence Louis Godin 2|62170||1b0|18o|mo
+Saint-Josse Farmhouse|ch|3||Résidence Louis Godin 2|62170||1b0|18o|mo
+La Grande Famille|mh|||8 Chemin des Corps Saints|62170||19u|19j||dt
+Les Couartes|mh|||25, Chemin des Couartes|62170||1e1|14k||dt
+Le Manoir du Tertre|mh|||50, Chaussée de l'Avant-Pays|62170||1fg|197||dt
+L'Orée du Bois|mh|||8 allée du Bois|62170||1df|1ed||dt
+A la Source de Villiers|mh|||8, chemin de l'Abreuvoir|62170||1fn|14p||dt

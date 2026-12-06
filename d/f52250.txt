@@ -1,4 +1,8 @@
 @f52250|48.3|5.0|fr|Joinville
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Vinaigrerie|h|3|14|52 avenue de Lorraine|52300||14s|16y
-Hôtel le Soleil d'Or|h|3|14|9 rue des Capucins|52300||12x|125
+Hôtel le Soleil d'Or|h|3|14|9 rue des Capucins|52300||12x|125|
 Hôtel (nom non renseigné)|h||||52300||150|16r|mo
+La Vinaigrerie|h|3||52 avenue de Lorraine|52300||152|16q||dt
+L'ATTEGIA LIA|mh|||9 Rue Aristide Briand|52300||13m|13i||dt
+Le Val du Roy|mh||||52300||12q|11f||dt

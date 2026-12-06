@@ -1,161 +1,162 @@
 @nic|43.5|7.0|fr|Nice
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Radisson Blu Hôtel Nice|h|4|331|223 promenade des Anglais|06200||1f7|1ta
 Hôtel le Méridien Nice|h|4|318|1 promenade des Anglais|06000||1jr|25b
-Hôtel Sheraton Nice Airport|h|4|234|480 Promenade des Anglais|06200||1a9|1mw
-Hôtel ibis Nice Centre Gare|h|3|199|14 avenue Thiers|06000||1kh|209
-Hôtel Mercure Nice Centre Notre-Dame|h|4|198|28 avenue Notre Dame|06000||1kl|225
+Hôtel Sheraton Nice Airport|h|4|234|480 Promenade des Anglais|06200||1a9|1mw|
+Hôtel ibis Nice Centre Gare|h|3|199|14 avenue Thiers|06000||1kh|209|
+Hôtel Mercure Nice Centre Notre-Dame|h|4|198|28 avenue Notre Dame|06000||1kl|225|
 Hôtel Palais de la Méditerranée|h|5|187|13 Promenade des Anglais|06000||1jr|25b
 Hôtel Novotel Nice Centre|h|4|180|8 /10 Esplanade du Parvis de l'Europe|06300|||
 Hôtel B&B Nice Aéroport Arenas|h|3|167|108 boulevard René Cassin|06200||1bd|1oy
-Hôtel Campanile Prime Nice Aéroport|h|3|167|459 PROMENADE DES ANGLAIS|06200||1ae|1np
+Hôtel Campanile Prime Nice Aéroport|h|3|167|459 PROMENADE DES ANGLAIS|06200||1ae|1np|
 Résidence Sunset Nice Arenas|rt|4|165|3 rue Maurice Mignon|06200||1bw|1py
 Hôtel Première Classe Nice Promenade des Anglais|h|2|158|385 promenade des anglais|06200||1b9|1pt
 Hôtel Nh Nice|h|4|152|2 esplanade parvis de l'Europe|06300|||
-Hôtel Anantara Plaza Nice|h|5|151|12 Avenue de Verdun|06000||1in|22i
+Hôtel Anantara Plaza Nice|h|5|151|12 Avenue de Verdun|06000||1in|22i|
 Hôtel ibis Budget Nice Aéroport Promenade des Anglais|h|2|151|455 Promenade des Anglais|06200||1ag|1o5
-Radisson Hôtel Nice Aéroport|h|4|151|179 BOULEVARD RENÉ CASSIN|06200||1ak|1m3
-Hôtel Aston la Scala|h|4|149|12 Avenue Felix Faure|06000||1j1|23q
+Radisson Hôtel Nice Aéroport|h|4|151|179 BOULEVARD RENÉ CASSIN|06200||1ak|1m3|
+Hôtel Aston la Scala|h|4|149|12 Avenue Felix Faure|06000||1j1|23q|
 Hôtel Ac By Marriott Nice|h|4|143|59 promenade des Anglais|06000||1jr|25b
 Hôtel le Royal|h|3|140|23 promenade des Anglais|06000||1jr|25b
 Residhome Nice Aeroport|rt|3|137|455 Promenade des Anglais, Bâtiment Nouvel'R|06200||1ag|1o5
-Hôtel ibis Styles Nice Centre Gare|h|3|135|3-5 avenue Durante|06000||1jz|20w
-OKKO Hôtels Nice Aeroport|h|4|135|147 boulevard René Cassin|06200||1b0|1nd
+Hôtel ibis Styles Nice Centre Gare|h|3|135|3-5 avenue Durante|06000||1jz|20w|
+OKKO Hôtels Nice Aeroport|h|4|135|147 boulevard René Cassin|06200||1b0|1nd|
 Résidence Adagio Nice Centre|rt|3|135|22 boulevard du Général Louis Delfino|06300||1l0|275
-Maison Albar Hotels le Victoria|h|5|132|6 B AVENUE DE SUEDE|06000||1ik|21z
+Maison Albar Hotels le Victoria|h|5|132|6 B AVENUE DE SUEDE|06000||1ik|21z|
 Hôtel Holiday Inn Express Nice Grand Arénas|h|3|131|179 boulevard René Cassin|06200||1ak|1m3
-Hôtel Holiday Inn Nice Centre|h|4|131|20 boulevard Victor Hugo|06000||1jf|21i
+Hôtel Holiday Inn Nice Centre|h|4|131|20 boulevard Victor Hugo|06000||1jf|21i|
 Hôtel Novotel Nice Aéroport Arénas|h|4|131|455 Promenade des Anglais|06300|||
-Splendid Hôtel & Spa|h|4|130|50 boulevard Victor Hugo|06000||1j4|204
-Hôtel Crowne Plaza Nice Grand Arénas|h|4|129|2 rue Costes et Bellonte|06200||1an|1mm
-Hôtel ibis Budget Nice Californie Lenval|h|2|129|58/60 Avenue de la Californie|06200||1gk|1us
+Splendid Hôtel & Spa|h|4|130|50 boulevard Victor Hugo|06000||1j4|204|
+Hôtel Crowne Plaza Nice Grand Arénas|h|4|129|2 rue Costes et Bellonte|06200||1an|1mm|
+Hôtel ibis Budget Nice Californie Lenval|h|2|129|58/60 Avenue de la Californie|06200||1gk|1us|
 Résidence Appart'city Nice Acropolis|rt|3|129|18 bis route de Turin|06300||1mb|274
 Hôtel ibis Nice Aéroport Promenade des Anglais|h|3|128|359 Promenade des Anglais|06200||1bl|1qa
 Hôtel Negresco|h|5|128|37 promenade des Anglais|06300|||
 B&B Hotel Nice Stade Riviera|h|3|127|311 Boulevard du Mercantour|06200||1jd|1gn
-Hôtel Mercure Nice Promenade des Anglais|h|4|124|2 rue Halévy|06000||1ia|21q
+Hôtel Mercure Nice Promenade des Anglais|h|4|124|2 rue Halévy|06000||1ia|21q|
 Hôtel West End|h|4|121|31 promenade des Anglais|06000||1jr|25b
-Résidence Appart'hôtel Adagio Access Nice Acropolis|rt|2|121|42 BOULEVARD RISSO|06300||1kk|260
-Hôtel Nice Riviera|h|4|120|45 rue Pastorelli|06000||1jm|22x
+Résidence Appart'hôtel Adagio Access Nice Acropolis|rt|2|121|42 BOULEVARD RISSO|06300||1kk|260|
+Hôtel Nice Riviera|h|4|120|45 rue Pastorelli|06000||1jm|22x|
 Hôtel Nice Riviera Suites|h|4|119|373 Promenade des Anglais|06000||1jr|25b
-Hôtel Beau Rivage|h|4|114|24 rue saint François de Paule|06300||1ic|22y
-Hôtel ibis Styles Nice Vieux Port|h|3|114|8 rue Emmanuel Philibert|06300||1jm|26o
-Boscolo Nice Hotel & Spa|h|5|112|12 boulevard Victor Hugo|06000||1jj|21t
-Hôtel Moxy Nice|h|3|112|6 Rue colette Pons-Dreyfus|06200||1eh|1ke
-Best Western Plus Hôtel Masséna Nice|h|4|110|58 rue Gioffredo|06000||1j6|23b
-Hôtel Doubletree By Hilton Nice Centre Iconic|h|4|105|8 AVENUE THIERS|06000||1kw|215
-Hôtel Mama Shelter Nice|h|4|102|21/23 Boulevard de Riquier|06300||1kc|28b
-Nice Pam Hôtel|h|4|102|26 rue Smolett|06300||1kh|275
-Hôtel Monsigny|h|3|100|17 avenue Malausséna|06000||1lr|215
+Hôtel Beau Rivage|h|4|114|24 rue saint François de Paule|06300||1ic|22y|
+Hôtel ibis Styles Nice Vieux Port|h|3|114|8 rue Emmanuel Philibert|06300||1jm|26o|
+Boscolo Nice Hotel & Spa|h|5|112|12 boulevard Victor Hugo|06000||1jj|21t|
+Hôtel Moxy Nice|h|3|112|6 Rue colette Pons-Dreyfus|06200||1eh|1ke|
+Best Western Plus Hôtel Masséna Nice|h|4|110|58 rue Gioffredo|06000||1j6|23b|
+Hôtel Doubletree By Hilton Nice Centre Iconic|h|4|105|8 AVENUE THIERS|06000||1kw|215|
+Hôtel Mama Shelter Nice|h|4|102|21/23 Boulevard de Riquier|06300||1kc|28b|
+Nice Pam Hôtel|h|4|102|26 rue Smolett|06300||1kh|275|
+Hôtel Monsigny|h|3|100|17 avenue Malausséna|06000||1lr|215|
 Hôtel Westminster & Spa|h|4|99|27 promenade des Anglais|06000||1jr|25b
-Hôtel Apollinaire Nice|h|4|95|25 Boulevard Dubouchage|06000||1jz|23b
-Hôtel du Pin|h|3|91|6 rue Emmanuel philibert|06300||1jp|26o
+Hôtel Apollinaire Nice|h|4|95|25 Boulevard Dubouchage|06000||1jz|23b|
+Hôtel du Pin|h|3|91|6 rue Emmanuel philibert|06300||1jp|26o|
 Hôtel ibis Styles Nice Aéroport Arénas|h|3|91|127 boulevard René Cassin|06300|||
-Hotel du Couvent|h|5|88|1 rue Honoré Ugo|06300||1is|25g
+Hotel du Couvent|h|5|88|1 rue Honoré Ugo|06300||1is|25g|
 Hôtel Servotel Nice|h|4|88|30 avenue Auguste Verola|06200||1mj|1hh
-Hôtel Mercure Nice Centre Grimaldi|h|4|85|6 rue Grimaldi|06000||1j3|21q
+Hôtel Mercure Nice Centre Grimaldi|h|4|85|6 rue Grimaldi|06000||1j3|21q|
 Hôtel Novotel Suites Nice Aéroport|h|4|84|125 boulevard René Cassin|06200||1b5|1o3
 Ikonik Marengo|h|4|81|35 BOULEVARD RAINBALDI|06000||1l6|21n
-Résidence Residhome Nice Promenade|rt|3|81|3-5 boulevard Grosso|06000||1i6|1xz
-Hôtel Kyriad Nice Stade|h|3|79|27 Avenue Vérola|06200||1mi|1hm
+Résidence Residhome Nice Promenade|rt|3|81|3-5 boulevard Grosso|06000||1i6|1xz|
+Hôtel Kyriad Nice Stade|h|3|79|27 Avenue Vérola|06200||1mi|1hm|
 Hôtel Busby|h|3|78|38 rue Maréchal Joffre|06000||1j1|20p
 Hôtel le Saint Paul|h|3|75|29 boulevard Franck Pilatte|06300||1h8|296
-Résidence Apart'hôtel Adagio Nice Promenade des Anglais|rt|4|73|179 promenade des Anglais|06200||1g5|1uh
+Résidence Apart'hôtel Adagio Nice Promenade des Anglais|rt|4|73|179 promenade des Anglais|06200||1g5|1uh|
 Hôtel Albert 1er|h|4|72|4 avenue des Phocéens|06300||1tp|2ci
 Hôtel ibis Budget Nice Palais Nikaia|h|2|72|8 Avenue Pierre Isnard|06300|||
-Hôtel Campanile Nice Centre Acropolis|h|3|70|58 Boulevard Risso|06300||1k5|25p
+Hôtel Campanile Nice Centre Acropolis|h|3|70|58 Boulevard Risso|06300||1k5|25p|
 Résidence Zenitude Nice|rt|4|70|25 Bd de l'Armée des Alpes|06300||1lq|29a
-Hôtel de Suède|h|3|69|18 avenue de Suède|06000||1im|21q
-Hôtel Khla|h|3|68|31 Rue Paganini|06000||1kr|21a
+Hôtel de Suède|h|3|69|18 avenue de Suède|06000||1im|21q|
+Hôtel Khla|h|3|68|31 Rue Paganini|06000||1kr|21a|
 Hôtel Boreal|h|3|65|9 rue Paul Deroulede|06300|||
-Hôtel Saint Gothard|h|3|65|20 RUE PAGANINI|06000||1ko|21b
-The Deck Hôtel|h|4|65|2 rue Maccarani|06000||1ir|21m
-Hôtel Byakko|h|3|64|4-6 rue Miron|06000||1l1|22e
-Hôtel Univers|h|4|64|2 rue de la Liberté|06000||1j7|22n
+Hôtel Saint Gothard|h|3|65|20 RUE PAGANINI|06000||1ko|21b|
+The Deck Hôtel|h|4|65|2 rue Maccarani|06000||1ir|21m|
+Hôtel Byakko|h|3|64|4-6 rue Miron|06000||1l1|22e|
+Hôtel Univers|h|4|64|2 rue de la Liberté|06000||1j7|22n|
 Résidence Appart'hôtel Adagio Access Nice Magnan|rt|2|61|12 AVENUE DE LA CALIFORNIE|06200||1h3|1vr
-Hôtel Brice Garden|h|4|59|44 rue maréchal joffre|06000||1iy|20d
-Hôtel Windsor|h|4|57|11 rue dalpozzo|06000||1iy|20m
-Hôtel Vendôme|h|3|56|26 rue Pastorelli|06000||1js|23d
+Hôtel Brice Garden|h|4|59|44 rue maréchal joffre|06000||1iy|20d|
+Hôtel Windsor|h|4|57|11 rue dalpozzo|06000||1iy|20m|
+Hôtel Vendôme|h|3|56|26 rue Pastorelli|06000||1js|23d|
 Hôtel de Berne|h|2|54|1 avenue Thiers|06000||1kz|21g
-Hôtel Ikonik Jean Medecin|h|4|54|47 bis avenue Jean Médecin|06000||1kw|21o
+Hôtel Ikonik Jean Medecin|h|4|54|47 bis avenue Jean Médecin|06000||1kw|21o|
 Hôtel la Pérouse|h|4|53|11 quai rauba capeu|06300||1hw|25k
 Hôtel ibis Nice Centre Notre Dame|h|3|52|41 rue Lamartine|06300||1jq|277
 Hôtel le Florence|h|3|52|3 rue paul déroulède|06000||1jt|226
-Best Western Hôtel Lakmi Nice|h|3|50|44 avenue Maréchal Foch|06000||1kb|227
-Hôtel So'co|h|3|50|27 Avenue Thiers|06000||1kc|202
-Hôtel Mercure Nice Marché aux Fleurs|h|4|49|91 quai des États-Unis|06300||1i8|23l
-Hôtel Locarno|h|3|48|4 avenue des Baumettes|06000||1i2|1xx
-Résidence Goldstar Resort & Suites Nice|rt|4|48|45 rue Maréchal Joffre|06000||1ix|20d
-Best Western Hôtel Roosevelt|h|4|47|16 rue du maréchal joffre|06000||1ja|21v
-Hôtel la Villa Nice Victor Hugo|h|3|47|19 bis Boulevard Victor Hugo|06000||1jd|21g
-Hôtel le Grimaldi|h|4|47|15 rue Grimaldi|06000||1jc|21k
+Best Western Hôtel Lakmi Nice|h|3|50|44 avenue Maréchal Foch|06000||1kb|227|
+Hôtel So'co|h|3|50|27 Avenue Thiers|06000||1kc|202|
+Hôtel Mercure Nice Marché aux Fleurs|h|4|49|91 quai des États-Unis|06300||1i8|23l|
+Hôtel Locarno|h|3|48|4 avenue des Baumettes|06000||1i2|1xx|
+Résidence Goldstar Resort & Suites Nice|rt|4|48|45 rue Maréchal Joffre|06000||1ix|20d|
+Best Western Hôtel Roosevelt|h|4|47|16 rue du maréchal joffre|06000||1ja|21v|
+Hôtel la Villa Nice Victor Hugo|h|3|47|19 bis Boulevard Victor Hugo|06000||1jd|21g|
+Hôtel le Grimaldi|h|4|47|15 rue Grimaldi|06000||1jc|21k|
 Hôtel la Malmaison|h|4|46|48 boulevard Victor Hugo|06000||1j5|20a
-Hôtel la Villa Nice Promenade|h|4|46|11 rue Saint-Philippe|06000||1i5|1yx
+Hôtel la Villa Nice Promenade|h|4|46|11 rue Saint-Philippe|06000||1i5|1yx|
 Hôtel Trocadero|h|2|46|7 rue de Belgique|06000||1ks|21c
-Hôtel Villa Bougainville|h|4|46|29 Avenue Thiers|06000||1kc|200
-Hôtel l'Oasis|h|3|45|23 rue Gounod|06000||1jt|20e
-Hôtel 64|h|4|44|64 avenue Jean Médecin|06000||1l0|21o
+Hôtel Villa Bougainville|h|4|46|29 Avenue Thiers|06000||1kc|200|
+Hôtel l'Oasis|h|3|45|23 rue Gounod|06000||1jt|20e|
+Hôtel 64|h|4|44|64 avenue Jean Médecin|06000||1l0|21o|
 Hôtel Bristol|h|3|43|22 rue Paganini|06300||1jd|26l
-Hôtel d'Ostende|h|2|43|3 rue Alsace Lorraine|06000||1kp|21n
-Hôtel Helvétique|h|3|43|47 rue des Postes|06000||1jc|235
-Hôtel Nap|h|3|43|44 Rue Pastorelli|06000||1jk|22p
-Hôtel Palais Ségurane|h|4|43|22 RUE CATHERINE SEGURANE|06300||1j9|269
+Hôtel d'Ostende|h|2|43|3 rue Alsace Lorraine|06000||1kp|21n|
+Hôtel Helvétique|h|3|43|47 rue des Postes|06000||1jc|235|
+Hôtel Nap|h|3|43|44 Rue Pastorelli|06000||1jk|22p|
+Hôtel Palais Ségurane|h|4|43|22 RUE CATHERINE SEGURANE|06300||1j9|269|
 Hôtel Excelsior Nice|h|4|42|19 AVENUE DURANTE|06000||1ki|20w
-Hôtel Relais Acropolis|h|3|42|20 boulevard Risso|06300||1l4|26e
-Best Western Plus Nice Cosy Hôtel|h|4|41|3 rue de Belgique|06000||1kt|21g
+Hôtel Relais Acropolis|h|3|42|20 boulevard Risso|06300||1l4|26e|
+Best Western Plus Nice Cosy Hôtel|h|4|41|3 rue de Belgique|06000||1kt|21g|
 Hôtel 66|h|4|41|6 rue de belgique|06000||1ku|21h
-Hôtel Nice Azur Riviera|h|4|40|19 rue Assalit|06000||1l7|227
-Crisol Mozart|h|4|39|9 AVENUE BAQUIS|06000||1jj|20u
+Hôtel Nice Azur Riviera|h|4|40|19 rue Assalit|06000||1l7|227|
+Crisol Mozart|h|4|39|9 AVENUE BAQUIS|06000||1jj|20u|
 Hôtel Posidonia|h|4|38|49 Rue de l'Hôtel des Postes|06000||1jb|232
 Hôtel Suisse|h|4|38|15 Quai Rauba Capeu|06300||1hx|25k
-Hôtel Villa Otero|h|4|38|58 rue Hérold|06000||1k8|1zz
-Hôtel Villa Victoria|h|4|38|33 boulevard Victor Hugo|06000||1j7|20p
-Résidence The Jay|rt|4|38|21 rue Meyerbees|06000||1iq|20c
+Hôtel Villa Otero|h|4|38|58 rue Hérold|06000||1k8|1zz|
+Hôtel Villa Victoria|h|4|38|33 boulevard Victor Hugo|06000||1j7|20p|
+Résidence The Jay|rt|4|38|21 rue Meyerbees|06000||1iq|20c|
 The Jay Hôtel|h|4|38|21 rue Meyerbeer|06000||1iq|20c
-Hôtel Esprit d'Azur|h|3|37|4 rue Barberis|06300||1l0|26m
+Hôtel Esprit d'Azur|h|3|37|4 rue Barberis|06300||1l0|26m|
 Hôtel Igesa Furtado Heine|h|1|36|121 RUE DE FRANCE|06000||1hv|1y3
-Hôtel Paganini|h|3|36|20 rue Alsace Lorraine|06000||1km|211
-Hôtel Riviera Collection|h|4|36|36 rue Rossini|06000||1jr|1zz
-Hôtel Alba|h|4|35|41 AVENUE JEAN MEDECIN|06000||1kn|21t
-Hôtel Ambassador|h|4|35|8 avenue de Suède|06000||1ik|21x
-Hôtel Gounod|h|4|35|3 RUE GOUNOD|06000||1jb|209
-Hôtel le Seize|h|3|34|16 rue chauvain|06000||1jc|23a
-Hôtel Amaryllis|h|3|33|5 rue Alsace Lorraine|06000||1ko|21m
-Esatitude Hôtel|h|3|31|3 rue de Roquebillière|06300||1ns|28f
-Hôtel Aria|h|3|30|15 avenue Auber|06000||1jt|20n
-Hôtel de France|h|3|30|58 rue de France|06000||1ib|1zm
-Hôtel Saint Georges|h|4|30|7 avenue Georges Clémenceau|06000||1k5|21q
-Hôtel de la Fontaine|h|3|29|49 rue de France|06000||1ie|20d
+Hôtel Paganini|h|3|36|20 rue Alsace Lorraine|06000||1km|211|
+Hôtel Riviera Collection|h|4|36|36 rue Rossini|06000||1jr|1zz|
+Hôtel Alba|h|4|35|41 AVENUE JEAN MEDECIN|06000||1kn|21t|
+Hôtel Ambassador|h|4|35|8 avenue de Suède|06000||1ik|21x|
+Hôtel Gounod|h|4|35|3 RUE GOUNOD|06000||1jb|209|
+Hôtel le Seize|h|3|34|16 rue chauvain|06000||1jc|23a|
+Hôtel Amaryllis|h|3|33|5 rue Alsace Lorraine|06000||1ko|21m|
+Esatitude Hôtel|h|3|31|3 rue de Roquebillière|06300||1ns|28f|
+Hôtel Aria|h|3|30|15 avenue Auber|06000||1jt|20n|
+Hôtel de France|h|3|30|58 rue de France|06000||1ib|1zm|
+Hôtel Saint Georges|h|4|30|7 avenue Georges Clémenceau|06000||1k5|21q|
+Hôtel de la Fontaine|h|3|29|49 rue de France|06000||1ie|20d|
 Hôtel l'Alcove|h|3|28|12 RUE ANDRIOLI|06000||1if|1yk
-Hôtel Carlton|h|3|27|26 boulevard Victor Hugo|06000||1jc|216
+Hôtel Carlton|h|3|27|26 boulevard Victor Hugo|06000||1jc|216|
 Hôtel du Centre|h|2|27|2 rue de suisse|06300|||
 Hôtel Lépante|h|2|27|6 rue de Lépante|06000||1kh|236
-Hôtel Palais Saleya|h|4|26|21 rue du marché|06300||1iu|24c
-Auberge Hi Nice - les Camélias|ac||25|3 rue Spitaliéri|06000||1k4|22u
-Hôtel des Dames|h|1|25|10 rue barberis|06300||1ky|26q
-Hôtel le Petit Palais Nice|h|4|25|17 AVENUE EMILE BIECKERT|06000||1l5|24b
-Hôtel Villa Rivoli|h|3|24|10 rue de Rivoli|06000||1ip|1zv
-Hôtel le Meurice|h|3|23|14 avenue de Suède|06000||1il|21s
-Hôtel Maison Durante|h|4|23|16 avenue Durante|06000||1ki|20x
-Hôtel Parisien|h|3|22|10 rue Vernier|06000||1ll|20p
-Hôtel Nice Côte d'Azur|h|4|20|18 avenue Durante|06000||1ki|20x
-Aparthotel Ammi Nice Lafayette|h|3|19|32 RUE HOTEL DES POSTES|06000||1jd|234
-Hôtel les Cigales|h|3|19|16 Rue Dalpozzo|06000||1iv|20o
+Hôtel Palais Saleya|h|4|26|21 rue du marché|06300||1iu|24c|
+Auberge Hi Nice - les Camélias|ac||25|3 rue Spitaliéri|06000||1k4|22u|
+Hôtel des Dames|h|1|25|10 rue barberis|06300||1ky|26q|
+Hôtel le Petit Palais Nice|h|4|25|17 AVENUE EMILE BIECKERT|06000||1l5|24b|
+Hôtel Villa Rivoli|h|3|24|10 rue de Rivoli|06000||1ip|1zv|
+Hôtel le Meurice|h|3|23|14 avenue de Suède|06000||1il|21s|
+Hôtel Maison Durante|h|4|23|16 avenue Durante|06000||1ki|20x|
+Hôtel Parisien|h|3|22|10 rue Vernier|06000||1ll|20p|
+Hôtel Nice Côte d'Azur|h|4|20|18 avenue Durante|06000||1ki|20x|
+Aparthotel Ammi Nice Lafayette|h|3|19|32 RUE HOTEL DES POSTES|06000||1jd|234|
+Hôtel les Cigales|h|3|19|16 Rue Dalpozzo|06000||1iv|20o|
 Residence Hoteliere Aston la Scala|rt|4|17|2 rue chauvain|06000||1j1|23g
 Residence Lamartine|rt|4|17|34 Rue Lamartine|06000||1kr|22d
-Palm Hotel|h|3|16|8 b rue Maccarani|06000||1j1|21i
+Palm Hotel|h|3|16|8 b rue Maccarani|06000||1j1|21i|
 Hôtel Flots d'Azur|h|3|14|101 promenade des anglais|06300|||
-Hôtel Naomi Nice|h|3|12|39 rue de l'Hôtel des Postes|06000||1jf|23e
-Hôtel Solara|h|2|12|7 rue de france|06000||1il|21g
-Arome Hôtel Nice|h|3|11|65 rue de la Buffa|06000||1ih|1zb
+Hôtel Naomi Nice|h|3|12|39 rue de l'Hôtel des Postes|06000||1jf|23e|
+Hôtel Solara|h|2|12|7 rue de france|06000||1il|21g|
+Arome Hôtel Nice|h|3|11|65 rue de la Buffa|06000||1ih|1zb|
 Hôtel le Panoramic|h|2|11|107 boulevard Bischoffsheim|06300||1o4|2al
-Hôtel Villa Rose|h|3|11|43 Avenue Bellevue|06100||1nl|1zq
-Hôtel Ammi Vieux Nice|h|3|10|10 boulevard Jean Jaurès|06300||1j5|24w
+Hôtel Villa Rose|h|3|11|43 Avenue Bellevue|06100||1nl|1zq|
+Hôtel Ammi Vieux Nice|h|3|10|10 boulevard Jean Jaurès|06300||1j5|24w|
 Hôtel Villa Eden|h|2|10|99 bis promenade des Anglais|06000||1jr|25b
-Hôtel Danemark|h|2|9|3 bis avenue des Baumettes|06000||1i0|1xp
-Nice Garden Hôtel|h|3|9|11 Rue du Congrès|06000||1iv|210
-Hôtel Villa Victorine|h|2|8|11 RUE DU DOCTEUR émile roux|06200||1cw|1qn
-Hôtel Victor Hugo Nice|h|2|7|59 Boulevard Victor Hugo|06000||1iy|1zn
-Hôtel Villa les Cygnes|h|3|6|6 avenue Château de la Tour|06000||1i9|1x7
+Hôtel Danemark|h|2|9|3 bis avenue des Baumettes|06000||1i0|1xp|
+Nice Garden Hôtel|h|3|9|11 Rue du Congrès|06000||1iv|210|
+Hôtel Villa Victorine|h|2|8|11 RUE DU DOCTEUR émile roux|06200||1cw|1qn|
+Hôtel Victor Hugo Nice|h|2|7|59 Boulevard Victor Hugo|06000||1iy|1zn|
+Hôtel Villa les Cygnes|h|3|6|6 avenue Château de la Tour|06000||1i9|1x7|
 Hyatt Regency|h|5|341||06200||1i7|212|o
 La Villa Léonie|h||14|Avenue Gustavin 1|06300||1il|28p|o
 Albert Ier|h|4|||06000||1ie|22t|o
@@ -193,7 +194,7 @@ Meublé Alp'Azur|h||||06100||1mz|20x|o
 Meyerbeer|ah||||06000||1ij|20e|o
 Nemea|h|4|||06200||1bd|1pv|o
 Nice Etoile|h|2||Rue Biscarra 14|06000||1kd|22s|o
-Novotel|h||||06000||1lr|26e|o
+Novotel|h|4|||06000||1lr|26e|o
 Palais Niçois|h||||06000||1iu|1xg|o
 Pastoral|h|||Rue Assalit 27|06000||1l2|21v|o
 Petit Louvre|h|||Rue Emma et Philippe Tiranty 10 bis|06000||1kh|22e|o
@@ -218,3 +219,36 @@ Chez Tante Jeanne|ap|||Chemin du Petit Pessicart 67|06100||1p8|1us|mo
 Hôtel (nom non renseigné)|h||||06000||1k3|20v|mo
 Lido|ap||||06000||1i8|1zn|mo
 Odalys city - Palais Rossini|ap||||06000||1jq|1z4|mo
+Hôtel Novotel Nice Arénas Aéroport|h|4||455 Promenade des Anglais|06200||1aj|1nf||dt
+Hôtel Ibis Budget Nice Aéroport Promenade des Anglais|h|2||455 Promenade des Anglais|06200||1aj|1nf||dt
+Villa Carnélia|h|4||19 avenue Durante|06000||1ki|20v||dt
+Alcove Hôtel Nice|h|3||12 rue Andrioli|06000||1ig|1yk||dt
+Hôtel Suisse|h|4||Promenade des Anglais 15 quai Rauba Capeu|06300||1hq|25t||dt
+Hôtel Ibis Nice Aéroport|h|3||359 Promenade des Anglais|06200||1du|1ry||dt
+Hôtel Albert 1er|h|4||4 avenue Max Gallo|06300||1ie|22t||dt
+Hôtel Le Florence|h|3||3 rue Paul Déroulède|06000||1ki|21z||dt
+Hôtel Ibis Budget Nice Palais Nikaia|h|2||8 avenue Pierre Isnard|06200||1e3|1jg||dt
+Hôtel Servotel Saint-Vincent|h|4||30 avenue Auguste Vérola|06200||1mj|1hg||dt
+Hôtel du Centre|h|2||2 rue de Suisse|06000||1kf|21h||dt
+Hôtel Boréal|h|3||9 rue Paul Déroulède|06000||1js|221||dt
+Hôtel Le Méridien Nice|h|4||1 Promenade des Anglais|06000||1i7|21v||dt
+Hôtel de Berne|h|2||1 avenue Thiers|06000||1kk|20h||dt
+Hôtel Novotel Suites Nice Aéroport|h|4||125 boulevard René Cassin|06200||1ar|1mk||dt
+Hôtel Le Negresco|h|5||37 Promenade des Anglais|06000||1i0|1zp||dt
+Easy Hôtel Nice Centre|h|2||38 rue Barbéris|06300||1kp|27h||dt
+Hôtel La Pérouse|h|4||11 quai Rauba Capeu|06300||1hq|25r||dt
+Hôtel Palais de la Méditerranée|h|5||13 Promenade des Anglais|06000||1i5|215||dt
+Hôtel NH Nice|h|4||2-4 Parvis de l'Europe|06300||1lr|26l||dt
+Hôtel Flots d'Azur|h|3||101 Promenade des Anglais|06000||1h4|1wm||dt
+Hôtel Le Saint-Paul|h|3||29 boulevard Franck Pilatte|06300||1hv|28b||dt
+Radisson Blu Hotel Nice|h|4||223 Promenade des Anglais|06200||1et|1sw||dt
+Hôtel Ibis Styles Nice Aéroport Arénas|h|3||127 boulevard René Cassin|06200||1ar|1mk||dt
+Le Panoramic Boutique Hôtel|h|2||107 boulevard Bischoffsheim|06300||1oo|2aq||dt
+Hôtel Nice Riviera Suites|h|4||373 Promenade des Anglais|06200||1cw|1rf||dt
+La Collection Hôtels 3A|h|4||107 Quai des Etats-Unis|06300||1i8|230||dt
+L'Or dans la Mer 3|mh|||9 avenue de Carras|06100||1pg|22j||dt
+Résidence Appart'City Nice Acropolis|vv|||18 bis route de Turin|06300||1pp|28g||dt
+Maison Lamartine|vv|||34 rue Lamartine|06000||1kq|22e||dt
+Résidence Hôtelière Aston La Scala|vv|||2 Rue Chauvin|06000||1io|21l||dt
+Quality Aparthotel Nice|vv|||25 Boulevard de l'Armée des Alpes|06300||1lq|29a||dt
+Appart’Hotel Nemea Nice Sunset|vv|||3 rue Maurice Mignon|06000||1m3|1zi||dt

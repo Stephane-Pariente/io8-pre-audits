@@ -1,12 +1,19 @@
 @f58303|46.9|3.0|fr|Varennes-Vauzelles
-Hôtel Première Classe Nevers Varennes Vauzelles|h|2|69|19 rue Gay Lussac|58640||yb|15l
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Nevers Varennes Vauzelles|h|2|69|19 rue Gay Lussac|58640||yb|15l|
 Hôtel ibis Budget Nevers Varennes-Vauzelles|h|2|68|Rue du Bengy|58640||10t|14b
 Kyriad Eco Nevers Nord - Varennes Vauzelles|h|2|64|10 IMPASSE ANDRE MARIE AMPERE|58640||vq|166
-Europe Hôtel|h|2|50|8 Impasse André Marie Ampère|58640||vu|165
+Europe Hôtel|h|2|50|8 Impasse André Marie Ampère|58640||vu|165|
 Hôtel Campanile Nevers Nord Varennes-Vauzelles|h|2|46|6 Rue Louise Michel|58640||w6|15w
 Hôtel Astréa|h|2|44|23/25 boulevard Camille Dagonneau|58640||u9|167
 Brit Hôtel Magdalena Nevers|h|3|38|Rue Paul Eluard|58640||ub|171
-Hôtel la Croix de Vernuche|h|3|12|9 rue Voltaire|58640||11u|12y
+Hôtel la Croix de Vernuche|h|3|12|9 rue Voltaire|58640||11u|12y|
 Hôtel Boreve|h|2|33|Rue Louise Michel 8|58640||w3|160|o
 Château de la Rocherie|h||12|La Rocherie|58640||12g|136|o
 Hôtel balladins Nevers Nord|h|||Rue Jean Henri Fabre 12|58640||15a|zi|o
+Ibis Budget Nevers Varennes-Vauzelles|h|2||La Garcière RN7|58640||10j|13x||dt
+Contact Hôtel Astréa Nevers Nord|h|2||23 25 Bd Camille Dagonneau|58640||u5|15v||dt
+Hôtel Campanile|h|2||6 Rue Louise Michel|58640||w3|16r||dt
+Brit Hôtel Magdaléna|h|3||1 Rue Paul Eluard|58640||uc|16g||dt
+Kyriad Direct|h|2||10 Impasse André-Marie Ampère|58640||vo|167||dt
+Château du Four de Vaux|mh|||65 Rue Daniel Bollon|58640||wr|10x||dt

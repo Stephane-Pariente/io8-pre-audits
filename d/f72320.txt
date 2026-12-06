@@ -1,10 +1,11 @@
 @f72320|47.9|0.0|fr|Saint-Saturnin
-Hôtel B&B le Mans Nord 2|h|2|72|8 rue Joseph Caillaux|72650||161|1a3
-B&B Hôtel le Mans Nord 1|h|2|69|3 rue Joseph Caillaux|72650||16e|19x
-Hôtel F1 le Mans Nord|h|1|64|Lotissement le grand tertre 7 rue Joseph Caillaux|72650||16c|19z
-Ace Hôtel le Mans Nord|h|3|63|2 rue Louis Chappée|72650||16m|1a2
-Hôtel The Originals City Alizéa le Mans Nord|h|3|50|Rue Lucien Chaserant|72650||16x|1a1
-Brit Hôtel les Evens|h|3|48|8 Rue Louis Chappee|72650||16j|1ag
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel B&B le Mans Nord 2|h|2|72|8 rue Joseph Caillaux|72650||161|1a3|
+B&B Hôtel le Mans Nord 1|h|2|69|3 rue Joseph Caillaux|72650||16e|19x|
+Hôtel F1 le Mans Nord|h|1|64|Lotissement le grand tertre 7 rue Joseph Caillaux|72650||16c|19z|
+Ace Hôtel le Mans Nord|h|3|63|2 rue Louis Chappée|72650||16m|1a2|
+Hôtel The Originals City Alizéa le Mans Nord|h|3|50|Rue Lucien Chaserant|72650||16x|1a1|
+Brit Hôtel les Evens|h|3|48|8 Rue Louis Chappee|72650||16j|1ag|
 Fasthôtel le Mans|h|2|40|Rue Louis Chappée|72650||16h|1ab
 Hôtel Quick Palace le Mans|h|1|32|ZAC des Grues Rouges|72650||16j|19j
 Hôtel Domaine de Châtenay les 4 Continents|h|3|12|Domaine de Châtenay|72650|||
@@ -12,3 +13,7 @@ B&B Hôtel|h|||Rue Joseph Caillaux|72650||16f|19t|o
 B&B Hôtel|h|||Rue Joseph Caillaux 8|72650||166|1a3|o
 Fast Hôtel|h|||Rue Louis Chappée|72650||16q|1aa|o
 hotelF1|h|1||Rue Joseph Caillaux|72650||165|19u|o
+Quick Palace|h|1||ZAC Les Grues Rouges 5 Rue Joseph Caillaux|72650||166|19u||dt
+Fasthotel|h|1||ZAC Les Portes de l'Océane 4 Rue Louis Chappée|72650||16p|1a8||dt
+Domaine de Chatenay|h|3||97 Route du Mans Domaine de Chatenay|72650||16v|165||dt
+Villa My|mh|||1 Impasse des Chanoines|72650||19f|1b1||dt

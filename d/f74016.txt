@@ -1,8 +1,10 @@
 @f74016|46.0|6.0|fr|Archamps
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Capucine|rt|3|105|211 Avenue Marie Curie|74160||12w|xs
-Hôtel ibis Budget Archamps Porte de Genève|h|2|90|230 route de Collonges|74160||12w|10d
-Hôtel ibis Archamps Porte de Genève|h|3|84|23 rue Ada Byron|74160||11y|xq
+Hôtel ibis Budget Archamps Porte de Genève|h|2|90|230 route de Collonges|74160||12w|10d|
+Hôtel ibis Archamps Porte de Genève|h|3|84|23 rue Ada Byron|74160||11y|xq|
 Best Western|h|3|||74160||11z|yh|o
 Buffalo Hotel|h||||74160||135|10p|o
 Logitop|h||||74160||12u|xn|o
 Résidence Ecla Genève|h|||Rue des Frères Lumière 112|74160||12p|xl|o
+Capucine Appart Hôtel|vv|||ArchParc 211, Marie Sklodowska Curie Avenue|74160||12t|xr||dt

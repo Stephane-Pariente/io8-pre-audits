@@ -1,17 +1,18 @@
 @f76254|49.6|0.1|fr|Étretat
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Dormy House|h|4|61|Route du Havre|76790||t2|ry
-Hotel la Villa 10|h|3|29|10/16 et 18 Avenue de Verdun|76790||tw|tu
-Hôtel des Falaises|h|1|25|1 boulevard du Président René Coty|76790||u2|ss
-Hôtel Domaine Saint Clair|h|4|25|Chemin de Saint Clair|76790||tm|v9
+Hotel la Villa 10|h|3|29|10/16 et 18 Avenue de Verdun|76790||tw|tu|
+Hôtel des Falaises|h|1|25|1 boulevard du Président René Coty|76790||u2|ss|
+Hôtel Domaine Saint Clair|h|4|25|Chemin de Saint Clair|76790||tm|v9|
 Hôtel la Résidence|h|1|19|4 boulevard du Président René Coty|76790||u5|sr
-Hôtel le Rayon Vert|h|3|18|1 rue du général Leclerc|76790||u2|sf
-Hôtel d'Angleterre|h|1|14|35 avenue George V|76790||th|sr
+Hôtel le Rayon Vert|h|3|18|1 rue du général Leclerc|76790||u2|sf|
+Hôtel d'Angleterre|h|1|14|35 avenue George V|76790||th|sr|
 Détective Hôtel|h|1|13|6 Avenue George V|76790||to|t6
 Chante Brise|mh|||Avenue Damilaville 9|76790||um|tc|o
 Hôtel l'Escale|h|2|||76790||tz|sy|o
 Jardin Gorbeau|mh|||Rue Adolphe Boissaye 27|76790||u0|se|o
 L'Aiguille Creuse|h|||Place du Général de Gaulle|76790||tu|sc|o
-La Résidence|h||||76790||u2|sv|o
+La Résidence|h|1|||76790||u2|sv|o
 New Windsor|h||||76790||tn|t7|o
 Taverne des Deux Augustins|h|||Place Maréchal Foch|76790||u1|sz|o
 Villa les Soliers|mh|||Rue Notre-Dame 6|76790||u0|u7|o
@@ -19,3 +20,16 @@ Camping Municipal d'Étretat|cp|3||69 rue Guy de Maupassant|76790||ry|w2|m
 Le castel de la terrasse|ch|||Rue Jean Baptiste Cochin 1|76790||t7|st|mo
 Les Charmettes|ch||||76790||ud|un|mo
 Les Roches Blanches|ch||||76790||uj|sw|mo
+Hôtel Restaurant Dormy House|h|4||Route du Havre|76790||rt|rz||dt
+Restaurant Dormy House|h|||Route du Havre|76790||tq|tc||dt
+Bar du Dormy House|h|||Route du Havre|76790||th|s6||dt
+Le Bistrot du Dormy|h|||Route du Havre|76790||rt|rz||dt
+Villa Eliane|mh|||12 Rue Jacques Offenbach Parking 33 rue Guy de Maupassant|76790||t8|vb||dt
+Chambres d'hôtes Villa Maurice|mh|||15 rue Alphonse Karr|76790||tp|st||dt
+La Petite Salamandre|mh|||SARL Les Blancs Galets 3 boulevard René Coty|76790||u3|sr||dt
+Le Donjon - Restaurant Gastronomique|h|||Chemin de Saint-Clair|76790||tl|v6||dt
+Chambre Mauve|mh|||24 avenue de Verdun|76790||tv|tx||dt
+Sherwood|mh|||9, Rue Offenbach|76790||t3|vk||dt
+Restaurant du Perrey|h|||Rue du Général Leclerc Le Front de Mer|76790||u2|sg||dt
+Le Clos Monet|mh|||4 Rue Prosper Brindejont|76790||ts|t7||dt
+Chambres d'hôtes Les Tilleuls - Etretat|mh|||45 Rue Isabey|76790||tk|t7||dt

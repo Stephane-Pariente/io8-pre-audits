@@ -1,13 +1,16 @@
 @f83129|42.9|5.6|fr|Six-Fours-les-Plages
-Résidence Zenitude Toulon Six Fours les Plages|rt|3|100|Boulevard de Lery|83140||1n3|1wq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Zenitude Toulon Six Fours les Plages|rt|3|100|Boulevard de Lery|83140||1n3|1wq|
 Résidence les Terrasses des Embiez|rt|4|94|263 Avenue du Mail, Lieu-dit Le Brusc|83140||1cn|1l0
 Hôtel Hélios|h|4|61|Île des Embiez|83140||1e8|1ee
-Résidence Garden & City Six Fours|rt|3|61|398 chemin de Repentance|83140||1hh|1oe
+Résidence Garden & City Six Fours|rt|3|61|398 chemin de Repentance|83140||1hh|1oe|
 Hôtel Campanile Toulon la Seyne sur Mer Sanary|h|3|53|Chemin de la Capellane|83140||1pg|1x2
-Hôtel Bel Azur|h|2|23|242 promenade du Général de Gaulle|83140||1mf|1n4
+Hôtel Bel Azur|h|2|23|242 promenade du Général de Gaulle|83140||1mf|1n4|
 Camping Mer et Montagne|cp|3||373 Rue de Mirondin|83140||1es|1tv|m
 Camping Orly d'Azur|cp|3||136 chemin de pépiole|83140||1nx|1u9|m
 Camping Saint Jean|cp|4||1155 avenue de la collégiale|83140||1kk|1xl|m
 Camping la Pinède|cp|3||2133 chemin de la fôret|83140||1bx|1qd|m
 Camping le Rayolet|cp|3||147 chemin du Plan de la Mer|83140||1gq|1ol|m
 Camping les Playes|cp|4||419 rue Grand|83140||1n5|1ry|m
+Hôtel Hélios|h|4||Île des Embiez|83140||1dy|1e9||dt
+C.C.A.S. Martin Zédé (réservé aux adhérents)|vv|||Corniche des Iles Paul Ricard Le Brusc|83140||1ce|1if||dt

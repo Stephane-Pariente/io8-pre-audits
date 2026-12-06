@@ -1,2 +1,14 @@
 @f12098|44.4|2.5|fr|Estaing
-Auberge Saint-Fleuret|h|2|14|19 rue François d'Estaing|12190||16x|1bs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge Saint-Fleuret|h|2|14|19 rue François d'Estaing|12190||16x|1bs|
+Gîte d'étape Saint-Christophe|ac|||5, rue Saint Fleuret|12190||16t|1bp||dt
+Lou Bellut|mh|||5, rue François d'Estaing|12190||16q|1bs||dt
+Gîte d'étape communal d'Estaing|ac|||10 Place du Foirail|12190||17p|1bg||dt
+Gîte d'étape L'Oustal Del Camin|ac|||31, rue François d'Estaing|12190||173|1bp||dt
+Gîte d'étape Les Pieds dans l'Olt|ac|||1, route d'Espalion|12190||16l|1cd||dt
+Chez Jeannot|mh|||Le Pont d'Estaing Les Chenevières|12190||164|1bk||dt
+Camping municipal la Chantellerie|cp|||La Chantellerie|12190||196|1dh||dt
+Camping La Cavalerie|cp|||L'Ouradou 130 rte D'Entraygues|12190||19t|199||dt
+B&B Manoir de La Fabrègues|mh|||180 route des vignes Lieu-dit La Fabrègues|12190||14a|1i8||dt
+Hospitalité Saint Bernard d'Olt|ac|||8, rue du collège|12190||173|1bv||dt
+Gîte Chez Fred|ac|||2 et 4 rue Basse|12190||16n|1bw||dt

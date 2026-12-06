@@ -1,4 +1,7 @@
 @f85006|46.6|-1.9|fr|Apremont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte de la Haie|ch||2||85220||18e|1bn|mo
 Camping les Charmes|cp|4||1 Les Lilas|85220||1dm|1a3|m
 Camping les Prairies du Lac|cp|4||Route de Maché|85220||17g|1c2|m
+Les Prairies du Lac|cp|4||23 route de Maché|85220||17i|1cm||dt
+Le Jardin secret|mh|||18 rue Georges Clémenceau|85220||15c|189||dt

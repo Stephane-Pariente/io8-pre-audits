@@ -1,5 +1,9 @@
 @f76114|49.4|0.3|fr|Bolbec
-Hôtel le Relais d'Étretat|h|3|41|1113 avenue du Maréchal Joffre|76210||1bw|1hk
-Hôtel le Carnot|h|2|10|10 place charles de gaulle|76210||1c3|1c2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais d'Étretat|h|3|41|1113 avenue du Maréchal Joffre|76210||1bw|1hk|
+Hôtel le Carnot|h|2|10|10 place charles de gaulle|76210||1c3|1c2|
 Le Fécamp|h||||76210||1bu|1b3|o
 Monique|ch||||76210||1d8|1cd|mo
+Sérénité Normande|mh|||4 Cour Ruffin|76210||1bv|1cb||dt
+La cocina|h|||1113 Avenue Maréchal Joffre|76210||1bx|1hg||dt
+Chez M. Calentier|mh|||45 Rue des Martyrs de la Résistance|76210||1c7|1du||dt

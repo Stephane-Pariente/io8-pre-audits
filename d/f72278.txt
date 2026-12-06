@@ -1,4 +1,5 @@
 @f72278|47.9|-0.4|fr|Saint-Denis-d'Orques
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Croissant|h||4|Avenue de la Libération 40|72350||zv|zi|o
 Ferme de la Coudraie|ch||||72350||100|14s|mo
 Ferme de la Poterie|ch||||72350||10g|165|mo
@@ -6,3 +7,8 @@ Grand Gite des Faucheries|ch|||8|72350||16n|z1|mo
 Gîte de Valifer|ch||||72350||10c|17s|mo
 La Ferme des Orques|ch||||72350||11o|zo|mo
 gîte de la Tournerie|ch||||72350||11e|19v|mo
+Gîtes de la Charnie : La Coudraie|ac|||La Coudraie|72350||104|14t||dt
+Gîtes de la Charnie : La ferme domaniale des Faucheries|ac|||Les Faucheries|72350||16h|zd||dt
+Gîtes de la Charnie : La Poterie|ac|||La Poterie|72350||109|15v||dt
+Gîtes de la Charnie : La Tournerie|ac|||Route de Valifer|72350||zf|151||dt
+Gîtes de la Charnie : Les Orques|ac|||Haute Trotterie|72350||11b|101||dt

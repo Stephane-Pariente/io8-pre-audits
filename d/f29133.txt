@@ -1,9 +1,14 @@
 @f29133|48.5|-3.8|fr|Locquirec
-Le Grand Hôtel des Bains|h|4|36|15 rue de l'église|29241||1hb|16w
-Hôtel du Port|h|3|6|5 place du port|29241||1h4|16h
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Grand Hôtel des Bains|h|4|36|15 rue de l'église|29241||1hb|16w|
+Hôtel du Port|h|3|6|5 place du port|29241||1h4|16h|
 Chambres d'hôtes de Bretagne|mh|||Route de Plestin 19|29241||1gj|15d|o
-Château de l'Île Blanche|h||||29241||1c3|17z|o
-L'Escale|mh|||Rue du Varcq 1a|29241||1e2|14a|o
+Château de l'Île Blanche|ap||||29241||1c3|17z|o
+L'Escale|ap|||Rue du Varcq 1a|29241||1e2|14a|o
 Ty Kreis|mh||||29241||1g4|119|o
 Camping Municipal du Fond de la Baie|cp|2||Route de Plestin|29241||1ey|152|m
 Camping le Rugunay|cp|2||Le rugunay|29241||1cw|150|m
+Camping Municipal du Fond de la Baie|cp|2||Route de Plestin|29241||1dq|152||dt
+Camping GCU les Sables Blancs|cp|1||Les Sables Blancs|29241||1h8|12y||dt
+Keric An Oll|mh|||4 Venelle de Pouldrein|29241||1hj|15b||dt
+Mme Angèle KERVELLEC|mh|||11 Rue Porz Ar Villiec|29241||1hj|15z||dt

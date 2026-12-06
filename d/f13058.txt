@@ -1,11 +1,16 @@
 @f13058|43.6|4.6|fr|Maussane-les-Alpilles
-Best Western Hôtel Aurélia|h|3|40|124 avenue de la Vallée des Baux|13520||wu|1n0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Best Western Hôtel Aurélia|h|3|40|124 avenue de la Vallée des Baux|13520||wu|1n0|
 Hôtel Te Originals Val Baussenc|h|3|25|122 avenue de la Vallée des Baux|13520||xn|1kp
-Hôtel Castillon des Baux|h|3|20|10 bis avenue de la Vallée des Baux|13520||xw|1j4
-Hôtel les Magnanarelles|h|3|18|104 avenue de la Vallée des Baux|13520||xf|1lm
+Hôtel Castillon des Baux|h|3|20|10 bis avenue de la Vallée des Baux|13520||xw|1j4|
+Hôtel les Magnanarelles|h|3|18|104 avenue de la Vallée des Baux|13520||xf|1lm|
 Hôtel Restaurant l'Oustaloun|h|3|7|Place de l'église|13520||y2|1kq
-Hôtel Val Baussenc|h||||13520||x1|1me|o
-Le Mas des Marguerites|h||||13520||wb|1jl|o
+Hôtel Val Baussenc|h|3|||13520||x1|1me|o
+Le Mas des Marguerites|mh||||13520||wb|1jl|o
 Logis Hotels Restaurants|h||||13520||xf|1lm|o
 Camping les Romarins|cp|3||Avenue des Alpilles|13520||xw|1lg|m
-Le Mas de mes Parents|ch|||Route du Destet|13520||xi|1sf|mo
+Le Mas de mes Parents|ch|3||Route du Destet|13520||xi|1sf|mo
+Camping Les Romarins|cp|3||Route De Saint Rémy de Provence|13520||xm|1m7||dt
+Hôtel L' Oustaloun|h|3||4 place joseph Laugier de Monblan|13520||xo|1l7||dt
+Merci Papa Merci Maman|mh|||17 Avenue De la Vallée des Baux|13520||xv|1jn||dt
+Domaine au Cœur des Alpilles|mh|||615 Route départementale 27|13520||u7|1jd||dt

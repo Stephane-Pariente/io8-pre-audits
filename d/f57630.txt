@@ -1,6 +1,9 @@
 @f57630|48.6|6.9|fr|Sarrebourg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Kyriad Prestige - Sarrebourg les Terrasses|h|4|50|ZAC les terrasses de la sarre|57400||x9|14o
-Hôtel ibis Styles Sarrebourg|h|3|48|15 chemin d'imling|57400||xi|12a
+Hôtel ibis Styles Sarrebourg|h|3|48|15 chemin d'imling|57400||xi|12a|
 Hôtel de France|h||||57400||11n|15j|o
 Mei|h|||Rue des Halles 6|57400||11e|15y|o
 Hameau de Gîtes|ch||||57400||xy|11d|mo
+Hôtel Kyriad Prestige - Sarrebourg Les Terrasses|h|4||Centre Commercial Les Terrasses Zac Les Terrasses|57400||ws|14h||dt
+Gîte de groupe Au Havre des Bois|ac|||36 route de Dolving|57400||146|129||dt

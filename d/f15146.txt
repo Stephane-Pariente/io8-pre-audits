@@ -1,3 +1,6 @@
 @f15146|44.8|2.5|fr|Pailherols
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel Auberge des Montagnes|h|3|10|Le bourg|15800||17y|1g2
 Hôtel Chez Marie|h|3|7|Le Clos des Gentianes|15800|||
+L'Auberge des Montagnes|h|3||Le bourg|15800||15t|1f3||dt
+Les Maisons de Montagne Chez Marie|h|3||Le bourg 14 Chemin de la Beauté|15800||16b|1fu||dt

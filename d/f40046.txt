@@ -1,20 +1,21 @@
 @f40046|44.2|-1.4|fr|Biscarrosse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Pierre & Vacances le Domaine de Gascogne|rt|3|92|Avenue de gascogne|40600||1v5|1i8
-Hôtel la Forestière|h|3|49|1300 avenue du Pyla|40600||1y1|18u
+Hôtel la Forestière|h|3|49|1300 avenue du Pyla|40600||1y1|18u|
 Résidence de Tourisme les Balcons de l'Océan|rt|3|45|178 boulevard des Sables|40600||1vl|14f
-Hôtel Atlantide|h|2|33|77 Place Marsan|40600||1if|1td
-Le Grand Hôtel de la Plage|h|4|32|2 Avenue de la Plage|40600||1vy|143
+Hôtel Atlantide|h|2|33|77 Place Marsan|40600||1if|1td|
+Le Grand Hôtel de la Plage|h|4|32|2 Avenue de la Plage|40600||1vy|143|
 Hôtel les Vagues|h|3|28|99 rue des iris|40600||1xn|16e
-Residence Plage Oceane|rt|3|28|123 RUE FREDERIC BASTIAT|40600||1xn|14w
-Hôtel le Relais|h|2|23|216 avenue du Maréchal Lyautey|40600||1hk|1tg
-Hôtel les Jardins de l'Océan|h|2|20|1068 avenue de la plage|40600||1v5|17j
-Hotel Saint Hubert|h|2|16|588 AVENUE PIERRE GEORGES LATEOCOERE|40600||1gs|1r1
-Hype Hôtel|h|3|14|40 Rue du lieutenant de vaisseau Paris|40600||1hj|1sa
-Hôtel Côte et Lac|h|2|14|15 rue des Parterres|40600||1rs|1qi
-Hôtel au Bon Landais|h|1|13|240 avenue Paul Doumer|40600||1wu|15i
+Residence Plage Oceane|rt|3|28|123 RUE FREDERIC BASTIAT|40600||1xn|14w|
+Hôtel le Relais|h|2|23|216 avenue du Maréchal Lyautey|40600||1hk|1tg|
+Hôtel les Jardins de l'Océan|h|2|20|1068 avenue de la plage|40600||1v5|17j|
+Hotel Saint Hubert|h|2|16|588 AVENUE PIERRE GEORGES LATEOCOERE|40600||1gs|1r1|
+Hype Hôtel|h|3|14|40 Rue du lieutenant de vaisseau Paris|40600||1hj|1sa|
+Hôtel Côte et Lac|h|2|14|15 rue des Parterres|40600||1rs|1qi|
+Hôtel au Bon Landais|h|1|13|240 avenue Paul Doumer|40600||1wu|15i|
 Hôtel la Ferme d'En Chon|h|2|12|346 CHEMIN EN CHON|40600||1sh|1vs
 Hôtel Restaurant la Caravelle|h|3|11|5314 route des Lacs|40600||1rn|1qf
-Hôtel Restaurant les Italiens|h|2|7|236 avenue de la République|40600||1jj|1tc
+Hôtel Restaurant les Italiens|h|2|7|236 avenue de la République|40600||1jj|1tc|
 La Caravelle|h|2|||40600||1uw|1lv|o
 Aire Naturelle Lafargue Duport|cp|||1674 chemin de Mayotte|40600||1t9|1xr|m
 Cabane de Fabre|ch||||40600||1qb|1mh|mo
@@ -44,3 +45,27 @@ Côte Ouest|ch|||Rue de la Gare 98|40600||1vh|14r|mo
 Résidence Le Domaine de Gascogne|ap|3|||40600||1wc|1it|mo
 Slow Village Biscarrosse Lac|vv|3||7141 route des Lacs, Port Maguide|40600||1rn|1qf|m
 Village de Vacances Vtf la Jaougue Soule|vv|3||370 rue de tit|40600||1zd|188|m
+Sandaya Maguide|cp|4||870 chemin de Maguide|40600||212|1k0||dt
+Adishatz Motel|h|2||346 chemin d'En Chon 346 chemin d'en chon|40600||1si|1vn||dt
+Camping Homair - Mayotte Vacances|cp|5||368 chemin des Roseaux|40600||1tq|1v0||dt
+Océan Plage Résidences-Atlantic Beach|vv|3||123 rue Frédéric Bastiat|40600||1xn|14v||dt
+Hôtel Les Vagues|h|3||99 rue des Iris|40600||1xn|16m||dt
+Résidence Les Roseaux|vv|2||Ispe 5505 route des Lacs|40600||1v4|1lq||dt
+Slow Village Biscarrosse Lac|vv|3||7141 route des lacs|40600||1z1|1j2||dt
+Chambres d'hôtes Au jardin|mh|||533 avenue de Mégnicat|40600||1hb|1wk||dt
+Résidence de tourisme Pierre & Vacances|vv|3||Avenue de Gascogne Le Domaine de Gascogne|40600||1wc|1it||dt
+Camping La Rive|cp|5||6523 route de Bordeaux|40600||20l|227||dt
+Village Vacances La Jaougue Soule|vv|3||370 rue du Tit|40600||1z8|18q||dt
+Lagrange Vacances Les balcons de l’Océan|vv|3||178 boulevard des Sables|40600||1x2|14p||dt
+Chambres d'hôtes Côte & Dune|mh|||675 avenue Gabriele d'Annunzio|40600||1yk|16d||dt
+Camping résidentiel Les Fontaines de Nava|cp|4||Navarrosse 540 Chemin de Bimbo|40600||1rk|1uq||dt
+Chambres d'hôtes Dunevoile|mh|||68 rue des Fougères|40600||1vl|17v||dt
+La Maison Bisca|ac|||188 rue des Ecureuils|40600||1v6|16n||dt
+La Boga Surf House|ah|||506 avenue de la plage|40600||1vo|15p||dt
+Via Bahia|mh|||15 impasse Peyjehan|40600||1w1|1jf||dt
+La Casa Del Costa Rica|mh|||281 Avenue du Pays de Buch|40600||1lc|1sf||dt
+Ecolodge 'Calme & Nature' avec piscine entre Lac-Plages Océanes-Golf - Couchage 2 personnes|mh|1||350 Avenue de la Novempopulanie|40600||1wu|1hs||dt
+Aire naturelle de camping Loriot|cp|||687 chemin de Goubern|40600||1tc|22c||dt
+Aire naturelle de camping Les Bruyères|cp|||3725 route de Bordeaux|40600||1sx|22o||dt
+Résidence Au Pitot|vv|||178 rue des Chasseurs|40600||1uu|164||dt
+Chambres d'hôtes Chryslandes|mh|||93 Allée du Roumen|40600||1lh|1w3||dt

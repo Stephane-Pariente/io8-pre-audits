@@ -1,13 +1,18 @@
 @f69072|45.7|4.6|fr|Dardilly
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Première Classe|h|2|177|8 avenue de la Porte de Lyon|69570||xt|196
 Brit Hôtel Confort Lyon Nord Dardilly|h|2|118|15 Chemin de Gargantua|69570||xa|17z
-B&B Hôtel Lyon Nord|h|4|107|Allée du Camping International|69570||xh|18n
+B&B Hôtel Lyon Nord|h|4|107|Allée du Camping International|69570||xh|18n|
 Résidence Westlodge Dardilly Lyon Nord|rt|3|88|11 chemin de Gargantua|69570||x4|183
 Hôtel ibis Lyon Nord|h|3|82|Allée du Camping International|69570||xh|18n
 Hotel Kyriad Direct Lyon Nord Dardilly|h|2|54|8 AVENUE DE LA PORTE DE LYON|69570||xt|196
-Hôtel Campanile Lyon Nord Dardilly|h|3|45|9 Chemin de Gargantua|69570||x9|180
+Hôtel Campanile Lyon Nord Dardilly|h|3|45|9 Chemin de Gargantua|69570||x9|180|
 Brit Hotel|h||||69570||wt|18a|o
 Formule 1|h||||69570||xk|18d|o
 Ibis|h||||69570||xb|195|o
 Les Cabanons|mh|||Allée du Vallon 25B|69570||ui|149|o
 Camping de Lyon|cp|4||Porte de Lyon|69570||xg|195|m
+Ibis Budget Lyon Dardilly|h|2||Autoroute A6 8 avenue de la Porte de Lyon|69570||xs|190||dt
+Hôtel Balladins|h|2||15 chemin Gargantua|69570||wr|187||dt
+Kyriad Direct Dardilly|h|2||8 avenue Porte de Lyon|69570||xp|18n||dt
+Première Classe Dardilly|h|2||8 Avenue De La Porte De Lyon|69570||xp|18n||dt

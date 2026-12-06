@@ -1,3 +1,7 @@
 @f57712|48.6|6.4|fr|Vic-sur-Seille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Château Mesny|mh||4|Avenue Mesny 8|57630||1e2|109|o
 Camping la Tuilerie|cp|4||La Tuilerie|57630||1d4|11j|m
+Camping de la zone de loisirs de la Tuilerie|cp|4||La Tuilerie|57630||1dd|12a||dt
+Tiny House - Flora|pr||||57630||1et|109||dt
+Tiny House - Cuesta|pr||||57630||1et|109||dt

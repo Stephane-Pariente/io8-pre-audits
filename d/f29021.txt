@@ -1,4 +1,5 @@
 @f29021|48.5|-4.5|fr|Plounéour-Brignogan-plages
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel de la Mer|h|4|31|Plage des chardons bleus|29890||1ct|1a8
 Ar reder mor|h||||29890||193|1by|o
 Hôtel de la Mer|h||||29890||1cx|190|o
@@ -6,3 +7,4 @@ Camping de la Côte des Légendes|cp|3||Rue Douar ar Pont|29890||1c2|1av|m
 Camping les Nymphéas|cp|2||Lieu-Dit Treberre|29890||191|1ah|m
 La Maison de la Baie|ch||||29890||15z|1f2|mo
 Slow Village Breizh Legendes|cp|3||Rue de Beg Kuleren|29890||173|1j7|m
+Villa ker Naod|mh|||17 rue Naot Hir Villa ker Naod|29890||1a3|1c1||dt

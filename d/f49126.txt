@@ -1,5 +1,6 @@
 @f49126|47.2|-1.4|fr|Orée d'Anjou
-Hôtel le Champalud|h|3|19|1 place Chanoine Bricard|49270||127|119
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Champalud|h|3|19|1 place Chanoine Bricard|49270||127|119|
 Lucriolla|mh||2|La Rivière 10|49270||12d|yd|o
 Chez Josiane|mh||1||49270||12t|140|o
 Le Mésangeau|mh||||49530||wo|1ls|o
@@ -7,3 +8,19 @@ Camping l'Orée des Boires|cp|2||Beauregret|49270||||m
 Camping les Babins|cp|2||Lieu-dit les Babins|49530||1a0|281|m
 Camping les Grenettes|cp|1||18 Rue d'Anjou|49270||p0|1le|m
 Gîte de la Guichetière|ch||||49530||160|28y|mo
+Château de la Turmelière|ac|||LIRÉ La Turmelière|49530||11u|1nv||dt
+Camping Les Grenettes|cp|1||LA VARENNE Les Grenettes|49270||vs|k5||dt
+Camping Orée des Boires|cp|2||DRAIN Beauregret|49530||12n|1hu||dt
+Gîte de groupes Frênes|ac|||LIRE Château de la Turmelière La Turmelière|49530||11u|1nv||dt
+Gîte de groupe Tilleuls|ac|||LIRE Château de la Turmelière La Turmelière|49530||11u|1nv||dt
+Chambres d'hôtes de la Colinière|mh|||CHAMPTOCEAUX Place des Piliers|49270||126|10r||dt
+Chambres d'hôtes Vignes et Loire|mh|||DRAIN 6 La Galoire|49530||12c|1cm||dt
+Chambre d'hôtes Domaine de la Charaudière|mh|||CHAMPTOCEAUX 2020, La Charaudière|49270||11f|175||dt
+Chambre d'hôtes Bed Loire|mh|||DRAIN 20 Les Brevets|49530||15p|1k0||dt
+Chambre d'hôte La Guichetière|mh|||BOUZILLE La Guichetière|49530||15t|28z||dt
+Chambre d'hôtes Les Cornillons|mh|||CHAMPTOCEAUX 13 Les Cornillons|49270||116|16f||dt
+Chambre d'hôtes Un brin nature|mh|||LA VARENNE 217 La Mercière|49270||w0|u1||dt
+Chambre d'hôtes des Reinières|mh|||BOUZILLE 196 Les Reinières|49530||14n|24n||dt
+Chambres d'hôtes Entre Loire et Vignobles|mh|||LIRE 11 Chemin des Poilânes|49530||12k|1ra||dt
+Chambres d'hôtes Le Griffon 1855|mh|||7010 Rue des Mauges SAINT LAURENT-DES-AUTELS|49270||ny|1mf||dt
+Le Jardin de Gobelyne|mh|||Drain N°1 le Carroil|49530||12f|1g4||dt

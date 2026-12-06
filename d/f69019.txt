@@ -1,5 +1,9 @@
 @f69019|46.0|4.6|fr|Belleville-en-Beaujolais
-Hôtel Château Pizay|h|4|61|443 route du Château|69220||129|s0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château Pizay|h|4|61|443 route du Château|69220||129|s0|
 Greethotel|h|3|49|219 rue des Près de la Cloche|69220||sk|15c
-Hôtel Charme en Beaujolais|h|3|40|2 avenue de verdun|69220||t8|15m
+Hôtel Charme en Beaujolais|h|3|40|2 avenue de verdun|69220||t8|15m|
 L'Ange Couronné|h|2|||69220||u8|15s|o
+Au Beaujolais St Jean|h|3||Saint-Jean-d'Ardières 35 rue du Parc Saint Jean|69220||w3|11e||dt
+Hôtel La route des vins|h|3||1 place de la Gare Belleville|69220||v8|101||dt
+Greet Hotel Belleville|h|3||Belleville Z.A. du Pré de la Cloche|69220||sm|159||dt

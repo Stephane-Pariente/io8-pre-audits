@@ -1,3 +1,7 @@
 @f86140|46.3|0.6|fr|Lussac-les-Châteaux
-Hôtel le Montespan|h|3|22|1 Avenue Ham sous Varsberg|86320||sh|w3
-Hôtel les Orangeries|h|3|15|12 avenue du docteur Dupont|86320||sp|y0
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Montespan|h|3|22|1 Avenue Ham sous Varsberg|86320||sh|w3|
+Hôtel les Orangeries|h|3|15|12 avenue du docteur Dupont|86320||sp|y0|
+Camping de Mauvillant|cp|||Route de Mauvillant|86320||qk|tf||dt
+Le Relais|h|||30 avenue du Recteur Pineau|86320||s2|z0||dt
+Le Castel|mh|||4 route de Saint Savin|86320||t2|wj||dt

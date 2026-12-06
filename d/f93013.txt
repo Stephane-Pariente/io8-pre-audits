@@ -1,5 +1,7 @@
 @f93013|48.8|2.3|fr|Le Bourget
-Hôtel Kyriad le Bourget Centre|h|3|118|134-136 Avenue de la division Leclerc|93350||12w|10c
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad le Bourget Centre|h|3|118|134-136 Avenue de la division Leclerc|93350||12w|10c|
 Hôtel Campanile le Bourget - Airport|h|4|86|69 avenue de l'Europe|93350||10v|zg
 Hôtel la Villa|h|3|34|20 Rue du Commandant Rolland|93350||113|zg
 Twenty Campus - Résidence Étudiante|h||||93350||10x|xs|o
+Campanile Le Bourget Airport|h|4||69 Avenue de l'Europe Zone Aéroportuaire|93350||194|15i||dt

@@ -1,4 +1,5 @@
 @f46256|44.3|1.5|fr|Saint-Cirq-Lapopie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge du Sombral|h||8|Place Sombral|46330||19p|1aw|o
 Gîte d'étape communal de la Fourdonne|mh||5||46330||19o|1b1|o
 A La Source|mh||||46330||1bo|16h|o
@@ -6,3 +7,9 @@ Maison Lapopie|mh||||46330||19n|1bc|o
 Camping de la Plage|cp|4||Porte roques|46330||1ar|1ef|m
 Camping de la Truffière|cp|3||Lieu dit Pradines|46330||159|1c2|m
 Le Gîte du Tourneur|ch||||46330||19p|1bu|mo
+Camping La Truffière|cp|3||66 route de Concots|46330||150|1d2||dt
+Chambre d'hôtes à la Ferme|mh|||Les Bories Basses|46330||11z|15f||dt
+Le Mas de Cantagrel|mh|||213, Mas de Cantagrel|46330||17y|13z||dt
+Gîte d'Étape de Saint-Cirq Lapopie|ac|||13 RUELLE DU BALAT|46330||19o|1ap||dt
+Le Mas de Laval|mh|||Lieu-dit Laval|46330||177|1hy||dt
+À La Source|mh|||Castan|46330||1bn|17v||dt

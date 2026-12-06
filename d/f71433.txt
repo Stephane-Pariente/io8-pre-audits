@@ -1,5 +1,7 @@
 @f71433|46.2|4.1|fr|Saint-Julien-de-Civry
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le thé au jardin|mh||4||71800||1a6|13i|o
 Château de Vaulx|mh|||Route des Vaulx de Chizeuil|71800||1dx|123|o
 Escale en Charolais Brionnais|mh||||71800||1ck|tw|o
-Le Petit Civry|ch||||71800||1ag|13c|mo
+Le Petit Civry|ch|3|||71800||1ag|13c|mo
+Le Thé au Jardin|mh|||Le petit Civry|71800||1aj|13c||dt

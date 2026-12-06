@@ -1,5 +1,6 @@
 @f68090|47.3|7.2|fr|Ferrette
-Hôtel Collin|h|2|9|4 rue du Château|68480||1hz|vq
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Collin|h|2|9|4 rue du Château|68480||1hz|vq|
 Gîtes de la Maison des Fontaines|mh||5|Place des Comtes 6|68480||1hf|wn|o
 La Maison des 5 Temps|mh||2|Rue Saint-Bernard 5|68480||1hg|wu|o
 A la croisée des chemins|ah|||Rue de Lucelle 12|68480||1gw|uv|o

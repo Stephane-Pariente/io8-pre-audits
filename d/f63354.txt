@@ -1,6 +1,8 @@
 @f63354|45.9|2.7|fr|Saint-Gervais-d'Auvergne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le relais d'Auvergne|h||7||63390||zk|y1|o
 Hôtel du Commerce|h||||63390||zx|xb|o
 Camping de l'Étang Philippe|cp|3||Mazières|63390||136|wy|m
 Les Cabanes des Combrailles|ch||||63390||xv|12e|mo
 Maison d'hôtes (nom non renseigné)|mh||||63390||108|vt|mo
+Camping de l'Étang Philippe|cp|3||Mazières Camping de l'Etang Philippe|63390||11p|we||dt

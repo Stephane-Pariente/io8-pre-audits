@@ -1,6 +1,8 @@
 @f04203|44.2|6.2|fr|Selonnet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Relais de la Forge|h|3|14|46 route de la boulangère|04140||1bg|va
 Hôtel Chez le Poète|h|2|11|Le Village|04140|||
 Hôtel-Restaurant Le Blanchon|h|2|26|Station de chabanon|04140||14t|qp|o
-Les Blanches Provencales|h|3|||04140||14t|qd|o
+Les Blanches Provencales|vv|3|||04140||14t|qd|o
 Camping Gcu Selonnet|cp|1||Le bourg|04140||||m
+Hôtel-Restaurant Chez Le Poète**|h|2||98 place du Champ de Foire|04140||1bm|v1||dt

@@ -1,4 +1,7 @@
 @f70296|47.3|6.1|fr|Larians-et-Munans
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte du Minervois|mh||||70230||x1|10y|o
-Gîte du Perron|mh||||70230||x3|10u|o
-Gîtes du Bois d'aux Vignes|mh||||70230||wx|112|o
+Gîte du Perron|ap||||70230||x3|10u|o
+Gîtes du Bois d'aux Vignes|ap||||70230||wx|112|o
+Gite du Bois d'aux Vignes|ac|||1 rue Sully prudhomme|70230||w3|11x||dt
+Gite d'étape le Perron|ac|||1 rue de Sully prudhomme|70230||w4|11z||dt

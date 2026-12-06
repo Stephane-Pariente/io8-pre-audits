@@ -1,10 +1,16 @@
 @f68296|48.1|7.2|fr|Saint-Hippolyte
-Val Vignes Hôtel & Restaurant|h|4|46|23 chemin du Wall|68590||11g|1aj
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Val Vignes Hôtel & Restaurant|h|4|46|23 chemin du Wall|68590||11g|1aj|
 Sas Hotel Restaurant Munsch Alsace|h|3|40|16 route du vin|68590||10b|1c1
 Hôtel à la Vignette|h|3|24|66 route du vin|68590||110|1al
 Domaine Bléger|mh||5|Route du Vin 63|68590||10y|1an|o
 Bléger Bernadette|mh||2|Route du Vin 98|68590||10c|19v|o
-Cour St Fulrad|mh||||68590||111|1b5|o
+Cour St Fulrad|ap|3|||68590||111|1b5|o
 Domaine Sylvie Fahrer et Fils|mh|||Route du Vin 24|68590||10m|1bh|o
 Hupsa Pfannala|h||||68590||10z|1ar|o
 Le Parc ****|h||||68590||10r|19w|o
+Maison d'hôtes - Domaine du Windmuehl|mh|||92 route du vin|68590||10f|1a2||dt
+Wellness Hôtel Munsch|h|3||16 route du Vin|68590||10n|1ba||dt
+Hôtel Vignette Alsace|h|3||66 route du Vin|68590||10y|1al||dt
+Maison d'hôtes de M. BLEGER François (5 ch)|mh|||63 route du vin|68590||10y|1an||dt
+Maison d'hôtes de M. Jehl Frédéric / Le Cep d'Or|mh|||3 rue du Collège|68590||10r|1be||dt

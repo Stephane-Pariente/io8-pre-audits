@@ -1,3 +1,8 @@
 @f46192|44.7|1.4|fr|Meyronne
-Hôtel Restaurant la Terrasse|h|3|15|Le bourg|46200||1d7|1cz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Terrasse|h|3|15|Le bourg|46200||1d7|1cz|
 Camping la Plage|cp|3||Rive Gauche De La Dordogne|46200||||m
+Camping La Plage|cp|3||50 impasse de la rivière|46200||1cv|1d2||dt
+Au Picatal Chambre d'hôte|mh|||250 Route de Laborie|46200||1e0|1g5||dt
+Le Kouloury|mh|||36, route du Paradis|46200||1c9|1ep||dt
+Restaurant La Terrasse|h|||Place de l'Eglise|46200||1c8|mt||dt

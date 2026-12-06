@@ -1,5 +1,7 @@
 @f59459|50.2|3.3|fr|Petite-Forêt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Valenciennes Ouest Petite Forêt|h|3|53|Zone D'activité Commerciale Auchan|59494||1dn|1co
-Hôtel ibis Styles Valenciennes Petite Forêt|h|3|47|RUE GAY LUSSAC|59494||1d6|1c0
+Hôtel ibis Styles Valenciennes Petite Forêt|h|3|47|RUE GAY LUSSAC|59494||1d6|1c0|
 Ibis Budget|h|||Rue Louis Joseph Gay-Lussac|59494||1db|1bx|o
 Première Classe|h||||59494||1dj|1c2|o
+Ibis Budget Petite Forêt|h|3||Rue Louis Joseph Gay Lussac - ZAC Auchan|59494||1ct|1cd||dt

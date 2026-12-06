@@ -1,4 +1,6 @@
 @f39576|46.4|5.3|fr|Val-Sonnette
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Eau Vive|mh||||39190||1gi|17k|o
 Le Clos la Colombière|h||||39190||1jn|1e3|o
-Gîte La Source|ch|||Lieu-dit La Doye 7|39190||1hr|1ki|mo
+Gîte La Source|ch|3||Lieu-dit La Doye 7|39190||1hr|1ki|mo
+L'Eau Vive|mh|||Vercia 5 quartier du sauvage|39190||1h8|17k||dt

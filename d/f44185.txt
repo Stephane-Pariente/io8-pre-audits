@@ -1,2 +1,5 @@
 @f44185|47.5|-2.2|fr|Saint-Nicolas-de-Redon
-Bel Hôtel|h|2|27|42 avenue Jean Burel|44460||154|xt
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Bel Hôtel|h|2|27|42 avenue Jean Burel|44460||154|xt|
+La Chambre d'Etriel|mh|||54 Rue d'Étriel|44460||15c|13y||dt
+Chambre d'hôtes Le Domaine d'Élissois|mh|||5, la Provotais|44460||13h|10s||dt

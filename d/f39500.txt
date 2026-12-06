@@ -1,10 +1,14 @@
 @f39500|46.8|5.7|fr|Salins-les-Bains
-Grand Hôtel des Bains|h|3|29|2 place des Alliés|39110||12s|1dd
-Hôtel des Deux Forts|h|3|23|5 PLACE DU VIGNERON|39110||125|1dc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Grand Hôtel des Bains|h|3|29|2 place des Alliés|39110||12s|1dd|
+Hôtel des Deux Forts|h|3|23|5 PLACE DU VIGNERON|39110||125|1dc|
 La Scierie|mh||5|Hameau de Blégny 10|39110||101|1kp|o
-Appart Hôtel Charles Sander|ap||||39110||11q|1da|o
+Appart Hôtel Charles Sander|h||||39110||11q|1da|o
 Camping le Salins les Bains|cp|3||Rue de la Gare|39110||13f|1dr|m
-La Maison Salines|ap|||Rue de la République 8|39110||122|1d7|mo
-La Tour Cicon|ch|||Rue des Barres 20|39110||13w|1dn|mo
+La Maison Salines|ap|4||Rue de la République 8|39110||122|1d7|mo
+La Tour Cicon|ch|3||Rue des Barres 20|39110||13w|1dn|mo
 Le Domaine des Capucins|ap||||39110||15r|1bj|mo
 Lou Bé Co|ch||||39110||11a|1hy|mo
+Le Salins-les-Bains|cp|3||2 avenue Général de Gaulle|39110||14t|1dr||dt
+Fort Saint-André|ac|||Fort St André|39110||13a|1b7||dt
+Les Margilliens|mh|||16 Chemin des Margilliens|39110||15o|1cu||dt

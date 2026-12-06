@@ -1,2 +1,5 @@
 @f25183|47.2|6.3|fr|Cusance
-Auberge des Trois Ponts|h|3|7|19 route du Val|25110||yi|12g
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge des Trois Ponts|h|3|7|19 route du Val|25110||yi|12g|
+Le Moulin de la Cuse|mh|||2 Chemin du Moulin|25110||yb|120||dt
+Les Chambres d'hôtes de la Source Bleue|mh|||17 Route du Val|25110||ym|120||dt

@@ -1,7 +1,8 @@
 @f46127|44.6|1.2|fr|Gourdon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Accueil jacquaire|mh||||46300||11m|1e7|o
 Hôtel de la Madeleine|h||||46300||139|1hp|o
-L'Étang de Laval|mh||||46300||15v|1l9|o
+L'Étang de Laval|ap||||46300||15v|1l9|o
 La Promenade|h||||46300||129|1e2|o
 Le Clos Fleuri|mh||||46300||11b|1e0|o
 Le Tranquillou|mh||||46300||109|192|o
@@ -11,3 +12,24 @@ Centre de vacances CCAS « Écoute s’il pleut »|ch||||46300||14t|1d4|mo
 Hôtel (nom non renseigné)|h||||46300||11l|1fj|mo
 Hôtel (nom non renseigné)|h||||46300||12c|1dq|mo
 Village de Vacances de Montmarsis|vv|5||Chemin de Montmarsis|46300||14n|1d9|m
+Camping Naturiste Le Champ de Guiral|cp|3||215 chemin du champ de Guiral Prouilhac|46300||1cg|1me||dt
+Camping Domaine Le Quercy|cp|4||894 chemin de Mont Marsis|46300||15o|1cb||dt
+Hôtel Restaurant Hostellerie de la Bouriane|h|3||Place du Foirail|46300||11l|1fs||dt
+À l'Un-Parfait|mh|||677 Chemin des faisans|46300||xl|1h4||dt
+La Métairie des Songes|mh|||1711 Route de Flagel|46300||yk|166||dt
+Les Lavaudes|mh|||Lieu-dit les lavaudes|46300||197|1dp||dt
+Chambres d'hôtes Chaunac|mh|||56 chemin de Chaunac|46300||zc|1ff||dt
+Jules Et Mimi En Chemin...|mh|||13 rue Barairon|46300||11l|1e5||dt
+Le Paradis|mh|||315 chemin de la Peyrugue|46300||xy|1cc||dt
+Les Chats Qui Dorment|mh|||221 Chemin du Cap des Bories|46300||xp|19s||dt
+Le Castelat de Julienna|mh|||Le Castelat|46300||1cf|1gm||dt
+Écoute s'il vient|mh|||2632 Route du Bos|46300||18g|1m9||dt
+La Lézardiere|mh|||284 Chemin de Lestivinies|46300||13j|1l2||dt
+Hôtel Restaurant La Gariotte|h|||525A Boulevard de la Madeleine|46300||139|1ho||dt
+B&B Lavande|mh|||539 Impasse de Largentière|46300||v4|1ga||dt
+B&B Tournesol|mh|||539 Impasse de Largentière|46300||v4|1ga||dt
+Village Vacances de Gourdon - CCAS|vv|||Chemin de Montmarsis|46300||150|1d2||dt
+Chambres du Relais de la Poste à Gourdon|mh|||47 Boulevard des Martyrs|46300||126|1f6||dt
+La Musardine|mh|||2 Place Saint-Pierre|46300||125|1eo||dt
+La Villa du Mont|mh|||430 Route du Mont Saint-Jean|46300||12h|1cd||dt
+La Madeleine|mh|||1 Boulevard de la Madeleine|46300||12w|1gv||dt

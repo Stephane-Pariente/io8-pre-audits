@@ -1,7 +1,11 @@
 @f34277|43.7|3.4|fr|Saint-Maurice-Navacelles
-Auberge de la Cascade|ac||8|18 chemin des Faïsses|34520||1i1|v1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge de la Cascade|ac||8|18 chemin des Faïsses|34520||1i1|v1|
 Auberge de la Baume Auriol|h||||34520||1g3|ug|o
 Gite d'Etape|mh||||34520||14s|wv|o
 L'Ammonite|mh||||34520||1i3|uh|o
 L'Oustal d'El Passejaire|mh||||34520||1i3|uc|o
 Oustalette de la draille|mh||||34520||14l|wu|o
+GÎTE D'ÉTAPE DU MAS GUILHOU|ac|||Hameau de Navacelles|34520||1i1|us||dt
+L'OUSTAL DEL PASSEJAÏRE - SOLEIL LEVANT|mh|||Hameau de Navacelles Cirque de Navacelles|34520||1i8|uw||dt
+LES ALBARONS|ac|||1 Lieu-dit La Barre|34520||zf|ls||dt

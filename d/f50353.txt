@@ -1,15 +1,16 @@
 @f50353|48.5|-1.7|fr|Le Mont-Saint-Michel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Mercure Mont-Saint-Michel|h|4|100|Route du Mont-Saint-Michel|50170||wz|19o
 Hôtel Vert|h|2|54|Route du Mont Saint-Michel|50170||wz|19o
 Hôtel Gabriel|h|3|45|ROUTE DU MONT-SAINT-MICHEL|50170||wz|19o
 Hôtel Relais Saint-Michel|h|4|39|Lieu-Dit La Caserne|50170||w8|1gi
-Hôtel Restaurant la Mère Poulard|h|3|39|Grande Rue|50170||11r|1gr
+Hôtel Restaurant la Mère Poulard|h|3|39|Grande Rue|50170||11r|1gr|
 Hôtel la Digue|h|3|36|Lieu-Dit La Caserne|50170||w8|1gi
 Hôtel des Terrasses Poulard|h|3|28|Grande Rue|50170||11r|1gr
 Hôtel le Saint-Aubert|h|3|27|Le Bas Pays|50170||10k|1h9
 Auberge Saint-Pierre|h|3|23|Grande rue|50170||11r|1gr
-Hôtel le Mouton Blanc|h|3|21|Grande Rue|50170||11r|1gr
-Hôtel la Vieille Auberge|h|2|11|Grande Rue|50170||11r|1gr
+Hôtel le Mouton Blanc|h|3|21|Grande Rue|50170||11r|1gr|
+Hôtel la Vieille Auberge|h|2|11|Grande Rue|50170||11r|1gr|
 Hôtel du Guesclin|h|2|10|Grande rue|50170||11r|1gr
 Hôtel de la Croix Blanche|h|3|9|GRANDE RUE|50170||11r|1gr
 Hôtel - Restaurant Le Saint-Michel|h||6|Grande Rue|50170||11q|1gs|o
@@ -18,3 +19,13 @@ La Maison Rouge|h||||50170||11l|1gl|o
 La Tête Noire|mh||||50170||11x|1gs|o
 Mercure Le Pré salé|h|4||Route du Mont Saint-Michel|50170||vr|1gj|o
 Camping du Mont-Saint-Michel|cp|1||Route du Mont Saint Michel|50170||wz|19o|m
+Hôtel Vert|h|2||BP 8 Route du Mont Saint-Michel|50170||vu|1h0||dt
+Hôtel Mercure Mont Saint-Michel|h|4||BP 8 Route du Mont Saint-Michel|50170||vr|1gl||dt
+Hôtel Gabriel|h|3||BP 8 Route du Mont Saint-Michel|50170||w3|1gj||dt
+La Salicorne|h|||BP 8 Route du Mont Saint-Michel|50170||vv|1gp||dt
+Hôtel La Confiance|h|3||2 Escalier de la Poste|50170||11k|1go||dt
+Hôtel La Digue|h|3||BP 18|50170||wg|1gh||dt
+Hôtel Le Saint-Aubert|h|3||BP 18|50170||vj|1h1||dt
+Le Relais Saint-Michel|h|||BP 18|50170||wp|1gq||dt
+Les Terrasses de la Baie|h|||Grande Rue BP 18|50170||11u|1gt||dt
+Hôtel Le Relais du Roy|h|3||BP 8 8 route du Mont Saint-Michel|50170||wb|1gh||dt

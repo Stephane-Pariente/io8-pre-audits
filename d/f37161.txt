@@ -1,4 +1,7 @@
 @f37161|47.3|0.9|fr|Mosnes
-Hôtel le Domaine des Thomeaux|h|3|29|12 rue des Thomeaux|37530||171|1j9
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Domaine des Thomeaux|h|3|29|12 rue des Thomeaux|37530||171|1j9|
 Camping la Poterie|cp|3||Lieu-Dit La Poterie|37530||18z|1j0|m
 Gîtes Domaine Du Pin|ch|||Rue du Pin 26|37530||14z|1d2|mo
+Le Château de la Barre|mh|||1 Rue de la Barre|37530||15u|1dx||dt
+Chez Marlène et Arnaud|mh|||Le Grand Village 41 route des Montils|37530||132|1fw||dt

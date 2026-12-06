@@ -1,4 +1,7 @@
 @f68023|48.0|7.2|fr|Beblenheim
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 La Bergerie|h|2|||68980||180|zl|o
 Le Gambrinus|mh||||68980||17u|z7|o
-Résidence l'Erable|ap|||Rue du Petit Château 13|68980||17l|105|mo
+Résidence l'Erable|ap|1||Rue du Petit Château 13|68980||17l|105|mo
+Maison d'hôtes Le clos des raisins|mh|||5 rue des Raisins|68980||17u|z5||dt
+Maison d'hôtes de Mme BRUPPACHER Françoise|mh|||7 chemin du Sonnenglanz|68980||17x|xh||dt

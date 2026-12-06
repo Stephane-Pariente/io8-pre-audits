@@ -1,3 +1,6 @@
 @f62667|50.6|1.4|fr|Le Portel
-Hôtel le Flobart|h|2|9|12 Boulevard Pasteur|62480||tn|1bm
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Flobart|h|2|9|12 Boulevard Pasteur|62480||tn|1bm|
 Camping du Phare d'Opale|cp|2||2 rue de La Mer|62480||st|1a6|m
+Brasserie Michel|h|||32 Place de l'Eglise|62480||ti|1cf||dt
+César Hôtel|h|||32 Place de l'Eglise|62480||ti|1ce||dt

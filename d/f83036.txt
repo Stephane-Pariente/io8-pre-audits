@@ -1,13 +1,14 @@
 @f83036|43.0|6.4|fr|Cavalaire-sur-Mer
-Résidence Odalys Prestige les Canissons|rt|4|95|147 ch des canissons|83240||1b9|xt
-Hôtel du Parc|h|4|36|8041 avenue des Orangers|83240||1ft|12f
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys Prestige les Canissons|rt|4|95|147 ch des canissons|83240||1b9|xt|
+Hôtel du Parc|h|4|36|8041 avenue des Orangers|83240||1ft|12f|
 Hôtel de la Calanque|h|4|28|Rue du Cap|83240||1b5|122
-Hôtel la Menado|h|3|27|148 allée de la Plage|83240||1e7|125
+Hôtel la Menado|h|3|27|148 allée de la Plage|83240||1e7|125|
 Hôtel les Eucalyptus|h|2|27|72 avenue des Eucalyptus|83240||1f7|13i
-Hôtel Villa Provençale|h|3|22|153 rue des Maures|83240||1d4|z2
+Hôtel Villa Provençale|h|3|22|153 rue des Maures|83240||1d4|z2|
 Belle Vue Exploitation|h|4|20|232 CHEMIN MANDOLES|83240||1bx|x8
-Hôtel Alizés|h|3|18|103 promenade de la mer|83240||1cd|111
-Residence Lagrange Vacances Domaine de l'Eilen|rt|4|17|255 Rue Maurin des Maures|83240||1gw|11g
+Hôtel Alizés|h|3|18|103 promenade de la mer|83240||1cd|111|
+Residence Lagrange Vacances Domaine de l'Eilen|rt|4|17|255 Rue Maurin des Maures|83240||1gw|11g|
 Hôtel le Golfe Bleu|h|2|15|35 avenue de Saint Raphaël|83240||1eu|133
 Hôtel Cap Soleil|h|2|10|24 rue de la Baie|83240||1am|10o
 Hôtel La Pergola|h|||Rue du Cap 33|83240||1b3|11b|o
@@ -19,3 +20,7 @@ Camping de la Baie|cp|4||Boulevard pasteur|83240||1ba|104|m
 Camping de la Treille|cp|4||206 Chemin des Canissons|83240||1bd|xo|m
 Camping la Pinède|cp|4||193 chemin des mannes|83240||1bs|yp|m
 Hôtel (nom non renseigné)|h||||83240||1bp|z2|mo
+Hotel de la Calanque|h|4||20 rue de la Calanque|83240||1ai|11v||dt
+Camping la Pinède|cp|4||Chemin des Mannes|83240||1bq|xj||dt
+Golfe Bleu|h|2||Avenue de Saint Raphaël|83240||1f3|13h||dt
+Belle-vue Hôtel|h|4||232 Allée des Mendoles|83240||1e6|128||dt

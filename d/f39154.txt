@@ -1,4 +1,5 @@
 @f39154|46.4|5.6|fr|Clairvaux-les-Lacs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les 2 Lacs|h|3|12|9 rue Traversière|39130||1cq|15g
 L'Inattendue des lacs|mh||||39130||19r|18a|o
 La Chaumière du Lac|h||||39130||1b9|16p|o
@@ -9,3 +10,9 @@ Camping le Fayolan|cp|4||Chemin du Langard|39130||1a5|17b|m
 Camping le Grand Lac|cp|3||Chemin du Langard|39130||1a5|17b|m
 Les Tilleuls|cp|1||6 chemin des Tilleuls|39130||1cx|13o|m
 Villas du Lac|ch||||39130||1cd|16e|mo
+Camping Les Tilleuls|cp|1||6 chemin des Tilleuls|39130||1d8|12z||dt
+Camping le Grand Lac Odésia|cp|3||Chemin du Langard|39130||19z|16t||dt
+Camping Yelloh! Village le Fayolan Odésia|cp|4||Chemin du Langard|39130||19c|17a||dt
+Camping ClicoChic Grisière|cp|3||7 Chemin du Langard|39130||1a5|171||dt
+Hôtel Les 2 Lacs|h|3||Place du Commerce|39130||1cy|15z||dt
+Jura Lac  Emeraude|ac|||1  rue du Stade|39130||1cy|164||dt

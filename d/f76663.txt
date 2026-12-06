@@ -1,7 +1,10 @@
 @f76663|49.7|0.4|fr|Sassetot-le-Mauconduit
-Hôtel Château de Sissi|h|1|28|Le Château|76540||t9|zs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Château de Sissi|h|1|28|Le Château|76540||t9|zs|
 Château de Sassetot|h||||76540||ti|zu|o
 Yourtes pour Apprendre Nature|mh||||76540||vi|zj|o
 Camping Côte d'Albâtre|cp|1||47 Chemin des Bergers 76540 Sassetot-le-Mauconduit|76540||q0|x3|m
 Camping L 'oiseau Blanc|cp|2||10 rue du Moulin|76540||su|y3|m
 Gîte Mer|ch|||Rue d'Anneville 308|76540||n6|12h|mo
+Le Relais des Dalles - Restaurant|h|||6 Rue Elisabeth d'Autriche|76540||sz|108||dt
+La Ferme du Manége|mh|||Hameau de Criquemanville|76540||oy|13i||dt

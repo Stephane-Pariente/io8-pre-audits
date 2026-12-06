@@ -1,6 +1,9 @@
 @f32132|43.7|0.5|fr|Fleurance
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Fleurance|h|3|27|Avenue du Corps Franc Pomiès|32500||17n|18v
-Hôtel le Relais|h|2|20|32 avenue du général de gaulle|32500||13x|18w
+Hôtel le Relais|h|2|20|32 avenue du général de gaulle|32500||13x|18w|
 Le Moulin de Labarthe|mh||||32500||12z|1cj|o
 Le Hameau des Étoiles|ch||||32500||vs|wm|mo
 Village de Vacances le Hameau des Étoiles|vv|3||BOIS DE HAUMONT|32500||||m
+Hotel le Fleurance|h|3||247 route de Lectoure|32500||19m|17x||dt
+Le Hameau des étoiles|vv|||Haumont|32500||vj|x1||dt

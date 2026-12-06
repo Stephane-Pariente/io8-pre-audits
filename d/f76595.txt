@@ -1,5 +1,9 @@
 @f76595|49.5|0.0|fr|Saint-Jouin-Bruneval
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Pins de César|h|4|19|1 chemin des échos|76280||18k|1ax
-Hôtel Auberge Bout de Bois|h|4|11|2 chemin des Troglodytes|76280||18l|1d7
+Hôtel Auberge Bout de Bois|h|4|11|2 chemin des Troglodytes|76280||18l|1d7|
 Camping du Grand Hameau|cp|3||20 rue des oeillets|76280||103|182|m
 Les nids des falaises|ch|||Avenue du Colonel Rémy 6|76280||19v|1d7|mo
+Camping Valhalla|cp|3||20 rue des Oeillets|76280||104|183||dt
+Hôtel Les Pins de César|h|4||1 chemin des Échos|76280||17h|1c1||dt
+Gîtes de France® - La Pailletterie|mh|||14, Rue Guy de Maupassant|76280||158|1js||dt

@@ -1,9 +1,12 @@
 @f45208|47.8|2.6|fr|Montargis
-Hôtel ibis Montargis|h|3|59|2 place Victor Hugo|45200||1i5|10p
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Montargis|h|3|59|2 place Victor Hugo|45200||1i5|10p|
 Hôtel de France|h|3|24|54 place de la République|45200||1ia|113
-Hôtel le Mediterraneen|h|2|15|52, avenue du Général de Gaulle|45200||1kz|12e
+Hôtel le Mediterraneen|h|2|15|52, avenue du Général de Gaulle|45200||1kz|12e|
 Hôtel Central Montargis|h|2|12|2 rue Gudin|45200||1iw|112
 Hôtel de la Gare|h|2|52||45200||1l3|13c|o
 Hôtel Desormeaux 1774|h||||45200||1j7|11e|o
 L'Eco'Logis|mh|||Rue Duchesne Rabier 17A|45200||1kb|14h|o
 Camping de la Forêt|cp|3||38 avenue Louis Maurice Chautemps|45200||1lz|15y|m
+Logis Hôtel Central|h|2||2 rue Gudin|45200||1iw|111||dt
+Chambre d'hôtes La Maison du Loing|mh|||10 Chemin de la Baignade|45200||1ge|11z||dt

@@ -1,5 +1,9 @@
 @f24538|44.7|0.8|fr|Siorac-en-Périgord
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge de la Petite Reine|h|3|68|Route de belvès|24170||wx|1cx
 Auberge du Trèfle à Quatre Feuilles|h|3|5|173/174 rue de la gare|24170||xd|1fi
 Chambre d'Hôtes Les Deux Tours|mh||4|Chemin de Barthalem|24170||te|1dw|o
 Camping du Port|cp|3||Le Port|24170||yn|1gl|m
+Auberge de la Petite Reine|h|3||Route de Belvès 21 chemin du Moulin de campagne|24170||vx|1ie||dt
+Auberge du Trèfle à 4 Feuilles|h|3||8 rue des Castels|24170||xr|1g4||dt
+Domaine de la Dame Blanche|mh|||245 chemin de Rispe|24170||u4|18m||dt

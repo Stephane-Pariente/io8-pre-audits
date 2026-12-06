@@ -1,6 +1,10 @@
 @f25420|46.8|5.8|fr|Nans-sous-Sainte-Anne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Cabanes du Château Marquise Mirabelle|mh||||25330||1do|1io|o
 Les Chalets de la Doye|h||||25330||1c0|1ix|o
-À l’Ombre Du Château|mh||||25330||1d6|1k6|o
+À l’Ombre Du Château|ap|3|||25330||1d6|1k6|o
 Maison d'hôtes (nom non renseigné)|mh|3|4||25330||1cq|1i4|mo
 Lison Accueil|ch||||25330||1df|1jl|mo
+Lison des Sources - Chambres d'hôtes|mh|||19 Grande Rue|25330||1ct|1ir||dt
+L'auberge des Repaires|ah|||7 Grande Rue|25330||1df|1jl||dt
+Résidence de Vaux|mh|||29 Grande Rue|25330||1cu|1in||dt

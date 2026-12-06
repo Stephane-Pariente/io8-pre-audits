@@ -1,6 +1,10 @@
 @f68142|47.9|7.0|fr|Hohrod
-Hôtel Panorama|h|3|34|3 route du Linge|68140||18j|11w
-Hôtel Roess|h|3|20|16 route du Linge|68140||19t|11t
-Hôtel Domaine le H|h|3|12|1 Chemin de Bergbrochen|68140||16v|10n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Panorama|h|3|34|3 route du Linge|68140||18j|11w|
+Hôtel Roess|h|3|20|16 route du Linge|68140||19t|11t|
+Hôtel Domaine le H|h|3|12|1 Chemin de Bergbrochen|68140||16v|10n|
 Gite La Roche|ch|||Rue du Kuhsbach 8|68140||173|yu|mo
 La Schorlenmatt|ch||||68140||185|z8|mo
+Chalet Sonneck|ac|3||1 Chemin du Wahlenstall|68140||1a3|11c||dt
+Centre d'hébergement La Champenoise|vv|||25 route du Linge|68140||19w|yj||dt
+Centre Evangelique Chrischona|vv|||13 chemin de la foret|68140||19l|101||dt

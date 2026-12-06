@@ -1,7 +1,13 @@
 @f14514|49.1|0.0|fr|Pont-l'Évêque
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Eden Park Hôtel|h|3|50|Avenue de la Libération|14130||1dm|1g7
 Hôtel & Spa le Lion d'Or|h|3|25|8 place du Calvaire|14130||1fq|1g5
 Eden Park|h||||14130||1bd|1j9|o
 Hôtel de France|h||||14130||1fe|1f2|o
-Le Lion d'Or|h||||14130||1gw|1h5|o
+Le Lion d'Or|h|3|||14130||1gw|1h5|o
 Camping du Lac Terre d'Auge - Pont-L'évêque|cp|4||La cours maheut|14130||||m
+Camping du Lac Terre d'Auge à Pont-l'Evêque|cp|4||Base de loisirs RD 48|14130||1c2|1kz||dt
+Eden Park Hôtel|h|3||RD 48 route du Lac ROUTE DU LAC|14130||1fe|1es||dt
+Chambres d'hôtes Chez Agnès|mh|||1 Rue Vieille|14130||1f8|1ef||dt
+Chambres d'hôtes "Il était une fois"|mh|||15 avenue de la Libération 15 Av. de la Libération|14130||1dl|1g4||dt
+La Table du Lac|h|||RD 48 Route du lac|14130||1fe|1es||dt

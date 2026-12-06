@@ -1,13 +1,19 @@
 @f44110|47.3|-1.7|fr|Nort-sur-Erdre
-Hôtel le Relais de la Grange|h|3|20|Rue d'Anjou|44390||11r|1ot
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais de la Grange|h|3|20|Rue d'Anjou|44390||11r|1ot|
 Chateau de Montreuil|ac||8|CHATEAU DE MONTREUIL|44390||13e|1h4
 Gite de la Verrière|mh||||44390||155|1it|o
 Gîte d'étape|ah||||44390||19t|1ob|o
-Gîte d'étape|mh|||611|44390||yn|1c1|o
+Gîte d'étape|ac|||611|44390||yn|1c1|o
 Gîtes ruraux|mh||||44390||19p|1oc|o
 Le Bretagne|h|||Rue Aristide Briand 41|44390||12w|1j3|o
 Le Marais|mh|||Route d'Issé 1|44390||14c|1jp|o
 Le Relais de Vérone|mh||||44390||103|1c2|o
 gite d'étape|ah||||44390||x9|19k|o
 Camping Port Mulon|cp|3||RUE DES MARES NOIRES|44390||zi|1ju|m
-Écluse de la Tindière|ch||||44390||x9|19k|mo
+Écluse de la Tindière|ch|2|||44390||x9|19k|mo
+AIRE BIVOUAC LA CUEILLEUSE|cp|||Maison éclusière Lieu-dit Le Cramezeul|44390||13q|12t||dt
+Quiheix O'Calme|mh|||8 Ferme de Quiheix|44390||qt|1gw||dt
+LA CHALAN D'HIER CHAMBRES D'HÔTES|mh|||La Chalandière|44390||13b|182||dt
+Les Hortensias|mh|||4 Le Cramezeul|44390||12y|11f||dt
+CHAMBRES LE PATIS ROUX|mh|||Le Patis Roux|44390||1ds|1ew||dt

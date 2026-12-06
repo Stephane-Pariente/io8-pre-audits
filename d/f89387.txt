@@ -1,10 +1,13 @@
 @f89387|48.0|3.1|fr|Sens
-Hôtel ibis Sens|h|3|68|2 avenue Henri Delanne|89100||1cj|1gn
-Epona Hotel Sens|h|4|58|97 rue de la république|89100||1ja|1ep
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Sens|h|3|68|2 avenue Henri Delanne|89100||1cj|1gn|
+Epona Hotel Sens|h|4|58|97 rue de la république|89100||1ja|1ep|
 Hôtel ibis Budget Sens|h|2|49|2 avenue Henri Delanne|89100||1cj|1gn
-Hôtel Archotel|h|3|44|9 cours Tarbé|89100||1ib|1da
+Hôtel Archotel|h|3|44|9 cours Tarbé|89100||1ib|1da|
 Havana Hotel|h|2|40|Zi des Vauguillettes, 3 Rue des Clerimois|89100|||
 Hôtel-restaurant du Chemin de Fer|h||||89100||1ix|1ar|o
 Les 5 Sens|mh||||89100||1hl|1f4|o
-Pigeonnier Saint Joseph|mh|||Rue de la Pépinière 41|89100||1lh|1fy|o
+Pigeonnier Saint Joseph|ap|3||Rue de la Pépinière 41|89100||1lh|1fy|o
 Vue sur la Muraille de Sens|mh|||Boulevard du 14 Juillet 38|89100||1id|1g9|o
+UNISOTEL|h|||ZA du Pont Neuf|89100||1kv|1ch||dt
+Trésors de Sens|mh|||13 Rue de la République 11 Rue de la République|89100||1ic|1ex||dt

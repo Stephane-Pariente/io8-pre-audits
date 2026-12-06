@@ -1,5 +1,8 @@
 @f41262|47.4|1.4|fr|Tour-en-Sologne
-Hôtel le Prieuré de Boulogne|h|4|29|2800 ALLEE DE BOULOGNE|41250||1bo|sy
-Hôtel du Château|h|2|15|45 rue du Patis|41250||12t|su
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Prieuré de Boulogne|h|4|29|2800 ALLEE DE BOULOGNE|41250||1bo|sy|
+Hôtel du Château|h|2|15|45 rue du Patis|41250||12t|su|
 La Belvinière|mh||||41250||15j|r6|o
 Le Montillon|ch||||41250||133|17b|mo
+La Canardière|mh|||12 Résidence les Aunets|41250||13n|xj||dt
+Chambres d'hôtes la Belvinière|mh|||Lieu dit La Perche 592 chemin de la Bouteillerie|41250||13b|v3||dt

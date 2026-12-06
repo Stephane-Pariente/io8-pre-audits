@@ -1,4 +1,7 @@
 @f49123|47.1|-0.3|fr|Distré
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Brit Hôtel Saumur|h|3|31|Zone d'Activité Commerciale du Champ Blanchard|49400|||
 Hôtel Domaine de Presle|h|3|21|24-25 route Cholet|49400||zr|1an
-Brit Hotel|h||||49400||10f|1ee|o
+Brit Hotel|h|3|||49400||10f|1ee|o
+Restaurant Le Moulin des Saveurs Domaine de Presle|h|||2425 route de Cholet|49400||yr|18m||dt
+Domaine Beaumont - Vignoble & Maison d'Hôtes Vigneronne|mh|||2 rue de l'Eglise|49400||ye|1fr||dt

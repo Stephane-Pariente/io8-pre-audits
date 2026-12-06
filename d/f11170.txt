@@ -1,12 +1,13 @@
 @f11170|42.9|2.9|fr|Gruissan
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Belambra Clubs les Ayguades|rt|2|154|Rue de la Jonque|11430||1sy|1tp
-Résidence Goélia les Jardins de Phoebus|rt|3|54|Boulevard Planasse|11430||1ns|1hz
-Hôtel le Phoebus Garden & Spa|h|3|50|26 Boulevard de Planasse|11430||1ns|1hz
+Résidence Goélia les Jardins de Phoebus|rt|3|54|Boulevard Planasse|11430||1ns|1hz|
+Hôtel le Phoebus Garden & Spa|h|3|50|26 Boulevard de Planasse|11430||1ns|1hz|
 Hôtel Port Beach|h|3|35|Boulevard de la corderie|11430||1ld|1hu
-Hotel de la Plage|h|3|25|13 rue du bernard l'hermite|11430||1is|1lo
-Sunrise Beach Hôtel|h|3|20|1 avenue des Courlis|11430||1jn|1n9
+Hotel de la Plage|h|3|25|13 rue du bernard l'hermite|11430||1is|1lo|
+Sunrise Beach Hôtel|h|3|20|1 avenue des Courlis|11430||1jn|1n9|
 Le grand large|h|2||1|11430||1lc|1oj|o
-Maison des vendangeurs|mh||||11430||1qk|1l1|o
+Maison des vendangeurs|ap||||11430||1qk|1l1|o
 Camping Cévéo de Gruissan|cp|3||Avenue de la Felouque|11430||1tf|1t4|m
 Camping Gcu Gruissan|cp|1||Les ayguades|11430||||m
 Camping Hameau des Cannisses|cp|3||Avenue de la jonque|11430||1sy|1tp|m
@@ -16,3 +17,12 @@ Résidence Côte Sud 1|ch||||11430||1ny|1md|mo
 Résidence Eden Park|ch||||11430||1n1|1lc|mo
 Résidence Victoria|ch||||11430||1ne|1m8|mo
 Village de Vacances Cévéo de Gruissan|vv|3||Avenue de la Felouque|11430||1tf|1t4|m
+CAMPING LVL|cp|4||Avenue de la jonque Les Ayguades|11430||1sf|1us||dt
+CHÂTEAU LE BOUÏS|mh|||Route bleue|11430||1qe|1l2||dt
+RÉSIDENCE BELAMBRA CLUB LES AYGUADES|vv|2||Avenue de la jonque|11430||1t3|1v4||dt
+CAMPING LE HAMEAU DES CANISSES|cp|3||Avenue de la jonque|11430||1sh|1ty||dt
+CAMPING CÉVÉO|cp|3||Avenue de la Felouque Les Ayguades de Pech rouge|11430||1tv|1tf||dt
+LES ILOTS DE GRUISSAN BY ALLIANCE PLAISANCE|vv|||420 avenue des Quatre vents|11430||1kv|1jt||dt
+VILLAGE VACANCES CÉVÉO|vv|3||Avenue de la felouque Les Ayguades de Pech Rouge|11430||1tv|1th||dt
+HÔTEL PORT BEACH|h|3||Quai du ponant 135 boulevard de la Corderie|11430||1lu|1i0||dt
+ALCÔVE MARINE|mh|||31 avenue Général Azibert|11430||1l6|1fc||dt

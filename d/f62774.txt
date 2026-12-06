@@ -1,4 +1,5 @@
 @f62774|50.8|1.7|fr|Sangatte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Dunes|h|2|9|48 route nationale|62231||17w|y6
 Kerloan|mh||5|Route Départementale 940 937|62231||157|hi|o
 Ancre de Mer|mh||3|Rue Pierre Dupuy 219|62231||14j|fl|o
@@ -8,3 +9,7 @@ Camping des Noires Mottes|cp|3||Rue Pierre Dupuy|62231||14l|fk|m
 Camping du Fort Lapin|cp|3||Route départementale 940|62231||168|kt|m
 La Maison Blanche|ap|||Route Départementale 940 2399|62231||13s|ca|mo
 Vvf Blériot-Plage|vv|3||Route départementale 940|62231||168|kt|m
+VVF Blériot-Plage|vv|3||Route départementale 940|62231||134|ap||dt
+Camping Fort Lapin|cp|3||Route Nationale Blériot-Plage|62231||17o|uw||dt
+Hôtel Les Dunes|h|2||48 Route Nationale|62231||182|yo||dt
+Base Tom Souville|vv|||415 RD 940|62231||16x|rn||dt

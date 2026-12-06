@@ -1,7 +1,13 @@
 @f36063|46.7|1.6|fr|Déols
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 B&B Hotel Châteauroux Déols|h|2|70|Parc d'Activités du Grand Déols|36130|||
 Hôtel B&B Chateauroux A20 l'Occitane|h|2|66|Zone Artisanale de l'Écoparc|36130|||
 B&B Hotel Châteauroux Aéroport|h|2|64|Avenue Georges Hennequin|36130||16j|tl
-Hôtel Kyriad Chateauroux Nord Aeroport|h|3|63|210 AVENUE GUSTAVE EIFFEL|36130||15e|sl
-Ace Hotel Chateauroux|h|3|60|Avenue Gustave Eiffel|36130||15e|sl
+Hôtel Kyriad Chateauroux Nord Aeroport|h|3|63|210 AVENUE GUSTAVE EIFFEL|36130||15e|sl|
+Ace Hotel Chateauroux|h|3|60|Avenue Gustave Eiffel|36130||15e|sl|
 Village Vacances l'Endorph'in|pr|3||Rue hennequin|36130||16j|tl|m
+Halte Saint-Jacques|ac|||6 rue de l'Abbaye|36130||z4|sg||dt
+B&B Hôtel Chateauroux A20 L'Occitane|h|2||1 avenue Georges Hennequin|36130||162|ss||dt
+Hôtels B&B Châteauroux Déols|h|2||Avenue Georges Hennequin|36130||15z|sw||dt
+B&B Châteauroux Aéroport|h|2||Avenue Georges Hennequin|36130||168|t1||dt
+Village Vacances l'Endorph'In|cp|3||Avenue Georges Hennequin|36130||173|vi||dt

@@ -1,4 +1,5 @@
 @f19164|45.5|1.9|fr|Peyrelevade
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel-Restaurant Ardesia|h||9||19290||1la|14z|o
 Chalet (nom non renseigné)|ch||||19290||1xy|14k|mo
 Chalet (nom non renseigné)|ch||||19290||1jl|12n|mo
@@ -11,3 +12,5 @@ Gîte de Chamboux|ch|||Chamboux|19290||1ez|xt|mo
 Gîte de Geneyte|ch|||Geneyte|19290||1qo|uy|mo
 Gîte de freyssanges|ch||||19290||1qr|1ag|mo
 Gîte du Presbytère|ch||||19290||1kn|16x|mo
+La Vieille Auberge|mh|||La Vieille Auberge Chambres d'hôtes 1 Place de la Mayade|19290||1ku|16o||dt
+Camping au coeur du parc|cp|||Camping municipal 19 Route du Gué|19290||1jw|136||dt

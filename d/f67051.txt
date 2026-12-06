@@ -1,3 +1,6 @@
 @f67051|48.2|7.3|fr|Blienschwiller
-Hôtel Winzenberg|h|2|10|58 route des vins|67650||13d|x2
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Winzenberg|h|2|10|58 route des vins|67650||13d|x2|
 Chambre d'Hôtes Straub|mh||||67650||13g|x9|o
+Chambres d'hôtes ECKERT Suzanne|mh|||14 rue du Winzenberg|67650||134|vn||dt
+Chambres d'hôtes SPITZ Marie Claude|mh|||2 route des Vins|67650||13o|y1||dt

@@ -1,3 +1,6 @@
 @f71284|46.4|4.6|fr|Martailly-lès-Brancion
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel la Montagne de Brancion|h|3|16|Les Grands Crays|71700||110|1iq
-Auberge du Vieux Brancion|mh||||71700||14x|1ip|o
+Auberge du Vieux Brancion|ap||||71700||14x|1ip|o
+Hôtel-Restaurant La Montagne de Brancion|h|3||Brancion 2 CHEMIN DE LA MONTAGNE|71700||127|1i3||dt
+La Chambre des Buissonnats|mh|||4 Chemin des Buissonnats|71700||11j|1jp||dt

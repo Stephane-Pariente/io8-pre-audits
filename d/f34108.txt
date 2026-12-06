@@ -1,6 +1,7 @@
 @f34108|43.3|3.6|fr|Frontignan
-Hôtel Point Bleu|h|2|44|Zone artisanale La Peyrade|34110||yk|wd
-Hôtel Vila|h|2|22|17 Avenue Célestin Arnaud|34110||yy|yx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Point Bleu|h|2|44|Zone artisanale La Peyrade|34110||yk|wd|
+Hôtel Vila|h|2|22|17 Avenue Célestin Arnaud|34110||yy|yx|
 Villa des Dunes|ap||5|Rue des Dunes 5|34110||13y|1ip|mo
 2 rives|ap||||34110||14f|1k5|mo
 Camping Aigue Marine|cp|1||162 avenue Ferdinand de Lesseps|34110||12x|1h2|m
@@ -12,3 +13,9 @@ Frontignan-Plage|ap||||34110||148|1ju|mo
 Hôtel (nom non renseigné)|h||||34110||yk|wi|mo
 Résidence Le Bord de Mer|ap||||34110||143|1jk|mo
 Résidence Rivages de la Méditérranée|ap||||34110||140|1j7|mo
+L'HORIZON|cp|1||Rue Charcot 12 avenue des Vacances|34110||107|189||dt
+HOTEL LE GOUT DES HOTES|h|||18 boulevard Gambetta|34110||14t|17k||dt
+HOTEL THANIA|h|||ZA DU BARNIER|34110||19p|1an||dt
+DOMAINE DE SELHAC - PSYCHEDELIC|mh|||Domaine de Selhac|34110||13l|12e||dt
+LES 1000 VIGNES - LES 1000 VIGNES|mh|||12 Impasse des Mille Vignes|34110||13b|13y||dt
+VILLA MIRAMAR - CHAMBRE N°4|mh|||100 avenue Ferdinand Lesseps|34110||11x|1fd||dt

@@ -1,7 +1,10 @@
 @f01104|46.0|5.7|fr|Chézery-Forens
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel restaurant du Commerce - Blanc|h||||01410||1po|1a5|o
 La Biolaz|mh||||01200||1e4|159|o
 Le Relais des Moines|mh|||Rue de la Fromagerie|01410||1pk|1a7|o
 Camping le Valserine|cp|4||Route de Confort|01410||1l4|18z|m
 Gîte Le Tilleret|ch||||01410||1t8|1d0|mo
 Le petit Mannet|ch||||01410||1sm|16v|mo
+Camping le Valserine|cp|4||288 route de Confort - D991|01410||1of|19k||dt
+Gîte de groupe ARTpiness|ac|||Menthières 21 route de l'ancienne école|01410||1ci|14v||dt

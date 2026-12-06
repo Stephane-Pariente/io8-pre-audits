@@ -1,5 +1,7 @@
 @f84043|43.9|4.8|fr|Entraigues-sur-la-Sorgue
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Parc|h|3|30|1061 route de carpentras|84320||tq|12f
-Hôtel la Bastide d'Entraigues|h|3|19|175 Av. Général Charles de Gaulle|84320||t0|zv
+Hôtel la Bastide d'Entraigues|h|3|19|175 Av. Général Charles de Gaulle|84320||t0|zv|
 Domaine de la dragonette|mh||||84320||tk|ur|o
 La Pitchoune|mh||||84320||pl|11v|o
+Hôtel du Parc|h|3||1061 route de Carpentras|84320||ts|12p||dt

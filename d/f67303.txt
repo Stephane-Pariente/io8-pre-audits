@@ -1,5 +1,10 @@
 @f67303|48.7|7.6|fr|Morsbronn-les-Bains
-Hôtel la Source des Sens|h|4|32|19 route de Haguenau|67360||1kc|14o
-Hôtel Restaurant Ritter'hoft|h|3|16|23 rue Principale|67360||1jj|13o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Source des Sens|h|4|32|19 route de Haguenau|67360||1kc|14o|
+Hôtel Restaurant Ritter'hoft|h|3|16|23 rue Principale|67360||1jj|13o|
 L'Explorateur|h||||67360||1kf|14n|o
 Appartement touristique (nom non renseigné)|ap||4|Route de Griesbach 1|67360||1m9|14l|mo
+Chambre à louer Chez Mme Daab-Greissler|mh|||10 rue de Froeschwiller|67360||1k7|13m||dt
+Chambres à louer de Mme Meyer|mh|||16 route de Haguenau|67360||1kh|14p||dt
+Résidence Françoise|vv|||19A route de Haguenau|67360||1kq|14t||dt
+Chambre à louer de M. Groll 1|mh|||10 route de Haguenau|67360||1m7|15g||dt

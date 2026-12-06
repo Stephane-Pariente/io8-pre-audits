@@ -1,5 +1,7 @@
 @f42330|45.3|4.2|fr|Villars
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Saint-Étienne Centre Villars|h|3|89|Rue de l'artisanat|42390||1ay|1ae
 B&B Hotel Saint-Etienne la Terrasse|h|2|72|10 rue de l'Artisanat|42390||1as|1ap
 Hotel Premiere Classe Saint-Etienne Nord Villars|h|1|71|9 Rue de l'artisanat|42390||1bc|19t
 Hôtel restaurant de la Gare|h||||42390||1cm|16o|o
+B&B Hôtel La Terrasse **|h|2||Z.A. La Goutte 10 Rue de l'Artisanat|42390||1ap|1ah||dt

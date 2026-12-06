@@ -1,12 +1,26 @@
 @f12167|44.1|1.8|fr|Najac
-Hôtel le Belle Rive|h|3|16|4 Rue Roc du Pont|12270||xo|1ce
-Hôtel l'Oustal Del Barry|h|3|14|2 place sol del barry|12270||xl|1f7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Belle Rive|h|3|16|4 Rue Roc du Pont|12270||xo|1ce|
+Hôtel l'Oustal Del Barry|h|3|14|2 place sol del barry|12270||xl|1f7|
 Gite de la Doloire|mh||2|Les Résilios|12270||10p|164|o
 El Camino de Najac|mh||||12270||xv|1ba|o
-Gîte de Cournayres|mh||||12270||yo|14j|o
+Gîte de Cournayres|ap||||12270||yo|14j|o
 Hôtel (nom non renseigné)|h|3|20||12270||xq|1cm|mo
 Camping Somn'en Bulle|cp|1||La Vaysserie|12270||u0|1i6|m
 Camping le Païsserou|cp|3||Le Païsserou|12270||xa|1al|m
 Gîtes La Bastide|ch||||12270||wp|1bl|mo
 Maison d'hôtes (nom non renseigné)|mh||||12270||xn|1et|mo
 Vvf Villages Club Intense les Bastides en Aveyron|vv|3||Le Puech Moutonnier|12270||v4|1hk|m
+Gîte d'étape de Najac|ac|||3 chemin du Païsserou|12270||xa|1ag||dt
+Gîtes de groupes de Najac|ac|||3 chemin du Païsserou|12270||xa|1ag||dt
+Gîte d'étape de Najac (groupes)|ac|||3 chemin du Païsserou|12270||wt|19e||dt
+VVF Aveyron Najac|vv|3||Le Puech Moutonnier|12270||ur|1go||dt
+Daoudou : Gîte de groupe paysan à la ferme|ac|||Daoudou|12270||pq|17r||dt
+Camping à la Ferme La Prade Basse|cp|||1356 route de la Prade|12270||vf|1ob||dt
+La Prade Haute|mh|||652 chemin de la Prade Haute|12270||uw|1mr||dt
+Le Païsserou, Village de Chalets du Pontet (groupes)|cp|3||Le Païsserou|12270||xg|1ap||dt
+Somn'en Bulle|cp|1||La Vaysserie 394 chemin des Bois|12270||uc|1hg||dt
+Camping des Étoiles|cp|||Sourbins|12270||wb|1nr||dt
+Chambre d'hôtes : le Logis d'Eve|mh|||17 avenue de Saint André|12270||x0|1gm||dt
+Tiers-lieu de Mergieux - Association E'SéME (groupes)|ac|||3172 route de Mergieux|12270||p3|1dk||dt
+Les Gardes|mh|||Les Gardes|12270||yi|15z||dt

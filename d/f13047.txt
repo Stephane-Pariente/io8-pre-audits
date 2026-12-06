@@ -1,14 +1,29 @@
 @f13047|43.3|4.8|fr|Istres
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Istres Trigance|h|2|62|10 chemin de Capeau|13800||1kl|1ad
 Hôtel Première Classe Istres|h|2|60|2b avenue Régis Huilier|13800||1sa|17u
 Hôtel ibis Istres Trigance|h|3|54|10 chemin de capeau|13800||1kl|1ad
-Hôtel Ariane Istres|h|3|49|27 avenue de Flore|13800||1kb|1bf
+Hôtel Ariane Istres|h|3|49|27 avenue de Flore|13800||1kb|1bf|
 Hôtel le Mirage|h|3|42|Avenue des anciens Combattants|13800||1iq|1h6
 Hôtel Top Motel Istres|h|2|24|27 avenue de Flore|13800||1kb|1bf
-Hôtel le Castellan|h|2|17|15 boulevard Léon Blum|13800||1o1|1fx
+Hôtel le Castellan|h|2|17|15 boulevard Léon Blum|13800||1o1|1fx|
 Comfort Inn Hôtel Istres|h||||13800||1nu|19b|o
 Hôtel Pédagogique|h||||13800||1g9|1fy|o
 Hôtellerie|h||||13800||1oo|16w|o
 Camping le Vallon des Cigales|cp|4||31 route de Saint-Chamas|13800||1q6|1l4|m
 Hôtel (nom non renseigné)|h||||13800||1hs|1hr|mo
 Résidence vacances Lesheures Claires|ap||||13800||1jv|1im|mo
+Hotel Ibis|h|3||10 Chemin De Capeau Parc Trigance|13800||1k6|1aj||dt
+Le Mirage|h|3||Avenue Des anciens combattants|13800||1hr|1hl||dt
+Top Motel|h|2||Trigance 27 Avenue De Flore|13800||1l0|1b0||dt
+Hôtel Hubone3|h|2||Avenue Régis Huillier Zac du tubé Rétorier|13800||1rf|17w||dt
+Le Cabanon De L'Olivette|mh|||68, Chemin du Tour de l'Etang|13800||1rp|1ji||dt
+Mas du bras d'Or|mh|||40 Chemin Du Moutonnier Mr PICARD Philippe|13800||1ij|1b7||dt
+La Suite 55 Contemporaine|mh|||55 Chemin De Tartugues|13800||1lh|1bf||dt
+La Bambouseraie de Sulauze - Chambres d'hôtes|mh|||Domaine de sulauze D569N - Miramas La bambouseraie de Sulauze|13800||233|1gt||dt
+Reganas|mh|||70 E Chemin des sorbes|13800||1t7|1f9||dt
+La suite côté pool-house|mh|||Entressen 51 avenue de la Crau|13118||29h|12p||dt
+Mas Escala|mh|||80 chemin du mas d'amphoux|13800||2b2|wf||dt
+La Palmeraie|mh|||109 route du dela|13800||1wx|1m5||dt
+Chez Marydidou|mh|||10 Allée Les pommiers Mme ARCELLI Maryse|13118||2aa|12n||dt
+La Felicità|mh|||22 avenue Saint-exupéry|13800||1os|1ei||dt

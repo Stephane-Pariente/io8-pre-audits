@@ -1,8 +1,15 @@
 @f68307|47.7|6.8|fr|Sewen
-Hotel des Vosges|h|3|16|38 GRAND RUE|68290||tv|vw
-Auberge Fluhr|h|||Rue du Ballon|68290||tl|gd|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel des Vosges|h|3|16|38 GRAND RUE|68290||tv|vw|
+Auberge Fluhr|ac|||Rue du Ballon|68290||tl|gd|o
 Chambre d'hôtes La Villa Du Lac|h||||68290||us|qy|o
 Ferme Auberge Boedelen|ah||||68290||wb|e0|o
 Gîte Au Coeur du Village|ch||||68290||tv|t3|mo
 Gîte La Fontaine|ch||||68290||tn|uh|mo
-Gîte des Castors|ch||||68290||ue|sz|mo
+Gîte des Castors|ch|3|||68290||ue|sz|mo
+Refuge du Boedelen|ac|||Route du Ballon d'Alsace|68290||wa|e0||dt
+Refuge ski-club Beaucourt|ac|||Langenberg|68290||tp|f6||dt
+Refuge C.A.F. Chalet du Langenberg|ac|||Chalet  CAF du Langenberg|68290||tn|h5||dt
+Refuge du Foyer Communautaire|ac|||Ballon d'Alsace|68290||ue|de||dt
+Refuge les Alisiers|ac||||68290||td|ez||dt
+Refuge SRB|ac||||68290||ry|dn||dt

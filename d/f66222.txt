@@ -1,13 +1,19 @@
 @f66222|42.4|2.2|fr|Vernet-les-Bains
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Portugal|h|3|60|Allée du parc|66820||143|1gn
 Hôtel les Sources|h|2|48|Allée du parc|66820||143|1gn
-Chambre D'Hôtes Les 2 Lions|h||||66820||151|1g6|o
+Chambre D'Hôtes Les 2 Lions|ap||||66820||151|1g6|o
 Hôtel Le Mas Fleuri|h||||66820||15p|1fl|o
 La Grange fleurie|mh||||66820||15q|1iu|o
 La Perle des Montagnes|mh|||4 Rue Mozart, , 66820 Vernet-les-Bains|66820||15l|1eu|o
-Princess|h||||66820||14t|1ge|o
-Résidence de Tourisme "Balcons du Canigou"|h||||66820||16r|1gg|o
+Princess|h|3|||66820||14t|1ge|o
+Résidence de Tourisme "Balcons du Canigou"|ap|2|||66820||16r|1gg|o
 Camping Del Bosc|cp|4||72 boulevard Clémenceau|66820||176|1fw|m
 Camping l'Eau Vive|cp|3||Avenue Saint Saturnin|66820||15v|1ea|m
 Camping les Cerisiers|cp|2||4 chemin de la Pena|66820||141|1fd|m
 Village de Vacances Vtf Clair Canigou|vv|3||6 avenue du Docteur Jalibert|66820||16w|1g8|m
+CAMPING DEL BOSC|cp|4||72 boulevard Clémenceau|66820||17h|1fd||dt
+HOTEL LES SOURCES|h|2||Thermes de Vernet-les-Bains, Allée du Parc|66820||140|1gu||dt
+CAMPING L'EAU VIVE|cp|3||Avenue Saint Saturnin|66820||173|1db||dt
+RESIDENCE THERMALE|vv|||Chemin de la Laiterie|66820||140|1gu||dt
+GITE D'ETAPE COMMUNAL|ac|||Impasse du Lieutenant Gourbault|66820||157|1f4||dt

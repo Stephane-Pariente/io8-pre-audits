@@ -1,61 +1,62 @@
 @f59350|50.5|2.8|fr|Lille
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Lille Centre Gares|h|3|154|29 avenue Charles Saint Venant|59000||zu|1xc
 Hôtel Barrière Lille|h|5|142|777 bis pont de Flandres|59000|||
-B&B Hôtel Lille Lillenium|h|3|141|306 Rue Geneviève Anthonioz de Gaulle|59000||w4|1vy
+B&B Hôtel Lille Lillenium|h|3|141|306 Rue Geneviève Anthonioz de Gaulle|59000||w4|1vy|
 Hôtel ibis Styles Lille Centre Gare Beffroi|h|3|140|172 rue Pierre Mauroy|59000|||
-Hôtel B&B Lille Centre Grand Palais|h|3|135|Rue Berthe Morisot|59000||zo|268
-Résidence Appart'city Lille Grand Palais|rt|3|134|19 rue Berthe Morisot|59000||zw|264
-Hôtel Moxy Lille City|h|3|127|3 rue Jean Bart|59000||zi|218
+Hôtel B&B Lille Centre Grand Palais|h|3|135|Rue Berthe Morisot|59000||zo|268|
+Résidence Appart'city Lille Grand Palais|rt|3|134|19 rue Berthe Morisot|59000||zw|264|
+Hôtel Moxy Lille City|h|3|127|3 rue Jean Bart|59000||zi|218|
 Hôtel Novotel Suites Gare Lille Europe|h|4|126|Boulevard de Turin|59000|||
 Hôtel Hilton Lille|h|4|124|335 boulevard de Leeds|59000||x3|1v9
-OKKO Hôtels Lille Centre|h|4|120|13 rue d’Amiens|59800||118|21d
-Lille City Hotel|h|3|114|57 rue de Béthune|59800||114|214
-Résidence Séjours & Affaires Lille Europe|rt|2|113|271 Avenue Willy Brandt|59777||11x|24d
+OKKO Hôtels Lille Centre|h|4|120|13 rue d’Amiens|59800||118|21d|
+Lille City Hotel|h|3|114|57 rue de Béthune|59800||114|214|
+Résidence Séjours & Affaires Lille Europe|rt|2|113|271 Avenue Willy Brandt|59777||11x|24d|
 Hôtel Mama Shelter Lille|h|3|112|97 PLACE SAINT-HUBERT|59800|||
 Hôtel Novotel Lille Centre Grand Place|h|4|104|116 rue de l'Hôpital Militaire|59000||yi|1x9
-Hôtel Holiday Inn Express Lille Centre|h|3|103|75 bis rue Léon Gambetta|59000||10b|1zp
+Hôtel Holiday Inn Express Lille Centre|h|3|103|75 bis rue Léon Gambetta|59000||10b|1zp|
 Hôtel ibis Budget Lille Centre|h|2|102|10 rue de courtrai|59000||yj|22r
-Residence Inn By Marriott Lille|rt|4|102|83 av willy brandt|59777||123|23o
-Hôtel Mercure Lille Centre Grand-Place|h|4|101|2 boulevard Carnot|59800||12e|21r
+Residence Inn By Marriott Lille|rt|4|102|83 av willy brandt|59777||123|23o|
+Hôtel Mercure Lille Centre Grand-Place|h|4|101|2 boulevard Carnot|59800||12e|21r|
 Auberge Eklo Lille|ac||98|6 RUE DU PROFESSEUR LANGEVIN 59000 LILLE|59000||wp|27r
-Hôtel Lille Europe|h|3|97|Avenue Le Corbusier|59777||12c|23g
+Hôtel Lille Europe|h|3|97|Avenue Le Corbusier|59777||12c|23g|
 Hôtel Novotel Lille Centre Gares|h|4|96|49 rue de Tournai|59000||y6|236
-Hôtel ibis Lille Centre Grand Palais|h|3|91|3 rue des Moulins de Garance|59800||10x|248
+Hôtel ibis Lille Centre Grand Palais|h|3|91|3 rue des Moulins de Garance|59800||10x|248|
 Hôtel l'Hermitage Gantois|h|5|89|224 rue Pierre Mauroy|59000|||
-Hôtel Oceania les Augustins|h|4|87|37 rue du Molinel|59800||11f|22r
-Hôtel Alliance Couvent des Minimes|h|4|83|17 Quai du Wault|59800||12b|1yr
+Hôtel Oceania les Augustins|h|4|87|37 rue du Molinel|59800||11f|22r|
+Hôtel Alliance Couvent des Minimes|h|4|83|17 Quai du Wault|59800||12b|1yr|
 Résidence Adagio Lille Centre Grand Place|rt|4|79|76 rue de l'Hôpital Militaire|59000||yi|1x9
 Hôtel Restaurant Campanile Lille Sud - Chr|h|3|76|Rue Jean Charles Borda|59000||u7|22z
 Hôtel Mercure Lille Centre Vieux-Lille|h|4|74|27 rue des Tours|59260||z4|2bz
 Hôtel Babel Lille|h|4|71|19 PLACE DES REIGNAUX|59000|||
-Hôtel Chagnot|h|3|69|24 place de la Gare|59800||11t|22u
+Hôtel Chagnot|h|3|69|24 place de la Gare|59800||11t|22u|
 Grand Hôtel Bellevue|h|4|64|5 rue Jean Roisin|59000||z7|1zg
 Hôtel ibis Lille Lomme Centre|h|3|64|576 avenue de Dunkerque|59160||14o|1m4
 Hôtel Kyriad Lille Gare Grand Palais|h|3|63|53 rue Christophe Colomb|59800||11o|26l
-Greet Hotel Lille Gare Flandres|h|2|62|14 RUE DU MOLINEL|59800||11n|22z
+Greet Hotel Lille Gare Flandres|h|2|62|14 RUE DU MOLINEL|59800||11n|22z|
 Hôtel Brueghel|h|3|61|5 Parvis Saint Maurice|59000||z6|20p
 Hôtel Carlton Lille|h|4|59|3 Rue Pierre Mauroy|59000|||
 Hôtel ibis Lille Centre Grand-Place|h|3|59|21 rue Lepelletier|59000||ve|1w4
 Comfort Hôtel Lille Lomme|h|3|56|110 rue du Grand But|59160||14t|1cn
 Auberge Hi Lille - Stéphane Hessel|ac||55|235, boulevard Paul Painlevé|59000||yi|260
-Brit Hôtel Lille Centre|h|3|54|66 rue littré|59000||z2|1xz
-Hôtel Campanile Lille Ouest Lomme|h|3|50|20 rue du Château D'Isenghien|59160||16k|1f1
-Hôtel l'Arbre Voyageur|h|4|48|45 boulevard Carnot|59800||12s|22b
+Brit Hôtel Lille Centre|h|3|54|66 rue littré|59000||z2|1xz|
+Hôtel Campanile Lille Ouest Lomme|h|3|50|20 rue du Château D'Isenghien|59160||16k|1f1|
+Hôtel l'Arbre Voyageur|h|4|48|45 boulevard Carnot|59800||12s|22b|
 Best Western Premier Why Hôtel|h|4|46|7 Bis Square Morisson|59000|||
 Résidence Residhotel Lille Vauban|rt|3|46|69 boulevard vauban|59000||y2|213
 Hôtel la Valiz|h|3|44|15 Place de la gare|59000|||
 Hôtel de la Treille|h|3|42|7/9 Place Louise de Bettignies|59000|||
-Hôtel ibis Styles Lille Centre Grand Place|h|3|42|28 rue Anatole France|59800||127|224
-Best Western Urban Hôtel|h|3|40|48 bis rue de Valenciennes|59000||ya|24n
+Hôtel ibis Styles Lille Centre Grand Place|h|3|42|28 rue Anatole France|59800||127|224|
+Best Western Urban Hôtel|h|3|40|48 bis rue de Valenciennes|59000||ya|24n|
 Hôtel Saint-Maurice|h|2|38|8 parvis Saint-Maurice|59000||za|20h
 Hôtel de la Paix|h|3|36|46 bis rue de Paris|59000|||
-Hôtel Rosa|h|3|34|11 place de la gare|59800||121|22u
+Hôtel Rosa|h|3|34|11 place de la gare|59800||121|22u|
 Le Grand Hôtel|h|3|34|51 rue Faidherbe|59000||ww|20d
 Hôtel Kanaï|h|3|31|10 rue de béthune|59000||ws|1rm
 Hotel Ambassadeur|h|2|29|4 RUE DE TOURNAI|59800||119|298
 Boa Hôtel|h|4|27|17 place des reignaux|59000|||
-Clarance Hôtel Lille|h|5|27|32 rue de la Barre|59800||12j|1ze
-Calm Appart' Hôtel|h|3|24|2 rue des buisses|59800||126|22t
+Clarance Hôtel Lille|h|5|27|32 rue de la Barre|59800||12j|1ze|
+Calm Appart' Hôtel|h|3|24|2 rue des buisses|59800||126|22t|
 Hôtel de Londres|h|2|20|16 place de la gare|59000||y1|1ym
 Hôtel le Napoléon|h|3|19|17 place de la gare|59000||y0|1yp
 Hôtel du Moulin d'Or|h|3|13|15 rue du Molinel|59800||11l|230
@@ -63,8 +64,8 @@ Citadines Apart'Hotel|h|3|101|Avenue Willy Brandt 83|59777||124|23o|o
 Hôtel Carlton|h|4|59||59800||120|21q|o
 Coke|h||6|Rue Thiers 30|59800||12b|1zw|o
 Les Nids|h||4||59800||13h|21g|o
-Adagio|h||||59800||11o|20c|o
-Ambassadeur|h||||59777||11m|235|o
+Adagio|vv|4|||59800||11o|20c|o
+Ambassadeur|h|2|||59777||11m|235|o
 B&B Hôtel|h|3||Rue Berthe Morisot|59000||zi|26c|o
 Citotel Nord Hotel|h|||Rue du Faubourg d'Arras 48|59000||v5|20m|o
 Cosy's Apart'Hotel Lille Vauban|h|3|||59800||10q|1wj|o
@@ -87,7 +88,37 @@ Résidence Orfea Lille|h|||Allée de Liège 118|59777||12d|23v|o
 The People Lille|ah||||59800||14g|1z2|o
 Treille's Appart|mh||||59800||10z|281|o
 Twenty Campus Lille Bayard - Résidence Étudiante|h||||59000||wv|1yi|o
-VIlla Gounod|mh||||59800||13i|288|o
+VIlla Gounod|vv||||59800||13i|288|o
 Villa Aramis|mh|||Rue d'Artagnan 9|59000||131|29k|o
 Why Hotel Best Western Premier|h|4||Square Morisson 7 bis|59000||11b|20m|o
 13 Chemin des broutteux|ap||||59000||t6|1y4|mo
+Boa Hôtel - BW Signature Collection|h|4||17 Place des Reignaux|59800||126|22k||dt
+Lille Europe par WeHost|vv|1||55 Rue du Faubourg de Roubaix|59800||12x|25o||dt
+Hôtel Le Napoléon|h|3||17 Place de la Gare|59800||123|22x||dt
+L'Hermitage Gantois|h|5||224 Rue Pierre Mauroy|59800||10f|22i||dt
+Hôtel La Valiz|h|3||13 Place de la Gare|59800||122|22w||dt
+Novotel Suites Lille Europe|h|4||Boulevard de Turin|59777||12i|24w||dt
+Mama Shelter Lille|h|3||97 Place Saint-Hubert|59800||12m|23a||dt
+Ibis Lille Centre Grand Place|h|3||21 Rue Lepelletier|59800||12c|214||dt
+Novotel Lille Centre Gares|h|4||49 Rue de Tournai|59800||11d|23z||dt
+Gourmet Bar|h|||49 Rue de Tournai|59800||11d|23x||dt
+Hôtel Saint-Maurice|h|2||8 Parvis Saint-Maurice|59800||11o|22e||dt
+Hôtel Brueghel|h|3||5 Parvis Saint-Maurice|59800||11t|225||dt
+Ibis Lille Centre Gares|h|3||29 Avenue Charles Saint-Venant Le Forum|59000||11f|23b||dt
+Ibis Budget Lille Gares Vieux-Lille|h|2||10 Rue de Courtrai|59800||13j|22f||dt
+Hôtel Kanaï|h|3||10 Rue de Béthune Entrée Rue de la Vieille Comédie|59000||11i|21d||dt
+Résidence Hôtelière Edgar Suites Lille - Faidherbe|vv|1||40 Place de la Gare|59800||11q|22z||dt
+Novotel Lille Centre Grand Place|h|4||116 Rue de l'Hôpital Militaire|59800||120|201||dt
+Novotel Café|h|||116 Rue de l'Hôpital Militaire|59800||120|201||dt
+Grand Hôtel Bellevue|h|4||5 Rue Jean Roisin|59800||11y|20v||dt
+Hilton Lille|h|4||335 Boulevard de Leeds|59777||12w|24m||dt
+Le Jane|h|||45 Boulevard Carnot|59000||12s|22b||dt
+Why Dinette Bar|h|||7B Square Morisson|59800||11a|20m||dt
+Au Chat Qui Dort Lille - Magasin|vv|||11 Rue du Magasin|59800||14j|1yq||dt
+Le 84 Sainte Cath'|vv|||84 Rue Sainte-Catherine|59800||13i|1yn||dt
+Maison Familiale Hospitalière|vv|||3 Place de Verdun|59000||vk|1tk||dt
+Au Chat Qui Dort Lille - Archives 18|vv|||18 Rue des Archives|59800||13x|209||dt
+Appart Hôtel Little Suite - Colas|vv|||9B Rue du Lieutenant Colpin|59800||13l|1yv||dt
+Au 30|vv|||30 Rue Paul Duez|59800||10x|24d||dt
+Eklo Lille|h|||6 rue du Professeur Langevin|59000||x4|26q||dt
+L'EUROPA|h|||335 boulevard de Leeds Hôtel Crowne Plaza|59000||12w|24n||dt

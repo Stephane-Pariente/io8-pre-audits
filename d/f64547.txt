@@ -1,2 +1,5 @@
 @f64547|43.2|-1.6|fr|Ustaritz
-Hôtel Villa Maitia|h|3|9|4 rue des artisans|64480||1ho|14x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Villa Maitia|h|3|9|4 rue des artisans|64480||1ho|14x|
+Chambres et tables d'hôtes EtcheKat|mh|||152 impasse d'Abartaxipikoborda|64480||1my|16u||dt
+Chambres d'hôtes Maison Dihinxenea|mh|||40 chemin Dihinxenea|64480||1h1|14z||dt

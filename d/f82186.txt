@@ -1,2 +1,4 @@
 @f82186|44.0|0.7|fr|Valence
-Hôtel le Tout Va Bien|h|2|21|30 place Sylvain Dumon|82400||tu|1gg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Tout Va Bien|h|2|21|30 place Sylvain Dumon|82400||tu|1gg|
+Camping Val de Garonne|cp|||456, route des Charretiers|82400||qx|1g8||dt

@@ -1,5 +1,6 @@
 @f36200|46.4|1.4|fr|Saint-Marcel
-Hôtel le Prieuré|h|3|15|44 RUE DU RIO|36200||1jd|y1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Prieuré|h|3|15|44 RUE DU RIO|36200||1jd|y1|
 Gîte Le Mage|ap|3|5||36200||1i6|wa|mo
 Gîte Florette|ap|3|3||36200||1ke|v2|mo
 Gîte Ballade Musicale|ap||2||36200||1k2|vg|mo

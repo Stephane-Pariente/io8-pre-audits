@@ -1,7 +1,12 @@
 @f39228|46.5|5.9|fr|Foncine-le-Haut
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 L'Auberge de la Rivière|h||8||39460||182|1c9|o
 Auberge de la Saine|h||||39460||18f|1cm|o
 Les Enguenelles|mh||||39460||15z|1lx|o
 Camping du Val de Saine|cp|3||58 Grande Rue|39460||184|1bx|m
 Gîte du Jura|ch|||Grande Rue 52|39460||17y|1bo|mo
 Gîte la Belle Combe|ch||||39460||18e|1d8|mo
+Camping Le Val de Saine|cp|3||28 Grande Rue|39460||17b|19y||dt
+L'Ecureuil|mh|||16 les Berthets|39460||19i|1ay||dt
+Les Genevriers|mh|||56 Le Bayard|39460||19c|17i||dt
+Chalet familial de Cuiseaux en Val Foncine|ac|||21 Lieu-dit Le Rocheret|39460||19v|1es||dt

@@ -1,12 +1,19 @@
 @f64014|43.2|-1.6|fr|Ainhoa
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Ithurria|h|4|26|Place du Fronton|64250|||
 Hôtel Argi Eder|h|4|25|Route de la chapelle|64250|||
 Hôtel Restaurant Ur-Hegian|h|2|19|Quartier Dancharia|64250|||
-Hôtel Maison Oppoca|h|4|10|303 QUARTIER KARRIKA 64250 AINHOA|64250||tt|s3
-Hôtel Ur Hegian|h||19|Dancharia|64250||pu|qw|o
+Hôtel Maison Oppoca|h|4|10|303 QUARTIER KARRIKA 64250 AINHOA|64250||tt|s3|
+Hôtel Ur Hegian|h|2|19|Dancharia|64250||pu|qw|o
 Hôtel Etchartenea|h||6||64250||pf|qr|o
 Chambres d'hôtes Goitik Ikusita|mh||4||64250||qi|s2|o
 Chambre d'hôtes Goxoki|mh||||64250||wm|p2|o
 Chambre d'hôtes Tartea|mh||||64250||t7|rw|o
 Chambre d'hôtes Xaharenea|mh||||64250||ts|s5|o
 Ohantzea|mh|||Karrika nagusia 423|64250||ti|s5|o
+Restaurant Ithurria|h|||218 Karrika Nagusia|64250||to|s3||dt
+Restaurant Argi Eder|h|||Quartier Boxate 64 , Argiedereko bidea|64250||to|s3||dt
+Hôtel Argi Eder|h|4||Quartier Boxate 64 Argiedereko bidea|64250||137|15u||dt
+Hôtel Ithurria|h|4||218 karrika Nagusia|64250||u0|s0||dt
+Restaurant Ur Hegian|h|||Dancharia 2131, Dantxarineko bidea|64250||to|s3||dt
+Chambre d'hôtes Maison Kampo Ederrena : GRdistes & pèlerins|mh|||48 Hiltegiko Bidea|64250||tt|ry||dt

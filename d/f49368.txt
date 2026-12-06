@@ -1,3 +1,6 @@
 @f49368|47.2|-0.1|fr|Vernantes
-Hôtel Restaurant le Pélican|h|3|10|8 place Pélican|49390||1hq|169
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant le Pélican|h|3|10|8 place Pélican|49390||1hq|169|
 Château de Jalesne|h||||49390||1hn|11r|o
+Suites au Château de Jalesnes|ac|||10 rue de Blou|49390||1hc|14o||dt
+Chambres d'hôtes Saumur Loire|mh|||7 rue de la Galbrunière|49390||1g9|15h||dt

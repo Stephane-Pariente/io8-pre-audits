@@ -1,8 +1,9 @@
 @f68298|48.1|7.0|fr|Sainte-Marie-aux-Mines
-Hostellerie les Bagenelles|h|3|13|15 la Petite Lièpvre|68160||xd|13z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie les Bagenelles|h|3|13|15 la Petite Lièpvre|68160||xd|13z|
 Auberge Belle Vue|mh||||68160||11o|16m|o
 Auberge de la Canardière|h|||La Petite Liepvre 29|68160||ta|z5|o
-Auberge du Petit-Haut|mh||||68160||132|1og|o
+Auberge du Petit-Haut|h||||68160||132|1og|o
 Ferme Auberge Chalet Pierre|mh|||La Côte d'Echery 10|68160||zj|14k|o
 Ferme Auberge de la Liepvrette|mh||||68160||xs|14q|o
 Hôtel-Restaurant Wistub aux Mines d'Argents|h|||Rue du Docteur Weisgerber 8|68160||14g|1ew|o
@@ -10,3 +11,19 @@ Camping les Reflets du Val d'Argent|cp|3||20 rue d'Untergrombach|68160||11j|1b6|
 Centre Le Chauffour|ap||||68160||xp|1bw|mo
 Chalet du petit haut|ch||||68160||14e|1of|mo
 Le petite St Blaise|ap||||68160||17l|1oa|mo
+Chambre d'hôtes La Clé d'Alsace|mh|||70 rue Wilson|68160||14x|1fp||dt
+Chambre d'hôtes Au fil d'argent|mh|||70 rue Wilson|68160||14x|1fp||dt
+Chambres d'hôtes L'éclat de tourmaline|mh|||70 rue Wilson|68160||14x|1fp||dt
+Chambres d'hôtes L'Asperule|mh|||17 rue d'Untergrombach|68160||11d|1bm||dt
+Chambres d'hôtes La Digitale|mh|||17 rue d'Untergrombach|68160||11d|1bl||dt
+Chambres d'hôtes Wistub Le Pas'Sage|mh|||8 Rue du Docteur Weisgerber|68160||14f|1ex||dt
+Refuge Col des Bagenelles du Club Vosgien|ac|||Col des Bagenelles|68160||pu|w4||dt
+Refuge du Ski Club - Jules Frechard|ac|||Col des Bagenelles|68160||qp|12s||dt
+Centre de vacances d'Echery YMCA UCJG Schiltigheim|vv|||1A La Petite Lièpvre|68160||102|17l||dt
+Chambres d'hôtes l'escale des mines|mh|||1 Haute Rue|68160||148|1dt||dt
+Chambre d'hôtes Villa Grimm|mh|||166 rue Clémenceau|68160||140|1d7||dt
+Chambre d'hôtes Angèle|mh|||248B rue Clémenceau|68160||13p|1ao||dt
+Les chambres du Refuge|mh|||20A Fertrupt|68160||14l|1jc||dt
+Chambre d'hôtes chez Mme Nicolaï|mh|||9 Rue du Champs de la Chatte|68160||13h|1dk||dt
+Chambre d'hôtes L'écrin des biches|mh|||27F Lieu-dit Fertrupt|68160||14e|1j0||dt
+Chambre d'hôtes Les Cerisiers|mh|||22 rue des Cerisiers|68160||15h|1j3||dt

@@ -1,5 +1,9 @@
 @f41180|47.2|1.1|fr|Pontlevoy
-Hotel Auberge de l'École|h|2|11|12 route de Montrichard|41400||1gv|16p
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Auberge de l'École|h|2|11|12 route de Montrichard|41400||1gv|16p|
 Les Bordes|mh||||41400||1mu|zk|o
 Belle Lumière|ch||||41400||1i2|og|mo
 La Chenillière|ch||||41400||1i1|oi|mo
+Les loges saint-éloi|mh|||11 Rue des Fourneaux|41400||1h0|163||dt
+La Saulainière|mh|||La Saulainière 10 rue du Paradis|41400||1hb|16w||dt
+La tour levoy|mh|||82 Route de Thenay|41400||1gm|1aj||dt

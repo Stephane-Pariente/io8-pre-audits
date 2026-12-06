@@ -1,8 +1,20 @@
 @f46185|44.8|1.5|fr|Martel
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Domaine les Falaises|h|3|14|Gluges|46600|||
 Hôtel Maison Turenne|h|3|9|AVENUE  LAVEYSSIERE|46600||121|tu
 Hôtel Auberge des 7 Tours|h|2|7|Avenue de Turenne|46600||13v|u7
-Domaine de Grand Lac|h||||46600||13y|jz|o
+Domaine de Grand Lac|ap||||46600||13y|jz|o
 Le Petit Moulin|mh||||46600||11w|u9|o
 Camping les Falaises|cp|2||Gluges|46600||||m
 Vvf Villages Club Essentiel les Rives de Dordogne|vv|3||Pont de Gluges|46600||||m
+Camping Les Falaises|cp|2||231 route des Falaises|46600||uk|z5||dt
+Hôtel Restaurant Domaine Les Falaises|h|3||350 route des falaises|46600||ur|z7||dt
+Hôtel Restaurant Auberge des 7 Tours|h|2||108 route de Turenne|46600||12j|ty||dt
+Auberge Des 7 Tours|h|||108 route de Turenne|46600||11s|tr||dt
+Hôtel Maison Turenne|h|3||84 avenue Jean Lavayssière|46600||wz|z7||dt
+Camping de mon village La Callopie|cp|||La Callopie|46600||12i|tt||dt
+Chambre d'Hôtes du Barri|mh|||123 Rue du Barri de Brive|46600||12a|tn||dt
+La Devinie|mh|||Rue de l'Eglise|46600||11f|uh||dt
+Les Hauts des Magrières|mh|||1700,route des Magrières|46600||vu|xp||dt
+Queen's Escape Château de la Tuilerie|mh|||46260 route de la Dordogne|46600||-3cd|23y||dt
+La Croix Mathieu|mh|||Lieu dit 679 route de la Croix Mathieu|46600||14o|qd||dt

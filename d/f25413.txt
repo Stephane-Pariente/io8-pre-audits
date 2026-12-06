@@ -1,9 +1,12 @@
 @f25413|46.5|6.0|fr|Mouthe
-La Chaumière|mh||3||25240||1lq|1gt|o
-Chalet De la Source|mh||||25240||1lh|1m1|o
-Chez Liadet|mh||||25240||1ea|1fs|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+La Chaumière|ac||3||25240||1lq|1gt|o
+Chalet De la Source|h||||25240||1lh|1m1|o
+Chez Liadet|ap||||25240||1ea|1fs|o
 Gîte Etape La Randonnée|ah||||25240||1n8|1i0|o
 Clarines|ch||||25240||1no|1gd|mo
 La Loge|ch||||25240||1e5|1g1|mo
 Le Toupin|ch||||25240||1e6|1g7|mo
 Les Édelweiss|ch||||25240||1e6|1g4|mo
+Camping Espace Source du Doubs|cp|||24 rue de la Source du Doubs|25240||1lj|1m3||dt
+Le Grand Chalet|vv|||Rue de la Source du Doubs|25240||1lv|1md||dt

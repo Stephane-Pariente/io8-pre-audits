@@ -1,26 +1,26 @@
 @f73065|45.4|5.7|fr|Chambéry
-Hôtel Kyriad Chambéry Centre|h|3|148|371 rue de la république|73000||19i|1r3
-Best Western Hôtel Alexander Park|h|4|99|51 rue Alexander Fleming|73000||1ir|1ia
-Hôtel ibis Chambéry|h|3|87|100 Eugène Ducretet|73000||1ic|1ij
-Hôtel Mercure Chambéry Centre|h|4|81|183 place de la Gare|73000||1bh|1oy
-Hôtel F1 Chambéry Nord|h|1|63|10 RUE PAUL GIDON|73000||1ie|1gi
-Hôtel ibis Budget Chambéry Centre Ville|h|2|61|391 avenue Alsace Lorraine|73000||1cw|1mh
-Hôtel B&B Chambery la Cassine|h|2|54|204 RUE DU DOCTEUR VERNIER|73000||1d1|1p4
-Hôtel Campanile Chambéry|h|3|53|30 rue françois pollet|73000||1i7|1gr
-Hôtel le Cinq|h|4|51|22 faubourg reclus|73000||1aw|1pl
-Hôtel des Princes|h|3|45|4 rue de Boigne|73000||1a8|1pp
+Hôtel Kyriad Chambéry Centre|h|3|148|371 rue de la république|73000||19i|1r3|
+Best Western Hôtel Alexander Park|h|4|99|51 rue Alexander Fleming|73000||1ir|1ia|
+Hôtel ibis Chambéry|h|3|87|100 Eugène Ducretet|73000||1ic|1ij|
+Hôtel Mercure Chambéry Centre|h|4|81|183 place de la Gare|73000||1bh|1oy|
+Hôtel F1 Chambéry Nord|h|1|63|10 RUE PAUL GIDON|73000||1ie|1gi|
+Hôtel ibis Budget Chambéry Centre Ville|h|2|61|391 avenue Alsace Lorraine|73000||1cw|1mh|
+Hôtel B&B Chambery la Cassine|h|2|54|204 RUE DU DOCTEUR VERNIER|73000||1d1|1p4|
+Hôtel Campanile Chambéry|h|3|53|30 rue françois pollet|73000||1i7|1gr|
+Hôtel le Cinq|h|4|51|22 faubourg reclus|73000||1aw|1pl|
+Hôtel des Princes|h|3|45|4 rue de Boigne|73000||1a8|1pp|
 Fasthôtel Chambéry|h|1|41|230 rue des épinettes|73000||1li|1i0
-Brit Hôtel Chambéry|h|2|36|1860 avenue des Landiers|73000||1j4|1ia
+Brit Hôtel Chambéry|h|2|36|1860 avenue des Landiers|73000||1j4|1ia|
 Hôtel Actuel|h|3|36|1 avenue de la Boisse|73000||1cm|1o3
-Hôtel ibis Styles Chambéry Centre Gare|h|3|36|154 RUE SOMMEILLER|73000||1b7|1p8
+Hôtel ibis Styles Chambéry Centre Gare|h|3|36|154 RUE SOMMEILLER|73000||1b7|1p8|
 Hôtel la Maison des Ducs|h|3|29|14, Avenue Des Ducs De Savoie|73000||1ap|1pu
 Hôtel le Château de Candie|h|4|26|533 rue du Bois de Candie|73000||1k2|1k4
-Petit Hôtel Confidentiel|h|5|15|10 rue de la Trésorerie|73000||1a0|1oi
-Hôtel Ô Pervenches|h|3|10|600 chemin des Charmettes|73000||17a|1s2
+Petit Hôtel Confidentiel|h|5|15|10 rue de la Trésorerie|73000||1a0|1oi|
+Hôtel Ô Pervenches|h|3|10|600 chemin des Charmettes|73000||17a|1s2|
 Hôtel L'Actuel|h|3|36|1|73000||1bk|1ow|o
 Au Coin Du Chemin|h||||73000||1dt|1jg|o
 B&B Hôtel|h|||204|73000||1d6|1p6|o
-Hôtel des Artistes|h||||73000||19s|1qc|o
+Hôtel des Artistes|h|2|||73000||19s|1qc|o
 Infanti Flavio|ah|||64|73000||1de|1j7|o
 La ferme du Petit Bonheur|mh||||73000||17r|1qt|o
 Les Cerisiers|mh||||73000||1kj|1mu|o

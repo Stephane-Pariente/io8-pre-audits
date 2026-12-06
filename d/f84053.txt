@@ -1,4 +1,7 @@
 @f84053|44.2|4.8|fr|Grillon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Auberge des Papes|mh||3|Route de Grignan|84600||1iy|xn|o
-Mas Loisonville|mh||||84600||1km|120|o
+Mas Loisonville|ac||||84600||1km|120|o
 Camping le Garrigon|cp|4||Chemin de Visan|84600||1g7|102|m
+L'Hacienda Provençale|mh|||27 ancienne route de Valréas|84600||1i3|10u||dt
+Le Mas du Sillot|ac|||Le Mas du Sillot Quartier les plans|84600||1ms|14i||dt

@@ -1,4 +1,6 @@
 @f68239|47.7|6.8|fr|Oberbruck
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Ferme Auberge du Gresson|mh||7||68290||yn|s1|o
-Gîte Evasion nature|ch||||68290||t7|13t|mo
-Gîte La Maison de Béatrice|ch||||68290||ue|13u|mo
+Gîte Evasion nature|ch|3|||68290||t7|13t|mo
+Gîte La Maison de Béatrice|ch|3|||68290||ue|13u|mo
+Auberge-Refuge du Neuweiher|ac|||rue du Neuweiherwald|68290||10t|tk||dt

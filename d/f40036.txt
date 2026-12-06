@@ -1,3 +1,8 @@
 @f40036|43.5|-1.5|fr|Bénesse-Maremne
-Motel des Landes|mo||73||40230||zp|zm|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Motel des Landes|h||73||40230||zp|zm|o
 Riad Landais|mh||2||40230||13t|158|o
+Riad Landais|mh|||681 chemin de Laste|40230||10n|11b||dt
+La Pigressa|mh|||838 Chemin de Laste|40230||151|16h||dt
+Les Chênes|mh|||60 Impasse du Clocher|40230||10w|12d||dt
+Sewa surf house|ac|||34 Rue du Petit Poutch|40230||11w|12u||dt

@@ -1,4 +1,6 @@
 @f67205|48.5|7.6|fr|Hœrdt
-Hotel Akena Hoerdt Strasbourg|h|3|67|9 RUE MARGUERITE PEREY|67720||1e2|1da
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Akena Hoerdt Strasbourg|h|3|67|9 RUE MARGUERITE PEREY|67720||1e2|1da|
 Ried & Co|mh||2||67720||1k8|1fj|o
-Au Cygne|h|2|||67720||1ic|1ff|o
+Au Cygne|ap|2|||67720||1ic|1ff|o
+Chambre d'hôte Chamb'Im Leh|mh|||9 rue LEH|67720||1if|1e8||dt

@@ -1,3 +1,7 @@
 @f43112|44.9|3.4|fr|Langeac
-Hotel Auberge Île d'Amour|h|2|10|17 Avenue du Gévaudan|43300||1hl|t4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Auberge Île d'Amour|h|2|10|17 Avenue du Gévaudan|43300||1hl|t4|
 Camping des Gorges de l'Allier|cp|3||Rue jean baptiste tuja|43300||1k5|r0|m
+Camping des Gorges de L'Allier|cp|3||Domaine du Pradeau Rue Jean-Baptiste Tuja|43300||1k9|rn||dt
+Gîte du Dolmen|ac|||140 route de Poursanges|43300||1em|bj||dt
+Grand Gîte de l'Ile d'Amour|ac|||24 avenue Danton|43300||1id|r7||dt

@@ -1,5 +1,6 @@
 @f74188|46.1|6.6|fr|Montriond
-Hôtel du Lac|h|2|20|2656 Route du Lac|74110||uf|xl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel du Lac|h|2|20|2656 Route du Lac|74110||uf|xl|
 Auberge du Mont-Rond|h||18|Route de Thonon 21|74110||qy|q1|o
 Centre Vacances Jean Bosco|ah|||Chemin des Albertans 685|74110||uu|141|o
 Alpine Retreat|ch|||Chemin des Hauts de l'Élé 159|74110||p2|si|mo

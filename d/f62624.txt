@@ -1,10 +1,18 @@
 @f62624|50.3|2.8|fr|Noyelles-Godault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Kyriad Eco Lille Sud - Noyelles-Godault|h|2|85|Rue de Beaumont|62950||v3|1g0
-Hôtel Novotel Lens Noyelles|h|4|81|Avenue de la République|62950||vl|1ga
+Hôtel Novotel Lens Noyelles|h|4|81|Avenue de la République|62950||vl|1ga|
 Hôtel B&B Lens Noyelles Godault|h|2|72|Rue de Beaumont|62950||v3|1g0
-Fasthôtel Noyelles Godault|h|1|56|32 rue de Beaumont|62950||uq|1fk
-Ace Hôtel Noyelles Godault Lille|h|3|55|Rue de Beaumont|62950||v3|1g0
+Fasthôtel Noyelles Godault|h|1|56|32 rue de Beaumont|62950||uq|1fk|
+Ace Hôtel Noyelles Godault Lille|h|3|55|Rue de Beaumont|62950||v3|1g0|
 Comfort Hôtel Hénin-Beaumont Noyelles-Godault|h|3|54|10 Route de Beaumont|62950||ve|1fx
-Cap Hôtel|h|2|43|2 route de Beaumont|62950||ve|1g7
+Cap Hôtel|h|2|43|2 route de Beaumont|62950||ve|1g7|
 B&B Hôtel|h|||Lotissement quiery 2|62950||v7|1fx|o
 Première Classe|h||||62950||v9|1fq|o
+ACE Hôtel|h|3||Rue de Beaumont Parc de Quiercy|62950||tx|1et||dt
+Hôtel Cerise Lens|h|1||Rue de Beaumont|62950||tx|1et||dt
+HOTEL PREMIERE CLASSE|h|||Rue de Beaumont|62950||u1|1ek||dt
+Comfort Hôtel Lens Noyelles-Godault|h|3||Route de Beaumont|62950||tx|1et||dt
+Novotel Lens Noyelles|h|||avenue de la république Centre Commercial|62950||vv|1e1||dt
+Les espaces du Novotel Lens Noyelles|h|||Centre Commercial Aushopping|62950||vb|1do||dt
+RESTAURANT CAMPANILE|h|||Rte de Baumont|62950||tw|1f1||dt

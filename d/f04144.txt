@@ -1,4 +1,7 @@
 @f04144|43.6|6.2|fr|La Palud-sur-Verdon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Gorges du Verdon|h|4|30|Route de la Maline|04120||1aq|11x
-Hôtel le Panoramic|h|2|22|615 route de moustiers|04120||1cn|10v
+Hôtel le Panoramic|h|2|22|615 route de moustiers|04120||1cn|10v|
 Hôtel le Provence|h|3|20|ROUTE DE LA MALINE|04120||1aq|11x
+Hotel & Spa des Gorges du Verdon|h|4||50 chemin de Boulogne|04120||1cp|143||dt
+Hôtel Le Provence|h|3||95 route de La Maline|04120||1ds|137||dt

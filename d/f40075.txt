@@ -1,5 +1,9 @@
 @f40075|43.7|-1.3|fr|Castets
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Greet Hôtel Castets Coeur des Landes|h|2|61|90 IMPASSE DU BASILE|40260||1b8|19a
-Hôtel The Originals les Bruyères|h|3|55|190 impasse du Basile|40260||1bf|199
+Hôtel The Originals les Bruyères|h|3|55|190 impasse du Basile|40260||1bf|199|
 Ferme Auberge Lesca|mh||||40260||1od|1fp|o
 Palika Lodge|ch||||40260||1e0|vv|mo
+Greet Hôtel Cœur des Landes|h|2||90 impasse du Basile|40260||1bd|19h||dt
+La Tchanka|h|||A63 - Sortie N°12 ZAC de Cazalieu 190 B impasse du Basile|40260||1ep|16d||dt
+La Côte d'Argent|h|||44 rue du Pont Neuf|40260||1es|168||dt

@@ -1,17 +1,18 @@
 @f14117|49.1|-0.3|fr|Cabourg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Thalazur Cabourg|h|4|165|44 avenue Charles De Gaulle|14390||1fx|1bb
 Mercure Cabourg Hôtel & Spa|h|4|82|Avenue Michel D'Ornano|14390||1e5|1d5
-Le Grand Hôtel Cabourg MGallery|h|5|71|Les jardins du casino|14390||1hm|1f9
-Résidence Odalys les Dunettes|rt|3|42|29 BOULEVARD DES BELGES|14390||1gd|1dj
+Le Grand Hôtel Cabourg MGallery|h|5|71|Les jardins du casino|14390||1hm|1f9|
+Résidence Odalys les Dunettes|rt|3|42|29 BOULEVARD DES BELGES|14390||1gd|1dj|
 Hôtel du Golf|h|2|39|Avenue Michel d'Ornano|14390||1e5|1d5
 Hôtel de Paris|h|3|22|39 Avenue de la mer|14390||1gw|1f4
 Hôtel du Parc|h|2|17|31/33 avenue du Général Leclerc|14390||1fw|1f0
 Hôtel Restaurant la Champagne-Ardenne|h|2|15|11 place du marché|14390||1gs|1fn
-Hôtel la Villa les Mots Passants|h|2|14|24 avenue du Général Leclerc|14390||1fx|1en
-Hôtel & Spa le Castel|h|4|13|4 avenue alfred piat|14390||1h2|1fm
+Hôtel la Villa les Mots Passants|h|2|14|24 avenue du Général Leclerc|14390||1fx|1en|
+Hôtel & Spa le Castel|h|4|13|4 avenue alfred piat|14390||1h2|1fm|
 Chambres d'Hôtes La Raspelière|mh|||Rue du Commerce 12|14390||1fg|1fm|o
 Hôtel Les Bains|h|4|||14390||1gp|1aw|o
-Mercure|h||||14390||1em|1es|o
+Mercure|h|4|||14390||1em|1es|o
 O P'tit Nid|h|||Avenue du Général Leclerc 5|14390||1fp|1fo|o
 Appartement touristique (nom non renseigné)|ap|||3006|14390||1fs|1bc|mo
 Appartement touristique (nom non renseigné)|ap|||Avenue du Président Raymond Poincaré 20|14390||1hb|1gb|mo
@@ -19,3 +20,15 @@ Camping Oasis de Cabourg|cp|1||89 avenue charles de gaulle|14390||1fi|18r|m
 Camping Résidence le Toucan|cp|1||270 chemin cailloué|14390||1eu|18s|m
 Camping la Pommeraie|cp|2||81 Avenue Guillaume le Conquérant|14390||1eq|18z|m
 Village et Locations de Vacances Sweet Home|vv|3||62 Avenue Charles de Gaulle|14390||1fs|1ae|m
+Le Balbec (Grand Hôtel)|h|||Jardins du Casino|14390||1hw|1f7||dt
+La Belle Époque (Grand Hôtel)|h|||Jardins du Casino|14390||1hv|1f7||dt
+Villa Maurice|mh|||Jardins du Casino|14390||1hj|1fb||dt
+Thalazur Cabourg|h|4||44 avenue Charles de Gaulle|14390||1go|1as||dt
+Lagrange Vacances Les Résidences|vv|||Avenue Durand Morimbau|14390||1id|1ie||dt
+Villa l'Argentine|mh|||3 jardins du Casino|14390||1hl|1ff||dt
+Le Poisson d'Argent|h|||44 avenue Charles de Gaulle THALAZUR CABOURG|14390||1go|1au||dt
+Mme Munch|mh|||15 avenue du Maréchal Foch|14390||1hg|1dv||dt
+PRL Le Vert Pré|cp|||Avenue Guillaume Le Conquérant|14390||1e0|17g||dt
+Espace Pierre Soismier Cabourg|cp|||70 Avenue Charles de Gaulle|14390||1fq|1a3||dt
+Résidence Domitys Le Carrousel|vv|||4 avenue André Thiers|14390||1f8|1bu||dt
+Villa Henriette|h|||39 avenue de la Mer|14390||1gy|1f6||dt

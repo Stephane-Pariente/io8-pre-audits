@@ -1,4 +1,5 @@
 @f07201|44.3|4.2|fr|Ruoms
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Savel|h|3|16|38 rue des Brasseries|07120||177|124
 Hôtel le Plan B|h|3|9|Quartier la Chapoulière|07120||105|106
 Château de Chaussy|mh||||07120||14k|14e|o
@@ -15,3 +16,7 @@ Camping la Grand'terre|cp|4||64 chemin de la Grand'Terre|07120||zi|10r|m
 Camping le Carpenty|cp|3||Route de Grospierres|07120||108|11a|m
 Camping les Paillotes|cp|4||7 chemin Espédès|07120||19b|13q|m
 Maison d'hôtes (nom non renseigné)|mh||||07120||17o|11h|mo
+Camping le Carpenty|cp|3||10 chemin Fay et Carpenty D111|07120||z3|zu||dt
+Camping Yelloh! Village la Plaine|cp|5||247 chemin de la Plaine|07120||zc|11l||dt
+Camping les Paillotes en Ardèche à Ruoms - Adults Only|cp|4||7, Chemin de l'Espédès|07120||188|135||dt
+Le Plan B|h|3||910 route de Grospierres|07120||101|10q||dt

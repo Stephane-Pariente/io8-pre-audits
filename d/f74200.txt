@@ -1,5 +1,6 @@
 @f74200|46.2|6.4|fr|Neuvecelle
-Hôtel Ermitage Évian Resort|h|4|80|1230 avenue du Léman|74500||1i2|1it
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Ermitage Évian Resort|h|4|80|1230 avenue du Léman|74500||1i2|1it|
 Hôtel Restaurant la Verniaz|h|4|41|1417 Avenue du Léman|74500||1ih|1k3
 Hôtel le Panorama|h|3|28|Grande Rive|74500||1ju|1o4
 La Verniaz|h|4|40|Avenue du Léman 1404|74500||1ho|1il|o
@@ -10,3 +11,4 @@ Cyclamen|ch||||74500||1hi|1ig|mo
 Gentiane|ch||||74500||1hh|1id|mo
 Liseron|ch||||74500||1hj|1ik|mo
 Passiflore|ch||||74500||1hj|1ib|mo
+Hôtel Le Panorama|h|3||250 route du Lac Grande Rive|74500||1kd|1ob||dt

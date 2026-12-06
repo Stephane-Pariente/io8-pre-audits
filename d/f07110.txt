@@ -1,4 +1,5 @@
 @f07110|44.3|4.1|fr|Joyeuse
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Cèdres|h|3|43|La Glacière|07260||1dx|145
 L'Europe|h||||07260||1e1|11c|o
 1|ch||||07260||1bq|10t|mo
@@ -22,3 +23,4 @@ Camping le sous Perret|cp|3||Sous Perret|07260||1d8|176|m
 Isla Cool Douce|ap||||07260||1dn|16j|mo
 La Lauzette|ch||||07260||19r|155|mo
 Mas de la Grenouillère|ch|||Chemin de Jamelle 583|07260||1br|110|mo
+Camping le Sous Perret|cp|3||1480 chemin de Garel|07260||1co|199||dt

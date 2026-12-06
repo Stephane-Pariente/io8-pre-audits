@@ -1,4 +1,7 @@
 @f33342|44.8|-0.2|fr|Puisseguin
-Château Fleur de Roques|h|3|20|Lieu-dit roques|33570||14q|zt
-Villa Heloise|h|3|6|1 route de Monbadon|33570||11b|zs
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château Fleur de Roques|h|3|20|Lieu-dit roques|33570||14q|zt|
+Villa Heloise|h|3|6|1 route de Monbadon|33570||11b|zs|
 La Rose des Vents|ch||||33570||10w|19x|mo
+Les Secrets de Tifayne|mh|||2 Impasse Tifayne Maubadon|33570||11r|19i||dt
+Chambre d'hôtes Noailles|mh|||Monbadon 6 impasse de Noailles|33570||12j|190||dt

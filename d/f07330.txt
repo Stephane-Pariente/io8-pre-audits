@@ -1,14 +1,15 @@
 @f07330|44.2|4.2|fr|Vallon-Pont-d'Arc
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys les Sources de Manon|rt|3|145|Lieu-dit Mas de boule|07150||1ma|1iz
 Hôtel le Clos des Bruyères|h|3|32|Route des Gorges|07150||1h4|1l2
 Hôtel le Belvédère|h|3|28|Route des Gorges de l'Ardéche|07150||1h4|1l2
 Hôtel le Passage de Vallon|h|1|15|1 rue du château|07150||1ll|1i6
-Hôtel Villa Walbaum|h|4|11|615 route des Estrades|07150||1ls|1au
+Hôtel Villa Walbaum|h|4|11|615 route des Estrades|07150||1ls|1au|
 Lou Visetto, gîtes 3* et chambres d'hôtes|mh||5|Chemin de Prasserat 364|07150||1ng|1c8|o
 CREPS Rhône-Alpes|mh|||Passage de la Première Armée|07150||1j8|1fv|o
 Hôtel Berneron|h|||Rue du Miarou|07150||1ll|1ig|o
 Hôtel Prehistoric Lodge|h||||07150||1ep|1lt|o
-Le Belvédère|h||||07150||1dk|1ou|o
+Le Belvédère|h|3|||07150||1dk|1ou|o
 Le Clos Charmant|h||||07150||1kp|1hf|o
 Le Manoir du Raveyron|h||||07150||1kv|1hg|o
 Camping Arc en Ciel|cp|4||359 chemin du moulin|07150||1mz|15t|m
@@ -29,3 +30,8 @@ Camping les Rives d'Arc Sud|cp|4||Route des Gorges|07150||1h4|1l2|m
 Domaine de Chames|ch||||07150||1db|1re|mo
 Gites le moulins|ch||||07150||1kd|1fs|mo
 La Cour des Miracles|ap||||07150||1m1|1ir|mo
+Camping la Roubine|cp|5||672, Chemin de la Roubine|07150||1kw|1di||dt
+Camping le Vieux Vallon|cp|3||Quartier la Combe 206 chemin du Vieux Vallon|07150||1jh|1ju||dt
+Yelloh! Village la Plage Fleurie*****|cp|5||225 chemin de la Galine|07150||1ll|16p||dt
+Les Rives d'Arc|cp|4||1050 Route des Gorges|07150||1ix|1jm||dt
+Camping Beau Rivage **** sud Ardèche|cp|4||07150 714 chemin du savel|07150||1l4|19e||dt

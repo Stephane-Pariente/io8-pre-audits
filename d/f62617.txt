@@ -1,2 +1,4 @@
 @f62617|50.3|2.5|fr|Nœux-les-Mines
-Hôtel la Maison Rouge|h|3|40|374 route nationale|62290||1ak|1bx
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Maison Rouge|h|3|40|374 route nationale|62290||1ak|1bx|
+Hôtel La Maison Rouge|h|3||374 Route Nationale|62290||1ho|177||dt

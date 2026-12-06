@@ -1,9 +1,10 @@
 @f34150|43.2|3.4|fr|Marseillan
-Résidence la Grenadine|rt|3|85|Rue Jacques Brel|34340||xy|17g
-Résidence les Marines d'Hélios|rt|2|35|7 rue Georges Brassens|34340||xd|171
-Hôtel le Richmont|h|3|34|48 Allée André Filliol|34340||wv|177
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence la Grenadine|rt|3|85|Rue Jacques Brel|34340||xy|17g|
+Résidence les Marines d'Hélios|rt|2|35|7 rue Georges Brassens|34340||xd|171|
+Hôtel le Richmont|h|3|34|48 Allée André Filliol|34340||wv|177|
 Hôtel les Dunes|h|3|27|Rue Arc En Ciel|34340||yj|18n
-Logis Hôtel Restaurant la Chaumière|h|2|12|1150 Avenue de Sète|34340||yk|185
+Logis Hôtel Restaurant la Chaumière|h|2|12|1150 Avenue de Sète|34340||yk|185|
 La Bellonette|mh||||34340||1h9|17u|o
 Camping Beach Garden les Méditerranées|cp|5||Avenue des campings|34340||uy|146|m
 Camping Beau Séjour|cp|3||11 chemin des Embruns|34340||tt|13u|m
@@ -21,3 +22,18 @@ Camping la Plage|cp|3||69 chemin du Payrollet|34340||ui|14i|m
 Camping le Galet|cp|3||233 avenue des Campings|34340||vi|13c|m
 Camping le Paradou|cp|3||2 IMPASSE RONSARD|34340||xr|187|m
 Camping le Rieu|cp|3||174 chemin du Payrollet|34340||un|149|m
+CAMPING BEAUREGARD PLAGE|cp|3||250 chemin de l'Airette|34340||vv|15d||dt
+CAMPING LES MEDITERRANEES NOUVELLE FLORIDE|cp|5||562 avenue des Campings|34340||ud|13j||dt
+DOMAINE DE FÉÉRIX|cp|5||325 avenue de Sète|34340||xa|15o||dt
+CAMPING ROBINSON|cp|4||22 quai de plaisance|34340||x7|17k||dt
+CAMPING LE GALET|cp|3||233 avenue des Campings|34340||v0|148||dt
+CAMPING LES MEDITERRANEES BEACH GARDEN|cp|5||Avenue des Campings 1078 avenue des campings|34340||td|12c||dt
+HÔTEL LES DUNES|h|3||RN 112 Rue de l'arc-en-ciel|34340||yq|194||dt
+AIRE NATURELLE DE CAMPING VILLEMARIN|cp|||Route de Mèze Domaine de Villemarin|34340||1iy|159||dt
+DOMAINE TARBOURIECH|h|1||Domaine de Villemarin|34340||1iw|158||dt
+CAMPING LE GRILLON DES MERS|cp|||782 avenue des Campings|34340||tz|133||dt
+RÉSIDENCE LES GANIVELLES|h|||2 Rue du Grenache Terre Mer Soleil|34340||wo|15p||dt
+LA DEMEURE TERRISSE|h|||2 rue du général de Gaulle|34340||17d|zm||dt
+CAMPING LA MOUETTE|cp|||Chemin du Payrollet|34340||vw|129||dt
+RÉSIDENCE LES FLAMANTS ROSES|h|||Terre Mer Soleil 10 avenue de Richemond|34340||wt|16f||dt
+AUX IRIS - AUX IRIS|mh|||20 Ter Rue de Belfort|34340||18a|yn||dt

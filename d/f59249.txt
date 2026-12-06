@@ -1,4 +1,8 @@
 @f59249|49.9|3.9|fr|Fourmies
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Fourmies|h|3|31|Rue des étangs des Moines|59610||sj|1a0
-Hôtel Château de la Marlière|h|3|16|62-64 rue Théophile Legrand|59610||xb|12q
+Hôtel Château de la Marlière|h|3|16|62-64 rue Théophile Legrand|59610||xb|12q|
 Camping les Étangs des Moines|cp|4||100 rue des étangs|59610||th|18w|m
+Hôtel Ibis|h|3||Les étangs des Moines|59610||tj|19n||dt
+Hôtel Ibis Fourmies|h|3||Les étangs des moines|59610||tp|18n||dt
+Camping Les Etangs des Moines|cp|4||100 rue des étangs|59610||u2|18b||dt

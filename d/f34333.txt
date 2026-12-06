@@ -1,5 +1,6 @@
 @f34333|43.3|3.6|fr|Vic-la-Gardiole
-Hôtel la Reserve|h|2|24|15 route de montpellier|34110||1f7|1bz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Reserve|h|2|24|15 route de montpellier|34110||1f7|1bz|
 Hôtellerie de Balajan|h|3|19|41 route de Montpellier|34110||1e0|1c0
 Camping Altéa|cp|3||1 Route des Aresquiers|34110||1jp|1gb|m
 Camping New Day|cp|3||Route départementale 612|34110||1kt|1hn|m
@@ -7,3 +8,8 @@ Camping le Clos Fleuri|cp|2||Route de la Mer|34110||1ej|1c4|m
 Camping les Salins de la Gardiole|cp|4||31 route de fontignan|34110||1hb|1dt|m
 Hôtel (nom non renseigné)|h||||34110||1f7|1c6|mo
 Maison d'hôtes (nom non renseigné)|mh||||34110||1gk|1je|mo
+CAMPING NEW DAY|cp|3||27 route de Montpellier RD 612, 27 La Plaine Basse|34110||1ei|1ce||dt
+LOGIS HÔTELLERIE DE BALAJAN|h|3||41 route de Montpellier D 612|34110||1da|1bw||dt
+CAMPING LE MAS DES ROSES|cp|3||1 route des Aresquiers|34110||1jo|1fx||dt
+CAMPING LES ARESQUIERS|cp|||36 bis route des Aresquiers|34110||1ax|1lf||dt
+CAMPING LE CLOS FLEURI|cp|2||40 avenue de la Mission|34110||1fd|1j1||dt

@@ -1,9 +1,10 @@
 @f56054|47.5|-3.3|fr|Erdeven
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel des Pins|h|3|20|Rue Nationale|56410||146|13j
-Hôtel Maison des Dunes|h|3|18|14 rue de l'Océan|56410||134|142
+Hôtel Maison des Dunes|h|3|18|14 rue de l'Océan|56410||134|142|
 Hotel la Voile Bleue|h|2|16|2 route de la plage|56410||12p|14d
 Centre de vacances Keravel|h||||56410||vk|15w|o
-Naéco Erdeven|h||||56410||157|12q|o
+Naéco Erdeven|h|3|||56410||157|12q|o
 Camping Keravel Vacances|cp|4||Boulevard de l'Atlantique|56410||w5|13m|m
 Camping Kerzerho|cp|4||Route de Plouharnel|56410||y4|198|m
 Camping Municipal de Kerhillio|cp|1||Place de la Mairie|56410||13b|13y|m
@@ -14,3 +15,12 @@ Camping la Croix Villieu|cp|4||6 la Croez Villieu|56410||10v|13l|m
 Camping les Ormeaux|cp|2||Kerhillio|56410||xb|118|m
 Camping les Sept Saints|ch|5|||56410||17b|zd|mo
 Village de Vacances Keravel Vacances|vv|3||Boulevard de l'Atlantique|56410||w5|13m|m
+Camping les Mégalithes|cp|3||Chemin des Saules Kerfélicité|56410||zq|16s||dt
+Camping municipal de Kerhillio|cp|1||Boulevard de l'Atlantique Kerhillio|56410||w4|145||dt
+Camping les 7 Saints|cp|5||2 Lieu dit Les 7 Saints|56410||10o|165||dt
+Camping les Ormeaux|cp|2||Kerhillio|56410||ww|11d||dt
+Camping Kerzerho|cp|4||62 Rue des Menhirs|56410||10q|16a||dt
+Logis Hôtel La Voile Bleue|h|2||2 Lieu-dit Le Narbon|56410||zz|139||dt
+Camping l'Idéal|cp|3||12 Lisveur Route de la Plage -|56410||xn|11x||dt
+Chambre La Rose Trèmière - Le Coz|mh|||2 Kerhillio|56550||1k0|1d7||dt
+Chambre Les Hortensias - Le Coz|mh|||2 Kerhillio|56550||vv|10h||dt

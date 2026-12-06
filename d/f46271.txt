@@ -1,2 +1,4 @@
 @f46271|44.7|1.7|fr|Saint-Jean-Lespinasse
-Hôtel les Trois Soleils de Montal|h|4|29|687 route de Montal|46400||195|19x
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel les Trois Soleils de Montal|h|4|29|687 route de Montal|46400||195|19x|
+Restaurant Gastronomique Les 3 Soleils|h|||687 Route de Montal|46400||197|19o||dt

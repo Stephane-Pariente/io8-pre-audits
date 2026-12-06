@@ -1,5 +1,9 @@
 @f19010|44.9|1.8|fr|Argentat-sur-Dordogne
-Hôtel le Sablier du Temps|h|3|24|13 avenue Joseph Vachal|19400||1i1|127
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Sablier du Temps|h|3|24|13 avenue Joseph Vachal|19400||1i1|127|
 Camping Municipal du Longour|cp|3||Le Longour|19400||1k9|13o|m
 Maison d'hôtes (nom non renseigné)|mh||||19400||1id|11b|mo
 Pierre & Vacances Les Belles Rives|ap||||19400||1gj|11p|mo
+Hôtel Fouillade|h|||11 place Gambetta|19400||1hr|11c||dt
+Auberge des Gabariers|h|||15 Quai Lestourgie|19400||1hh|12y||dt
+Résidence Les Belles Rives - Maeva Home|vv|||Rue Saint-Etienne d'Obazine|19010||1gk|11j||dt

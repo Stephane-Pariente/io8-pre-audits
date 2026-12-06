@@ -1,4 +1,5 @@
 @f74208|45.8|6.5|fr|Passy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Tourisme|h|2|10|6 rue d'Anterne, Plateau D'Assy|74190||zz|1ew
 Hotel Sabaudia|h||||74190||12q|1lf|o
 Résidence Le Fontenay Mont-Blanc|h||||74190||153|1pc|o
@@ -6,3 +7,6 @@ Camping Village Mont-Blanc l'Écureuil|cp|3||132 route de l'Arve|74190||||m
 Camping les Îles|cp|3||245 route des lacs|74190||z2|14r|m
 Hôtel (nom non renseigné)|h||||74190||11t|1m7|mo
 Village de Vacances Guebriant|vv|3||2030 Route de Plaine Joux|74190||167|1sc|m
+Flower Camping Les Iles|cp|3||Lac de Passy 245 route des Lacs|74190||yi|15w||dt
+Camping Village-Mont-Blanc l'Écureuil|cp|3||Lac de Passy 132 route de l'Arve|74190||z8|15k||dt
+Best Western Plus Pays du Mont-Blanc  - Auberge de l'Orangerie|h|4||3 carrefour de la Charlotte|74190||zw|170||dt

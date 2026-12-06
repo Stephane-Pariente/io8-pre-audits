@@ -1,4 +1,6 @@
 @f78358|48.8|2.0|fr|Maisons-Laffitte
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Quality Suites Maisons-Laffitte|rt|3|102|16-18 rue de Paris|78600||14j|163
-Hôtel ibis Maisons-Laffitte|h|3|89|6 rue de Paris|78600||14k|161
+Hôtel ibis Maisons-Laffitte|h|3|89|6 rue de Paris|78600||14k|161|
 Camping Sandaya International de Maison Laffitte|cp|4||1 rue Johnson|78600||131|149|m
+Hôtel Restaurant Ibis Maisons Laffitte|h|3||6 rue de Paris|78600||14a|16p||dt

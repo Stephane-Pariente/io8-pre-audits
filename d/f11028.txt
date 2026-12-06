@@ -1,4 +1,6 @@
 @f11028|42.7|1.8|fr|Belcaire
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant Bayle|h|2|10|38 avenue d'ax-les-thermes|11340||xd|19n
 Hôtel Bayle|h||||11340||wh|17v|o
 Camping les Chalets du Lac|cp|4||4 chemin du lac|11340||w8|15u|m
+HÔTEL BAYLE|h|2||88 avenue d'Ax-les-Thermes|11340||wh|17m||dt

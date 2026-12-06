@@ -1,5 +1,9 @@
 @f77132|48.7|2.6|fr|Coupvray
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Disney Newport Bay Club|h|4|1097|Avenue Robert Schuman|77700||1br|1ix
 Hôtel Disney Sequoia Lodge|h|3|1010|Avenue Robert Schuman|77700||1br|1ix
 Disney Hôtel Santa Fe|h|2|995|Avenue Robert Schuman|77700||1br|1ix
 Hôtel (nom non renseigné)|h||||77700||1c2|1id|mo
+Disney's Santa Fe®|h|2||Avenue Robert Schuman|77700||1c0|1ib||dt
+Disney's Sequoia Lodge®|h|3||Avenue Robert Schuman|77700||1av|1gu||dt
+Disney's Hotel Cheyenne®|h|2||Rue du Bœuf Agile|77700||1ch|1hg||dt

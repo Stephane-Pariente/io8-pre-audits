@@ -1,8 +1,10 @@
 @f69277|45.6|4.8|fr|Genas
-Hôtel Courtyard By Marriott Lyon Eurexpo Stadium|h|4|108|350 Rue Antoine Pinay|69740||104|1f3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Courtyard By Marriott Lyon Eurexpo Stadium|h|4|108|350 Rue Antoine Pinay|69740||104|1f3|
 Hôtel Parkest|h|3|106|7 Impasse Louis de Broglie|69740||yl|1d7
-Hôtel Mercure Lyon Genas Eurexpo|h|4|84|36 Rue Antoine Pinay|69740||zz|1g2
+Hôtel Mercure Lyon Genas Eurexpo|h|4|84|36 Rue Antoine Pinay|69740||zz|1g2|
 Kyriad Lyon Est Genas - Eurexpo|h|3|76|1 Rue Roger Salengro|69740||10w|1hg
 Appart'hôtel Coraline|h|3|30|25 Allée des Anémones|69740||zi|1km
-Spark by Hilton Lyon Eurexpo|h||106|Impasse Louis de Broglie 7|69740||yr|1d2|o
+Spark by Hilton Lyon Eurexpo|h|3|106|Impasse Louis de Broglie 7|69740||yr|1d2|o
 Hôtel Forum|h||76|Rue Roger Salengro 1|69740||10u|1hk|o
+Parkest Hôtel & Spa|h|4||34 rue Marcel Dassault|69740||yz|1de||dt

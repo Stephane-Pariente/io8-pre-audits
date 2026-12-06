@@ -1,5 +1,9 @@
 @f02168|48.9|3.2|fr|Château-Thierry
-Hôtel Campanile Château-Thierry|h|3|46|139 avenue de Soissons|02400||18y|1i4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Campanile Château-Thierry|h|3|46|139 avenue de Soissons|02400||18y|1i4|
 Best Western|h|4|37|Rue Léon Lhermitte 60|02400||177|1jg|o
 Kyriad Direct Château-Thierry Centre|h|2||Avenue d'Essômes 50|02400||12z|1gb|o
 Le Jardin des Fables|h|||Rue du Château 10|02400||14k|1kl|o
+Hôtel - restaurant Ile de France - Symphonie des Saisons|h|||BP2 60 rue Léon Lhermitte RD1|02400||15w|1kh||dt
+Maison d'Hôtes : Joussaume Latour|mh|||17 avenue Joussaume Latour|02400||14d|1l5||dt
+Hôtel - restaurant Campanile|h|||Lieu dit "La Moiserie" Avenue de Soissons|02400||189|1i5||dt

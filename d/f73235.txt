@@ -1,10 +1,11 @@
 @f73235|45.2|6.2|fr|Saint François Longchamp
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Goélia les 4 Vallées|rt|3|117|Montgellafrey|73130||1me|15q
-Résidence le Village Gaulois|rt|3|87|Zac des Longes|73130||1nt|184
-Résidence Goélia le Rond Point des Pistes|rt|3|42|Zac des longes|73130||1nt|184
-Hotel Casa Moho|h|3|33|340 Rue des clochettes|73130||1m4|153
+Résidence le Village Gaulois|rt|3|87|Zac des Longes|73130||1nt|184|
+Résidence Goélia le Rond Point des Pistes|rt|3|42|Zac des longes|73130||1nt|184|
+Hotel Casa Moho|h|3|33|340 Rue des clochettes|73130||1m4|153|
 Hôtel la Perelle|h|3|29|La Perelle|73130||1k1|133
-Hôtel le Lac Bleu|h|3|26|Longchamp 1650|73130||1on|19e
+Hôtel le Lac Bleu|h|3|26|Longchamp 1650|73130||1on|19e|
 Hôtel le Beauséjour|h|2|7|Chef-lieu Montaimont|73130||1cc|16a
 Hôtel Restaurant Le Beauséjour|h||7||73130||1c0|14a|o
 Auberge Ensoleillée|h||||73130||1m3|155|o
@@ -35,3 +36,5 @@ Mountain Lodge|ap||||73130||1pn|18e|mo
 Parc Madeleine|ch||||73130||1ny|19m|mo
 Village de Vacances Atc Routes du Monde|vv|3||Station 1450|73130||1hq|xs|m
 Village de Vacances Chalet Edelweiss|vv|2||Chef lieu|73130||1hq|xs|m
+Hôtel La Perelle|h|3||Montgellafrey 503 Route du Col de la Madeleine|73130||1pz|18p||dt
+Le Beauséjour Hôtel-restaurant|h|2||Montaimont 2851 Route des Taimonins|73130||1bp|14n||dt

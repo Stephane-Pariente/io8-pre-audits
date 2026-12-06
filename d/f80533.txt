@@ -1,5 +1,6 @@
 @f80533|49.9|1.2|fr|Mers-les-Bains
-Résidence Goélia la Belle Époque|rt|3|79|Rue Marcel Holleville|80350||1ac|1fl
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goélia la Belle Époque|rt|3|79|Rue Marcel Holleville|80350||1ac|1fl|
 Hôtel ibis Budget le Tréport Mers-Les-Bains|h|2|62|Avenue Pierre et Marie Curie|80350||19p|1i8
 Hôtel ibis Styles le Treport Mers les Bains|h|3|40|Avenue Pierre et Marie Curie|80350||19p|1i8
 Ibis Style|h||||80350||18j|1ls|o
@@ -9,3 +10,4 @@ Le Pré Vert|h||||80350||1ag|1fs|o
 le Petit Marly|mh|||Rue Duquesne 5|80350||1a5|1et|o
 Camping de la Falaise|cp|2||5 rue de la falaise|80350||1bb|1ga|m
 Flower Camping le Rompval|cp|3||Lieu-dit Blengues|80350||1d8|1nx|m
+Ibis Budget Le Tréport - Mers les Bains|h|2||FACE AUCHAN 1 Allée du Domaine de Froideville|80350||18i|1lt||dt

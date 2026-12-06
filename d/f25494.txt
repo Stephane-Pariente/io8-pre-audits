@@ -1,4 +1,8 @@
 @f25494|46.6|6.1|fr|Rochejean
-Le Souleret|h|||16|25370||14e|1gt|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Le Souleret|vv|||16|25370||14e|1gt|o
 ferme d'alpage la petite échelle|mh||||25370||uu|1s9|o
-Alpage des Granges Raguin|ch||||25370||yq|1k1|mo
+Alpage des Granges Raguin|ch|2|||25370||yq|1k1|mo
+Gîte de Groupe La Ferme|ac|||Les Granges Raguin|25370||xy|1lq||dt
+Gîte de groupe - La Grande Échelle|ac|||Gîte sur le Mont d'Or|25370||w0|1ue||dt
+Les Gentianes|h|||12 rue Saint-Jean|25370||14i|1i4||dt

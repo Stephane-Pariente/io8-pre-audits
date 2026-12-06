@@ -1,19 +1,20 @@
 @f74258|45.9|6.6|fr|Samoëns
-Résidence Samoens Village Mmv|rt|4|102|466 route des Drugères|74340||1dv|ww
-Résidence Arts et Vie Samoëns|rt|3|80|339 Route du grand massif|74340||1dc|yz
-Résidence la Reine des Prés|rt|4|72|132 route du Grand Massif|74340||1e1|z4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Samoens Village Mmv|rt|4|102|466 route des Drugères|74340||1dv|ww|
+Résidence Arts et Vie Samoëns|rt|3|80|339 Route du grand massif|74340||1dc|yz|
+Résidence la Reine des Prés|rt|4|72|132 route du Grand Massif|74340||1e1|z4|
 Résidence les Fermes de Samoëns|rt|3|71|347 chemin de sur La Ville, Lieu-dit les Beules|74340|||
-Résidence Cgh les Chalets de Layssia|rt|5|55|19 Place des 7 Monts|74340||1f6|y2
-Hôtel Neige et Roc|h|4|48|255 route de Taninges|74340||1fd|x3
+Résidence Cgh les Chalets de Layssia|rt|5|55|19 Place des 7 Monts|74340||1f6|y2|
+Hôtel Neige et Roc|h|4|48|255 route de Taninges|74340||1fd|x3|
 Hôtel les Glaciers|h|4|40|143 grande rue|74340||1f4|yn
-Résidence Chalet la Renardière|rt|3|34|93 chemin des Forestiers|74340||1fn|x5
+Résidence Chalet la Renardière|rt|3|34|93 chemin des Forestiers|74340||1fn|x5|
 Hôtel Mgm les Suites d'Alexane|h|4|33|La Cour|74370|||
-Hôtel le Gai Soleil|h|3|31|26 route de Taninges|74340||1f8|xz
+Hôtel le Gai Soleil|h|3|31|26 route de Taninges|74340||1f8|xz|
 Résidence Mgm Alexane|rt|5|30|La Cour|74340||1ei|z2
-Hôtel Restaurant la Boule de Neige|h|2|21|220 chemin des Bollus|74340||1c2|s8
-Hôtel Edelweiss|h|2|20|809 route de la Piaz|74340||1gf|w8
-Résidence la Cour|rt|3|17|385 Chemin de la Cour|74340||1dz|yh
-Club Med Grand Massif Samoëns Morillon|h|4||Route des Saix 3868|74340||17b|t0|o
+Hôtel Restaurant la Boule de Neige|h|2|21|220 chemin des Bollus|74340||1c2|s8|
+Hôtel Edelweiss|h|2|20|809 route de la Piaz|74340||1gf|w8|
+Résidence la Cour|rt|3|17|385 Chemin de la Cour|74340||1dz|yh|
+Club Med Grand Massif Samoëns Morillon|vv|4||Route des Saix 3868|74340||17b|t0|o
 Gite des Fontaines|mh|||589|74340||1go|12d|o
 Gîte l'Oratoire|mh||||74340||1h7|vh|o
 La ferme d'en bas|mh||||74340||1ct|130|o
@@ -29,3 +30,6 @@ Village de Vacances Cap France le Bérouze|vv|4||375 route de Samoëns|74340||1f
 Village de Vacances Ccgpf le Vercland|vv|2||126 route du Béné|74340||1bj|tc|m
 Village de Vacances Club Med Grand Massif Samoëns|vv|4||3868 route du Plateau de Saix|74340||17a|wa|m
 Village de Vacances les Becchi|vv|3||239 Route Du Grand Massif|74340||1di|z5|m
+Lodge le Grand Cerf|h|3||Le Bourg Village 26 route de Taninges|74340||1f9|xz||dt
+MGM Hôtels & Résidences – Hôtel Les Suites d’Alexane ****|h|4||20 avenue du Giffre|74340||1en|y7||dt
+Résidence Lagrange - Les Fermes de Samoëns|vv|||Les Beules 347 chemin de sur-la-ville|74340||1df|103||dt

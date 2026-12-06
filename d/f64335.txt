@@ -1,12 +1,16 @@
 @f64335|43.2|-0.6|fr|Lescar
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Novotel Pau Pyrénées|h|4|87|Route Nationale 117|64230|||
-Hôtel B&B Pau Lescar|h|2|66|5 rue Charles Moureu|64230||102|171
-Hotel Best Western Pau Lescar Aéroport|h|4|62|6 rue Saint Exupéry|64230||wn|191
+Hôtel B&B Pau Lescar|h|2|66|5 rue Charles Moureu|64230||102|171|
+Hotel Best Western Pau Lescar Aéroport|h|4|62|6 rue Saint Exupéry|64230||wn|191|
 Hôtel ibis Pau Lescar|h|3|60|Avenue Santos Dumont|64230||xh|1df
-Hôtel ibis Budget Pau Lescar|h|2|54|1 rue du Bilaa|64230||yi|1dl
+Hôtel ibis Budget Pau Lescar|h|2|54|1 rue du Bilaa|64230||yi|1dl|
 Brit Hôtel Essentiel Pau Lescar|h|2|48|11 Rue Charles Moureu|64230||104|16r
 B&B Hôtel|h||||64230||zy|171|o
 Epsport|h|||Rue Saint-Exupéry 6|64230||wn|18x|o
 La Terrasse|h|||Rue Maubec 1|64230||10r|19d|o
-Refuge Saint-Jacques|mh||||64230||10p|1ao|o
+Refuge Saint-Jacques|ac||||64230||10p|1ao|o
 Camping le Terrier|cp|3||Avenue du vert galant|64230||ya|16g|m
+Camping City Nature|cp|3||Avenue du Vert Galant - Départ.501|64230||xk|15e||dt
+Hôtel Novotel Pau Pyrénées|h|4||RN 117 - Avenue Ampère|64230||wh|1bw||dt
+L'Escarpolette|h|||Route de Bayonne RN 117|64230||wq|1ax||dt

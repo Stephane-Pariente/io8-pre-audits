@@ -1,3 +1,6 @@
 @f61211|48.4|-0.7|fr|Juvigny Val d'Andaine
-Hôtel la Maison d’Andaine|h|2|3|1 Place Saint-Michel|61140||164|1h7
-Le Manoir du Lys|h||29||61140||195|1yw|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Maison d’Andaine|h|2|3|1 Place Saint-Michel|61140||164|1h7|
+Le Manoir du Lys|h|4|29||61140||195|1yw|o
+Au Bon Accueil|h|||23 place Saint Michel JUVIGNY SOUS ANDAINE|61140||167|1h9||dt
+Camping de Juvigny sous Andaine|cp|||JUVIGNY-SOUS-ANDAINE Route de Bagnoles|61140||16h|1il||dt

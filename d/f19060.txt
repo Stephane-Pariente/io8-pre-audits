@@ -1,3 +1,7 @@
 @f19060|45.3|1.5|fr|Condat-sur-Ganaveix
-C'est tout Vert|ch|||Route de l'Hort 801|19140||1iu|w8|mo
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+C'est tout Vert|ch|4||Route de l'Hort 801|19140||1iu|w8|mo
 Camping le Moulin de la Geneste|cp|3||La Geneste|19140||1ba|sc|m
+Camping Le Moulin de la Geneste|cp|3||1847 Route du Bradascou|19140||1ax|pt||dt
+Chambres d'hôtes Condat Services|mh|||5 Route de Meilhards|19140||1am|q6||dt
+Chambre d'hôtes Espace Marguerite|mh|||La Tuilerie 2236, route de Meilhards|19140||1ez|ty||dt

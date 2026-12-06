@@ -1,4 +1,9 @@
 @f47201|44.0|0.5|fr|Le Passage
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Best Western Portes d'Aquitaine Agen Sud|h|3|49|Lieu-dit Gaussens|47520|||
-Brit Hôtel Agen l'Aquitaine|h|3|40|1 centre routier de Gaussens|47520||19d|sm
+Brit Hôtel Agen l'Aquitaine|h|3|40|1 centre routier de Gaussens|47520||19d|sm|
 Best Western|h|||Allée de la Gélise 4|47520||1a6|t9|o
+Brit Hôtel Agen l'Aquitaine|h|3||ZI de Gaussens|47520||1aa|sw||dt
+Ibis Budget Agen|h|2||116 allée de la Ténarèze|47520||19i|rt||dt
+Hôtel Les Portes d'Aquitaine Agen Sud|h|3||4 allée de la Gélise Lieu-Dit Gaussens|47520||1hy|qv||dt
+HOTELECO SUD|h|||Gaussens|47520||19d|s9||dt

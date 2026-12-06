@@ -1,6 +1,9 @@
 @f83138|43.4|6.6|fr|Tourrettes
-Terre Blanche Hôtel Spa Golf Resort|h|5|115|3100 route de Bagnols-en-Forêt|83440||1gx|10r
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Terre Blanche Hôtel Spa Golf Resort|h|5|115|3100 route de Bagnols-en-Forêt|83440||1gx|10r|
 Auberge des Pins|h|3|16|1391 Chemin du Vieux moulin|83440||1q4|ti
 Terre Blanche|h||||83440||1hz|10i|o
 Camping Gcu Tourrettes|cp|1||Chemin de lacaté|83440||1nk|zj|m
 Camping le Grillon|cp|3||Quartier les terrassonnes|83440||1lh|z8|m
+Hôtel Auberge des Pins***|h|3||1391 Chemin du Vieux moulin D19 Allée des Pins|83440||1oe|vp||dt
+SAS Camping Le Grillon|cp|3||2542, RD 562|83440||1ma|xh||dt

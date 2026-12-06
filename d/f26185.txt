@@ -1,4 +1,9 @@
 @f26185|44.5|4.7|fr|Mirmande
-Hôtel la Capitelle|h|3|11|Rue du Boulanger|26270||1ja|11k
-Hôtel de Mirmande|h|3|9|3 rue André Lhote|26270||1j9|11a
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Capitelle|h|3|11|Rue du Boulanger|26270||1ja|11k|
+Hôtel de Mirmande|h|3|9|3 rue André Lhote|26270||1j9|11a|
 Camping Porte de Provence|cp|4||Route de marsanne|26270||1jw|15u|m
+Camping Porte de Provence|cp|4||1715 route de Marsanne|26270||1ft|16x||dt
+Domaine les Fougères|ac|||1525 route des Reys, Domaine Les Fougères|26270||1i2|wq||dt
+La Mirmandise|mh|||750 chemin de Clavelle|26270||1fs|wu||dt
+Les Vergers de la Bouligaire - Chambres d'hôtes|mh|||La Bouligaire, 295 route des Granges La Bouligaire|26270||1ig|10j||dt

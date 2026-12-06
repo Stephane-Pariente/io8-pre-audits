@@ -1,49 +1,61 @@
 @f49007|47.3|-0.7|fr|Angers
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Appart'city Angers|rt|3|125|57 Rue de Rennes|49000|||
-Residence Odalys City Angers Centre Gare|rt|4|123|20 RUE FULTON|49000||197|12l
+Residence Odalys City Angers Centre Gare|rt|4|123|20 RUE FULTON|49000||197|12l|
 Hôtel ibis Angers Centre Château|h|3|95|Rue de la Poissonnerie|49000||16d|12c
-Hostellerie Bon Pasteur|h|2|93|18 rue Marie Euphrasie Pelletier|49100||1bh|105
-Résidence Séjours & Affaires Angers Atrium|rt|3|91|20 rue de Rennes|49100||1dg|162
+Hostellerie Bon Pasteur|h|2|93|18 rue Marie Euphrasie Pelletier|49100||1bh|105|
+Résidence Séjours & Affaires Angers Atrium|rt|3|91|20 rue de Rennes|49100||1dg|162|
 Hôtel Novotel Angers Centre Gare|h|4|86|1 Rue Auguste Gautier|49100||19q|130
-Hôtel Mercure Angers Centre de Congrès|h|4|84|1 place Mendès France|49100||1cc|170
-Hôtel Mercure Angers Centre Foch|h|4|80|18 boulevard du Maréchal Foch|49100||1b0|15r
-Hôtel Mercure Angers Lac de Maine|h|4|79|2 Allée du grand launay|49000||1ar|tm
-Hôtel ibis Styles Angers Centre Gare|h|3|72|23 Bis Rue Paul Bert|49100||1a0|15e
-Auberge Ethic Etapes Lac de Maine|ac||59|49 AVENUE DU LAC DE MAINE|49000||1a4|u8
-Hôtel de France|h|4|55|8 place de la Gare|49100||19x|13m
-Hôtel d'Anjou|h|4|54|1 Boulevard du Maréchal Foch|49100||1b6|165
-Grand Hôtel de la Gare|h|3|51|5 place de la gare|49100||19y|13t
-Hôtel Suzane|h|3|45|2 place de la Gare|49100||19z|13n
-Hôtel Logis Angers Sud|h|3|42|8 rue de l'Hirondelle|49000||144|18s
-Hôtel le Progrès|h|3|41|26 rue Denis Papin|49100||19v|13f
-Hôtel Saint Julien|h|3|33|9 place du ralliement|49100||1bk|15e
-Hôtel de Champagne|h|3|29|34 Avenue Denis Papin|49100||19u|13a
+Hôtel Mercure Angers Centre de Congrès|h|4|84|1 place Mendès France|49100||1cc|170|
+Hôtel Mercure Angers Centre Foch|h|4|80|18 boulevard du Maréchal Foch|49100||1b0|15r|
+Hôtel Mercure Angers Lac de Maine|h|4|79|2 Allée du grand launay|49000||1ar|tm|
+Hôtel ibis Styles Angers Centre Gare|h|3|72|23 Bis Rue Paul Bert|49100||1a0|15e|
+Auberge Ethic Etapes Lac de Maine|ac||59|49 AVENUE DU LAC DE MAINE|49000||1a4|u8|
+Hôtel de France|h|4|55|8 place de la Gare|49100||19x|13m|
+Hôtel d'Anjou|h|4|54|1 Boulevard du Maréchal Foch|49100||1b6|165|
+Grand Hôtel de la Gare|h|3|51|5 place de la gare|49100||19y|13t|
+Hôtel Suzane|h|3|45|2 place de la Gare|49100||19z|13n|
+Hôtel Logis Angers Sud|h|3|42|8 rue de l'Hirondelle|49000||144|18s|
+Hôtel le Progrès|h|3|41|26 rue Denis Papin|49100||19v|13f|
+Hôtel Saint Julien|h|3|33|9 place du ralliement|49100||1bk|15e|
+Hôtel de Champagne|h|3|29|34 Avenue Denis Papin|49100||19u|13a|
 Hôtel de l'Europe|h|3|29|3 rue Châteaugontier|49100||1ad|15s
-Hôtel du Mail|h|3|25|8 rue des ursules|49100||1bj|15z
-Hôtel Iéna|h|2|25|27 rue marceau|49100||1a8|134
+Hôtel du Mail|h|3|25|8 rue des ursules|49100||1bj|15z|
+Hôtel Iéna|h|2|25|27 rue marceau|49100||1a8|134|
 Hôtel le Continental|h|3|25|14 rue Louis de Romain|49000||1ct|u8
-Hôtel Marguerite d'Anjou|h|2|19|13 Place du Président Kennedy|49100||1ay|13i
-Hôtel Markus|h|4|14|21 boulevard du Maréchal Foch|49100||1aq|15k
+Hôtel Marguerite d'Anjou|h|2|19|13 Place du Président Kennedy|49100||1ay|13i|
+Hôtel Markus|h|4|14|21 boulevard du Maréchal Foch|49100||1aq|15k|
 Hôtel des Lices|h|2|13|25 Rue des Lices|49000||19t|1ab
 Le Petit Quernon|mh||3|Rue Bourgonnier 36|49000||199|18f|o
-Appart'City|h||||49100||1d4|15w|o
-Château des Forges|mh||||49100||1k1|11v|o
+Appart'City|h|3|||49100||1d4|15w|o
+Château des Forges|h||||49100||1k1|11v|o
 City Break|mh||||49000||19b|14a|o
 City Break|mh||||49000||188|155|o
 FJT Marguerite d'Anjou|ah||||49100||1ac|14a|o
 Hôtel Molière|h|1|||49100||1cb|14f|o
 Hôtel Novotel|h||||49000||1aw|to|o
 Hôtel Restaurant Henriette|h||||49000||140|18u|o
-Hôtel des Lices|h||||49100||1aq|14f|o
+Hôtel des Lices|h|2|||49100||1aq|14f|o
 Ibis|h|3|||49100||1c0|141|o
 L'oisellerie|mh||||49100||1bk|14j|o
 La Conciergerie|h|||Rue du Canal 25|49100||1c7|15q|o
 La Haute Chaîne|h||||49100||1d9|14w|o
 La Maison Bernier|mh||||49000||190|17d|o
 Le Mans|h||||49100||1cw|15e|o
-Le Royalty|h||||49100||1cx|15p|o
-Royal Hotel|h||||49100||1ab|13k|o
+Le Royalty|h|2|||49100||1cx|15p|o
+Royal Hotel|h|2|||49100||1ab|13k|o
 Suzanne|h|||Place de la Gare 2|49100||19z|13o|o
 CityBreak|ch||||49000||190|134|mo
 Le Cocon Angevin|ap|||Rue Flore|49100||1c2|16a|mo
 Tiny 1|ap||||49100||1gr|1b1|mo
+Hôtel le Continental|h|3||14 rue Louis de Romain|49100||1bc|152||dt
+Novotel Angers Centre gare|h|4||1 rue Auguste Gautier|49100||19m|12e||dt
+Camping d'Angers - Lac de Maine|cp|4||Avenue du Lac de Maine|49000||170|sr||dt
+Restaurant Isidore|h|||2, Place de Lorraine|49100||1b5|167||dt
+Restaurant Le Tournemine - Angers|h|||18, Rue Marie Euphrasie Pelletier|49100||1bh|zz||dt
+La Pause Angevine|mh|||11 bis rue de Létanduère|49000||197|149||dt
+Chambre d'hôtes Les Chambres de Mathilde|mh|||27 rue Hanneloup|49100||1an|16q||dt
+L'Angevine Maison d'Hôtes|mh|||21 Boulevard de Strasbourg|49000||185|13c||dt
+Chambre d'hôtes La Maison de Florence|mh|||La Maison de Florence 6 rue Barra|49100||1e5|11o||dt
+Chambre d'hôtes Le Patio Angevin|mh|||11 rue Saint Lazare|49100||1du|11c||dt
+Chambre d'hôtes - Maison Bout du monde Angers|mh|||3, Promenade du Bout du Monde|49100||1bg|13b||dt

@@ -1,36 +1,37 @@
 @f76540|49.3|0.9|fr|Rouen
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel B&B Rouen Centre|h|3|131|8 PLACE DE L'EGLISE SAINT SEVER|76100||10c|1fi
-Hôtel Mercure Rouen Centre Cathédrale|h|4|125|7 rue croix de fer|76000||137|1i8
-Hôtel Mercure Rouen Champ de Mars|h|4|107|12 bis avenue Aristide Briand|76000||11p|1kf
-Radisson Blu Hôtel Rouen Centre|h|4|93|6-8 rue du Donjon|76000||14s|1hv
+Hôtel Mercure Rouen Centre Cathédrale|h|4|125|7 rue croix de fer|76000||137|1i8|
+Hôtel Mercure Rouen Champ de Mars|h|4|107|12 bis avenue Aristide Briand|76000||11p|1kf|
+Radisson Blu Hôtel Rouen Centre|h|4|93|6-8 rue du Donjon|76000||14s|1hv|
 Résidence Quality Aparthotel Rouen|rt|3|92|2 rue Françoise Sagan|76100||11v|1cu
-Hôtel ibis Rouen Champ de Mars|h|3|91|12 avenue Aristide Briand|76000||11s|1ke
-ibis Rouen Centre Rive Gauche Mermoz|h|3|90|13 rue de la Motte|76100||11c|1bu
-B&B Hôtel Rouen Centre Rive Droite|h|3|88|56 quai Gaston Boulet|76000||13o|1do
-Hôtel Holiday Inn Express Rouen Centre - Rive Gauche|h|3|85|103 avenue Jean Rondeaux|76100||104|1by
-Hôtel Hyatt Place Rouen|h|4|85|77 route de Neufchâtel|76000||16j|1j6
-Grand Hotel de la Seine|h|4|84|14 Quai Gaston Boulet|76000||13c|1ef
-Novotel Rouen Centre Cathedrale|h|4|82|10 Quai de la Bourse|76000||12k|1gs
+Hôtel ibis Rouen Champ de Mars|h|3|91|12 avenue Aristide Briand|76000||11s|1ke|
+ibis Rouen Centre Rive Gauche Mermoz|h|3|90|13 rue de la Motte|76100||11c|1bu|
+B&B Hôtel Rouen Centre Rive Droite|h|3|88|56 quai Gaston Boulet|76000||13o|1do|
+Hôtel Holiday Inn Express Rouen Centre - Rive Gauche|h|3|85|103 avenue Jean Rondeaux|76100||104|1by|
+Hôtel Hyatt Place Rouen|h|4|85|77 route de Neufchâtel|76000||16j|1j6|
+Grand Hotel de la Seine|h|4|84|14 Quai Gaston Boulet|76000||13c|1ef|
+Novotel Rouen Centre Cathedrale|h|4|82|10 Quai de la Bourse|76000||12k|1gs|
 B&B Hôtel Rouen Centre Rive Gauche|h|3|80|44 rue Amiral Cecille|76000|||
-Hôtel Novotel Suites Rouen Normandie|h|4|80|10 quai bois guilbert|76000||13t|1ca
+Hôtel Novotel Suites Rouen Normandie|h|4|80|10 quai bois guilbert|76000||13t|1ca|
 Hôtel ibis Rouen Centre Rive Droite Pasteur|h|3|79|7 RUE MONTAIGNE|76000||13x|1cy
-Hôtel de Bourgtheroulde|h|5|78|15 place de la Pucelle|76000||13f|1gb
+Hôtel de Bourgtheroulde|h|5|78|15 place de la Pucelle|76000||13f|1gb|
 Résidence Adagio Access Rouen Centre Cathédrale|rt|3|75|10 Quai de la Bourse|76000||12k|1gs
-Hôtel ibis Styles Rouen Centre Rive Gauche|h|3|72|55 avenue de la Libération|76100||yt|1at
-Hôtel ibis Budget Rouen Centre Rive Gauche|h|2|68|55 avenue de la Libération|76100||yt|1at
-Appart Hotel Rouen Flaubert|rt|3|59|29 avenue jean RONDEAUX|76100||11e|1d3
-Brit Hôtel Rouen Centre|h|3|59|33 Boulevard Gambetta|76000||12j|1m4
-Hôtel Littéraire Gustave Flaubert|h|4|51|33 rue du Vieux Palais|76000||13l|1fx
-Hôtel ibis Styles Rouen Centre Cathédrale|h|3|48|9 place de la république|76000||129|1ig
-Comfort Hôtel Rouen Alba|h|2|39|12 place du Gaillardbois|76000||12g|1i0
-Best Western Hôtel de Dieppe 1880|h|4|37|Place Bernard Tissot|76000||158|1hs
+Hôtel ibis Styles Rouen Centre Rive Gauche|h|3|72|55 avenue de la Libération|76100||yt|1at|
+Hôtel ibis Budget Rouen Centre Rive Gauche|h|2|68|55 avenue de la Libération|76100||yt|1at|
+Appart Hotel Rouen Flaubert|rt|3|59|29 avenue jean RONDEAUX|76100||11e|1d3|
+Brit Hôtel Rouen Centre|h|3|59|33 Boulevard Gambetta|76000||12j|1m4|
+Hôtel Littéraire Gustave Flaubert|h|4|51|33 rue du Vieux Palais|76000||13l|1fx|
+Hôtel ibis Styles Rouen Centre Cathédrale|h|3|48|9 place de la république|76000||129|1ig|
+Comfort Hôtel Rouen Alba|h|2|39|12 place du Gaillardbois|76000||12g|1i0|
+Best Western Hôtel de Dieppe 1880|h|4|37|Place Bernard Tissot|76000||158|1hs|
 Hôtel d'Angleterre Rouen Centre|h|3|37|21 quai du Havre|76000||12r|1fz
-Hôtel Premier Consul|h|2|33|3 rue jean lecanuet|76000||13w|1iy
-Hôtel The Original City Notre Dame|h|3|28|4 rue de la Savonnerie|76000||12h|1hr
-Alive Hôtel de Québec|h|3|25|18-24 rue de Québec|76000||127|1ir
-Hôtel Paulette|h|3|22|12 rue de La Champmeslé|76000||12j|1h6
-Hôtel le Vieux Carré|h|2|12|34 rue Ganterie|76000||13u|1hz
-Hôtel les Initiés|h|2|8|45 rue aux juifs|76000||13g|1hg
+Hôtel Premier Consul|h|2|33|3 rue jean lecanuet|76000||13w|1iy|
+Hôtel The Original City Notre Dame|h|3|28|4 rue de la Savonnerie|76000||12h|1hr|
+Alive Hôtel de Québec|h|3|25|18-24 rue de Québec|76000||127|1ir|
+Hôtel Paulette|h|3|22|12 rue de La Champmeslé|76000||12j|1h6|
+Hôtel le Vieux Carré|h|2|12|34 rue Ganterie|76000||13u|1hz|
+Hôtel les Initiés|h|2|8|45 rue aux juifs|76000||13g|1hg|
 Hôtel Rouen Saint-Sever|h|3|136|Place de l'Église Saint-Sever 20|76100||108|1fb|o
 Hôtel Dandy|h|3|18||76000||14d|1fv|o
 Hôtel des Arcades|h|1|12||76000||13e|1i4|o
@@ -46,3 +47,13 @@ Les Boréales Rouen Sud|h||||76100||yu|1f5|o
 Orion|h|||Avenue de Bretagne 2|76100||11g|1fl|o
 Un nid en ville|mh||||76000||142|1iv|o
 Auberge de jeunesse (nom non renseigné)|ah|||20|76000||14j|1kl|mo
+B&B Rouen Centre Rive Gauche|h|3||44 rue Amiral Cécille|76100||10m|1eo||dt
+La Maison - Chambre Nicolas|mh|||49 rue d'Elbeuf|76100||zd|1f1||dt
+La Maison - Chambre Manor House|mh|||49 rue d'Elbeuf|76100||zd|1f1||dt
+La Maison - Chambre Cocoon|mh|||49 rue d'Elbeuf|76100||zd|1f1||dt
+La Maison - Chambre Digue|mh|||49 rue d'Elbeuf|76100||zd|1f1||dt
+Auberge de Jeunesse de Rouen Le Robec|ac|||3 rue du Tour Le Robec Route de Darnétal|76000||13e|1l5||dt
+Café Victor|h|||5 Place Bernard Tissot|76000||159|1hv||dt
+Hôtel Centre Rouen Vieille Tour|h|||42 place de la Haute Vieille Tour|76000||12l|1ic||dt
+Hôtel de la Cathédrale|h|||12 rue Saint-Romain|76000||12x|1ip||dt
+Le Jehanne|h|||6 - 8 rue du Donjon|76000||14r|1i0||dt

@@ -1,5 +1,7 @@
 @f24102|45.1|0.5|fr|Chancelade
-Château des Reynats|h|4|50|15 avenue des Reynats|24650||sq|1an
-Hôtel de la Beauronne|h|3|23|4 route de RIBERAC|24650||rw|1cg
-Hôtel Étang des Reynats|h|2|21|15 route d'Angoulême|24650||sc|1by
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Château des Reynats|h|4|50|15 avenue des Reynats|24650||sq|1an|
+Hôtel de la Beauronne|h|3|23|4 route de RIBERAC|24650||rw|1cg|
+Hôtel Étang des Reynats|h|2|21|15 route d'Angoulême|24650||sc|1by|
 Hôtel (nom non renseigné)|h||37|Avenue des Reynats 15|24650||sk|1at|mo
+Brigitte et moi|mh|||70 Route de Ribérac|24650||qo|15h||dt

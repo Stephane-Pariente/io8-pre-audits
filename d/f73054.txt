@@ -1,4 +1,5 @@
 @f73054|45.4|6.6|fr|Bourg-Saint-Maurice
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Residence Pierre et Vacances Premium Arc 1950 le Village|rt|5|381|Arc 1950 Le Village|73700||1cp|1df
 Belambra Club Arc 1800 Hôtel du Golf|h|3|246|Village charvet ARC 1800|73700||1cp|1df
 Résidence Odalys Prestige Edenarc|rt|5|214|Lieu-dit Chantel|73700||1d5|1fd
@@ -6,23 +7,23 @@ Hôtel Belambra Clubs l'Aiguille Rouge|h|2|213|Arc 2000|73700||1dx|1q7
 Résidence le Roc Belle Face|rt|4|114|Lieu-dit la Tourche|73700||1hk|18e
 Résidence Pierre & Vacances le Belmont|rt|4|99|Village Charmettoger|73700||1ax|1d4
 Hôtel la Cachette|h|4|88|Arcs 1600|73700||1jj|1jo
-Altezza Hôtel & Spa**** Arc 1800|h|4|80|Village de Charmettoger|73700||1ax|1d4
-Résidence Chalet des Neiges la Cime des Arcs|rt|4|53|Place Basse Arcs 2000|73700||1dx|1q7
+Altezza Hôtel & Spa**** Arc 1800|h|4|80|Village de Charmettoger|73700||1ax|1d4|
+Résidence Chalet des Neiges la Cime des Arcs|rt|4|53|Place Basse Arcs 2000|73700||1dx|1q7|
 Residence le Roselend|rt|4|52|ZAC de Chantel|73700|||
 Résidence Lodge &spa Mountain les Arolles|rt|4|49|Arc 2000|73700||1dx|1q7
 Hôtel Eden By Odalys|h|4|48|Lieu-dit Le Chantel|73700||1d5|1fd
-Hôtel Taj-I Mah|h|5|48|Place Olympique|73700||1bj|1sm
+Hôtel Taj-I Mah|h|5|48|Place Olympique|73700||1bj|1sm|
 Résidence la Source des Arcs|rt|5|43|Arc 2000|73700||1dx|1q7
 Résidence Chalet Altitude Arc 2000|rt|5|41|Station Arc 2000|73700||1dx|1q7
 Résidence le Cœur d'Or|rt|4|39|Avenue du Stade|73700||1ph|1c7
 Hôtel Bear Lodge|h|2|30|6496 Route des Arcs 2000|73700||1c5|1qo
 Hôtel & Spa Arcadien|h|3|29|Résidence Adret|73700||1lv|1er
 Hôtel Autantic|h|3|29|69 route de Hauteville|73700||1lr|19g
-Hostellerie du Petit Saint Bernard|h|3|25|74 avenue du stade|73700||1pa|1bv
+Hostellerie du Petit Saint Bernard|h|3|25|74 avenue du stade|73700||1pa|1bv|
 Résidence Chalet de l'Ours|rt|5|20|Station Arc 2000|73700||1dx|1q7
 L'aiguille Grive Chalets Hôtel|h|4|17|Charmettoger|73700||1ax|1d4
-Hôtel Arolla|h|2|11|192 avenue du Centenaire|73700||1o7|1ay
-Hôtel le Savoyard|h|2|6|180 grande rue|73700||1oe|1aj
+Hôtel Arolla|h|2|11|192 avenue du Centenaire|73700||1o7|1ay|
+Hôtel le Savoyard|h|2|6|180 grande rue|73700||1oe|1aj|
 Angival|h|2|15||73700||1oh|1at|o
 Auberge Refuge de la Nova|h||15|Rte des Chapieux|73700||2ae|116|o
 Auberge Jérôme|h||||73700||1c0|1r1|o
@@ -84,3 +85,17 @@ Village de Vacances Club du Soleil Arcs 1800|vv|4||Charmettoger|73700||1ax|1d4|m
 Village de Vacances Mmv Altitude|vv|4||Arc Altitude|73700||1it|1e3|m
 Village de Vacances Mmv les Mélèzes|vv|4||Arcs 2000|73700||1dx|1q7|m
 chalet La Grange d’Alice|ch|||Les Granges|73700||1ku|1ff|mo
+Hôtel Autantic|h|3||69 route d'Hauteville|73700||1lw|19w||dt
+Huttopia Camping Bourg Saint Maurice|cp|4||1525 Route des Arcs|73700||1pt|1fb||dt
+Odalys Vacances Appart'Hôtel EDEN|h|4||Arc 1800 Le Chantel 3584 Route des Espagnols|73700||1ca|1fk||dt
+Hôtel & Spa Arcadien|h|3||Arc 1600 358 route de pierre blanche|73700||1hr|1hb||dt
+Hôtel La Cachette|h|4||Arc 1600 272 allée Charlotte Perriand|73700||1i6|1hg||dt
+L'Aiguille Grive Chalets Hôtel**** Hôtel|h|4||Arc 1800 2350 chemin des Espagnols Charmettoger|73700||1at|1du||dt
+Hôtel Base Camp Lodge|h|||Arolles - Quartier des Alpins 170 Place du Commandant Bulle|73700||1n9|1a7||dt
+CGH Résidences & Spas le Cœur d'Or ****|vv|||Avenue du Stade|73700||1pw|1df||dt
+Chalet des Neiges - La Cime des Arcs|vv|||Arc 2000 211 Route des Lanchettes - Place Olympique|73700||1bd|1sm||dt
+Résidence Chalet de l'Ours|vv|||Arc 2000 Chalet de l'Ours 250 route des Arolles|73700||1c4|1sb||dt
+Village Club MMV Altitude 4*|vv|||Arc 2000 Le Drosset ZAC Arcs 2000|73700||1dx|1q7||dt
+Résidence Pierre & Vacances Premium Arc 1950 Le Village|vv|||Arc 1950 200 rue de la Piste des Etoiles|73700||1c4|1ra||dt
+Résidence Les Arolles|vv|||Arc 2000 408 Route des Arolles|73700||1br|1s3||dt
+Club Med Arcs Panorama|vv|||Arc 1600 Funiculaire - Arcs En Ciel|73700||1iw|1k1||dt

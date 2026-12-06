@@ -1,2 +1,5 @@
 @f76258|49.5|0.5|fr|Terres-de-Caux
-Gîte Le Pré aux Ânes|mh|||Rue du Parc 121|76640||1bt|tx|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte Le Pré aux Ânes|ap|3||Rue du Parc 121|76640||1bt|tx|o
+Hôtel du Commerce|h|||919 rue Bernard Thélu|76640||15w|pi||dt
+Le vert bocage|mh|||679 rue de la Mairie|76640||z4|ji||dt

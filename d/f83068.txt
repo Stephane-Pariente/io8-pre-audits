@@ -1,8 +1,9 @@
 @f83068|43.1|6.3|fr|Grimaud
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Sowell Hôtels Saint Tropez|h|4|132|Chemin des Mûres|83310||1gw|26d
-Résidence Odalys la Palmeraie|rt|3|63|191 Route de Sainte Maxime|83310||1bl|1va
+Résidence Odalys la Palmeraie|rt|3|63|191 Route de Sainte Maxime|83310||1bl|1va|
 Sowell Résidences les Perles de Saint-Tropez|rt|4|45|Les Parcs de Grimaud|83310||1f9|26e
-Résidence Garden City les Bastides de Grimaud|rt|3|43|606 route de Collobrières|83310||1bj|1n0
+Résidence Garden City les Bastides de Grimaud|rt|3|43|606 route de Collobrières|83310||1bj|1n0|
 Hôtel le Suffren|h|4|24|16 Place du marché|83310||1cc|25z
 Hôtel le Chateau Rose|h|4|18|Chemin des Mûres|83310||1gw|26d
 Hôtel Villa des Anges|h|3|17|Route Nationale 98|83310||1bt|1q2
@@ -25,3 +26,4 @@ Camping des Mûres|cp|4||2721 route du Littoral|83310||1f3|290|m
 Camping la Pinède|cp|4||Route Départementale 14|83310||||m
 Camping le Domaine des Naïades|cp|5||655 chemin des Mûres|83310||1fg|25o|m
 Camping les Prairies de la Mer|cp|5||1910 route du Littoral|83310||1e9|26g|m
+Villa des Anges|h|3||Route des Collines de Guerrevieille RD 559, 5419 Route du Littoral|83310||1il|2gp||dt

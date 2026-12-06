@@ -1,8 +1,12 @@
 @f44126|47.0|-2.4|fr|La Plaine-sur-Mer
-Hôtel Restaurant Anne de Bretagne|h|4|19|163 boulevard de la tara|44770||171|1ft
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant Anne de Bretagne|h|4|19|163 boulevard de la tara|44770||171|1ft|
 Camping l'Albatros|cp|3||Chemin du Port aux Anes|44770||12n|1d9|m
 Camping la Guichardière|cp|4||2 rue de Mouton|44770||16e|1h8|m
 Camping la Renaudière|cp|4||2 ROUTE DE LA RENAUDIERE|44770||12r|1ij|m
 Camping le Bernier|cp|3||56 rue de la Cormorane|44770||15w|1ky|m
 Camping le Ranch|cp|4||Chemin des Hautes Raillères|44770||173|1t7|m
 Slow Village Pornic|cp|4||2 route de la Tabardière|44770||136|1wk|m
+Camping L'Albatros|cp|3||Chemin du Port aux Anes Les Gautries|44770||12t|1bx||dt
+Mirabel La Renaudière|cp|4||2 route de la Renaudière|44770||12u|1il||dt
+Yelloh Village Le Ranch|cp|4||Chemin des Hautes Raillères|44770||16x|1ta||dt

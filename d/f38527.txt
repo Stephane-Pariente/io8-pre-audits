@@ -1,11 +1,12 @@
 @f38527|45.0|5.9|fr|Vaujany
-Résidence Goelia le Crystal|rt|4|62|Route du Rochas|38114||189|1dz
-Résidence les Epinettes|rt|4|59|Route des Combes|38114||17o|1ed
-Résidence les Hauts de Vaujany|rt|4|40|19 RUE DU CAROUX|38114||187|1d4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Goelia le Crystal|rt|4|62|Route du Rochas|38114||189|1dz|
+Résidence les Epinettes|rt|4|59|Route des Combes|38114||17o|1ed|
+Résidence les Hauts de Vaujany|rt|4|40|19 RUE DU CAROUX|38114||187|1d4|
 Le Dôme des Rousses|rt|3|31|8 place de la Fare|38114||186|1dl
 Hôtel le V de Vaujany|h|4|25|469 place du Rissiou|38114|||
 Residence les Valmonts de Vaujany|rt|2|16|53, rue du rochas|38114||18b|1e4
-Résidence la Cascade|rt|4|15|Route des Combes|38114||17o|1ed
+Résidence la Cascade|rt|4|15|Route des Combes|38114||17o|1ed|
 Hôtel les Cimes|h|3|10|446 route du col du Sabot|38114||179|1bi
 Centre de vacances Le Flumet|ah||19|Route du Col du Sabot|38114||15i|182|o
 Hôtel du Rissiou|h||||38114||17u|1d7|o
@@ -17,3 +18,8 @@ Auberge du lac de Grand'Maison|ap|||Route du Col du Sabot 193|38114||15k|17x|mo
 Châlet Lac Douce|ch|||Route du Lac 53|38114||153|15h|mo
 Maman|ch||||38114||19n|1gx|mo
 Mamie|ch||||38114||19o|1gq|mo
+Le V de Vaujany****|h|4||469 Route du Col du Sabot|38114||17u|1d3||dt
+Chalet La Fédora****|ac|||23 route du Rochas 7 rue du Caroux|38114||182|1de||dt
+Chalet La Perle de l'Oisans****|ac|||15 rue du Carroux|38114||184|1d2||dt
+Les Balcons de Vaujany|ac|||1 Impasse des Balcons ZAC Le Centre|38114||17w|1dv||dt
+Le Refuge des Sens****|ac|||32 route du Rochas|38114||185|1du||dt

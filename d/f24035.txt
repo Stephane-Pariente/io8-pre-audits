@@ -1,5 +1,14 @@
 @f24035|44.6|0.9|fr|Pays de Belvès
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Clément V|h|3|10|15 rue Jacques Manchotte|24170||1d0|tq
-Hôtel le Home|h|3|10|3 PLACE DE LA CROIX DES FRERES|24170||1d0|t9
+Hôtel le Home|h|3|10|3 PLACE DE LA CROIX DES FRERES|24170||1d0|t9|
 Hôtel le Belvédère|h||||24170||1d2|t7|o
 Camping le Moulin de la Pique|cp|5||Lieu-dit la Pique|24170||1ce|tb|m
+Camping RCN Le Moulin de la Pique|cp|5||La Pique|24170||18z|vs||dt
+Flower Camping Les Nauves|cp|3||Le Bos Rouge|24170||16v|mx||dt
+La Table du Boudoir|h|||Belvès 15 Rue Jacques Manchotte|24170||1d0|tr||dt
+Madelon IV|mh|||7 Place de la Croix des Frères|24170||1cz|td||dt
+Manoir de la Moissie|mh|||Boulevard de la Moissie|24170||1co|rs||dt
+Le Petit Bonheur|mh|||Le Maine 841 Route du Raunel|24170||1du|nb||dt
+Planches et Plonk|mh|||34 Rue Jacques Manchotte|24170||1d0|tm||dt
+Domaine du Bugassou|mh|||Le Bugassou|24170||183|rs||dt

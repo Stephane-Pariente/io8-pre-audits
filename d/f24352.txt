@@ -1,4 +1,9 @@
 @f24352|45.1|0.2|fr|Ribérac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Rev'hôtel|h|2|27|Route de Perigueux|24600||169|16e
 Repos à Ribérac|mh||5|Rue Jean Moulin 36|24600||14d|13b|o
-Chambre d'hôtes - La Petite Clavelie|mh|||La Petite Clavelie|24600||141|1ds|o
+Chambre d'hôtes - La Petite Clavelie|ap|4||La Petite Clavelie|24600||141|1ds|o
+Rev'Hôtel|h|2||32 rue André Cheminade|24600||169|17f||dt
+Chambres d'hôtes Le Repos|mh|||36 rue Jean Moulin|24600||14d|13b||dt
+Chambres d'Hôtes Terre Happy|mh|||4 route du grand grolaud|24600||12y|10v||dt
+Chambres d'hôtes Montague Court|mh|||10 Chemin des Tilleuls|24600||16k|102||dt

@@ -1,4 +1,5 @@
 @f01457|46.1|4.8|fr|Vonnas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Georges Blanc Parc & Spa|h|5|42|Place du Marché|01540|||
 Hôtel du Bois Blanc|h|4|30|Rue Claude Morel|01540||x7|1h2
 Hotel les Saules Parc & Spa|h|3|20|1 place du marché|01540|||
@@ -6,3 +7,4 @@ Hôtel Georges Blanc|h|5|||01540||xg|1gj|o
 Hôtel Les Saules|h|3|||01540||xa|1gz|o
 Hôtel de Genève|h||||01540||x5|1hg|o
 Camping Municipal le Renom|cp|3||240 avenue des sports|01540||xh|1fw|m
+Camping Le Renom|cp|3||240 avenue des Sports|01540||y1|1fs||dt

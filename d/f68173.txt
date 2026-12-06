@@ -1,9 +1,13 @@
 @f68173|48.0|7.0|fr|Labaroche
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel au Tilleul|h|3|33|385 La Place|68910||t4|1hj
-Hôtel Restaurant la Rochette|h|3|20|500 lieu-dit la rochette|68910||rx|1hv
+Hôtel Restaurant la Rochette|h|3|20|500 lieu-dit la rochette|68910||rx|1hv|
 Gîte de Cheminot, Chambres d'Hôtes|mh||||68910||ta|1hf|o
 Hôtel Munier|h||||68910||t1|1hi|o
 La Montagne Verte|mh||||68910||ut|1l4|o
 Camping Labaroche les Deux Hohnack|cp|2||542 Lieu dit Giragoutte|68910||q6|1it|m
 Gîte du Petit Hohnack|ch|||Les Champs de la Cense 552d|68910||q3|1g0|mo
-Le petit Hohnack|ch||||68910||oz|1ee|mo
+Le petit Hohnack|ch|2|||68910||oz|1ee|mo
+Camping de Labaroche "Les deux Hohnack"|cp|2||542 Giragoutte|68910||pd|1iy||dt
+Hôtel-restaurant Au Tilleuls|h|3||385 La Place|68910||vg|1og||dt
+Domaine des Cigogneaux|vv|||Lieu dit Le Breu|68910||10t|1ia||dt

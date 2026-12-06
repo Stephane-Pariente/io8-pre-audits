@@ -1,3 +1,7 @@
 @f23079|45.7|2.0|fr|Felletin
-Au Relais du Parc de Millevaches|h||||23500||1ex|1c4|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Au Relais du Parc de Millevaches|mh||||23500||1ex|1c4|o
 Camping des Combes|cp|3||73 les Combes|23500||1pg|1a3|m
+Chambres d'Hôtes "Le Vieux Presbytère"|mh|||3 place des Arbres|23500||1f1|1bq||dt
+Chambres d'Hôtes "Les Fayes"|mh|||Les Fayes|23500||1f9|1cb||dt
+Chambres d'Hôtes "Maison Roby"|mh|||29 Rue du Pont Roby|23500||1dc|1bo||dt

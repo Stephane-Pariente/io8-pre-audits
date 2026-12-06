@@ -1,4 +1,5 @@
 @f62645|50.8|1.8|fr|Oye-Plage
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Pension Elevage du Val Croquet|mh||||62215||1g2|1o7|o
 Camping Bouscarel|cp|2||448 rue du lac|62215||1fz|1v9|m
 Camping Clairette|cp|2||525 route des dunes|62215||1im|1xc|m
@@ -11,3 +12,8 @@ Camping les Oyats|cp|3||272 Digue Verte|62215||1hm|1ib|m
 Camping les Tamaris|cp|1||649 rue Marcel Dalle|62215||1fq|1zd|m
 Evancy Oye-Plage|ap||||62215||1ii|1vj|mo
 Parenthèse balnéaire phil'plage|ch|||Impasse Éole 190|62215||1er|1sa|mo
+Camping Les Oyats|cp|3||272 rue Digue Verte|62215||1hd|1iu||dt
+Camping Les Dunes|cp|1||378 Route des Dunes|62215||1id|1wb||dt
+La Carte Postale|mh|||44 avenue Paul-Machy|62215||1dt|1xt||dt
+Villa des Dunes|vv|||45 route des Dunes|62215||1ij|1vj||dt
+LA FERME WESSIERE|mh|||230 Rue d'Alger|62215||189|1gu||dt

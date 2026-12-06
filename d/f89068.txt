@@ -1,7 +1,12 @@
 @f89068|47.7|3.6|fr|Chablis
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Restaurant aux Lys de Chablis|h|3|34|38 Route d'Auxerre|89800||wk|1fp
-Hostellerie des Clos|h|3|26|18 rue Jules Rathier|89800||vd|1jr
-Hôtel de la Poste|h|3|5|24 RUE AUXERROISE|89800||w3|1j6
+Hostellerie des Clos|h|3|26|18 rue Jules Rathier|89800||vd|1jr|
+Hôtel de la Poste|h|3|5|24 RUE AUXERROISE|89800||w3|1j6|
 Faubourg Saint-Pierre|mh||||89800||v6|1js|o
-Hôtel du Vieux Moulin|h||||89800||wa|1jt|o
+Hôtel du Vieux Moulin|h|3|||89800||wa|1jt|o
 La Menuiserie|mh|||Rue du Panonceau 11|89800||um|1jj|o
+Aux Lys de Chablis|h|3||BP 50 38, route d'Auxerre|89800||wp|1ey||dt
+Camping de mon Village - Chablis|cp|2||Quai Paul Louis Courrier|89800||vr|1kq||dt
+Chez Collette|mh|||5 Rue Ernest Renan|89800||wd|1jh||dt
+La Maison du Moulin des Roches|mh|||Chemin du Moulin des Roches|89800||tz|1mn||dt

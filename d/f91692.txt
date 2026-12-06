@@ -1,10 +1,12 @@
 @f91692|48.5|2.0|fr|Les Ulis
-Hôtel Mercure Paris Sud les Ulis Courtaboeuf|h|4|110|3 rue du Rio Salado|91940||1du|1j7
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Mercure Paris Sud les Ulis Courtaboeuf|h|4|110|3 rue du Rio Salado|91940||1du|1j7|
 Hôtel First Inn Paris Sud les Ulis|h|2|63|14 rue de la Réunion|91940||1ec|1jc
-Hôtel Kyriad les Ulis|h|3|61|14 avenue des Andes|91940||1d8|1i2
-Nature Hotel Campanile les Ulis|h|3|53|10 avenue des Andes|91940||1dc|1hz
+Hôtel Kyriad les Ulis|h|3|61|14 avenue des Andes|91940||1d8|1i2|
+Nature Hotel Campanile les Ulis|h|3|53|10 avenue des Andes|91940||1dc|1hz|
 Hôtel F1 les Ulis Courtaboeuf|h|1|49|Rue Rio Solado|91940||1dx|1j7
 Appart'City|h||||91940||1di|1ch|o
 Hôtel fixme|h||||91940||1do|1c9|o
 Première Classe|h||||91940||1f8|1k6|o
 Ulis Hotel|h||||91940||1d1|1je|o
+Hôtel First Inn Paris Sud - Les Ulis|h|2||14 Rue de la Réunion|91940||1es|1ki||dt

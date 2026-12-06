@@ -1,5 +1,6 @@
 @f73285|45.5|6.7|fr|Séez
-Hôtel le Malgovert|h|3|18|33 Rue Célestin Freppaz|73700||xw|s4
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Malgovert|h|3|18|33 Rue Célestin Freppaz|73700||xw|s4|
 Auberge Hi Séez|ac||17|La Verdache|73700|||
 Auberge Val Joli|h||||73700||z6|vd|o
 Auberge de jeunesse "Au coeur de la Haute Tarentaise"|ah|||La Verdache|73700||vb|xs|o
@@ -12,3 +13,5 @@ Camping le Reclus|cp|3||Route de tignes|73700||||m
 La Gelinotte|ch|||Allée des Anémones 4|73700||xx|qo|mo
 Les Chavonnes|ch|||Allée des Anémones 3|73700||y3|qg|mo
 Maison d'hôtes (nom non renseigné)|mh|||Route de Val d'Isère 60|73700||xo|sb|mo
+Camping caravaneige le Reclus|cp|3||Pont du Reclus|73700||yx|pq||dt
+Auberge-restaurant de l'Hospice du Petit Saint-Bernard|ac|||Col du Petit Saint-Bernard RD 1090|73700||1bn|1cs||dt

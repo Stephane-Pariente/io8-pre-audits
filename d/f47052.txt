@@ -1,8 +1,16 @@
 @f47052|44.2|-0.1|fr|Casteljaloux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Center Parcs les Landes de Gascogne|rt|4|401|Route de Saint Michel de Castelnau|47700||tn|1aa
 Résidence Goélia les Demeures du Lac|rt|3|82|Route de Mont de Marsan|47700||zl|1eq
 Résidence des Bains de Casteljaloux|rt|3|40|La Bartère|47700||tz|1hi
 L'hôtel du Lac|h|3|28|Route de Mont de Marsan|47700||zl|1eq
-Hôtel les Cordeliers|h|2|24|1 rue des Cordeliers|47700||vl|1fl
-Hôtel Clos Castel|h|4|10|13 avenue du 8 Mai 1945|47700||vp|1ec
+Hôtel les Cordeliers|h|2|24|1 rue des Cordeliers|47700||vl|1fl|
+Hôtel Clos Castel|h|4|10|13 avenue du 8 Mai 1945|47700||vp|1ec|
 Prl Castel-Chalets les Chalets du Lac de Clarens|pr|1||Lac de Clarens|47700||||m
+Hôtel du Lac|h|3||Lac de Clarens 485 allée des Cigales|47700||q8|1cn||dt
+Résidence des Bains de Casteljaloux|vv|3||4 rue des Thermes|47700||vl|1gc||dt
+Castel Chalets|pr|1||Lac de Clarens 680 allée des cigales|47700||q9|1ck||dt
+Goélia - Les Demeures du Lac|vv|3||Lac de Clarens 70 Allée des Cigales|47700||qt|1c2||dt
+Chambres Les Églantines|mh|||1 rue des Eglantines|47700||uj|1ix||dt
+L'atelier|mh|||1 C rue des Landes|47700||v2|1en||dt
+Camping municipal|cp|||6 Rue du Souvenir Français|47700||vv|1h9||dt

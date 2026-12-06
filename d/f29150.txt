@@ -1,11 +1,17 @@
 @f29150|47.7|-3.8|fr|Moëlan-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Moulins du Duc|h|4|15|Route des Moulins|29350||xf|1ao
 Hôtel le Manoir de Kertalg|h|4|6|Le Guilly|29350||vj|19q
 Ti Bleunv-Nevez|mh||5|Rue des Embruns 36|29350||rz|s1|o
-Domaine de Beg Porz|h|||Kerfany-les-Pins|29350||tg|n5|o
+Domaine de Beg Porz|ac|||Kerfany-les-Pins|29350||tg|n5|o
 Moulin du Duc|h||||29350||108|196|o
-Steren Ar Mor|mh|||Kervetot 32|29350||ou|z9|o
+Steren Ar Mor|ap|||Kervetot 32|29350||ou|z9|o
 Camping de l'Île Percée|cp|2||PLAGE DE TRENEZ|29350||uy|1ad|m
 Camping de la Grande Lande|cp|3||7 rue des Grandes Landes Kergroês|29350||tx|vg|m
 Castel Beach|ap|2|||29350||sq|mn|mo
 Village de Vacances Domaine de Beg Porz|vv|3||Beg Porz|29350||ou|yq|m
+Camping de l'Ile Percée|cp|2||Plage de Trénez Lieu-dit Trenez|29350||on|ra||dt
+LA MAISON KERIBIN - M. et Mme Bergès|mh|||Keribin 2, Lieu-dit Keribin|29350||tk|1di||dt
+Le chant de Lanriot|mh|||Kergroës 70 Rue du Bélon 70, rue du Belon|29350||tp|rw||dt
+M. et Mme Michel et Marie-Laurence NIVAIGNE|mh|||Kerglouanou 7 impasse de la Prairie|29350||p1|uf||dt
+LIORZHANTY - Madame Françoise Couic|mh|||18 Lieu-dit Clech Burtul|29350||t9|of||dt

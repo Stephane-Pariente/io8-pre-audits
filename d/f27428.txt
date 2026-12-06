@@ -1,3 +1,5 @@
 @f27428|49.0|0.8|fr|Le Neubourg
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Acadine|h|3|48|11-13 route de Conches|27110||12h|t5
-Manoir des Chevaux dorés|h|||Avenue de la Libération 35|27110||13w|sk|o
+Manoir des Chevaux dorés|ap|||Avenue de la Libération 35|27110||13w|sk|o
+Hôtel The Originals Acadine|h|3||11 - 13 route de Conches Le Mont Rôti|27110||12b|t5||dt

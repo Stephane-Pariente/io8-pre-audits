@@ -1,5 +1,8 @@
 @f21166|47.1|4.9|fr|Chenôve
-Hôtel Kyriad Eco Dijon Sud|h|2|80|14 RUE JEAN MOULIN|21300||1ei|x3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Eco Dijon Sud|h|2|80|14 RUE JEAN MOULIN|21300||1ei|x3|
 The Originals City Hotel Armony|h|3|59|16 rue Jean Moulin|21300||1eh|x5
-Hôtel Escargotiere|h|3|41|120 avenue Roland Carraz|21300||1g9|va
+Hôtel Escargotiere|h|3|41|120 avenue Roland Carraz|21300||1g9|va|
 Aparté|h||||21300||1ec|x6|o
+Chambres d'hôtes de la rue haute|mh|||32, rue Jules Blaizet|21300||1hg|rr||dt
+Clair de Lune|mh|||15, rue du Stade|21300||1hk|uv||dt

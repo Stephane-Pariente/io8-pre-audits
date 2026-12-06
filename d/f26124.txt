@@ -1,2 +1,6 @@
 @f26124|44.7|4.7|fr|Étoile-sur-Rhône
-Hôtel sous les Pins|h|3|31|95 rue Marcel Champion|26800||17u|1bz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel sous les Pins|h|3|31|95 rue Marcel Champion|26800||17u|1bz|
+Chambre d'hôtes La Mare #2|mh|||3480 route de Montmeyran Quartier la mare|26800||zt|1sz||dt
+Chambre d'hôtes L'Etoile sur Mer|mh|||12 rue Monestier|26800||11x|1hk||dt
+Chambre d'hôtes Le Vieux chêne|mh|||785 chemin du gué de St Pierre|26800||10u|10p||dt

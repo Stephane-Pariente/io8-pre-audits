@@ -1,6 +1,7 @@
 @f30202|44.1|4.5|fr|Pont-Saint-Esprit
-Hôtel le Mas de l'Olivier|h|2|28|1475, avenue du général de Gaulle|30130||13n|13e
-Pont d’Ardèche|mh||5|Passage Pont d'Ardèche 122|30130||1di|x8|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Mas de l'Olivier|h|2|28|1475, avenue du général de Gaulle|30130||13n|13e|
+Pont d’Ardèche|ac||5|Passage Pont d'Ardèche 122|30130||1di|x8|o
 Domaine Céladon|mh||||30130||1cv|xb|o
 Domaine Saint-Pancrace|h||||30130||1az|z4|o
 Les Chambres de la Bourse|h|3||Place de la République 6|30130||175|155|o

@@ -1,5 +1,11 @@
 @f79005|46.7|-0.3|fr|Airvault
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel du Cygne|h|2|13|10 rue de la Gare|79600||yq|17w
 Les Promenades|h||||79600||yj|18t|o
-O'fun Art|h||||79600||yp|17y|o
-The Voltaire|h||||79600||yr|184|o
+O'fun Art|h|2|||79600||yp|17y|o
+The Voltaire|mh||||79600||yr|184|o
+Le Vieux Château|mh|||6 rue de Brelucan|79600||zf|190||dt
+La Jariette|mh|||Barroux 5 Impasse de la Jarriette|79600||10w|xq||dt
+La Cabane de Grenet|mh|||Grenet|79600||12j|15s||dt
+Camping de Courte Vallée|cp|||8 courte Vallée|79600||10w|16c||dt
+Camping car park - Airvault|cp|||Pont de Vernay|79600||wd|16e||dt

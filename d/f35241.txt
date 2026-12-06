@@ -1,4 +1,7 @@
 @f35241|48.5|-2.2|fr|La Richardais
-Hôtel Kyriad Saint-Malo Ouest Dinard|h|3|49|14 rue des Genêts|35780||vg|19n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Kyriad Saint-Malo Ouest Dinard|h|3|49|14 rue des Genêts|35780||vg|19n|
 Camping les Étangs|cp|2||25 rue des Etangs|35780||sq|18m|m
 L'Emoustillant et L'Intimiste|ch|||Rue du Général de Gaulle 37|35780||to|18p|mo
+Hôtel-Restaurant de la Rance|h|||17 rue de la Gougeonnais|35780||w9|19f||dt
+Le Berceul|mh|||24 rue de la Théaudais|35780||uh|17u||dt

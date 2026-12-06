@@ -1,5 +1,6 @@
 @f07328|44.2|4.2|fr|Vagnas
-Hôtel la Bastide d'Iris|h|4|20|280 route de barjac|07150||140|19b
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Bastide d'Iris|h|4|20|280 route de barjac|07150||140|19b|
 Domaine du Frigoulet|h||||07150||18b|17i|o
 Mas Lassagne|mh||||07150||13v|1ae|o
 Mas de la Combe|mh||||07150||15o|1bl|o
@@ -8,3 +9,6 @@ Camping Parc Saint Sauvayre|cp|3||Lieu-dit Sérouiller|07150||161|1ek|m
 Camping la Goule|cp|3||Lieu-dit La Goule|07150||||m
 Camping la Rouvière les Pins|cp|3||La Rouvière|07150||134|16c|m
 Maison d'hôtes (nom non renseigné)|mh||||07150||15b|18h|mo
+Huttopia Sud Ardèche|cp|3||145 Route d'Orgnac|07150||14m|19z||dt
+Camping la Goule|cp|3||93 impasse La Goule|07150||17o|1eq||dt
+Domaine de l'Astic - Gite de groupes|ac|||1090, Lastic|07150||1cl|147||dt

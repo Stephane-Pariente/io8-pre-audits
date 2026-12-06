@@ -1,4 +1,5 @@
 @f25334|46.8|6.0|fr|Levier
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping de la Forêt|cp|3||Route de Septfontaine|25270||17h|100|m
 Chalet (nom non renseigné)|ch|||Rue de Besançon|25270||1ah|td|mo
 Chalet (nom non renseigné)|ch|||Les Fauvettes|25270||1ab|t4|mo
@@ -9,3 +10,6 @@ Chalet (nom non renseigné)|ch|||Les Fauvettes|25270||1ae|t9|mo
 Chalet (nom non renseigné)|ch||||25270||18j|10q|mo
 Chalet (nom non renseigné)|ch||||25270||18j|111|mo
 Les Fauvettes|ch|||Rue de Besançon 31 bis|25270||1a6|sx|mo
+Camping de la Forêt|cp|3||CAMPING DE LA FORET 31 Rue de Septfontaines|25270||18f|10w||dt
+Les Fauvettes|vv|||71 rue de Besançon|25270||180|ux||dt
+Centre de vacances - Centre Lasalle|vv|||1 place Cretin|25270||17k|xz||dt

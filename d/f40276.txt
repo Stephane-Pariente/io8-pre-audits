@@ -1,3 +1,8 @@
 @f40276|43.7|-1.4|fr|Saint-Michel-Escalus
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Camping Huttopia Landes Sud|cp|3||450 route de Léon|40550||1do|169|m
 Camping Landes Océanes|cp|4||Route de Linxe|40550||1e4|163|m
+Camping Huttopia Landes Sud|cp|3||450 route de Léon|40550||1ds|19r||dt
+Camping Landes Océanes|cp|4||800 Route de Linxe|40550||1fg|15f||dt
+Camping Domaine du Cayre|cp|||751 route des Chevreuils LE CAYRE|40550||1ja|103||dt
+Camping Coudas|cp|||75 route de Linxe|40550||1dx|15q||dt

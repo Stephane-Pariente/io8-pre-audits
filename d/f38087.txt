@@ -1,7 +1,9 @@
 @f38087|45.4|4.6|fr|Chasse-sur-Rhône
-Hôtel ibis Styles Lyon Sud Vienne|h|3|115|1363 Avenue Frédéric Mistral|38670||1cz|1ll
-Hôtel ibis Lyon Sud Chasse-Sur-Rhône|h|3|58|145 rue Pasteur|38670||1g0|1g6
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Styles Lyon Sud Vienne|h|3|115|1363 Avenue Frédéric Mistral|38670||1cz|1ll|
+Hôtel ibis Lyon Sud Chasse-Sur-Rhône|h|3|58|145 rue Pasteur|38670||1g0|1g6|
 Hôtel Restaurant Kyriad Direct Lyon Sud Chasse-Sur-Rhône|h|2|52|Rue Pasteur|38670||1f1|1h6
 Le Domaine de Gorneton|mh||5|680|38670||1c2|1qd|o
 Les Peupliers|mh|||Le Lot Et Boisse|38670||1g0|1s7|o
 Premiere Classe|h||||38670||1fc|1gy|o
+Hôtel Kyriad Direct Lyon Sud|h|2||Chemin de Garenne Rue Pasteur Zone de Charnevaux Hôtel Kyriad Direct Lyon Sud|38670||1fc|1g6||dt

@@ -1,12 +1,16 @@
 @f14021|49.2|-0.8|fr|Arromanches-les-Bains
-Hôtel Restaurant la Marine|h|3|32|QUAI DU CANADA|14117||130|1d4
-Hôtel de Normandie|h|2|20|5 PLACE DU 6 JUIN|14117||12w|1dl
-Hôtel l’Idéal le Mountbatten|h|3|12|20 boulevard gilbert Longuet|14117||12g|1cv
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Marine|h|3|32|QUAI DU CANADA|14117||130|1d4|
+Hôtel de Normandie|h|2|20|5 PLACE DU 6 JUIN|14117||12w|1dl|
+Hôtel l’Idéal le Mountbatten|h|3|12|20 boulevard gilbert Longuet|14117||12g|1cv|
 Hôtel d'Arromanches|h|1|9|2 rue du colonel rené michel|14117||12v|1dd
-Le Mulberry|h|2|9|6 Rue Maurice Lithare|14117||12d|1df
-La Maison du 6|h||5||14117||12w|1cw|o
+Le Mulberry|h|2|9|6 Rue Maurice Lithare|14117||12d|1df|
+La Maison du 6|mh||5||14117||12w|1cw|o
 Normandy Beach B&B|mh||5||14117||128|1dp|o
 L'Arromanchaise|mh||3||14117||12a|1da|o
 Studio Neptune|mh||||14117||12w|1d1|o
 Villa Louis et Marguerite|mh||||14117||12h|1dp|o
 Résidence des Mobil-homes d'Arromanches|ch||||14117||12h|1bs|mo
+DDAY Aviators Le Manoir|mh|1||8 Rue du Petit Fontaine 8 RUE DU PETIT FONTAINE|14117||12q|1dj||dt
+Fish and Co by Pappagall|h|||2 rue du Colonel René Michel|14117||12v|1dc||dt
+La Biscoutie|mh|||26 Boulevard Gilbert Longuet|14117||12b|1ct||dt

@@ -1,6 +1,7 @@
 @f10030|48.2|3.9|fr|Barberey-Saint-Sulpice
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Prime Troyes Nord Barberey|h|4|84|Route de l'Aéroport|10600||109|xy
-Hôtel B&B Troyes Barberey|h|2|64|5 rue des Nozeaux|10600||z0|10s
+Hôtel B&B Troyes Barberey|h|2|64|5 rue des Nozeaux|10600||z0|10s|
 Campanile|h|3|84|Route de l'aéroport|10600||zw|y1|o
 B&B Hôtel|h|2|||10600||z4|10o|o
 Hôtel (nom non renseigné)|h|||Rue René Descartes|10600||11r|x3|mo

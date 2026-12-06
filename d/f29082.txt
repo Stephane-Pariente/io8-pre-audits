@@ -1,4 +1,5 @@
 @f29082|48.6|-4.2|fr|Île-de-Batz
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Herbes Folles|h|1|10|Le débarcadère|29253||13i|1hd
 Auberge de Jeunesse|ah||||29253||13p|1ip|o
 Grand Hotel Morvan Restaurant|h||||29253||147|1fq|o
@@ -6,3 +7,9 @@ Ostal Batz|ah|||Créach ar Bolloc’h|29253||13i|1ks|o
 Ty Va Zadou|mh||||29253||141|1h1|o
 Gîte Île de Batz|ap||3||29253||13w|1h4|mo
 Gîte La Grande Maison|ch||||29253||15r|1gk|mo
+Hôtel - restaurant Les Herbes Folles|h|2||Le Débarcadère|29253||14y|1fr||dt
+Terrain d'hébergement de plein air|cp|||Mezou grannoc|29253||13o|1be||dt
+Marie-Pierre PRIGENT|mh|||4 Le Bourg|29253||14y|1fr||dt
+Village Vacances Le Jardin Colonial - Rêves de Mer|ac||||29253||12z|1lp||dt
+Auberge de Jeunesse Ostal Île de Batz|ac||||29253||13g|1k5||dt
+La Colonie du Phare|ac||||29253||148|1av||dt

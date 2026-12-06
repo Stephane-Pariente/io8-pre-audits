@@ -1,7 +1,11 @@
 @f59512|50.5|3.0|fr|Roubaix
-B&B Hotel Roubaix Centre Grand-Place|h|3|94|37 boulevard du Général Leclerc|59100||1gu|1da
-Grand Hôtel Mercure Lille Roubaix|h|4|88|22 avenue Jean Lebas|59100||1he|1bt
-Hôtel B&B Lille Roubaix Centre Gare|h|2|85|22 place de la Gare|59100||1if|19j
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+B&B Hotel Roubaix Centre Grand-Place|h|3|94|37 boulevard du Général Leclerc|59100||1gu|1da|
+Grand Hôtel Mercure Lille Roubaix|h|4|88|22 avenue Jean Lebas|59100||1he|1bt|
+Hôtel B&B Lille Roubaix Centre Gare|h|2|85|22 place de la Gare|59100||1if|19j|
 Hotel Rbx|h|2|51|36 RUE DE LA COMMUNAUTE URBAINE|59100||1hu|1bu
 Au Paravent|mh||||59100||1eq|1ak|o
 Hôtel (nom non renseigné)|h||||59100||1hs|1bz|mo
+Le Vieil Abreuvoir|h|||22 Avenue Jean Lebas|59100||1hf|1bw||dt
+La Porte Rouge RBX|mh|||26 Rue de la Poste|59100||1gm|1d3||dt
+L'Hôtel de France|vv|||1 Grand Place|59100||1h8|1c1||dt

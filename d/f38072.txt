@@ -1,6 +1,10 @@
 @f38072|45.2|4.7|fr|Chanas
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Campanile Chanas|h|3|48|2 Rue de l'avenir|38150||vv|w9
 Hôtel Mercure Vienne Sud Chanas|h|4|47|Les Bourgeons|38150||w5|ug
 Campanile|h|3|||38150||w4|uf|o
 Initial by Balladins|h||||38150||w3|up|o
 Camping Beauséjour|cp|3||Route de grenoble|38150||w9|zw|m
+Hôtel-Restaurant Campanile|h|3||Chemin des voyageurs|38150||vt|up||dt
+Hôtel Mercure|h|4||Les Bourgeons - Sortie A7|38150||wf|uh||dt
+Camping Beauséjour|cp|3||Route de Grenoble D519|38150||ve|yf||dt

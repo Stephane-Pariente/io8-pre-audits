@@ -1,11 +1,12 @@
 @f74190|45.9|6.5|fr|Morillon
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys le Buet|rt|2|54|Les Esserts|74440||1dn|1bk
 Résidence Morillon Grand Massif|rt|3|46|Le Caton|74440|||
 Résidence Eden|rt|3|25|Plateau des Esserts|74440||1dn|1bk
-Résidence Goelia  les Bois de Champelle|rt|2|24|Chemin Rural de vers le Pont|74440||1fu|19h
+Résidence Goelia  les Bois de Champelle|rt|2|24|Chemin Rural de vers le Pont|74440||1fu|19h|
 Hôtel le Morillon|h|3|19|Chef-lieu|74440|||
-Le Morillon Hôtels-Chalets de Tradition|h||||74440||1ez|1d6|o
-Vacancéoles Grand Massif|h||||74440||1ff|1bw|o
+Le Morillon Hôtels-Chalets de Tradition|h|3|||74440||1ez|1d6|o
+Vacancéoles Grand Massif|vv||||74440||1ff|1bw|o
 chambres d'hotes La Puzaz|mh||||74440||1f1|1ds|o
 Buet|ch||||74440||19q|1c9|mo
 Ccas|ch||||74440||1fv|1d7|mo
@@ -21,3 +22,4 @@ Praz des Esserts|ch||||74440||1a8|1be|mo
 Sitelles|ch||||74440||1a8|1bt|mo
 Verdets|ch|||Route de Morillon 1100 648|74440||19t|1ca|mo
 Village de Vacances Ccas Morillon|vv|2||Centre de vacances CCAS|74440||||m
+Résidence Eden|vv|||Plateau des Esserts Morillon 1100 Les Esserts|74440||19x|1cb||dt

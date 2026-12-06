@@ -1,5 +1,7 @@
 @f30123|43.6|4.0|fr|Gallargues-le-Montueux
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel les Jasses de Camargues|h|3|30|ROUTE DES PLAGES|30660||uu|1fn
 Hôtel O’banel|h|4|10|Rue Fanfonne Guillierme 1|30660||xt|1bi|o
 Les Jasses de Camargue|h||||30660||w2|1ee|o
 Camping les Amandiers|cp|4||20 rue des Stades Clos de Manset|30660||wm|1af|m
+Résidence Les Jasses de Camargue|vv|||Route des Plages|30660||tq|1gv||dt

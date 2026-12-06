@@ -1,5 +1,8 @@
 @f83034|42.9|5.9|fr|Carqueiranne
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Richiardi|h|2|18|Port des salettes|83320||1ge|1ct
 Camping Beau Vézé|cp|4||Route de la Moutonne|83320||1n7|170|m
 Camping les Palmiers|cp|2||2190 route des Trois Pins|83320||1ls|15c|m
 Village Club Miléade de Carqueiranne|vv|3||600 avenue de la Valérane|83320||1gc|1ha|m
+Le Richiardi|h|2||Port des salettes 18 avenue Elie Gauthier|83320||1g3|1cu||dt
+Village Club Miléade|vv|||600 avenue de la Valérane|83320||1gu|1hn||dt

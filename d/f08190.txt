@@ -1,5 +1,13 @@
 @f08190|50.0|4.7|fr|Givet
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Budget Givet|h|2|70|Route de Beauraing|08600||113|15p
-Hôtel Val Saint Hilaire|h|3|20|7 quai des fours|08600||11j|y4
-Hôtel les Reflets Jaunes|h|3|17|15 rue Thiers|08600||125|yw
-Hôtel Restaurant le Roosevelt|h|3|8|14 QUAI DES REMPARTS|08600||11n|yn
+Hôtel Val Saint Hilaire|h|3|20|7 quai des fours|08600||11j|y4|
+Hôtel les Reflets Jaunes|h|3|17|15 rue Thiers|08600||125|yw|
+Hôtel Restaurant le Roosevelt|h|3|8|14 QUAI DES REMPARTS|08600||11n|yn|
+Ibis Budget|h|2||Route de Beauraing|08600||11d|147||dt
+Chambre d’hôtes « Le soleil couchant »|mh|||26 chemin Saint-Roch|08600||12x|119||dt
+Chambres d'hôtes - Orchidée Rose|mh|||41 rue de Tivoli|08600||138|11i||dt
+Camping Le plan d'eau|cp|||16 rue Berthelot|08600||13g|yz||dt
+Aire de camping car - Givet|cp|||12 quai Dervaux|08600||123|10i||dt
+Chambres d'hôtes "Le Paradou"|mh|||Chemin de Walcourt, dit « Le Paradou »|08600||14c|12n||dt
+Chambre d'hôtes n°9949 "CHARMANCE"|mh||||08600||14v|rq||dt

@@ -1,9 +1,13 @@
 @f30029|44.1|4.2|fr|Barjac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence de Tourisme la Closerie|rt|3|49|Avenue Jean Tassy|30430||1la|14k
-Hôtel le Mas du Terme|h|4|27|1770 CHEMIN DU MAS DU TERME|30430||1gg|1ec
+Hôtel le Mas du Terme|h|4|27|1770 CHEMIN DU MAS DU TERME|30430||1gg|1ec|
 Location Barjac|mh|||Chemin de la Montée du Rieu 325|30430||1k8|198|o
 Merle de Lagorce|h||||30430||1lr|155|o
 Natura Lodge|mh||||30430||1o0|16l|o
 Camping la Buissière|cp|3||2530 route de Barjac|30430||1nd|1a8|m
 Camping la Combe|cp|3||Mas de Reboul|30430||1nb|xl|m
 La Salamandre|ap||||30430||1lo|14n|mo
+Camping La Buissière – Ciela Village|cp|3||2530 Route de Barjac|30430||1dt|u2||dt
+Camping La Combe|cp|3||Route des Vans Camping La Combe - La Combe|30430||1nr|x7||dt
+AU PONT DE LA GINÈZE|mh|||38 Avenue de la Resistance|48000||340|-63l||dt

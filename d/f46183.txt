@@ -1,3 +1,7 @@
 @f46183|44.4|1.6|fr|Marcilhac-sur-Célé
-Gîte de Galance|mh||7|Route de Pailhès 137|46160||173|1b0|o
-Accueil Saint-Pierre|mh||||46160||16m|1bh|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Gîte de Galance|ac||7|Route de Pailhès 137|46160||173|1b0|o
+Accueil Saint-Pierre|ac||||46160||16m|1bh|o
+Camping Ô pieds dans l'eau|cp|2||192, Route de Figeac|46160||17h|1bm||dt
+La Métairie Haute|mh|||La métairie haute|46160||153|1kt||dt
+Le Rocher des Remparts|mh|||16 Rue des Remparts|46160||16f|1bl||dt

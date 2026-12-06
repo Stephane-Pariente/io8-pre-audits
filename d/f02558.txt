@@ -1,3 +1,7 @@
 @f02558|49.9|3.6|fr|Le Nouvion-en-Thiérache
-Hôtel Restaurant la Paix|h|3|16|37 rue Jean Vimont Vicary|02170||wi|1eh
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Paix|h|3|16|37 rue Jean Vimont Vicary|02170||wi|1eh|
 Camping du Lac de Condé|cp|2||Promenade Henri d'Orléans|02170||||m
+Auberge de la Forêt|h|||Route Départementale D1043 Entre le Nouvion et la Capelle|02170||rl|1ut||dt
+Domaine du Lac de Condé|cp|2||Route de Guise promenade d'Orléans|02170||tg|1em||dt
+Camping du Bel Etang|cp|||20 bis hameau de Marlemperche|02170||x0|1m3||dt

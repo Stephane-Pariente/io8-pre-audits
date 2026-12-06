@@ -1,5 +1,6 @@
 @f83071|43.0|6.1|fr|La Londe-les-Maures
-Résidence Odalys les Océanides|rt|3|232|395 Boulevard Plage de l'Argentière|83250||yd|16z
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence Odalys les Océanides|rt|3|232|395 Boulevard Plage de l'Argentière|83250||yd|16z|
 Résidence l'Île d'Or|rt|2|173|395 boulevard de l’Argentière|83250||yd|16z
 Camping Miramar|cp|1||1026 Boulevard Louis Bernard|83250||wy|14t|m
 Camping Parc Valrose|cp|4||2794 route de Saint Honoré|83250||15t|1dx|m
@@ -9,3 +10,19 @@ Camping le Pansard|cp|4||Chemin des Moulières|83250||x2|11t|m
 Camping les Jardins de la Pascalinette|cp|4||1800 ancien chemin de Hyères|83250||104|we|m
 Camping les Moulières|cp|4||15 chemin de la Garenne|83250||xw|11m|m
 Village de Vacances Azureva la Londe les Maures|vv|3||423 route de Pellegrin|83250||yz|14v|m
+Camping La Brûlade|cp|4||1263 avenue Général de Gaulle|83250||zp|13h||dt
+Les Voiles d'Azur - Centre de vacances|vv|||215 route du Pellegrin|83250||zc|14j||dt
+Château Maravenne - séjour en chambres d'hôtes|mh|||Route de Valcros|83250||152|15x||dt
+La Bastide Sous les Pins|mh|||640, Avenue de la 1ère Dfl|83250||13m|158||dt
+Villa Carroubier - D. Gueugnon|mh|||555 route du Carrubier|83250||14d|178||dt
+Château de la Pascalette|mh|||Route Départementale 559|83250||zy|xc||dt
+Villa Diane|mh|||483 rue Simone Veil Lotissement Castel Verde|83250||12v|13z||dt
+La Bastide Neuve Des Oliviers|mh|||516 chemin des Oliviers|83250||13x|xj||dt
+Azureva|vv|||423 route du Pellegrin|83250||11l|158||dt
+Lanaka - K. Dubedout|mh|||Les Bormettes 1 rue de Provence|83250||yh|15p||dt
+Camping Le Pansard|cp|4||Chemin des Moulières|83250||vk|11w||dt
+L'Agachoun de Cacalou|mh|||64 rue David|83250||134|z7||dt
+Maison Bao - chambres et table d'hôtes|mh|||181 boulevard Louis Bernard|83250||z0|141||dt
+Argentière Club - Résidence de Vacances|ac|||Chemin de l'Argentière|83250||y8|176||dt
+Villa l'Ensoleillade|ac|||18 chemin du Bord de Mer|83250||xr|18z||dt
+Résidence Vacancéole l'Ile d'Or**|vv|||395, Boulevard Plage de l'Argentière|83250||xn|18e||dt

@@ -1,14 +1,16 @@
 @f48116|44.2|3.6|fr|Pont de Montvert - Sud Mont Lozère
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Auberge des Cevennes|h|2|14|La Placette|48220||196|13z
 Auberge Gite du Temple|mh|||Rue du Temple|48220||19h|149|o
 Aux Sources du Tarn|h||||48220||19a|14e|o
-Gite Le Merlet|mh||||48220||18t|1cn|o
+Gite Le Merlet|ap|3|||48220||18t|1cn|o
 Gite de Champlong de Bouges|mh||||48220||10m|16o|o
 Gîte d'étape municipal du Pont-de-Montvert|mh||||48220||19z|14o|o
-Gîte de France : Le Millepertuis|mh||||48220||1kq|14d|o
+Gîte de France : Le Millepertuis|ap|2|||48220||1kq|14d|o
 Gîte des Bastides|mh||||48220||10s|1o8|o
 Mario et Jacquie|mh||||48220||1kj|14q|o
 Restaurant La truite enchantée|h||||48220||19b|148|o
 Camping Municipal le Gilliaou|cp|2||Le chambon|48220||191|148|m
-Le Mas de la Barque|ch||||48220||1fg|24g|mo
+Le Mas de la Barque|ch|4|||48220||1fg|24g|mo
 Les Gîtes du Chastel|ch||||48220||19m|12f|mo
+LA TCHOURETTE|vv|||Masméjean|48220||156|1j3||dt

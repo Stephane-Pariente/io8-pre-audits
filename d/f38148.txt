@@ -1,2 +1,4 @@
 @f38148|45.5|5.3|fr|Dolomieu
-Hotel Domaine Dolomieu|h|4|59|205 RUE DU CHATEAU|38110||va|1ie
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hotel Domaine Dolomieu|h|4|59|205 RUE DU CHATEAU|38110||va|1ie|
+La Paumanelle|mh|||110 Impasse Belledonne|38110||ts|1id||dt

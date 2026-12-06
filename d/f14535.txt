@@ -1,2 +1,8 @@
 @f14535|49.2|-0.6|fr|Reviers
-La Malposte|mh||||14470||ss|11h|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+La Malposte|ap|4|||14470||ss|11h|o
+Chambre Jaune|mh|||6 rue des Moulins|14470||sa|124||dt
+Chambre Fleurie|mh|||6 rue des Moulins|14470||sa|124||dt
+La Malposte - chambre jaune|mh|||15 rue des Moulins|14470||t4|11i||dt
+La Malposte - chambre verte|mh|||15 rue des Moulins|14470||t4|11i||dt
+La Malposte - Suite familiale|mh|||15 rue des Moulins|14470||t4|11i||dt

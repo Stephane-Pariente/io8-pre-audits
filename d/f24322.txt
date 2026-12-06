@@ -1,12 +1,19 @@
 @f24322|45.0|0.6|fr|Périgueux
-Hôtel ibis Périgueux Centre|h|3|88|8 boulevard Georges Saumande|24000||1ev|ye
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Périgueux Centre|h|3|88|8 boulevard Georges Saumande|24000||1ev|ye|
 Hôtel Mercure Périgueux Centre Historique|h|4|68|7 Place Francheville|24000||1ep|wk
-Hôtel ibis Budget Périgueux|h|2|49|33 rue du Président Wilson|24000||1f9|vz
+Hôtel ibis Budget Périgueux|h|2|49|33 rue du Président Wilson|24000||1f9|vz|
 Comfort Hôtel Régina|h|2|41|14 Rue Denis Papin|24000||1fz|u8
-Hôtel Bristol|h|3|29|37/39 rue Antoine Gadaud|24000||1g6|wj
+Hôtel Bristol|h|3|29|37/39 rue Antoine Gadaud|24000||1g6|wj|
 Hotel de la Gare|h||||24000||1g6|u4|o
 Hôtel des Barris|h|2|||24000||1ew|yv|o
 Le Castel Peyssard|h||||24000||1ge|z4|o
 Le Saint-Jacques|h||||24000||1gx|yw|o
 Maison D'hôtes La Glacière|mh|||2|24000||1he|ud|o
 Refuge Associatif des Amis de Saint-Jacques|ah||||24000||1g5|uq|o
+The Original City Hôtel Régina|h|2||14 rue Denis Papin|24000||1g0|ua||dt
+Hôtel particulier de Nervaux|mh|||Rue du Plantier|24000||1fk|yh||dt
+Périgueux Résidence Hôtelière|h|||38 avenue Georges Pompidou|24000||1gw|yp||dt
+Lit pour toi|mh|||14 rue du Gué de Barnabé|24000||1f4|12o||dt
+Chambres d'hôtes la petite cour|mh|||9 rue Roletrou|24000||1fr|y2||dt
+Couleurs du Temps|mh|||20 boulevard albert Claveille|24000||1fy|z9||dt

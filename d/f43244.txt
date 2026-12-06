@@ -1,5 +1,6 @@
 @f43244|45.0|4.1|fr|Tence
-Hôtel Restaurant de la Poste|h|3|15|12 rue de saint-Agrève|43190||vk|1h3
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant de la Poste|h|3|15|12 rue de saint-Agrève|43190||vk|1h3|
 Deb & Breakfast|mh||||43190||zp|1is|o
 Hostellerie Placide|h||||43190||vo|1ic|o
 Camping les Murmures du Lignon|cp|4||Lieu-dit Riaille|43190||||m
@@ -9,3 +10,8 @@ Gîte Champbusclat|ch||||43190||zw|1rl|mo
 Gîte du Moulin de la Papeterie|ch||||43190||115|1fp|mo
 Maison d'hôtes (nom non renseigné)|mh||||43190||r8|1jw|mo
 Vvf Villages Club Intense les Portes des Monts d'Ardèche|vv|3||Costerousse|43190||u4|1dw|m
+Camping**** Les Murmures du Lignon|cp|4||La Riaille, Bois des Frères 709, Route de la Levée des Frères|43190||vo|1dm||dt
+Hôtel le Chatiague|h|||Place du Chatiague|43190||w8|1gf||dt
+VVF Villages Tence|vv|||Costerousse 294 Route de Brulefer|43190||tl|1em||dt
+Domaine du Mont Joyeux MF Organisation|vv|||294 impasse du Mont Joyeux|43190||ro|19n||dt
+Camping du château du Mazel|cp|||1209 route du Mazel|43190||ww|1l4||dt

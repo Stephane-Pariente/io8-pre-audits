@@ -1,7 +1,8 @@
 @f72154|47.5|-0.2|fr|La Flèche
-Hôtel le Relais du Loir|h|3|25|40 promenade du marechal foch|72200||1j1|xw
-Hôtel le Vert Galant|h|3|25|70 grande rue|72200||1je|zl
-Hôtel le Gentleman|h|3|14|17 RUE DE LA TOUR D'AUVERGNE|72200||1jb|10m
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Relais du Loir|h|3|25|40 promenade du marechal foch|72200||1j1|xw|
+Hôtel le Vert Galant|h|3|25|70 grande rue|72200||1je|zl|
+Hôtel le Gentleman|h|3|14|17 RUE DE LA TOUR D'AUVERGNE|72200||1jb|10m|
 Hôtel le Relais Cicéro|h|3|6|18 boulevard d'Alger|72200||1ju|zi
 La Templerie|mh||5|Rue de la Tour d'Auvergne 41|72200||1j6|116|o
 Alaska lodge|h||||72200||1cy|15x|o
@@ -9,7 +10,7 @@ Beaver Creek|h||||72200||1dk|164|o
 Etosha Lodge|h||||72200||1d3|15f|o
 Jambi Lodge|h||||72200||1ek|15h|o
 La Barillerie|mh||||72200||1td|uz|o
-Les Berges de la Monnerie|h||||72200||1ka|16e|o
+Les Berges de la Monnerie|ac||||72200||1ka|16e|o
 Maasaï Lodge|h||||72200||1cz|15l|o
 Malagasy lodge|h||||72200||1d9|15l|o
 Malawi Lodge|h||||72200||1d3|15l|o
@@ -18,3 +19,14 @@ Saman Lodge|h||||72200||1eh|158|o
 Sumatra lodge|h||||72200||1cv|15u|o
 Yukon lodge|h||||72200||1dm|162|o
 Camping Municipal de la Route d'Or|cp|4||Allée du Camping|72200||1ia|xo|m
+Chambres Familiales Armand, Raphael et Chambre double Agathe|mh|||69 Grande Rue|72200||1je|yq||dt
+Villa du Loir|mh|||2 Rue de la Beufferie|72200||1i9|yl||dt
+La Girouardière|mh|||50 chemin de La Girouardière|72200||1lx|16p||dt
+Chambre d'hôtes Madame Rapicault|mh|||10 rue de la Renaissance|72200||1oz|qo||dt
+Hôtel Kyriad La Flèche|h|||RD323 Zac de la Monnerie 10 Allée des Bosquets|72200||1jd|109||dt
+Chambres d'hôtes la Charmante|mh|||30 rue de Ceinture|72200||1kp|102||dt
+Chambres d'hôtes les Rosiers|mh|||5 allée des Pouplinières|72200||1j7|t2||dt
+Chambres d'hôtes le Relais Henri IV|mh|||La Transonnière|72200||1m1|17w||dt
+Les chambres de la Varenne|mh|||72 Grande Rue|72200||1je|zn||dt
+Chambre d'hôtes familiale "Calme en Ville"|mh|||2 rue des Eturcies|72200||1l8|us||dt
+Les chambres de la Tour d'Auvergne|mh|||42 Rue de la Tour d'Auvergne|72200||1j6|10v||dt

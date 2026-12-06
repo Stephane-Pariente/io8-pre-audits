@@ -1,19 +1,34 @@
 @f04094|43.6|5.7|fr|Gréoux-les-Bains
-Résidence les Grands Pins|rt|3|172|Chemin de Babaou|04800||172|1i1
-Résidence Odalys la Licorne de Haute Provence|rt|4|138|Chemin des Riayes|04800||190|1fw
-Résidence l'Olivier|rt|2|95|291 Avenue du colombier|04800||18b|1ij
-Résidence le Mistral|rt|2|94|291 Avenue du colombier|04800||18b|1ij
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Résidence les Grands Pins|rt|3|172|Chemin de Babaou|04800||172|1i1|
+Résidence Odalys la Licorne de Haute Provence|rt|4|138|Chemin des Riayes|04800||190|1fw|
+Résidence l'Olivier|rt|2|95|291 Avenue du colombier|04800||18b|1ij|
+Résidence le Mistral|rt|2|94|291 Avenue du colombier|04800||18b|1ij|
 Résidence les Amandiers|rt|2|86|256 Avenue du colombier|04800||188|1im
 Hôtel la Villa Borghèse|h|4|65|Avenue des Thermes|04800||17w|1hf
-Hôtel Restaurant le Verdon|h|3|64|43 avenue du colombier|04800||17z|1il
-Hötel Villa Castellane|h|4|61|171 Avenue des Thermes|04800||17x|1gt
-Hôtel Restaurant le Mas de la Crémaillère|h|4|50|776 Avenue des Thermes|04800||17t|1iu
+Hôtel Restaurant le Verdon|h|3|64|43 avenue du colombier|04800||17z|1il|
+Hötel Villa Castellane|h|4|61|171 Avenue des Thermes|04800||17x|1gt|
+Hôtel Restaurant le Mas de la Crémaillère|h|4|50|776 Avenue des Thermes|04800||17t|1iu|
 Hôtel Lou Paradou|h|3|30|Route de Valensole|04800||1d6|1kz
 Hôtel Restaurant Spa les Colonnes|h|2|30|8 avenue des Marronniers|04800||180|1fj
-Hôtel les Alpes|h|3|26|19 avenue des alpes|04800||183|1ek
-Appart Hotel le Moulin du Verdon|h|2|17|272 avenue du verdon|04800||17d|1gv
+Hôtel les Alpes|h|3|26|19 avenue des alpes|04800||183|1ek|
+Appart Hotel le Moulin du Verdon|h|2|17|272 avenue du verdon|04800||17d|1gv|
 Camping Regain|cp|3||Route de Saint-Pierre|04800||15k|1f0|m
 Camping Verdon Parc|cp|5||Chemin de la Paludette|04800||163|1i2|m
 Camping la Pinède|cp|4||Route de Saint Pierre|04800||15k|1f0|m
 Camping le Verseau|cp|4||113 chemin gaspard de besse|04800||167|1em|m
 Village de Vacances Club Domaine de Château Laval|vv|3||Route de Valensole|04800||1d6|1kz|m
+La Pinède|cp|4||Route de Saint-Pierre|04800||15b|1ej||dt
+Hôtel Villa Borghèse|h|4||Avenue des Thermes|04800||180|1i2||dt
+Résidence Airelle|vv|||Avenue des Thermes|04800||17z|1h7||dt
+Le Verseau|cp|4||113 chemin Gaspard de Besse|04800||15w|1ep||dt
+Résidence Albizia|vv|||Chemin des Seigneurs|04800||18o|1ek||dt
+Les Hauts de Gréoux|vv|||Chemin des Seigneurs|04800||18z|1ej||dt
+Les Amandiers|vv|||291 Avenue du Colombier|04800||189|1iv||dt
+Mas de l'Orangerie|vv|||291, Chemin de Sainte-Annette|04800||18k|1fr||dt
+La Villa Sévigné|vv|||Vallon Paradis - 124 Impasse de la Gamatte|04800||18w|1ha||dt
+Domaine de Château Laval - Vacances Bleues|vv|||Route de Valensole|04800||1at|1it||dt
+Terres de France - Résidence Côté Provence|vv|||715 Avenue des Thermes Résidence Terres de France Côté Provence|04800||17o|1im||dt
+Résidence Lou Cigaloun - Ana Location|vv|||623 Avenue Jean Moulin|04800||17e|1e5||dt
+Vallon Paradis|vv|||115 Impasse de la Gamatte|04800||18s|1hb||dt
+Lou Paradou|vv|||265 Route de Valensole|04800||18d|1gn||dt

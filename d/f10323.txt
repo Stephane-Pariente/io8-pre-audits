@@ -1,3 +1,6 @@
 @f10323|48.4|3.6|fr|Romilly-sur-Seine
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Marais|h|2|43|123 avenue diderot|10100||un|we
-Auberge de Nicey|h|3|23|24 rue Carnot|10100||w9|106
+Auberge de Nicey|h|3|23|24 rue Carnot|10100||w9|106|
+Hôtel du Marais|h|2||123 avenue Diderot|10100||ui|vy||dt
+B&amp;B Hôtel|h|3||16 Boulevard Antoine de Saint-Exupéry|10100||s9|18i||dt

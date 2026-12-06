@@ -1,9 +1,12 @@
 @f66190|42.7|2.8|fr|Salses-le-Château
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Via Domitia|mh||1||66600||11c|x0|o
 Casa Montes|mh|||Le Clos des Abricotiers 1|66600||114|xf|o
 Hôtel La Casa Nova|h|||Planal de Salses 900|66600||146|zd|o
 Hôtel Restaurant du Fort de Salses|h||||66600||143|zb|o
-La Salsepareille|mh||||66600||10z|x9|o
+La Salsepareille|ap||||66600||10z|x9|o
 Soleil et Vignes|mh||||66600||ti|14b|o
 Camping International du Roussillon|cp|3||Route Départementale 900|66600||13r|10p|m
 Camping le Bois des Pins|cp|3||Route d'Opoul|66600||10x|vf|m
+CAMPING LE BOIS DES PINS|cp|3||Route d'Opoul|66600||10m|rt||dt
+CAMPING INTERNATIONAL DU ROUSSILLON|cp|3||Route Départementale 900, Le Planal|66600||13t|z8||dt

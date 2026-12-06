@@ -1,14 +1,19 @@
 @f66016|42.3|3.0|fr|Banyuls-sur-Mer
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Côté Thalasso Banyuls sur Mer|h|4|83|Avenue de la Côte Vermeille|66650||1dx|122
-Hôtel Villa Camille|h|4|42|11 avenue Pierre Fabre|66650||1e1|113
-Hôtel le Catalan|h|3|35|1 rue du balcon de la Méditerranée|66650||1di|12q
+Hôtel Villa Camille|h|4|42|11 avenue Pierre Fabre|66650||1e1|113|
+Hôtel le Catalan|h|3|35|1 rue du balcon de la Méditerranée|66650||1di|12q|
 Hôtel des Elmes|h|4|33|Plage des Elmes|66650||1ew|z3
 Solhôtel|h|3|23|Cap D'Oune|66650|||
 Clos Saint-André|mh||3||66650||1du|za|o
 Banyuls-sur-Mer|h||||66650||1ej|zg|o
-Côté Thalasso|h|||Avenue Jean Rède 2|66650||1dk|137|o
+Côté Thalasso|h|4||Avenue Jean Rède 2|66650||1dk|137|o
 Hôtel Casa Dina|h||||66650||1eg|zl|o
 Le Manoir|h|2|||66650||1ep|zc|o
 Les Pêcheurs|h||||66650||1e4|10o|o
 Camping Municipal la Pinède|cp|3||Avenue Guy Malé|66650||1cu|y1|m
 La Grande Voile|ap||||66650||1dz|11o|mo
+CAMPING MUNICIPAL LA PINEDE|cp|3||2 route du Mas Reig|66650||1d4|x4||dt
+LES ELMES - HÔTEL, SPA & PLAGE PRIVÉE|h|4||Plage des Elmes|66650||1g0|z9||dt
+HOTEL DE LA PLAGE|h|||5 avenue Pierre Fabre|66650||1e4|10o||dt
+APPART'HOTEL SOL|vv|||Avenue Alain Gerbault|66650||1fs|zo||dt

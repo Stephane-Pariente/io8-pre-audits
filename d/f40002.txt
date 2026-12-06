@@ -1,7 +1,9 @@
 @f40002|43.4|-0.9|fr|Amou
-Hôtel le Commerce|h|2|13|2 place de la poste|40330||1hh|169
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Commerce|h|2|13|2 place de la poste|40330||1hh|169|
 Chambre d'hôtes Ranch Bignaou|mh||1|Chemin d'Andriou 612|40330||1e3|144|o
-Au feu de bois|h|||Avenue des Pyrénées 20|40330||1gn|164|o
-La Cabane de Mourique|ch|||Route de Bonnegarde 387|40330||1g5|19d|mo
-Maison Mirailh|ap|||Rue du Mirailh 67|40330||1ht|16d|mo
+Au feu de bois|mh|||Avenue des Pyrénées 20|40330||1gn|164|o
+La Cabane de Mourique|ch|3||Route de Bonnegarde 387|40330||1g5|19d|mo
+Maison Mirailh|ap|2||Rue du Mirailh 67|40330||1ht|16d|mo
 Prl Domaine de Chabrague|pr|3||240 chemin de Chabrague|40330||1lt|1ep|m
+Maison Baigthosse|vv|||120 rue Panecau|40330||1hr|16o||dt

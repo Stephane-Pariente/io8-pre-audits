@@ -1,4 +1,8 @@
 @f64492|43.0|-1.4|fr|Saint-Michel
-Auberge Borda|ah||2|D428 sur le GR 65|64220||s6|18r|o
-Albergue Ferme Ithurburia|ah|||Route Napoleon|64220||ym|170|o
-Gite Kayola|ah|||Route Napoleon|62240||wq|18z|o
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Auberge Borda|ac||2|D428 sur le GR 65|64220||s6|18r|o
+Albergue Ferme Ithurburia|mh|||Route Napoleon|64220||ym|170|o
+Gite Kayola|ac|||Route Napoleon|62240||wq|18z|o
+Restaurant Xoko Goxoa|h|||74 route d'Esterençuby|64220||11h|1dy||dt
+Madame AHAMENDABURU|mh|||Maison Altzia Route de Saint Michel|64220||17g|19c||dt
+Gite d'étape OURTIAGUE|ac|||Ferme Ithurburia Gîte d'étape Ourtiague 4207 quartier Huntto|64220||yq|175||dt

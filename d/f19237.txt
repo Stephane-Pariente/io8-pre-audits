@@ -1,3 +1,8 @@
 @f19237|45.0|1.9|fr|Saint-Privat
-Hôtel Logis Auberge de la Xaintrie|h|3|28|25 RUE DE LA XAINTRIE|19220||12g|1j8
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Logis Auberge de la Xaintrie|h|3|28|25 RUE DE LA XAINTRIE|19220||12g|1j8|
 Camping Municipal de Saint Privat|cp|2||Les Chanaux|19220||13r|1iy|m
+Camping Municipal des Chanaux|cp|2||Les Chanaux|19220||13j|1jo||dt
+Hôtel de la Poste|h|||59 rue de la Xaintrie|19220||120|1je||dt
+La Pause Correzen|mh|||34 Rue des Tours de Merle|19220||10k|1jb||dt
+La Belle Epoque|h|||9 Rue du Square|19220||12c|1jd||dt

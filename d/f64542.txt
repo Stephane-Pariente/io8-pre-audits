@@ -1,4 +1,10 @@
 @f64542|42.7|-0.7|fr|Urdos
-Hôtel des Voyageurs|h|3|13|Route nationale 134|64490||1bv|14g
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel des Voyageurs|h|3|13|Route nationale 134|64490||1bv|14g|
 Gite le Compostelle|ah||||64490||1bz|14h|o
 Chalet de Peyranère|ch||||64490||t3|15u|mo
+Hôtel des Voyageurs|h|||RN 134|64490||130|14b||dt
+Espace Somport - Location de matériel|ac|||Col du Somport|64490||ti|16c||dt
+Gîte d'étape Le Compostelle|ah|||Bourg|64490||1c0|147||dt
+Camping Le Gave d'Aspe|cp|||Rue du Moulin de la Tourette|64490||1d6|13p||dt
+Chalet de Peyranère|vv|||Route du Somport 4581 route du Col|64490||sr|162||dt

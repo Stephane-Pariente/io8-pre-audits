@@ -1,4 +1,5 @@
 @f86137|46.9|-0.1|fr|Loudun
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le Clos Albert|h|3|12|6 rue de la sous prefecture|86200||ur|1fi
 L'Aumônerie|mh||||86200||vo|1e0|o
 L'Étape de Loudun|mh||||86200||tr|1fn|o
@@ -6,4 +7,7 @@ La Casa del Gusto|h||||86200||ui|1f2|o
 La Chabotterie|mh||||86200||y3|1lo|o
 Le Domaine Lesabaille|mh||||86200||uf|1gh|o
 Le Gîte de le Tour Carrée|mh||||86200||ug|1dy|o
-Le Logis de la Tour|ch||||86200||us|1dv|mo
+Le Logis de la Tour|ch|2|||86200||us|1dv|mo
+Chez Florence et Sylvain|mh|||29 Rue du Collège|86200||to|1fs||dt
+Le Prieuré Sainte Croix|mh|||4 Rue du Puits Gilles|86200||u0|1f5||dt
+Les Princes de Bel Air - Chambres d'hôtes|mh|||9 Bel Air|86200||ym|1c3||dt

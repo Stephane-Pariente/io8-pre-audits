@@ -1,7 +1,8 @@
 @f14225|49.1|-0.3|fr|Dives-sur-Mer
-Hôtel ibis Budget Cabourg Dives sur Mer|h|2|75|Promenade de la dives|14160||1fv|1h1
-Résidence Pierre & Vacances Port Guillaume|rt|3|62|Avenue des Dunes|14160||1i5|1jw
-Kyriad Prestige Résidence Cabourg|rt|3|60|5 promenade de la Dives|14160||1fv|1h1
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel ibis Budget Cabourg Dives sur Mer|h|2|75|Promenade de la dives|14160||1fv|1h1|
+Résidence Pierre & Vacances Port Guillaume|rt|3|62|Avenue des Dunes|14160||1i5|1jw|
+Kyriad Prestige Résidence Cabourg|rt|3|60|5 promenade de la Dives|14160||1fv|1h1|
 Camping du Golf|cp|3||Route de lisieux|14160||1fd|1o1|m
 Chalet (nom non renseigné)|ch|||Le conquérant 62|14160||1f8|1mj|mo
 Chalet (nom non renseigné)|ch|||Le conquérant 69|14160||1fd|1ml|mo
@@ -16,3 +17,8 @@ Chalet (nom non renseigné)|ch|||Le conquérant 25|14160||1fl|1my|mo
 Chalet (nom non renseigné)|ch|||Le conquérant 79|14160||1fc|1m9|mo
 Chalet (nom non renseigné)|ch|||Le conquérant 85|14160||1f8|1mb|mo
 Village de Vacances le Conquérant|vv|3||9046 Route de Lisieux|14160||1fd|1o1|m
+Villa Cathy - Chambres d'hôtes|mh|||25 avenue Secrétan|14160||1gd|1iy||dt
+Chez Danièle|mh|||Route de Lisieux Côte de Sarlabot|14160||1es|1oo||dt
+Le manoir de Bois-Hibout|ac|||Place de la République|14160||1fv|1kd||dt
+Résidence Domitys Les Safrans|vv|||1 avenue Jean Isabelle|14160||1fs|1l1||dt
+Aux couleurs de Nath|mh|||Rez-de-chaussée 18 Rue de Bretagne|14160||1ek|1hn||dt

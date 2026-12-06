@@ -1,4 +1,5 @@
 @f22054|48.5|-2.6|fr|Erquy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hotel de la Plage|h|4|27|21 boulevard de la Mer|22430||114|114
 Hôtel Beauséjour|h|3|16|21 rue de la Corniche|22430||zo|10e
 Hôtel la Table de Jeanne|h|3|12|60 RUE DU PORT|22430||11v|zq
@@ -16,3 +17,4 @@ Camping les Roches|cp|3||Rue Pierre Vergos|22430||||m
 Le Portuais|ch||||22430||13n|12g|mo
 Village Vacances Roz Armor|vv|4||La fosse Eyrand|22430||14w|1a1|m
 Village vacances Cap France Roz Armor|ap|||Rue de la Fosse Eyrand 47|22430||163|18q|mo
+Aire Naturelle du Pusset|cp|||Le Pusset|22430||t4|12l||dt

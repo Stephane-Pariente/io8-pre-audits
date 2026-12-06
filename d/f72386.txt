@@ -1,7 +1,13 @@
 @f72386|47.9|0.1|fr|Yvré-l'Évêque
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Best Western Hôtel Premier le Mans Country Club|h|4|39|Château de la Ragotterie|72530||ye|14s
 Hôtel Papéa|h||||72530||s6|15m|o
-Le Mans Country Club|h||||72530||13t|1k9|o
+Le Mans Country Club|h|4|||72530||13t|1k9|o
 La Ferme des Noyers|ch|3|5||72530||r6|19c|mo
 Camping le Pont Romain|cp|4||Allée des Ormeaux|72530||w5|1dd|m
 Maison d'hôtes (nom non renseigné)|mh||||72530||th|14u|mo
+Camping OnlyCamp Le Pont Romain|cp|4||1 Chemin de Réveillon|72530||wr|1do||dt
+Château de Vaux|mh|||Route de Parence|72530||100|1e4||dt
+Le Manoir des Logis|mh|||33 Grande Allée des Logis|72530||r5|14r||dt
+Le Clos Béner|mh|||5 Allée Saint Louis|72530||rf|13y||dt
+Belle-Yle|mh|||43 bis rue de Parence|72530||yu|1fo||dt

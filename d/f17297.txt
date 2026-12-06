@@ -1,4 +1,5 @@
 @f17297|46.0|-1.4|fr|Rivedoux-Plage
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Résidence Odalys Rêve d’Île|rt|4|87|127 RUE DES ACACIAS|17940||17r|xp
 Hôtel le Grand Large|h|3|30|154 avenue des Dunes|17940||17f|10r
 Hôtel de la Marée|h|3|26|321 avenue Albert Sarrault|17940||196|xr
@@ -148,3 +149,5 @@ La Balancelle|ch|||Domaine des Pins 28|17940||1ak|ux|mo
 La Ma-Ré|ch|||Rue des Tamaris 59|17940||18t|x5|mo
 Petite Maison du Pêcheur|ch|||Rue des Coulisses 121|17940||17l|10p|mo
 Pitchounet|ap|||Rue de la Palisse 160|17940||1a4|w9|mo
+Camping Flower Le Platin-La Redoute|cp|3||125 avenue Gustave Perreau|17940||188|10k||dt
+Hôtel de plein air Les Fougères|cp|4||841 rue Charles de Gaulle|17940||19k|ty||dt

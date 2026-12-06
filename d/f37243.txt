@@ -1,9 +1,15 @@
 @f37243|47.2|0.4|fr|Savonnières
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Le Cher Passant|mh||||37510||151|13y|o
 Le Clos Armandie|mh||||37510||16z|146|o
 Le Grenier du Moulin|mh|||Rue du Paradis 10|37510||14u|15h|o
 Les Mazeraies|mh||||37510||15b|1en|o
-Logis Saponine|mh||||37510||14q|1cr|o
+Logis Saponine|ap|3|||37510||14q|1cr|o
 Manoir du Plessis|mh||||37510||149|19e|o
 Résidence Les Cèdres|h||||37510||174|1gi|o
 Camping de la Confluence|cp|3||Route du Bray|37510||187|17p|m
+Camping Onlycamp La Confluence|cp|3||Route du Bray|37510||15n|15j||dt
+La Closerie du Chateauvert|mh|||7 rue du Paradis|37510||14v|15k||dt
+La Grange|mh|||2, Chemin de Montliveau|37510||196|18v||dt
+Le Clos du Châtonnay|mh|||17 Rue du Chatonnay|37510||155|15s||dt
+Domaine La Rochardière|cp|||Route des Grottes Pétrifiantes|37510||14t|11x||dt

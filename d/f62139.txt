@@ -1,2 +1,4 @@
 @f62139|50.6|2.1|fr|Blendecques
-Hôtel le Saint-Sébastien|h|2|7|2 place de la Libération|62575||wh|1ei
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel le Saint-Sébastien|h|2|7|2 place de la Libération|62575||wh|1ei|
+Camping L'Hermitage|cp|3||Rue du Dr Schouller|62575||t1|16u||dt

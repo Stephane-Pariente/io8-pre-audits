@@ -1,5 +1,11 @@
 @f18015|47.3|2.3|fr|Aubigny-sur-Nère
-Hôtel Restaurant la Chaumière|h|3|26|2 rue Paul Lasnier|18700||1gb|13h
-Auberge la Fontaine|h|2|16|2 avenue du général leclerc|18700||1fq|12d
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Restaurant la Chaumière|h|3|26|2 rue Paul Lasnier|18700||1gb|13h|
+Auberge la Fontaine|h|2|16|2 avenue du général leclerc|18700||1fq|12d|
 Les Routiers|h|||Avenue Charles Lefèbvre 17|18700||1h9|12q|o
 Camping les Étangs|cp|4||Route d'oizon|18700||1fc|18c|m
+Les Chambres d'hôtes du Buisson de la Gariole|mh|||130 avenue du Général Leclerc|18700||1dc|11z||dt
+Camping des Etangs|cp|4||Route de Oizon|18700||1fg|17l||dt
+Les Genebruyères - Histoire d'un rêve|mh|||Lieu-dit Les Genebruyères|18700||1bj|nb||dt
+La Maison Saint Jean|mh|||18 Rue du Bourg Coûtant|18700||1gh|12d||dt
+Centre Régional Jeunesse et Sports d'Aubigny|ac|||Parc des Sports|18700||1fe|17f||dt

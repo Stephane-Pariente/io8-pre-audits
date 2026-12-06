@@ -1,4 +1,7 @@
 @f02295|49.8|3.8|fr|Étréaupont
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel le clos du Montvinage|h||9|Rue Albert Ledant 8|02580||tc|vp|o
 Camping du Val d'Oise|cp|2||3 Rue du Mont d'Origny|02580||te|xe|m
 La Galopade|ch||||02580||te|1ao|mo
+Camping du Val d'Oise|cp|2||3 rue du Mont d'Origny|02580||tv|x6||dt
+Le Domaine des Foulons|mh|||6 Chemin Rural Dit des Foulons|02580||tu|15n||dt

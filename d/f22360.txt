@@ -1,8 +1,11 @@
 @f22360|48.3|-2.9|fr|Trégueux
-Hôtel Première Classe Saint Brieuc Trégueux|h|1|72|14 rue Alain Colas|22950||1h0|1ds
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel Première Classe Saint Brieuc Trégueux|h|1|72|14 rue Alain Colas|22950||1h0|1ds|
 Hôtel B&B Saint-Brieuc|h|2|60|5 Rue Alain Colas|22950||1h3|1dr
-Hôtel Kyriad Direct Saint Brieuc Palais des Congrès|h|2|60|52 rue de Gué Lambert|22950||1hw|11j
+Hôtel Kyriad Direct Saint Brieuc Palais des Congrès|h|2|60|52 rue de Gué Lambert|22950||1hw|11j|
 Hôtel Kyriad Saint-Brieuc Trégueux|h|3|50|8 rue Alain Colas|22950||1h5|1dn
-Greet Hôtel Saint-Brieuc Trégueux|h|3|44|3 avenue Pierre Mendès France|22950||1hm|11b
+Greet Hôtel Saint-Brieuc Trégueux|h|3|44|3 avenue Pierre Mendès France|22950||1hm|11b|
 B&B Hôtels|h||||22950||1h4|1dv|o
 Hôtel Restaurant L'Eskemm Saint Brieuc|h|3|||22950||1hk|11h|o
+Hôtel Kyriad|h|3||8 rue Alain Colas|22950||1gs|1dr||dt
+Hôtel B&B|h|2||Espace d'activités La Hazaie 5 rue Alain Colas|22950||1h4|1dw||dt

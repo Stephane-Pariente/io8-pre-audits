@@ -1,6 +1,9 @@
 @f71150|46.1|4.6|fr|Crêches-sur-Saône
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel ibis Mâcon Sud Crêches|h|3|83|371 rue du Mâconnais|71680||16b|1go
 Hôtel ibis Budget Macon Creches|h|2|66|RN6 PARC HOTELIER DES BOUCHARDES|71680|||
 Hôtel Kyriad Direct Mâcon Sud|h|2|41|203 rue de Bourgogne|71680||16d|1g1
 Gîte Les tournesols|mh||||71680||116|1cm|o
 Camping la Clé de Saône|cp|3||Route du Port d'arciat|71680||13x|1h8|m
+Camping La Clé de Saône|cp|3||Le Port d'Arciat|71680||12z|1l8||dt
+La Belle Bourguignonne|mh|||165 Rue des Meuriers|71680||144|1h0||dt

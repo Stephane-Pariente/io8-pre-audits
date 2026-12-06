@@ -1,10 +1,12 @@
 @f45155|47.5|2.5|fr|Gien
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Hôtel Sanotel|h|3|61|21 Quai de Sully|45500||1ed|zp
-Hôtel ibis Styles Gien|h|3|49|14 RUE DE LA BOSSERIE|45500||1lm|12h
-Hôtel du Rivage|h|2|19|1 quai de Nice|45500||1ep|124
-Brit Hôtel|h||60|Quai de Sully 21|45500||1ec|zp|o
+Hôtel ibis Styles Gien|h|3|49|14 RUE DE LA BOSSERIE|45500||1lm|12h|
+Hôtel du Rivage|h|2|19|1 quai de Nice|45500||1ep|124|
+Brit Hôtel|h|3|60|Quai de Sully 21|45500||1ec|zp|o
 Axotel|h||||45500||1lk|12n|o
 Hôtel Anne de Beaujeu|h|2|||45500||1e5|100|o
 Hôtel de la Gare|h||||45500||1j8|11n|o
-La Grange|mh|||Avenue Président Wilson 27|45500||1h2|10c|o
+La Grange|ap|4||Avenue Président Wilson 27|45500||1h2|10c|o
 Les Dameraudes|mh|||Avenue Président Wilson 24|45500||1h6|10e|o
+Camping Bois-Girault|cp|||Arrabloy|45500||1jx|1n4||dt

@@ -1,6 +1,8 @@
 @f34024|43.3|3.5|fr|Balaruc-le-Vieux
-Brit Hôtel Balaruc Sète|h|2|63|61 Avenue de la Barrière|34540||19r|1h8
-Nature Sete - Balaruc|h|3|55|13 Centre Commercial Balaruc Loisirs|34540||19q|1gy
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Brit Hôtel Balaruc Sète|h|2|63|61 Avenue de la Barrière|34540||19r|1h8|
+Nature Sete - Balaruc|h|3|55|13 Centre Commercial Balaruc Loisirs|34540||19q|1gy|
 Hotel Campanile|h|3|52|Zone commerciale de la Barriére|34540||1a0|1h8
-Hôtel Première Classe Sète Balaruc|h|1|51|ZAC DE LA BARRIèRE|34540||1a0|1h8
+Hôtel Première Classe Sète Balaruc|h|1|51|ZAC DE LA BARRIèRE|34540||1a0|1h8|
 Hôtel Floréal|h||||34540||1ad|1gq|o
+HOTEL L'HIPPOCAMPE - THE ORIGINALS CITY|h|3||Route de Sète 13 Centre Commercial Balaruc loisirs|34540||182|1he||dt

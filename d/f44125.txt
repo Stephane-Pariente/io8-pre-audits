@@ -1,5 +1,6 @@
 @f44125|47.2|-2.7|fr|Piriac-sur-Mer
-Hôtel de la Poste|h|2|11|26 rue de la plage|44420||1du|16k
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel de la Poste|h|2|11|26 rue de la plage|44420||1du|16k|
 Hôtel Ker Lehn|h|||Place du Lehn 2|44420||1e3|162|o
 Hôtel du Port de Piriac|h||||44420||1e8|16x|o
 Mon Calme Apart' Hotel|h||||44420||1c3|16f|o
@@ -15,3 +16,13 @@ Camping le Rio Barre|cp|2||Lieu-dit Toullan|44420||1el|1dz|m
 Camping les Amis de la Nature|cp|2||Route de la Noë Malade|44420||1ga|1db|m
 Camping les Flots Bleus|cp|2||16 rue du Mané|44420||1d8|15m|m
 Vvf Villages Club Intense la Côte Guérandaise|vv|3||385 route de Saint Sébastien|44420||1a9|1de|m
+Camping - Capfun Armor Heol|cp|5||Route de Guérande|44420||1cm|19p||dt
+Fermé en 2026 - Le Razay - Fol 74|cp|2||Village de Saint Sébastien Route du Razay|44420||1a8|1db||dt
+Domaine Mon Calme|cp|3||Rue de Norvoret|44420||1bu|15v||dt
+Camping - Le Clos Marot - Naturiste|cp|2||Route du Marault|44420||1d6|1li||dt
+Camping - Le Rio Barre|cp|2||1601 route de Mesquer|44420||1ds|1cw||dt
+Polohan|mh|||555 route de Guérande|44420||1co|19l||dt
+Siblu Village Le Bois de Bayadène|cp|4||Route de Kerdrien|44420||1fn|1go||dt
+Bontempo Village Le Pouldroit|cp|4||247 route de Mesquer|44420||1di|1ad||dt
+Centre La Rose des Vents - Association Séjours Plein-Air (A.S.P.A)|ac|||Route de Port Kennet|44420||1du|1c5||dt
+La Marée Hôtes|mh|||33 avenue Alphonse Daudet|44420||1co|15w||dt

@@ -1,13 +1,21 @@
 @f61007|48.6|-0.6|fr|Athis-Val de Rouvre
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte G182|mh||||61100||1hy|v2|o
 La boutique de Laurence|mh||||61100||1mr|1fm|o
 Chalet (nom non renseigné)|ch||||61430||1g7|1gp|mo
 Chalet (nom non renseigné)|ch||||61100||1n6|1mn|mo
 Fleurs de Pommiers|ch||||61100||1qi|1h5|mo
-Gite des Rivières|ch||||61430||1l1|1kj|mo
+Gite des Rivières|ch|3|||61430||1l1|1kj|mo
 La Petite Crêmerie|ch|||La Rue|61100||1oj|1k5|mo
 La Roulotte à Bruno|ch|||La Rue|61100||1oi|1ke|mo
 Le Chalet du Bout du Monde|ch|||La Rue|61100||1on|1k7|mo
 Le Cottage|ch|||La Rue|61100||1oj|1k7|mo
 Le Four à Pain|ch|||La Rue|61100||1om|1kb|mo
 Pommes à Cidre|ch||||61100||1qi|1h7|mo
+Chambres d'hôtes Le Clos Ulysse -  LA CARNEILLE|mh|||La Carneille 5 place du marché|61100||1de|16r||dt
+Chambre d'Hôtes "Côté Jardin"|mh|||ATHIS DE L ORNE 212 Chemin du Pont Grat|61430||1l0|fw||dt
+Aire Naturelle La Ribardière|cp|||ATHIS-DE-L'ORNE La Ribardière|61430||1i4|jc||dt
+Chambre d'hôtes Le Blanc Rocher|mh|||Bréel 3 Le Blanc Rocher|61100||1mv|1pz||dt
+Gite de Bréel|ac|||Le Bourg - BREEL|61100||1n5|1mm||dt
+Les Roulottes de Bruno|mh|||La Rue SEGRIE FONTAINE|61100||1oo|1kb||dt
+Les Maisons de Vacances GHK|mh|||Notre Dame du Rocher 4 La Cavrie|61100||1il|1hl||dt

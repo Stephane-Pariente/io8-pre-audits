@@ -1,9 +1,11 @@
 @f67299|48.3|7.2|fr|Mollkirch
-Hôtel la Fischhutte|h|3|18|30 route de la Fischhutte|67190||1gq|1ac
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hôtel la Fischhutte|h|3|18|30 route de la Fischhutte|67190||1gq|1ac|
 Gîte Aldebert|mh||||67190||1ke|1fd|o
 Gîte Richard|mh||||67190||1lr|1ff|o
-Gîte Simon|mh||||67190||1jt|1gs|o
+Gîte Simon|ap|3|||67190||1jt|1gs|o
 Gîte de la Magel|mh||||67190||1jc|1ev|o
 Gîte du Kloesterlé|mh||||67190||1ia|1g3|o
 Gîte rural Le Meyerhof|ap||3|Rue de la Forêt 37|67190||1iw|1f0|mo
 Gîte Smith|ap||2|Route de la Chapelle 10|67190||1ik|1fu|mo
+Le Floessplatz : l'écrin de verdure|ac|||Floessplatz|67190||1o9|19f||dt

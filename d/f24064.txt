@@ -1,11 +1,12 @@
 @f24064|45.2|0.5|fr|Brantôme en Périgord
-Hostellerie du Périgord Vert|h|2|23|7 AVENUE ANDRÉ MAUROIS|24310||1a2|15w
-Hôtel le Moulin de l'Abbaye|h|4|20|1 route de Bourdeilles|24310||19b|14m
-Hôtel Restaurant Charbonnel|h|3|18|57 rue Gambetta|24310||19v|15n
-Hôtel Alienor|h|2|12|9 avenue du Docteur Devillard|24310||18s|15n
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
+Hostellerie du Périgord Vert|h|2|23|7 AVENUE ANDRÉ MAUROIS|24310||1a2|15w|
+Hôtel le Moulin de l'Abbaye|h|4|20|1 route de Bourdeilles|24310||19b|14m|
+Hôtel Restaurant Charbonnel|h|3|18|57 rue Gambetta|24310||19v|15n|
+Hôtel Alienor|h|2|12|9 avenue du Docteur Devillard|24310||18s|15n|
 Hôtel le Moulin de Vigonac|h|4|10|Lieu-dit Moulin de Vigonac|24310||1sj|wa
-Hotel le Coligny|h|2|8|8, Boulevard Coligny|24310||1a1|15k
-Hôtel Restaurant le Jardin des Chouchoux|h|3|7|37 rue Pierre de Mareuil|24310||1aa|15m
+Hotel le Coligny|h|2|8|8, Boulevard Coligny|24310||1a1|15k|
+Hôtel Restaurant le Jardin des Chouchoux|h|3|7|37 rue Pierre de Mareuil|24310||1aa|15m|
 Chambre d'Hôtes Le Vignaud|mh|||Au Vignaud|24310||19n|10m|o
 Le Clos-Bois|mh||||24310||1bc|zw|o
 Manoir du Chatenet|mh||||24310||17h|14s|o
@@ -15,3 +16,11 @@ Chalet (nom non renseigné)|ch||||24310||103|11s|mo
 Gîte Le Petit Garem|ch||||24460||yn|1sc|mo
 Hôtel (nom non renseigné)|h||||24310||18k|ok|mo
 Hôtel (nom non renseigné)|h||||24310||15s|15x|mo
+Camping du Bas Meygnaud|cp|2||Le Bas Meygnaud 233, chemin des mésanges|24310||zz|124||dt
+SARL Domaine de Vigonac|h|4||Vigonac|24310||15r|15w||dt
+Camping Brantôme Far Ouest|cp|3||Impasse Jules Verne|24310||14t|17h||dt
+Villa Médicis|mh|||17 avenue du Docteur Devillard|24310||18j|15y||dt
+Camping L'hermitage des 4 saisons|cp|||37 route de la forêt|24310||19w|14y||dt
+Les Ages|mh|||Les Ages|24310||1qk|zk||dt
+Le Château des Granges|mh|||Château des Granges 1766, Route du Château des Granges|24310||10c|qw||dt
+Les chambres du Ladoux|mh|||Le Ladoux|24310||te|1d2||dt

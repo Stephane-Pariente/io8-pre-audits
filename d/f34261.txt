@@ -1,7 +1,11 @@
 @f34261|43.6|3.4|fr|Saint-Guilhem-le-Désert
+#dt|DATAtourisme (plateforme nationale des données touristiques, Licence Ouverte), relevé le 06/12/2026
 Gîte d'étape des Lavagnes|mh||||34150||1c2|11r|o
-Gîte d'étape du Mas d'Aubert|mh||||34150||1dd|12i|o
-Gîte de la Tour|mh||||34150||117|169|o
+Gîte d'étape du Mas d'Aubert|ac||||34150||1dd|12i|o
+Gîte de la Tour|ac||||34150||117|169|o
 La Taverne de l'Escuelle|h|||Grand Chemin du Val de Bellone|34150||117|15a|o
 Le Guilhaume d'Orange|h||||34150||111|16s|o
 Maison forestière des Plôs;Maison des Légendes|ch||||34150||xw|11t|mo
+GITE CHALET DU CLUB ALPIN FRANCAIS|ac|||5 rue Cor de Nostra Dona|34150||119|15g||dt
+AU BORD DU VERDUS - LA SUITE|mh|||5 Rue de la Chapelle des Pénitents|34150||116|15w||dt
+ACCUEIL SAINT-ELIE|ac|||16 rue du Bout du Monde|34150||11f|157||dt
