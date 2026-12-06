@@ -1,0 +1,142 @@
+@mt_xlendi|35.8|14.3|mt|Xlendi
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#5|Malta Tourism Authority, licensed establishments (hfps-gozo.csv) (30/11/2026)
+St. Patrick's Hotel|h|4|63|Pjazza L- Anfori||||||1
+Block Hotel|h|3|22|Triq Il- Gostra||||||1
+San Antonio Guest House|mh||22|Triq It- Torri|||16k|wv||3
+Blu Waters Hotel|h|3|16|Xatt Ix- Xlendi||||||1
+0, Cliff View Blk B Apt 6, Triq Il- Qsajjem, Xlendi|x||3|Cliff View Blk B Apt 6 Triq Il- Qsajjem|||||m|5
+0, Moby Dick Complex Flat 5, XATT IX- XLENDI, XLENDI|x||3|Moby Dick Complex Flat 5 XATT IX- XLENDI|||||m|5
+0, St George Apartment Flt 7, TRIQ IL- KANTRA, XLENDI|x||3|St George Apartment Flt 7 TRIQ IL- KANTRA|||||m|5
+00, Kantra Residence Blk B Flt 27, Triq It- Torri, Xlendi|x||3|Kantra Residence Blk B Flt 27 Triq It- Torri|||||m|5
+00, Kastell Busietta, TRIQ IL- BIZANTINI, XLENDI|x||3|Kastell Busietta TRIQ IL- BIZANTINI|||||m|5
+00, Lungomare Apartment 27, TRIQ IL- GOSTRA, XLENDI|x||3|Lungomare Apartment 27 TRIQ IL- GOSTRA|||||m|5
+00, Mobydick Flt 2, XATT IX- XLENDI, XLENDI|x||3|Mobydick Flt 2 XATT IX- XLENDI|||||m|5
+00, San Giorgio Apts Flat 3, TRIQ IL- KANTRA, XLENDI|x||3|San Giorgio Apts Flat 3 TRIQ IL- KANTRA|||||m|5
+00, Sea Breeze Flt 2, TRIQ IR- RABAT, XLENDI|x||3|Sea Breeze Flt 2 TRIQ IR- RABAT|||||m|5
+3, Seabreeze, TRIQ IR- RABAT, XLENDI|x||3|Seabreeze 3 TRIQ IR- RABAT|||||m|5
+7, Villa Fiorina, TRIQ IL- QSAJJEM, XLENDI|x||3|Villa Fiorina 7 TRIQ IL- QSAJJEM|||||m|5
+9, Triq San Xmun, Xlendi|x||3|9 Triq San Xmun|||||m|5
+Avalon , 2, Triq Il- Punici, Xlendi|x||3|Avalon 2 TRIQ IL- PUNICI|XLN 1410||||m|5
+Avalon Luxury Apts, 3, Triq Il- Punici, Xlendi|x||3|Avalon Luxury Apts 3 TRIQ IL- PUNICI|XLN 1412||||m|5
+The Nook Flt 2, Triq Il- Qroll, Xlendi [Ix-Xlendi]|x||3|The Nook Flt 2 Triq Il- Qroll|||||m|5
+Valley Mist Flt 1, Triq Iz- Zirzieb, Xlendi [Ix-Xlendi]|x||3|Valley Mist Flt 1 TRIQ IZ- ZIRZIEB|||||m|5
+Villa Bronja Apt 3, Triq It- Torri, Xlendi|x||3|Villa Bronja Apt 3 TRIQ IT- TORRI|XLN 1321||||m|5
+0, Anfora Court Apt D, PJAZZA L- ANFORI, XLENDI|x||2|Anfora Court Apt D PJAZZA L- ANFORI|||||m|5
+0, Anton Court Apt 3, Triq Il- Qroll, Xlendi|x||2|Anton Court Apt 3 Triq Il- Qroll|||||m|5
+0, Arzella Apartment Flat 3, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartment Flat 3 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 1, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 1 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 2, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 2 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 5, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 5 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 6, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 6 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 7, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 7 TRIQ IR- RABAT|||||m|5
+0, Arzella Apartments Flat 8, TRIQ IR- RABAT, XLENDI|x||2|Arzella Apartments Flat 8 TRIQ IR- RABAT|||||m|5
+0, B12 Shilandi, TRIQ IL- PUNICI, XLENDI|x||2|B12 Shilandi TRIQ IL- PUNICI|||||m|5
+0, Gozodive Residence D10, Triq Il- Punici, Xlendi|x||2|Gozodive Residence D10 Triq Il- Punici|||||m|5
+0, Gozodive Residence D12, Triq Il- Punici, Xlendi|x||2|Gozodive Residence D12 Triq Il- Punici|||||m|5
+0, Gozodive Residence D4, Triq Il- Punici, Xlendi|x||2|Gozodive Residence D4 Triq Il- Punici|||||m|5
+0, Gozodive Residence D8, Triq Il- Punici, Xlendi|x||2|Gozodive Residence D8 Triq Il- Punici|||||m|5
+0, Gozodive Residence E13, Triq Il- Punici, Xlendi|x||2|Gozodive Residence E13 Triq Il- Punici|||||m|5
+0, Gozodive Residence Flt 6, Triq Il- Punici, Xlendi|x||2|Gozodive Residence Flt 6 Triq Il- Punici|||||m|5
+0, Hideaway Flats Flat 5, TRIQ IL- QSAJJEM, XLENDI|x||2|Hideaway Flats Flat 5 TRIQ IL- QSAJJEM|XLN 1403||||m|5
+0, Hideaway, Flat 8, Block 8,, TRIQ IL- QSAJJEM, XLENDI|x||2|Hideaway, Flat 8, Block 8, TRIQ IL- QSAJJEM|||||m|5
+0, Hilton Flt 4, Triq San Xmun, Xlendi|x||2|Hilton Flt 4 Triq San Xmun|||||m|5
+0, Josvic Flt 1, Triq Il- Gostra, Xlendi|x||2|Josvic Flt 1 Triq Il- Gostra|||||m|5
+0, Lungomare Blk B Apt 25, Triq Il- Gostra, Xlendi|x||2|Lungomare Blk B Apt 25 Triq Il- Gostra|||||m|5
+0, Lungomare Crt Apt 10, TREJQET IL- MADONNA TAL-KARMNU, XLENDI|x||2|Lungomare Crt Apt 10 TREJQET IL- MADONNA TAL-KARMNU|||||m|5
+0, Palm Court Blk A Flat 4, TRIQ IT- TORRI, XLENDI|x||2|Palm Court Blk A Flat 4 TRIQ IT- TORRI|||||m|5
+0, Shilandi Apt C07, TRIQ IL- PUNICI, XLENDI|x||2|Shilandi Apt C07 TRIQ IL- PUNICI|XLN1410||||m|5
+0, Shilandi C13, TRIQ IL- PUNICI, XLENDI|x||2|Shilandi C13 TRIQ IL- PUNICI|||||m|5
+0, Stella Gangu Building Linton Apt 2, XATT IX- XLENDI, XLENDI|x||2|Stella Gangu Building Linton Apt 2 XATT IX- XLENDI|||||m|5
+0, Tax-xini Blk 1 Flt 8, Triq Il- Qsajjem, Xlendi|x||2|Tax-xini Blk 1 Flt 8 Triq Il- Qsajjem|||||m|5
+0, Xlendi Point Apartments Apt 4, TRIQ SAN XMUN, XLENDI|x||2|Xlendi Point Apartments Apt 4 TRIQ SAN XMUN|||||m|5
+00, Bonne Vie Flt 8, TRIQ IL- BIZANTINI, XLENDI|x||2|Bonne Vie Flt 8 TRIQ IL- BIZANTINI|||||m|5
+00, Hideaway Flat 9, TRIQ IL- QSAJJEM, XLENDI|x||2|Hideaway Flat 9 TRIQ IL- QSAJJEM|||||m|5
+00, No.32, Flat 2, TRIQ SAN XMUN, XLENDI|x||2|No.32, Flat 2 TRIQ SAN XMUN|||||m|5
+00, Palm Court Apt F, TRIQ IT- TORRI, XLENDI|x||2|Palm Court Apt F TRIQ IT- TORRI|||||m|5
+00, Ta' Karolina Flat 1, TRIQ SANT'INDRIJA, XLENDI|x||2|Ta' Karolina Flat 1 TRIQ SANT'INDRIJA|||||m|5
+00, Theuma Flats BLK A Penthouse 7, TRIQ IR- RANCIZ, XLENDI|x||2|Theuma Flats BLK A Penthouse 7 TRIQ IR- RANCIZ|||||m|5
+00, Ulysses Village Flt 21, TRIQ IL- QSAJJEM, XLENDI|x||2|Ulysses Village Flt 21 TRIQ IL- QSAJJEM|||||m|5
+00, Ulysses Village Flt 23, TRIQ IL- QSAJJEM, XLENDI|x||2|Ulysses Village Flt 23 TRIQ IL- QSAJJEM|||||m|5
+00, Ulysses Village Flt 25, TRIQ IL- QSAJJEM, XLENDI|x||2|Ulysses Village Flt 25 TRIQ IL- QSAJJEM|||||m|5
+00, Xambekk Flat 4, TRIQ IR- RANCIZ, XLENDI|x||2|Xambekk Flat 4 TRIQ IR- RANCIZ|||||m|5
+1, Penelope B Fl 1, TRIQ IL- PUNICI, XLENDI|x||2|Penelope B Fl 1 1 TRIQ IL- PUNICI|MXN 1234||||m|5
+1, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 1 TRIQ IL- QSAJJEM|||||m|5
+10, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 10 TRIQ IL- QSAJJEM|||||m|5
+11, Villa Dolmen, TRIQ IL- KANTRA, XLENDI|x||2|Villa Dolmen 11 TRIQ IL- KANTRA|||||m|5
+12, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 12 TRIQ IL- QSAJJEM|||||m|5
+13, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 13 TRIQ IL- QSAJJEM|||||m|5
+28, Edmar Flats No 4, TRIQ SAN XMUN, XLENDI|x||2|Edmar Flats No 4 28 TRIQ SAN XMUN|||||m|5
+3, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 3 TRIQ IL- QSAJJEM|||||m|5
+3, Xambekk, TRIQ IR- RANCIZ, XLENDI|x||2|Xambekk 3 TRIQ IR- RANCIZ|||||m|5
+6, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Dolmen 6 TRIQ IL- QSAJJEM|||||m|5
+8, Seaside 2, TRIQ IR- RABAT, XLENDI|x||2|Seaside 2 8 TRIQ IR- RABAT|||||m|5
+8, Villa Dolmen, TRIQ IL- KANTRA, XLENDI|x||2|Villa Dolmen 8 TRIQ IL- KANTRA|||||m|5
+9, Villa Fiorina, TRIQ IL- QSAJJEM, XLENDI|x||2|Villa Fiorina 9 TRIQ IL- QSAJJEM|||||m|5
+Arzella Apartments Flat 4, Triq Ir- Rabat, Xlendi|x||2|Arzella Apartments Flat 4 TRIQ IR- RABAT|||||m|5
+Avalon Flt 4, Triq Il- Punici, Xlendi|x||2|Avalon Flt 4 TRIQ IL- PUNICI|XLN 1412||||m|5
+Avalon Flt 5, Triq Il- Punici, Xlendi|x||2|Avalon Flt 5 TRIQ IL- PUNICI|XLN 1410||||m|5
+Bizzilla, Triq Ir- Rumani, Xlendi [Ix-Xlendi]|x||2|Bizzilla Triq Ir- Rumani|XLN 1431||||m|5
+Calleja Flats, Flat 3, Trejqet Il- Madonna Tal-Karmnu, Xlendi|x||2|Calleja Flats, Flat 3 TREJQET IL- MADONNA TAL-KARMNU|XLN 1060||||m|5
+Djamant, Triq Ir- Rumani, Xlendi [Ix-Xlendi]|x||2|Djamant Triq Ir- Rumani|XLN 1431||||m|5
+Furumu Crt Flt 1A, Triq Sant'indrija, Xlendi|x||2|Furumu Crt Flt 1a Triq Sant'indrija|||||m|5
+Furumu Crt Flt 2, Triq Sant'indrija, Xlendi|x||2|Furumu Crt Flt 2 Triq Sant'indrija|||||m|5
+Luzzu, Triq Ir- Rumani, Xlendi [Ix-Xlendi]|x||2|Luzzu Triq Ir- Rumani|XLN1431||||m|5
+Meycar Flat 4, Triq Il- Punici, Xlendi [Ix-Xlendi]|x||2|Meycar Flat 4 TRIQ IL- PUNICI|||||m|5
+Mulett Crt Flt 8, Triq L- Ghar Ta' Karolina, Xlendi|x||2|Mulett Crt Flt 8 Triq L- Ghar Ta' Karolina|||||m|5
+Paradise Flat 1 - Sun Sea Living Gozo, Triq Il- Punici, Xlendi|x||2|Paradise Flat 1 - Sun Sea Living Gozo Triq Il- Punici|||||m|5
+Paradise Flat 2, Sun Sea Living Gozo, Triq Il- Punici, Xlendi [Ix-Xlendi]|x||2|Paradise Flat 2, Sun Sea Living Gozo TRIQ IL- PUNICI|||||m|5
+Serenity Apartments Flat 3, Triq Il- Punici, Xlendi|x||2|Serenity Apartments Flat 3 TRIQ IL- PUNICI|XLN 1412||||m|5
+Serenity Apartments Flat 4, 2, Triq Il- Punici, Xlendi|x||2|Serenity Apartments Flat 4 2 TRIQ IL- PUNICI|XLN 1412||||m|5
+Serenity Flat 5, Triq Il- Punici, Xlendi|x||2|Serenity Flat 5 TRIQ IL- PUNICI|XLN 1412||||m|5
+Stilla, Triq Ir- Rumani, Xlendi [Ix-Xlendi]|x||2|Stilla Triq Ir- Rumani|XLN 1431||||m|5
+Tax-Xini Complex Blk 1 Unit 6, Triq It- Torri, Xlendi|x||2|Tax-xini Complex Blk 1 Unit 6 Triq It- Torri|XLN 1721||||m|5
+Villa Bronja Apt 2, Triq It- Torri, Xlendi|x||2|Villa Bronja Apt 2 TRIQ IT- TORRI|XLN 1321||||m|5
+Xlendi Res Flt 7, Triq San Xmun, Xlendi|x||2|Xlendi Res Flt 7 Triq San Xmun|||||m|5
+0, ANTROS APARTMENT 1, Farrugia Buildings,, XATT IX- XLENDI, XLENDI|x||1|ANTROS APARTMENT 1, Farrugia Buildings, XATT IX- XLENDI|||||m|5
+0, Anton Court Apt 10, Triq Il- Qroll, Xlendi|x||1|Anton Court Apt 10 Triq Il- Qroll|||||m|5
+0, Anton Court Apt 9, Triq Il- Qroll, Xlendi|x||1|Anton Court Apt 9 Triq Il- Qroll|||||m|5
+0, Apartment 5 The Boathouse, XATT IX- XLENDI, XLENDI|x||1|Apartment 5 The Boathouse XATT IX- XLENDI|XLN1010||||m|5
+0, Blue Sky Court Apt 9, Triq It- Torri, Xlendi|x||1|Blue Sky Court Apt 9 Triq It- Torri|||||m|5
+0, Calleja Flats Flt 8, Triq Ir- Rabat, Xlendi|x||1|Calleja Flats Flt 8 Triq Ir- Rabat|||||m|5
+0, Getaway Suites Apt 14, TRIQ IL- PUNICI, XLENDI|x||1|Getaway Suites Apt 14 TRIQ IL- PUNICI|||||m|5
+0, Gozodive Residence D1, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D1 Triq Il- Punici|||||m|5
+0, Gozodive Residence D11, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D11 Triq Il- Punici|||||m|5
+0, Gozodive Residence D2, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D2 Triq Il- Punici|||||m|5
+0, Gozodive Residence D3, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D3 Triq Il- Punici|||||m|5
+0, Gozodive Residence D7, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D7 Triq Il- Punici|||||m|5
+0, Gozodive Residence D9, Triq Il- Punici, Xlendi|x||1|Gozodive Residence D9 Triq Il- Punici|||||m|5
+0, Gozodive Residence Flt 5, Triq Il- Punici, Xlendi|x||1|Gozodive Residence Flt 5 Triq Il- Punici|||||m|5
+0, Karolina Flats Blk 4 Flat 2, TRIQ SANT'INDRIJA, XLENDI|x||1|Karolina Flats Blk 4 Flat 2 TRIQ SANT'INDRIJA|||||m|5
+0, Penelope Flat A, TRIQ IL- PUNICI, XLENDI|x||1|Penelope Flat A TRIQ IL- PUNICI|||||m|5
+0, Penelope Flat B, TRIQ IL- PUNICI, XLENDI|x||1|Penelope Flat B TRIQ IL- PUNICI|||||m|5
+0, Shilandi Residence Blk E Apt 1, TRIQ IL- PUNICI, XLENDI|x||1|Shilandi Residence Blk E Apt 1 TRIQ IL- PUNICI|||||m|5
+00, Nicholas Court Flt 1, TRIQ SANT'INDRIJA, XLENDI|x||1|Nicholas Court Flt 1 TRIQ SANT'INDRIJA|||||m|5
+00, Perseus, TRIQ IR- RABAT, XLENDI|x||1|Perseus TRIQ IR- RABAT|||||m|5
+00, Seaview 1, TRIQ IR- RABAT, XLENDI|x||1|Seaview 1 TRIQ IR- RABAT|||||m|5
+00, St Michael's Flt 5, TRIQ IR- RABAT, XLENDI|x||1|St Michael's Flt 5 TRIQ IR- RABAT|||||m|5
+00, Xlendi Rest , Apartment 9, TRIQ SAN XMUN, XLENDI|x||1|Xlendi Rest , Apartment 9 TRIQ SAN XMUN|||||m|5
+13, Flat 1, TRIQ SAN XMUN, XLENDI|x||1|Flat 1 13 TRIQ SAN XMUN|||||m|5
+14, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||1|Villa Dolmen 14 TRIQ IL- QSAJJEM|||||m|5
+5, Villa Fiorina, TRIQ IL- QSAJJEM, XLENDI|x||1|Villa Fiorina 5 TRIQ IL- QSAJJEM|||||m|5
+8, Villa Fiorina, TRIQ IL- QSAJJEM, XLENDI|x||1|Villa Fiorina 8 TRIQ IL- QSAJJEM|||||m|5
+9, Villa Dolmen, TRIQ IL- QSAJJEM, XLENDI|x||1|Villa Dolmen 9 TRIQ IL- QSAJJEM|||||m|5
+Aqua Mare Flt 5, Triq Il- Gostra, Xlendi|x||1|Aqua Mare Flt 5 Triq Il- Gostra|||||m|5
+Boathouse Escape Apt 3, Xatt Ix- Xlendi, Xlendi|x||1|Boathouse Escape Apt 3 Xatt Ix- Xlendi|||||m|5
+Nikolina Flt 1, Triq L- Ghar Ta' Karolina, Xlendi [Ix-Xlendi]|x||1|Nikolina Flt 1 Triq L- Ghar Ta' Karolina|||||m|5
+Nikolina Flt 2, Triq L- Ghar Ta' Karolina, Xlendi [Ix-Xlendi]|x||1|Nikolina FLT 2 TRIQ L- GHAR TA' KAROLINA|XLN 1020||||m|5
+Seaview Apt 4, Xatt Ix- Xlendi, Xlendi|x||1|Seaview Apt 4 Xatt Ix- Xlendi|||||m|5
+Shilandi B1, Triq Il- Punici, Xlendi [Ix-Xlendi]|x||1|Shilandi B1 Triq Il- Punici|XLN1411||||m|5
+Shilandi Residence Blk C Apt 12, Triq Il- Punici, Xlendi [Ix-Xlendi]|x||1|Shilandi Residence Blk C Apt 12 Triq Il- Punici|||||m|5
+St. Michael's Apt 7, Triq Ir- Rabat, Xlendi [Ix-Xlendi]|x||1|St. Michael's Apt 7 TRIQ IR- RABAT|||||m|5
+St. Michael's Apt 8, Triq Ir- Rabat, Xlendi [Ix-Xlendi]|x||1|St. Michael's Apt 8 TRIQ IR- RABAT|||||m|5
+St. Michael's Apt 9, Triq Ir- Rabat, Xlendi [Ix-Xlendi]|x||1|St. Michael's Apt 9 TRIQ IR- RABAT|||||m|5
+Sunset Crt Flt 13, Triq Il- Bizantini, Xlendi|x||1|Sunset Crt Flt 13 Triq Il- Bizantini|XLN 1420||||m|5
+Villa Xemxija 1, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 1 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija 11, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 11 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija 14, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 14 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija 2, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 2 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija 3, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 3 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija, 12, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 12 TRIQ IL- BIZANTINI|XLN 1404||||m|5
+Villa Xemxija, 4, Triq Il- Bizantini, Xlendi|x||1|Villa Xemxija 4 TRIQ IL- BIZANTINI|xln 1404||||m|5

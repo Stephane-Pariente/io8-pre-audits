@@ -1,0 +1,240 @@
+@mt_msida|0|0|mt|Msida
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Campus Hub|ah||134|Site at Ta Gjalpos TRIQ SAN GWANN TAL-GHORGHAR||||||2
+Campus Hostel|ah||97|60 Triq L-Universita||||||2
+Adagio Hotel|h|3|70|Triq Tal- Hriereb||||||1
+Park Heights Hotel 3 Star B&B|h|3|36|Triq L- Imhallef Paolo Debono||||||1
+Vista Point Residence  Hostel|ah||22|26 triq l-universita'||||||2
+Chapter 5|mh||20|56,58 54 Triq Il- Monsinjur Dandria||||||3
+Kingsgate House|h|2|17|Triq Tal- Hriereb||||||1
+Charles Guest House|mh||16|2 Triq Il- Wied Ta' L-imsida||||||3
+Lepanto Guesthouse|mh||13|87 Triq Il- Wied Ta' L-imsida||||||3
+Guest House 48|mh||11|48 Triq L- Universita'||||||3
+Guest House 48|mh||5|Triq L- Universita'||||||3
+University Boutique Rooms Guest House|mh||4|10 Triq L- Imhallef Paolo Debono||||||3
+0, MSIDA RESIDENCY PARK BLOCK C Flat C2, TRIQ ACHILLE FERRIS, MSIDA|x||5|MSIDA RESIDENCY PARK BLOCK C Flat C2 TRIQ ACHILLE FERRIS|msd 1011||||m|4
+0, Seascape Mais 1, TRIQ SAN GUZEPP, MSIDA|x||4|Seascape Mais 1 TRIQ SAN GUZEPP|||||m|4
+1, Ta Marisk Blk A Apt 2A, TRIQ TA' BIEB IT-TORRI, MSIDA|x||4|Ta Marisk Blk A Apt 2A 1 TRIQ TA' BIEB IT-TORRI|||||m|4
+1, Ta Marisk Blk B Apt 1B, TRIQ TA' BIEB IT-TORRI, MSIDA|x||4|Ta Marisk Blk B Apt 1B 1 TRIQ TA' BIEB IT-TORRI|||||m|4
+Sun Court, Flat 1, 38, Triq L- Universita', Msida|x||4|Sun Court, Flat 1 38 TRIQ L- UNIVERSITA'|||||m|4
+0, Classic Flat 13, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Classic Flat 13 TRIQ MISRAH IL-BARRIERI|||||m|4
+0, Gold Block E2 Flat 7, TRIQ IS- SNAJJA', MSIDA|x||3|Gold Block E2 Flat 7 TRIQ IS- SNAJJA'|||||m|4
+0, Mela Verde Flat 5, TRIQ VICTOR DENARO, MSIDA|x||3|Mela Verde Flat 5 TRIQ VICTOR DENARO|||||m|4
+0, Msida Park Res Blk C Flat 15, TRIQ L- IRMIGG, MSIDA|x||3|Msida Park Res Blk C Flat 15 TRIQ L- IRMIGG|||||m|4
+0, Msida Park Residence Flat C18, TRIQ L- IRMIGG, MSIDA|x||3|Msida Park Residence Flat C18 TRIQ L- IRMIGG|||||m|4
+0, Orchid Court Apt 10, TRIQ IL- WIED TA' L-IMSIDA, MSIDA|x||3|Orchid Court Apt 10 TRIQ IL- WIED TA' L-IMSIDA|MSD1234||||m|4
+0, Sandrenas House Flat 4, TRIQ CLARENCE, MSIDA|x||3|Sandrenas House Flat 4 TRIQ CLARENCE|||||m|4
+0, St. John Flat 2, TRIQ JOHNNY CATANIA, MSIDA|x||3|St. John Flat 2 TRIQ JOHNNY CATANIA|||||m|4
+0, St. Joseph Apt D8 Level 5, TRIQ MICHELE BELLANTI, MSIDA|x||3|St. Joseph Apt D8 Level 5 TRIQ MICHELE BELLANTI|||||m|4
+2, St. Joseph Apt 10, TRIQ MICHELE BELLANTI, MSIDA|x||3|St. Joseph Apt 10 2 TRIQ MICHELE BELLANTI|||||m|4
+32, Colina Court P/H, TRIQ IL- KUNCIZZJONI, MSIDA|x||3|Colina Court P/H 32 TRIQ IL- KUNCIZZJONI|MSD 1836||||m|4
+49, Triq D'argens, Msida|x||3|49 Triq D'argens|||||m|4
+53, Triq It- Tabib Robert Naudi, Msida [L-Imsida]|x||3|53 Triq it- Tabib Robert Naudi|||||m|4
+68, Atlantic Court FLat 4, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Atlantic Court FLat 4 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Atlantic Court Flat 3, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Atlantic Court Flat 3 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 10, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Flat 10, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 11, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Flat 11, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 7, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Flat 7, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 8, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Flat 8, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 9, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||3|Flat 9, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+78, Vision Flt 7, Triq l- Isqof F.S. Caruana, MSIDA|x||3|Vision Flt 7 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+Atlantic Court Flat 4, 00, Triq Misrah Il-Barrieri, Msida|x||3|Atlantic Court Flat 4 TRIQ MISRAH IL-BARRIERI|||||m|4
+Davar Apt 3, Triq L- Iskola, Msida|x||3|DAVAR Apt 3 TRIQ L- ISKOLA|||||m|4
+Lowlands, Blk A, Flat 10, Sqaq Dun Andre', Msida [L-Imsida]|x||3|Lowlands, Blk A, Flat 10 SQAQ DUN ANDRE'|||||m|4
+Lowlands, Block A, Ph 11, Triq Dun Andre Tabone, Msida [L-Imsida]|x||3|Lowlands, Block A, PH 11 TRIQ DUN ANDRE TABONE|||||m|4
+Puvlich Flats, Flat 4, 15, Triq Tal- Qroqq, Msida|x||3|Puvlich Flats, Flat 4 15 TRIQ TAL- QROQQ|||||m|4
+Sacre Cuor, Apt 6, Triq Antonio Sciortino, Msida [L-Imsida]|x||3|Sacre Cuor, Apt 6 TRIQ ANTONIO SCIORTINO|||||m|4
+Solitaire, 00, Triq Antonio Bosio, Msida|x||3|Solitaire TRIQ ANTONIO BOSIO|||||m|4
+St. Joseph Apt 12, Triq Michele Bellanti, Msida|x||3|St. Joseph Apt 12 TRIQ MICHELE BELLANTI|||||m|4
+Yacht Marina Court, Flat 3, 33, Xatt L- Imsida, Msida|x||3|Yacht Marina Court, Flat 3 33 XATT L- IMSIDA|||||m|4
+0, 45/46 Flat 2, XATT L- IMSIDA, MSIDA|x||2|45/46 Flat 2 XATT L- IMSIDA|||||m|4
+0, A18 Zenith Residence, TRIQ IL- KUNZAR, MSIDA|x||2|A18 Zenith Residence TRIQ IL- KUNZAR|MSD1140||||m|4
+0, Blk A Valley P/H 26, TRIQ SANTA VENERA, MSIDA|x||2|Blk A Valley P/H 26 TRIQ SANTA VENERA|||||m|4
+0, Mela Verde Flat 4, TRIQ VICTOR DENARO, MSIDA|x||2|Mela Verde Flat 4 TRIQ VICTOR DENARO|||||m|4
+0, Msida Park Residence Blk A Apt 11, TRIQ L- IRMIGG, MSIDA|x||2|Msida Park Residence Blk A Apt 11 TRIQ L- IRMIGG|||||m|4
+0, Orion Flat 2, TRIQ MISRAH IL-BARRIERI, MSIDA|x||2|Orion Flat 2 TRIQ MISRAH IL-BARRIERI|MSD1104||||m|4
+0, Rovin Flat 4, TRIQ TA' L- GHERIEBEL, MSIDA|x||2|Rovin Flat 4 TRIQ TA' L- GHERIEBEL|||||m|4
+0, St. Joseph Apt 11, TRIQ MICHELE BELLANTI, MSIDA|x||2|St. Joseph Apt 11 TRIQ MICHELE BELLANTI|||||m|4
+00, Ibra Apts, 10, TRIQ SAN GUZEPP, MSIDA|x||2|Ibra Apts, 10 TRIQ SAN GUZEPP|||||m|4
+00, Ibra Courts, Flat 8, TRIQ SAN GUZEPP, MSIDA|x||2|Ibra Courts, Flat 8 TRIQ SAN GUZEPP|||||m|4
+00, Krisly Courts, APT 9, Triq it- Tabib Robert Naudi, MSIDA|x||2|Krisly Courts, APT 9 Triq it- Tabib Robert Naudi|MSD1351||||m|4
+00, Midas Apartments, Apt 5, TRIQ SANT'ANTNIN, MSIDA|x||2|Midas Apartments, Apt 5 TRIQ SANT'ANTNIN|MSD1451||||m|4
+12, Apt 1, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||2|Apt 1 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+12, Apt 3, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||2|Apt 3 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+12, Apt 5, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||2|Apt 5 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+12, Apt 7, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||2|Apt 7 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+12, Apt 9, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||2|Apt 9 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+124, St Mary's Flats Apt 10, TRIQ IL- MAKNA TAS-SERRAR, MSIDA|x||2|St Mary's Flats Apt 10 124 TRIQ IL- MAKNA TAS-SERRAR|MSD 1316||||m|4
+13, Apt 1, TRIQ IL- MONSINJUR DANDRIA, MSIDA|x||2|Apt 1 13 TRIQ IL- MONSINJUR DANDRIA|MSD 1326||||m|4
+13C Cambridge Court, 0, Triq Is- Snajja', Msida|x||2|13C Cambridge Court TRIQ IS- SNAJJA'|||||m|4
+14, St Joseph Flat 3, TRIQ MICHELE BELLANTI, MSIDA|x||2|St Joseph Flat 3 14 TRIQ MICHELE BELLANTI|MSD1441||||m|4
+18, Flat 2 Kimskye, Triq C. De Brocktorff, Msida|x||2|Flat 2 Kimskye 18 Triq C. De Brocktorff|MSD 1423||||m|4
+19, Berlin Court, P/Hb12,, TRIQ GIOVANNI SCHRANZ, MSIDA|x||2|Berlin Court, P/Hb12, 19 TRIQ GIOVANNI SCHRANZ|||||m|4
+19, Flat 3, TRIQ L- IMHALLEF PAOLO DEBONO, MSIDA|x||2|Flat 3 19 TRIQ L- IMHALLEF PAOLO DEBONO|||||m|4
+20, Apt 9, TRIQ IL- PRINCIPESSA MARGERITA, MSIDA|x||2|Apt 9 20 TRIQ IL- PRINCIPESSA MARGERITA|||||m|4
+20, Circle Flats Flat 1, Triq H. Calleja Schembri, Msida|x||2|Circle Flats Flat 1 20 Triq H. Calleja Schembri|MSD 1741||||m|4
+216, Harmony Court 2B, TRIQ IL- KUNCIZZJONI, MSIDA|x||2|Harmony Court 2B 216 TRIQ IL- KUNCIZZJONI|MSD1838||||m|4
+220, Artemis Ph 1, Triq Il- Kuncizzjoni, Msida [L-Imsida]|x||2|Artemis PH 1 220 TRIQ IL- KUNCIZZJONI|||||m|4
+220, Artemis Ph 2, Triq Il- Kuncizzjoni, Msida [L-Imsida]|x||2|Artemis PH 2 220 TRIQ IL- KUNCIZZJONI|||||m|4
+23, Flat 4, TRIQ IL- KNISJA, MSIDA|x||2|Flat 4 23 TRIQ IL- KNISJA|||||m|4
+23, Flat 5, TRIQ IL- KNISJA, MSIDA|x||2|Flat 5 23 TRIQ IL- KNISJA|||||m|4
+30, Flat 1, TRIQ IL- KNISJA, MSIDA|x||2|Flat 1 30 TRIQ IL- KNISJA|||||m|4
+31, Graziella, Flat 9, TRIQ L- ISKOLA, MSIDA|x||2|Graziella, Flat 9 31 TRIQ L- ISKOLA|MSD 1612||||m|4
+31, St David, Flat 2, TRIQ IL- MONSINJUR DANDRIA, MSIDA|x||2|St David, Flat 2 31 TRIQ IL- MONSINJUR DANDRIA|MSD1324||||m|4
+32, Seventh Heaven Apt 1, TRIQ MISRAH IL-BARRIERI, MSIDA|x||2|Seventh Heaven Apt 1 32 TRIQ MISRAH IL-BARRIERI|MSD1105||||m|4
+39, Ta' Marisk Block A, Triq Ta' Bieb It-torri, Msida|x||2|Ta' Marisk Block A 39 Triq Ta' Bieb It-torri|MSD1433||||m|4
+6, Flat 8, Sunrise Court, TRIQ IL- KAROZZIN, MSIDA|x||2|Flat 8, Sunrise Court 6 TRIQ IL- KAROZZIN|MSD 1062||||m|4
+65, Northgate Residence Flat 5, TRIQ TAL- HRIEREB, MSIDA|x||2|Northgate Residence Flat 5 65 TRIQ TAL- HRIEREB|MSD 1671||||m|4
+68, Flat 12, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||2|Flat 12, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+78, Vision FLT 6, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision FLT 6 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+78, Vision Flt 1, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision Flt 1 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+78, Vision Flt 2, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision Flt 2 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+78, Vision Flt 3, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision Flt 3 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+78, Vision Flt 4, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision Flt 4 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+78, Vision Flt 5, Triq l- Isqof F.S. Caruana, MSIDA|x||2|Vision Flt 5 78 Triq l- Isqof F.S. Caruana|MSD 1410||||m|4
+80, Adam Flat 1, TRIQ IL- MONSINJUR DANDRIA, MSIDA|x||2|Adam Flat 1 80 TRIQ IL- MONSINJUR DANDRIA|||||m|4
+99, Sea breeze flat 3, TRIQ D'ARGENS, MSIDA|x||2|Sea breeze flat 3 99 TRIQ D'ARGENS|||||m|4
+Aster Flat 2, 14, Triq Gioacchino Navarro, Msida|x||2|Aster flat 2 14 TRIQ GIOACCHINO NAVARRO|||||m|4
+Biarritz Court Flat 63, Triq Dun Joe Calleja, Msida|x||2|Biarritz Court Flat 63 Triq Dun Joe Calleja|||||m|4
+Cantera Mansions, Apt 2, Triq Misrah Il-Barrieri, Msida|x||2|Cantera Mansions, Apt 2 TRIQ MISRAH IL-BARRIERI|||||m|4
+Capardi Boutique Suites, Penthouse 26, Triq Tal- Hriereb, Msida|x||2|Capardi Boutique Suites, Penthouse 26 TRIQ TAL- HRIEREB|||||m|4
+Colina Court, 17, Triq Il- Kuncizzjoni, Msida [L-Imsida]|x||2|Colina Court 17 TRIQ IL- KUNCIZZJONI|MSD1836||||m|4
+Colina Court, Apt 27, 11, Triq Il- Kuncizzjoni, Msida|x||2|Colina Court, Apt 27 11 TRIQ IL- KUNCIZZJONI|MSD 1837||||m|4
+Dj's Court, Flt 5, Triq L- Imhallef Paolo Debono, Msida|x||2|DJ's Court, Flt 5 TRIQ L- IMHALLEF PAOLO DEBONO|||||m|4
+Flat 1, Orion, Triq Misrah Il-Barrieri, Msida|x||2|Flat 1, Orion TRIQ MISRAH IL-BARRIERI|MSD1104||||m|4
+Flat 2, 30, Triq Il- Knisja, Msida|x||2|Flat 2 30 TRIQ IL- KNISJA|||||m|4
+Flat 9 Berries Court, Triq Zakkew, Msida|x||2|Flat 9 Berries Court TRIQ ZAKKEW|||||m|4
+Giatto Court, Block B, Apt 16, Triq Dun Karm, Msida [L-Imsida]|x||2|Giatto Court, Block B, Apt 16 Triq Dun Karm|||||m|4
+Lotus, Flat 4, Triq Misrah Il-Barrieri, Msida|x||2|Lotus, Flat 4 TRIQ MISRAH IL-BARRIERI|||||m|4
+Lotus, Flat 8, Triq Misrah Il-Barrieri, Msida|x||2|Lotus, Flat 8 TRIQ MISRAH IL-BARRIERI|||||m|4
+Lotus, Flat 9, Triq Misrah Il-Barrieri, Msida|x||2|Lotus, Flat 9 TRIQ MISRAH IL-BARRIERI|||||m|4
+Natiivo Suites Apt.6, Triq Tal- Hriereb, Msida|x||2|Natiivo Suites Apt.6 TRIQ TAL- HRIEREB|||||m|4
+No.45/46, Flat 5, Xatt L- Imsida, Msida|x||2|No.45/46, Flat 5 XATT L- IMSIDA|||||m|4
+Northgate Apartments Flat 1, Triq Tal- Hriereb, Msida|x||2|Northgate Apartments Flat 1 TRIQ TAL- HRIEREB|MSD 1671||||m|4
+Orchid Court, Apt 7, Triq Il- Wied Ta' L-Imsida, Msida [L-Imsida]|x||2|Orchid Court, Apt 7 TRIQ IL- WIED TA' L-IMSIDA|msd9027||||m|4
+Orion, Flat 3, Triq Misrah Il-Barrieri, Msida|x||2|Orion, Flat 3 TRIQ MISRAH IL-BARRIERI|MSD1104||||m|4
+Portovecchio, Flat 11, Triq Censu Farrugia, Msida|x||2|Portovecchio, Flat 11 TRIQ CENSU FARRUGIA|||||m|4
+Sunshine, Flats, Flat 2, 48, Triq Tal- Qroqq, Msida [L-Imsida]|x||2|Sunshine, Flats, Flat 2 48 TRIQ TAL- QROQQ|||||m|4
+Ta' Marisk, Block A, Apt 10, 52, Triq Ta' Bieb It-Torri, Msida [L-Imsida]|x||2|Ta' Marisk, Block A, Apt 10 52 TRIQ TA' BIEB IT-TORRI|||||m|4
+The Lotus, Apartment 7, Triq Misrah Il-Barrieri, Msida|x||2|The Lotus, Apartment 7 TRIQ MISRAH IL-BARRIERI|||||m|4
+0, Buzu Apartments, Apt 2, TRIQ GIOACCHINO NAVARRO, MSIDA|x||1|Buzu Apartments, Apt 2 TRIQ GIOACCHINO NAVARRO|MSD 1500||||m|4
+0, Buzu Apartments, Apt 3, TRIQ GIOACCHINO NAVARRO, MSIDA|x||1|Buzu Apartments, Apt 3 TRIQ GIOACCHINO NAVARRO|MSD 1500||||m|4
+0, Buzu Apartments, Apt 4, TRIQ GIOACCHINO NAVARRO, MSIDA|x||1|Buzu Apartments, Apt 4 TRIQ GIOACCHINO NAVARRO|MSD 1500||||m|4
+0, Buzu Apartments, Apt 5, TRIQ GIOACCHINO NAVARRO, MSIDA|x||1|Buzu Apartments, Apt 5 TRIQ GIOACCHINO NAVARRO|MSD 1500||||m|4
+0, Cambridge Crt Apt 12, TRIQ IS- SNAJJA', MSIDA|x||1|Cambridge Crt Apt 12 TRIQ IS- SNAJJA'|||||m|4
+0, Colina Court Apt 3, Triq Il- Kuncizzjoni, Msida|x||1|Colina Court Apt 3 Triq Il- Kuncizzjoni|MSD 1838||||m|4
+0, Collage P/H 14, TRIQ BORDIN, MSIDA|x||1|Collage P/H 14 TRIQ BORDIN|||||m|4
+0, GARDENIA FLAT 13, Triq l- Isqof F.S. Caruana, MSIDA|x||1|GARDENIA FLAT 13 Triq l- Isqof F.S. Caruana|||||m|4
+0, Jean Mart Court P/H 9, TRIQ E.H. FURSE, MSIDA|x||1|Jean Mart Court P/H 9 TRIQ E.H. FURSE|MSD 1620||||m|4
+0, Orchid Court Flat 5, TRIQ IL- WIED TA' L-IMSIDA, MSIDA|x||1|Orchid Court Flat 5 TRIQ IL- WIED TA' L-IMSIDA|||||m|4
+0, Sharmar Crt Flat 5, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Sharmar Crt Flat 5 TRIQ IL- KUNCIZZJONI|||||m|4
+00, Lincoln Court, Penthouse, Apt 7, TRIQ VICTOR DENARO, MSIDA|x||1|Lincoln Court, Penthouse, Apt 7 TRIQ VICTOR DENARO|||||m|4
+00, Track Court, Flat 3, TRIQ CLARENCE, MSIDA|x||1|Track Court, Flat 3 TRIQ CLARENCE|MSD 1293||||m|4
+00, Track Court, Flat 4, TRIQ CLARENCE, MSIDA|x||1|Track Court, Flat 4 TRIQ CLARENCE|||||m|4
+00, Valley Crest, Block A, Apt 23, SQAQ SANTA VENERA, MSIDA|x||1|Valley Crest, Block A, Apt 23 SQAQ SANTA VENERA|||||m|4
+106, Triq Clarence, Msida|x||1|106 Triq Clarence|||||m|4
+12, Apt 11, Triq Il- Principessa Margerita, Msida [L-Imsida]|x||1|Apt 11 12 TRIQ IL- PRINCIPESSA MARGERITA|MSD 1331||||m|4
+14, Bloomsbury Crt, TRIQ IS- SNAJJA', MSIDA|x||1|Bloomsbury Crt 14 TRIQ IS- SNAJJA'|MSD1112||||m|4
+140, Allure, Apt 3, TRIQ IL- MAKNA TAS-SERRAR, MSIDA|x||1|Allure, Apt 3 140 TRIQ IL- MAKNA TAS-SERRAR|||||m|4
+158, EMMNIC COURT, Penthouse, TRIQ CLARENCE, MSIDA|x||1|EMMNIC COURT, Penthouse 158 TRIQ CLARENCE|MSD1290||||m|4
+158, Emmnic Court Flat 11, TRIQ CLARENCE, MSIDA|x||1|Emmnic Court Flat 11 158 TRIQ CLARENCE|||||m|4
+17 A St Leonard, Triq Giovanni Schranz, Msida|x||1|17 A St Leonard Triq Giovanni Schranz|MSD 1431||||m|4
+18, Kimskye, Flat 1, TRIQ C. DE BROCKTORFF, MSIDA|x||1|Kimskye, Flat 1 18 TRIQ C. DE BROCKTORFF|||||m|4
+19, Flat 8, TRIQ IL- KUNZAR, MSIDA|x||1|Flat 8 19 TRIQ IL- KUNZAR|MSD 1909||||m|4
+20, Shalom, Flat 1, TRIQ L- ESPERANTO, MSIDA|x||1|Shalom, Flat 1 20 TRIQ L- ESPERANTO|||||m|4
+216, Harmony Court Flat 1, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony Court Flat 1 216 TRIQ IL- KUNCIZZJONI|||||m|4
+216, Harmony Court Flat 11, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony Court Flat 11 216 TRIQ IL- KUNCIZZJONI|||||m|4
+216, Harmony Court Flat 3, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony Court Flat 3 216 TRIQ IL- KUNCIZZJONI|||||m|4
+216, Harmony Court Flat 9, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony Court Flat 9 216 TRIQ IL- KUNCIZZJONI|||||m|4
+216, Harmony Court, Flat 7, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony Court, Flat 7 216 TRIQ IL- KUNCIZZJONI|||||m|4
+216, Harmony court flat 5, TRIQ IL- KUNCIZZJONI, MSIDA|x||1|Harmony court flat 5 216 TRIQ IL- KUNCIZZJONI|||||m|4
+34, Msida Park Residences, Flat D6, TRIQ L- IRMIGG, MSIDA|x||1|Msida Park Residences, Flat D6 34 TRIQ L- IRMIGG|||||m|4
+34B, , 34, Triq L- Universita', Msida|x||1|34b, 34 Triq L- Universita'|||||m|4
+36, Flat 7, XATT L- IMSIDA, MSIDA|x||1|Flat 7 36 XATT L- IMSIDA|||||m|4
+40, Apt 1, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Apt 1 40 TRIQ MISRAH IL-BARRIERI|||||m|4
+40, Apt 2, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Apt 2 40 TRIQ MISRAH IL-BARRIERI|||||m|4
+40, Apt 3, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Apt 3 40 TRIQ MISRAH IL-BARRIERI|||||m|4
+40, Apt 4, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Apt 4 40 TRIQ MISRAH IL-BARRIERI|||||m|4
+49, Merzuq, Block A, Apt 17, TRIQ TA' XMIEXI, MSIDA|x||1|Merzuq, Block A, Apt 17 49 TRIQ TA' XMIEXI|||||m|4
+5, Omm Sidna Tal-Paci, TRIQ GIOACCHINO NAVARRO, MSIDA|x||1|Omm Sidna Tal-Paci 5 TRIQ GIOACCHINO NAVARRO|||||m|4
+5, Sacred Heart, TRIQ TA' BIEB IT-TORRI, MSIDA|x||1|Sacred Heart 5 TRIQ TA' BIEB IT-TORRI|MSD 0002||||m|4
+52, Blaine Court P/H 8, TRIQ BORDIN, MSIDA|x||1|Blaine Court P/H 8 52 TRIQ BORDIN|MSD 1235||||m|4
+65, Northgate Residence Flat 6, TRIQ TAL- HRIEREB, MSIDA|x||1|Northgate Residence Flat 6 65 TRIQ TAL- HRIEREB|MSD 1671||||m|4
+68, Flat 5, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Flat 5, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+68, Flat 6, Atlantic Court, TRIQ MISRAH IL-BARRIERI, MSIDA|x||1|Flat 6, Atlantic Court 68 TRIQ MISRAH IL-BARRIERI|MSD 1108||||m|4
+69, GARDENIA FLAT 12, Triq l- Isqof F.S. Caruana, MSIDA|x||1|GARDENIA FLAT 12 69 Triq l- Isqof F.S. Caruana|||||m|4
+80, Pentagon Court, Flat 2A, TRIQ TAL- QROQQ, MSIDA|x||1|Pentagon Court, Flat 2A 80 TRIQ TAL- QROQQ|MSD 1704||||m|4
+83, Flat 1, Triq it- Tabib Robert Naudi, MSIDA|x||1|Flat 1 83 Triq it- Tabib Robert Naudi|||||m|4
+95, Downtown, Apt 101, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 101 95 TRIQ CLARENCE|||||m|4
+95, Downtown, Apt 102, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 102 95 TRIQ CLARENCE|||||m|4
+95, Downtown, Apt 103, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 103 95 TRIQ CLARENCE|||||m|4
+95, Downtown, Apt 301, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 301 95 TRIQ CLARENCE|||||m|4
+95, Downtown, Apt 402, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 402 95 TRIQ CLARENCE|||||m|4
+95, Downtown, Apt 403, Triq Clarence, Msida [L-Imsida]|x||1|Downtown, Apt 403 95 TRIQ CLARENCE|||||m|4
+98, Triq D'argens, Msida|x||1|98 Triq D'argens|||||m|4
+Berry's Court, Apt 13, Triq Zakkew, Msida|x||1|Berry's Court, Apt 13 TRIQ ZAKKEW|||||m|4
+Capardi Boutique Suites, Apartment 1, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 1 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 10, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 10 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 11, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 11 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 12, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 12 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 13, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 13 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 14, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 14 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 15, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 15 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 16, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 16 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 17, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 17 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 18, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 18 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 19, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 19 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 2, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 2 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 20, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 20 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 21, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 21 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 22, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 22 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 23, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 23 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 24, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 24 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 25, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 25 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 3, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 3 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 4, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 4 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 5, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 5 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 6, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 6 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 7, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 7 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Apartment 9, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Apartment 9 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Mais 1, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Mais 1 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Mais 4, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Mais 4 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Maisonette 2, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Maisonette 2 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Maisonette 3, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Maisonette 3 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Penthouse 27, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Penthouse 27 TRIQ TAL- HRIEREB|||||m|4
+Capardi Boutique Suites, Penthouse 28, Triq Tal- Hriereb, Msida|x||1|Capardi Boutique Suites, Penthouse 28 TRIQ TAL- HRIEREB|||||m|4
+Capardi Suites, Apt 8, Triq Tal- Hriereb, Msida|x||1|Capardi Suites, Apt 8 TRIQ TAL- HRIEREB|||||m|4
+Emanuel Court Flat 1A, 75, Triq It- Tabib Robert Naudi, Msida|x||1|Emanuel Court Flat 1A 75 Triq it- Tabib Robert Naudi|||||m|4
+Emmnic Court, Flat 10, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flat 10 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flat 2, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flat 2 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flat 3, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flat 3 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flat 9, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flat 9 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flt 4, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flt 4 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flt 5, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flt 5 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Court, Flt 7, 158, Triq Clarence, Msida|x||1|EMMNIC COURT, Flt 7 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic Courts, Flat 8, 158, Triq Clarence, Msida|x||1|EMMNIC COURTS, Flat 8 158 TRIQ CLARENCE|MSD1290||||m|4
+Emmnic, Flat 6, 158, Triq Clarence, Msida|x||1|EMMNIC, Flat 6 158 TRIQ CLARENCE|MSD1290||||m|4
+Flat 4, 31, Triq Victor Denaro, Msida|x||1|Flat 4 31 TRIQ VICTOR DENARO|||||m|4
+Flat 5, 31, Triq Victor Denaro, Msida|x||1|Flat 5 31 TRIQ VICTOR DENARO|||||m|4
+Flat 7, 104, Triq D'argens, Msida [L-Imsida]|x||1|Flat 7 104 TRIQ D'ARGENS|||||m|4
+Henali Court, Apt 2, 86, Triq Tal- Qroqq, Msida [L-Imsida]|x||1|Henali Court, Apt 2 86 TRIQ TAL- QROQQ|||||m|4
+Henali Flats, Flat 1, Triq Tal- Qroqq, Msida [L-Imsida]|x||1|Henali Flats, Flat 1 TRIQ TAL- QROQQ|||||m|4
+Kimskye, Flat 7, 18, Triq C. De Brocktorff, Msida|x||1|Kimskye, Flat 7 18 TRIQ C. DE BROCKTORFF|||||m|4
+M'rose Grove, Apt 9, Triq Il- Bacir, Msida [L-Imsida]|x||1|M'Rose Grove, Apt 9 TRIQ IL- BACIR|||||m|4
+M'rose Grove, P/H 12, 59, Triq Il- Bacir, Msida|x||1|M'Rose Grove, P/H 12 59 TRIQ IL- BACIR|||||m|4
+Mrose Grove, Apt 7, 18, Triq Il- Bacir, Msida [L-Imsida]|x||1|Mrose Grove, Apt 7 18 TRIQ IL- BACIR|||||m|4
+Msida Park Residence Blk C Apt 5, 0, Triq L- Irmigg, Msida|x||1|Msida Park Residence Blk C Apt 5 TRIQ L- IRMIGG|||||m|4
+Natiivo Suites Apt.1, 3, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.1 3 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.10, 00, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.10 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.2, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.2 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.3, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.3 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.4, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.4 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.5, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.5 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.7, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.7 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.8, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.8 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Apt.9, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Apt.9 TRIQ TAL- HRIEREB|||||m|4
+Natiivo Suites Penthouse 11, Triq Tal- Hriereb, Msida|x||1|Natiivo Suites Penthouse 11 TRIQ TAL- HRIEREB|||||m|4
+00, Anfield Court Flat 8, TRIQ GIOVANNI SCHRANZ, MSIDA|x|||Anfield Court Flat 8 TRIQ GIOVANNI SCHRANZ|||||m|4

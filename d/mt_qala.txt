@@ -1,0 +1,84 @@
+@mt_qala|0|0|mt|Qala
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#5|Malta Tourism Authority, licensed establishments (hfps-gozo.csv) (30/11/2026)
+L 'Eremita|h|3|10|Triq Ta' Gulju||||||1
+Villa Dei Venti|mh||10|Triq Ta' Grunju||||||3
+Il-Wileg Guesthouse|mh||8|Triq Il- Wileg||||||3
+Lellux|mh||7|Triq It- Tmienja W Ghoxrin Ta' April, 1688||||||3
+Palazzo Marina, Triq Taz- Zriezaq, Qala [Il-Qala]|x||6|Palazzo Marina TRIQ TAZ- ZRIEZAQ|||||m|5
+0, Amaryllis Holiday Home, Triq Ta' Cini, Qala|x||4|Amaryllis Holiday Home Triq Ta' Cini|||||m|5
+00, Ta' Michael, TRIQ IL- WILEG, QALA|x||4|Ta' Michael TRIQ IL- WILEG|||||m|5
+11, Villagio San Giuseppe- Agape, Triq Il- Wardija, Qala [Il-Qala]|x||4|Villagio San Giuseppe- Agape 11 TRIQ IL- WARDIJA|QLA 1200||||m|5
+0, B6 Hal Wardija, Triq Ta' Kassja, Qala [Il-Qala]|x||3|B6 Hal Wardija TRIQ TA' KASSJA|||||m|5
+0, Comino Views Flt 3, Triq Il- Papa Piju Ix, Qala|x||3|Comino Views Flt 3 Triq Il- Papa Piju Ix|||||m|5
+0, Diana, TRIQ TA' CINI, QALA|x||3|Diana TRIQ TA' CINI|||||m|5
+0, Flat 2, Simar Lodgings, TRIQ WIED IS-SIMAR, QALA|x||3|Flat 2, Simar Lodgings TRIQ WIED IS-SIMAR|QLA 2015||||m|5
+0, Hal Wardija Apartment E3, TRIQ TA' KASSJA, QALA|x||3|Hal Wardija Apartment E3 TRIQ TA' KASSJA|QLA 1631||||m|5
+0, Hal Wardija BLK E FL 6, TRIQ TA' KASSJA, QALA|x||3|Hal Wardija BLK E FL 6 TRIQ TA' KASSJA|QLA 1631||||m|5
+0, Hal Wardija Complex Blk E Flt 2, Triq Ta' Kassja, Qala|x||3|Hal Wardija Complex Blk E Flt 2 Triq Ta' Kassja|||||m|5
+0, Madonna Tal Grazzja Villagg San Guzepp, TRIQ IT- TLETIN TA' OTTUBRU 1948, QALA|x||3|Madonna Tal Grazzja Villagg San Guzepp TRIQ IT- TLETIN TA' OTTUBRU 1948|||||m|5
+0, Manjus Court, Court 4, TRIQ IN- NADUR, QALA|x||3|Manjus Court, Court 4 TRIQ IN- NADUR|QLA1122||||m|5
+0, Orchidea Flat 1, Triq Wied Biljun, Qala|x||3|Orchidea Flat 1 Triq Wied Biljun|||||m|5
+0, Ta Gorg Villagg San Guzepp, Triq It- Tletin Ta' Ottubru 1948, Qala [Il-Qala]|x||3|Ta Gorg Villagg San Guzepp TRIQ IT- TLETIN TA' OTTUBRU 1948|||||m|5
+0, Villagg San Guzepp Rene, Triq It- Tletin Ta' Ottubru 1948, Qala|x||3|Villagg San Guzepp Rene Triq It- Tletin Ta' Ottubru 1948|||||m|5
+0, Wileg Retreat Apt 4, Triq Il- Mithna, Qala|x||3|Wileg Retreat Apt 4 Triq Il- Mithna|||||m|5
+0, Wileg Retreat Apt 7, TRIQ IL- MITHNA, QALA|x||3|Wileg Retreat Apt 7 TRIQ IL- MITHNA|||||m|5
+00, Block B, Hal Wardija, Flat 2, TRIQ TA' KASSJA, QALA|x||3|Block B, Hal Wardija, Flat 2 TRIQ TA' KASSJA|QLA 1250||||m|5
+00, Misrah Simar Complex Apt 16, TRIQ WIED IS-SIMAR, QALA|x||3|Misrah Simar Complex Apt 16 TRIQ WIED IS-SIMAR|||||m|5
+00, Misrah Simar Complex, Apt 3,, TRIQ WIED IS-SIMAR, QALA|x||3|Misrah Simar Complex, Apt 3, TRIQ WIED IS-SIMAR|||||m|5
+00, Zerniq Apt 13, Misrah Simar Complex, TRIQ WIED IS-SIMAR, QALA|x||3|Zerniq Apt 13, Misrah Simar Complex TRIQ WIED IS-SIMAR|||||m|5
+134, Mistra , Flat 2 Block B, TRIQ PATRI GUZEPP PORTELLI, QALA|x||3|Mistra , Flat 2 Block B 134 TRIQ PATRI GUZEPP PORTELLI|||||m|5
+14, Triq Il- Mithna, Qala|x||3|14 Triq Il- Mithna|||||m|5
+18, Menhir Crt, Triq Il- Qala, Qala|x||3|Menhir Crt 18 Triq Il- Qala|||||m|5
+51, Misrah Simar Complex Flat 18, TRIQ WIED IS-SIMAR, QALA|x||3|Misrah Simar Complex Flat 18 51 TRIQ WIED IS-SIMAR|||||m|5
+Flavio Court Flt 3, Triq It- Tempju, Qala|x||3|Flavio Court FLT 3 TRIQ IT- TEMPJU|QLA1062||||m|5
+Hal Wardija A5, Triq Ta' Kassja, Qala|x||3|Hal Wardija A5 Triq Ta' Kassja|||||m|5
+Hal Wardija B1, Triq Ta' Kassja, Qala|x||3|Hal Wardija B1 Triq Ta' Kassja|QLA 1022||||m|5
+Misrah Simar Apt 6, 00, Triq Wied Is-Simar, Qala|x||3|Misrah Simar Apt 6 TRIQ WIED IS-SIMAR|||||m|5
+Misrah Simar Flat 10, Triq Wied Is-Simar, Qala [Il-Qala]|x||3|Misrah Simar Flat 10 TRIQ WIED IS-SIMAR|||||m|5
+Orchidea Flt 2, Triq Wied Biljun, Qala [Il-Qala]|x||3|Orchidea Flt 2 Triq Wied Biljun|||||m|5
+Razzett Peppi, Triq Wied Is-Simar, Qala|x||3|Razzett Peppi TRIQ WIED IS-SIMAR|||||m|5
+Wileg Retreats, Apt 1,, Triq Il- Mithna, Qala|x||3|Wileg Retreats, Apt 1, TRIQ IL- MITHNA|qla1914||||m|5
+Windmill Dawn, Triq Wied Is-Simar, Qala [Il-Qala]|x||3|Windmill Dawn TRIQ WIED IS-SIMAR|||||m|5
+-3, Twilight Court Block C, Apartment 6, TRIQ WIED IS-SIMAR, QALA|x||2|Twilight Court Block C, Apartment 6 -3 TRIQ WIED IS-SIMAR|QLA2015||||m|5
+0, Heron Court, Block A, Flat 1,, TRIQ DUN GUZEPP VELLA, QALA|x||2|Heron Court, Block A, Flat 1, TRIQ DUN GUZEPP VELLA|QLA1090||||m|5
+0, Il-Girna, TRIQ IL- KLIN, QALA|x||2|Il-Girna TRIQ IL- KLIN|||||m|5
+0, No 55, TRIQ IL- WARDIJA, QALA|x||2|No 55 TRIQ IL- WARDIJA|||||m|5
+0, Orchidea Flat 4, Triq Wied Biljun, Qala|x||2|Orchidea Flat 4 Triq Wied Biljun|||||m|5
+0, Semper Grove Fl 6C, TRIQ IL- QALA, QALA|x||2|Semper Grove Fl 6C TRIQ IL- QALA|QLA 1934||||m|5
+00, 25B, Misrah Simar Complex, TRIQ WIED IS-SIMAR, QALA|x||2|25B, Misrah Simar Complex TRIQ WIED IS-SIMAR|||||m|5
+00, Misrah Simar Complex Apt 30, TRIQ WIED IS-SIMAR, QALA|x||2|Misrah Simar Complex Apt 30 TRIQ WIED IS-SIMAR|||||m|5
+00, Semper Groove Apt 7B, TRIQ IL- QALA, QALA|x||2|Semper Groove Apt 7B TRIQ IL- QALA|||||m|5
+00, Semper Groove Apt 8B, TRIQ IL- QALA, QALA|x||2|Semper Groove Apt 8B TRIQ IL- QALA|||||m|5
+00, Soleil, TRIQ IT- TEMPJU, QALA|x||2|Soleil TRIQ IT- TEMPJU|||||m|5
+00, Tal-Gebla l-Wieqfa apartments, Flat 1, TRIQ IT- TEMPJU, QALA|x||2|Tal-Gebla l-Wieqfa apartments, Flat 1 TRIQ IT- TEMPJU|Qla 1060||||m|5
+134, Mistra Residence BLK A, TRIQ PATRI GUZEPP PORTELLI, QALA|x||2|Mistra Residence BLK A 134 TRIQ PATRI GUZEPP PORTELLI|||||m|5
+16, Dar Taz-zija, Triq Il- Mithna, Qala|x||2|Dar Taz-zija 16 Triq Il- Mithna|||||m|5
+3, Hazel Court Flt 3, TRIQ IL- PAPA PIJU XII, QALA|x||2|Hazel Court Flt 3 3 TRIQ IL- PAPA PIJU XII|QLA 1321||||m|5
+3, Tal Gawċ, TRIQ IL- MITHNA, QALA|x||2|Tal Gawċ 3 TRIQ IL- MITHNA|QLA 1914||||m|5
+35, Misrah Simar, TRIQ WIED IS-SIMAR, QALA|x||2|Misrah Simar 35 TRIQ WIED IS-SIMAR|QLA 2015||||m|5
+9, Aston Villa, Triq L- Indipendenza, Qala|x||2|Aston Villa 9 Triq L- Indipendenza|QLA1027||||m|5
+Angela Apt, 00, Triq Ta' Cini, Qala [Il-Qala]|x||2|Angela Apt TRIQ TA' CINI|||||m|5
+Block A, Apartment A6, Hal Wardija, 6, Triq Ta' Kassja, Qala [Il-Qala]|x||2|Block A, Apartment A6, Hal Wardija 6 TRIQ TA' KASSJA|qla 1631||||m|5
+Hal Wardija Blk C7, Triq Ta' Kassja, Qala|x||2|Hal Wardija Blk C7 Triq Ta' Kassja|||||m|5
+Hal Wardija Blk C8, Triq Ta' Kassja, Qala|x||2|Hal Wardija Blk C8 Triq Ta' Kassja|||||m|5
+Hal Wardija Residence B7, Triq Ta' Kassja, Qala|x||2|Hal Wardija Residence B7 Triq Ta' Kassja|||||m|5
+Hal Wardija Residence D8, Triq Ta' Kassja, Qala|x||2|Hal Wardija Residence D8 Triq Ta' Kassja|QLA1631||||m|5
+Il-Kenn Ta' Roza Maisonette, Triq Lord Strickland, Qala [Il-Qala]|x||2|Il-kenn Ta' Roza Maisonette Triq Lord Strickland|||||m|5
+Menhir Court Penthouse 19, Triq Il- Qala, Qala|x||2|Menhir Court Penthouse 19 TRIQ IL- QALA|||||m|5
+Nova Gem, Ta' Kassja Blk C Flt 5, Triq Il- Wardija, Qala|x||2|Nova Gem, Ta' Kassja Blk C Flt 5 Triq Il- Wardija|||||m|5
+Orchidea Flt 3, Triq Wied Biljun, Qala [Il-Qala]|x||2|Orchidea Flt 3 Triq Wied Biljun|||||m|5
+Ta' Kassja Blk F Flt 7, Triq Ta' Kassja, Qala [Il-Qala]|x||2|Ta' Kassja Blk F Flt 7 Triq Ta' Kassja|QLA1631||||m|5
+Ta' Salvina Crt Apt 4 - Il-Kenn Ta' Zeppi, Triq L- Indipendenza, Qala [Il-Qala]|x||2|Ta' Salvina Crt Apt 4 - Il-kenn Ta' Zeppi Triq L- Indipendenza|||||m|5
+0, Simar Heights, Maisonette 2, TRIQ WIED IS-SIMAR, QALA|x||1|Simar Heights, Maisonette 2 TRIQ WIED IS-SIMAR|||||m|5
+0, Ta' Kassja Apts Blk A Apt 32, Triq It- Tletin Ta' Ottubru 1948, Qala|x||1|Ta' Kassja Apts Blk A Apt 32 Triq It- Tletin Ta' Ottubru 1948|QLA1247||||m|5
+0, Village Point Blk B Flat 8, TRIQ DUN GUZEPP VELLA, QALA|x||1|Village Point Blk B Flat 8 TRIQ DUN GUZEPP VELLA|||||m|5
+00, Dar Ta' Zeppi (Red), TRIQ IT- TMIENJA W GHOXRIN TA' APRIL, 1688, QALA|x||1|Dar Ta' Zeppi (Red) TRIQ IT- TMIENJA W GHOXRIN TA' APRIL, 1688|||||m|5
+00, Mannija Flats Flat 6, TRIQ TAS- SALIB, QALA|x||1|Mannija Flats Flat 6 TRIQ TAS- SALIB|||||m|5
+24, Triq Il- Wardija, Qala|x||1|24 Triq Il- Wardija|||||m|5
+39, Dar Ta' Zeppi (Blue), TRIQ IT- TMIENJA W GHOXRIN TA' APRIL, 1688, QALA|x||1|Dar Ta' Zeppi (Blue) 39 TRIQ IT- TMIENJA W GHOXRIN TA' APRIL, 1688|QLA 1011||||m|5
+6, Wardija Court, TRIQ TAC- CAWL, QALA|x||1|Wardija Court 6 TRIQ TAC- CAWL|QLA1010||||m|5
+78, In- Nicca, Triq Il- Belveder, Qala [Il-Qala]|x||1|In- Nicca 78 TRIQ IL- BELVEDER|QLA 1314||||m|5
+Girna Flat 1, Triq L- Isqof Mikiel Buttigieg, Qala [Il-Qala]|x||1|Girna Flat 1 TRIQ L- ISQOF MIKIEL BUTTIGIEG|||||m|5
+Girna, Flat 2, Pjazza L- Isqof Mikiel Buttigieg, Qala [Il-Qala]|x||1|Girna, Flat 2 PJAZZA L- ISQOF MIKIEL BUTTIGIEG|||||m|5

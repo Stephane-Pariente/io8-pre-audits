@@ -1,0 +1,453 @@
+@mt_gzira|35.7|14.3|mt|Gzira
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Novotel Hotel|h|4|293|44-61 Triq Sir Frederick C. Ponsonby||||||1
+Grands Suites Hotel|h|4|231|Triq Ir- Rebha|||1kq|1hq||1
+Azur Hotel|h|3|177|50 Triq Belvedere||||||1
+Bayview Hotel & Apartments|h|3|111|Triq Ix- Xatt|||1lc|1iu||1
+Verdi Hotel|h|4|106|113 Triq Ix- Xatt||||||1
+Kennedy Nova Hotel|h|4|98|116 Triq Ix- Xatt|GZR 1027|||||1
+Alavits Hotel BB|h|3|86|Triq Sir Frederick C. Ponsonby||||||1
+Boem Hotel|h|3|82|Boem Hotel 61 TRIQ SIR WILLIAM REID||||||1
+115 The Strand Hotel & Suites|h|3|56|Triq Ix- Xatt|gzr 1027||1lk|1j3||1
+Blubay Hotel|h|3|53|Triq Sir Frederick C. Ponsonby||||||1
+Fleet Hostel|ah||41|143 Triq Il-Flotta||||||2
+Elise Hostel|ah||33|60 58 Triq Manoel De Vilhena||||||2
+Strand Suites Hotel (B&B)|h|3|31|45, 46 44 Triq Belvedere||||||1
+Cast Hostel|ah||27|Triq Moroni||||||2
+Urban Isle|mh||25|311 Triq D'argens|||1l1|1hl||3
+Stuart Rooms Guest House|mh||20|11/12 Triq Sir Patrick Stuart||||||3
+Isabella Guesthouse|mh||17|17 15 Triq Gerry Zammit||||||3
+Tritoni|mh||17|101 Triq Manoel De Vilhena|||1h6|1kx||3
+Urban Rooms Hostel|ah||15|50 Triq Henry F. Bouverie||||||2
+The Black Onyx|mh||14|354/356 Triq D'argens||||||3
+The Urban Suites Guest House|mh||14|38 37 Triq Sir Patrick Stuart||||||3
+D Suites Guesthouse|mh||12|27 Triq Nazju Ellul||||||3
+Lokali Rooms Guest House|mh||11|82 Triq Tas- Sliema||||||3
+Vela Blu Guest House|mh||10|73 Triq Sir Frederick C. Ponsonby||||||3
+Island Guest House|mh||9|47a & 47b Triq Sir Charles Cameron||||||3
+Walters Hostel|ah||7|Triq Manoel De Vilhena||||||2
+Alavits Hotel by ST Hotels|h||||||1la|1im|o
+Euro Guest House|mh|||Triq Sir Frederick Ponsonby 6|||1la|1io|o
+Regional Hotel|h||||||1kv|1hj|o
+Verdi Gzira Promenade|h|||The Strand 113|GZR 1028||1ln|1j5|o
+00, Alba Buildings, Apartment 5, TRIQ SIR WILLIAM REID, GZIRA|x||4|Alba Buildings, Apartment 5 TRIQ SIR WILLIAM REID|||||m|4
+36, Trafalgar Building 6, TRIQ SAN ALBERT, GZIRA|x||4|Trafalgar Building 6 36 TRIQ SAN ALBERT|||||m|4
+76, Meridian Court Apt 1, TRIQ REGGIE MILLER, GZIRA|x||4|Meridian Court Apt 1 76 TRIQ REGGIE MILLER|GZR1542||||m|4
+76, Meridian Court, Flat 2, Triq Reggie Miller, Gzira|x||4|76, Meridian Court, Flat 2 TRIQ REGGIE MILLER|||||m|4
+8, Flat 1, Triq Tas- Sliema, Gzira|x||4|8, Flat 1 TRIQ TAS- SLIEMA|||||m|4
+86, Mariott Court Flat 5, TRIQ REGGIE MILLER, GZIRA|x||4|Mariott Court Flat 5 86 TRIQ REGGIE MILLER|GZR 1543||||m|4
+Flat 2, 8, Triq Tas- Sliema, Gzira|x||4|Flat 2 8 TRIQ TAS- SLIEMA|||||m|4
+Flat 4, 8, Triq Tas- Sliema, Gzira|x||4|Flat 4 8 TRIQ TAS- SLIEMA|||||m|4
+0, Alba Bldgs Flat 7, TRIQ SIR WILLIAM REID, GZIRA|x||3|Alba Bldgs Flat 7 TRIQ SIR WILLIAM REID|||||m|4
+0, De Vilhena Apts Apt 14, TRIQ MANOEL DE VILHENA, GZIRA|x||3|De Vilhena Apts Apt 14 TRIQ MANOEL DE VILHENA|||||m|4
+0, Flat 207 The Cube Apartments, TRIQ LUQA BRIFFA, GZIRA|x||3|Flat 207 The Cube Apartments TRIQ LUQA BRIFFA|GZR1506||||m|4
+0, Memories Apt 1, TRIQ LUQA BRIFFA, GZIRA|x||3|Memories Apt 1 TRIQ LUQA BRIFFA|||||m|4
+0, Memories Apt 2, TRIQ LUQA BRIFFA, GZIRA|x||3|Memories Apt 2 TRIQ LUQA BRIFFA|||||m|4
+0, Memories Apt 3, TRIQ LUQA BRIFFA, GZIRA|x||3|Memories Apt 3 TRIQ LUQA BRIFFA|||||m|4
+0, Memories Apt 4, TRIQ LUQA BRIFFA, GZIRA|x||3|Memories Apt 4 TRIQ LUQA BRIFFA|||||m|4
+0, PAnorama Court Apt 3, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||3|PAnorama Court Apt 3 TRIQ SIR FREDERICK C. PONSONBY|GZR 1075||||m|4
+0, Panorama Crt Flat 7, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||3|Panorama Crt Flat 7 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+0, Rassac Apt 1B, TRIQ NAZJU ELLUL, GZIRA|x||3|Rassac Apt 1B TRIQ NAZJU ELLUL|||||m|4
+0, Savoy Gardens Blk B Flat B 16, TRIQ LUQA BRIFFA, GZIRA|x||3|Savoy Gardens Blk B Flat B 16 TRIQ LUQA BRIFFA|||||m|4
+0, Shore Bridge Flat 4, TRIQ SIR WILLIAM REID, GZIRA|x||3|Shore Bridge Flat 4 TRIQ SIR WILLIAM REID|||||m|4
+0, St. Pauls Court Flat 3, TRIQ MATTEW PULIS, GZIRA|x||3|St. Pauls Court Flat 3 TRIQ MATTEW PULIS|||||m|4
+00, 31/32, Apt 1, TRIQ SIR PATRICK STUART, GZIRA|x||3|31/32, Apt 1 TRIQ SIR PATRICK STUART|||||m|4
+00, 6/7 Flat 2, Triq L- Immakulata Kuncizzjoni, Gzira [Il-Gżira]|x||3|6/7 Flat 2 TRIQ L- IMMAKULATA KUNCIZZJONI|||||m|4
+00, 6/7 Flat 3, Triq L- Immakulata Kuncizzjoni, Gzira [Il-Gżira]|x||3|6/7 Flat 3 TRIQ L- IMMAKULATA KUNCIZZJONI|||||m|4
+00, 6/7 Flat 4, Triq L- Immakulata Kuncizzjoni, Gzira [Il-Gżira]|x||3|6/7 Flat 4 TRIQ L- IMMAKULATA KUNCIZZJONI|||||m|4
+00, Danel Court Flt 1, TRIQ REGGIE MILLER, GZIRA|x||3|Danel Court Flt 1 TRIQ REGGIE MILLER|||||m|4
+00, Danel Court Flt 2, TRIQ REGGIE MILLER, GZIRA|x||3|Danel Court Flt 2 TRIQ REGGIE MILLER|||||m|4
+00, Danel Crt Fl 4, TRIQ REGGIE MILLER, GZIRA|x||3|Danel Crt Fl 4 TRIQ REGGIE MILLER|||||m|4
+00, Danel Crt Flt 3, TRIQ REGGIE MILLER, GZIRA|x||3|Danel Crt Flt 3 TRIQ REGGIE MILLER|||||m|4
+00, Five woods Apt 6, TRIQ SAN GORG, GZIRA|x||3|Five woods Apt 6 TRIQ SAN GORG|||||m|4
+00, Marshall Crt Blk D Apt 59, Triq Ir- Rebha, Gzira|x||3|Marshall Crt Blk D Apt 59 Triq Ir- Rebha|||||m|4
+00, Saint  Anthony Flat 4, TRIQ SIR PATRICK STUART, GZIRA|x||3|Saint  Anthony Flat 4 TRIQ SIR PATRICK STUART|||||m|4
+00, Saint Anthony Flat 1, TRIQ SIR PATRICK STUART, GZIRA|x||3|Saint Anthony Flat 1 TRIQ SIR PATRICK STUART|||||m|4
+00, Saint Anthony Flat 2, TRIQ SIR PATRICK STUART, GZIRA|x||3|Saint Anthony Flat 2 TRIQ SIR PATRICK STUART|||||m|4
+00, Saint Anthony Flat 3, TRIQ SIR PATRICK STUART, GZIRA|x||3|Saint Anthony Flat 3 TRIQ SIR PATRICK STUART|||||m|4
+10, Birmingham Flats, Flat 4, TRIQ IL- MADONNA TAL-GEBLA, GZIRA|x||3|Birmingham Flats, Flat 4 10 TRIQ IL- MADONNA TAL-GEBLA|GZR 1111||||m|4
+10, Birmingham Flats, Flat 9, TRIQ IL- MADONNA TAL-GEBLA, GZIRA|x||3|Birmingham Flats, Flat 9 10 TRIQ IL- MADONNA TAL-GEBLA|GZR 1567||||m|4
+10, Zira, Triq Il- Gzira, Gzira|x||3|Zira 10 Triq Il- Gzira|GZR 1312||||m|4
+11, Flat 5, Woods Apartment, TRIQ SAN GORG, GZIRA|x||3|Flat 5, Woods Apartment 11 TRIQ SAN GORG|GZR 1336||||m|4
+112, Flat 5, Platinium Mansions, TRIQ NAZJU ELLUL, GZIRA|x||3|Flat 5, Platinium Mansions 112 TRIQ NAZJU ELLUL|GZR 1626||||m|4
+114, Apt 8971, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8971 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8972, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8972 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8973, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8973 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8974, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8974 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8975, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8975 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8976, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8976 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8977, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8977 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8978, TRIQ CARLO MANCHE', GZIRA|x||3|Apt 8978 114 TRIQ CARLO MANCHE'|||||m|4
+160, Pepprina Flat 7, TRIQ IL- FLOTTA, GZIRA|x||3|Pepprina Flat 7 160 TRIQ IL- FLOTTA|gzr 1130||||m|4
+2, Fleur De Mai Flat 2, TRIQ LUQA BRIFFA, GZIRA|x||3|Fleur De Mai Flat 2 2 TRIQ LUQA BRIFFA|||||m|4
+232, D'Aniens Court Apt 9, TRIQ SAN ALBERT, GZIRA|x||3|D'Aniens Court Apt 9 232 TRIQ SAN ALBERT|GZR1150||||m|4
+25, St.Joseph, Apt 1, Triq Sir Hildebrand Oakes, Gzira [Il-Gżira]|x||3|St.Joseph, Apt 1 25 TRIQ SIR HILDEBRAND OAKES|||||m|4
+3, Villa Savoia Flat 9, TRIQ REGGIE MILLER, GZIRA|x||3|Villa Savoia Flat 9 3 TRIQ REGGIE MILLER|||||m|4
+30, The Orchid Apt 2, TRIQ SIR PATRICK STUART, GZIRA|x||3|The Orchid Apt 2 30 TRIQ SIR PATRICK STUART|||||m|4
+32, Triq Sir Patrick Stuart, Gzira|x||3|32 Triq Sir Patrick Stuart|GZR1051||||m|4
+40, St Theresa Flats , Flat 1, TRIQ NAZJU ELLUL, GZIRA|x||3|St Theresa Flats , Flat 1 40 TRIQ NAZJU ELLUL|||||m|4
+421, Triq D'argens, Gzira|x||3|421 Triq D'argens|GZR 1360||||m|4
+443, Flat 1 Savoy Terrace, TRIQ D'ARGENS, GZIRA|x||3|Flat 1 Savoy Terrace 443 TRIQ D'ARGENS|||||m|4
+445, Triq D'argens, Gzira|x||3|445 Triq D'argens|||||m|4
+53, Flat 4, Deep Waters, TRIQ SIR WILLIAM REID, GZIRA|x||3|Flat 4, Deep Waters 53 TRIQ SIR WILLIAM REID|GZR1037||||m|4
+53, Triq Dr Guze' Miceli, Gzira|x||3|53 Triq Dr Guze' Miceli|||||m|4
+66, Flat 8, De Vilhena Apartments, TRIQ MANOEL DE VILHENA, GZIRA|x||3|Flat 8, De Vilhena Apartments 66 TRIQ MANOEL DE VILHENA|GZR1013||||m|4
+Apt 11, 443, Triq D'argens, Gzira|x||3|apt 11 443 TRIQ D'ARGENS|||||m|4
+Apt 5, Manoel De Vilhena Apartments, 66, Triq Manoel De Vilhena, Gzira|x||3|Apt 5, Manoel De Vilhena Apartments 66 TRIQ MANOEL DE VILHENA|GZR1013||||m|4
+Apt 9, 443, Triq D'argens, Gzira|x||3|Apt 9 443 TRIQ D'ARGENS|||||m|4
+Catherine Flats, Flat 2, 119, Triq Luqa Briffa, Gzira|x||3|Catherine Flats, Flat 2 119 TRIQ LUQA BRIFFA|GZR 1505||||m|4
+Cityways, Block D, Apartment 1, 9, Triq Tas- Sliema, Gzira|x||3|Cityways, Block D, Apartment 1 9 TRIQ TAS- SLIEMA|GZR 1634||||m|4
+Cityways, Block D, Apartment 2, 9, Triq Tas- Sliema, Gzira|x||3|Cityways, Block D, Apartment 2 9 TRIQ TAS- SLIEMA|GZR 1630||||m|4
+Cityways, Block D, Apartment 3, 9, Triq Tas- Sliema, Gzira|x||3|Cityways, Block D, Apartment 3 9 TRIQ TAS- SLIEMA|GZR 1630||||m|4
+Five Woods, Apt 3, 47, Triq San Gorg, Gzira|x||3|Five Woods, Apt 3 47 TRIQ SAN GORG|||||m|4
+Isola Del Mare Flat 2, Triq Henry F. Bouverie, Gzira|x||3|Isola Del Mare Flat 2 TRIQ HENRY F. BOUVERIE|||||m|4
+Midway Crt, Blk B, Apt 12, Triq Tas- Sliema, Gzira|x||3|Midway Crt, Blk B, Apt 12 TRIQ TAS- SLIEMA|GZR 1635||||m|4
+P/H 5, 8, Triq Tas- Sliema, Gzira|x||3|P/h 5 8 Triq Tas- Sliema|||||m|4
+Park Lane Apartments, Apt 1, 51, Triq Dr Guze' Miceli, Gzira|x||3|Park Lane Apartments, Apt 1 51 Triq Dr Guze' Miceli|||||m|4
+Park Lane Apartments, Apt 2, 51, Triq Dr Guze' Miceli, Gzira|x||3|Park Lane Apartments, Apt 2 51 Triq Dr Guze' Miceli|||||m|4
+Park Lane Apartments, Apt 3, 51, Triq Dr Guze' Miceli, Gzira|x||3|Park Lane Apartments, Apt 3 51 Triq Dr Guze' Miceli|||||m|4
+Peprina Apt 1, 160, Triq Il- Flotta, Gzira|x||3|Peprina Apt 1 160 TRIQ IL- FLOTTA|||||m|4
+Peprina Apt 3, 160, Triq Il- Flotta, Gzira|x||3|Peprina Apt 3 160 TRIQ IL- FLOTTA|||||m|4
+Savoy Gardens, Blk D, Apt 16, Triq Luqa Briffa, Gzira|x||3|Savoy Gardens, Blk D, Apt 16 TRIQ LUQA BRIFFA|||||m|4
+Savoy Terrace - Blk A Fl 1, 7, Triq Sir Hildebrand Oakes, Gzira [Il-Gżira]|x||3|Savoy Terrace - BLK A FL 1 7 TRIQ SIR HILDEBRAND OAKES|GZR1510||||m|4
+Savoy Terrace, Flat 5, 443, Triq D'argens, Gzira|x||3|Savoy Terrace, Flat 5 443 TRIQ D'ARGENS|||||m|4
+Silver Spring Court, Apt 2, 135, Triq San Albert, Gzira|x||3|Silver Spring Court, Apt 2 135 TRIQ SAN ALBERT|||||m|4
+St Joseph Flat 4, 0, Triq Sir Hildebrand Oakes, Gzira|x||3|St Joseph Flat 4 TRIQ SIR HILDEBRAND OAKES|GZR1041||||m|4
+St.Rita Flats, No.4, Triq San Gorg, Gzira [Il-Gżira]|x||3|St.Rita Flats, No.4 TRIQ SAN GORG|||||m|4
+St.Rita Flats, No.5, Triq San Gorg, Gzira [Il-Gżira]|x||3|St.Rita Flats, No.5 TRIQ SAN GORG|||||m|4
+The Orchid, Flat 3, 32, Triq Sir Patrick Stuart, Gzira [Il-Gżira]|x||3|The Orchid, Flat 3 32 TRIQ SIR PATRICK STUART|||||m|4
+0, 129/130 Kingston Court Unit 6, TRIQ SIR CHARLES CAMERON, GZIRA|x||2|129/130 Kingston Court Unit 6 TRIQ SIR CHARLES CAMERON|||||m|4
+0, 179/180 Flat 9, TRIQ IX- XATT, GZIRA|x||2|179/180 Flat 9 TRIQ IX- XATT|||||m|4
+0, Family Flats Apt 4, TRIQ TAS- SLIEMA, GZIRA|x||2|Family Flats Apt 4 TRIQ TAS- SLIEMA|GZR1108||||m|4
+0, Karnak Flat 2, TRIQ SAN GORG, GZIRA|x||2|Karnak Flat 2 TRIQ SAN GORG|GZR 1338||||m|4
+0, Mayfair Court Apt 9, TRIQ SAN GORG, GZIRA|x||2|Mayfair Court Apt 9 TRIQ SAN GORG|||||m|4
+0, Memories Apt 5, TRIQ LUQA BRIFFA, GZIRA|x||2|Memories Apt 5 TRIQ LUQA BRIFFA|||||m|4
+0, Savoy Gardens Blk C Flat 2, TRIQ LUQA BRIFFA, GZIRA|x||2|Savoy Gardens Blk C Flat 2 TRIQ LUQA BRIFFA|||||m|4
+0, Stuart Mansions Apt 11, TRIQ SIR PATRICK STUART, GZIRA|x||2|Stuart Mansions Apt 11 TRIQ SIR PATRICK STUART|GZR 1071||||m|4
+00, 6/7 Flat 1, Triq L- Immakulata Kuncizzjoni, Gzira [Il-Gżira]|x||2|6/7 Flat 1 TRIQ L- IMMAKULATA KUNCIZZJONI|||||m|4
+00, 6/7 Penthouse, Triq L- Immakulata Kuncizzjoni, Gzira [Il-Gżira]|x||2|6/7 Penthouse TRIQ L- IMMAKULATA KUNCIZZJONI|||||m|4
+00, Amelia Court, Flat 9, TRIQ EDGAR BERNARD, GZIRA|x||2|Amelia Court, Flat 9 TRIQ EDGAR BERNARD|||||m|4
+00, Danel Court Grd Flr, TRIQ REGGIE MILLER, GZIRA|x||2|Danel Court Grd Flr TRIQ REGGIE MILLER|||||m|4
+00, Saint Anthony Penthouse, TRIQ SIR PATRICK STUART, GZIRA|x||2|Saint Anthony Penthouse TRIQ SIR PATRICK STUART|||||m|4
+00, Shorebridge Apt 8, TRIQ SIR WILLIAM REID, GZIRA|x||2|Shorebridge Apt 8 TRIQ SIR WILLIAM REID|||||m|4
+00, The Oaks Apt 7, TRIQ TAS- SLIEMA, GZIRA|x||2|The Oaks Apt 7 TRIQ TAS- SLIEMA|||||m|4
+00, Whitehouse Apt 31, Triq Nazju Ellul, Gzira|x||2|Whitehouse Apt 31 Triq Nazju Ellul|||||m|4
+1, Flat 2, SQAQ TALIANA, GZIRA|x||2|Flat 2 1 SQAQ TALIANA|||||m|4
+1, Superior House, Flat 9, SQAQ TALIANA, GZIRA|x||2|Superior House, Flat 9 1 SQAQ TALIANA|GZR1580||||m|4
+101, Flat 3, TRIQ SAN ALBERT, GZIRA|x||2|Flat 3 101 TRIQ SAN ALBERT|||||m|4
+103, Rohan Flat 9, TRIQ BELVEDERE, GZIRA|x||2|Rohan Flat 9 103 TRIQ BELVEDERE|GZR 1110||||m|4
+107, Cupid - Flat 1, TRIQ MANOEL DE VILHENA, GZIRA|x||2|Cupid - Flat 1 107 TRIQ MANOEL DE VILHENA|GZR1016||||m|4
+107, Flat 12, TRIQ NAZJU ELLUL, GZIRA|x||2|Flat 12 107 TRIQ NAZJU ELLUL|||||m|4
+114, Apt 8970, TRIQ CARLO MANCHE', GZIRA|x||2|Apt 8970 114 TRIQ CARLO MANCHE'|||||m|4
+114, Apt 8980, TRIQ CARLO MANCHE', GZIRA|x||2|Apt 8980 114 TRIQ CARLO MANCHE'|||||m|4
+114, Level 6, Apt 3, TRIQ IX- XATT, GZIRA|x||2|Level 6, Apt 3 114 TRIQ IX- XATT|||||m|4
+115, Apt 1, TRIQ IR- REBHA, GZIRA|x||2|Apt 1 115 TRIQ IR- REBHA|||||m|4
+115, Apt 2, TRIQ IR- REBHA, GZIRA|x||2|Apt 2 115 TRIQ IR- REBHA|||||m|4
+115, Apt 3, TRIQ IR- REBHA, GZIRA|x||2|Apt 3 115 TRIQ IR- REBHA|||||m|4
+119, Palm Court, Flat 3, TRIQ IX- XATT, GZIRA|x||2|Palm Court, Flat 3 119 TRIQ IX- XATT|||||m|4
+122, Rose Court Flat 10, Triq Il- Flotta, Gzira [Il-Gżira]|x||2|Rose Court Flat 10 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 2, TRIQ IL- FLOTTA, GZIRA|x||2|Rose Court Flat 2 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 4, TRIQ IL- FLOTTA, GZIRA|x||2|Rose Court Flat 4 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 5, TRIQ IL- FLOTTA, GZIRA|x||2|Rose Court Flat 5 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 6, TRIQ IL- FLOTTA, GZIRA|x||2|Rose Court Flat 6 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 8, TRIQ IL- FLOTTA, GZIRA|x||2|Rose Court Flat 8 122 TRIQ IL- FLOTTA|||||m|4
+122, Rose Court Flat 9, Triq Il- Flotta, Gzira [Il-Gżira]|x||2|Rose Court Flat 9 122 TRIQ IL- FLOTTA|||||m|4
+126, Apt 3, TRIQ LUQA BRIFFA, GZIRA|x||2|Apt 3 126 TRIQ LUQA BRIFFA|||||m|4
+126, Apt 4, TRIQ LUQA BRIFFA, GZIRA|x||2|Apt 4 126 TRIQ LUQA BRIFFA|||||m|4
+126, Apt 6, TRIQ LUQA BRIFFA, GZIRA|x||2|Apt 6 126 TRIQ LUQA BRIFFA|||||m|4
+155, Apt 3, TRIQ IL- FLOTTA, GZIRA|x||2|Apt 3 155 TRIQ IL- FLOTTA|GZR 1131||||m|4
+165, Apt 7851, TRIQ IX- XATT, GZIRA|x||2|Apt 7851 165 TRIQ IX- XATT|||||m|4
+165, Apt 7852, TRIQ IX- XATT, GZIRA|x||2|Apt 7852 165 TRIQ IX- XATT|||||m|4
+165, Apt 7853, TRIQ IX- XATT, GZIRA|x||2|Apt 7853 165 TRIQ IX- XATT|||||m|4
+165, Apt 7854, TRIQ IX- XATT, GZIRA|x||2|Apt 7854 165 TRIQ IX- XATT|||||m|4
+165, Apt 7855, TRIQ IX- XATT, GZIRA|x||2|Apt 7855 165 TRIQ IX- XATT|||||m|4
+168/170, Flat 5, Triq Il- Flotta, Gzira|x||2|168/170, Flat 5 TRIQ IL- FLOTTA|||||m|4
+17, Savoy Gardens BLOCK J, Flat 17, TRIQ D'ARGENS, GZIRA|x||2|Savoy Gardens BLOCK J, Flat 17 17 TRIQ D'ARGENS|GZR1362||||m|4
+179, 180 Flat 5, TRIQ IX- XATT, GZIRA|x||2|180 Flat 5 179 TRIQ IX- XATT|||||m|4
+179, 180 Flat 7, TRIQ IX- XATT, GZIRA|x||2|180 Flat 7 179 TRIQ IX- XATT|||||m|4
+179, 180 Flat 8, TRIQ IX- XATT, GZIRA|x||2|180 Flat 8 179 TRIQ IX- XATT|||||m|4
+179, 180, Flat 1, TRIQ IX- XATT, GZIRA|x||2|180, Flat 1 179 TRIQ IX- XATT|||||m|4
+179, 180, Flat 2, TRIQ IX- XATT, GZIRA|x||2|180, Flat 2 179 TRIQ IX- XATT|||||m|4
+20, Triq Sir Patrick Stuart, Gzira|x||2|20 Triq Sir Patrick Stuart|||||m|4
+204, Listz, Flat 2, TRIQ D'ARGENS, GZIRA|x||2|Listz, Flat 2 204 TRIQ D'ARGENS|||||m|4
+22, Soleil Apt 1, TRIQ IL- FLOTTA, GZIRA|x||2|Soleil Apt 1 22 TRIQ IL- FLOTTA|||||m|4
+244, Oceanic Apts Flat 4, TRIQ D'ARGENS, GZIRA|x||2|Oceanic Apts Flat 4 244 TRIQ D'ARGENS|||||m|4
+244, Oceanic Apts, Flat 1, TRIQ D'ARGENS, GZIRA|x||2|Oceanic Apts, Flat 1 244 TRIQ D'ARGENS|GZr 1367||||m|4
+244, Oceanic Apts, Flat 3, TRIQ D'ARGENS, GZIRA|x||2|Oceanic Apts, Flat 3 244 TRIQ D'ARGENS|GZR 1367||||m|4
+244, Oceanic Apts., Flat 1, TRIQ D'ARGENS, GZIRA|x||2|Oceanic Apts., Flat 1 244 TRIQ D'ARGENS|GZR1367||||m|4
+244, Quayside Residence, Apt 2, TRIQ IX- XATT, GZIRA|x||2|Quayside Residence, Apt 2 244 TRIQ IX- XATT|||||m|4
+252, Flat 1, TRIQ D'ARGENS, GZIRA|x||2|Flat 1 252 TRIQ D'ARGENS|||||m|4
+26, Irene Flt 2, Triq Belvedere, Gzira [Il-Gżira]|x||2|Irene FLT 2 26 TRIQ BELVEDERE|||||m|4
+26, Irene Flt 3, Triq Belvedere, Gzira [Il-Gżira]|x||2|Irene FLT 3 26 TRIQ BELVEDERE|||||m|4
+29, Seabreeze Flat 3, TRIQ BELVEDERE, GZIRA|x||2|Seabreeze Flat 3 29 TRIQ BELVEDERE|GZR 1116||||m|4
+29, Triq Sir Charles Cameron, Gzira|x||2|29 Triq Sir Charles Cameron|||||m|4
+32, Aurora Crt Flat 7, TRIQ IL- GZIRA, GZIRA|x||2|Aurora Crt Flat 7 32 TRIQ IL- GZIRA|||||m|4
+363, Savoy gardens, Block I, Apt 8, TRIQ D'ARGENS, GZIRA|x||2|Savoy gardens, Block I, Apt 8 363 TRIQ D'ARGENS|gzr1551||||m|4
+38, La Casita Apartments Flat 3, TRIQ MORONI, GZIRA|x||2|La Casita Apartments Flat 3 38 TRIQ MORONI|GZR1043||||m|4
+38, La Casita Apts Flat 5, TRIQ MORONI, GZIRA|x||2|La Casita Apts Flat 5 38 TRIQ MORONI|GZR 1043||||m|4
+38, La Casita Apts Flat 6, TRIQ MORONI, GZIRA|x||2|La Casita Apts Flat 6 38 TRIQ MORONI|GZR 1043||||m|4
+38, Triq Il- Flotta, Gzira [Il-Gżira]|x||2|38 Triq Il- Flotta|||||m|4
+393, Anna, TRIQ D'ARGENS, GZIRA|x||2|Anna 393 TRIQ D'ARGENS|||||m|4
+4, Triq Ix- Xatt, Gzira [Il-Gżira]|x||2|4 Triq Ix- Xatt|GZR 1024||||m|4
+40, Ward u Zahar Flat 1, TRIQ HENRY F. BOUVERIE, GZIRA|x||2|Ward u Zahar Flat 1 40 TRIQ HENRY F. BOUVERIE|GZR 1157||||m|4
+432, Flat 1, TRIQ D'ARGENS, GZIRA|x||2|Flat 1 432 TRIQ D'ARGENS|||||m|4
+45, Montaza, Apt 7, Triq L- Empire Stadium, Gzira [Il-Gżira]|x||2|Montaza, Apt 7 45 Triq l- Empire Stadium|||||m|4
+46, Alicia Flats Flat 5, TRIQ HENRY F. BOUVERIE, GZIRA|x||2|Alicia Flats Flat 5 46 TRIQ HENRY F. BOUVERIE|GZR 1220||||m|4
+467, Triq D'argens, Gzira|x||2|467 Triq D'argens|||||m|4
+47, De Vilhena Suits, Apt 3,, TRIQ MANOEL DE VILHENA, GZIRA|x||2|De Vilhena Suits, Apt 3, 47 TRIQ MANOEL DE VILHENA|GZR1012||||m|4
+47, North, Triq Carlo Manche', Gzira [Il-Gżira]|x||2|North 47 Triq Carlo Manche'|GZR 1044||||m|4
+49, Emerald Court Flat 3, TRIQ DR GUZE' MICELI, GZIRA|x||2|Emerald Court Flat 3 49 TRIQ DR GUZE' MICELI|||||m|4
+50, Nicole Apt 3, TRIQ IL- FLOTTA, GZIRA|x||2|Nicole Apt 3 50 TRIQ IL- FLOTTA|GZR 1132||||m|4
+52, Piccadilly Blk A Apt 3, TRIQ EDGAR BERNARD, GZIRA|x||2|Piccadilly Blk A Apt 3 52 TRIQ EDGAR BERNARD|||||m|4
+52, Triq Emanuele Giordano, Gzira|x||2|52 Triq Emanuele Giordano|||||m|4
+59, Flat 3, TRIQ SIR WILLIAM REID, GZIRA|x||2|Flat 3 59 TRIQ SIR WILLIAM REID|GZR1037||||m|4
+63, Flat 2, TRIQ MANOEL DE VILHENA, GZIRA|x||2|Flat 2 63 TRIQ MANOEL DE VILHENA|||||m|4
+66, Apt 7, TRIQ EDGAR BERNARD, GZIRA|x||2|Apt 7 66 TRIQ EDGAR BERNARD|||||m|4
+66, Apt 8, TRIQ EDGAR BERNARD, GZIRA|x||2|Apt 8 66 TRIQ EDGAR BERNARD|||||m|4
+66, Penthouse 13, TRIQ EDGAR BERNARD, GZIRA|x||2|Penthouse 13 66 TRIQ EDGAR BERNARD|GZR1702||||m|4
+84, Triq Il- Flotta, Gzira|x||2|84 Triq Il- Flotta|GZR 1132||||m|4
+93, Los Angeles, Triq Tas- Sliema, Gzira|x||2|Los Angeles 93 Triq Tas- Sliema|GZR 1635||||m|4
+94, Flat 5, TRIQ SAN ALBERT, GZIRA|x||2|Flat 5 94 TRIQ SAN ALBERT|||||m|4
+94, Flat 6, TRIQ SAN ALBERT, GZIRA|x||2|Flat 6 94 TRIQ SAN ALBERT|GZR 1154||||m|4
+Anthony Flats Flat 1, Triq Luqa Briffa, Gzira|x||2|Anthony Flats Flat 1 TRIQ LUQA BRIFFA|GZR1508||||m|4
+Apt 1, 12, Triq Il- Flotta, Gzira|x||2|Apt 1 12 TRIQ IL- FLOTTA|||||m|4
+Apt 1, 126, Triq Luqa Briffa, Gzira|x||2|Apt 1 126 TRIQ LUQA BRIFFA|||||m|4
+Apt 18, 101, Triq Ix- Xatt, Gzira [Il-Gżira]|x||2|Apt 18 101 TRIQ IX- XATT|GZR 1029||||m|4
+Apt 2, 126, Triq Luqa Briffa, Gzira|x||2|Apt 2 126 TRIQ LUQA BRIFFA|||||m|4
+Apt 2, 268, Triq Ix- Xatt, Gzira|x||2|Apt 2 268 TRIQ IX- XATT|||||m|4
+Apt 3, 14, Triq Nazju Ellul, Gzira|x||2|Apt 3 14 TRIQ NAZJU ELLUL|||||m|4
+Apt 3, 26, Triq Sir Frederick C. Ponsonby, Gzira|x||2|Apt 3 26 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+Apt 7, 57, Triq San Albert, Gzira [Il-Gżira]|x||2|Apt 7 57 TRIQ SAN ALBERT|||||m|4
+Callus Court, Flat 1, Triq Sir Frederick C. Ponsonby, Gzira [Il-Gżira]|x||2|Callus Court, Flat 1 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+Cityway, Apt 601, Triq Il- Madonna Tal-Gebla, Gzira|x||2|Cityway, Apt 601 TRIQ IL- MADONNA TAL-GEBLA|||||m|4
+Cityway, Blk A, Apt 204, 39, Triq Il- Madonna Tal-Gebla, Gzira [Il-Gżira]|x||2|Cityway, Blk A, Apt 204 39 TRIQ IL- MADONNA TAL-GEBLA|||||m|4
+Dorantes, Apt 1, 431, Triq D'argens, Gzira [Il-Gżira]|x||2|Dorantes, Apt 1 431 TRIQ D'ARGENS|GZR1360||||m|4
+Eddie's Flats, Flat 2, Triq Il- Gzira, Gzira|x||2|Eddie's Flats, Flat 2 TRIQ IL- GZIRA|||||m|4
+Elizabeth Court Flat 1, 0, Triq San Albert, Gzira|x||2|Elizabeth Court Flat 1 TRIQ SAN ALBERT|||||m|4
+Flat 2, 432, Triq D'argens, Gzira|x||2|Flat 2 432 TRIQ D'ARGENS|||||m|4
+Flat 3, 350, Triq D'argens, Gzira|x||2|Flat 3 350 TRIQ D'ARGENS|||||m|4
+Flat 3, 432, Triq D'argens, Gzira|x||2|Flat 3 432 TRIQ D'ARGENS|||||m|4
+Flat 4, 432, Triq D'argens, Gzira|x||2|Flat 4 432 TRIQ D'ARGENS|||||m|4
+Homway Apartment 2, 66, Triq Edgar Bernard, Gzira [Il-Gżira]|x||2|Homway apartment 2 66 TRIQ EDGAR BERNARD|||||m|4
+King's Cross Apt 9, Triq San Gorg, Gzira|x||2|King's Cross Apt 9 TRIQ SAN GORG|||||m|4
+Kings Cross, Apt 5, Triq San Gorg, Gzira [Il-Gżira]|x||2|Kings Cross, Apt 5 TRIQ SAN GORG|||||m|4
+Maisonette 2 Coltana, 160, Triq Il- Flotta, Gzira [Il-Gżira]|x||2|Maisonette 2 Coltana 160 TRIQ IL- FLOTTA|GZR 1130||||m|4
+Mayflower Apartments, Apt 6, 61, Triq Belvedere, Gzira [Il-Gżira]|x||2|Mayflower Apartments, Apt 6 61 TRIQ BELVEDERE|GZR 1115||||m|4
+Midway Court Block B, 10, Triq Tas- Sliema, Gzira|x||2|Midway Court Block B 10 TRIQ TAS- SLIEMA|GZR 1635||||m|4
+Midway, Blk B, Flat 20, 20, Triq Tas- Sliema, Gzira|x||2|Midway, Blk B, Flat 20 20 TRIQ TAS- SLIEMA|||||m|4
+Palma Court, Apt 1, 199, Triq Ix- Xatt, Gzira [Il-Gżira]|x||2|Palma Court, Apt 1 199 TRIQ IX- XATT|||||m|4
+Pemberley Court, Flat 10, 20, Triq Ir- Rebha, Gzira|x||2|Pemberley Court, Flat 10 20 TRIQ IR- REBHA|||||m|4
+Penthouse 5, 432, Triq D'argens, Gzira|x||2|Penthouse 5 432 TRIQ D'ARGENS|||||m|4
+Pilgrim's Rest, Apartment 4, 91, Triq Sir William Reid, Gzira|x||2|Pilgrim's Rest, Apartment 4 91 TRIQ SIR WILLIAM REID|||||m|4
+Rose Court Flat 7, 122, Triq Il- Flotta, Gzira|x||2|Rose Court Flat 7 122 TRIQ IL- FLOTTA|||||m|4
+Skye Apartments, Flat 3B, Triq D'argens, Gzira|x||2|Skye Apartments, Flat 3B TRIQ D'ARGENS|||||m|4
+South, Flat 4, 47, Triq Carlo Manche', Gzira|x||2|South, Flat 4 47 TRIQ CARLO MANCHE'|||||m|4
+South, Flat 5, 47, Triq Carlo Manche', Gzira|x||2|South, Flat 5 47 TRIQ CARLO MANCHE'|||||m|4
+The Strand, Floor 7, Apt 5, 114, Triq Henry F. Bouverie, Gzira|x||2|The Strand, Floor 7, Apt 5 114 TRIQ HENRY F. BOUVERIE|||||m|4
+Warda, 27, Triq Tas- Sliema, Gzira|x||2|Warda 27 TRIQ TAS- SLIEMA|||||m|4
+Zodiac Flats, Apt A1, 63, Triq Ir- Rebha, Gzira|x||2|Zodiac Flats, Apt A1 63 TRIQ IR- REBHA|||||m|4
+0, 129/130 Kingston Court Unit 5, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|129/130 Kingston Court Unit 5 TRIQ SIR CHARLES CAMERON|||||m|4
+0, 129/130 Kingston Crt Unit 4, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|129/130 Kingston Crt Unit 4 TRIQ SIR CHARLES CAMERON|||||m|4
+0, 42b, TRIQ CARLO MANCHE', GZIRA|x||1|42b TRIQ CARLO MANCHE'|GZR 1047||||m|4
+0, Isola Del Mar Flat 9, TRIQ HENRY F. BOUVERIE, GZIRA|x||1|Isola Del Mar Flat 9 TRIQ HENRY F. BOUVERIE|||||m|4
+0, Noah Apartments, Apt 1, Triq Manoel De Vilhena, Gzira [Il-Gżira]|x||1|Noah Apartments, Apt 1 Triq Manoel De Vilhena|GZR1000||||m|4
+0, Ponsonby Court, Apt 7, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Ponsonby Court, Apt 7 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+0, Savoy Gardens Blk J Flat 4, TRIQ D'ARGENS, GZIRA|x||1|Savoy Gardens Blk J Flat 4 TRIQ D'ARGENS|||||m|4
+0, Savoy Gardens, Block 1, Apt 13, TRIQ D'ARGENS, GZIRA|x||1|Savoy Gardens, Block 1, Apt 13 TRIQ D'ARGENS|||||m|4
+0, St. Helena Flats Flat 4, Triq Tal- Kubrit, Gzira|x||1|St. Helena Flats Flat 4 Triq Tal- Kubrit|||||m|4
+0, The Abode Apt 3, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|The Abode Apt 3 TRIQ SIR CHARLES CAMERON|||||m|4
+0, Tom's Court Apt 21, Sqaq Taliana, Gzira|x||1|Tom's Court Apt 21 Sqaq Taliana|||||m|4
+0, Toms Court Apt 12, SQAQ TALIANA, GZIRA|x||1|Toms Court Apt 12 SQAQ TALIANA|GZR 1581||||m|4
+0, White House Apt 31, TRIQ NAZJU ELLUL, GZIRA|x||1|White House Apt 31 TRIQ NAZJU ELLUL|||||m|4
+00, 156/6 Island View Apts, TRIQ IX- XATT, GZIRA|x||1|156/6 Island View Apts TRIQ IX- XATT|||||m|4
+00, April Marie Flat 1, TRIQ MANOEL DE VILHENA, GZIRA|x||1|April Marie Flat 1 TRIQ MANOEL DE VILHENA|||||m|4
+00, Kings Cross, Apt 13, TRIQ SAN GORG, GZIRA|x||1|Kings Cross, Apt 13 TRIQ SAN GORG|||||m|4
+101, Ben, Apt 3, TRIQ IL- FLOTTA, GZIRA|x||1|Ben, Apt 3 101 TRIQ IL- FLOTTA|||||m|4
+103, Triq Sir William Reid, Gzira|x||1|103 Triq Sir William Reid|GZR1035||||m|4
+104, Flat 4, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Flat 4 104 TRIQ SIR FREDERICK C. PONSONBY|Gzr1072||||m|4
+11, Flat 4, TRIQ MORONI, GZIRA|x||1|Flat 4 11 TRIQ MORONI|||||m|4
+113, Flat 3, TRIQ SIR WILLIAM REID, GZIRA|x||1|Flat 3 113 TRIQ SIR WILLIAM REID|GZR 1033||||m|4
+114, Apt 8979, TRIQ CARLO MANCHE', GZIRA|x||1|Apt 8979 114 TRIQ CARLO MANCHE'|||||m|4
+114, Triq Moroni, Gzira|x||1|114 Triq Moroni|||||m|4
+129, 130 Unit 1 Kingston court, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|130 Unit 1 Kingston court 129 TRIQ SIR CHARLES CAMERON|||||m|4
+129, 130 Unit 2 Kingston Court, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|130 Unit 2 Kingston Court 129 TRIQ SIR CHARLES CAMERON|||||m|4
+129, 130 Unit 3 Kingston Court, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|130 Unit 3 Kingston Court 129 TRIQ SIR CHARLES CAMERON|||||m|4
+129, Flat 4, TRIQ SAN ALBERT, GZIRA|x||1|Flat 4 129 TRIQ SAN ALBERT|||||m|4
+132, Apt 1, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 1 132 TRIQ SIR CHARLES CAMERON|||||m|4
+132, Apt 2, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 2 132 TRIQ SIR CHARLES CAMERON|||||m|4
+132, Apt 3, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 3 132 TRIQ SIR CHARLES CAMERON|||||m|4
+132, Apt 4, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 4 132 TRIQ SIR CHARLES CAMERON|||||m|4
+132, Apt 5, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 5 132 TRIQ SIR CHARLES CAMERON|||||m|4
+132, Morrison Court Apt 1, (Yoko(, TRIQ SAN ALBERT, GZIRA|x||1|Morrison Court Apt 1, (Yoko( 132 TRIQ SAN ALBERT|GZR1024||||m|4
+132, Morrison Court Apt 3, (Taylor), TRIQ SAN ALBERT, GZIRA|x||1|Morrison Court Apt 3, (Taylor) 132 TRIQ SAN ALBERT|GZR1024||||m|4
+132, Morrison Court Apt 4, (Maggie), TRIQ SAN ALBERT, GZIRA|x||1|Morrison Court Apt 4, (Maggie) 132 TRIQ SAN ALBERT|GZR1024||||m|4
+132, Morrison Court Apt 5, (Michelle), TRIQ SAN ALBERT, GZIRA|x||1|Morrison Court Apt 5, (Michelle) 132 TRIQ SAN ALBERT|GZR1024||||m|4
+132, Morrison Court, Apt 2 (Gloria), TRIQ SAN ALBERT, GZIRA|x||1|Morrison Court, Apt 2 (Gloria) 132 TRIQ SAN ALBERT|GZR1024||||m|4
+132, P/h, Triq Sir Charles Cameron, Gzira|x||1|P/h 132 Triq Sir Charles Cameron|||||m|4
+137, Triq Sir William Reid, Gzira|x||1|137 Triq Sir William Reid|||||m|4
+138, Apt 6, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 6 138 TRIQ MANOEL DE VILHENA|||||m|4
+142, Triq Carlo Manche', Gzira [Il-Gżira]|x||1|142 Triq Carlo Manche'|GZr1041||||m|4
+149A Kp Flats Flat 1, Triq San Albert, Gzira|x||1|149A KP Flats Flat 1 TRIQ SAN ALBERT|||||m|4
+160, Pepprina Flats, Flat 12, TRIQ IL- FLOTTA, GZIRA|x||1|Pepprina Flats, Flat 12 160 TRIQ IL- FLOTTA|||||m|4
+164, Apartment 3, TRIQ CARLO MANCHE', GZIRA|x||1|Apartment 3 164 TRIQ CARLO MANCHE'|||||m|4
+168/170, Flat 1, Triq Il- Flotta, Gzira|x||1|168/170, Flat 1 TRIQ IL- FLOTTA|||||m|4
+168/170, Flat 2, Triq Il- Flotta, Gzira|x||1|168/170, Flat 2 TRIQ IL- FLOTTA|||||m|4
+168/170, Flat 3, Triq Il- Flotta, Gzira|x||1|168/170, Flat 3 TRIQ IL- FLOTTA|||||m|4
+168/170, Flat 4, Triq Il- Flotta, Gzira|x||1|168/170, Flat 4 TRIQ IL- FLOTTA|||||m|4
+17, Apartment B, TRIQ DR GUZE' MICELI, GZIRA|x||1|Apartment B 17 TRIQ DR GUZE' MICELI|||||m|4
+17, The Valley block A Apt 6, TRIQ DR GUZE' MICELI, GZIRA|x||1|The Valley block A Apt 6 17 TRIQ DR GUZE' MICELI|||||m|4
+173, Apartment 1, TRIQ SAN ALBERT, GZIRA|x||1|Apartment 1 173 TRIQ SAN ALBERT|gzr1362||||m|4
+173, Flat 2, TRIQ SAN ALBERT, GZIRA|x||1|Flat 2 173 TRIQ SAN ALBERT|gzr1362||||m|4
+173, Flat 3, TRIQ SAN ALBERT, GZIRA|x||1|Flat 3 173 TRIQ SAN ALBERT|gzr1362||||m|4
+187, Flat 3, TRIQ IX- XATT, GZIRA|x||1|Flat 3 187 TRIQ IX- XATT|||||m|4
+187, Flat 5, TRIQ IX- XATT, GZIRA|x||1|Flat 5 187 TRIQ IX- XATT|||||m|4
+190, Apt 1, TRIQ NAZJU ELLUL, GZIRA|x||1|Apt 1 190 TRIQ NAZJU ELLUL|||||m|4
+190, Apt 3, TRIQ NAZJU ELLUL, GZIRA|x||1|Apt 3 190 TRIQ NAZJU ELLUL|||||m|4
+2, Flat 5, TRIQ IR- REBHA, GZIRA|x||1|Flat 5 2 TRIQ IR- REBHA|||||m|4
+206, Flat 4, TRIQ IX- XATT, GZIRA|x||1|Flat 4 206 TRIQ IX- XATT|||||m|4
+21, Flat 1, Triq Nazju Ellul, Gzira [Il-Gżira]|x||1|Flat 1 21 TRIQ NAZJU ELLUL|||||m|4
+21, Flat 2, Triq Nazju Ellul, Gzira [Il-Gżira]|x||1|Flat 2 21 TRIQ NAZJU ELLUL|||||m|4
+21, Flat 3, Triq Nazju Ellul, Gzira [Il-Gżira]|x||1|Flat 3 21 TRIQ NAZJU ELLUL|||||m|4
+21, Flat 4, Triq Nazju Ellul, Gzira [Il-Gżira]|x||1|Flat 4 21 TRIQ NAZJU ELLUL|||||m|4
+24, Block A, Apartment 1, TRIQ IL- GNIEN, GZIRA|x||1|Block A, Apartment 1 24 TRIQ IL- GNIEN|||||m|4
+249, Flat 5, TRIQ SAN ALBERT, GZIRA|x||1|Flat 5 249 TRIQ SAN ALBERT|||||m|4
+25, Residenza Teatru, Flat 6, TRIQ SIR PATRICK STUART, GZIRA|x||1|Residenza Teatru, Flat 6 25 TRIQ SIR PATRICK STUART|GZR 1051||||m|4
+259, Flat 4, Triq D'argens, Gzira|x||1|Flat 4 259 Triq D'argens|GZR1366||||m|4
+27, Apt 1, TRIQ NAZJU ELLUL, GZIRA|x||1|Apt 1 27 TRIQ NAZJU ELLUL|||||m|4
+27, Apt 2, TRIQ NAZJU ELLUL, GZIRA|x||1|Apt 2 27 TRIQ NAZJU ELLUL|||||m|4
+27, Apt 3, TRIQ NAZJU ELLUL, GZIRA|x||1|Apt 3 27 TRIQ NAZJU ELLUL|||||m|4
+301, Apartment 7, TRIQ D'ARGENS, GZIRA|x||1|Apartment 7 301 TRIQ D'ARGENS|GZR1364||||m|4
+301, Flat 1, TRIQ D'ARGENS, GZIRA|x||1|Flat 1 301 TRIQ D'ARGENS|GZR 1364||||m|4
+316, Penthouse, TRIQ D'ARGENS, GZIRA|x||1|Penthouse 316 TRIQ D'ARGENS|||||m|4
+32, Aurora Crt Flat 2, TRIQ IL- GZIRA, GZIRA|x||1|Aurora Crt Flat 2 32 TRIQ IL- GZIRA|||||m|4
+32, Aurora Crt Flat 4, TRIQ IL- GZIRA, GZIRA|x||1|Aurora Crt Flat 4 32 TRIQ IL- GZIRA|||||m|4
+32, Aurora Crt Flat 6, TRIQ IL- GZIRA, GZIRA|x||1|Aurora Crt Flat 6 32 TRIQ IL- GZIRA|||||m|4
+32, Flat 1, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Flat 1 32 Triq Sir Frederick C. Ponsonby|GZR 1073||||m|4
+32, Flat 2, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Flat 2 32 TRIQ SIR FREDERICK C. PONSONBY|gzr 1073||||m|4
+32, Flat 3, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Flat 3 32 TRIQ SIR FREDERICK C. PONSONBY|GZR 1073||||m|4
+33, Apartments 5, TRIQ BELVEDERE, GZIRA|x||1|Apartments 5 33 TRIQ BELVEDERE|GZR 1150||||m|4
+33, Apt 6, TRIQ BELVEDERE, GZIRA|x||1|Apt 6 33 TRIQ BELVEDERE|GZR1117||||m|4
+350, Flat 4, TRIQ D'ARGENS, GZIRA|x||1|Flat 4 350 TRIQ D'ARGENS|||||m|4
+351, Apartment 1, Skye Cats Apartments, TRIQ D'ARGENS, GZIRA|x||1|Apartment 1, Skye Cats Apartments 351 TRIQ D'ARGENS|GZR1362||||m|4
+370, The Penthouse, TRIQ D'ARGENS, GZIRA|x||1|The Penthouse 370 TRIQ D'ARGENS|||||m|4
+370, The Rue Flat 3, TRIQ D'ARGENS, GZIRA|x||1|The Rue Flat 3 370 TRIQ D'ARGENS|||||m|4
+39, Flat 1, TRIQ SIR WILLIAM REID, GZIRA|x||1|Flat 1 39 TRIQ SIR WILLIAM REID|||||m|4
+39, Flat 2, TRIQ SIR WILLIAM REID, GZIRA|x||1|Flat 2 39 TRIQ SIR WILLIAM REID|||||m|4
+39, Flat 3, TRIQ SIR WILLIAM REID, GZIRA|x||1|Flat 3 39 TRIQ SIR WILLIAM REID|||||m|4
+39, Flat 4, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Flat 4 39 TRIQ SIR FREDERICK C. PONSONBY|GZR1075||||m|4
+39, Luna, Apt 1, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Luna, Apt 1 39 TRIQ SIR FREDERICK C. PONSONBY|GZR 1075||||m|4
+39, Penthouse, TRIQ SIR WILLIAM REID, GZIRA|x||1|Penthouse 39 TRIQ SIR WILLIAM REID|||||m|4
+404, Flat 2, TRIQ D'ARGENS, GZIRA|x||1|Flat 2 404 TRIQ D'ARGENS|||||m|4
+404, Flat 4, TRIQ D'ARGENS, GZIRA|x||1|Flat 4 404 TRIQ D'ARGENS|||||m|4
+404, Flat 6, TRIQ D'ARGENS, GZIRA|x||1|Flat 6 404 TRIQ D'ARGENS|||||m|4
+41, Ground Floor, TRIQ SIR WILLIAM REID, GZIRA|x||1|Ground Floor 41 TRIQ SIR WILLIAM REID|||||m|4
+42, Apt 1, Carlo Manche, GZIRA|x||1|Apt 1 42 Carlo Manche|GZR1047||||m|4
+42, Flat 1, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Flat 1 42 TRIQ MANOEL DE VILHENA|||||m|4
+42, Flat 2, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Flat 2 42 TRIQ MANOEL DE VILHENA|||||m|4
+42, Flat 3, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Flat 3 42 TRIQ MANOEL DE VILHENA|||||m|4
+439, Flat 6, TRIQ D'ARGENS, GZIRA|x||1|Flat 6 439 TRIQ D'ARGENS|||||m|4
+5, Emma Apartment 1, TRIQ CARLO MANCHE', GZIRA|x||1|Emma Apartment 1 5 TRIQ CARLO MANCHE'|GZR1047||||m|4
+5, Emma Flats, Flat 2, TRIQ CARLO MANCHE', GZIRA|x||1|Emma Flats, Flat 2 5 TRIQ CARLO MANCHE'|||||m|4
+55, Triq Sir Patrick Stuart, Gzira|x||1|55 Triq Sir Patrick Stuart|GZR 1050||||m|4
+61, Flat 1, TRIQ CARLO MANCHE', GZIRA|x||1|Flat 1 61 TRIQ CARLO MANCHE'|||||m|4
+61, Flat 2, TRIQ CARLO MANCHE', GZIRA|x||1|Flat 2 61 TRIQ CARLO MANCHE'|||||m|4
+61, Flat 3, TRIQ CARLO MANCHE', GZIRA|x||1|Flat 3 61 TRIQ CARLO MANCHE'|GZR1042||||m|4
+61, Flat 4, TRIQ CARLO MANCHE', GZIRA|x||1|Flat 4 61 TRIQ CARLO MANCHE'|GZR1042||||m|4
+61, Flat 5, TRIQ CARLO MANCHE', GZIRA|x||1|Flat 5 61 TRIQ CARLO MANCHE'|GZR1042||||m|4
+62, Apt 1, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 1 62 TRIQ MANOEL DE VILHENA|||||m|4
+62, Apt 2, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 2 62 TRIQ MANOEL DE VILHENA|||||m|4
+62, Apt 3, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 3 62 TRIQ MANOEL DE VILHENA|||||m|4
+62, Apt 4, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 4 62 TRIQ MANOEL DE VILHENA|||||m|4
+62, Apt 5, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 5 62 TRIQ MANOEL DE VILHENA|||||m|4
+62, Apt 6, TRIQ MANOEL DE VILHENA, GZIRA|x||1|Apt 6 62 TRIQ MANOEL DE VILHENA|||||m|4
+64, Triq Il- Flotta, Gzira|x||1|64 Triq Il- Flotta|||||m|4
+71, Flat 4, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Flat 4 71 TRIQ SIR CHARLES CAMERON|||||m|4
+76, The Isle Apt 2, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|The Isle Apt 2 76 TRIQ SIR CHARLES CAMERON|GZR1060||||m|4
+76, Triq San Albert, Gzira|x||1|76 Triq San Albert|||||m|4
+8, Wayside Flat 1, TRIQ SIR PATRICK STUART, GZIRA|x||1|Wayside Flat 1 8 TRIQ SIR PATRICK STUART|gzr1044||||m|4
+81, Apt 2, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 2 81 TRIQ SIR CHARLES CAMERON|||||m|4
+81, Apt 3, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 3 81 TRIQ SIR CHARLES CAMERON|||||m|4
+81, Apt 4, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 4 81 TRIQ SIR CHARLES CAMERON|||||m|4
+81, Apt 5, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 5 81 TRIQ SIR CHARLES CAMERON|||||m|4
+81, Apt 6, TRIQ SIR CHARLES CAMERON, GZIRA|x||1|Apt 6 81 TRIQ SIR CHARLES CAMERON|||||m|4
+81, Juliet Apt 2, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Juliet Apt 2 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+81, Juliet Apt 3, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Juliet Apt 3 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+81, Juliet Apt 4, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Juliet Apt 4 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+81, Maria Apt 1, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Maria Apt 1 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+81, Maria Apt 5, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Maria Apt 5 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+81, Maria Apt 6, TRIQ SIR FREDERICK C. PONSONBY, GZIRA|x||1|Maria Apt 6 81 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+82, Triq Sir Charles Cameron, Gzira|x||1|82 Triq Sir Charles Cameron|||||m|4
+86, Flat No 3, TRIQ BELVEDERE, GZIRA|x||1|Flat No 3 86 TRIQ BELVEDERE|GZR1114||||m|4
+87, Flat 4, Triq Belvedere, Gzira [Il-Gżira]|x||1|Flat 4 87 TRIQ BELVEDERE|||||m|4
+87, Triq Il- Flotta, Gzira|x||1|87 Triq Il- Flotta|Gzr 0001||||m|4
+89, Apartment 5, TRIQ IL- FLOTTA, GZIRA|x||1|Apartment 5 89 TRIQ IL- FLOTTA|Gzr 0001||||m|4
+89, Apt 6, TRIQ IL- FLOTTA, GZIRA|x||1|Apt 6 89 TRIQ IL- FLOTTA|Gzr 0001||||m|4
+89, Triq Carlo Manche', Gzira|x||1|89 Triq Carlo Manche'|||||m|4
+91, Pilgrim's Rest, Apartment 3, TRIQ SIR WILLIAM REID, GZIRA|x||1|Pilgrim's Rest, Apartment 3 91 TRIQ SIR WILLIAM REID|||||m|4
+Apartment 10, 135, Triq Ix- Xatt, Gzira|x||1|Apartment 10 135 TRIQ IX- XATT|||||m|4
+Apt 1, 26, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Apt 1 26 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+Apt 2, 134, Triq Sir Charles Cameron, Gzira [Il-Gżira]|x||1|Apt 2 134 TRIQ SIR CHARLES CAMERON|||||m|4
+Apt 2, 190, Triq Nazju Ellul, Gzira|x||1|Apt 2 190 TRIQ NAZJU ELLUL|||||m|4
+Apt 2, 26, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Apt 2 26 TRIQ SIR FREDERICK C. PONSONBY|||||m|4
+Apt 2, 94, Triq Manoel De Vilhena, Gzira|x||1|Apt 2 94 TRIQ MANOEL DE VILHENA|||||m|4
+Apt 3, 134, Triq Sir Charles Cameron, Gzira [Il-Gżira]|x||1|Apt 3 134 TRIQ SIR CHARLES CAMERON|||||m|4
+Apt 3, 206, Triq Ix- Xatt, Gzira|x||1|Apt 3 206 TRIQ IX- XATT|||||m|4
+Apt 5, 126, Triq Luqa Briffa, Gzira|x||1|Apt 5 126 TRIQ LUQA BRIFFA|||||m|4
+Aurora Crt, Flat 8, Triq Il- Gzira, Gzira|x||1|Aurora Crt, Flat 8 TRIQ IL- GZIRA|||||m|4
+Delphi Flat 2, Triq Carlo Manche', Gzira|x||1|Delphi Flat 2 TRIQ CARLO MANCHE'|||||m|4
+Fairview Flats, Flat 5, Triq Sir Charles Cameron, Gzira|x||1|Fairview Flats, Flat 5 TRIQ SIR CHARLES CAMERON|||||m|4
+Flat 1, 201, Triq Ix- Xatt, Gzira|x||1|Flat 1 201 TRIQ IX- XATT|||||m|4
+Flat 1, 259, Triq D'argens, Gzira|x||1|Flat 1 259 TRIQ D'ARGENS|||||m|4
+Flat 1, 366, Triq D'argens, Gzira|x||1|Flat 1 366 TRIQ D'ARGENS|||||m|4
+Flat 2, 201, Triq Ix- Xatt, Gzira|x||1|Flat 2 201 TRIQ IX- XATT|||||m|4
+Flat 2, 206, Triq Ix- Xatt, Gzira|x||1|Flat 2 206 TRIQ IX- XATT|||||m|4
+Flat 2, 259, Triq D'argens, Gzira|x||1|Flat 2 259 TRIQ D'ARGENS|||||m|4
+Flat 2, 366, Triq D'argens, Gzira|x||1|Flat 2 366 TRIQ D'ARGENS|||||m|4
+Flat 3, 201, Triq Ix- Xatt, Gzira|x||1|Flat 3 201 TRIQ IX- XATT|||||m|4
+Flat 4, 201, Triq Ix- Xatt, Gzira|x||1|Flat 4 201 TRIQ IX- XATT|||||m|4
+Flat 4, 32, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Flat 4 32 TRIQ SIR FREDERICK C. PONSONBY|GZR 1073||||m|4
+Flat 5, 101, Triq San Albert, Gzira|x||1|Flat 5 101 TRIQ SAN ALBERT|||||m|4
+Flat 5, 147, Triq San Albert, Gzira|x||1|Flat 5 147 TRIQ SAN ALBERT|||||m|4
+Flat 5, 201, Triq Ix- Xatt, Gzira|x||1|Flat 5 201 TRIQ IX- XATT|||||m|4
+Flat 5, 259, Triq D'argens, Gzira|x||1|Flat 5 259 TRIQ D'ARGENS|||||m|4
+Flat 5, 32, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Flat 5 32 Triq Sir Frederick C. Ponsonby|gzr 1073||||m|4
+Flat 6, 32, Triq Sir Frederick C. Ponsonby, Gzira|x||1|Flat 6 32 TRIQ SIR FREDERICK C. PONSONBY|gzr 1073||||m|4
+Midway Court, Blk B, Apt 6, 6, Triq Tas- Sliema, Gzira|x||1|Midway Court, Blk B, Apt 6 6 TRIQ TAS- SLIEMA|||||m|4
+Misfits Apt 3, Triq Manoel De Vilhena, Gzira|x||1|Misfits Apt 3 TRIQ MANOEL DE VILHENA|||||m|4
+Misfits, Apt 2, Triq Manoel De Vilhena, Gzira [Il-Gżira]|x||1|Misfits, Apt 2 TRIQ MANOEL DE VILHENA|||||m|4
+Pemberley Court, Apt 9, 20, Triq Ir- Rebha, Gzira|x||1|Pemberley Court, Apt 9 20 TRIQ IR- REBHA|||||m|4
+Penthouse,, 33, Triq Carlo Manche', Gzira|x||1|Penthouse, 33 TRIQ CARLO MANCHE'|||||m|4
+Poppy, 35, Triq Carlo Manche', Gzira|x||1|Poppy 35 TRIQ CARLO MANCHE'|||||m|4
+Savoy Gardens J 14, Triq D'argens, Gzira|x||1|Savoy Gardens J 14 TRIQ D'ARGENS|||||m|4
+St.Joseph, Apt 3, 25, Triq Sir Hildebrand Oakes, Gzira [Il-Gżira]|x||1|St.Joseph, Apt 3 25 TRIQ SIR HILDEBRAND OAKES|||||m|4
+Stella Apts Apt 3, 0, Triq Belvedere, Gzira|x||1|Stella Apts Apt 3 Triq Belvedere|||||m|4
+Stella Maisonette, 108, Triq Il- Flotta, Gzira|x||1|Stella Maisonette 108 TRIQ IL- FLOTTA|||||m|4
+The Cube, 4, Triq L- Imsida, Gzira|x||1|The Cube 4 TRIQ L- IMSIDA|||||m|4
+The Cube, 5, Triq L- Imsida, Gzira|x||1|The Cube 5 TRIQ L- IMSIDA|||||m|4
+The Cube, 6, Triq L- Imsida, Gzira|x||1|The Cube 6 TRIQ L- IMSIDA|||||m|4
+The Cube, Apt 1, 1, Triq L- Imsida, Gzira|x||1|The Cube, Apt 1 1 TRIQ L- IMSIDA|||||m|4
+The Cube, Apt 2, 1, Triq L- Imsida, Gzira|x||1|The Cube, Apt 2 1 TRIQ L- IMSIDA|||||m|4
+The Cube, Apt 3, 1, Triq L- Imsida, Gzira|x||1|The Cube, Apt 3 1 TRIQ L- IMSIDA|||||m|4
+The Rue, Flat 1, 370, Triq D'argens, Gzira [Il-Gżira]|x||1|The Rue, Flat 1 370 TRIQ D'ARGENS|||||m|4
+The Rue, Flat 2, 370, Triq D'argens, Gzira [Il-Gżira]|x||1|The Rue, Flat 2 370 TRIQ D'ARGENS|||||m|4
+The Valley Block B No. 2, Triq Dr Guze' Miceli, Gzira|x||1|The Valley Block B No. 2 TRIQ DR GUZE' MICELI|||||m|4
+The Valley, Block A, Flat 14, Triq Dr Guze' Miceli, Gzira [Il-Gżira]|x||1|The Valley, block A, Flat 14 TRIQ DR GUZE' MICELI|||||m|4
+Tom's Court Apt 22 Level 4, 0, Triq San Albert, Gzira|x||1|Tom's Court Apt 22 Level 4 TRIQ SAN ALBERT|||||m|4
+Tom's Court, Flat 16, 16, Sqaq Taliana, Gzira|x||1|Tom's Court, Flat 16 16 SQAQ TALIANA|gzr1401||||m|4
+Tulip Court, Flat 12, 108, Triq Il- Flotta, Gzira|x||1|Tulip Court, Flat 12 108 TRIQ IL- FLOTTA|||||m|4
+Tulip Court, Flat 6, 108, Triq Il- Flotta, Gzira|x||1|Tulip Court, Flat 6 108 TRIQ IL- FLOTTA|||||m|4
+Tulip Court, Flat 8, 108, Triq Il- Flotta, Gzira|x||1|Tulip Court, Flat 8 108 TRIQ IL- FLOTTA|||||m|4
+Tulip Crt,  Flat 7, 108, Triq Il- Flotta, Gzira [Il-Gżira]|x||1|Tulip Crt,  Flat 7 108 TRIQ IL- FLOTTA|||||m|4
+Tulip Crt, Flat 10, 108, Triq Il- Flotta, Gzira [Il-Gżira]|x||1|Tulip Crt, Flat 10 108 TRIQ IL- FLOTTA|||||m|4
+Tulip Crt, Flat 9, 108, Triq Il- Flotta, Gzira [Il-Gżira]|x||1|Tulip Crt, Flat 9 108 TRIQ IL- FLOTTA|||||m|4
+Wayside Flat 5, 8, Triq Sir Patrick Stuart, Gzira|x||1|Wayside Flat 5 8 TRIQ SIR PATRICK STUART|GZR1052||||m|4
+Woodside Flat 10, 108, Triq Nazju Ellul, Gzira|x||1|Woodside Flat 10 108 TRIQ NAZJU ELLUL|||||m|4
+Zaren U Katerin, Flat 5, 26, Triq Carlo Manche', Gzira [Il-Gżira]|x||1|Zaren u Katerin, Flat 5 26 TRIQ CARLO MANCHE'|GZR 1049||||m|4
+00, Flat 2 Elizabeth court, TRIQ SAN ALBERT, GZIRA|x|||Flat 2 Elizabeth court TRIQ SAN ALBERT|||||m|4
+Blubay Appartments|ap||||||1lj|1ih|mo
+Hôtel (nom non renseigné)|h||||||1kw|1i3|mo
+QLiving Apartment Suites|ap||||||1kr|1hi|mo
+Valhalla Suites|ap||||||1ll|1hw|mo

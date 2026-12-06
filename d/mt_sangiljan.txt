@@ -1,0 +1,825 @@
+@mt_sangiljan|35.8|14.3|mt|San Giljan
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Hotel Intercontinental Malta|h|5|451|Triq Il- Bajja||||||1
+Hilton Malta|h|5|413|Vjal Portomaso|STJ 4012||xx|1hs|o
+Hard Rock Hotel|h|5|397|Ix-xatt Ta' San Gorg||||||1
+Marriot Hotel & Spa|h|5|301|39 Triq Il- Kbira|STJ 1017|||||1
+Corinthia Hotel St. George's Bay Malta|h|5|250|Triq Il- Bajja|STJ 3301|||||1
+Radisson Blu Resort St. Julian's|h|5|243|Ix-xatt Ta' San Gorg||||||1
+Verdi St George's Bay Marina|h|4|200|Ix-xatt Ta' San Gorg||||||1
+Voco Hotel|h|4|168|Eden Place TRIQ IL- BAJJA||||||1
+H Hotel|h|4|161|Triq Santu Wistin||||||1
+Hyatt Regency Hotel|h|5|151|Triq Santu Wistin||||||1
+Hyatt Centric|h|4|150|Triq Santu Wistin||||||1
+Me By Melia Hotel|h|5|140|Triq San Gorg||||||1
+Holiday Inn Express (Bed & Breakfast)|h|3|118|Triq Santu Wistin||||||1
+Mercure Hotel St. Julians|h|4|113|Triq Il- Qaliet||||||1
+AC Hotel by Marriot|h|4|106|Sqaq Lourdes||||||1
+Be hotel|h|4|100|Triq Santu Wistin|stj 3311|||||1
+Vita Hotel & Rooftop|h|3|88|VITA Hotel & Rooftop 146 TRIQ SAN GORG||||||1
+Dean Hamlet Aparthotel|h|3|87|Triq Luigi Apap|STJ 3223|||||1
+St. Julian's Bay Hotel|h|3|84|51 Triq Censu Tabone|STJ 1217|||||1
+ME Malta|h|5|83|Triq Sant' Andrija|STJ 3202||y2|1gj|o
+Noru Hotel|h|4|83|Triq Elija Zammit||||||1
+Argento Hotel|h|4|73|Triq Il- Qaliet|STJ 3255||xi|1go||1
+Beach Garden Hotel|h|3|73|Triq Il- Bajja|||yr|1g9||1
+Onyx (Bed & Breakfast)|h|3|72|Triq Ross||||||1
+Hotel Juliani|h|4|65|Triq San Gorg|STJ 3208||x6|1gp||1
+The Londoner Hotel|h|3|63|138 Triq San Gorg||||||1
+Luxfair Spinola Hotel|h|3|50|Triq Il- Qaliet|stj 3240|||||1
+Zyra Hotel|h|3|49|Triq San Gorg||||||1
+Quadro|h|3|46|Triq Il- Qaliet|||xk|1go||1
+Ivy Hotel|h|3|39|Triq Luigi Apap||||||1
+Antoniel Suites (B&B)|h|3|38|Triq Luigi Apap||||||1
+Allegro Hotel (Bed & B'Fast)|h|3|32|9 Triq Ross|STJ 3241|||||1
+Holm Guest House|mh||29|Sqaq Fabri||||||3
+Meridian Suites|mh||25|3 Triq Il- Mensija||||||3
+The G Hotel by JL|h|3|25|52 Triq San Gorg||||||1
+Cosmos Hotel A+|h|5|24|Triq Francis Zammit||||||1
+Loft 23 Guest House|mh||23|13 Triq Il- Qalb Imqaddsa||||||3
+Balcony Hotel|h|3|19|14/15 Triq Luigi Apap||||||1
+Follow the Sun Hostel|ah||19|Telghet San Giljan|||va|1hp||2
+Hotel Levante (B&B)|h|3|19|Triq Sant'andrija, Triq Gdida Fi||||||1
+Spinola Stays Guest House|mh||18|15 Triq Lapsi||||||3
+Marco Polo Hostel|ah||17|Triq Ross|||xp|1gw||2
+The Joe Residence / Bayswater Guest House|mh||17|Triq Francis Zammit||||||3
+Eldoris Boutique Living Guest House|mh||16|Triq Lapsi||||||3
+Magister Academy Hostel|ah||16|Triq Il-Mensija||||||2
+Magnolia Guest House|mh||16|Triq Ross|STJ 3240|||||3
+J'Me Boutiqe Guest House|mh||14|43 Triq Birkirkara||||||3
+Jules Suites Guest House|mh||14|Triq Sant'andrija, Triq Gdida Fi||||||3
+The Three Doors|mh||13|14-16, The Three Doors TRIQ IL- MENSIJA||||||3
+La Bella|mh||12|93 Triq Il- Mensija||||||3
+1-Two-3 Guest House|mh||11|123 Triq Il- Kbira||||||3
+Casa Travi Boutique|mh||11|Triq L- Imrabat||||||3
+Central Suites Hostel|ah||11|157 Triq Il- Qalb Imqaddsa||||||2
+Palazzo Seraphim|mh||8|Palazzo Seraphim 16 TRIQ IL- KARMNU||||||3
+The Bear and Ween Guesthouse|mh||8|108 107 Triq Lapsi||||||3
+The Rose Hostel|ah||5|129 Triq Il- Kbira||||||2
+The Stonehouse|mh||5|6 Triq Lapsi||||||3
+The Windmill|ah||5|Windmill Hostel 12 TRIQ DUN GUZEPP XERRI||||||2
+Hostel Malti|ah||4|109 Telghet Birkirkara||||||2
+123 Main Street Boutique Hotel|h|||Triq il-Kbira 123|STJ 1011||wz|1gz|o
+ASTE Hotel|h|||Triq il-Wilġa|STJ3123||ya|1gy|o
+Corinthia (Saint George's Bay)|h|5||Ix-Xatt ta' San Ġorġ|STJ 3301||zr|1gx|o
+Dean Hamlet Hotel|h|3|||||xg|1gl|o
+Holiday Inn Express|h||||||yg|1g9|o
+Hyatt Centric Malta|h|4||Triq Santu Wistin|SWQ3312||ya|1fw|o
+Hyatt Regency Malta|h|5|||||yi|1fx|o
+InterContinental|h|||Triq San Ġorġ|STJ 3310||yc|1g9|o
+Luma Residence|h|||Triq il-Wilġa 60|STJ3117||y9|1ha|o
+Malta Marriott Hotel & Spa|h|5||Main Street 39|STJ 1017||vo|1hm|o
+Marina Hotel Corinthia Beach Resort|h||||||zf|1gn|o
+Mercure Hotel|h|||Triq Il-Qaliet|STJ 3257||xk|1gr|o
+Onyx Hotel|h|||Triq Ross 3|STJ 3246||xq|1h6|o
+Osprey House|mh|||Triq G henin 45|||zx|1df|o
+Radisson Blu|h|5|||||103|1gz|o
+Saint Julians Bay Hotel|h||||||vy|1ho|o
+Seven Apartments|h|||Triq San Gorg|STJ3200||yd|1gk|o
+Sogdiana|mh||||||xp|1go|o
+The District Hotel|h|||Triq Santu Wistin|||y8|1fx|o
+The Residence Saint Julians|h|||Triq Luigi Apap|STJ3325||xj|1gj|o
+The Residence St. Julians|h|2||Triq Luigi Apap|STJ 3325|||||1
+Valentina Hotel|h|||Triq Dobbie|STJ 3070||y2|1h5|o
+Carob, Triq Ivo Muscat Azzopardi, San Giljan|x||6|Carob TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+Medvista Blk B Flat 10, Triq San Mark, San Giljan [San Ġiljan]|x||6|Medvista Blk B Flat 10 TRIQ SAN MARK|||||m|4
+Massabielle, 77, Sqaq Lourdes, San Giljan [San Ġiljan]|x||5|Massabielle 77 SQAQ LOURDES|||||m|4
+0, Medvista Apts Blk B Flat 8, TRIQ SAN MARK, TRIQ GDIDA FI, SAN GILJAN|x||4|Medvista Apts Blk B Flat 8 TRIQ SAN MARK, TRIQ GDIDA FI|stj 1290||||m|4
+0, St. Julians Crt Blk A Level 3 Apt 10, TRIQ BIRKIRKARA, SAN GILJAN|x||4|St. Julians Crt Blk A Level 3 Apt 10 TRIQ BIRKIRKARA|||||m|4
+0, The Cloisters Blk A Flat 2, TRIQ IS- SORIJIET, SAN GILJAN|x||4|The Cloisters Blk A Flat 2 TRIQ IS- SORIJIET|||||m|4
+00, Podium Apartment Block D M 4 Ground Floor, TRIQ SAN MARK, SAN GILJAN|x||4|Podium Apartment Block D M 4 Ground Floor TRIQ SAN MARK|||||m|4
+00, St.Julian's Court, Block 5, Apt 33, TRIQ IS- SUR FONS, SAN GILJAN|x||4|St.Julian's Court, Block 5, Apt 33 TRIQ IS- SUR FONS|||||m|4
+21, Triq Censu Tabone, San Giljan|x||4|21 Triq Censu Tabone|||||m|4
+40, Triq Gorg Borg Olivier, San Giljan|x||4|40 Triq Gorg Borg Olivier|||||m|4
+51, Highgate Apt 10, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 10 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 3, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 3 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 4, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 4 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 5, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 5 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 6, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 6 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 7, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 7 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 8, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 8 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+51, Highgate Apt 9, TRIQ CENSU TABONE, SAN GILJAN|x||4|Highgate Apt 9 51 TRIQ CENSU TABONE|STJ 1217||||m|4
+53, Santa Maria, Telghet Birkirkara, San Giljan [San Ġiljan]|x||4|Santa Maria 53 TELGHET BIRKIRKARA|||||m|4
+6, Villa Ixoria, TRIQ IL- FRAXXNU, SAN GILJAN|x||4|Villa Ixoria 6 TRIQ IL- FRAXXNU|||||m|4
+High Gate Apartments Flat 2, 51, Triq Censu Tabone, San Giljan|x||4|High gate apartments Flat 2 51 TRIQ CENSU TABONE|||||m|4
+Highgate Apartments, Flat 1, 48, Triq Censu Tabone, San Giljan|x||4|Highgate Apartments, Flat 1 48 TRIQ CENSU TABONE|||||m|4
+Massabielle, 79, Sqaq Lourdes, San Giljan [San Ġiljan]|x||4|Massabielle 79 SQAQ LOURDES|||||m|4
+Nina Margaret Flt 3, Triq Il- Qaliet, San Giljan [San Ġiljan]|x||4|Nina Margaret Flt 3 TRIQ IL- QALIET|||||m|4
+Richmond Park Flat 5, Triq Il- Kbira, San Giljan|x||4|Richmond Park flat 5 TRIQ IL- KBIRA|||||m|4
+St.Julian's Court, Apt 38D, 11, Triq Is- Sur Fons, San Giljan [San Ġiljan]|x||4|St.Julian's Court, Apt 38D 11 TRIQ IS- SUR FONS|||||m|4
+0, Apartment 1201, Block 12, Pendergardens,, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||3|Apartment 1201, Block 12, Pendergardens, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|STJ1121||||m|4
+0, Bay Steps Mansions Flat 5 Blk A, TRIQ ALFRED GAUCI, SAN GILJAN|x||3|Bay Steps Mansions Flat 5 Blk A TRIQ ALFRED GAUCI|||||m|4
+0, Block A1 Flat 6- Marble Arch Residences, TRIQ LAPSI, SAN GILJAN|x||3|Block A1 Flat 6- Marble Arch Residences TRIQ LAPSI|STJ1010||||m|4
+0, Calm Waters, B11, TRIQ DUN ANTON DEBONO, SAN GILJAN|x||3|Calm Waters, B11 TRIQ DUN ANTON DEBONO|||||m|4
+0, Clearwater Apt 4, TRIQ IL- KARMNU, SAN GILJAN|x||3|Clearwater Apt 4 TRIQ IL- KARMNU|||||m|4
+0, Clearwater Apts Flat 7, TRIQ IL- KARMNU, SAN GILJAN|x||3|Clearwater Apts Flat 7 TRIQ IL- KARMNU|||||m|4
+0, Clearwater Flat 1, TRIQ IL- KARMNU, SAN GILJAN|x||3|Clearwater Flat 1 TRIQ IL- KARMNU|||||m|4
+0, Clearwater Flat 2, TRIQ IL- KARMNU, SAN GILJAN|x||3|Clearwater Flat 2 TRIQ IL- KARMNU|||||m|4
+0, Clearwaters Flat 5, TRIQ IL- KARMNU, SAN GILJAN|x||3|Clearwaters Flat 5 TRIQ IL- KARMNU|||||m|4
+0, Cloister Blk A Flat 7, TRIQ IS- SORIJIET, SAN GILJAN|x||3|Cloister Blk A Flat 7 TRIQ IS- SORIJIET|STJ 1060||||m|4
+0, Dukkara Flat 5, TRIQ IL- QALIET, SAN GILJAN|x||3|Dukkara Flat 5 TRIQ IL- QALIET|||||m|4
+0, Esmeralda Court Flat 5, TRIQ BIRKIRKARA, SAN GILJAN|x||3|Esmeralda Court Flat 5 TRIQ BIRKIRKARA|STJ 1302||||m|4
+0, Forrest Court Flat 13, TRIQ IL- MENSIJA, SAN GILJAN|x||3|Forrest Court Flat 13 TRIQ IL- MENSIJA|STJ1962||||m|4
+0, Haven Lodge Flat 2, TRIQ LUIGI APAP, SAN GILJAN|x||3|Haven Lodge Flat 2 TRIQ LUIGI APAP|||||m|4
+0, Lowndes Park Blk C Apt 4, TRIQ ALFRED GAUCI, SAN GILJAN|x||3|Lowndes Park Blk C Apt 4 TRIQ ALFRED GAUCI|||||m|4
+0, Maisonette Clearwaters, TRIQ IL- KARMNU, SAN GILJAN|x||3|Maisonette Clearwaters TRIQ IL- KARMNU|||||m|4
+0, Marble Arch Residence Blk A1 Apt 8, TRIQ LAPSI, SAN GILJAN|x||3|Marble Arch Residence Blk A1 Apt 8 TRIQ LAPSI|||||m|4
+0, Marble Arch Residence Blk C1 Flat 5, TRIQ IL- KARMNU, SAN GILJAN|x||3|Marble Arch Residence Blk C1 Flat 5 TRIQ IL- KARMNU|||||m|4
+0, Marble Arch Residence, Block A, Flat 2, TRIQ LAPSI, SAN GILJAN|x||3|Marble Arch Residence, Block A, Flat 2 TRIQ LAPSI|STJ1261||||m|4
+0, Marble Arch Residence, Block C1, Flat 3A, TRIQ IL- KARMNU, SAN GILJAN|x||3|Marble Arch Residence, Block C1, Flat 3A TRIQ IL- KARMNU|STJ1100||||m|4
+0, Marble Arch Residence, Block C1, Flat 9A, TRIQ IL- KARMNU, SAN GILJAN|x||3|Marble Arch Residence, Block C1, Flat 9A TRIQ IL- KARMNU|STJ1100||||m|4
+0, Marble Arch Residence, Maisonette 1, Block B, TRIQ LAPSI, SAN GILJAN|x||3|Marble Arch Residence, Maisonette 1, Block B TRIQ LAPSI|STJ1261||||m|4
+0, Mercury Towers Apt 2301, Triq San Gorg, San Giljan [San Ġiljan]|x||3|Mercury Towers Apt 2301 TRIQ SAN GORG|||||m|4
+0, Mirax Court Flat 3 Block A, TRIQ SIR JOSEPH CARBONE, SAN GILJAN|x||3|Mirax Court Flat 3 Block A TRIQ SIR JOSEPH CARBONE|STJ 1322||||m|4
+0, Seaview Towers Flat 11, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Seaview Towers Flat 11 TRIQ GORG BORG OLIVIER|||||m|4
+0, St. Julians Court Blk B Flat 13, TRIQ IS- SUR FONS, SAN GILJAN|x||3|St. Julians Court Blk B Flat 13 TRIQ IS- SUR FONS|||||m|4
+0, The Apex Apt 10, TRIQ DIODORUS SICULUS, SAN GILJAN|x||3|The Apex Apt 10 TRIQ DIODORUS SICULUS|||||m|4
+0, The Cloisters Apt 11 Blk B, TRIQ BONAVITA, SAN GILJAN|x||3|The Cloisters Apt 11 Blk B TRIQ BONAVITA|||||m|4
+0, The Cloisters Blk B Apt B13, TRIQ BONAVITA, SAN GILJAN|x||3|The Cloisters Blk B Apt B13 TRIQ BONAVITA|||||m|4
+0, The Cloisters Blk B Apt B14, TRIQ BONAVITA, SAN GILJAN|x||3|The Cloisters Blk B Apt B14 TRIQ BONAVITA|||||m|4
+0, The Cloisters Blk B Apt B17, TRIQ BONAVITA, SAN GILJAN|x||3|The Cloisters Blk B Apt B17 TRIQ BONAVITA|||||m|4
+0, The Cloisters Blk B Apt B8, TRIQ BONAVITA, SAN GILJAN|x||3|The Cloisters Blk B Apt B8 TRIQ BONAVITA|||||m|4
+0, The Fixes Flat 2B, TRIQ PATRICK BRYDONE, SAN GILJAN|x||3|The Fixes Flat 2B TRIQ PATRICK BRYDONE|||||m|4
+0, The ROCK Apt 3, TRIQ CLAIRE E. ENGEL, SAN GILJAN|x||3|The ROCK Apt 3 TRIQ CLAIRE E. ENGEL|STJ1817||||m|4
+0, Valley View Blk C Flat 20, Triq Sir Joseph Carbone, San Giljan|x||3|Valley View Blk C Flat 20 Triq Sir Joseph Carbone|||||m|4
+0, Valley View Block B Apt 13, TRIQ SIR JOSEPH CARBONE, SAN GILJAN|x||3|Valley View Block B Apt 13 TRIQ SIR JOSEPH CARBONE|Stj 1322||||m|4
+00, Apt 7 Morina Crt, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Apt 7 Morina Crt TRIQ GORG BORG OLIVIER|||||m|4
+00, Apt 9 Morina Crt, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Apt 9 Morina Crt TRIQ GORG BORG OLIVIER|||||m|4
+00, Borg Flats, Flat 5, TRIQ BONAVITA, SAN GILJAN|x||3|Borg Flats, Flat 5 TRIQ BONAVITA|||||m|4
+00, Flat 1, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 1, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Flat 2, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 2, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Flat 3, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 3, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Flat 4, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 4, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Flat 5, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 5, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Flat 6, Block A, San Giljan Court, Triq Lapsi, San Giljan|x||3|Flat 6, Block A, San Giljan Court Triq Lapsi|||||m|4
+00, Hill Mansions FLT 8, BLK B, TELGHET BIRKIRKARA, SAN GILJAN|x||3|Hill Mansions FLT 8, BLK B TELGHET BIRKIRKARA|||||m|4
+00, Morina Crt Flt 3, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Morina Crt Flt 3 TRIQ GORG BORG OLIVIER|||||m|4
+00, Offshore Suites, Apt 45, TRIQ SANTU WISTIN, SAN GILJAN|x||3|Offshore Suites, Apt 45 TRIQ SANTU WISTIN|||||m|4
+00, Park Towers, Regent Park, Flat 9, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Park Towers, Regent Park, Flat 9 TRIQ GORG BORG OLIVIER|||||m|4
+00, Paxton Court, Apt 12, TRIQ IL- MENSIJA, SAN GILJAN|x||3|Paxton Court, Apt 12 TRIQ IL- MENSIJA|||||m|4
+00, Pender Gardens, Block 10, Lvl 2, Apt 1021, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||3|Pender Gardens, Block 10, Lvl 2, Apt 1021 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+00, Pender Gardens, Block 14, Flat 1464, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||3|Pender Gardens, Block 14, Flat 1464 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+00, San Salvatore Apartments Flat 7, TRIQ ALFRED GAUCI, SAN GILJAN|x||3|San Salvatore Apartments Flat 7 TRIQ ALFRED GAUCI|||||m|4
+00, Shamrock Court, Flat 4, Triq Il- Karmnu, San Giljan [San Ġiljan]|x||3|Shamrock Court, Flat 4 TRIQ IL- KARMNU|||||m|4
+00, St Julian's Crt, Blk C, Flt 28, TRIQ IS- SUR FONS, SAN GILJAN|x||3|St Julian's Crt, Blk C, Flt 28 TRIQ IS- SUR FONS|||||m|4
+00, The Fives Apt A7, TRIQ PATRICK BRYDONE, SAN GILJAN|x||3|The Fives Apt A7 TRIQ PATRICK BRYDONE|||||m|4
+00, Victoria Flat 10, TELGHET SAN GILJAN, SAN GILJAN|x||3|Victoria Flat 10 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 4, TELGHET SAN GILJAN, SAN GILJAN|x||3|Victoria Flat 4 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 7, TELGHET SAN GILJAN, SAN GILJAN|x||3|Victoria Flat 7 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flt 1, TELGHET SAN GILJAN, SAN GILJAN|x||3|Victoria Flt 1 TELGHET SAN GILJAN|||||m|4
+00, Villa 2, TRIQ IVO MUSCAT AZZOPARDI, SAN GILJAN|x||3|Villa 2 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+00, Villa 3, TRIQ IVO MUSCAT AZZOPARDI, SAN GILJAN|x||3|Villa 3 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+1, Mazaron, TRIQ SAN GORG, SAN GILJAN|x||3|Mazaron 1 TRIQ SAN GORG|||||m|4
+1, Triq Sant'elija, San Giljan|x||3|1 Triq Sant'elija|||||m|4
+102, Triq Lapsi, San Giljan|x||3|102 Triq Lapsi|||||m|4
+11, St Julian's Court, Flat 45, Triq Is- Sur Fons, San Giljan|x||3|11, St Julian's Court, Flat 45 TRIQ IS- SUR FONS|||||m|4
+11, St.Julian's Court, Flat 40 D, TRIQ IS- SUR FONS, SAN GILJAN|x||3|St.Julian's Court, Flat 40 D 11 TRIQ IS- SUR FONS|||||m|4
+12, Flat 5, TRIQ FORREST, SAN GILJAN|x||3|Flat 5 12 TRIQ FORREST|||||m|4
+134, Viewpoint Apts, Block D,, TRIQ ANDRE' MAUROIS, SAN GILJAN|x||3|Viewpoint Apts, Block D, 134 TRIQ ANDRE' MAUROIS|||||m|4
+15, Flat 8, TRIQ FORREST, SAN GILJAN|x||3|Flat 8 15 TRIQ FORREST|||||m|4
+15, Summer Heights Apt 9, TRIQ FORREST, SAN GILJAN|x||3|Summer Heights Apt 9 15 TRIQ FORREST|||||m|4
+179, Apt 402, Balluta View Mansions, TRIQ BIRKIRKARA, SAN GILJAN|x||3|Apt 402, Balluta View Mansions 179 TRIQ BIRKIRKARA|STJ 1308||||m|4
+188, Balluta Harbour, Apt 2007, Triq Birkirkara, San Giljan [San Ġiljan]|x||3|Balluta Harbour, Apt 2007 188 TRIQ BIRKIRKARA|||||m|4
+2, Mazaron, TRIQ SAN GORG, SAN GILJAN|x||3|Mazaron 2 TRIQ SAN GORG|||||m|4
+20, Cloister Walks No 2, TRIQ IL- KARMNU, SAN GILJAN|x||3|Cloister Walks No 2 20 TRIQ IL- KARMNU|||||m|4
+204, Sydney House, Telghet Birkirkara, San Giljan [San Ġiljan]|x||3|Sydney House 204 TELGHET BIRKIRKARA|||||m|4
+21, Decal Mansions, Apartment 5, SQAQ IS- SIGRA, SAN GILJAN|x||3|Decal Mansions, Apartment 5 21 SQAQ IS- SIGRA|STJ1700||||m|4
+22, Balluta Heights Flat 1, TRIQ IS- SORIJIET, SAN GILJAN|x||3|Balluta Heights Flat 1 22 TRIQ IS- SORIJIET|||||m|4
+24, The Gardens, TRIQ IZ- ZEBBUG, SAN GILJAN|x||3|The Gardens 24 TRIQ IZ- ZEBBUG|STJ 1950||||m|4
+3, Mazaron, TRIQ SAN GORG, SAN GILJAN|x||3|Mazaron 3 TRIQ SAN GORG|||||m|4
+31/2, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||3|31/2 Triq Gorg Borg Olivier|||||m|4
+33, JTM - Penthouse, TRIQ LUIGI APAP, SAN GILJAN|x||3|JTM - Penthouse 33 TRIQ LUIGI APAP|STJ 3211||||m|4
+34, Princess Flats Apt 8, TRIQ BIRKIRKARA, SAN GILJAN|x||3|Princess Flats Apt 8 34 TRIQ BIRKIRKARA|STJ1390||||m|4
+39, Mistral Court Flat 2, TRIQ SANT'ELIJA, SAN GILJAN|x||3|Mistral Court Flat 2 39 TRIQ SANT'ELIJA|||||m|4
+4, Mazaron, TRIQ SAN GORG, SAN GILJAN|x||3|Mazaron 4 TRIQ SAN GORG|||||m|4
+4, The Emms Flat 1, Triq Il- Qaliet, San Giljan|x||3|The Emms Flat 1 4 Triq Il- Qaliet|STJ 3254||||m|4
+6, Monterosa Terrace Flat 12B, SQAQ IS- SIGRA, SAN GILJAN|x||3|Monterosa Terrace Flat 12B 6 SQAQ IS- SIGRA|||||m|4
+69, Flat 2, TELGHET BIRKIRKARA, SAN GILJAN|x||3|Flat 2 69 TELGHET BIRKIRKARA|||||m|4
+75, Flat 4, Paxton Court, TRIQ IL- MENSIJA, SAN GILJAN|x||3|Flat 4, Paxton Court 75 TRIQ IL- MENSIJA|STJ 1965||||m|4
+75, Massabielle, SQAQ LOURDES, SAN GILJAN|x||3|Massabielle 75 SQAQ LOURDES|||||m|4
+91, Flat 2, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||3|Flat 2 91 TRIQ GORG BORG OLIVIER|STJ1080||||m|4
+94, Hill Mansions Blk B Flat 2, TELGHET BIRKIRKARA, SAN GILJAN|x||3|Hill Mansions Blk B Flat 2 94 TELGHET BIRKIRKARA|||||m|4
+Anna Flats , Flat 9, 00, Triq Birkirkara, San Giljan|x||3|Anna Flats , Flat 9 TRIQ BIRKIRKARA|||||m|4
+Apartment 1, 97, Triq Ta' Giorni, San Giljan|x||3|Apartment 1 97 TRIQ TA' GIORNI|||||m|4
+Apt 3, St. Michael's Court B, 00, Triq Birkirkara, San Giljan|x||3|Apt 3, St. Michael's Court B TRIQ BIRKIRKARA|||||m|4
+Balluta Bay House Flat 8, 186, Triq Manwel Dimech, San Giljan|x||3|Balluta Bay House Flat 8 186 TRIQ MANWEL DIMECH|||||m|4
+Balluta Bay House Flat 9, 186, Triq Manwel Dimech, San Giljan|x||3|Balluta Bay House Flat 9 186 TRIQ MANWEL DIMECH|||||m|4
+Balluta Harbour, Apt 1006, 3, Triq Birkirkara, San Giljan|x||3|Balluta Harbour, Apt 1006 3 TRIQ BIRKIRKARA|||||m|4
+Balluta View Mansion Apt 401, 179, Triq Birkirkara, San Giljan|x||3|Balluta View Mansion Apt 401 179 TRIQ BIRKIRKARA|STJ 1308||||m|4
+Belair Flats, Flat 2, Triq Bonavita, San Giljan [San Ġiljan]|x||3|Belair Flats, Flat 2 TRIQ BONAVITA|||||m|4
+Blk C Apt 53, Triq Patrick Brydone, San Giljan|x||3|Blk c Apt 53 TRIQ PATRICK BRYDONE|||||m|4
+Hill Mansions, Block B, Floor 3, Apt 5, 94, Telghet Birkirkara, San Giljan|x||3|Hill Mansions, Block B, Floor 3, Apt 5 94 TELGHET BIRKIRKARA|||||m|4
+Hillside Apts Apt 2, 199, Telghet Birkirkara, San Giljan|x||3|Hillside Apts Apt 2 199 TELGHET BIRKIRKARA|||||m|4
+Huntington Court, 9, Triq Alfred Gauci, San Giljan|x||3|Huntington Court 9 TRIQ ALFRED GAUCI|STJ1308||||m|4
+Kurunell Court Block A Apartment 2, Triq Dun Anton Tabone, San Giljan [San Ġiljan]|x||3|Kurunell Court Block A Apartment 2 TRIQ DUN ANTON TABONE|||||m|4
+La Collina Apt 2, Sqaq Is- Sigra, San Giljan|x||3|La Collina Apt 2 SQAQ IS- SIGRA|STJ 1701||||m|4
+La Collina Apt 3, Sqaq Is- Sigra, San Giljan|x||3|La Collina Apt 3 SQAQ IS- SIGRA|STJ 1701||||m|4
+La Collina Apt 4, Sqaq Is- Sigra, San Giljan|x||3|La Collina Apt 4 SQAQ IS- SIGRA|STJ 1701||||m|4
+La Collina Flat 1, Sqaq Is- Sigra, San Giljan|x||3|La Collina Flat 1 SQAQ IS- SIGRA|STJ 1701||||m|4
+Levant, 22, Triq Il- Palm, San Giljan|x||3|Levant 22 TRIQ IL- PALM|||||m|4
+Mais, 111, Triq Il- Bahar L-Iswed, San Giljan [San Ġiljan]|x||3|Mais 111 TRIQ IL- BAHAR L-ISWED|||||m|4
+Marbel Arch Residence Block C3 Flat 3, Triq Lapsi, San Giljan|x||3|Marbel Arch Residence Block C3 Flat 3 TRIQ LAPSI|||||m|4
+Mercury Suites, Apt 440, Triq San Gorg, San Giljan|x||3|Mercury Suites, Apt 440 TRIQ SAN GORG|||||m|4
+Oak Terrace Apt 8, 0, Triq Sir Joseph Carbone, San Giljan|x||3|Oak Terrace Apt 8 TRIQ SIR JOSEPH CARBONE|||||m|4
+Opal Court, Flat 1, Triq Furtu Selvatico, San Giljan|x||3|Opal Court, Flat 1 TRIQ FURTU SELVATICO|||||m|4
+Papillon, Triq Il- Bahar L-Iswed, San Giljan [San Ġiljan]|x||3|Papillon TRIQ IL- BAHAR L-ISWED|||||m|4
+Pendergardends, Block 16, Apt 1634, Triq Ivo Muscat Azzopardi, San Giljan [San Ġiljan]|x||3|Pendergardends, Block 16, Apt 1634 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+Pendergardens, 1022, Triq Ivo Muscat Azzopardi, San Giljan [San Ġiljan]|x||3|Pendergardens, 1022 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+Podium A, Mais 1, , Triq San Mark, San Giljan [San Ġiljan]|x||3|Podium A, Mais 1, TRIQ SAN MARK|||||m|4
+Podium Block E Flat 6, Triq San Mark, San Giljan [San Ġiljan]|x||3|Podium Block E Flat 6 TRIQ SAN MARK|||||m|4
+Romero Court, Flat 3, Triq L- Arcisqof Romero, San Giljan [San Ġiljan]|x||3|Romero Court, Flat 3 TRIQ L- ARCISQOF ROMERO|||||m|4
+San Salvatore Apts, 10, Triq Alfred Gauci, San Giljan|x||3|San Salvatore Apts 10 TRIQ ALFRED GAUCI|||||m|4
+Seaview Tower, Apt 2, Triq Gorg Borg Olivier, San Giljan|x||3|Seaview Tower, Apt 2 TRIQ GORG BORG OLIVIER|||||m|4
+Spinola Court, Apt 4 , Ix-Xatt Ta' San Gorg, San Giljan [San Ġiljan]|x||3|Spinola Court, Apt 4 IX-XATT TA' SAN GORG|||||m|4
+Spinola Court, St. George's Park, Flat 8, 00, Triq San Gorg, San Giljan [San Ġiljan]|x||3|Spinola Court, St. George's Park, Flat 8 TRIQ SAN GORG|STJ 3207||||m|4
+St Anthony, 165, Triq Birkirkara, San Giljan|x||3|St Anthony 165 TRIQ BIRKIRKARA|STJ 1306||||m|4
+St George's Park- Manuel, 6, Triq San Gorg, San Giljan|x||3|St George's Park- Manuel 6 TRIQ SAN GORG|||||m|4
+St Julian's Court, Block B, Flat 15, Triq Is- Sur Fons, San Giljan|x||3|St Julian's Court, Block B, Flat 15 TRIQ IS- SUR FONS|||||m|4
+St. Julian's Court, 11, Flat 48, Triq Is- Sur Fons, San Giljan|x||3|St. Julian's Court, 11, Flat 48 TRIQ IS- SUR FONS|||||m|4
+St. Michael's Court Block B Flat 5, Telghet Birkirkara, San Giljan|x||3|St. Michael's Court Block B Flat 5 TELGHET BIRKIRKARA|||||m|4
+St.Julian's Court, Block B, Flat 12, 1, Triq Is- Sur Fons, San Giljan [San Ġiljan]|x||3|St.Julian's Court, Block B, Flat 12 1 TRIQ IS- SUR FONS|||||m|4
+The Cloisters, Apt B10, Triq Bonavita, San Giljan|x||3|The Cloisters, Apt B10 TRIQ BONAVITA|||||m|4
+View Point Apt B/66, 0, Triq Charles Sciberras, San Giljan|x||3|View Point Apt B/66 TRIQ CHARLES SCIBERRAS|||||m|4
+Viewpoint Apts, Block E, Apt 149, Triq Andre' Maurois, San Giljan|x||3|Viewpoint Apts, Block E, Apt 149 TRIQ ANDRE' MAUROIS|||||m|4
+Villa 1, Triq Ivo Muscat Azzopardi, San Giljan|x||3|Villa 1 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+Windsor Park  Apt 8 Park Towers, 0, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||3|Windsor Park  Apt 8 Park Towers Triq Gorg Borg Olivier|||||m|4
+0, 157B Apt 1, TRIQ IL- KBIRA, SAN GILJAN|x||2|157B Apt 1 TRIQ IL- KBIRA|||||m|4
+0, 71/8, Triq Il- Mensija, San Giljan|x||2|71/8 Triq Il- Mensija|||||m|4
+0, Balluta Bay House, Flat 6, TRIQ MANWEL DIMECH, SAN GILJAN|x||2|Balluta Bay House, Flat 6 TRIQ MANWEL DIMECH|||||m|4
+0, Balluta Terrace Blk 10 Flat 1014, IR-RAMPA TA' SAN GILJAN, SAN GILJAN|x||2|Balluta Terrace Blk 10 Flat 1014 IR-RAMPA TA' SAN GILJAN|||||m|4
+0, Balluta Terrace C3003, Ir-Rampa Ta' San Giljan, San Giljan [San Ġiljan]|x||2|Balluta Terrace C3003 IR-RAMPA TA' SAN GILJAN|||||m|4
+0, Balutta Terrace Block B5 , Apt 2005, IR-RAMPA TA' SAN GILJAN, SAN GILJAN|x||2|Balutta Terrace Block B5 , Apt 2005 IR-RAMPA TA' SAN GILJAN|STJ 1060||||m|4
+0, Borg Flats Apt 2, TRIQ BONAVITA, SAN GILJAN|x||2|Borg Flats Apt 2 TRIQ BONAVITA|||||m|4
+0, Bridgeview Crt Apt 5, Triq Forrest, San Giljan|x||2|Bridgeview Crt Apt 5 Triq Forrest|||||m|4
+0, Carmen Crt B Flat 5, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|Carmen Crt B Flat 5 TRIQ IL- QALB IMQADDSA|||||m|4
+0, D'Oaks Num 2, TRIQ SAN MARK, SAN GILJAN|x||2|D'Oaks Num 2 TRIQ SAN MARK|||||m|4
+0, Flat 8/12, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Flat 8/12 TRIQ GORG BORG OLIVIER|||||m|4
+0, Fleur Residences, Flat 2, TRIQ IL- QALIET, SAN GILJAN|x||2|Fleur Residences, Flat 2 TRIQ IL- QALIET|STJ 3254||||m|4
+0, Hyde Park Towers Flat 6, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Hyde Park Towers Flat 6 TRIQ GORG BORG OLIVIER|stj1190||||m|4
+0, Islington Crt Flat 2, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Islington Crt Flat 2 TRIQ IL- MENSIJA|||||m|4
+0, Jules Residence Apt 2, TRIQ IL- QALIET, SAN GILJAN|x||2|Jules Residence Apt 2 TRIQ IL- QALIET|||||m|4
+0, Kane's Court Flat 8, Triq Ross, SAN GILJAN|x||2|Kane's Court Flat 8 Triq Ross|STJ 3421||||m|4
+0, Kanes Apt 7, TRIQ ABBE R. A. DE VERTOT, SAN GILJAN|x||2|Kanes Apt 7 TRIQ ABBE R. A. DE VERTOT|STJ3421||||m|4
+0, La Meridionale Flat 5, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|La Meridionale Flat 5 TRIQ GORG BORG OLIVIER|SGN 1100||||m|4
+0, Manor Heights Apt B10, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||2|Manor Heights Apt B10 TRIQ CHARLES SCIBERRAS|||||m|4
+0, Manor Heights Apt B11, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||2|Manor Heights Apt B11 TRIQ CHARLES SCIBERRAS|||||m|4
+0, Marble Arch Res Blk C1 Flat 8, TRIQ IL- KARMNU, SAN GILJAN|x||2|Marble Arch Res Blk C1 Flat 8 TRIQ IL- KARMNU|||||m|4
+0, Marble Arch Residence Blk C1 Flat 10A, TRIQ IL- KARMNU, SAN GILJAN|x||2|Marble Arch Residence Blk C1 Flat 10A TRIQ IL- KARMNU|||||m|4
+0, Marble Arch Residence Blk C1 Flat 6A, TRIQ IL- KARMNU, SAN GILJAN|x||2|Marble Arch Residence Blk C1 Flat 6A TRIQ IL- KARMNU|STJ 1100||||m|4
+0, Mensija Court Apt 6, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Court Apt 6 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Court Flat 7, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Court Flat 7 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residence Apt 6, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residence Apt 6 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 10, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 10 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 12, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 12 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 13, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 13 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 15, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 15 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 18, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 18 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 8, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 8 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Apt 9, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Apt 9 TRIQ IL- MENSIJA|||||m|4
+0, Mensija Valley Residences Maisonette, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Valley Residences Maisonette TRIQ IL- MENSIJA|||||m|4
+0, Mercury Towers Apt 435 4th Floor, TRIQ SAN GORG, SAN GILJAN|x||2|Mercury Towers Apt 435 4th Floor TRIQ SAN GORG|||||m|4
+0, Monterosa Flat 6, SQAQ IS- SIGRA, SAN GILJAN|x||2|Monterosa Flat 6 SQAQ IS- SIGRA|||||m|4
+0, Ortensia Court, Flat 11, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|Ortensia Court, Flat 11 TRIQ IL- QALB IMQADDSA|stj1403||||m|4
+0, Palm Court, Maisonette 1, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Palm Court, Maisonette 1 TRIQ IL- MENSIJA|||||m|4
+0, Protea Crt Flat 1, TRIQ ROSS, SAN GILJAN|x||2|Protea Crt Flat 1 TRIQ ROSS|||||m|4
+0, San Salvatore Flat 12, TRIQ ALFRED GAUCI, SAN GILJAN|x||2|San Salvatore Flat 12 TRIQ ALFRED GAUCI|||||m|4
+0, Seaview Court Flat 2, TRIQ SAN GORG, SAN GILJAN|x||2|Seaview Court Flat 2 TRIQ SAN GORG|||||m|4
+0, St. Michael's Crt Blk A Flat 9, TRIQ BIRKIRKARA, SAN GILJAN|x||2|St. Michael's Crt Blk A Flat 9 TRIQ BIRKIRKARA|||||m|4
+0, The Cloister Blk N Apt B1, TRIQ BONAVITA, SAN GILJAN|x||2|The Cloister Blk N Apt B1 TRIQ BONAVITA|STJ 1360||||m|4
+0, The Drayton Flat 1, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||2|The Drayton Flat 1 TRIQ ELIJA ZAMMIT|stj 0014||||m|4
+0, The Fives Apartments Block A Apt 2, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||2|The Fives Apartments Block A Apt 2 TRIQ CHARLES SCIBERRAS|STJ 1590||||m|4
+0, The Pearl Apt 2, TRIQ PATRICK BRYDONE, SAN GILJAN|x||2|The Pearl Apt 2 TRIQ PATRICK BRYDONE|||||m|4
+0, Viewpoint Blk D P/H 162, Triq Andre' Maurois, San Giljan [San Ġiljan]|x||2|Viewpoint Blk D P/H 162 TRIQ ANDRE' MAUROIS|||||m|4
+0, Villa Yuani Flat 3 Num 78, TRIQ LAPSI, SAN GILJAN|x||2|Villa Yuani Flat 3 Num 78 TRIQ LAPSI|||||m|4
+00, Apt 1751 , Pendergardens, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||2|Apt 1751 , Pendergardens TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+00, Balluta Flat 12, SQAQ FABRI, SAN GILJAN|x||2|Balluta Flat 12 SQAQ FABRI|||||m|4
+00, Bay's water flat 21, TELGHET BIRKIRKARA, SAN GILJAN|x||2|Bay's water flat 21 TELGHET BIRKIRKARA|||||m|4
+00, Comfort Homes, Marble Arch Blk A Flt 7, TRIQ LAPSI, SAN GILJAN|x||2|Comfort Homes, Marble Arch Blk A Flt 7 TRIQ LAPSI|||||m|4
+00, Jules Residence, Apt 3, TRIQ IL- QALIET, SAN GILJAN|x||2|Jules Residence, Apt 3 TRIQ IL- QALIET|||||m|4
+00, Kane's, Apt 3, TRIQ ROSS, SAN GILJAN|x||2|Kane's, Apt 3 TRIQ ROSS|||||m|4
+00, Kane's, Apt 5, TRIQ ROSS, SAN GILJAN|x||2|Kane's, Apt 5 TRIQ ROSS|||||m|4
+00, Manor Heights, Block A, Flat 2, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||2|Manor Heights, Block A, Flat 2 TRIQ CHARLES SCIBERRAS|STJ1599||||m|4
+00, Mensija Court, Apt 3, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Mensija Court, Apt 3 TRIQ IL- MENSIJA|||||m|4
+00, Morina Crt 62, 63 Apt 1, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Morina Crt 62, 63 Apt 1 TRIQ GORG BORG OLIVIER|||||m|4
+00, Oak Terrace, Flat 4, Triq Sir Joseph Carbone, San Giljan|x||2|Oak Terrace, Flat 4 Triq Sir Joseph Carbone|||||m|4
+00, Oakhill Apt 2, TRIQ IS- SUR FONS, SAN GILJAN|x||2|Oakhill Apt 2 TRIQ IS- SUR FONS|||||m|4
+00, The Pearl, Apt 1, TRIQ PATRICK BRYDONE, SAN GILJAN|x||2|The Pearl, Apt 1 TRIQ PATRICK BRYDONE|||||m|4
+00, The Pearl, Apt 3, TRIQ PATRICK BRYDONE, SAN GILJAN|x||2|The Pearl, Apt 3 TRIQ PATRICK BRYDONE|||||m|4
+00, The Seven FLT 15`, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven FLT 15` TRIQ SAN GORG|||||m|4
+00, The Seven FLT 21, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven FLT 21 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 24, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven FLT 24 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 44, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven FLT 44 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 45, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven FLT 45 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 25, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 25 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 27, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 27 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 28, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 28 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 34, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 34 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 35, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 35 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 37, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 37 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 38, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 38 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 47, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 47 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 48, TRIQ SAN GORG, SAN GILJAN|x||2|The Seven Flt 48 TRIQ SAN GORG|||||m|4
+00, Victoria Flat 12, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flat 12 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 13, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flat 13 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 17, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flat 17 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 9, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flat 9 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat6, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flat6 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flt 3, TELGHET SAN GILJAN, SAN GILJAN|x||2|Victoria Flt 3 TELGHET SAN GILJAN|||||m|4
+1, Marble Arch Residence, Block A, Maisonette 1, TRIQ LAPSI, SAN GILJAN|x||2|Marble Arch Residence, Block A, Maisonette 1 1 TRIQ LAPSI|STJ1261||||m|4
+1, St Julians Block B, Apt 8, TRIQ IS- SUR FONS, SAN GILJAN|x||2|St Julians Block B, Apt 8 1 TRIQ IS- SUR FONS|STJ1042||||m|4
+11, Triq Il- Karmnu, San Giljan|x||2|11 Triq Il- Karmnu|stj1102||||m|4
+116, Spinola Heights Apt 6, TRIQ FORREST, SAN GILJAN|x||2|Spinola Heights Apt 6 116 TRIQ FORREST|STJ 2036||||m|4
+12, El Shaddai, TRIQ IL- KARMNU, SAN GILJAN|x||2|El Shaddai 12 TRIQ IL- KARMNU|STJ1100||||m|4
+135, Triq Lapsi, San Giljan|x||2|135 Triq Lapsi|STJ 1263||||m|4
+146, St. Elena Apts Apt 4, TRIQ IL- KBIRA, SAN GILJAN|x||2|St. Elena Apts Apt 4 146 TRIQ IL- KBIRA|||||m|4
+149, Flat 4, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|Flat 4 149 TRIQ IL- QALB IMQADDSA|STJ 1434||||m|4
+157, A, Apt 5, TRIQ IL- KBIRA, SAN GILJAN|x||2|A, Apt 5 157 TRIQ IL- KBIRA|||||m|4
+157, Thames Flat 2, TRIQ SAN GORG, SAN GILJAN|x||2|Thames Flat 2 157 TRIQ SAN GORG|STJ3204||||m|4
+158, Triq Il- Kbira, San Giljan [San Ġiljan]|x||2|158 Triq Il- Kbira|||||m|4
+16, Queens Gate Court, Flat 13, TRIQ FORREST, SAN GILJAN|x||2|Queens Gate Court, Flat 13 16 TRIQ FORREST|||||m|4
+16, Queensgate Court  Flat 5, TRIQ FORREST, SAN GILJAN|x||2|Queensgate Court  Flat 5 16 TRIQ FORREST|STJ 2030||||m|4
+1642, Pendergardens, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||2|Pendergardens 1642 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+1644, Pender Gardens, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||2|Pender Gardens 1644 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+170, THE ROCK Apt 8, TRIQ CLAIRE E. ENGEL, SAN GILJAN|x||2|THE ROCK Apt 8 170 TRIQ CLAIRE E. ENGEL|STJ 1817||||m|4
+191, The Wedge, Apartment 3, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|The Wedge, Apartment 3 191 TRIQ IL- QALB IMQADDSA|STJ1436||||m|4
+199, Hillside Flat 5, TELGHET BIRKIRKARA, SAN GILJAN|x||2|Hillside Flat 5 199 TELGHET BIRKIRKARA|STJ 1148||||m|4
+2, Balluta Buildings, TRIQ SCICLUNA, SAN GILJAN|x||2|Balluta Buildings 2 TRIQ SCICLUNA|||||m|4
+2, Carob, TRIQ ROSS, SAN GILJAN|x||2|Carob 2 TRIQ ROSS|||||m|4
+22, Jules Edge Apartment No.3, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|Jules Edge Apartment No.3 22 TRIQ IL- QALB IMQADDSA|STJ 1432||||m|4
+261, Sun Valley Flat 2 Level 1 ,, TELGHET BIRKIRKARA, SAN GILJAN|x||2|Sun Valley Flat 2 Level 1 , 261 TELGHET BIRKIRKARA|||||m|4
+28, Petrella Apts, Apt 8, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Petrella Apts, Apt 8 28 TRIQ GORG BORG OLIVIER|STJ1082||||m|4
+3, Vendomme, Il-Qasam Ta' San Gorg, San Giljan [San Ġiljan]|x||2|Vendomme 3 IL-QASAM TA' SAN GORG|STJ0001||||m|4
+34, Opal Suites, Flat 2, TRIQ IL- BALLUT, SAN GILJAN|x||2|Opal Suites, Flat 2 34 TRIQ IL- BALLUT|Stj1371||||m|4
+34, opal Suites Flat 1, TRIQ IL- BALLUT, SAN GILJAN|x||2|opal Suites Flat 1 34 TRIQ IL- BALLUT|||||m|4
+37, Flat 7 Sacred Heart Apts, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||2|Flat 7 Sacred Heart Apts 37 TRIQ IL- QALB IMQADDSA|||||m|4
+38, Garden Place Flat 7, TRIQ FORREST, SAN GILJAN|x||2|Garden Place Flat 7 38 TRIQ FORREST|STJ2032||||m|4
+4, Corona Mansions, TRIQ CLAIRE E. ENGEL, SAN GILJAN|x||2|Corona Mansions 4 TRIQ CLAIRE E. ENGEL|||||m|4
+40, Triq Il- Karmnu, San Giljan|x||2|40 Triq Il- Karmnu|STJ1100||||m|4
+45, Sant Andrija, Flat 3, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||2|Sant Andrija, Flat 3 45 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+45, Sant Andrija, Flat 4, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||2|Sant Andrija, Flat 4 45 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+45, Triq Gorg Borg Olivier, San Giljan|x||2|45 Triq Gorg Borg Olivier|||||m|4
+47, Flat 3, TELGHET BIRKIRKARA, SAN GILJAN|x||2|Flat 3 47 TELGHET BIRKIRKARA|||||m|4
+47, Lee Flats Flat 4, TRIQ LUIGI APAP, SAN GILJAN|x||2|Lee Flats Flat 4 47 TRIQ LUIGI APAP|STJ1234||||m|4
+49, Penthouse Flat 9, Piccola Rita, TRIQ SANT'ELIJA, SAN GILJAN|x||2|Penthouse Flat 9, Piccola Rita 49 TRIQ SANT'ELIJA|STJ 1121||||m|4
+5, St.Julian's Court, Flat 232, TRIQ IS- SUR FONS, SAN GILJAN|x||2|St.Julian's Court, Flat 232 5 TRIQ IS- SUR FONS|||||m|4
+50, Cinquanta, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Cinquanta 50 TRIQ IL- MENSIJA|STJ1960||||m|4
+6, Monterosa Terrace Flat 13, Sqaq Is- Sigra, San Giljan [San Ġiljan]|x||2|Monterosa Terrace Flat 13 6 SQAQ IS- SIGRA|||||m|4
+63, Flat 1, TRIQ SAN MARK, SAN GILJAN|x||2|Flat 1 63 TRIQ SAN MARK|||||m|4
+63, Flat 2, TRIQ SAN MARK, SAN GILJAN|x||2|Flat 2 63 TRIQ SAN MARK|||||m|4
+67, Flat 62, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Flat 62 67 TRIQ GORG BORG OLIVIER|STJ1081||||m|4
+7, Belair Flat 1, TRIQ BONAVITA, SAN GILJAN|x||2|Belair Flat 1 7 TRIQ BONAVITA|||||m|4
+7, Triq L- Arcisqof Romero, San Giljan|x||2|7 Triq L- Arcisqof Romero|||||m|4
+71, Saint George's villa Flat 2, TRIQ IL- KBIRA, SAN GILJAN|x||2|Saint George's villa Flat 2 71 TRIQ IL- KBIRA|stj 1016||||m|4
+72, Giuliani, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Giuliani 72 TRIQ GORG BORG OLIVIER|||||m|4
+73 Giuliani Flat 11A, 72, Triq Gorg Borg Olivier, San Giljan|x||2|73 Giuliani Flat 11A 72 TRIQ GORG BORG OLIVIER|STJ1081||||m|4
+73 Giuliani Flat 11B, 72, Triq Gorg Borg Olivier, San Giljan|x||2|73 Giuliani Flat 11B 72 TRIQ GORG BORG OLIVIER|STJ1081||||m|4
+75, Apt 4A, Spinola View Apartments, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Apt 4A, Spinola View Apartments 75 TRIQ GORG BORG OLIVIER|STJ 1342||||m|4
+75, Apt 5A, Spinola View Apartments, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Apt 5A, Spinola View Apartments 75 TRIQ GORG BORG OLIVIER|STJ 1342||||m|4
+75, Apt 7A, Triq Gorg Borg Olivier, San Giljan|x||2|75, Apt 7A TRIQ GORG BORG OLIVIER|STJ 0001||||m|4
+75, Flat 5, TRIQ IL- MENSIJA, SAN GILJAN|x||2|Flat 5 75 TRIQ IL- MENSIJA|||||m|4
+78, Villa Yuani Flat 2, TRIQ LAPSI, SAN GILJAN|x||2|Villa Yuani Flat 2 78 TRIQ LAPSI|||||m|4
+8, Marble Arch Residence, Block C1, Flat 8A, TRIQ IL- KARMNU, SAN GILJAN|x||2|Marble Arch Residence, Block C1, Flat 8A 8 TRIQ IL- KARMNU|STJ1100||||m|4
+81, Flat 9, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||2|Flat 9 81 TRIQ GORG BORG OLIVIER|STJ 1080||||m|4
+81, Susan House, TRIQ FORREST, SAN GILJAN|x||2|Susan House 81 TRIQ FORREST|STJ2033||||m|4
+90, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||2|90 Triq Gorg Borg Olivier|||||m|4
+95, Chains Building, Flat 1, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||2|Chains Building, Flat 1 95 TRIQ GORG BORG OLIVIER|||||m|4
+95, Chains Building, Flat 3, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||2|Chains Building, Flat 3 95 TRIQ GORG BORG OLIVIER|||||m|4
+95, Chains Building, Flat 4,, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||2|Chains Building, Flat 4, 95 TRIQ GORG BORG OLIVIER|||||m|4
+Alexander Flats, Flat 4, 35, Triq Il- Qalb Imqaddsa, San Giljan|x||2|Alexander Flats, Flat 4 35 TRIQ IL- QALB IMQADDSA|||||m|4
+Apt 3, 60, Triq Gorg Borg Olivier, San Giljan|x||2|Apt 3 60 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 32, 67, Triq Gorg Borg Olivier, San Giljan|x||2|Apt 32 67 TRIQ GORG BORG OLIVIER|||||m|4
+Bajja Court P/H 7, Triq Abbe R. A. De Vertot, San Giljan|x||2|Bajja Court P/H 7 TRIQ ABBE R. A. DE VERTOT|SJT1150||||m|4
+Balluta Buildings, Blk B, Apt 12.1, Triq Il- Karmelitani, San Giljan [San Ġiljan]|x||2|Balluta Buildings, Blk B, Apt 12.1 TRIQ IL- KARMELITANI|||||m|4
+Balluta Buildings, Blk B, Apt 12.2, Triq Il- Karmelitani, San Giljan [San Ġiljan]|x||2|Balluta Buildings, Blk B, Apt 12.2 TRIQ IL- KARMELITANI|||||m|4
+Balluta Buildings, Blk B, Apt 14.1, Triq Il- Karmelitani, San Giljan [San Ġiljan]|x||2|Balluta Buildings, Blk B, Apt 14.1 TRIQ IL- KARMELITANI|||||m|4
+Balluta Buildings, Blk B, Apt 14.2, Triq Il- Karmelitani, San Giljan [San Ġiljan]|x||2|Balluta Buildings, Blk B, Apt 14.2 TRIQ IL- KARMELITANI|||||m|4
+Balluta Harbour Fkat 4, 185, Triq Birkirkara, San Giljan|x||2|Balluta Harbour Fkat 4 185 TRIQ BIRKIRKARA|STJ1308||||m|4
+Ballutta Harbour Blk 4000 Apt 3, 0, Triq Birkirkara, San Giljan|x||2|Ballutta Harbour Blk 4000 Apt 3 TRIQ BIRKIRKARA|||||m|4
+Bernard Court. Flat 7, 147, Triq Birkirkara, San Giljan [San Ġiljan]|x||2|Bernard Court. Flat 7 147 TRIQ BIRKIRKARA|||||m|4
+Carob Apt 4, 22, Triq Luigi Apap, San Giljan|x||2|Carob Apt 4 22 TRIQ LUIGI APAP|||||m|4
+Carob Court, Ph 18, Triq Luigi Apap, San Giljan [San Ġiljan]|x||2|Carob Court, PH 18 TRIQ LUIGI APAP|||||m|4
+Centre Point, Apt 1, 41, Triq Francis Zammit, San Giljan|x||2|Centre Point, Apt 1 41 TRIQ FRANCIS ZAMMIT|||||m|4
+Crown Flats, Flat 2, 57, Triq Bonavita, San Giljan|x||2|Crown Flats, Flat 2 57 TRIQ BONAVITA|||||m|4
+Debrell Apt 1, Triq Il- Klarissi, San Giljan|x||2|Debrell Apt 1 TRIQ IL- KLARISSI|||||m|4
+Flat 1, 160, Triq Birkirkara, San Giljan [San Ġiljan]|x||2|Flat 1 160 TRIQ BIRKIRKARA|||||m|4
+Flat 12, 104, Triq Forrest, San Giljan|x||2|Flat 12 104 TRIQ FORREST|STJ 2036||||m|4
+Flat 14 Monterosa Terrace, 6, Sqaq Is- Sigra, San Giljan|x||2|Flat 14 Monterosa Terrace 6 SQAQ IS- SIGRA|||||m|4
+Flat 1D , Sea View Court, Triq San Gorg, San Giljan [San Ġiljan]|x||2|Flat 1d , Sea View court TRIQ SAN GORG|||||m|4
+Flat 2, 23, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||2|Flat 2 23 TRIQ GORG BORG OLIVIER|STJ 1083||||m|4
+Flat 2, 27, Triq Gorg Borg Olivier, San Giljan|x||2|Flat 2 27 TRIQ GORG BORG OLIVIER|STJ 1082||||m|4
+Flat 2, 97, Triq Ta' Giorni, San Giljan|x||2|Flat 2 97 TRIQ TA' GIORNI|STJ 1612||||m|4
+Flat 4, 45, Triq Forrest, San Giljan [San Ġiljan]|x||2|Flat 4 45 TRIQ FORREST|||||m|4
+Flat 4, 97, Triq Ta' Giorni, San Giljan|x||2|Flat 4 97 TRIQ TA' GIORNI|STJ 1612||||m|4
+Flat 5, 101, Telghet Birkirkara, San Giljan|x||2|Flat 5 101 TELGHET BIRKIRKARA|||||m|4
+Flat 8, 70, Triq Gorg Borg Olivier, San Giljan|x||2|Flat 8 70 TRIQ GORG BORG OLIVIER|||||m|4
+Hillside Apts Flat 3, 119, Telghet Birkirkara, San Giljan|x||2|Hillside Apts Flat 3 119 TELGHET BIRKIRKARA|||||m|4
+Huntington Court, P/H 17, Triq Alfred Gauci, San Giljan [San Ġiljan]|x||2|Huntington Court, P/H 17 TRIQ ALFRED GAUCI|stj 1181||||m|4
+Islington Court, Flat 1, Triq Il- Mensija, San Giljan|x||2|Islington Court, Flat 1 TRIQ IL- MENSIJA|||||m|4
+Josette Flats Apt 4, 20, Triq Il- Qalb Imqaddsa, San Giljan|x||2|Josette Flats Apt 4 20 TRIQ IL- QALB IMQADDSA|||||m|4
+Juels Residence, Blk A, M1, Triq Dun Guzepp Xerri, San Giljan|x||2|Juels Residence, Blk A, M1 TRIQ DUN GUZEPP XERRI|||||m|4
+Jules Residence, Flat 11, Triq Il- Qaliet, San Giljan|x||2|Jules Residence, Flat 11 TRIQ IL- QALIET|||||m|4
+Jules Residence, Flat 7, Triq Il- Qaliet, San Giljan|x||2|Jules Residence, Flat 7 TRIQ IL- QALIET|||||m|4
+Jules Residence, Flat 9, Triq Il- Qaliet, San Giljan|x||2|Jules Residence, Flat 9 TRIQ IL- QALIET|||||m|4
+Kane's Court Apartment 4, Triq Ross, San Giljan [San Ġiljan]|x||2|Kane's Court Apartment 4 TRIQ ROSS|||||m|4
+Kanes Court Flat 6, 0, Triq Ross, San Giljan|x||2|Kanes Court Flat 6 TRIQ ROSS|STJ3241||||m|4
+La Collina Apt 5, Sqaq Is- Sigra, San Giljan|x||2|La Collina Apt 5 SQAQ IS- SIGRA|stj 1700||||m|4
+Lapsi Court Flat 2, 119, Triq Lapsi, San Giljan|x||2|Lapsi Court Flat 2 119 TRIQ LAPSI|STJ 1265||||m|4
+Lee Flats, Apt 2, 47, Triq Francis Zammit, San Giljan [San Ġiljan]|x||2|Lee Flats, Apt 2 47 TRIQ FRANCIS ZAMMIT|||||m|4
+Manor Heights E2, 32, Triq Albert Mayr, San Giljan|x||2|Manor Heights E2 32 TRIQ ALBERT MAYR|stj 0935||||m|4
+Marble Arch Residence, Blk C1, Flat 11A, Triq Il- Karmnu, San Giljan|x||2|Marble Arch Residence, Blk C1, Flat 11A TRIQ IL- KARMNU|||||m|4
+Maria Mansions, Flat 5, 67, Triq Elija Zammit, San Giljan|x||2|Maria Mansions, Flat 5 67 TRIQ ELIJA ZAMMIT|||||m|4
+Mary H, 208, Telghet Birkirkara, San Giljan|x||2|Mary H 208 TELGHET BIRKIRKARA|||||m|4
+Mensija Valley Residence, Apt 16, Triq Il- Mensija, San Giljan|x||2|Mensija Valley Residence, Apt 16 TRIQ IL- MENSIJA|||||m|4
+Mensija Valley Residences Apt 4, 0, Triq Il- Mensija, San Giljan|x||2|Mensija Valley Residences Apt 4 TRIQ IL- MENSIJA|||||m|4
+Mercury Towers, Apt 401, Triq Elija Zammit, San Giljan|x||2|Mercury Towers, Apt 401 TRIQ ELIJA ZAMMIT|||||m|4
+Oak Grove P/H, 27, Triq Il- Ballut, San Giljan|x||2|Oak Grove P/H 27 TRIQ IL- BALLUT|STJ 1370||||m|4
+Offshore Suites, Apt 39, Triq Santu Wistin, San Giljan [San Ġiljan]|x||2|Offshore Suites, Apt 39 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Flat 17, Triq Santu Wistin, San Giljan|x||2|Offshore Suites, Flat 17 TRIQ SANTU WISTIN|||||m|4
+P/H 8, 97, Triq Ta' Giorni, San Giljan|x||2|P/h 8 97 Triq Ta' Giorni|||||m|4
+Pender Gardens, Blk 14, Apt 11, Triq Sant'andrija, Triq Gdida Fi, San Giljan [San Ġiljan]|x||2|Pender Gardens, Blk 14, Apt 11 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+Princess Court, Flat 2, Triq Il- Karmnu, San Giljan|x||2|Princess Court, Flat 2 TRIQ IL- KARMNU|||||m|4
+Princess Court, Flat 3, Triq Il- Karmnu, San Giljan|x||2|Princess Court, Flat 3 TRIQ IL- KARMNU|||||m|4
+Princess Court, Flat 4, Triq Il- Karmnu, San Giljan|x||2|Princess Court, Flat 4 TRIQ IL- KARMNU|||||m|4
+Princess Court, Flat 5, Triq Il- Karmnu, San Giljan|x||2|Princess Court, Flat 5 TRIQ IL- KARMNU|||||m|4
+Princess Court, Flat 6, Triq Il- Karmnu, San Giljan|x||2|Princess Court, Flat 6 TRIQ IL- KARMNU|||||m|4
+Princess Court, Flat 9, 35, Triq Henry Calleja, San Giljan|x||2|Princess Court, Flat 9 35 Triq Henry Calleja|||||m|4
+Seaview Court Flat 1E, Triq San Gorg, San Giljan [San Ġiljan]|x||2|Seaview Court Flat 1e TRIQ SAN GORG|||||m|4
+Sunflower Court, Flat 9, 00, Triq Il- Mensija, San Giljan|x||2|Sunflower Court, Flat 9 TRIQ IL- MENSIJA|||||m|4
+The Apex, Apt 9, Triq Diodorus Siculus, San Giljan|x||2|The Apex, Apt 9 TRIQ DIODORUS SICULUS|||||m|4
+The Cloisters Block B Apt 3, Triq Bonavita, San Giljan|x||2|The Cloisters Block B Apt 3 TRIQ BONAVITA|STJ1361||||m|4
+The Podium, Block E, Flat 1, Triq San Mark, San Giljan [San Ġiljan]|x||2|The Podium, Block E, Flat 1 TRIQ SAN MARK|||||m|4
+The Sails, 2, Triq Bonavita, San Giljan [San Ġiljan]|x||2|The Sails 2 TRIQ BONAVITA|STJ 1363||||m|4
+Viewpoint Blk B Apt 72, Triq Patrick Brydone, San Giljan|x||2|Viewpoint Blk B Apt 72 TRIQ PATRICK BRYDONE|||||m|4
+0, 114a, Triq Il- Kbira, San Giljan|x||1|114a Triq Il- Kbira|||||m|4
+0, 8a, Triq Mons Guido Calleja, San Giljan|x||1|8a Triq Mons Guido Calleja|||||m|4
+0, Balluta Terrace 3028, IR-RAMPA TA' SAN GILJAN, SAN GILJAN|x||1|Balluta Terrace 3028 IR-RAMPA TA' SAN GILJAN|||||m|4
+0, Balluta Terrace, Flat 1035, TRIQ ABBE R. A. DE VERTOT, SAN GILJAN|x||1|Balluta Terrace, Flat 1035 TRIQ ABBE R. A. DE VERTOT|STJ1062||||m|4
+0, Bay Water Apt 17, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Bay Water Apt 17 TELGHET BIRKIRKARA|||||m|4
+0, Blk 6 Hus Apts Apt 1, TRIQ BONAVITA, SAN GILJAN|x||1|Blk 6 Hus Apts Apt 1 TRIQ BONAVITA|||||m|4
+0, Hillside Flat 8, Sqaq L- Imrabat, San Giljan|x||1|Hillside Flat 8 Sqaq L- Imrabat|||||m|4
+0, Le Julienne Flat 2A, SQAQ CIANTAR, SAN GILJAN|x||1|Le Julienne Flat 2A SQAQ CIANTAR|||||m|4
+0, M1 The Oaks, TRIQ IL- BALLUT, SAN GILJAN|x||1|M1 The Oaks TRIQ IL- BALLUT|||||m|4
+0, Manor Heights Apt C 10, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||1|Manor Heights Apt C 10 TRIQ CHARLES SCIBERRAS|||||m|4
+0, Manor Heights Apt D10, TRIQ CHARLES SCIBERRAS, SAN GILJAN|x||1|Manor Heights Apt D10 TRIQ CHARLES SCIBERRAS|||||m|4
+0, Marble Arch Res Blk C1 Flat 12A, TRIQ IL- KARMNU, SAN GILJAN|x||1|Marble Arch Res Blk C1 Flat 12A TRIQ IL- KARMNU|||||m|4
+0, Marble Arch Residence, Block A, Flat 3, TRIQ LAPSI, SAN GILJAN|x||1|Marble Arch Residence, Block A, Flat 3 TRIQ LAPSI|STJ1261||||m|4
+0, Mensija Court, Apartment 1, TRIQ IL- MENSIJA, SAN GILJAN|x||1|Mensija Court, Apartment 1 TRIQ IL- MENSIJA|||||m|4
+0, Mercury Suites Apt 320, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Apt 320 TRIQ SAN GORG|||||m|4
+0, Mercury Suites Apt 421, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Apt 421 TRIQ SAN GORG|STJ 3202||||m|4
+0, Mercury Suites Apt 431, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Apt 431 TRIQ SAN GORG|||||m|4
+0, Mercury Suites Apt 436, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||1|Mercury Suites Apt 436 TRIQ ELIJA ZAMMIT|STJ3210||||m|4
+0, Mercury Suites Apt 615, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||1|Mercury Suites Apt 615 TRIQ ELIJA ZAMMIT|||||m|4
+0, Mercury Suites Apt 630, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||1|Mercury Suites Apt 630 TRIQ ELIJA ZAMMIT|STJ 3202||||m|4
+0, Mercury Suites Apt 637, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Apt 637 TRIQ SAN GORG|STJ1230||||m|4
+0, Mercury Suites Level 4 Apt 424, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Level 4 Apt 424 TRIQ SAN GORG|||||m|4
+0, Mercury Tower  Apt 2511, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower  Apt 2511 TRIQ SAN GORG|STJ 3155||||m|4
+0, Mercury Tower Apt 304, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apt 304 TRIQ SAN GORG|STJ3202||||m|4
+0, Mercury Tower Apt 628 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apt 628 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Tower Apt 629 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apt 629 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Tower Apts No 824, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apts No 824 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Aot 434 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Aot 434 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 1301, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 1301 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 1802, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 1802 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 1803, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 1803 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 1905, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 1905 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 1911, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 1911 TRIQ SAN GORG|STJ3154||||m|4
+0, Mercury Towers Apt 2007, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2007 TRIQ SAN GORG|STJ 3202||||m|4
+0, Mercury Towers Apt 2101, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2101 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2109, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2109 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2201, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2201 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 224, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 224 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2405, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2405 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2410, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2410 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2506, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 2506 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 2706, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||1|Mercury Towers Apt 2706 TRIQ ELIJA ZAMMIT|STJ 3202||||m|4
+0, Mercury Towers Apt 403, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 403 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 408, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 408 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 409, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 409 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 432 4th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 432 4th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 5036, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 5036 TRIQ SAN GORG|STJ 3202||||m|4
+0, Mercury Towers Apt 632 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 632 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 633 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 633 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 634 6th Floor, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 634 6th Floor TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 706, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 706 TRIQ SAN GORG|stg 3140||||m|4
+0, Mercury Towers Apt 707, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 707 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 708, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 708 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 709, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 709 TRIQ SAN GORG|stj3140||||m|4
+0, Mercury Towers Apt 717, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 717 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt 819, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt 819 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apt No 820, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apt No 820 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Apts 508, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Apts 508 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Flat 605, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Flat 605 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Flat 609, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Flat 609 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Level 14 Flat 1401, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Level 14 Flat 1401 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Level 8 Flat 802, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Level 8 Flat 802 TRIQ SAN GORG|||||m|4
+0, Mercury Towers Lvl 25 Flat 2504, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers Lvl 25 Flat 2504 TRIQ SAN GORG|||||m|4
+0, Offshore Suites, Apt 10, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 10 TRIQ SANTU WISTIN|STJ 3310||||m|4
+0, Offshore Suites, Apt 22, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 22 TRIQ SANTU WISTIN|||||m|4
+0, Pender Gardens Blk 14 Apt 1422, TRIQ IVO MUSCAT AZZOPARDI, SAN GILJAN|x||1|Pender Gardens Blk 14 Apt 1422 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+0, Pender Gardens Blk 14 Apt 1442, TRIQ IVO MUSCAT AZZOPARDI, SAN GILJAN|x||1|Pender Gardens Blk 14 Apt 1442 TRIQ IVO MUSCAT AZZOPARDI|||||m|4
+0, Pendrgardens Blk 15 Apt 1554, TRIQ SANT'ANDRIJA, TRIQ GDIDA FI, SAN GILJAN|x||1|Pendrgardens Blk 15 Apt 1554 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+0, Portico Flat 13, TRIQ IL- MENSIJA, SAN GILJAN|x||1|Portico Flat 13 TRIQ IL- MENSIJA|||||m|4
+0, Spinola Bay Penthouse 62/63 Morina Court 11, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Spinola Bay Penthouse 62/63 Morina Court 11 TRIQ GORG BORG OLIVIER|||||m|4
+00, 21B,Apt 1, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|21B,Apt 1 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Aida House, TRIQ SANT'ANGLU, SAN GILJAN|x||1|Aida House TRIQ SANT'ANGLU|||||m|4
+00, Alexander Flats, Flat 6, TRIQ IL- QALB IMQADDSA, SAN GILJAN|x||1|Alexander Flats, Flat 6 TRIQ IL- QALB IMQADDSA|STJ1471||||m|4
+00, Annex At 4, TRIQ SANT'ANGLU, SAN GILJAN|x||1|Annex At 4 TRIQ SANT'ANGLU|||||m|4
+00, Ballutta Terrace, Block 30, Apt 3024, IR-RAMPA TA' SAN GILJAN, SAN GILJAN|x||1|Ballutta Terrace, Block 30, Apt 3024 IR-RAMPA TA' SAN GILJAN|||||m|4
+00, Marble Arch Residence Blk A, Flt 6, Triq Lapsi, San Giljan|x||1|Marble Arch Residence Blk A, Flt 6 Triq Lapsi|||||m|4
+00, Mercury Suites Apartment, Apt 317, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites Apartment, Apt 317 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 216, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 216 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 217, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 217 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 238, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 238 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 318, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 318 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 319, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 319 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 433, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 433 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 438, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 438 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 532, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 532 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 539, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 539 TRIQ SAN GORG|||||m|4
+00, Mercury Suites, Apt 616, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Suites, Apt 616 TRIQ SAN GORG|||||m|4
+00, Mercury Tower Apt 2608, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apt 2608 TRIQ SAN GORG|STJ 3202||||m|4
+00, Mercury Tower Apt 2609, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower Apt 2609 TRIQ SAN GORG|STJ 3202||||m|4
+00, Mercury Tower, Apt 1412, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower, Apt 1412 TRIQ SAN GORG|||||m|4
+00, Mercury Tower, Apt 2402, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower, Apt 2402 TRIQ SAN GORG|||||m|4
+00, Mercury Tower, Apt 309, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower, Apt 309 TRIQ SAN GORG|||||m|4
+00, Mercury Tower, Flat 326, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower, Flat 326 TRIQ SAN GORG|||||m|4
+00, Mercury Towers, Apt 1906, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers, Apt 1906 TRIQ SAN GORG|||||m|4
+00, Mercury Towers, Apt 2003, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers, Apt 2003 TRIQ SAN GORG|||||m|4
+00, Mercury Towers, Flat 2108, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Towers, Flat 2108 TRIQ SAN GORG|||||m|4
+00, Mercury Towers, Level 8, Apartment 821, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Towers, Level 8, Apartment 821 TRIQ SAN GORG|||||m|4
+00, Mercury Towers, Level 8, Apartment 822, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Towers, Level 8, Apartment 822 TRIQ SAN GORG|||||m|4
+00, Oak Terrace, Flat 5, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Oak Terrace, Flat 5 TELGHET BIRKIRKARA|||||m|4
+00, Offshore Suites, Apt 11, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 11 TRIQ SANTU WISTIN|STJ 3350||||m|4
+00, Offshore Suites, Apt 18, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 18 TRIQ SANTU WISTIN|||||m|4
+00, Offshore Suites, Apt 23, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 23 TRIQ SANTU WISTIN|||||m|4
+00, Offshore Suites, Apt 24, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 24 TRIQ SANTU WISTIN|||||m|4
+00, Offshore Suites, Apt 38, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 38 TRIQ SANTU WISTIN|||||m|4
+00, Offshore Suites, Apt 40, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore Suites, Apt 40 TRIQ SANTU WISTIN|||||m|4
+00, Offshore suites, Apt 8, TRIQ SANTU WISTIN, SAN GILJAN|x||1|Offshore suites, Apt 8 TRIQ SANTU WISTIN|STJ 3350||||m|4
+00, Only Suites, Apt 2, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|Only Suites, Apt 2 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Only Suites, Apt 3, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|Only Suites, Apt 3 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Only Suites, Apt 4, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|Only Suites, Apt 4 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Only Suites, Apt 5, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|Only Suites, Apt 5 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Only Suites, Mais 1, TRIQ L- ARCISQOF ROMERO, SAN GILJAN|x||1|Only Suites, Mais 1 TRIQ L- ARCISQOF ROMERO|||||m|4
+00, Premier Court Flat 5, TRIQ FRANCIS ZAMMIT, SAN GILJAN|x||1|Premier Court Flat 5 TRIQ FRANCIS ZAMMIT|||||m|4
+00, Rose Park Apt 2, TRIQ ROSS, SAN GILJAN|x||1|Rose Park Apt 2 TRIQ ROSS|||||m|4
+00, The Oaks, Flat 5, TRIQ IL- BALLUT, SAN GILJAN|x||1|The Oaks, Flat 5 TRIQ IL- BALLUT|||||m|4
+00, The Seven FLT 22, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 22 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 23, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 23 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 33, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 33 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 36, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 36 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 41, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 41 TRIQ SAN GORG|||||m|4
+00, The Seven FLT 46, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven FLT 46 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 16, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 16 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 17, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 17 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 26, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 26 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 31, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 31 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 32, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 32 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 42, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 42 TRIQ SAN GORG|||||m|4
+00, The Seven Flt 43, TRIQ SAN GORG, SAN GILJAN|x||1|The Seven Flt 43 TRIQ SAN GORG|||||m|4
+00, Victoria Flat 11, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 11 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 14, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 14 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 15, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 15 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 16, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 16 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 2, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 2 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat 5, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat 5 TELGHET SAN GILJAN|||||m|4
+00, Victoria Flat8, TELGHET SAN GILJAN, SAN GILJAN|x||1|Victoria Flat8 TELGHET SAN GILJAN|||||m|4
+1, D'Oaks, TRIQ SAN MARK, SAN GILJAN|x||1|D'Oaks 1 TRIQ SAN MARK|||||m|4
+10, Catherine Court Flat 3, TRIQ IL- BALLUT, SAN GILJAN|x||1|Catherine Court Flat 3 10 TRIQ IL- BALLUT|||||m|4
+10, Flat 2 Catherine Court, TRIQ IL- BALLUT, SAN GILJAN|x||1|Flat 2 Catherine Court 10 TRIQ IL- BALLUT|||||m|4
+10, The Podium, TRIQ SAN MARK, TRIQ GDIDA FI, SAN GILJAN|x||1|The Podium 10 TRIQ SAN MARK, TRIQ GDIDA FI|STJ1251||||m|4
+100, Bridge End, Apt 42, TRIQ IZ- ZEBBUG, SAN GILJAN|x||1|Bridge End, Apt 42 100 TRIQ IZ- ZEBBUG|STJ 1111||||m|4
+101, Geranium Flat 4, TRIQ LUIGI APAP, SAN GILJAN|x||1|Geranium Flat 4 101 TRIQ LUIGI APAP|STJ 3225||||m|4
+103, Tamal/1,, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Tamal/1, 103 TELGHET BIRKIRKARA|||||m|4
+120, Apartment 1, TRIQ LAPSI, SAN GILJAN|x||1|Apartment 1 120 TRIQ LAPSI|||||m|4
+120, Apartment 2, TRIQ LAPSI, SAN GILJAN|x||1|Apartment 2 120 TRIQ LAPSI|||||m|4
+120, Apt O, TRIQ LAPSI, SAN GILJAN|x||1|Apt O 120 TRIQ LAPSI|||||m|4
+120, Flat 2, Lapsi Apartments, TRIQ LAPSI, SAN GILJAN|x||1|Flat 2, Lapsi Apartments 120 TRIQ LAPSI|STJ 1206||||m|4
+120, Flat 3, Lapsi Apartments, TRIQ LAPSI, SAN GILJAN|x||1|Flat 3, Lapsi Apartments 120 TRIQ LAPSI|STJ 1206||||m|4
+120, Lapsi Apartments Apt 1, TRIQ LAPSI, SAN GILJAN|x||1|Lapsi Apartments Apt 1 120 TRIQ LAPSI|STJ 1206||||m|4
+146, Gizimina Apartments, Apt 3, Triq Birkirkara, San Giljan [San Ġiljan]|x||1|Gizimina Apartments, Apt 3 146 TRIQ BIRKIRKARA|||||m|4
+14B Haven Lodge, 00, Triq Luigi Apap, San Giljan|x||1|14b Haven Lodge Triq Luigi Apap|||||m|4
+15, Triq Birkirkara, San Giljan|x||1|15 Triq Birkirkara|STJ 1305||||m|4
+157, Triq Il- Kbira, San Giljan|x||1|157 Triq Il- Kbira|STJ 1010||||m|4
+16, Mimosa Court, Apt 8, Triq Luigi Apap, San Giljan [San Ġiljan]|x||1|Mimosa Court, Apt 8 16 TRIQ LUIGI APAP|STJ3225||||m|4
+166, Triq Il- Mediterran, San Giljan|x||1|166 Triq Il- Mediterran|STJ 1871||||m|4
+168, Baetha Court, Penthouse 8, 4Th Floor, Telghet Birkirkara, San Giljan [San Ġiljan]|x||1|Baetha Court, Penthouse 8, 4th Floor 168 TELGHET BIRKIRKARA|STJ 1149||||m|4
+17, Beau Rivage Court, Apt 6, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||1|Beau Rivage Court, Apt 6 17 TRIQ GORG BORG OLIVIER|||||m|4
+186, Balluta Bay Apts Apt 3, TRIQ MANWEL DIMECH, SAN GILJAN|x||1|Balluta Bay Apts Apt 3 186 TRIQ MANWEL DIMECH|STJ 1051||||m|4
+190, Sea Reach Crt Apt 6, TRIQ IL- KBIRA, SAN GILJAN|x||1|Sea Reach Crt Apt 6 190 TRIQ IL- KBIRA|||||m|4
+2, The Caves Flat 1, TRIQ IL- BAJJA, SAN GILJAN|x||1|The Caves Flat 1 2 TRIQ IL- BAJJA|||||m|4
+2, The Caves Flat 2, TRIQ IL- BAJJA, SAN GILJAN|x||1|The Caves Flat 2 2 TRIQ IL- BAJJA|||||m|4
+2, The Caves Flat 3, TRIQ IL- BAJJA, SAN GILJAN|x||1|The Caves Flat 3 2 TRIQ IL- BAJJA|||||m|4
+2, The Caves Flat 4, TRIQ IL- BAJJA, SAN GILJAN|x||1|The Caves Flat 4 2 TRIQ IL- BAJJA|||||m|4
+2, The Caves Flat 5, TRIQ IL- BAJJA, SAN GILJAN|x||1|The Caves Flat 5 2 TRIQ IL- BAJJA|||||m|4
+20, Cloister Walk Blk 8 Flat 5A, TRIQ IL- KARMNU, SAN GILJAN|x||1|Cloister Walk Blk 8 Flat 5A 20 TRIQ IL- KARMNU|||||m|4
+21, Rockyvale Suites, TRIQ WIED GHOMOR, SAN GILJAN|x||1|Rockyvale Suites 21 TRIQ WIED GHOMOR|||||m|4
+225, Mercury Tower, Triq San Gorg, San Giljan|x||1|Mercury Tower 225 Triq San Gorg|STJ 3202||||m|4
+227, Telghet Birkirkara, San Giljan|x||1|227 Telghet Birkirkara|||||m|4
+227A, Flat 2, Telghet Birkirkara, San Giljan|x||1|227A, Flat 2 TELGHET BIRKIRKARA|||||m|4
+237, !b, Telghet Birkirkara, San Giljan|x||1|!b 237 Telghet Birkirkara|||||m|4
+237, Blk A Flat 5, Telghet Birkirkara, San Giljan [San Ġiljan]|x||1|Blk A Flat 5 237 TELGHET BIRKIRKARA|||||m|4
+237, Flat 2B, Telghet Birkirkara, SAN GILJAN|x||1|Flat 2B 237 Telghet Birkirkara|STJ 1149||||m|4
+24, Triq Il- Ballut, San Giljan|x||1|24 Triq Il- Ballut|||||m|4
+245, The Hill Flat 2, TELGHET BIRKIRKARA, SAN GILJAN|x||1|The Hill Flat 2 245 TELGHET BIRKIRKARA|STJ 1149||||m|4
+25, Premier Crt Apt2, Triq Francis Zammit, San Giljan|x||1|Premier Crt Apt2 25 Triq Francis Zammit|||||m|4
+25, Triq Il- Ballut, San Giljan|x||1|25 Triq Il- Ballut|||||m|4
+27, Oak Grove Flat 1, TRIQ IL- BALLUT, SAN GILJAN|x||1|Oak Grove Flat 1 27 TRIQ IL- BALLUT|stj1370||||m|4
+27, Triq Forrest, San Giljan|x||1|27 Triq Forrest|STJ2031||||m|4
+2707, Mercury Tower, TRIQ SAN GORG, SAN GILJAN|x||1|Mercury Tower 2707 TRIQ SAN GORG|STJ 3202||||m|4
+28, Triq Bonavita, SAN GILJAN|x||1|28 Triq Bonavita|STJ1234||||m|4
+2A, 237, Telghet Birkirkara, San Giljan|x||1|2a 237 Telghet Birkirkara|stj 1149||||m|4
+31, Apt 3 Spinola Park, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 3 Spinola Park 31 TRIQ MIKIEL ANG BORG|||||m|4
+316, Crt Mimosa, Flat 5, Triq Ross, San Giljan [San Ġiljan]|x||1|Crt Mimosa, Flat 5 316 TRIQ ROSS|Stj3225||||m|4
+32, Apt 2 Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 2 Spinola Parks 32 TRIQ MIKIEL ANG BORG|||||m|4
+33, Apt 1 Spinola Park, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 1 Spinola Park 33 TRIQ MIKIEL ANG BORG|||||m|4
+33, JTM Apartments Flat 10, TRIQ FRANCIS ZAMMIT, SAN GILJAN|x||1|JTM Apartments Flat 10 33 TRIQ FRANCIS ZAMMIT|STJ3221||||m|4
+39, Triq Il- Mensija, San Giljan|x||1|39 Triq Il- Mensija|||||m|4
+4, TRIANGLE, Apt 4, TRIQ LUIGI APAP, SAN GILJAN|x||1|TRIANGLE, Apt 4 4 TRIQ LUIGI APAP|STJ 3225||||m|4
+41, Apt no 8 Spinola Park, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 8 Spinola Park 41 TRIQ MIKIEL ANG BORG|||||m|4
+42, Apt no 7 Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 7 Spinola Parks 42 TRIQ MIKIEL ANG BORG|||||m|4
+43, Apt no 6 Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 6 Spinola Parks 43 TRIQ MIKIEL ANG BORG|||||m|4
+44, Apt 5 Spinola Park, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 5 Spinola Park 44 TRIQ MIKIEL ANG BORG|||||m|4
+45, Apt 4, Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 4, Spinola Parks 45 TRIQ MIKIEL ANG BORG|||||m|4
+47, Flat 2, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Flat 2 47 TELGHET BIRKIRKARA|||||m|4
+47, Maisonette, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Maisonette 47 TELGHET BIRKIRKARA|||||m|4
+5, 5A, St. Julian's Court, TRIQ IS- SUR FONS, SAN GILJAN|x||1|5A, St. Julian's Court 5 TRIQ IS- SUR FONS|||||m|4
+5, Azalea, Flat 2, TRIQ BONAVITA, SAN GILJAN|x||1|Azalea, Flat 2 5 TRIQ BONAVITA|STJ1364||||m|4
+5, Gleneagles, Flat 1, Triq Forrest, San Giljan [San Ġiljan]|x||1|Gleneagles, Flat 1 5 TRIQ FORREST|||||m|4
+5, St.Julian's Court, Flat 231, TRIQ IS- SUR FONS, SAN GILJAN|x||1|St.Julian's Court, Flat 231 5 TRIQ IS- SUR FONS|||||m|4
+50, Mary Flat 2, TRIQ ABBE R. A. DE VERTOT, SAN GILJAN|x||1|Mary Flat 2 50 TRIQ ABBE R. A. DE VERTOT|||||m|4
+503, Mercury Tower MT 503, TRIQ ELIJA ZAMMIT, SAN GILJAN|x||1|Mercury Tower MT 503 503 TRIQ ELIJA ZAMMIT|STJ1230||||m|4
+52, Mercury Suites Unit, Apt 521, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Suites Unit, Apt 521 52 TRIQ ELIJA ZAMMIT|||||m|4
+5B, St. Julian's Court, 5, Triq Is- Sur Fons, San Giljan|x||1|5B, St. Julian's Court 5 TRIQ IS- SUR FONS|||||m|4
+6 A+ Suites,  Apartment 4, Triq Francis Zammit, San Giljan|x||1|6 A+ Suites,  Apartment 4 TRIQ FRANCIS ZAMMIT|||||m|4
+6, Urban Oasis, Triq Mons Guido Calleja, San Giljan [San Ġiljan]|x||1|Urban Oasis 6 TRIQ MONS GUIDO CALLEJA|STJ 1220||||m|4
+60, Rockyvale Suites Flat 32, Triq Wied Ghomor, San Giljan|x||1|Rockyvale Suites Flat 32 60 Triq Wied Ghomor|sTJ 2046||||m|4
+61, Spinola Park Apt 13, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Spinola Park Apt 13 61 TRIQ MIKIEL ANG BORG|||||m|4
+62, Apt 12 Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt 12 Spinola Parks 62 TRIQ MIKIEL ANG BORG|||||m|4
+63, Apt no 11 Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 11 Spinola Parks 63 TRIQ MIKIEL ANG BORG|||||m|4
+64, Apt no 10, Spinola Parks, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 10, Spinola Parks 64 TRIQ MIKIEL ANG BORG|||||m|4
+65, Apt no 9, Spinola Park, TRIQ MIKIEL ANG BORG, SAN GILJAN|x||1|Apt no 9, Spinola Park 65 TRIQ MIKIEL ANG BORG|||||m|4
+6A+ Suites, Apartment 1, Triq Francis Zammit, San Giljan|x||1|6A+ Suites, Apartment 1 TRIQ FRANCIS ZAMMIT|||||m|4
+6A+ Suites, Apartment 2, Triq Francis Zammit, San Giljan|x||1|6A+ Suites, Apartment 2 TRIQ FRANCIS ZAMMIT|||||m|4
+6A+ Suites, Apartment 3, Triq Francis Zammit, San Giljan|x||1|6A+ Suites, Apartment 3 TRIQ FRANCIS ZAMMIT|||||m|4
+6A+ Suites, Apartment 5, Triq Francis Zammit, San Giljan|x||1|6A+ Suites, Apartment 5 TRIQ FRANCIS ZAMMIT|||||m|4
+71, Flat A4, TRIQ IL- MENSIJA, SAN GILJAN|x||1|Flat A4 71 TRIQ IL- MENSIJA|||||m|4
+72, Park Tower, Richmond Park, Penthouse 12, TRIQ IL- KBIRA, SAN GILJAN|x||1|Park Tower, Richmond Park, Penthouse 12 72 TRIQ IL- KBIRA|||||m|4
+73, Giuliani Apts, Apt 12, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||1|Giuliani Apts, Apt 12 73 TRIQ GORG BORG OLIVIER|||||m|4
+73, Giuliani Apts, Apt 13, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||1|Giuliani Apts, Apt 13 73 TRIQ GORG BORG OLIVIER|||||m|4
+73, Guliani Apartments, Apt 15, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Guliani Apartments, Apt 15 73 TRIQ GORG BORG OLIVIER|||||m|4
+73, Guliani Apartments, Apt 16, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Guliani Apartments, Apt 16 73 TRIQ GORG BORG OLIVIER|||||m|4
+74, Blumar Apts Flat 4, Triq Gorg Borg Olivier, SAN GILJAN|x||1|Blumar Apts Flat 4 74 Triq Gorg Borg Olivier|STJ 1081||||m|4
+75, Flat 4, Spinola View Apartments, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Flat 4, Spinola View Apartments 75 TRIQ GORG BORG OLIVIER|STJ 1342||||m|4
+75, Flat 5, Spinola View Apartment, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Flat 5, Spinola View Apartment 75 TRIQ GORG BORG OLIVIER|STJ 1342||||m|4
+8, Flat 1, TRIQ LAPSI, SAN GILJAN|x||1|Flat 1 8 TRIQ LAPSI|STJ1263||||m|4
+81, Bay View Flt 1, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Bay View Flt 1 81 TRIQ GORG BORG OLIVIER|stj 1080||||m|4
+82, Borg's Flat 1, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Borg's Flat 1 82 TELGHET BIRKIRKARA|||||m|4
+82, Borg's Flat 2, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Borg's Flat 2 82 TELGHET BIRKIRKARA|||||m|4
+82, Borg's Flat 3, TELGHET BIRKIRKARA, SAN GILJAN|x||1|Borg's Flat 3 82 TELGHET BIRKIRKARA|||||m|4
+82, Hub Apartment Flat 2, TRIQ IL- MENSIJA, SAN GILJAN|x||1|Hub Apartment Flat 2 82 TRIQ IL- MENSIJA|||||m|4
+84, Flat 3 Lapsi Crt, 00, Triq Lapsi, San Giljan|x||1|84, Flat 3 Lapsi Crt TRIQ LAPSI|||||m|4
+88, Apt 1, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Apt 1 88 TRIQ GORG BORG OLIVIER|||||m|4
+88, Triq Gorg Borg Olivier, San Giljan|x||1|88 Triq Gorg Borg Olivier|||||m|4
+89, Triq Gorg Borg Olivier, San Giljan|x||1|89 Triq Gorg Borg Olivier|STJ1080||||m|4
+9, Offshore Suites, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites 9 TRIQ SANTU WISTIN|STJ3310||||m|4
+91, Apt 6, TRIQ GORG BORG OLIVIER, SAN GILJAN|x||1|Apt 6 91 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 1001 Block A, Ballutta Terrace, Ir-Rampa Ta' San Giljan, San Giljan [San Ġiljan]|x||1|Apt 1001 Block A, Ballutta terrace IR-RAMPA TA' SAN GILJAN|STJ 1062||||m|4
+B11, Juel Residence, Triq Zammit Clapp, San Giljan [San Ġiljan]|x||1|B11, Juel Residence TRIQ ZAMMIT CLAPP|||||m|4
+Bayshore Flat 1, Triq Gorg Borg Olivier, San Giljan|x||1|Bayshore flat 1 TRIQ GORG BORG OLIVIER|||||m|4
+Carob 13A, 22, Triq Luigi Apap, San Giljan|x||1|Carob 13A 22 TRIQ LUIGI APAP|||||m|4
+Empire Flats , Flat 1, 00, Triq L- Imrabat, San Giljan|x||1|Empire Flats , Flat 1 TRIQ L- IMRABAT|||||m|4
+Equus, Apt 1, 44, Triq San Gorg, San Giljan|x||1|Equus, Apt 1 44 TRIQ SAN GORG|||||m|4
+Equus, Apt 2, 44, Triq San Gorg, San Giljan|x||1|Equus, Apt 2 44 TRIQ SAN GORG|||||m|4
+Equus, Apt 3, 44, Triq San Gorg, San Giljan|x||1|Equus, Apt 3 44 TRIQ SAN GORG|||||m|4
+Equus, Apt 4, 44, Triq San Gorg, San Giljan|x||1|Equus, Apt 4 44 TRIQ SAN GORG|||||m|4
+Flat 1, 6, Triq Is- Sorijiet, San Giljan [San Ġiljan]|x||1|Flat 1 6 TRIQ IS- SORIJIET|Str 1235||||m|4
+Flat 2, 88, Triq Gorg Borg Olivier, San Giljan|x||1|Flat 2 88 TRIQ GORG BORG OLIVIER|||||m|4
+Flat 6, 81, Triq Gorg Borg Olivier, San Giljan|x||1|Flat 6 81 TRIQ GORG BORG OLIVIER|STJ 1080||||m|4
+Gizimin Apartments, Apt 1, Triq L- Arcisqof Romero, San Giljan [San Ġiljan]|x||1|Gizimin Apartments, Apt 1 TRIQ L- ARCISQOF ROMERO|||||m|4
+Gizimina Apts, Flat 4, Triq L- Arcisqof Romero, San Giljan [San Ġiljan]|x||1|Gizimina Apts, Flat 4 TRIQ L- ARCISQOF ROMERO|||||m|4
+Greenfell Court Flat 17, 80, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x||1|Greenfell Court Flat 17 80 TRIQ GORG BORG OLIVIER|||||m|4
+Jules Residence, Flat 10, Triq Il- Qaliet, San Giljan|x||1|Jules Residence, Flat 10 TRIQ IL- QALIET|||||m|4
+Marble Arch Blk. B Ph 10, 23, Triq Lapsi, San Giljan [San Ġiljan]|x||1|Marble Arch Blk. B PH 10 23 TRIQ LAPSI|||||m|4
+Marble Arch Block D, Flat 2, 23, Triq Lapsi, San Giljan|x||1|Marble Arch Block D, Flat 2 23 TRIQ LAPSI|||||m|4
+Mazaron Flat 5, 60, Triq San Gorg, San Giljan|x||1|Mazaron Flat 5 60 TRIQ SAN GORG|||||m|4
+Mercury Suites Apt 525 Mercury Complex, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites Apt 525 Mercury Complex TRIQ SAN GORG|||||m|4
+Mercury Suites, 519, , Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites, 519, TRIQ SAN GORG|||||m|4
+Mercury Suites, 641, Triq San Gorg, San Giljan|x||1|Mercury Suites 641 TRIQ SAN GORG|STJ 3202||||m|4
+Mercury Suites, Apt 230, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt 230 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 232, Triq San Gorg, San Giljan|x||1|Mercury Suites, Apt 232 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 233, Triq San Gorg, San Giljan|x||1|Mercury Suites, Apt 233 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 420, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt 420 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 528, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt 528 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 535, Triq San Gorg, San Giljan|x||1|Mercury Suites, Apt 535 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt 636, Triq San Gorg, San Giljan|x||1|Mercury Suites, Apt 636 TRIQ SAN GORG|STJ 3202||||m|4
+Mercury Suites, Apt 639, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt 639 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Suites, Apt 729, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt 729 TRIQ SAN GORG|||||m|4
+Mercury Suites, Apt S 621, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Suites, Apt S 621 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Suites, Block B, Apt 540, Triq San Gorg, San Giljan|x||1|Mercury Suites, Block B, Apt 540 TRIQ SAN GORG|||||m|4
+Mercury Tower Apt 1808, Triq San Gorg, San Giljan|x||1|Mercury Tower Apt 1808 TRIQ SAN GORG|STJ 1230||||m|4
+Mercury Tower Apt 2110, Triq San Gorg, San Giljan|x||1|Mercury Tower Apt 2110 TRIQ SAN GORG|||||m|4
+Mercury Tower Apt 502, Triq San Gorg, San Giljan|x||1|Mercury Tower Apt 502 TRIQ SAN GORG|STJ 3202||||m|4
+Mercury Tower, Apt 1305, Triq Elija Zammit, San Giljan|x||1|Mercury Tower, Apt 1305 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1307, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1307 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1308, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1308 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1309, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1309 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1311, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1311 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1312, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1312 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1408, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1408 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1409, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 1409 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 1804, Triq San Gorg, San Giljan|x||1|Mercury Tower, Apt 1804 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 2008, Triq San Gorg, San Giljan|x||1|Mercury Tower, Apt 2008 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 2102, Triq San Gorg, San Giljan|x||1|Mercury Tower, Apt 2102 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 2211, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 2211 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 2401, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 2401 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 2412, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 2412 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 2509, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 2509 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 2607, Triq San Gorg, San Giljan|x||1|Mercury Tower, Apt 2607 TRIQ SAN GORG|STJ 4011||||m|4
+Mercury Tower, Apt 308, Triq Elija Zammit, San Giljan|x||1|Mercury Tower, Apt 308 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 509, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 509 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 529, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 529 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Apt 602, 00, Triq San Gorg, San Giljan|x||1|Mercury Tower, Apt 602 TRIQ SAN GORG|STJ 1230||||m|4
+Mercury Tower, Apt 606, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 606 TRIQ SAN GORG|||||m|4
+Mercury Tower, Apt 607, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Apt 607 TRIQ SAN GORG|||||m|4
+Mercury Tower, Block 2, Level 3, Apt 333, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Block 2, Level 3, Apt 333 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Block 3, Level 3, Apt 329, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Block 3, Level 3, Apt 329 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Flat 322, Triq San Gorg, San Giljan|x||1|Mercury Tower, Flat 322 TRIQ SAN GORG|||||m|4
+Mercury Tower, Flat 904, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Tower, Flat 904 TRIQ SAN GORG|||||m|4
+Mercury Tower, Floor 18, Apt 1805, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Floor 18, Apt 1805 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Tower, Floor 18, Apt 1809, Triq Elija Zammit, San Giljan [San Ġiljan]|x||1|Mercury Tower, Floor 18, Apt 1809 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Towers Apt 1402, Triq Elija Zammit, San Giljan|x||1|Mercury Towers Apt 1402 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Towers Apt 1405, 0, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 1405 TRIQ SAN GORG|STJ 1230||||m|4
+Mercury Towers Apt 1410, Triq Elija Zammit, San Giljan|x||1|Mercury Towers Apt 1410 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Towers Apt 1603, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 1603 TRIQ SAN GORG|||||m|4
+Mercury Towers Apt 1604, Triq Elija Zammit, San Giljan|x||1|Mercury Towers Apt 1604 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Towers Apt 1608, 0, Triq Elija Zammit, San Giljan|x||1|Mercury Towers Apt 1608 TRIQ ELIJA ZAMMIT|STJ 3150||||m|4
+Mercury Towers Apt 2009, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 2009 TRIQ SAN GORG|STJ3311||||m|4
+Mercury Towers Apt 2010, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 2010 TRIQ SAN GORG|STJ 3311||||m|4
+Mercury Towers Apt 2011, Triq Elija Zammit, San Giljan|x||1|Mercury Towers Apt 2011 TRIQ ELIJA ZAMMIT|||||m|4
+Mercury Towers Apt 2202, 0, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 2202 TRIQ SAN GORG|||||m|4
+Mercury Towers Apt 2508, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 2508 TRIQ SAN GORG|||||m|4
+Mercury Towers Apt 305, Triq San Gorg, San Giljan|x||1|Mercury Towers Apt 305 TRIQ SAN GORG|STJ 3311||||m|4
+Mercury Towers, Apt 1411, Triq San Gorg, San Giljan|x||1|Mercury Towers, Apt 1411 TRIQ SAN GORG|||||m|4
+Mercury Towers, Apt 1609, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Towers, Apt 1609 TRIQ SAN GORG|||||m|4
+Mercury Towers, Apt 1904, 00, Triq San Gorg, San Giljan|x||1|Mercury Towers, Apt 1904 TRIQ SAN GORG|||||m|4
+Mercury Towers, Apt 1910, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Towers, Apt 1910 TRIQ SAN GORG|||||m|4
+Mercury Towers, Apt 406, Triq San Gorg, San Giljan|x||1|Mercury Towers, Apt 406 TRIQ SAN GORG|||||m|4
+Mercury Towers, Apt 422, Triq San Gorg, San Giljan [San Ġiljan]|x||1|Mercury Towers, Apt 422 TRIQ SAN GORG|STJ3202||||m|4
+Mercury Towers, Apt 909, Triq San Gorg, San Giljan|x||1|Mercury Towers, Apt 909 TRIQ SAN GORG|||||m|4
+Offshore Apts, Apt 27, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Apts, Apt 27 TRIQ SANTU WISTIN|||||m|4
+Offshore Apts, Apt 29, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Apts, Apt 29 TRIQ SANTU WISTIN|||||m|4
+Offshore Apts, Apt 30, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Apts, Apt 30 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites Apt 41, 0, Triq Santu Wistin, San Giljan|x||1|Offshore Suites Apt 41 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apartment F, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apartment F TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt 14, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Apt 14 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt 21, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Apt 21 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt 25, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Apt 25 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt 35, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt 35 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt 36, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt 36 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt G, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt G TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt H, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt H TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt I, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt I TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt J, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt J TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt K, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt K TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt L, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt L TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt M, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt M TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt N, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt N TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Apt O, 00, Triq Santu Wistin, San Giljan|x||1|Offshore Suites, Apt O TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Level 5, Apt 1, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Level 5, Apt 1 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Level 5, Apt 2, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Level 5, Apt 2 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Level 5, Apt 3, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Level 5, Apt 3 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Level 5, Apt 4, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Level 5, Apt 4 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites, Level 5, Apt 5, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites, Level 5, Apt 5 TRIQ SANTU WISTIN|||||m|4
+Offshore Suites,Apt 37, Triq Santu Wistin, San Giljan [San Ġiljan]|x||1|Offshore Suites,Apt 37 TRIQ SANTU WISTIN|||||m|4
+P/H 7, 97, Triq Ta' Giorni, San Giljan|x||1|P/h 7 97 Triq Ta' Giorni|||||m|4
+Palm Spring, , 2, Triq Albert Mayr, San Giljan|x||1|Palm Spring, 2 TRIQ ALBERT MAYR|||||m|4
+Pender Gardens Block 15 Apt 1564, Triq Sant'andrija, Triq Gdida Fi, San Giljan|x||1|Pender gardens block 15 Apt 1564 TRIQ SANT'ANDRIJA, TRIQ GDIDA FI|||||m|4
+Portico Flat 5, 0, Triq Il- Mensija, San Giljan|x||1|Portico Flat 5 TRIQ IL- MENSIJA|BBG 1801||||m|4
+Portico, Flat 2, Triq Il- Mensija, San Giljan [San Ġiljan]|x||1|Portico, Flat 2 TRIQ IL- MENSIJA|||||m|4
+Se7en,  Apt 10, Triq Birkirkara, San Giljan [San Ġiljan]|x||1|Se7en,  Apt 10 TRIQ BIRKIRKARA|STJ 1309||||m|4
+Seven, Apt 4, Triq Birkirkara, San Giljan|x||1|Seven, Apt 4 TRIQ BIRKIRKARA|||||m|4
+Thames 4, 67, Triq San Gorg, San Giljan|x||1|Thames 4 67 TRIQ SAN GORG|||||m|4
+The Corner, 2, Triq Il- Klarissi, San Giljan [San Ġiljan]|x||1|The Corner 2 TRIQ IL- KLARISSI|||||m|4
+The Emms, Flat 2, 4, Triq Il- Qaliet, San Giljan|x||1|The Emms, Flat 2 4 TRIQ IL- QALIET|STJ3254||||m|4
+The Podium, Block B, M3, Triq San Mark, Triq Gdida Fi, San Giljan [San Ġiljan]|x||1|The Podium, Block B, M3 TRIQ SAN MARK, TRIQ GDIDA FI|STJ 1291||||m|4
+Wendy, Apt 4, 46, Triq Bonavita, San Giljan [San Ġiljan]|x||1|Wendy, Apt 4 46 TRIQ BONAVITA|||||m|4
+Wendy, Apt 5, 46, Triq Bonavita, San Giljan|x||1|Wendy, Apt 5 46 TRIQ BONAVITA|||||m|4
+00, Mimosa Court, Flat 1, TRIQ LUIGI APAP, SAN GILJAN|x|||Mimosa Court, Flat 1 TRIQ LUIGI APAP|||||m|4
+1, San Giljan Court, Block B, TRIQ LAPSI, SAN GILJAN|x|||San Giljan Court, Block B 1 TRIQ LAPSI|zzz 0000||||m|4
+12, Flat 7, Triq Gorg Borg Olivier, San Giljan|x|||Flat 7 12 Triq Gorg Borg Olivier|||||m|4
+12, Rock Vale Suites, TRIQ WIED GHOMOR, SAN GILJAN|x|||Rock Vale Suites 12 TRIQ WIED GHOMOR|||||m|4
+1A/109, Triq San Gorg, San Giljan|x|||1a/109 Triq San Gorg|||||m|4
+2, San Giljan Court, Block B, TRIQ LAPSI, SAN GILJAN|x|||San Giljan Court, Block B 2 TRIQ LAPSI|zzz 0000||||m|4
+3, San Giljan Court, Block B, TRIQ LAPSI, SAN GILJAN|x|||San Giljan Court, Block B 3 TRIQ LAPSI|zzz 0000||||m|4
+7Apartments|ap||||||yd|1gm|mo
+Apartments Mimosa|ap|||Triq Ross 16|||xl|1gm|mo
+Appartement touristique (nom non renseigné)|ap||||||ws|1g1|mo
+Appartement touristique (nom non renseigné)|ap|||6a|||wg|1fl|mo
+Carolina's Apartments|ap|||Triq it-Telgħa ta' Birkirkara 31|||wc|1hg|mo
+EF Balluta Bay Residence|ap|||Main St 48|||vz|1hn|mo
+La Plage Apt 2, Triq Gorg Borg Olivier, San Giljan [San Ġiljan]|x|||La Plage APT 2 TRIQ GORG BORG OLIVIER|||||m|4
+oltigia|ap|||Triq Fuq Il-Ǵonna 80|||x2|1fk|mo

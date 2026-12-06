@@ -1,0 +1,665 @@
+@mt_valletta|35.7|14.4|mt|Valletta
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Grand Hotel Excelsior|h|5|433|Triq l- Assedju l-Kbir|FRN 1810||1iv|t5||1
+Embassy Hotel (Superior)|h|4|81|Triq Santa Lucija||||||1
+Osborne Hotel|h|3|63|50 Triq Nofs In-nhar|VLT 1101||1j6|u9||1
+British Hotel|h|2|46|41 Triq Il- Batterija|vlt 1222||1ig|vg||1
+The Gomerino Hotel|h|4|44|247 Triq San Pawl||||||1
+La Falconeria Hotel|h|3|43|62,63,64 61 Triq Melita|||1j2|uk||1
+Castille Hotel|h|3|39|Misraħ Kastilja|VLT 1211||1ic|v2||1
+San Karlu Guesthouse|mh||30|24-29 Triq San Karlu||||||3
+Palais Le Brun Hotel|h|4|28|102, 103 101 Triq L- Ifran|||1jq|vq||1
+Palazzo Ignazio Aka Xavier House|mh||25|Triq San Pawl||||||3
+Rosselli- AX Privilege Hotel|h|5|25|167 Triq Il- Merkanti|||1j9|w2||1
+Grand Harbour Hotel|h|2|24|47 Triq Il- Batterija|||1ih|vi||1
+Romegas Hotel|h|5|22|41-47 Triq L- Ifran||||||1
+The Manoel Boutique Hotel (Bed & Breakfast)|h|3|22|Triq Tat- Teatru L-antik||||||1
+Cumberland Guest House|mh||21|112 111 Triq San Gwann||||||3
+Domus Zamittello|h|4|21|7 Triq Ir- Repubblika|||1io|up||1
+Rosaria Hotel|h|3|21|152 Triq Melita||||||1
+The Saint John Guest House|mh||21|Triq Il- Merkanti||||||3
+19 Rooms Guesthouse|mh||20|87,88 86 Triq San Kristofru||||||3
+Guest House De La Valette|mh||19|Triq Il- Merkanti||||||3
+66 St. Paul's|mh||18|66 Triq San Pawl||||||3
+HPM Pjazza Merkanti Boutique Living|mh||18|Triq Tat- Teatru L-antik||||||3
+Melior Boutique Guest House|mh||18|300 Triq Ir- Repubblika||||||3
+The  Barrister Guest House|mh||18|57 Triq San Kristofru|||1jj|vt||3
+The Capital Guest House|mh||18|48 46 Triq L- Arcisqof||||||3
+Mulberry Suites By The LVH Collection|mh||17|31 Triq L- Ifran||||||3
+Palazzo Paolina Hotel|h|2|15|102, 103 101 Triq San Pawl||||||1
+Iniala Harbour House Hotel|h|5|14|12 11 Sur Santa Barbara|||1ii|vp||1
+King Charles|mh||14|70-72 Triq Id- Dejqa||||||3
+Luciano Guest House|mh||13|21 Triq Il- Merkanti||||||3
+Palazzo Consiglia Guest House|mh||12|102 Triq Sant'orsla|VLT 1234||1iz|w8||3
+The Vincent Guest House|mh||12|84 Triq L- Isptar||||||3
+Casa Reale Guest House|mh||10|275 Triq Ir- Repubblika||||||3
+L'Ursolino Guest House|mh||10|82a Triq Sant'orsla||||||3
+Luciano Al Porto Boutique Accommodation|mh||10|255 Triq Sant'orsla||||||3
+Valhalla Guesthouse|mh||10|59 Triq San Patrizju||||||3
+Avalon Guest House|mh||9|163 Triq San Kristofru||||||3
+Iniala Solis|mh||9|232,233,234 and 236 TRIQ SANT'ORSLA||||||3
+It-Teatro Guest House|mh||9|74 Triq Tat- Teatru L-antik||||||3
+Capital Inn Guest House|mh||8|Triq Zekka||||||3
+Casa Asti Guest House|mh||8|18 Triq Sant'orsla||||||3
+Palazzo Jean Parisot Guest House|mh||8|76 Triq San Pawl||||||3
+The Republic|mh||8|35 Triq Ir- Repubblika||||||3
+Ajkla Mansion Guest House|mh||7|8 Triq L- Ajkla||||||3
+Bonheur Guest House|mh||7|18 Triq L- Inginieri|||1j6|u3||3
+Casa Ellul Guest House|mh||7|81 Triq Tat- Teatru L-antik||||||3
+Mandera's Boutique Suites & Dorms|ah||7|52 Triq San Patrizju||||||2
+SU29 Guest House|mh||7|29 Triq Sant'orsla|VLT 1230|||||3
+Battery House Guest House|mh||6|19 Triq Il- Batterija||||||3
+Casa Lapira Guest House|mh||6|239 Triq Sant'orsla||||||3
+San Marco Guesthouse|mh||6|7 Triq San Mark||||||3
+Tano's Boutique Guesthouse|mh||6|41 Triq San Pawl||||||3
+Casa Rocca Piccola Guest House|mh||5|53 Triq San Duminku||||||3
+Iniala Modern|mh||5|132 Triq Il- Lvant||||||3
+House of W|mh||4|Triq San Nikola||||||3
+Kursara Port View|mh||4|143 Triq Sant'orsla||||||3
+Sterling Luxury Suites|mh||4|18 Triq Mikiel Anton Vassalli||||||3
+The Coleridge Guest House|mh||4|,91 89 Triq L- Ifran|VLT1461|||||3
+The Hideway|mh||4|32 Sur Santa Barbara||||||3
+Valletta Dormitory Hostel|ah||3|65 Triq San Mark||||||2
+Barrakka Suites|mh||||||1ia|v8|o
+Palazzo Ignazio|h|4|||||1j2|w5|o
+The Phoenicia|h|5|||||1ia|tr|o
+0, 5/1, Sqaq Toni Bajada, Valletta|x||5|5/1 Sqaq Toni Bajada|||||m|4
+5, Triq San Kristofru, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||5|5 Triq San Kristofru|||||m|4
+0, Blk 1 Apt 5, TRIQ SAN DUMINKU, VALLETTA|x||4|Blk 1 Apt 5 TRIQ SAN DUMINKU|||||m|4
+0, Valletta House, TRIQ IL- LANCA, VALLETTA|x||4|Valletta House TRIQ IL- LANCA|||||m|4
+109, Flat 1, TRIQ SANTA LUCIJA, VALLETTA|x||4|Flat 1 109 TRIQ SANTA LUCIJA|||||m|4
+116, Triq San Gwann, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||4|116 Triq San Gwann|||||m|4
+125, Flat 3, TRIQ TAT- TEATRU L-ANTIK, VALLETTA|x||4|Flat 3 125 TRIQ TAT- TEATRU L-ANTIK|VLT 1426||||m|4
+17, Triq San Federiku, Valletta|x||4|17 Triq San Federiku|||||m|4
+21, Triq L- Inginieri, Valletta|x||4|21 Triq L- Inginieri|||||m|4
+236, Palazzino Valentina, TRIQ SAN PAWL, VALLETTA|x||4|Palazzino Valentina 236 TRIQ SAN PAWL|||||m|4
+5, Triq L- Arcisqof, Valletta|x||4|5 Triq L- Arcisqof|||||m|4
+68, Carafa Valletta Residence, TRIQ SAN KRISTOFRU, VALLETTA|x||4|Carafa Valletta Residence 68 TRIQ SAN KRISTOFRU|||||m|4
+0, 111/3, Triq Santa Lucija, Valletta|x||3|111/3 Triq Santa Lucija|||||m|4
+0, Blk C Flat 2, DAHLET GNIEN IS-SULTAN, VALLETTA|x||3|Blk C Flat 2 DAHLET GNIEN IS-SULTAN|||||m|4
+0, Blk C Flat 3, DAHLET GNIEN IS-SULTAN, VALLETTA|x||3|Blk C Flat 3 DAHLET GNIEN IS-SULTAN|||||m|4
+0, Ex Kullegg Flores Block B Flat 5, TRIQ L- IFRAN, VALLETTA|x||3|Ex Kullegg Flores Block B Flat 5 TRIQ L- IFRAN|VLT 1547||||m|4
+00, Block 2, Flat 9, TRIQ IL- MEDITERRAN, VALLETTA|x||3|Block 2, Flat 9 TRIQ IL- MEDITERRAN|||||m|4
+00, The 30, SUR SANTA BARBARA, VALLETTA|x||3|The 30 SUR SANTA BARBARA|||||m|4
+118, Apartment 1, TRIQ ZEKKA, VALLETTA|x||3|Apartment 1 118 TRIQ ZEKKA|VLT1515||||m|4
+13, flat 2, TRIQ IL- GENDUS, VALLETTA|x||3|flat 2 13 TRIQ IL- GENDUS|||||m|4
+133, La Vallette Flat 2, TRIQ ID- DEJQA, VALLETTA|x||3|La Vallette Flat 2 133 TRIQ ID- DEJQA|||||m|4
+143, Triq San Pawl, Valletta|x||3|143 Triq San Pawl|||||m|4
+16, Sqaq Toni Bajada, Valletta|x||3|16 Sqaq Toni Bajada|||||m|4
+178, Flat 12, TRIQ SAN KRISTOFRU, VALLETTA|x||3|Flat 12 178 TRIQ SAN KRISTOFRU|||||m|4
+179, Triq Ir- Repubblika, Valletta|x||3|179 Triq Ir- Repubblika|VLT 1218||||m|4
+3, Misrah Indipendenza, Valletta|x||3|3 Misrah Indipendenza|||||m|4
+42, Triq Il- Batterija, Valletta|x||3|42 Triq Il- Batterija|||||m|4
+51, Flat 4, TRIQ L- IFRAN, VALLETTA|x||3|Flat 4 51 TRIQ L- IFRAN|||||m|4
+51, St Ursola Building, TRIQ SANT'ORSLA, VALLETTA|x||3|St Ursola Building 51 TRIQ SANT'ORSLA|VLT 1232||||m|4
+6, Triq San Mark, Valletta|x||3|6 Triq San Mark|||||m|4
+68, Pistacchio, Flat 3B, Triq Il- Lvant, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||3|Pistacchio, Flat 3B 68 TRIQ IL- LVANT|||||m|4
+77, Flat 2, TRIQ SANT'ORSLA, VALLETTA|x||3|Flat 2 77 TRIQ SANT'ORSLA|||||m|4
+79, Casa Mananni, TRIQ L- IFRAN, VALLETTA|x||3|Casa Mananni 79 TRIQ L- IFRAN|VLT1456||||m|4
+79, Flat NRU, 5, TRIQ IL- PUNENT, VALLETTA|x||3|Flat NRU, 5 79 TRIQ IL- PUNENT|VLT1539||||m|4
+Blk 1 Apt 6, Triq Il- Mediterran, Valletta|x||3|Blk 1 Apt 6 TRIQ IL- MEDITERRAN|||||m|4
+Flat 2, 14, Triq San Mikiel, Valletta|x||3|Flat 2 14 TRIQ SAN MIKIEL|||||m|4
+Flat 3, 14, Triq San Mikiel, Valletta|x||3|Flat 3 14 TRIQ SAN MIKIEL|||||m|4
+Flat 5, 44, Triq Nofs In-Nhar, Valletta|x||3|Flat 5 44 TRIQ NOFS IN-NHAR|||||m|4
+0, 17b, Misrah Sant'iermu, Valletta|x||2|17b Misrah Sant'iermu|||||m|4
+0, 1d, Triq San Patrizju, Valletta|x||2|1d Triq San Patrizju|VLT 1370||||m|4
+0, 52/8, Triq Sant'orsla, Valletta|x||2|52/8 Triq Sant'orsla|||||m|4
+00, 45 Santorini Apts Flt 1, TRIQ SANT'ORSLA, VALLETTA|x||2|45 Santorini Apts Flt 1 TRIQ SANT'ORSLA|||||m|4
+00, Blokk ta Bieb il-Belt , bieb 2 flat 2, Triq il- Papa Piju V, VALLETTA|x||2|Blokk ta Bieb il-Belt , bieb 2 flat 2 Triq il- Papa Piju V|||||m|4
+00, Ok Ltd 147/3, Triq Santa Lucija, Valletta|x||2|Ok Ltd 147/3 Triq Santa Lucija|||||m|4
+00, Vincenti Buildings, Block 13, Flat 24, TRIQ ID- DEJQA, VALLETTA|x||2|Vincenti Buildings, Block 13, Flat 24 TRIQ ID- DEJQA|||||m|4
+1, 122, Triq San Kristofru, Valletta|x||2|1 122 Triq San Kristofru|||||m|4
+10, Apt 2, TRIQ ID- DEJQA, VALLETTA|x||2|Apt 2 10 TRIQ ID- DEJQA|||||m|4
+10, Apt 6, TRIQ ID- DEJQA, VALLETTA|x||2|Apt 6 10 TRIQ ID- DEJQA|||||m|4
+10, D, Triq L- Ajkla, Valletta|x||2|D 10 Triq L- Ajkla|VLT1310||||m|4
+10, Duplex, TRIQ L- INGINIERI, VALLETTA|x||2|Duplex 10 TRIQ L- INGINIERI|VLT 1320||||m|4
+10, Penthouse, TRIQ L- INGINIERI, VALLETTA|x||2|Penthouse 10 TRIQ L- INGINIERI|VLT 1320||||m|4
+100, Apt 3, TRIQ SANT'ORSLA, VALLETTA|x||2|Apt 3 100 TRIQ SANT'ORSLA|VLT 1233||||m|4
+101, Triq Santa Lucija, Valletta|x||2|101 Triq Santa Lucija|||||m|4
+104, Palazzo Ducoss Flat 9, TRIQ SAN DUMINKU, VALLETTA|x||2|Palazzo Ducoss Flat 9 104 TRIQ SAN DUMINKU|VLT1601||||m|4
+104, Palazzo Ducoss, Flat 8, TRIQ SAN DUMINKU, VALLETTA|x||2|Palazzo Ducoss, Flat 8 104 TRIQ SAN DUMINKU|VLT 1601||||m|4
+105, Triq Il- Punent, Valletta|x||2|105 Triq Il- Punent|VLT1537||||m|4
+108, Flat 5, TRIQ ZEKKA, VALLETTA|x||2|Flat 5 108 TRIQ ZEKKA|||||m|4
+110, Flat 3, TRIQ SAN KRISTOFRU, VALLETTA|x||2|Flat 3 110 TRIQ SAN KRISTOFRU|VLT 1461||||m|4
+117, 117c, Triq San Kristofru, Valletta|x||2|117c 117 Triq San Kristofru|VLT1461||||m|4
+121A, Triq San Kristofru, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|121a Triq San Kristofru|||||m|4
+122, Flat 6, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Flat 6 122 TRIQ SAN NIKOLA|||||m|4
+123, Apt 4, TRIQ SANT'ORSLA, VALLETTA|x||2|Apt 4 123 TRIQ SANT'ORSLA|VLT 1236||||m|4
+123, Flat 7, Triq Sant'orsla, Valletta|x||2|Flat 7 123 Triq Sant'orsla|VLT 0000||||m|4
+123, Flat 8, TRIQ SANT'ORSLA, VALLETTA|x||2|Flat 8 123 TRIQ SANT'ORSLA|||||m|4
+123, Triq Ir- Repubblika, Valletta|x||2|123 Triq Ir- Repubblika|||||m|4
+123, Triq San Kristofru, Valletta|x||2|123 Triq San Kristofru|||||m|4
+125, Triq Tat- Teatru L-antik, Valletta|x||2|125 Triq Tat- Teatru L-antik|||||m|4
+129, Flat 2, TRIQ ZEKKA, VALLETTA|x||2|Flat 2 129 TRIQ ZEKKA|||||m|4
+13, Bull Apartment,Flat 1, TRIQ IL- GENDUS, VALLETTA|x||2|Bull Apartment,Flat 1 13 TRIQ IL- GENDUS|||||m|4
+132, Triq Marsamxett, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|132 Triq Marsamxett|||||m|4
+137, Triq Zekka, Valletta|x||2|137 Triq Zekka|||||m|4
+138, Triq Sant'orsla, Valletta|x||2|138 Triq Sant'orsla|||||m|4
+138, Triq Zekka, Valletta|x||2|138 Triq Zekka|||||m|4
+140, Valletta Maisonette, TRIQ IL- PUNENT, VALLETTA|x||2|Valletta Maisonette 140 TRIQ IL- PUNENT|||||m|4
+145, Casa Kurt, TRIQ SAN DUMINKU, VALLETTA|x||2|Casa Kurt 145 TRIQ SAN DUMINKU|||||m|4
+148, Block B, Flat 1, TRIQ L- IFRAN, VALLETTA|x||2|Block B, Flat 1 148 TRIQ L- IFRAN|||||m|4
+15, Flat 5, TRIQ L- INGINIERI, VALLETTA|x||2|Flat 5 15 TRIQ L- INGINIERI|||||m|4
+153, Valletta Boutique Ltd, Triq San Nikola, Valletta|x||2|Valletta Boutique Ltd 153 Triq San Nikola|||||m|4
+154, Apt 2, TRIQ SAN PAWL, VALLETTA|x||2|Apt 2 154 TRIQ SAN PAWL|VLT1218||||m|4
+158, Flt 1, TRIQ SAN DUMINKU, VALLETTA|x||2|Flt 1 158 TRIQ SAN DUMINKU|||||m|4
+163, Apt 2, TRIQ SAN PAWL, VALLETTA|x||2|Apt 2 163 TRIQ SAN PAWL|||||m|4
+163, Flat 1, TRIQ SAN PAWL, VALLETTA|x||2|Flat 1 163 TRIQ SAN PAWL|VLT 1218||||m|4
+17, Triq Sant'andrija, Valletta|x||2|17 Triq Sant'andrija|VLT1341||||m|4
+17/18, Sur Santa Barbara, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|17/18 Sur Santa Barbara|VLT1961||||m|4
+171, Triq Ir- Repubblika, Valletta|x||2|171 Triq Ir- Repubblika|||||m|4
+173, Flat 5, TRIQ IR- REPUBBLIKA, VALLETTA|x||2|Flat 5 173 TRIQ IR- REPUBBLIKA|||||m|4
+173, Flat 6, TRIQ IR- REPUBBLIKA, VALLETTA|x||2|Flat 6 173 TRIQ IR- REPUBBLIKA|||||m|4
+179, Triq Santa Lucija, Valletta|x||2|179 Triq Santa Lucija|||||m|4
+18, 1a, Triq Mikiel Anton Vassalli, Valletta|x||2|1a 18 Triq Mikiel Anton Vassalli|||||m|4
+18, 1b, Triq Mikiel Anton Vassalli, Valletta|x||2|1b 18 Triq Mikiel Anton Vassalli|||||m|4
+182, Lucky Star Apt 103, TRIQ SAN PAWL, VALLETTA|x||2|Lucky Star Apt 103 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 203, TRIQ SAN PAWL, VALLETTA|x||2|Lucky Star Apt 203 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 303, TRIQ SAN PAWL, VALLETTA|x||2|Lucky Star Apt 303 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 403, TRIQ SAN PAWL, VALLETTA|x||2|Lucky Star Apt 403 182 TRIQ SAN PAWL|||||m|4
+188, Block E, Flat 12, Triq Sant'orsla, Valletta [Il-Belt Valletta (?Itt� Umilissima)]|x||2|Block E, Flat 12 188 TRIQ SANT'ORSLA|||||m|4
+188G, Flat 11, Triq Sant'orsla, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|188G, Flat 11 TRIQ SANT'ORSLA|||||m|4
+19, Valletta Apartment Flt 2, TRIQ SAN PAWL, VALLETTA|x||2|Valletta Apartment Flt 2 19 TRIQ SAN PAWL|||||m|4
+197, Flat 2, TRIQ MELITA, VALLETTA|x||2|Flat 2 197 TRIQ MELITA|VLT 1129||||m|4
+201, Triq San Pawl, Valletta|x||2|201 Triq San Pawl|||||m|4
+21, Flat 1, TRIQ ZEKKA, VALLETTA|x||2|Flat 1 21 TRIQ ZEKKA|||||m|4
+21, Flat 4, TRIQ SAN PAWL, VALLETTA|x||2|Flat 4 21 TRIQ SAN PAWL|||||m|4
+21, Triq Sant'andrija, Valletta|x||2|21 Triq Sant'andrija|||||m|4
+214, Triq San Pawl, Valletta|x||2|214 Triq San Pawl|||||m|4
+218, Triq L- Ifran, Valletta|x||2|218 Triq L- Ifran|||||m|4
+223, Triq Ir- Repubblika, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|223 Triq Ir- Repubblika|||||m|4
+23, Triq Tal- Karmnu, Valletta|x||2|23 Triq Tal- Karmnu|VLT 1501||||m|4
+24, Triq It- Tramuntana, Valletta|x||2|24 Triq It- Tramuntana|||||m|4
+26, 27, Triq Sant'anna, Valletta|x||2|27 26 Triq Sant'anna|||||m|4
+32, Apartment 5, TRIQ SAN PAWL, VALLETTA|x||2|Apartment 5 32 TRIQ SAN PAWL|VLT 1210||||m|4
+34, Triq San Nikola, Valletta|x||2|34 Triq San Nikola|||||m|4
+37, Triq L- Isptar, Valletta|x||2|37 Triq L- Isptar|||||m|4
+4, Barrakka Suites Apt. 2, TRIQ IL- BATTERIJA, VALLETTA|x||2|Barrakka Suites Apt. 2 4 TRIQ IL- BATTERIJA|||||m|4
+4, Barrakka Suites Flat 1, TRIQ IL- BATTERIJA, VALLETTA|x||2|Barrakka Suites Flat 1 4 TRIQ IL- BATTERIJA|||||m|4
+41, Is-Safra, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Is-Safra 41 TRIQ SAN NIKOLA|||||m|4
+42, Jean De La Vallette Boutique Living, Apartment 11, TRIQ SAN ZAKKARIJA, VALLETTA|x||2|Jean De La Vallette Boutique Living, Apartment 11 42 TRIQ SAN ZAKKARIJA|||||m|4
+44, Apt 8, TRIQ ZEKKA, VALLETTA|x||2|Apt 8 44 TRIQ ZEKKA|||||m|4
+45, Santorini Court, Valletta Property Rentals Flat 6, TRIQ SANT'ORSLA, VALLETTA|x||2|Santorini Court, Valletta Property Rentals Flat 6 45 TRIQ SANT'ORSLA|||||m|4
+45, Santorini Flat 3, TRIQ SANT'ORSLA, VALLETTA|x||2|Santorini Flat 3 45 TRIQ SANT'ORSLA|||||m|4
+45, Santorini Flat 5, TRIQ SANT'ORSLA, VALLETTA|x||2|Santorini Flat 5 45 TRIQ SANT'ORSLA|||||m|4
+49, Flat 1, TRIQ SAN MARK, VALLETTA|x||2|Flat 1 49 TRIQ SAN MARK|||||m|4
+49, Flat 2, TRIQ SAN PATRIZJU, VALLETTA|x||2|Flat 2 49 TRIQ SAN PATRIZJU|||||m|4
+49, Triq L- Arcisqof, Valletta|x||2|49 Triq L- Arcisqof|||||m|4
+5, Triq Il- Merkanti, Valletta|x||2|5 Triq Il- Merkanti|||||m|4
+50/4, Triq L- Arcisqof, Valletta|x||2|50/4 Triq L- Arcisqof|||||m|4
+51, Apartment 11, TRIQ L- IFRAN, VALLETTA|x||2|Apartment 11 51 TRIQ L- IFRAN|||||m|4
+51, Apt 6, TRIQ L- IFRAN, VALLETTA|x||2|Apt 6 51 TRIQ L- IFRAN|||||m|4
+51, Apts 16, TRIQ L- IFRAN, VALLETTA|x||2|Apts 16 51 TRIQ L- IFRAN|||||m|4
+51, Flat 2, TRIQ L- IFRAN, VALLETTA|x||2|Flat 2 51 TRIQ L- IFRAN|||||m|4
+51, V & B Flt 1, TRIQ L- IFRAN, VALLETTA|x||2|V & B Flt 1 51 TRIQ L- IFRAN|||||m|4
+52, Triq L- Arcisqof, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|52 Triq L- Arcisqof|VLT 1447||||m|4
+52/2, Triq Sant'orsla, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|52/2 Triq Sant'orsla|||||m|4
+53, Triq Il- Batterija, Valletta|x||2|53 Triq Il- Batterija|||||m|4
+55, Triq Il- Batterija, Valletta|x||2|55 Triq Il- Batterija|VLT1223||||m|4
+6, Triq Il- Gdida, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|6 Triq Il- Gdida|||||m|4
+60, Flat 3, TRIQ MELITA, VALLETTA|x||2|Flat 3 60 TRIQ MELITA|VLT 1121||||m|4
+62, Flat 3, TRIQ IL- LVANT, VALLETTA|x||2|Flat 3 62 TRIQ IL- LVANT|||||m|4
+63, Apt 501, TRIQ IL- PUNENT, VALLETTA|x||2|Apt 501 63 TRIQ IL- PUNENT|||||m|4
+63, Flat 402, TRIQ IL- PUNENT, VALLETTA|x||2|Flat 402 63 TRIQ IL- PUNENT|||||m|4
+63, Orangerie Lodge Flat 401, TRIQ IL- PUNENT, VALLETTA|x||2|Orangerie Lodge Flat 401 63 TRIQ IL- PUNENT|||||m|4
+64, Triq Il- Batterija, Valletta|x||2|64 Triq Il- Batterija|VLT 6420||||m|4
+65, Harbour Heights Emvin Suite, TRIQ IL- BATTERIJA, VALLETTA|x||2|Harbour Heights Emvin Suite 65 TRIQ IL- BATTERIJA|||||m|4
+66, Flat 2, TRIQ TAT- TEATRU L-ANTIK, VALLETTA|x||2|Flat 2 66 TRIQ TAT- TEATRU L-ANTIK|||||m|4
+68, Matcha, Flat 3A, Triq Il- Lvant, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Matcha, Flat 3A 68 TRIQ IL- LVANT|||||m|4
+78, Flat 2, Triq Zekka, Valletta|x||2|Flat 2 78 Triq Zekka|VLT 1519||||m|4
+78, Flat 3, TRIQ ZEKKA, VALLETTA|x||2|Flat 3 78 TRIQ ZEKKA|VLT 1519||||m|4
+78, Flat 4, Triq Zekka, Valletta|x||2|Flat 4 78 Triq Zekka|VLT 0000||||m|4
+81, Triq San Pawl, Valletta|x||2|81 Triq San Pawl|VLT 1213||||m|4
+85, Triq Santa Lucija, Valletta|x||2|85 Triq Santa Lucija|||||m|4
+86, Suite 10, TRIQ SAN PAWL, VALLETTA|x||2|Suite 10 86 TRIQ SAN PAWL|||||m|4
+86, Triq Santa Lucija, Valletta|x||2|86 Triq Santa Lucija|||||m|4
+89, Flat 5, TRIQ SAN DUMINKU, VALLETTA|x||2|Flat 5 89 TRIQ SAN DUMINKU|||||m|4
+89, Flat 6, TRIQ SAN DUMINKU, VALLETTA|x||2|Flat 6 89 TRIQ SAN DUMINKU|||||m|4
+9, Flat 4B, Triq Il- Merkanti, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Flat 4B 9 TRIQ IL- MERKANTI|||||m|4
+9, Triq Mikiel Anton Vassalli, Valletta|x||2|9 Triq Mikiel Anton Vassalli|VLT 1310||||m|4
+91, Flat2, TRIQ L- ARCISQOF, VALLETTA|x||2|Flat2 91 TRIQ L- ARCISQOF|VLT1443||||m|4
+93, E, Sqaq Tat- Teatru L-Antik, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|E 93 Sqaq Tat- Teatru L-antik|||||m|4
+94, 94B, Old Theatre Lane, VALLETTA|x||2|94B 94 Old Theatre Lane|VLT1481||||m|4
+99, Valletta Mint Apartment, TRIQ ZEKKA, VALLETTA|x||2|Valletta Mint Apartment 99 TRIQ ZEKKA|||||m|4
+Apartment 14, 178, Triq San Kristofru, Valletta|x||2|Apartment 14 178 TRIQ SAN KRISTOFRU|VLT1468||||m|4
+Apt 1, 179, Triq Il- Merkanti, Valletta|x||2|Apt 1 179 TRIQ IL- MERKANTI|||||m|4
+Apt 2, 10, Triq Il- Mediterran, Valletta|x||2|Apt 2 10 TRIQ IL- MEDITERRAN|||||m|4
+Apt 2, 31, Triq San Federiku, Valletta|x||2|Apt 2 31 TRIQ SAN FEDERIKU|||||m|4
+Apt 3, 51, Triq L- Ifran, Valletta|x||2|Apt 3 51 TRIQ L- IFRAN|||||m|4
+Apt 301, 63, Triq Il- Punent, Valletta|x||2|Apt 301 63 TRIQ IL- PUNENT|||||m|4
+Apt 4, 44, Triq Nofs In-Nhar, Valletta|x||2|Apt 4 44 TRIQ NOFS IN-NHAR|||||m|4
+Apt 5, 51, Triq L- Ifran, Valletta|x||2|Apt 5 51 TRIQ L- IFRAN|||||m|4
+Apt 6, 21, Triq San Karlu, Valletta|x||2|Apt 6 21 TRIQ SAN KARLU|||||m|4
+Apt 8, 31, Triq San Federiku, Valletta|x||2|Apt 8 31 TRIQ SAN FEDERIKU|||||m|4
+Basement, 46, Triq Nofs In-Nhar, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Basement 46 TRIQ NOFS IN-NHAR|||||m|4
+Flat 1, 104, Triq Zekka, Valletta|x||2|Flat 1 104 TRIQ ZEKKA|||||m|4
+Flat 1, 108, Triq L- Arcisqof, Valletta|x||2|Flat 1 108 TRIQ L- ARCISQOF|||||m|4
+Flat 1, 14, Triq San Mikiel, Valletta|x||2|Flat 1 14 TRIQ SAN MIKIEL|||||m|4
+Flat 1, 140, Triq San Nikola, Valletta|x||2|Flat 1 140 TRIQ SAN NIKOLA|||||m|4
+Flat 1, 147, Triq San Pawl, Valletta|x||2|Flat 1 147 TRIQ SAN PAWL|||||m|4
+Flat 1, 49, Triq Marsamxett, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Flat 1 49 TRIQ MARSAMXETT|||||m|4
+Flat 2, 100, Triq Sant'orsla, Valletta|x||2|Flat 2 100 TRIQ SANT'ORSLA|||||m|4
+Flat 2, 108, Triq L- Arcisqof, Valletta|x||2|Flat 2 108 TRIQ L- ARCISQOF|||||m|4
+Flat 2, 125, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Flat 2 125 TRIQ SAN NIKOLA|||||m|4
+Flat 3, 108, Triq L- Arcisqof, Valletta|x||2|Flat 3 108 TRIQ L- ARCISQOF|||||m|4
+Flat 4, 107, Triq Ir- Repubblika, Valletta|x||2|Flat 4 107 TRIQ IR- REPUBBLIKA|||||m|4
+Flat 4, 108, Triq L- Arcisqof, Valletta|x||2|Flat 4 108 TRIQ L- ARCISQOF|||||m|4
+Flat 4, 15, Triq Nofs In-Nhar, Valletta|x||2|Flat 4 15 TRIQ NOFS IN-NHAR|||||m|4
+Flat 4, 184, Triq San Pawl, Valletta|x||2|Flat 4 184 TRIQ SAN PAWL|||||m|4
+Flat 4, 24, Triq Sant'orsla, Valletta|x||2|Flat 4 24 TRIQ SANT'ORSLA|VLT 1535||||m|4
+Flat 5 Brittania House, 60, Triq Melita, Valletta|x||2|Flat 5 Brittania House 60 TRIQ MELITA|||||m|4
+Flat 5, 14, Triq San Mikiel, Valletta|x||2|Flat 5 14 TRIQ SAN MIKIEL|||||m|4
+Flat 6, 106, Triq L- Ifran, Valletta|x||2|Flat 6 106 TRIQ L- IFRAN|VLT 1458||||m|4
+Harbour Heights Regina Suite, 65, Triq Il- Batterija, Valletta|x||2|Harbour Heights Regina Suite 65 TRIQ IL- BATTERIJA|VLT 1223||||m|4
+No.185B, Casa Manduca Delicata, Flat 1, Triq L- Ifran, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|No.185B, Casa Manduca Delicata, Flat 1 TRIQ L- IFRAN|||||m|4
+No.185B, Casa Manduca Delicata, Flat 3, Triq L- Ifran, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|No.185B, Casa Manduca Delicata, Flat 3 TRIQ L- IFRAN|||||m|4
+Palazzo Ducess Apt 2, 104, Triq San Duminku, Valletta|x||2|Palazzo Ducess Apt 2 104 TRIQ SAN DUMINKU|||||m|4
+Palazzo Ducoss, 3Rd Floor, Flat 11, 104, Triq San Duminku, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Palazzo Ducoss, 3rd Floor, Flat 11 104 TRIQ SAN DUMINKU|||||m|4
+Palazzo Ducoss, Flat 1, 104, Triq San Duminku, Valletta|x||2|Palazzo Ducoss, Flat 1 104 TRIQ SAN DUMINKU|||||m|4
+Sqaq Toni Bajada, 20, Triq Ir- Repubblika, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||2|Sqaq toni Bajada 20 TRIQ IR- REPUBBLIKA|||||m|4
+St. Paul's Bldgs 43J/5, Triq Il- Punent, Valletta|x||2|St. Paul's Bldgs 43J/5 TRIQ IL- PUNENT|VLT1532||||m|4
+The Domnic Flat 2, 6, Triq San Duminku, Valletta|x||2|The Domnic Flat 2 6 TRIQ SAN DUMINKU|||||m|4
+0, 103-104 Palazzo Ducoss Flat 5, TRIQ SAN DUMINKU, VALLETTA|x||1|103-104 Palazzo Ducoss Flat 5 TRIQ SAN DUMINKU|VLT 1601||||m|4
+0, 103-104 Palazzo Ducoss, Flat 7, TRIQ SAN DUMINKU, VALLETTA|x||1|103-104 Palazzo Ducoss, Flat 7 TRIQ SAN DUMINKU|VLT 1601||||m|4
+0, 10B San Biaggio Steps, TRIQ SANT'ANDRIJA, VALLETTA|x||1|10B San Biaggio Steps TRIQ SANT'ANDRIJA|||||m|4
+0, 149/2, Triq San Duminku, Valletta|x||1|149/2 Triq San Duminku|||||m|4
+0, 149/3, Triq San Duminku, Valletta|x||1|149/3 Triq San Duminku|||||m|4
+0, 149b, Triq San Duminku, Valletta|x||1|149b Triq San Duminku|||||m|4
+0, 32/33, Triq L- Ifran, Valletta|x||1|32/33 Triq L- Ifran|||||m|4
+0, 32b, Triq L- Isptar, Valletta|x||1|32b Triq L- Isptar|||||m|4
+0, 33a, Triq San Nikola, Valletta|x||1|33a Triq San Nikola|||||m|4
+0, 62/5, Triq Il- Lvant, Valletta|x||1|62/5 Triq Il- Lvant|||||m|4
+0, 75a, Triq L- Isptar, Valletta|x||1|75a Triq L- Isptar|||||m|4
+0, 99/2, Triq Tat- Teatru L-antik, Valletta|x||1|99/2 Triq Tat- Teatru L-antik|||||m|4
+0, 9a, Triq Mikiel Anton Vassalli, Valletta|x||1|9a Triq Mikiel Anton Vassalli|Vlt 1310||||m|4
+0, FLT2, 56D, Triq Zekka, TRIQ ZEKKA, VALLETTA|x||1|FLT2, 56D, Triq Zekka TRIQ ZEKKA|VLT 1518||||m|4
+0, Flat 13/1, TRIQ IL- MEDITERRAN, VALLETTA|x||1|Flat 13/1 TRIQ IL- MEDITERRAN|||||m|4
+0, Flat 13/2, TRIQ IL- MEDITERRAN, VALLETTA|x||1|Flat 13/2 TRIQ IL- MEDITERRAN|||||m|4
+0, No 16/17, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|No 16/17 TRIQ IL- BATTERIJA|||||m|4
+0, Vincenti Buildings 205/6, TRIQ L- IFRAN, VALLETTA|x||1|Vincenti Buildings 205/6 TRIQ L- IFRAN|||||m|4
+00, 28a, Triq Sant'anna, Valletta|x||1|28a Triq Sant'anna|||||m|4
+00, 45 Flt 2, TRIQ SANT'ORSLA, VALLETTA|x||1|45 Flt 2 TRIQ SANT'ORSLA|||||m|4
+00, 69 Flt 7, TRIQ IL- MERKANTI, VALLETTA|x||1|69 Flt 7 TRIQ IL- MERKANTI|VLT 1117||||m|4
+00, 7a,, Triq San Federiku, Valletta|x||1|7a, Triq San Federiku|||||m|4
+00, 8, Triq Il- Gendus, Valletta|x||1|8 Triq Il- Gendus|||||m|4
+00, 92b, TRIQ L- ARCISQOF, VALLETTA|x||1|92b TRIQ L- ARCISQOF|||||m|4
+00, Flt 1 11A, TRIQ L- AJKLA, VALLETTA|x||1|Flt 1 11A TRIQ L- AJKLA|||||m|4
+00, Jean De La Valette Boutique Living 42 Apartment 5, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Valette Boutique Living 42 Apartment 5 TRIQ SAN ZAKKARIJA|||||m|4
+00, Jean De La Valette Boutique Living 42 Apartment 6, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Valette Boutique Living 42 Apartment 6 TRIQ SAN ZAKKARIJA|||||m|4
+00, Jean De La Vallette Boutique Living 42 Apartment 7, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Vallette Boutique Living 42 Apartment 7 TRIQ SAN ZAKKARIJA|||||m|4
+00, Jean De La Vallette Boutique Living 42 Apartment 8, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Vallette Boutique Living 42 Apartment 8 TRIQ SAN ZAKKARIJA|||||m|4
+00, Jean De La vallette Boutique Living 42 Apartment 1, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La vallette Boutique Living 42 Apartment 1 TRIQ SAN ZAKKARIJA|||||m|4
+00, Jean De La vallette Boutique Living 42 Apartment 2, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La vallette Boutique Living 42 Apartment 2 TRIQ SAN ZAKKARIJA|||||m|4
+00, Sally Port City Pad 11/A2, TRIQ L- AJKLA, VALLETTA|x||1|Sally Port City Pad 11/A2 TRIQ L- AJKLA|||||m|4
+00, The House in Old Mint 73A, TRIQ ZEKKA, VALLETTA|x||1|The House in Old Mint 73A TRIQ ZEKKA|VLT 1519||||m|4
+00, The House in Old Mint Street 73B, TRIQ ZEKKA, VALLETTA|x||1|The House in Old Mint Street 73B TRIQ ZEKKA|VLT 1519||||m|4
+1, 190, Triq Melita, Valletta|x||1|1 190 Triq Melita|||||m|4
+1, 71, Triq Il- Merkanti, Valletta|x||1|1 71 Triq Il- Merkanti|||||m|4
+10, Apt 1, TRIQ ID- DEJQA, VALLETTA|x||1|Apt 1 10 TRIQ ID- DEJQA|||||m|4
+10, Apt 3, TRIQ ID- DEJQA, VALLETTA|x||1|Apt 3 10 TRIQ ID- DEJQA|||||m|4
+10, Apt 4, TRIQ ID- DEJQA, VALLETTA|x||1|Apt 4 10 TRIQ ID- DEJQA|||||m|4
+10, Apt 5, TRIQ ID- DEJQA, VALLETTA|x||1|Apt 5 10 TRIQ ID- DEJQA|||||m|4
+10, Flat 2, TRIQ L- INGINIERI, VALLETTA|x||1|Flat 2 10 TRIQ L- INGINIERI|VLT 1320||||m|4
+10, Flat 4, TRIQ L- INGINIERI, VALLETTA|x||1|Flat 4 10 TRIQ L- INGINIERI|VLT 1320||||m|4
+10, Triq L- Inginieri, Valletta|x||1|10 Triq L- Inginieri|VLT 1320||||m|4
+10, Triq L- Isptar, Valletta|x||1|10 Triq L- Isptar|vlt1646||||m|4
+10, Triq San Mark, Valletta|x||1|10 Triq San Mark|||||m|4
+100, /1 Casa Milanese, TRIQ IL- MERKANTI, VALLETTA|x||1|/1 Casa Milanese 100 TRIQ IL- MERKANTI|||||m|4
+100, /2 Casa Milanese, TRIQ IL- MERKANTI, VALLETTA|x||1|/2 Casa Milanese 100 TRIQ IL- MERKANTI|||||m|4
+100, /3 Casa Milanese, TRIQ IL- MERKANTI, VALLETTA|x||1|/3 Casa Milanese 100 TRIQ IL- MERKANTI|||||m|4
+100, Triq L- Arcisqof, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|100 Triq L- Arcisqof|||||m|4
+100, Triq San Duminku, Valletta|x||1|100 Triq San Duminku|||||m|4
+101, Triq Sant'orsla, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|101 Triq Sant'orsla|||||m|4
+106, Triq San Kristofru, Valletta|x||1|106 Triq San Kristofru|||||m|4
+107, Flat 1A, TRIQ IR- REPUBBLIKA, VALLETTA|x||1|Flat 1A 107 TRIQ IR- REPUBBLIKA|VLT1119||||m|4
+108, Triq Ir- Repubblika, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|108 Triq Ir- Repubblika|||||m|4
+108, Triq San Kristofru, Valletta|x||1|108 Triq San Kristofru|||||m|4
+108A, Triq Ir- Repubblika, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|108a Triq Ir- Repubblika|VLT1119||||m|4
+11, Capital City Suites, TRIQ SAN MARK, VALLETTA|x||1|Capital City Suites 11 TRIQ SAN MARK|VLT 1120||||m|4
+11, Triq L- Isptar, Valletta|x||1|11 Triq L- Isptar|||||m|4
+11, Triq Sant'anton, Valletta|x||1|11 Triq Sant'anton|||||m|4
+110, Valletta Apartment Flat 2, TRIQ SAN KRISTOFRU, VALLETTA|x||1|Valletta Apartment Flat 2 110 TRIQ SAN KRISTOFRU|||||m|4
+114, Flat 2, TRIQ IR- REPUBBLIKA, VALLETTA|x||1|Flat 2 114 TRIQ IR- REPUBBLIKA|||||m|4
+11A Apt 3, Triq L- Ajkla, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|11A Apt 3 TRIQ L- AJKLA|||||m|4
+12, Design Studio, TRIQ L- AJKLA, VALLETTA|x||1|Design Studio 12 TRIQ L- AJKLA|VLT 1561||||m|4
+12, Triq San Mikiel, Valletta|x||1|12 Triq San Mikiel|||||m|4
+120, Triq San Nikola, Valletta|x||1|120 Triq San Nikola|VLT 0000||||m|4
+120, Triq Zekka, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|120 Triq Zekka|||||m|4
+122, Flat 3, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 3 122 TRIQ SAN NIKOLA|||||m|4
+122, Triq San Gwann, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|122 Triq San Gwann|||||m|4
+123, Manoel Flats, Flat 2, TRIQ SANT'ORSLA, VALLETTA|x||1|Manoel Flats, Flat 2 123 TRIQ SANT'ORSLA|VLT 1232||||m|4
+124, Triq Zekka, Valletta|x||1|124 Triq Zekka|||||m|4
+127, Triq Il- Punent, Valletta|x||1|127 Triq Il- Punent|||||m|4
+13, Triq Sant'anton, Valletta|x||1|13 Triq Sant'anton|||||m|4
+130, Unit 1, TRIQ L- IFRAN, VALLETTA|x||1|Unit 1 130 TRIQ L- IFRAN|VLT1457||||m|4
+131, Triq Il- Punent, Valletta|x||1|131 Triq Il- Punent|VLT 1533||||m|4
+131, Triq San Nikola, Valletta|x||1|131 Triq San Nikola|||||m|4
+131B, Iconic Studio, Triq L- Ifran, Valletta|x||1|131B, Iconic Studio TRIQ L- IFRAN|||||m|4
+133, La Vallette, Flat 3, TRIQ ID- DEJQA, VALLETTA|x||1|La Vallette, Flat 3 133 TRIQ ID- DEJQA|||||m|4
+133, La Vallette, Flat 4, TRIQ ID- DEJQA, VALLETTA|x||1|La Vallette, Flat 4 133 TRIQ ID- DEJQA|||||m|4
+134, Flat 3, Triq Marsamxett, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 3 134 TRIQ MARSAMXETT|||||m|4
+134, Flat 5, Triq Marsamxett, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 5 134 TRIQ MARSAMXETT|||||m|4
+134, Flat 6, Triq Marsamxett, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 6 134 TRIQ MARSAMXETT|||||m|4
+134, Triq Id- Dejqa, Valletta|x||1|134 Triq Id- Dejqa|||||m|4
+134, Triq Sant'orsla, Valletta|x||1|134 Triq Sant'orsla|||||m|4
+135, Triq Il- Punent, Valletta|x||1|135 Triq Il- Punent|||||m|4
+136, Apt 1, Triq L- Ifran, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Apt 1 136 TRIQ L- IFRAN|||||m|4
+136, Apt 2, Triq L- Ifran, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Apt 2 136 TRIQ L- IFRAN|||||m|4
+136, Apt 3, Triq L- Ifran, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Apt 3 136 TRIQ L- IFRAN|||||m|4
+136, Triq Zekka, Valletta|x||1|136 Triq Zekka|||||m|4
+13A My Little House, Triq San Mikiel, Valletta|x||1|13A My Little House TRIQ SAN MIKIEL|VLT1854||||m|4
+14, Apt 1, TRIQ FELIC, VALLETTA|x||1|Apt 1 14 TRIQ FELIC|||||m|4
+14, Apt 10, TRIQ FELIC, VALLETTA|x||1|Apt 10 14 TRIQ FELIC|||||m|4
+14, Apt 11, TRIQ FELIC, VALLETTA|x||1|Apt 11 14 TRIQ FELIC|||||m|4
+14, Apt 13, TRIQ FELIC, VALLETTA|x||1|Apt 13 14 TRIQ FELIC|||||m|4
+14, Apt 14, TRIQ FELIC, VALLETTA|x||1|Apt 14 14 TRIQ FELIC|||||m|4
+14, Apt 15, TRIQ FELIC, VALLETTA|x||1|Apt 15 14 TRIQ FELIC|||||m|4
+14, Apt 16, TRIQ FELIC, VALLETTA|x||1|Apt 16 14 TRIQ FELIC|||||m|4
+14, Apt 3, TRIQ FELIC, VALLETTA|x||1|Apt 3 14 TRIQ FELIC|||||m|4
+14, Apt 4, TRIQ FELIC, VALLETTA|x||1|Apt 4 14 TRIQ FELIC|||||m|4
+14, Apt 7, TRIQ FELIC, VALLETTA|x||1|Apt 7 14 TRIQ FELIC|||||m|4
+14, Apt 8, TRIQ FELIC, VALLETTA|x||1|Apt 8 14 TRIQ FELIC|||||m|4
+14, Apt 9, TRIQ FELIC, VALLETTA|x||1|Apt 9 14 TRIQ FELIC|||||m|4
+14, Triq Sant'anton, Valletta|x||1|14 Triq Sant'anton|||||m|4
+14/15, Triq Il- Gendus, Valletta|x||1|14/15 Triq Il- Gendus|||||m|4
+140, /4, Triq San Nikola, Valletta|x||1|/4 140 Triq San Nikola|||||m|4
+142, Valletta Vintage, TRIQ SAN PAWL, VALLETTA|x||1|Valletta Vintage 142 TRIQ SAN PAWL|VLT 1218||||m|4
+143A, Triq L- Arcisqof, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|143a TRIQ L- ARCISQOF|||||m|4
+144, Triq Sant'orsla, Valletta|x||1|144 Triq Sant'orsla|||||m|4
+146, Triq Zekka, Valletta|x||1|146 Triq Zekka|||||m|4
+149, Apt 1, TRIQ SAN DUMINKU, VALLETTA|x||1|Apt 1 149 TRIQ SAN DUMINKU|||||m|4
+15, Sqaq Toni Bajada, Valletta|x||1|15 Sqaq Toni Bajada|||||m|4
+15, Triq L- Imtiehen, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|15 Triq L- Imtiehen|||||m|4
+154, G.B.Apartments, TRIQ SAN DUMINKU, VALLETTA|x||1|G.B.Apartments 154 TRIQ SAN DUMINKU|||||m|4
+155, Apt 1, TRIQ SAN NIKOLA, VALLETTA|x||1|Apt 1 155 TRIQ SAN NIKOLA|||||m|4
+155, Apt 2, TRIQ SAN NIKOLA, VALLETTA|x||1|Apt 2 155 TRIQ SAN NIKOLA|||||m|4
+155, Merkanti, TRIQ IL- MERKANTI, VALLETTA|x||1|Merkanti 155 TRIQ IL- MERKANTI|||||m|4
+156, Flat 10, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 10 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 3, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 3 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 4, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 4 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 5, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 5 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 6, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 6 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 7, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 7 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 8, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 8 156 TRIQ SAN NIKOLA|||||m|4
+156, Flat 9, TRIQ SAN NIKOLA, VALLETTA|x||1|Flat 9 156 TRIQ SAN NIKOLA|||||m|4
+156, Triq San Pawl, Valletta|x||1|156 Triq San Pawl|||||m|4
+157, Triq San Duminku, Valletta|x||1|157 Triq San Duminku|||||m|4
+158, Flat 3, TRIQ SAN DUMINKU, VALLETTA|x||1|Flat 3 158 TRIQ SAN DUMINKU|||||m|4
+158, Triq Sant'orsla, Valletta|x||1|158 Triq Sant'orsla|||||m|4
+158A, 0, Triq San Duminku, Valletta|x||1|158a Triq San Duminku|||||m|4
+16, Flat 1 Grand Master Suite, TRIQ TAL- KARMNU, VALLETTA|x||1|Flat 1 Grand Master Suite 16 TRIQ TAL- KARMNU|||||m|4
+16, Flat 2 Bastion Suite, TRIQ TAL- KARMNU, VALLETTA|x||1|Flat 2 Bastion Suite 16 TRIQ TAL- KARMNU|||||m|4
+16, Flat 3 Grand Harbour Suite, TRIQ TAL- KARMNU, VALLETTA|x||1|Flat 3 Grand Harbour Suite 16 TRIQ TAL- KARMNU|||||m|4
+161, Triq San Duminku, Valletta|x||1|161 Triq San Duminku|||||m|4
+164, Triq San Duminku, Valletta|x||1|164 Triq San Duminku|vlt 1607||||m|4
+182, Lucky Star Apt 201, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 201 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 202, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 202 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 301, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 301 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 302, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 302 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 401, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 401 182 TRIQ SAN PAWL|||||m|4
+182, Lucky Star Apt 402, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Lucky Star Apt 402 182 TRIQ SAN PAWL|||||m|4
+193, Triq Melita, Valletta|x||1|193 Triq Melita|||||m|4
+194, Flat 1, TRIQ IL- MERKANTI, VALLETTA|x||1|Flat 1 194 TRIQ IL- MERKANTI|||||m|4
+194, Flat 4, TRIQ IL- MERKANTI, VALLETTA|x||1|Flat 4 194 TRIQ IL- MERKANTI|||||m|4
+198, 1, Triq Ir- Repubblika, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|1 198 Triq Ir- Repubblika|||||m|4
+198, A, Triq San Pawl, Valletta|x||1|A 198 Triq San Pawl|||||m|4
+198, Flat 3, TRIQ IR- REPUBBLIKA, VALLETTA|x||1|Flat 3 198 TRIQ IR- REPUBBLIKA|||||m|4
+2, 190, Triq Melita, Valletta|x||1|2 190 Triq Melita|||||m|4
+2, 71, Triq Il- Merkanti, Valletta|x||1|2 71 Triq Il- Merkanti|||||m|4
+2, Maison La Vallette, TRIQ SAN PATRIZJU, VALLETTA|x||1|Maison La Vallette 2 TRIQ SAN PATRIZJU|||||m|4
+20, Triq Sant'anton, Valletta|x||1|20 Triq Sant'anton|||||m|4
+20, Triq Tal- Karmnu, Valletta|x||1|20 Triq Tal- Karmnu|||||m|4
+20, Triq Zekka, Valletta|x||1|20 Triq Zekka|||||m|4
+203, Triq San Pawl, Valletta|x||1|203 Triq San Pawl|||||m|4
+21, Apt 3, Triq San Karlu, Valletta|x||1|21, Apt 3 TRIQ SAN KARLU|||||m|4
+21, Apt 4, TRIQ SAN KARLU, VALLETTA|x||1|Apt 4 21 TRIQ SAN KARLU|VLT 1550||||m|4
+21, Apt 5, TRIQ SAN KARLU, VALLETTA|x||1|Apt 5 21 TRIQ SAN KARLU|VLT 1550||||m|4
+21, Ground Floor, TRIQ SAN KARLU, VALLETTA|x||1|Ground Floor 21 TRIQ SAN KARLU|||||m|4
+21, Triq Sant'anton, Valletta|x||1|21 Triq Sant'anton|||||m|4
+22, A, Triq Tal- Karmnu, Valletta|x||1|A 22 Triq Tal- Karmnu|||||m|4
+22, Flat 4, MISRAH SANT'IERMU, VALLETTA|x||1|Flat 4 22 MISRAH SANT'IERMU|||||m|4
+22, Old Lodge Unit 11, TRIQ IT- TRAMUNTANA, VALLETTA|x||1|Old Lodge Unit 11 22 TRIQ IT- TRAMUNTANA|||||m|4
+22, Old Lodge Unit 13, TRIQ IT- TRAMUNTANA, VALLETTA|x||1|Old Lodge Unit 13 22 TRIQ IT- TRAMUNTANA|||||m|4
+22, Triq Sant'anton, Valletta|x||1|22 Triq Sant'anton|||||m|4
+22, unit 7, TRIQ IT- TRAMUNTANA, VALLETTA|x||1|unit 7 22 TRIQ IT- TRAMUNTANA|||||m|4
+23, Triq San Federiku, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|23 Triq San Federiku|||||m|4
+23, Triq Sant'anton, Valletta|x||1|23 Triq Sant'anton|||||m|4
+24, /25, Triq Sant'andrija, Valletta|x||1|/25 24 Triq Sant'andrija|||||m|4
+24, Flat 1, TRIQ SANT'ORSLA, VALLETTA|x||1|Flat 1 24 TRIQ SANT'ORSLA|||||m|4
+24, Triq San Federiku, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|24 Triq San Federiku|||||m|4
+24, Triq Sant'anton, Valletta|x||1|24 Triq Sant'anton|||||m|4
+26, Flat 2, TRIQ L- ISPTAR, VALLETTA|x||1|Flat 2 26 TRIQ L- ISPTAR|||||m|4
+26, Flat 8, TRIQ L- ISPTAR, VALLETTA|x||1|Flat 8 26 TRIQ L- ISPTAR|VLT1644||||m|4
+26, Triq Sant'orsla, Valletta|x||1|26 Triq Sant'orsla|||||m|4
+264, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|264 Triq San Pawl|||||m|4
+28, Triq Il- Batterija, Valletta|x||1|28 Triq Il- Batterija|||||m|4
+28, Triq San Nikola, Valletta|x||1|28 Triq San Nikola|||||m|4
+28, Triq Sant'orsla, Valletta|x||1|28 Triq Sant'orsla|||||m|4
+280, Flt 4, TRIQ SAN PAWL, VALLETTA|x||1|Flt 4 280 TRIQ SAN PAWL|||||m|4
+280/1, 280, Triq San Pawl, Valletta|x||1|280/1 280 Triq San Pawl|||||m|4
+280/3, 280, Triq San Pawl, Valletta|x||1|280/3 280 Triq San Pawl|||||m|4
+29, Triq Sant'anna, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|29 Triq Sant'anna|||||m|4
+3, St.Anne, Triq Sant'anna, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|St.Anne 3 TRIQ SANT'ANNA|||||m|4
+3, Triq Il- Batterija, Valletta|x||1|3 Triq Il- Batterija|||||m|4
+30, Triq It- Tramuntana, Valletta|x||1|30 Triq It- Tramuntana|||||m|4
+31, It-Tikka, Triq L- Isptar, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|It-Tikka 31 TRIQ L- ISPTAR|||||m|4
+31, Triq Sant'anna, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|31 Triq Sant'anna|VLT 1580||||m|4
+32, Apartment 2, TRIQ SAN PAWL, VALLETTA|x||1|Apartment 2 32 TRIQ SAN PAWL|VLT 1210||||m|4
+32, Apt 1, TRIQ SAN PAWL, VALLETTA|x||1|Apt 1 32 TRIQ SAN PAWL|VLT 1210||||m|4
+32, Triq Il- Mediterran, Valletta|x||1|32 Triq Il- Mediterran|||||m|4
+32, Triq San Federiku, Valletta|x||1|32 Triq San Federiku|||||m|4
+32, Triq Sant'anna, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|32 Triq Sant'anna|||||m|4
+33, Triq Sant'anna, Valletta|x||1|33 Triq Sant'anna|VLT 1580||||m|4
+336, Triq San Pawl, Valletta|x||1|336 Triq San Pawl|||||m|4
+34, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|34 Triq Il- Batterija|||||m|4
+35, Spacious Apartments Flat 4, TRIQ SAN FEDERIKU, VALLETTA|x||1|Spacious Apartments Flat 4 35 TRIQ SAN FEDERIKU|||||m|4
+38, Triq L- Isptar, Valletta|x||1|38 Triq L- Isptar|||||m|4
+38C, Flat 2, Triq Zekka, Valletta|x||1|38c, Flat 2 Triq Zekka|||||m|4
+39, 39a, Triq San Duminku, Valletta|x||1|39a 39 Triq San Duminku|||||m|4
+39, Apt 2, TRIQ L- ISPTAR, VALLETTA|x||1|Apt 2 39 TRIQ L- ISPTAR|||||m|4
+4, 190, Triq Melita, Valletta|x||1|4 190 Triq Melita|||||m|4
+4, Sur Santa Barbara, Valletta|x||1|4 Sur Santa Barbara|||||m|4
+4, Triq San Nikola, Valletta|x||1|4 Triq San Nikola|||||m|4
+40, Ground Floor, TRIQ ZEKKA, VALLETTA|x||1|Ground Floor 40 TRIQ ZEKKA|||||m|4
+41, Flat 5, Triq Marsamxett, Valletta|x||1|41, Flat 5 TRIQ MARSAMXETT|||||m|4
+42, Jean De La Valette Boutique Living Apartment 9, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Valette Boutique Living Apartment 9 42 TRIQ SAN ZAKKARIJA|||||m|4
+42, Jean De La Vallette Apt 3, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Vallette Apt 3 42 TRIQ SAN ZAKKARIJA|||||m|4
+42, Jean De La Vallette Apt 4, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Vallette Apt 4 42 TRIQ SAN ZAKKARIJA|||||m|4
+42, Jean De La Vallette Boutique Living Apartment 10, TRIQ SAN ZAKKARIJA, VALLETTA|x||1|Jean De La Vallette Boutique Living Apartment 10 42 TRIQ SAN ZAKKARIJA|||||m|4
+43, Triq Il- Batterija, Valletta|x||1|43 Triq Il- Batterija|||||m|4
+45, Santorini Flat 4, TRIQ SANT'ORSLA, VALLETTA|x||1|Santorini Flat 4 45 TRIQ SANT'ORSLA|||||m|4
+45, Triq L- Ibjar, Valletta|x||1|45 Triq L- Ibjar|||||m|4
+45, Triq San Nikola, Valletta|x||1|45 Triq San Nikola|||||m|4
+46, Triq San Pawl, Valletta|x||1|46 Triq San Pawl|||||m|4
+47, Triq San Nikola, Valletta|x||1|47 Triq San Nikola|||||m|4
+47, Triq Sant'orsla, Valletta|x||1|47 Triq Sant'orsla|VLT 0000||||m|4
+48, Flat 13, TRIQ SANT'ORSLA, VALLETTA|x||1|Flat 13 48 TRIQ SANT'ORSLA|||||m|4
+48, Flat 14, TRIQ SANT'ORSLA, VALLETTA|x||1|Flat 14 48 TRIQ SANT'ORSLA|||||m|4
+48, Flt 3, Triq Sant'orsla, Valletta|x||1|Flt 3 48 Triq Sant'orsla|||||m|4
+48, VALLETTA MERISI SUITES, Flat 4, TRIQ SANT'ORSLA, VALLETTA|x||1|VALLETTA MERISI SUITES, Flat 4 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 1, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 1 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 10, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 10 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 2, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 2 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 5, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 5 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 6, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 6 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 7, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 7 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 8, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 8 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites Flat 9, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites Flat 9 48 TRIQ SANT'ORSLA|||||m|4
+48, Valletta Merisi Suites, Flt 12, Triq Sant'orsla, Valletta|x||1|Valletta Merisi Suites, Flt 12 48 Triq Sant'orsla|||||m|4
+48, Valletta Merisi Suites, TRIQ SANT'ORSLA, VALLETTA|x||1|Valletta Merisi Suites 48 TRIQ SANT'ORSLA|||||m|4
+49, Fl. 2, TRIQ SAN MARK, VALLETTA|x||1|Fl. 2 49 TRIQ SAN MARK|VLT 1363||||m|4
+49, Flat 3, TRIQ SAN PATRIZJU, VALLETTA|x||1|Flat 3 49 TRIQ SAN PATRIZJU|||||m|4
+49, Harbour View Apts Apt 2, TRIQ MARSAMXETT, VALLETTA|x||1|Harbour View Apts Apt 2 49 TRIQ MARSAMXETT|||||m|4
+49, Triq Il- Batterija, Valletta|x||1|49 Triq Il- Batterija|VLT1111||||m|4
+4A, Triq Sant'anton, Valletta|x||1|4a Triq Sant'anton|VLT 1111||||m|4
+50, Valletta Seafront, TRIQ MARSAMXETT, VALLETTA|x||1|Valletta Seafront 50 TRIQ MARSAMXETT|||||m|4
+51, Flat 4B, TRIQ L- ARCISQOF, VALLETTA|x||1|Flat 4B 51 TRIQ L- ARCISQOF|Vlt 1447||||m|4
+51, Flat 4a, Triq L- Arcisqof, Valletta|x||1|Flat 4a 51 Triq L- Arcisqof|vlt 1447||||m|4
+52, A & B, Triq L- Arcisqof, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|A & B 52 Triq L- Arcisqof|||||m|4
+52, Triq Il- Batterija, Valletta|x||1|52 Triq Il- Batterija|||||m|4
+53, Apt 1, TRIQ ZEKKA, VALLETTA|x||1|Apt 1 53 TRIQ ZEKKA|||||m|4
+53, Triq L- Ibjar, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|53 Triq L- Ibjar|||||m|4
+54, 8, Triq L- Ibjar, Valletta|x||1|54 8 Triq L- Ibjar|||||m|4
+54, Triq Il- Batterija, Valletta|x||1|54 Triq Il- Batterija|||||m|4
+55, Triq Il- Punent, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|55 Triq Il- Punent|||||m|4
+55, Triq San Mark, Valletta|x||1|55 Triq San Mark|VLT 1365||||m|4
+58, Triq San Duminku, Valletta|x||1|58 Triq San Duminku|||||m|4
+58, Triq San Mark, Valletta|x||1|58 Triq San Mark|||||m|4
+59, Flat 1, TRIQ L- ARCISQOF, VALLETTA|x||1|Flat 1 59 TRIQ L- ARCISQOF|||||m|4
+6, Triq Il- Gendus, Valletta|x||1|6 Triq Il- Gendus|||||m|4
+6, Triq Sant'anna, Valletta|x||1|6 Triq Sant'anna|||||m|4
+6, Valletta 1900 FLAT 2, TRIQ TAT- TEATRU L-ANTIK, VALLETTA|x||1|Valletta 1900 FLAT 2 6 TRIQ TAT- TEATRU L-ANTIK|||||m|4
+6, Valletta 1940 Flat 1, TRIQ TAT- TEATRU L-ANTIK, VALLETTA|x||1|Valletta 1940 Flat 1 6 TRIQ TAT- TEATRU L-ANTIK|||||m|4
+6, Valletta 1960 Flat 3, TRIQ TAT- TEATRU L-ANTIK, VALLETTA|x||1|Valletta 1960 Flat 3 6 TRIQ TAT- TEATRU L-ANTIK|||||m|4
+60, Valletta G-House, TRIQ IT- TRAMUNTANA, VALLETTA|x||1|Valletta G-House 60 TRIQ IT- TRAMUNTANA|VLT 1665||||m|4
+61, Triq Il- Punent, Valletta|x||1|61 Triq Il- Punent|VLT 1538||||m|4
+61A/62, Triq Il- Batterija, Valletta|x||1|61a/62 Triq Il- Batterija|||||m|4
+62, Abdilla Buildings Level -1, Triq L- Ifran, Valletta|x||1|Abdilla Buildings Level -1 62 Triq L- Ifran|||||m|4
+62, Apt 5 Abdilla Bldgs, TRIQ L- IFRAN, VALLETTA|x||1|Apt 5 Abdilla Bldgs 62 TRIQ L- IFRAN|||||m|4
+63, Apt 1, TRIQ L- ARCISQOF, VALLETTA|x||1|Apt 1 63 TRIQ L- ARCISQOF|VLT 1535||||m|4
+63, Apt 2, TRIQ L- ARCISQOF, VALLETTA|x||1|Apt 2 63 TRIQ L- ARCISQOF|VLT1449||||m|4
+63, Apt 3, TRIQ L- ARCISQOF, VALLETTA|x||1|Apt 3 63 TRIQ L- ARCISQOF|VLT1449||||m|4
+63, Orangerie Lodge, Flat 101, TRIQ IL- PUNENT, VALLETTA|x||1|Orangerie Lodge, Flat 101 63 TRIQ IL- PUNENT|||||m|4
+63, Orangerie Lodge, TRIQ IL- PUNENT, VALLETTA|x||1|Orangerie Lodge 63 TRIQ IL- PUNENT|||||m|4
+63, Triq L- Ibjar, Valletta|x||1|63 Triq L- Ibjar|VLT 1118||||m|4
+64, Triq San Mark, Valletta|x||1|64 Triq San Mark|VLT 0000||||m|4
+65, Flat 3, Triq Il- Lvant, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 3 65 TRIQ IL- LVANT|||||m|4
+66, Nazzareno House, Triq San Patrizju, Valletta|x||1|Nazzareno House 66 Triq San Patrizju|||||m|4
+66, Triq San Mark, Valletta|x||1|66 Triq San Mark|||||m|4
+69, Flat 2, TRIQ IL- MERKANTI, VALLETTA|x||1|Flat 2 69 TRIQ IL- MERKANTI|VLT 1175||||m|4
+69, Flat 3, TRIQ IL- MERKANTI, VALLETTA|x||1|Flat 3 69 TRIQ IL- MERKANTI|VLT 1175||||m|4
+69, Flat 3, Triq Zekka, Valletta|x||1|Flat 3 69 Triq Zekka|VLT1011||||m|4
+69, Triq Zekka, Valletta|x||1|69 Triq Zekka|VLT 1512||||m|4
+7, Triq Il- Gendus, Valletta|x||1|7 Triq Il- Gendus|||||m|4
+7, Triq Sant'anton, Valletta|x||1|7 Triq Sant'anton|||||m|4
+71, Triq L- Ibjar, Valletta|x||1|71 Triq L- Ibjar|||||m|4
+72, Triq San Kristofru, Valletta|x||1|72 Triq San Kristofru|||||m|4
+73, Flat 1, TRIQ SAN GWANN, VALLETTA|x||1|Flat 1 73 TRIQ SAN GWANN|||||m|4
+73, Flat 2, TRIQ SAN GWANN, VALLETTA|x||1|Flat 2 73 TRIQ SAN GWANN|||||m|4
+73, Triq L- Isptar, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|73 Triq L- Isptar|||||m|4
+73, Triq Zekka, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|73 Triq Zekka|||||m|4
+75, Flat 2, TRIQ L- ISPTAR, VALLETTA|x||1|Flat 2 75 TRIQ L- ISPTAR|||||m|4
+75, Triq San Gwann, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|75 Triq San Gwann|VLT 1032||||m|4
+75, Triq San Kristofru, Valletta|x||1|75 Triq San Kristofru|||||m|4
+77, Triq Il- Lvant, Valletta|x||1|77 Triq Il- Lvant|VLT 1250||||m|4
+78, Triq Il- Punent, Valletta|x||1|78 Triq Il- Punent|||||m|4
+78, Triq l-Ifran, VALLETTA|x||1|78 Triq l-Ifran|vlt1456||||m|4
+79, Triq Il- Lvant, Valletta|x||1|79 Triq Il- Lvant|||||m|4
+8, Dar il-Kavallier Jacques De Quiqeuran, TRIQ SAN MARK, VALLETTA|x||1|Dar il-Kavallier Jacques De Quiqeuran 8 TRIQ SAN MARK|||||m|4
+8, Unit 4, Triq Felic, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|unit 4 8 TRIQ FELIC|||||m|4
+80, ANNA'S STYLISH STUDIO No 2, TRIQ MELITA, VALLETTA|x||1|ANNA'S STYLISH STUDIO No 2 80 TRIQ MELITA|||||m|4
+80, Anna's Stylish Studio No 1, TRIQ MELITA, VALLETTA|x||1|Anna's Stylish Studio No 1 80 TRIQ MELITA|||||m|4
+80, Anna's Stylish Studio No 3, TRIQ MELITA, VALLETTA|x||1|Anna's Stylish Studio No 3 80 TRIQ MELITA|||||m|4
+82, Casuccia Zekka, TRIQ ZEKKA, VALLETTA|x||1|Casuccia Zekka 82 TRIQ ZEKKA|VLT 1519||||m|4
+83, First Floor Apt.2, TRIQ IL- PUNENT, VALLETTA|x||1|First Floor Apt.2 83 TRIQ IL- PUNENT|VLT 1539||||m|4
+83, Ground Floor Apt 1, TRIQ IL- PUNENT, VALLETTA|x||1|Ground Floor Apt 1 83 TRIQ IL- PUNENT|||||m|4
+83, Second Floor Apt 3, Triq Il- Punent, Valletta|x||1|Second Floor Apt 3 83 Triq Il- Punent|VLT 1539||||m|4
+83, Triq San Duminku, Valletta|x||1|83 Triq San Duminku|||||m|4
+84, The Vincent  Flt 1 Loft, TRIQ L- ISPTAR, VALLETTA|x||1|The Vincent  Flt 1 Loft 84 TRIQ L- ISPTAR|||||m|4
+86, Flat 5, Triq San Pawl, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 5 86 TRIQ SAN PAWL|VLT1212||||m|4
+87, Manoel Theatre Flat 1A, TRIQ ZEKKA, VALLETTA|x||1|Manoel Theatre Flat 1A 87 TRIQ ZEKKA|||||m|4
+87, Manoel Theatre Flat 1B, TRIQ ZEKKA, VALLETTA|x||1|Manoel Theatre Flat 1B 87 TRIQ ZEKKA|||||m|4
+87, Manoel Theatre Studio Flat 1, TRIQ ZEKKA, VALLETTA|x||1|Manoel Theatre Studio Flat 1 87 TRIQ ZEKKA|||||m|4
+89, Flat 1, TRIQ IR- REPUBBLIKA, VALLETTA|x||1|Flat 1 89 TRIQ IR- REPUBBLIKA|||||m|4
+89, Flt 1, TRIQ SAN DUMINKU, VALLETTA|x||1|Flt 1 89 TRIQ SAN DUMINKU|||||m|4
+9, Flat 1a, Triq Il- Merkanti, Valletta|x||1|Flat 1a 9 Triq Il- Merkanti|VLT 0000||||m|4
+9, Flat 1b, Triq Il- Merkanti, Valletta|x||1|Flat 1b 9 Triq Il- Merkanti|VLT 0000||||m|4
+9, Flat 4a, TRIQ IL- MERKANTI, VALLETTA|x||1|Flat 4a 9 TRIQ IL- MERKANTI|vlt 0000||||m|4
+9, Seaview flats , flat 2, TRIQ MELITA, VALLETTA|x||1|Seaview flats , flat 2 9 TRIQ MELITA|||||m|4
+90, Triq San Nikola, Valletta|x||1|90 Triq San Nikola|||||m|4
+91, Triq San Duminku, Valletta|x||1|91 Triq San Duminku|||||m|4
+93, Sqaq Tat- Teatru L-antik, Valletta|x||1|93 Sqaq Tat- Teatru L-antik|VLT1481||||m|4
+94, Triq San Duminku, Valletta|x||1|94 Triq San Duminku|||||m|4
+94, Triq Zekka, Valletta|x||1|94 Triq Zekka|||||m|4
+95, Triq San Duminku, Valletta|x||1|95 Triq San Duminku|||||m|4
+97, Flat 2, Triq San Duminku, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 2 97 TRIQ SAN DUMINKU|||||m|4
+97, Flat 3, Triq San Duminku, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 3 97 TRIQ SAN DUMINKU|||||m|4
+A, 52, Triq L- Isptar, Valletta|x||1|A 52 Triq L- Isptar|VLT 1645||||m|4
+Apartment 1 ,, 134, Triq Il- Punent, Valletta|x||1|Apartment 1 , 134 TRIQ IL- PUNENT|||||m|4
+Apartment 1, 205, Triq L- Ifran, Valletta|x||1|Apartment 1 205 TRIQ L- IFRAN|Vlt 0001||||m|4
+Apartment 2, 134, Triq Il- Punent, Valletta|x||1|Apartment 2 134 TRIQ IL- PUNENT|||||m|4
+Apt  6, 31, Triq San Federiku, Valletta|x||1|Apt  6 31 TRIQ SAN FEDERIKU|||||m|4
+Apt 1, 22, Triq L- Inginieri, Valletta|x||1|Apt 1 22 TRIQ L- INGINIERI|||||m|4
+Apt 1, 31, Triq San Federiku, Valletta|x||1|Apt 1 31 TRIQ SAN FEDERIKU|||||m|4
+Apt 2, 138, Triq L- Arcisqof, Valletta|x||1|Apt 2 138 TRIQ L- ARCISQOF|||||m|4
+Apt 3, 31, Triq San Federiku, Valletta|x||1|Apt 3 31 TRIQ SAN FEDERIKU|||||m|4
+Apt 4, 101, Triq Ir- Repubblika, Valletta|x||1|Apt 4 101 TRIQ IR- REPUBBLIKA|||||m|4
+Apt 4, 31, Triq San Federiku, Valletta|x||1|Apt 4 31 TRIQ SAN FEDERIKU|||||m|4
+Apt 5, 101, Triq Ir- Repubblika, Valletta|x||1|Apt 5 101 TRIQ IR- REPUBBLIKA|||||m|4
+Apt 5, 31, Triq San Federiku, Valletta|x||1|Apt 5 31 TRIQ SAN FEDERIKU|||||m|4
+Apt. 302, 63, Triq Il- Punent, Valletta|x||1|Apt. 302 63 TRIQ IL- PUNENT|VLT1538||||m|4
+Artist Studio, 10, Triq Il- Batterija, Valletta|x||1|Artist Studio 10 TRIQ IL- BATTERIJA|||||m|4
+Chateau Blue, 75, Triq San Nikola, Valletta|x||1|Chateau Blue 75 TRIQ SAN NIKOLA|vlt1517||||m|4
+Flat 1, 1, Triq L- Inginieri, Valletta|x||1|Flat 1 1 TRIQ L- INGINIERI|||||m|4
+Flat 1, 184, Triq San Pawl, Valletta|x||1|Flat 1 184 TRIQ SAN PAWL|||||m|4
+Flat 1, 26, Triq L- Isptar, Valletta|x||1|Flat 1 26 TRIQ L- ISPTAR|||||m|4
+Flat 1, 41, Triq Marsamxett, Valletta|x||1|Flat 1 41 TRIQ MARSAMXETT|||||m|4
+Flat 1, 66, Triq Tat- Teatru L-Antik, Valletta|x||1|Flat 1 66 TRIQ TAT- TEATRU L-ANTIK|||||m|4
+Flat 2 Block D, Dahlet Gnien Is-Sultan, Valletta|x||1|Flat 2 Block D DAHLET GNIEN IS-SULTAN|||||m|4
+Flat 2, 1, Triq L- Inginieri, Valletta|x||1|Flat 2 1 TRIQ L- INGINIERI|||||m|4
+Flat 2, 184, Triq San Pawl, Valletta|x||1|Flat 2 184 TRIQ SAN PAWL|||||m|4
+Flat 2, 41, Triq Marsamxett, Valletta|x||1|Flat 2 41 TRIQ MARSAMXETT|||||m|4
+Flat 2, 86, Triq San Pawl, Valletta|x||1|Flat 2 86 TRIQ SAN PAWL|||||m|4
+Flat 2, 89, Triq San Duminku, Valletta|x||1|Flat 2 89 TRIQ SAN DUMINKU|||||m|4
+Flat 2, 98, Sqaq Tat- Teatru L-Antik, Valletta|x||1|Flat 2 98 SQAQ TAT- TEATRU L-ANTIK|||||m|4
+Flat 3, 1, Triq L- Inginieri, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 3 1 TRIQ L- INGINIERI|||||m|4
+Flat 3, 114, Triq Ir- Repubblika, Valletta|x||1|Flat 3 114 TRIQ IR- REPUBBLIKA|||||m|4
+Flat 3, 184, Triq San Pawl, Valletta|x||1|Flat 3 184 TRIQ SAN PAWL|||||m|4
+Flat 3, 41, Triq Marsamxett, Valletta|x||1|Flat 3 41 TRIQ MARSAMXETT|||||m|4
+Flat 3, 66, Triq Santa Lucija, Valletta|x||1|Flat 3 66 TRIQ SANTA LUCIJA|||||m|4
+Flat 3B, 15, Triq Nofs In-Nhar, Valletta|x||1|Flat 3B 15 TRIQ NOFS IN-NHAR|||||m|4
+Flat 4, 1, Triq L- Inginieri, Valletta|x||1|Flat 4 1 TRIQ L- INGINIERI|||||m|4
+Flat 4, 134, Triq Marsamxett, Valletta|x||1|Flat 4 134 TRIQ MARSAMXETT|||||m|4
+Flat 4, 14, Triq San Mikiel, Valletta|x||1|Flat 4 14 TRIQ SAN MIKIEL|||||m|4
+Flat 4, 275, Triq Sant'orsla, Valletta|x||1|Flat 4 275 TRIQ SANT'ORSLA|||||m|4
+Flat 4, 41, Triq Marsamxett, Valletta|x||1|Flat 4 41 TRIQ MARSAMXETT|||||m|4
+Flat 4, 86, Triq San Pawl, Valletta|x||1|Flat 4 86 TRIQ SAN PAWL|||||m|4
+Flat 6, 14, Triq San Mikiel, Valletta|x||1|Flat 6 14 TRIQ SAN MIKIEL|||||m|4
+Flat 7, 14, Triq San Mikiel, Valletta|x||1|Flat 7 14 TRIQ SAN MIKIEL|||||m|4
+Flat 7, 205, Triq L- Ifran, Valletta|x||1|Flat 7 205 TRIQ L- IFRAN|||||m|4
+Flat 8, 122, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Flat 8 122 TRIQ SAN NIKOLA|VLT 1623||||m|4
+Flat 8, 14, Triq San Mikiel, Valletta|x||1|Flat 8 14 TRIQ SAN MIKIEL|||||m|4
+Flat 8, 89, Triq San Duminku, Valletta|x||1|Flat 8 89 TRIQ SAN DUMINKU|VLT1600||||m|4
+Floor 1, 98, Sqaq Tat- Teatru L-Antik, Valletta|x||1|Floor 1 98 SQAQ TAT- TEATRU L-ANTIK|||||m|4
+Ghar Tas-Swar, No.8, Triq San Mikiel, Valletta|x||1|Ghar Tas-Swar, No.8 TRIQ SAN MIKIEL|||||m|4
+Gunpost Suite, 7, Triq San Mikiel, Valletta|x||1|Gunpost Suite 7 Triq San Mikiel|||||m|4
+Harbour Nook, 89, Triq Il- Lvant, Valletta|x||1|Harbour Nook 89 TRIQ IL- LVANT|||||m|4
+Il-Bluna, 120, Triq San Pawl, Valletta|x||1|Il-Bluna 120 TRIQ SAN PAWL|||||m|4
+Knight's Rest At Barrakka Suites, 17, Triq Tal- Karmnu, Valletta|x||1|Knight's Rest at Barrakka Suites 17 TRIQ TAL- KARMNU|||||m|4
+Mcc, 64, Triq L- Ibjar, Valletta|x||1|Mcc 64 Triq L- Ibjar|VLT1271||||m|4
+No 63, Triq Il- Batterija, Valletta|x||1|No 63 TRIQ IL- BATTERIJA|||||m|4
+Palazzo Stella Valletta, Flat 1, 92, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Palazzo Stella Valletta, Flat 1 92 TRIQ SAN NIKOLA|||||m|4
+Palazzo Stella Valletta, Flat 2, 92, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Palazzo Stella Valletta, Flat 2 92 TRIQ SAN NIKOLA|||||m|4
+Palazzo Stella Valletta, Flat 3, 92, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Palazzo Stella Valletta, Flat 3 92 TRIQ SAN NIKOLA|||||m|4
+Palazzo Stella Valletta, Flat 4, 92, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Palazzo Stella Valletta, Flat 4 92 TRIQ SAN NIKOLA|||||m|4
+Palazzo Stella Valletta, Flat 5, 92, Triq San Nikola, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|Palazzo Stella Valletta, Flat 5 92 TRIQ SAN NIKOLA|||||m|4
+Spqr Studios Valletta Studio No 2, 326, Triq San Pawl, Valletta|x||1|SPQR Studios Valletta Studio No 2 326 TRIQ SAN PAWL|||||m|4
+Spqr Studios Valletta, Studio 1, 326, Triq San Pawl, Valletta|x||1|SPQR Studios Valletta, Studio 1 326 TRIQ SAN PAWL|||||m|4
+St Ursula Studio, 235, Triq Sant'orsla, Valletta|x||1|St Ursula Studio 235 TRIQ SANT'ORSLA|||||m|4
+U Collection, Flat 1, 16, Triq It- Tezorerija, Valletta|x||1|U Collection, Flat 1 16 TRIQ IT- TEZORERIJA|||||m|4
+U Collection, Flat 2, 16, Triq It- Tezorerija, Valletta|x||1|U Collection, Flat 2 16 TRIQ IT- TEZORERIJA|||||m|4
+U Collection, Flat 3, 16, Triq It- Tezorerija, Valletta|x||1|U Collection, Flat 3 16 TRIQ IT- TEZORERIJA|||||m|4
+U Collection, Flat 4, 16, Triq It- Tezorerija, Valletta|x||1|U Collection, Flat 4 16 TRIQ IT- TEZORERIJA|||||m|4
+V60, Apt 1, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|V60, Apt 1 TRIQ IL- BATTERIJA|||||m|4
+V60, Apt 2, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|V60, Apt 2 TRIQ IL- BATTERIJA|||||m|4
+V60, Apt 3, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|V60, Apt 3 TRIQ IL- BATTERIJA|||||m|4
+V60, Apt 4, Triq Il- Batterija, Valletta [Il-Belt Valletta (Ċittà Umilissima)]|x||1|V60, Apt 4 TRIQ IL- BATTERIJA|||||m|4
+00, 198b, Triq San Pawl, Valletta|x|||198b Triq San Pawl|||||m|4
+00, BLk 3, Flat 10, TRIQ SAN DUMINKU, VALLETTA|x|||BLk 3, Flat 10 TRIQ SAN DUMINKU|||||m|4
+10, La Ruelle, TRIQ SAN MIKIEL, VALLETTA|x|||La Ruelle 10 TRIQ SAN MIKIEL|VLT1850||||m|4
+11, Flat 2, TRIQ L- IMTIEHEN, VALLETTA|x|||Flat 2 11 TRIQ L- IMTIEHEN|||||m|4
+119, City Loft, TRIQ IR- REPUBBLIKA, VALLETTA|x|||City Loft 119 TRIQ IR- REPUBBLIKA|||||m|4
+12, Triq San Mikiel, Valletta|x|||12 Triq San Mikiel|||||m|4
+130, Triq Id- Dejqa, Valletta|x|||130 Triq Id- Dejqa|||||m|4
+178, Triq Melita, Valletta|x|||178 Triq Melita|vlt 1127||||m|4
+274, Triq Sant'orsla, Valletta|x|||274 Triq Sant'orsla|||||m|4
+275, The Warehouse Letting, A, FLAT 2, TRIQ SANT'ORSLA, VALLETTA|x|||The Warehouse Letting, A, FLAT 2 275 TRIQ SANT'ORSLA|VLT 1231||||m|4
+5, Triq Melita, Valletta|x|||5 Triq Melita|||||m|4
+59, Flat 2, TRIQ L- ARCISQOF, VALLETTA|x|||Flat 2 59 TRIQ L- ARCISQOF|||||m|4
+6, Triq San Mikiel, Valletta|x|||6 Triq San Mikiel|||||m|4
+66, Triq San Gwann, Valletta|x|||66 Triq San Gwann|||||m|4
+Flat 1, 208, Triq L- Ifran, Valletta|x|||Flat 1 208 TRIQ L- IFRAN|||||m|4
+Flat 2, 208, Triq L- Ifran, Valletta|x|||Flat 2 208 TRIQ L- IFRAN|||||m|4

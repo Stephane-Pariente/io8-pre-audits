@@ -1,0 +1,337 @@
+@mt_paceville|35.8|14.3|mt|Paceville
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Hilton International|h|5|413|Vjal Portomaso||||||1
+Westin Dragonara Hotel|h|5|413|Triq Id- Dragunara|||yv|1hf||1
+Golden Tulip Vivaldi Hotel|h|4|264|Triq Id- Dragunara|||yh|1h8||1
+Cavalieri Art Hotel|h|4|259|Water's Edge TRIQ SPINOLA|STJ 3140||x6|1i0||1
+St George's Park Hotel|h|3|250|Triq Id- Dragunara||||||1
+Alexandra Hotel|h|3|145|Triq Schreiber|STJ 3081|||||1
+Aste Hotel|h|3|132|Aste Hotel, TRIQ BALL||||||1
+Valentina Hotel (Bed and Breakfast)|h|3|132|Triq Dobbie||||||1
+The George Hotel|h|4|112|Triq Paceville|STj 3103||y6|1h1||1
+Hotel IKYK|h|3|110|Triq Il- Wilga||||||1
+So City Hotel|h|3|96|77/74 Triq San Gorg|STJ 3200|||||1
+Number 11 Hotel|h|3|91|Triq Schreiber||||||1
+Vegas Resort|h|3|64|Triq Id- Dragunara||||||1
+Fitch Hotel|h|4|63|Triq Il- Wilga||||||1
+Tropicana Hotel|h|2|60|Triq Ball|STJ 4019|||||1
+Mistral Hotel|h|3|51|Triq San Gorg||||||1
+Hugo's Boutique Hotel|h|3|40|Triq San Gorg|||ym|1gg||1
+Hotel Scirocco|h|3|37|Triq Ross||||||1
+D Dream Hotel|h|3|35|Triq Ball||||||1
+Flamingo (Bed & Breakfast)|h|3|35|Triq Ross||||||1
+Euro Star Hotel|h|2|30|Triq Ball||||||1
+JL Hotel|h|3|29|Triq Il- Wilga||||||1
+Shoreline Guest House|mh||25|60 Triq Il- Wilga||||||3
+ESE Guest House|mh||19|Dolphin Complex TRIQ PACEVILLE||||||3
+Egali Hostel|ah||15|Triq Ball||||||2
+Olo Living Guest House|mh||14|35 Triq Il- Wilga||||||3
+Napoli Suites|mh||13|Triq Id- Dragunara||||||3
+PV Hostel|ah||11|13 Triq Il- Wilga||||||2
+Book A Rest Hostel|ah||6|19 Triq Schreiber||||||2
+68, TRIQ IL- WILGA, Paceville|x||7|68 Triq Il- Wilga|||||m|4
+Apt 5 Potters Court, Triq Il- Wilga, Paceville|x||4|Apt 5 Potters Court TRIQ IL- WILGA|||||m|4
+0, Aces Flats 5A, TRIQ GORT, Paceville|x||3|Aces Flats 5A TRIQ GORT|||||m|4
+0, Block 11 Apt 1104 Pender Gardens, Triq Gort, Paceville|x||3|Block 11 Apt 1104 Pender Gardens TRIQ GORT|||||m|4
+0, Block 15 Apt 1532 Pender Gardens, Triq Gort, Paceville|x||3|Block 15 Apt 1532 Pender Gardens TRIQ GORT|||||m|4
+0, Burlington Apt 516, TRIQ ID- DRAGUNARA, Paceville|x||3|Burlington Apt 516 TRIQ ID- DRAGUNARA|||||m|4
+0, Ferry Crt Flat 2, TRIQ SALVU PRIVITERA, Paceville|x||3|Ferry Crt Flat 2 TRIQ SALVU PRIVITERA|||||m|4
+0, IN STYLE APARTMENTS 3, TRIQ BALL, Paceville|x||3|In Style Apartments 3 Triq Ball|||||m|4
+0, Pender Gardens Apt 1223 Blk 12, TRIQ SANT'ANDRIJA, Paceville|x||3|Pender Gardens Apt 1223 Blk 12 TRIQ SANT'ANDRIJA|||||m|4
+0, Pender Gardens Blk 11 Apt 1124, TRIQ GORT, Paceville|x||3|Pender Gardens Blk 11 Apt 1124 TRIQ GORT|||||m|4
+0, Pendergardens Tower Residency Flat 83, TRIQ SANT'ANDRIJA, Paceville|x||3|Pendergardens Tower Residency Flat 83 TRIQ SANT'ANDRIJA|||||m|4
+0, Portomaso Blk 27 Apt 52, VJAL PORTOMASO, Paceville|x||3|Portomaso Blk 27 Apt 52 VJAL PORTOMASO|||||m|4
+00, Burlington 501, TRIQ ID- DRAGUNARA, Paceville|x||3|Burlington 501 TRIQ ID- DRAGUNARA|||||m|4
+00, Portomaso, Block 22, Flat 41, VJAL PORTOMASO, Paceville|x||3|Portomaso, Block 22, Flat 41 VJAL PORTOMASO|||||m|4
+000, Calypso Apt 2, Triq Gort, Paceville|x||3|Calypso Apt 2 TRIQ GORT|||||m|4
+11A 135 La Spinola Court, 135, Triq Spinola, Paceville|x||3|11a 135 La Spinola Court 135 Triq Spinola|||||m|4
+18, Sea Spray Apartment Apt 3, TRIQ SPINOLA, Paceville|x||3|Sea Spray Apartment Apt 3 18 TRIQ SPINOLA|||||m|4
+18, Sea Spray Penthouse Violet Apt 4, TRIQ SPINOLA, Paceville|x||3|Sea Spray Penthouse Violet Apt 4 18 TRIQ SPINOLA|||||m|4
+18, Seaspray Apts Violet Apt 1, TRIQ SPINOLA, Paceville|x||3|Seaspray Apts Violet Apt 1 18 TRIQ SPINOLA|||||m|4
+21, Townhouse Flat 1, TRIQ IL- KNISJA, Paceville|x||3|Townhouse Flat 1 21 TRIQ IL- KNISJA|STJ 3043||||m|4
+25, San Gorg Annex Flat 9, TRIQ BALL, Paceville|x||3|San Gorg Annex Flat 9 25 TRIQ BALL|||||m|4
+8, Apartment 4, TRIQ ID- DRAGUNARA, Paceville|x||3|Apartment 4 8 TRIQ ID- DRAGUNARA|STJ3140||||m|4
+8, Apt 5, Triq Id- Dragunara, Paceville|x||3|Apt 5 8 TRIQ ID- DRAGUNARA|STJ 3142||||m|4
+Blk A Manwel Crt Flat 22 (St. Georges Park), Triq Id- Dragunara, Paceville|x||3|Blk A Manwel Crt Flat 22 (St. Georges Park) TRIQ ID- DRAGUNARA|||||m|4
+Farry Court, 2, Triq Salvu Privitera, Paceville|x||3|Farry Court 2 TRIQ SALVU PRIVITERA|||||m|4
+Flat 3, 48, Triq San Gorg, Paceville|x||3|Flat 3 48 TRIQ SAN GORG|STJ3205||||m|4
+Garden View Flat 11, 47, Triq Il- Knisja, Paceville|x||3|Garden View Flat 11 47 TRIQ IL- KNISJA|||||m|4
+Portomaso, Block 20, Apt 62, Vjal Portomaso, Paceville|x||3|Portomaso, Block 20, Apt 62 VJAL PORTOMASO|||||m|4
+Spinola Court Apt 2, 110, Triq Spinola, Paceville|x||3|Spinola Court Apt 2 110 TRIQ SPINOLA|||||m|4
+St. George's Park, Verdala Blk B, Apt 7,, 0, Triq Id- Dragunara, Paceville|x||3|St. George's Park, Verdala Blk B, Apt 7, TRIQ ID- DRAGUNARA|STJ 3174||||m|4
+0, BLOCK 31 Apt 111, VJAL PORTOMASO, Paceville|x||2|BLOCK 31 Apt 111 VJAL PORTOMASO|STJ 4011||||m|4
+0, Block Juliani Flat 2, TRIQ SALVU PRIVITERA, Paceville|x||2|Block Juliani Flat 2 TRIQ SALVU PRIVITERA|STJ 3050||||m|4
+0, Block Juliani Flat 9, TRIQ SALVU PRIVITERA, Paceville|x||2|Block Juliani Flat 9 TRIQ SALVU PRIVITERA|STJ 3050||||m|4
+0, Burlington Apt 509, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 509 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 510, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 510 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 511, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 511 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 512, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 512 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 513, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 513 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 514, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 514 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 515, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 515 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 602, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 602 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 603, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 603 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 701, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 701 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 705, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 705 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 706, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 706 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 711, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 711 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 801, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 801 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 805, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 805 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 806, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 806 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 811, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 811 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 901, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 901 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 905, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 905 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 906, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 906 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 911, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington Apt 911 TRIQ ID- DRAGUNARA|||||m|4
+0, Dragonara Vista Flat 2, TRIQ ID- DRAGUNARA, Paceville|x||2|Dragonara Vista Flat 2 TRIQ ID- DRAGUNARA|||||m|4
+0, Giuliani Apts Apt 10, TRIQ SALVU PRIVITERA, Paceville|x||2|Giuliani Apts Apt 10 TRIQ SALVU PRIVITERA|||||m|4
+0, IN STYLE APARTMENTS 2, TRIQ BALL, Paceville|x||2|In Style Apartments 2 Triq Ball|||||m|4
+0, Miami Apts 413, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts 413 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 216, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 216 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 407, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 407 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 408, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 408 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 409, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 409 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 411, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 411 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 412, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 412 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 415, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts No 415 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts Room 414, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Apts Room 414 TRIQ ID- DRAGUNARA|||||m|4
+0, Pender Gardens 1503, TRIQ SANT'ANDRIJA, Paceville|x||2|Pender Gardens 1503 TRIQ SANT'ANDRIJA|||||m|4
+0, Spinola Crt Flat 18, TRIQ SAN GORG, Paceville|x||2|Spinola Crt Flat 18 TRIQ SAN GORG|STJ3200||||m|4
+0, St. Joseph Court, Flat 4A, TRIQ IL- WILGA, Paceville|x||2|St. Joseph Court, Flat 4A TRIQ IL- WILGA|||||m|4
+0, St. Joseph Court, Flat 4B, TRIQ IL- WILGA, Paceville|x||2|St. Joseph Court, Flat 4B TRIQ IL- WILGA|||||m|4
+0, Sunsi Flats Flat 2, TRIQ IL- KNISJA, Paceville|x||2|Sunsi Flats Flat 2 TRIQ IL- KNISJA|STJ0000||||m|4
+00, BLK 31B FLT 101, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 101 Triq Spinola|||||m|4
+00, BLK 31B FLT 104, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 104 Triq Spinola|||||m|4
+00, BLK 31B FLT 201, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 201 Triq Spinola|||||m|4
+00, BLK 31B FLT 202, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 202 Triq Spinola|||||m|4
+00, BLK 31B FLT 204, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 204 Triq Spinola|||||m|4
+00, BLK 31B FLT 404, TRIQ SPINOLA, Paceville|x||2|Blk 31b Flt 404 Triq Spinola|||||m|4
+00, Burlington 402, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 402 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 403, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 403 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 502, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 502 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 503, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 503 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 504, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 504 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 505, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 505 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 506, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 506 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 507, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 507 TRIQ ID- DRAGUNARA|||||m|4
+00, Burlington 508, TRIQ ID- DRAGUNARA, Paceville|x||2|Burlington 508 TRIQ ID- DRAGUNARA|||||m|4
+00, Farry Crt Flt 5, TRIQ SALVU PRIVITERA, Paceville|x||2|Farry Crt Flt 5 TRIQ SALVU PRIVITERA|||||m|4
+00, Farry Flt 3, TRIQ SALVU PRIVITERA, Paceville|x||2|Farry Flt 3 TRIQ SALVU PRIVITERA|||||m|4
+00, Farry Flt 3A, TRIQ SALVU PRIVITERA, Paceville|x||2|Farry Flt 3A TRIQ SALVU PRIVITERA|||||m|4
+00, Farry Flt 5A, TRIQ SALVU PRIVITERA, Paceville|x||2|Farry Flt 5A TRIQ SALVU PRIVITERA|||||m|4
+00, Maimi Flat 209, TRIQ ID- DRAGUNARA, Paceville|x||2|Maimi Flat 209 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 201, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 201 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 207, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 207 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 208, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 208 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 211, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 211 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 214, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 214 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 307, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flat 307 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 309, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flt 309 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 311, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flt 311 TRIQ ID- DRAGUNARA|stj 3141||||m|4
+00, Miami Flt 314, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flt 314 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 316, TRIQ ID- DRAGUNARA, Paceville|x||2|Miami Flt 316 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Portomaso Complex, Block 13, Flat 41, Vjal Portomaso, Paceville|x||2|Portomaso Complex, Block 13, Flat 41 VJAL PORTOMASO|||||m|4
+00, ROULETTE FLT 5, TRIQ BALL, Paceville|x||2|Roulette Flt 5 Triq Ball|||||m|4
+00, Roulette Flat 7, TRIQ BALL, Paceville|x||2|Roulette Flat 7 TRIQ BALL|||||m|4
+00, Roulette Flat 9, TRIQ BALL, Paceville|x||2|Roulette Flat 9 TRIQ BALL|||||m|4
+00, Roulette Flt 1, TRIQ BALL, Paceville|x||2|Roulette Flt 1 TRIQ BALL|||||m|4
+00, Roulette Flt 3, TRIQ BALL, Paceville|x||2|Roulette Flt 3 TRIQ BALL|||||m|4
+00, Spinola Residence, Block 31B, Flat 402, TRIQ SPINOLA, Paceville|x||2|Spinola Residence, Block 31B, Flat 402 TRIQ SPINOLA|||||m|4
+00, The Drayton Flat 2, TRIQ ELIJA ZAMMIT, Paceville|x||2|The Drayton Flat 2 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Drayton Flat 3, TRIQ ELIJA ZAMMIT, Paceville|x||2|The Drayton Flat 3 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Drayton Flat 4, TRIQ ELIJA ZAMMIT, Paceville|x||2|The Drayton Flat 4 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Drayton Flat 5, TRIQ ELIJA ZAMMIT, Paceville|x||2|The Drayton Flat 5 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Drayton Flat 6, TRIQ ELIJA ZAMMIT, Paceville|x||2|The Drayton Flat 6 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Seven Flat 11, TRIQ SAN GORG, Paceville|x||2|The Seven Flat 11 TRIQ SAN GORG|||||m|4
+00, The Seven Flat 13, TRIQ SAN GORG, Paceville|x||2|The Seven Flat 13 TRIQ SAN GORG|||||m|4
+00, The Seven Flat 14, TRIQ SAN GORG, Paceville|x||2|The Seven Flat 14 TRIQ SAN GORG|||||m|4
+10, St George's Park Spinola Crt, TRIQ ID- DRAGUNARA, Paceville|x||2|St George's Park Spinola Crt 10 TRIQ ID- DRAGUNARA|||||m|4
+101, Apt 4, TRIQ SPINOLA, Paceville|x||2|Apt 4 101 TRIQ SPINOLA|||||m|4
+102, Spinola Duplex Flat 3, TRIQ SPINOLA, Paceville|x||2|Spinola Duplex Flat 3 102 TRIQ SPINOLA|||||m|4
+102, Spinola Penthouse Flt 6, TRIQ SPINOLA, Paceville|x||2|Spinola Penthouse Flt 6 102 TRIQ SPINOLA|||||m|4
+135, Apt 9B, TRIQ SPINOLA, Paceville|x||2|Apt 9B 135 TRIQ SPINOLA|||||m|4
+135, La Spinola Court, Apt 14, TRIQ SPINOLA, Paceville|x||2|La Spinola Court, Apt 14 135 TRIQ SPINOLA|||||m|4
+18, Seaspray Violet  Apt 2, TRIQ SPINOLA, Paceville|x||2|Seaspray Violet  Apt 2 18 TRIQ SPINOLA|||||m|4
+21, Townhouse, Apartment 2, TRIQ IL- KNISJA, Paceville|x||2|Townhouse, Apartment 2 21 TRIQ IL- KNISJA|STJ3043||||m|4
+24, Joeann Flt 1, TRIQ BALL, Paceville|x||2|Joeann Flt 1 24 TRIQ BALL|||||m|4
+24, Joeann Flt 2, TRIQ BALL, Paceville|x||2|Joeann Flt 2 24 TRIQ BALL|||||m|4
+24, Joeann Flt 3, TRIQ BALL, Paceville|x||2|Joeann Flt 3 24 TRIQ BALL|||||m|4
+240, Mercury Suites, TRIQ SAN GORG, Paceville|x||2|Mercury Suites 240 TRIQ SAN GORG|SJN3155||||m|4
+25, SAN GORG ANNEX FLT 3, TRIQ BALL, Paceville|x||2|San Gorg Annex Flt 3 25 Triq Ball|PCV 0000||||m|4
+25, San Gorg Annex Flat 7, TRIQ BALL, Paceville|x||2|San Gorg Annex Flat 7 25 TRIQ BALL|||||m|4
+25, San Gorg Annex Flt1, TRIQ BALL, Paceville|x||2|San Gorg Annex Flt1 25 TRIQ BALL|||||m|4
+25, Sang Gorg Annex Flat 5, TRIQ BALL, Paceville|x||2|Sang Gorg Annex Flat 5 25 TRIQ BALL|||||m|4
+29, Tosca, TRIQ SPINOLA, Paceville|x||2|Tosca 29 TRIQ SPINOLA|||||m|4
+30, Apt 6, TRIQ SPINOLA, Paceville|x||2|Apt 6 30 TRIQ SPINOLA|||||m|4
+4, Dragonara Apt 6, TRIQ ID- DRAGUNARA, Paceville|x||2|Dragonara Apt 6 4 TRIQ ID- DRAGUNARA|||||m|4
+4, Dragonara Apt 7, TRIQ ID- DRAGUNARA, Paceville|x||2|Dragonara Apt 7 4 TRIQ ID- DRAGUNARA|||||m|4
+4, Flat 1, TRIQ ID- DRAGUNARA, Paceville|x||2|Flat 1 4 TRIQ ID- DRAGUNARA|||||m|4
+46, St Anthony's Falts Number 1, Triq Ball, Paceville|x||2|St Anthony's Falts number 1 46 TRIQ BALL|||||m|4
+6, Poseidon Court, TRIQ ELIJA ZAMMIT, Paceville|x||2|Poseidon Court 6 TRIQ ELIJA ZAMMIT|||||m|4
+7, Apartment 1, TRIQ DOBBIE, Paceville|x||2|Apartment 1 7 TRIQ DOBBIE|STJ3071||||m|4
+7, Apartment 2, TRIQ DOBBIE, Paceville|x||2|Apartment 2 7 TRIQ DOBBIE|STJ3071||||m|4
+7, Apartment 3, TRIQ DOBBIE, Paceville|x||2|Apartment 3 7 TRIQ DOBBIE|STJ 3070||||m|4
+7, Apt 5, TRIQ SANT'ANDRIJA, Paceville|x||2|Apt 5 7 TRIQ SANT'ANDRIJA|||||m|4
+7, Spinola Court, TRIQ SPINOLA, Paceville|x||2|Spinola Court 7 TRIQ SPINOLA|||||m|4
+86, Apt 1, TRIQ SPINOLA, Paceville|x||2|Apt 1 86 TRIQ SPINOLA|||||m|4
+86, Apt 10, TRIQ SPINOLA, Paceville|x||2|Apt 10 86 TRIQ SPINOLA|||||m|4
+86, Apt 11, TRIQ SPINOLA, Paceville|x||2|Apt 11 86 TRIQ SPINOLA|||||m|4
+86, Apt 12, TRIQ SPINOLA, Paceville|x||2|Apt 12 86 TRIQ SPINOLA|||||m|4
+86, Apt 13, TRIQ SPINOLA, Paceville|x||2|Apt 13 86 TRIQ SPINOLA|||||m|4
+86, Apt 14, TRIQ SPINOLA, Paceville|x||2|Apt 14 86 TRIQ SPINOLA|||||m|4
+86, Apt 3, TRIQ SPINOLA, Paceville|x||2|Apt 3 86 TRIQ SPINOLA|||||m|4
+86, Apt 4, TRIQ SPINOLA, Paceville|x||2|Apt 4 86 TRIQ SPINOLA|||||m|4
+86, Apt 6, TRIQ SPINOLA, Paceville|x||2|Apt 6 86 TRIQ SPINOLA|||||m|4
+86, Apt 7, TRIQ SPINOLA, Paceville|x||2|Apt 7 86 TRIQ SPINOLA|||||m|4
+86, Apt 8, TRIQ SPINOLA, Paceville|x||2|Apt 8 86 TRIQ SPINOLA|||||m|4
+86, Apt 9, TRIQ SPINOLA, Paceville|x||2|Apt 9 86 TRIQ SPINOLA|||||m|4
+Ab Manoel Block, St. George's Park, Ph 10, Triq Id- Dragunara, Paceville|x||2|AB Manoel Block, St. George's Park, PH 10 TRIQ ID- DRAGUNARA|||||m|4
+Aces Flats Flat 1, 22, Triq Gort, Paceville|x||2|Aces Flats Flat 1 22 TRIQ GORT|||||m|4
+Apartment Internally Number 1 (Poseidon Court), 0, Triq Elija Zammit, Paceville|x||2|Apartment Internally number 1 (Poseidon Court) TRIQ ELIJA ZAMMIT|STJ3153||||m|4
+Apt 6, 88, Triq Spinola, Paceville|x||2|Apt 6 88 TRIQ SPINOLA|||||m|4
+Flat 3, 51, Triq Il- Knisja, Paceville|x||2|Flat 3 51 TRIQ IL- KNISJA|||||m|4
+Garden View Apt 9, 47, Triq Il- Knisja, Paceville|x||2|Garden View Apt 9 47 TRIQ IL- KNISJA|||||m|4
+Il-Perit, Apt 3, Triq Spinola, Paceville|x||2|Il-Perit, Apt 3 TRIQ SPINOLA|||||m|4
+Juliani Apts, Flt 11, Triq Salvu Privitera, Paceville|x||2|Juliani Apts, Flt 11 TRIQ SALVU PRIVITERA|||||m|4
+Mercury Towers, Apt 2901, Triq San Gorg, Paceville|x||2|Mercury Towers, Apt 2901 TRIQ SAN GORG|||||m|4
+P/H 7, 88, Triq Spinola, Paceville|x||2|P/h 7 88 Triq Spinola|||||m|4
+Pendergardens Blk 14 Apt 1403, 0, Triq Sant'andrija, Paceville|x||2|Pendergardens Blk 14 Apt 1403 TRIQ SANT'ANDRIJA|||||m|4
+Poseidonia Court, Flat 7, 73, Triq Spinola, Paceville|x||2|Poseidonia Court, Flat 7 73 TRIQ SPINOLA|||||m|4
+Prestige Court Apt 1, 6, Triq Il- Knisja, Paceville|x||2|Prestige Court Apt 1 6 TRIQ IL- KNISJA|STJ 3040||||m|4
+Santa Tereza Apt 3, 99, Triq Spinola, Paceville|x||2|Santa Tereza Apt 3 99 Triq Spinola|||||m|4
+Stressa Court Aprts Flat 7, Triq Spinola, Paceville|x||2|Stressa Court Aprts Flat 7 TRIQ SPINOLA|||||m|4
+Stressa Court Apts Flat 8, Triq Spinola, Paceville|x||2|Stressa Court Apts Flat 8 TRIQ SPINOLA|||||m|4
+Verdala Block B, St.George's Complex, Flat 20, 20, Triq Id- Dragunara, Paceville|x||2|Verdala Block B, St.George's Complex, Flat 20 20 TRIQ ID- DRAGUNARA|STJ 3170||||m|4
+0, 76/79 Soprento Crt, Ix-Xatt Ta' Spinola, Paceville|x||1|76/79 Soprento crt IX-XATT TA' SPINOLA|||||m|4
+0, Apt 731 Mercury Suites, TRIQ SANT'ANDRIJA, Paceville|x||1|Apt 731 Mercury Suites TRIQ SANT'ANDRIJA|STJ 3103||||m|4
+0, Burlington Apot 808, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apot 808 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 601, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 601 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 702, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 702 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 703, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 703 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 704, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 704 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 707, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 707 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 708, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 708 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 709, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 709 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 710, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 710 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 802, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 802 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 803, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 803 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 807, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 807 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 809, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 809 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 810, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 810 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 902, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 902 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 903, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 903 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 904, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 904 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 907, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 907 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 908, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 908 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apt 910, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apt 910 TRIQ ID- DRAGUNARA|||||m|4
+0, Burlington Apts 909, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington Apts 909 TRIQ ID- DRAGUNARA|||||m|4
+0, Dhalia Flat 3, TRIQ PACEVILLE, Paceville|x||1|Dhalia Flat 3 TRIQ PACEVILLE|||||m|4
+0, IN STYLE APARTMENTS 1, TRIQ BALL, Paceville|x||1|In Style Apartments 1 Triq Ball|||||m|4
+0, IN STYLE APARTMENTS 5, TRIQ BALL, Paceville|x||1|In Style Apartments 5 Triq Ball|||||m|4
+0, Joyce Court, Apt 3, TRIQ PACEVILLE, Paceville|x||1|Joyce Court, Apt 3 TRIQ PACEVILLE|||||m|4
+0, Julians Apt 1, TRIQ SALVU PRIVITERA, Paceville|x||1|Julians Apt 1 TRIQ SALVU PRIVITERA|||||m|4
+0, Mercury Suites Apt 724, TRIQ SANT'ANDRIJA, Paceville|x||1|Mercury Suites Apt 724 TRIQ SANT'ANDRIJA|||||m|4
+0, Miami Apts No 206, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 206 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 306, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 306 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 401, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 401 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 402, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 402 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 403, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 403 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 404, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 404 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 405, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 405 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 406, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 406 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Apts No 410, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Apts No 410 TRIQ ID- DRAGUNARA|||||m|4
+0, Miami Flat 304, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 304 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+0, More Apt 1, TRIQ IL- WILGA, Paceville|x||1|More Apt 1 TRIQ IL- WILGA|||||m|4
+0, More Apt 2, TRIQ IL- WILGA, Paceville|x||1|More Apt 2 TRIQ IL- WILGA|||||m|4
+0, More Apt 3, TRIQ IL- WILGA, Paceville|x||1|More Apt 3 TRIQ IL- WILGA|||||m|4
+0, More Apt 4, TRIQ IL- WILGA, Paceville|x||1|More Apt 4 TRIQ IL- WILGA|||||m|4
+0, Spinola Residence Flat 102, Triq Spinola, Paceville|x||1|Spinola Residence Flat 102 TRIQ SPINOLA|||||m|4
+00, 15 A Flt 3, TRIQ IL- WILGA, Paceville|x||1|15 A Flt 3 TRIQ IL- WILGA|||||m|4
+00, 15 A Flt 4, TRIQ IL- WILGA, Paceville|x||1|15 A Flt 4 TRIQ IL- WILGA|||||m|4
+00, 15 A Flt 5, TRIQ IL- WILGA, Paceville|x||1|15 A Flt 5 TRIQ IL- WILGA|||||m|4
+00, BLK 31B FLT 203, TRIQ SPINOLA, Paceville|x||1|Blk 31b Flt 203 Triq Spinola|||||m|4
+00, BLK 31B FLT 403, TRIQ SPINOLA, Paceville|x||1|Blk 31b Flt 403 Triq Spinola|||||m|4
+00, Burlington 401, TRIQ ID- DRAGUNARA, Paceville|x||1|Burlington 401 TRIQ ID- DRAGUNARA|||||m|4
+00, In Style Apartments Flat 6, TRIQ BALL, Paceville|x||1|In Style Apartments Flat 6 TRIQ BALL|||||m|4
+00, Joyce Apartments, Apt 10, TRIQ PACEVILLE, Paceville|x||1|Joyce Apartments, Apt 10 TRIQ PACEVILLE|||||m|4
+00, Joyce Court, Apt 6, TRIQ PACEVILLE, Paceville|x||1|Joyce Court, Apt 6 TRIQ PACEVILLE|||||m|4
+00, Miami Flat 202, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 202 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 203, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 203 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 204, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 204 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 205, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 205 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 210, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 210 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 212, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 212 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 213, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 213 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 215, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 215 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flat 305, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flat 305 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 301, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 301 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 302, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 302 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 303, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 303 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 308, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 308 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 310, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 310 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 312, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 312 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 313, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 313 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Miami Flt 315, TRIQ ID- DRAGUNARA, Paceville|x||1|Miami Flt 315 TRIQ ID- DRAGUNARA|STJ 3141||||m|4
+00, Potter's Court Apt 9, TRIQ IL- WILGA, Paceville|x||1|Potter's Court Apt 9 TRIQ IL- WILGA|||||m|4
+00, ROULETTE Flat11, TRIQ BALL, Paceville|x||1|ROULETTE Flat11 TRIQ BALL|||||m|4
+00, Roulette FLT 6, TRIQ BALL, Paceville|x||1|Roulette FLT 6 TRIQ BALL|||||m|4
+00, Roulette Flat 10, TRIQ BALL, Paceville|x||1|Roulette Flat 10 TRIQ BALL|||||m|4
+00, Roulette Flat 8, TRIQ BALL, Paceville|x||1|Roulette Flat 8 TRIQ BALL|||||m|4
+00, Roulette Flt 2, TRIQ BALL, Paceville|x||1|Roulette Flt 2 TRIQ BALL|||||m|4
+00, Roulette Flt 4, TRIQ BALL, Paceville|x||1|Roulette Flt 4 TRIQ BALL|||||m|4
+00, The Drayton Flat 7, TRIQ ELIJA ZAMMIT, Paceville|x||1|The Drayton Flat 7 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Drayton Flat 8, TRIQ ELIJA ZAMMIT, Paceville|x||1|The Drayton Flat 8 TRIQ ELIJA ZAMMIT|||||m|4
+00, The Seven Flat 12, TRIQ SAN GORG, Paceville|x||1|The Seven Flat 12 TRIQ SAN GORG|||||m|4
+1, Flat 5, TRIQ PACEVILLE, Paceville|x||1|Flat 5 1 TRIQ PACEVILLE|||||m|4
+104, Flat 3, TRIQ SPINOLA, Paceville|x||1|Flat 3 104 TRIQ SPINOLA|||||m|4
+104, Flat 4, TRIQ SPINOLA, Paceville|x||1|Flat 4 104 TRIQ SPINOLA|||||m|4
+118, 135 La Spinola Court 11B, TRIQ SPINOLA, Paceville|x||1|135 La Spinola Court 11B 118 TRIQ SPINOLA|||||m|4
+17, PENDERGARDENS FL 28, TRIQ SANT'ANDRIJA, Paceville|x||1|Pendergardens Fl 28 17 Triq Sant'andrija|STJ 1900||||m|4
+2, 59, Triq Spinola, Paceville|x||1|2 59 Triq Spinola|||||m|4
+24, TRIQ GORT, Paceville|x||1|24 Triq Gort|||||m|4
+25, SAN GORG ANNEX FLT 4, TRIQ BALL, Paceville|x||1|San Gorg Annex Flt 4 25 Triq Ball|PCV 0000||||m|4
+25, San Gorg Annex Flat 6, TRIQ BALL, Paceville|x||1|San Gorg Annex Flat 6 25 TRIQ BALL|||||m|4
+25, San Gorg Annex Flat 8, TRIQ BALL, Paceville|x||1|San Gorg Annex Flat 8 25 TRIQ BALL|||||m|4
+25, San Gorg Annex Flt 2, TRIQ BALL, Paceville|x||1|San Gorg Annex Flt 2 25 TRIQ BALL|||||m|4
+4, Dragonara Apt 8, TRIQ ID- DRAGUNARA, Paceville|x||1|Dragonara Apt 8 4 TRIQ ID- DRAGUNARA|||||m|4
+41, Joyce Apartments, Flat 14, TRIQ PACEVILLE, Paceville|x||1|Joyce Apartments, Flat 14 41 TRIQ PACEVILLE|STJ3104||||m|4
+41, Joyce Court, Flat 4, Triq Paceville, Paceville|x||1|Joyce Court, Flat 4 41 TRIQ PACEVILLE|||||m|4
+44, Haven Lodge Apt 14B, TRIQ SAN GORG, Paceville|x||1|Haven Lodge Apt 14B 44 TRIQ SAN GORG|||||m|4
+47, Joyce Court Flat 5, Triq Paceville, Paceville|x||1|Joyce court flat 5 47 TRIQ PACEVILLE|Stj3104||||m|4
+50, Long Island Apt 1, TRIQ IL- KNISJA, Paceville|x||1|Long Island Apt 1 50 TRIQ IL- KNISJA|STJ 3044||||m|4
+7, Apartment 4, TRIQ DOBBIE, Paceville|x||1|Apartment 4 7 TRIQ DOBBIE|STJ3070||||m|4
+7, Apt 1, TRIQ SANT'ANDRIJA, Paceville|x||1|Apt 1 7 TRIQ SANT'ANDRIJA|||||m|4
+7, Apt 2, TRIQ SANT'ANDRIJA, Paceville|x||1|Apt 2 7 TRIQ SANT'ANDRIJA|||||m|4
+7, Apt 3, TRIQ SANT'ANDRIJA, Paceville|x||1|Apt 3 7 TRIQ SANT'ANDRIJA|||||m|4
+7, Apt 4, TRIQ SANT'ANDRIJA, Paceville|x||1|Apt 4 7 TRIQ SANT'ANDRIJA|||||m|4
+8, Apt 8, TRIQ ID- DRAGUNARA, Paceville|x||1|Apt 8 8 TRIQ ID- DRAGUNARA|||||m|4
+86, Apt 15, TRIQ SPINOLA, Paceville|x||1|Apt 15 86 TRIQ SPINOLA|||||m|4
+86, Apt 16, TRIQ SPINOLA, Paceville|x||1|Apt 16 86 TRIQ SPINOLA|||||m|4
+86, Apt 2, TRIQ SPINOLA, Paceville|x||1|Apt 2 86 TRIQ SPINOLA|||||m|4
+88, Flat 3, TRIQ SPINOLA, Paceville|x||1|Flat 3 88 TRIQ SPINOLA|||||m|4
+93, Flat 8A, Triq Spinola, Paceville|x||1|Flat 8a 93 TRIQ SPINOLA|STJ 3017||||m|4
+93, Spinola Suites Apt 5, TRIQ SPINOLA, Paceville|x||1|Spinola Suites Apt 5 93 TRIQ SPINOLA|||||m|4
+Apt 1, 88, Triq Spinola, Paceville|x||1|Apt 1 88 TRIQ SPINOLA|||||m|4
+Apt 5, 88, Triq Spinola, Paceville|x||1|Apt 5 88 TRIQ SPINOLA|||||m|4
+Dhalia Flats , Flat 5, 00, Triq Paceville, Paceville|x||1|Dhalia Flats , Flat 5 TRIQ PACEVILLE|||||m|4
+Dhalia Flats Flat 8, 14, Triq Paceville, Paceville|x||1|Dhalia Flats Flat 8 14 TRIQ PACEVILLE|||||m|4
+Flat 4, 93, Triq Spinola, Paceville|x||1|Flat 4 93 TRIQ SPINOLA|||||m|4
+Il-Perit, Penthouse 10, Triq Spinola, Paceville|x||1|Il-Perit, Penthouse 10 TRIQ SPINOLA|||||m|4
+Joyce Apartments, Penthouse 16, 47, Triq Paceville, Paceville|x||1|Joyce Apartments, Penthouse 16 47 TRIQ PACEVILLE|||||m|4
+Joyce Apts, Apt 7, Triq Paceville, Paceville|x||1|Joyce Apts, Apt 7 TRIQ PACEVILLE|||||m|4
+Juliani Apts, Flt 6, Triq Salvu Privitera, Paceville|x||1|Juliani Apts, Flt 6 TRIQ SALVU PRIVITERA|||||m|4
+Juliani Apts, Flt 8, Triq Salvu Privitera, Paceville|x||1|Juliani Apts, Flt 8 TRIQ SALVU PRIVITERA|||||m|4
+Mercury Suites, Block 2, Apt 721, Triq Sant'andrija, Paceville|x||1|Mercury Suites, Block 2, Apt 721 TRIQ SANT'ANDRIJA|||||m|4
+Mercury Tower, Apt 1406, 00, Triq San Gorg, Paceville|x||1|Mercury Tower, Apt 1406 TRIQ SAN GORG|||||m|4
+Mercury Towers Apt 2112, Triq San Gorg, Paceville|x||1|Mercury Towers Apt 2112 TRIQ SAN GORG|STJ 2032||||m|4
+Mercury Towers, 903, Triq San Gorg, Paceville|x||1|Mercury Towers 903 TRIQ SAN GORG|STJ 3202||||m|4
+Peppi , Flat 1, 8, Triq Il- Knisja, Paceville|x||1|Peppi , Flat 1 8 TRIQ IL- KNISJA|STJ 3040||||m|4
+Peppi , Flat 4, 8, Triq Il- Knisja, Paceville|x||1|Peppi , Flat 4 8 TRIQ IL- KNISJA|STJ 3040||||m|4
+Peppi ,Flat 2, 8, Triq Il- Knisja, Paceville|x||1|Peppi ,Flat 2 8 TRIQ IL- KNISJA|STJ 3040||||m|4
+Peppi Flat 3, 8, Triq Il- Knisja, Paceville|x||1|Peppi Flat 3 8 TRIQ IL- KNISJA|STJ 3040||||m|4
+Peppi Flat 5, 8, Triq Il- Knisja, Paceville|x||1|Peppi Flat 5 8 TRIQ IL- KNISJA|STJ 3040||||m|4
+Portomaso Apt 61 D Blk 28, Vjal Portomaso, Paceville|x||1|Portomaso Apt 61 D Blk 28 VJAL PORTOMASO|||||m|4
+0, Burlington Apt 804, TRIQ ID- DRAGUNARA, Paceville|x|||Burlington Apt 804 TRIQ ID- DRAGUNARA|||||m|4

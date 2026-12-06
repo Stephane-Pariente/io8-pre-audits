@@ -1,0 +1,473 @@
+@mt_mellieha|35.8|14.2|mt|Mellieha
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+#6|Malta Tourism Authority, licensed establishments (tourist-villages.csv) (30/11/2026)
+Seabank Hotel & Spa|h|4|593|Triq Il- Marfa|MLH 9064||19r|16r||1
+Riviera Spa Resort (Adults Only)|h|4|358|Triq Il- Marfa||||||1
+Maritim Antonine Hotel & Spa|h|4|280|Triq Gorg Borg Olivier|MLH 1021||184|191||1
+Paradise Bay Hotel|h|4|274|Ic- Cirkewwa, Limiti Tal-|MLH 9068||1fn|10p||1
+Solana Hotel|h|4|240|Triq Gorg Borg Olivier|MLH 1025||17p|198||1
+Ramla Bay Resort|h|4|100|Triq Il- Marfa||||||1
+Viu 57 Hotel|h|3|56|Triq Dun Belin Azzopardi|MLH 1221|||||1
+Pergola Holiday Club|h|4|51|Triq Snajjin|MLH 2014|||||1
+Gest Hotel|ah||16|Tas- Sellum Plot 42 TRIQ GHAR U CASA||||||2
+M31 Boutique Suite Guesthouse|mh||13|Triq Snajjin||||||3
+Lure Hotel|h|4|12|9.10 8 Misraħ il- Parroċċa||||||1
+Victoria by Petit Chic|mh||12|38 Triq Snajjin||||||3
+Luna Aparthotel|h|3|11|Triq Il- Marfa|MLH 9063|||||1
+Dom's Guest House|mh||8|Misraħ il- Parroċċa||||||3
+Sea Esta Guest House|mh||6|58 Triq Gorg Borg Olivier||||||3
+Labranda Riviera Hotel & Spa|h|4|||||1fo|144|o
+0, Plot 210, TRIQ GHAJN ZEJTUNA, MELLIEHA|x||6|Plot 210 TRIQ GHAJN ZEJTUNA|||||m|4
+Mellieha Holiday Centre|x||6|Triq Il- Marfa|||||m|6
+Villa Ida, 70, Triq Il- Pont, Mellieha|x||5|Villa Ida 70 TRIQ IL- PONT|||||m|4
+00, 72, Triq Ta' Fuq Il-widien, Mellieha|x||4|72 Triq Ta' Fuq Il-widien|MLH 2328||||m|4
+193, Triq Il- Mithna L-Gdida, Mellieha [Il-Mellieħa]|x||4|193 Triq Il- Mithna L-gdida|||||m|4
+383, Triq Il- Palm, Mellieha|x||4|383 Triq Il- Palm|MLH 2053||||m|4
+403, Ix- Xatt Ta' Santa Marija, Mellieha|x||4|403 Ix- Xatt Ta' Santa Marija|MLH 2771||||m|4
+52, Triq L- Etna, Mellieha|x||4|52 Triq L- Etna|||||m|4
+70, Flat 2, TRIQ GORG BORG OLIVIER, MELLIEHA|x||4|Flat 2 70 TRIQ GORG BORG OLIVIER|MLH 1023||||m|4
+70, Villa Blu-C, TRIQ IL- PONT, MELLIEHA|x||4|Villa Blu-C 70 TRIQ IL- PONT|||||m|4
+70, Villa Goa-D, TRIQ IL- PONT, MELLIEHA|x||4|Villa Goa-D 70 TRIQ IL- PONT|||||m|4
+Forest Brown Residence, Apt 1, Triq Ir- Rahhala (Il-Manikata), Mellieha|x||4|Forest Brown Residence, Apt 1 TRIQ IR- RAHHALA (IL-MANIKATA)|||||m|4
+Forest Brown Residence, Apt 2, Triq Ir- Rahhala (Il-Manikata), Mellieha|x||4|Forest Brown Residence, Apt 2 TRIQ IR- RAHHALA (IL-MANIKATA)|||||m|4
+Forest Brown Residence, Apt 3, Triq Ir- Rahhala (Il-Manikata), Mellieha|x||4|Forest Brown Residence, Apt 3 TRIQ IR- RAHHALA (IL-MANIKATA)|||||m|4
+Villa Dea, 70, Triq Il- Pont, Mellieha|x||4|Villa Dea 70 TRIQ IL- PONT|||||m|4
+0, 130A Oasis Apt 2, TRIQ IL- KBIRA, MELLIEHA|x||3|130A Oasis Apt 2 TRIQ IL- KBIRA|||||m|4
+0, 9 Ten 11 Apt 1, TRIQ IL- MARFA, MELLIEHA|x||3|9 Ten 11 Apt 1 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 2, TRIQ IL- MARFA, MELLIEHA|x||3|9 Ten 11 Apt 2 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 4, TRIQ IL- MARFA, MELLIEHA|x||3|9 Ten 11 Apt 4 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 5, TRIQ IL- MARFA, MELLIEHA|x||3|9 Ten 11 Apt 5 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 7, TRIQ IL- MARFA, MELLIEHA|x||3|9 Ten 11 Apt 7 TRIQ IL- MARFA|||||m|4
+0, Driftwood Apt 10, TRIQ IL- QARNIT, MELLIEHA|x||3|Driftwood Apt 10 TRIQ IL- QARNIT|||||m|4
+0, Fablor Flats Flat 1, Triq Il- Marfa, Mellieha|x||3|Fablor Flats Flat 1 Triq Il- Marfa|||||m|4
+0, Fabrice Axe P/H/ No 5, TRIQ L- ETNA, MELLIEHA|x||3|Fabrice Axe P/H/ No 5 TRIQ L- ETNA|||||m|4
+0, Forest Hill Court - Apt 5, Triq Salvu Camilleri, MELLIEHA|x||3|Forest Hill Court - Apt 5 Triq Salvu Camilleri|MLH1452||||m|4
+0, Glenville Apts Flat 5, TRIQ SAMMY BARTOLO, MELLIEHA|x||3|Glenville Apts Flat 5 TRIQ SAMMY BARTOLO|||||m|4
+0, High Peak Flat 1, TRIQ IS- SAGHTAR, MELLIEHA|x||3|High Peak Flat 1 TRIQ IS- SAGHTAR|||||m|4
+0, Hillcrest Apt 4, TRIQ IL- PONT, MELLIEHA|x||3|Hillcrest Apt 4 TRIQ IL- PONT|MLH 2805||||m|4
+0, Invictus Court, Apartment 1, TRIQ IR- RATTAN, MELLIEHA|x||3|Invictus Court, Apartment 1 TRIQ IR- RATTAN|MLH 1522||||m|4
+0, Invictus Court, Apartment 2, TRIQ IR- RATTAN, MELLIEHA|x||3|Invictus Court, Apartment 2 TRIQ IR- RATTAN|MLH 1522||||m|4
+0, Invictus Court, Apartment 3, TRIQ IR- RATTAN, MELLIEHA|x||3|Invictus Court, Apartment 3 TRIQ IR- RATTAN|MLH 1522||||m|4
+0, Invictus Court, Apartment 4, TRIQ IR- RATTAN, MELLIEHA|x||3|Invictus Court, Apartment 4 TRIQ IR- RATTAN|MLH 1522||||m|4
+0, Marianna Flat 2, TRIQ IL- PARROCCA, MELLIEHA|x||3|Marianna Flat 2 TRIQ IL- PARROCCA|||||m|4
+0, Mejjiesa Flat 6, TRIQ MEJJIESA (IL-MANIKATA), MELLIEHA|x||3|Mejjiesa Flat 6 TRIQ MEJJIESA (IL-MANIKATA)|||||m|4
+0, Mellieha Bay Blue Apt 1, TRIQ IL- MARFA, MELLIEHA|x||3|Mellieha Bay Blue Apt 1 TRIQ IL- MARFA|||||m|4
+0, Mellieha Bay Blue Apt 4, TRIQ IL- MARFA, MELLIEHA|x||3|Mellieha Bay Blue Apt 4 TRIQ IL- MARFA|||||m|4
+0, Mellieha Bay Blue Apt 5, TRIQ IL- MARFA, MELLIEHA|x||3|Mellieha Bay Blue Apt 5 TRIQ IL- MARFA|||||m|4
+0, Southridge A52, TRIQ TA' MASRIJA, MELLIEHA|x||3|Southridge A52 TRIQ TA' MASRIJA|MLH1970||||m|4
+0, The Fort Maisonette 2, TRIQ L- IMGIEBAH, MELLIEHA|x||3|The Fort Maisonette 2 TRIQ L- IMGIEBAH|||||m|4
+0, The Pinnacle Apt 6, TRIQ IN- NOFSINHAR, MELLIEHA|x||3|The Pinnacle Apt 6 TRIQ IN- NOFSINHAR|||||m|4
+0, Victory Court Blk C Flat 5, TRIQ SALVU CAMILLERI, MELLIEHA|x||3|Victory Court Blk C Flat 5 TRIQ SALVU CAMILLERI|||||m|4
+0, Victory Court Blk C Flat 6, Triq Salvu Camilleri, Mellieha|x||3|Victory Court Blk C Flat 6 Triq Salvu Camilleri|||||m|4
+0, Villa Mosman 1, TRIQ IN- NIXXIEGHA, MELLIEHA|x||3|Villa Mosman 1 TRIQ IN- NIXXIEGHA|||||m|4
+00, 9, Ten, 11 Maisonette, TRIQ IL- MARFA, MELLIEHA|x||3|9, Ten, 11 Maisonette TRIQ IL- MARFA|||||m|4
+00, Apartment 8 , Orchid flats, TRIQ FRANGISK ZAHRA, MELLIEHA|x||3|Apartment 8 , Orchid flats TRIQ FRANGISK ZAHRA|||||m|4
+00, Highlander Flat 2, TRIQ GHAR U CASA, MELLIEHA|x||3|Highlander Flat 2 TRIQ GHAR U CASA|||||m|4
+00, Margerita Flt 3, TRIQ SANTA MARIJA, MELLIEHA|x||3|Margerita Flt 3 TRIQ SANTA MARIJA|||||m|4
+00, Margherita Flt 2 Plt 3, TRIQ GHAJN ZEJTUNA, MELLIEHA|x||3|Margherita Flt 2 Plt 3 TRIQ GHAJN ZEJTUNA|||||m|4
+00, Mellieha Bay Apt Flat 17, TRIQ IL- MARFA, MELLIEHA|x||3|Mellieha Bay Apt Flat 17 TRIQ IL- MARFA|||||m|4
+00, Melville Flat 4, TRIQ GORG BORG OLIVIER, MELLIEHA|x||3|Melville Flat 4 TRIQ GORG BORG OLIVIER|MLH 1025||||m|4
+00, Mirage, Flat 2, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage, Flat 2 TRIQ SAN GUZEPP|||||m|4
+00, Mirage, Flat 3, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage, Flat 3 TRIQ SAN GUZEPP|||||m|4
+00, Mirage, Flat 4, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage, Flat 4 TRIQ SAN GUZEPP|||||m|4
+00, Mirage, Flat 6, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage, Flat 6 TRIQ SAN GUZEPP|||||m|4
+00, Mirage,Flat 5, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage,Flat 5 TRIQ SAN GUZEPP|||||m|4
+00, Northern Breeze flat 3, TRIQ IL- GARGIR, MELLIEHA|x||3|Northern Breeze flat 3 TRIQ IL- GARGIR|||||m|4
+00, Orchid Mansions Apt 7a, TRIQ MEJJIESA (IL-MANIKATA), MELLIEHA|x||3|Orchid Mansions Apt 7a TRIQ MEJJIESA (IL-MANIKATA)|||||m|4
+00, Seaside Apartments Comfior Flts Blk B Flt 2, TRIQ IL- MARFA, MELLIEHA|x||3|Seaside Apartments Comfior Flts Blk B Flt 2 TRIQ IL- MARFA|||||m|4
+00, Tas-Sellum Dev Blk 1 Flat 112, DAWRET IT- TUNNARA, MELLIEHA|x||3|Tas-Sellum Dev Blk 1 Flat 112 DAWRET IT- TUNNARA|||||m|4
+00, Tas-Sellum Residence Block 11,Apt 1151, TRIQ IL- PADRUN, MELLIEHA|x||3|Tas-Sellum Residence Block 11,Apt 1151 TRIQ IL- PADRUN|||||m|4
+00, Windhaven PLT316 Flat 1, TRIQ L- GHERIEN, MELLIEHA|x||3|Windhaven PLT316 Flat 1 TRIQ L- GHERIEN|||||m|4
+1, Serenity 1A, TRIQ MONS. INDRI FENECH, MELLIEHA|x||3|Serenity 1A 1 TRIQ MONS. INDRI FENECH|MLH1260||||m|4
+1, Townsend Blk K, Nr 13, Triq Halq Ic-Cawl, Mellieha [Il-Mellieħa]|x||3|Townsend Blk K, Nr 13 1 Triq Halq Ic-cawl|MLH1681||||m|4
+10, The Halcyon, TRIQ IL- MARFA, MELLIEHA|x||3|The Halcyon 10 TRIQ IL- MARFA|Mlh9063||||m|4
+10, Triq Il- Gojjin, Mellieha|x||3|10 Triq Il- Gojjin|||||m|4
+106, The Hive Residence, Flt 1, TRIQ GNIEN INGRAW, MELLIEHA|x||3|The Hive Residence, Flt 1 106 TRIQ GNIEN INGRAW|MLH1203||||m|4
+106, Triq Is- Sliem, Mellieha|x||3|106 Triq Is- Sliem|||||m|4
+13, Ta' Ninu U Lela Apartments, Apt 5, Triq Is- Santwarju, Mellieha [Il-Mellieħa]|x||3|Ta' Ninu u Lela Apartments, Apt 5 13 TRIQ IS- SANTWARJU|||||m|4
+130, Oasis, Flat 6, TRIQ IL- KBIRA, MELLIEHA|x||3|Oasis, Flat 6 130 TRIQ IL- KBIRA|MLH 2315||||m|4
+130, Oasis, TRIQ IL- KBIRA, MELLIEHA|x||3|Oasis 130 TRIQ IL- KBIRA|MLH 2315||||m|4
+136, Dawret It- Tunnara, Mellieha|x||3|136 Dawret It- Tunnara|||||m|4
+15, No 15 Gianmarc Apt 1, Triq Il- Modd, Mellieha|x||3|No 15 Gianmarc Apt 1 15 Triq Il- Modd|||||m|4
+15, No 15 Gianmarc Apt 4, Triq Il- Modd, Mellieha|x||3|No 15 Gianmarc Apt 4 15 Triq Il- Modd|||||m|4
+16, Il-Girna, TRIQ MONS. INDRI FENECH, MELLIEHA|x||3|Il-Girna 16 TRIQ MONS. INDRI FENECH|MLH 1251||||m|4
+16, Rustique, TRIQ MARIO DE VASI, MELLIEHA|x||3|Rustique 16 TRIQ MARIO DE VASI|||||m|4
+166, 166, Seabreeze Crt, Fl 4, DAWRET IT- TUNNARA, MELLIEHA|x||3|166, Seabreeze Crt, Fl 4 166 DAWRET IT- TUNNARA|MLH4213||||m|4
+174, Grosuenor Flat 6, TRIQ L- GHERIEN, MELLIEHA|x||3|Grosuenor Flat 6 174 TRIQ L- GHERIEN|||||m|4
+174, Grosvenor Flt 3, TRIQ L- GHERIEN, MELLIEHA|x||3|Grosvenor Flt 3 174 TRIQ L- GHERIEN|MLH 2281||||m|4
+174, Grosvenor Flt 5, TRIQ L- GHERIEN, MELLIEHA|x||3|Grosvenor Flt 5 174 TRIQ L- GHERIEN|||||m|4
+187, Villa Taghna, TRIQ IL- HLEWWA, MELLIEHA|x||3|Villa Taghna 187 TRIQ IL- HLEWWA|MLH 2851||||m|4
+198, Horizon Luxury Residence, 101A, TRIQ IL- KBIRA, MELLIEHA|x||3|Horizon Luxury Residence, 101A 198 TRIQ IL- KBIRA|MLH 2317||||m|4
+2, Flat 2, TRIQ GHAJN ZEJTUNA, MELLIEHA|x||3|Flat 2 2 TRIQ GHAJN ZEJTUNA|||||m|4
+210, Lagoon Apartment Apt 3, TRIQ IL- KBIRA, MELLIEHA|x||3|Lagoon Apartment Apt 3 210 TRIQ IL- KBIRA|||||m|4
+210, Lagoon Apartments Apt 2, TRIQ IL- KBIRA, MELLIEHA|x||3|Lagoon Apartments Apt 2 210 TRIQ IL- KBIRA|||||m|4
+226, Diamond, TRIQ IL- KBIRA, MELLIEHA|x||3|Diamond 226 TRIQ IL- KBIRA|||||m|4
+257, Dar is-Sebh, TRIQ L- ETNA, MELLIEHA|x||3|Dar is-Sebh 257 TRIQ L- ETNA|||||m|4
+259, Apt 1, TRIQ ANTHONY SAMMUT, MELLIEHA|x||3|Apt 1 259 TRIQ ANTHONY SAMMUT|MLH1533||||m|4
+282, Bougainvilla, TRIQ TA' TAHT L-IRDUM, MELLIEHA|x||3|Bougainvilla 282 TRIQ TA' TAHT L-IRDUM|||||m|4
+3, Misrah Tas- Salib, Mellieha|x||3|3 Misrah Tas- Salib|MLH 2285||||m|4
+3, Seascape Terraces, DAWRET IT- TUNNARA, MELLIEHA|x||3|Seascape Terraces 3 DAWRET IT- TUNNARA|MLH4215||||m|4
+35, Flat 2, TRIQ IS- SAGHTAR, MELLIEHA|x||3|Flat 2 35 TRIQ IS- SAGHTAR|mlh2261||||m|4
+35, Flat 3, TRIQ IS- SAGHTAR, MELLIEHA|x||3|Flat 3 35 TRIQ IS- SAGHTAR|MLH2261||||m|4
+35, Flat 4, TRIQ IS- SAGHTAR, MELLIEHA|x||3|Flat 4 35 TRIQ IS- SAGHTAR|MLH2261||||m|4
+35, Sunset Apt 2, TRIQ L- GHOLJIET, MELLIEHA|x||3|Sunset Apt 2 35 TRIQ L- GHOLJIET|||||m|4
+36, Maisonette A Doulton Court, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||3|Maisonette A Doulton Court 36 TRIQ DUN FRANGISK SCIBERRAS|MLH 1472||||m|4
+36, Valley Vista Suites Apt 3, Triq Sammy Bartolo, Mellieha [Il-Mellieħa]|x||3|Valley Vista Suites Apt 3 36 TRIQ SAMMY BARTOLO|||||m|4
+37, Villa Sonata, TRIQ IX- XAGHRA TA' BARRA, MELLIEHA|x||3|Villa Sonata 37 TRIQ IX- XAGHRA TA' BARRA|MLH 2304||||m|4
+4, Keremi, Dawret It- Tunnara, Mellieha [Il-Mellieħa]|x||3|Keremi 4 DAWRET IT- TUNNARA|||||m|4
+40, Mirage, Flat 1, TRIQ SAN GUZEPP, MELLIEHA|x||3|Mirage, Flat 1 40 TRIQ SAN GUZEPP|||||m|4
+411, Tas Sellum Residence, Dawret It- Tunnara, Mellieha [Il-Mellieħa]|x||3|Tas Sellum Residence 411 DAWRET IT- TUNNARA|||||m|4
+442, Tas-Sellum, DAWRET IT- TUNNARA, MELLIEHA|x||3|Tas-Sellum 442 DAWRET IT- TUNNARA|MLH 4218||||m|4
+51, Apt 1 Sky Blu Court, TRIQ DUN MANWEL GRIMA (IL-MANIKATA), MELLIEHA|x||3|Apt 1 Sky Blu Court 51 TRIQ DUN MANWEL GRIMA (IL-MANIKATA)|||||m|4
+52, Le Mart, TRIQ J. KEPLER, MELLIEHA|x||3|Le Mart 52 TRIQ J. KEPLER|||||m|4
+54, Nest Building Flat 3, Triq Il- Marlozz, Mellieha|x||3|Nest Building Flat 3 54 Triq Il- Marlozz|MLH 4013||||m|4
+60, Apt 1, TRIQ GHAR U CASA, MELLIEHA|x||3|Apt 1 60 TRIQ GHAR U CASA|MLH 4042||||m|4
+66, Flat 1, TRIQ GORG BORG OLIVIER, MELLIEHA|x||3|Flat 1 66 TRIQ GORG BORG OLIVIER|MLH 1023||||m|4
+68, Endless Dream, Flat 7, TRIQ IL- MARLOZZ, MELLIEHA|x||3|Endless Dream, Flat 7 68 TRIQ IL- MARLOZZ|||||m|4
+7, Nathalie Flat 1, TRIQ IN- NOFSINHAR, MELLIEHA|x||3|Nathalie Flat 1 7 TRIQ IN- NOFSINHAR|MLH1322||||m|4
+751, Tas-Sellum Residence, DAWRET IT- TUNNARA, MELLIEHA|x||3|Tas-Sellum Residence 751 DAWRET IT- TUNNARA|||||m|4
+80, Anthurium, TRIQ L- ARZNELL, MELLIEHA|x||3|Anthurium 80 TRIQ L- ARZNELL|||||m|4
+80, Grosvenor Apt 13, TRIQ IS- SAGHTAR, MELLIEHA|x||3|Grosvenor Apt 13 80 TRIQ IS- SAGHTAR|||||m|4
+89, Bridgeview, Flat 6, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||3|Bridgeview, Flat 6 89 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+96, Saginaw Flat 3, TRIQ SNAJJIN, MELLIEHA|x||3|Saginaw Flat 3 96 TRIQ SNAJJIN|||||m|4
+99, Avenue Apts Blk A Flat 2, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||3|Avenue Apts Blk A Flat 2 99 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Almonds Flats, Flat 3, Triq Il- Pellegrini, Mellieha|x||3|Almonds Flats, Flat 3 TRIQ IL- PELLEGRINI|MLH 1440||||m|4
+Anson, 29, Triq Gnien Ingraw, Mellieha|x||3|Anson 29 TRIQ GNIEN INGRAW|MLH 1206||||m|4
+Apartment 1, 301, Triq L- Etna, Mellieha|x||3|Apartment 1 301 TRIQ L- ETNA|||||m|4
+Apt 3, 28, Triq Mons. Indri Fenech, Mellieha|x||3|Apt 3 28 TRIQ MONS. INDRI FENECH|||||m|4
+Avenue Apartments, Blk A, Flat 9, Triq Dun Frangisk Sciberras, Mellieha|x||3|Avenue Apartments, Blk A, Flat 9 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Azure Maisonette, Triq Il-Barkazza, Mellieha [Il-Mellie?A]|x||3|Azure Maisonette TRIQ IL-BARKAZZA|||||m|4
+Belmon Court Summer Breeze Penthouse 7, 137, Triq Ta' Masrija, Mellieha|x||3|Belmon Court Summer Breeze Penthouse 7 137 TRIQ TA' MASRIJA|||||m|4
+Classic Court, Flat 1, Triq Il- Kappillan Magri, Mellieha|x||3|Classic Court, Flat 1 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Classic Court, Flat 3, Triq Il- Kappillan Magri, Mellieha|x||3|Classic Court, Flat 3 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Clifftop Flat 7, Triq Is- Saghtar, Mellieha|x||3|Clifftop Flat 7 TRIQ IS- SAGHTAR|||||m|4
+Come Prima Apts No 2, Triq Il- Marfa, Mellieha|x||3|Come Prima Apts no 2 TRIQ IL- MARFA|||||m|4
+Crest View 2D, 28, Triq Is- Saghtar, Mellieha|x||3|Crest View 2D 28 TRIQ IS- SAGHTAR|MLH2260||||m|4
+Felina House Flat 3, 22, Triq L- Arznell, Mellieha|x||3|Felina House Flat 3 22 TRIQ L- ARZNELL|MLH 4173||||m|4
+Fl 4, Comfoir , Blk A, Triq Il- Marfa, Mellieha|x||3|FL 4, Comfoir , BLK A TRIQ IL- MARFA|||||m|4
+Flat 2, 176, Triq Ta' Masrija, Mellieha|x||3|Flat 2 176 TRIQ TA' MASRIJA|||||m|4
+Ghadira Flats, Flat 1, Dawret It- Tunnara, Mellieha|x||3|Ghadira Flats, Flat 1 DAWRET IT- TUNNARA|||||m|4
+Halcyon Flats , Flat 9, Triq Il- Marfa, Mellieha [Il-Mellieħa]|x||3|Halcyon Flats , Flat 9 TRIQ IL- MARFA|||||m|4
+High Peak Flat 2, 0, Triq Is- Saghtar, Mellieha|x||3|High Peak Flat 2 TRIQ IS- SAGHTAR|||||m|4
+Highlander Flat 1, 00, Triq Ghar U Casa, Mellieha|x||3|Highlander Flat 1 TRIQ GHAR U CASA|||||m|4
+Highpoint Court, Flat 2, 18, Triq Ghar U Casa, Mellieha|x||3|Highpoint Court, Flat 2 18 TRIQ GHAR U CASA|||||m|4
+Hortensia, 103, Triq Il- Kbira, Mellieha [Il-Mellieħa]|x||3|Hortensia 103 TRIQ IL- KBIRA|MLH 2314||||m|4
+Mike Court Flat 3, 52, Triq Gorg Borg Olivier, Mellieha|x||3|Mike court flat 3 52 TRIQ GORG BORG OLIVIER|||||m|4
+Mike Court Flat 4, 52, Triq Gorg Borg Olivier, Mellieha|x||3|Mike court flat 4 52 TRIQ GORG BORG OLIVIER|||||m|4
+Mike Court Flat 5, 52, Triq Gorg Borg Olivier, Mellieha|x||3|mike court flat 5 52 TRIQ GORG BORG OLIVIER|||||m|4
+Mike's Court Flat 2, 52, Triq Gorg Borg Olivier, Mellieha|x||3|Mike's court flat 2 52 TRIQ GORG BORG OLIVIER|||||m|4
+Orange Court Flat 2, 84, Triq Dun Frangisk Sciberras, Mellieha [Il-Mellieħa]|x||3|Orange Court Flat 2 84 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Rovidal Block A , Apt 4, Triq Sammy Bartolo, Mellieha|x||3|Rovidal Block A , Apt 4 TRIQ SAMMY BARTOLO|||||m|4
+Serene Apts P/H 9, 38, Triq Is- Sajjieda, Mellieha|x||3|Serene Apts P/H 9 38 TRIQ IS- SAJJIEDA|||||m|4
+Solei Sky Court, Block B, Mais 1, Triq Il- Fortizza, Mellieha [Il-Mellieħa]|x||3|Solei Sky Court, Block B, Mais 1 TRIQ IL- FORTIZZA|||||m|4
+Southridge, Block D, Apt 52, Triq Louis Wettinger, Mellieha [Il-Mellieħa]|x||3|Southridge, Block D, Apt 52 TRIQ LOUIS WETTINGER|||||m|4
+Summer Breeze Maisonette, Belmont Court, 141, Triq Ta' Masrija, Mellieha|x||3|Summer Breeze Maisonette, Belmont Court 141 TRIQ TA' MASRIJA|||||m|4
+Tas-Sellum Residence, 541, Dawret It- Tunnara, Mellieha [Il-Mellieħa]|x||3|Tas-Sellum Residence 541 DAWRET IT- TUNNARA|||||m|4
+0, Aurelia Apt 743 Tas-Sellum Complex Blk 7, TRIQ IT- TUNNAGG, MELLIEHA|x||2|Aurelia Apt 743 Tas-Sellum Complex Blk 7 TRIQ IT- TUNNAGG|||||m|4
+0, Bel Sol A Flat 2, TRIQ ID- DENCI, MELLIEHA|x||2|Bel Sol A Flat 2 TRIQ ID- DENCI|||||m|4
+0, Block H Townsends Apartments Apt 6, TRIQ IN- NASES, MELLIEHA|x||2|Block H Townsends Apartments Apt 6 TRIQ IN- NASES|MLH 1434||||m|4
+0, Conmal Flats Flat 2, Triq Il- Marfa, Mellieha [Il-Mellieħa]|x||2|Conmal Flats Flat 2 TRIQ IL- MARFA|||||m|4
+0, Creek crt P/H 7, TRIQ TAS- SALIB, MELLIEHA|x||2|Creek crt P/H 7 TRIQ TAS- SALIB|||||m|4
+0, Half Way Inn Apts Flat 2, Triq Il- Wied Ta' Ruman, Mellieha|x||2|Half Way Inn Apts Flat 2 Triq Il- Wied Ta' Ruman|||||m|4
+0, Half Way Inn Apts Flat 3, Triq Il- Wied Ta' Ruman, Mellieha|x||2|Half Way Inn Apts Flat 3 Triq Il- Wied Ta' Ruman|||||m|4
+0, Half Way Inn Apts Maisonette No 2, Triq Il- Wied Ta' Ruman, Mellieha|x||2|Half Way Inn Apts Maisonette No 2 Triq Il- Wied Ta' Ruman|||||m|4
+0, High Peak P/H 4, TRIQ IS- SAGHTAR, MELLIEHA|x||2|High Peak P/H 4 TRIQ IS- SAGHTAR|||||m|4
+0, M33 Residence Apt A 19, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||2|M33 Residence Apt A 19 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+0, Marshall Court, Block A, Apartment 5, TRIQ GHAR U CASA, MELLIEHA|x||2|Marshall Court, Block A, Apartment 5 TRIQ GHAR U CASA|MLH 4043||||m|4
+0, Mellieha Bay Apts 7, TRIQ IL- MARFA, MELLIEHA|x||2|Mellieha Bay Apts 7 TRIQ IL- MARFA|||||m|4
+0, Northvale point blk B Flat 7, TRIQ TA' MASRIJA, MELLIEHA|x||2|Northvale point blk B Flat 7 TRIQ TA' MASRIJA|||||m|4
+0, Olympia Maisonette, TRIQ IR- RATTAN, MELLIEHA|x||2|Olympia Maisonette TRIQ IR- RATTAN|MLH 1522||||m|4
+0, Ruby Residence Apt 4, TRIQ IL- GARZELLA, MELLIEHA|x||2|Ruby Residence Apt 4 TRIQ IL- GARZELLA|||||m|4
+0, Sandy Waters Apt 18, TRIQ IL- MARFA, MELLIEHA|x||2|Sandy Waters Apt 18 TRIQ IL- MARFA|||||m|4
+0, Sandy Waters Court, Flat 20, TRIQ IL- MARFA, MELLIEHA|x||2|Sandy Waters Court, Flat 20 TRIQ IL- MARFA|||||m|4
+0, Sandy Waters P/H 19, TRIQ IL- MARFA, MELLIEHA|x||2|Sandy Waters P/H 19 TRIQ IL- MARFA|||||m|4
+0, Sandy Waters P/H 24, TRIQ IL- MARFA, MELLIEHA|x||2|Sandy Waters P/H 24 TRIQ IL- MARFA|||||m|4
+0, Sealine Court  Flat 2, DAWRET IT- TUNNARA, MELLIEHA|x||2|Sealine Court  Flat 2 DAWRET IT- TUNNARA|MLH 4153||||m|4
+0, Seascape Crt Flat 10, DAWRET IT- TUNNARA, MELLIEHA|x||2|Seascape Crt Flat 10 DAWRET IT- TUNNARA|||||m|4
+0, Seascape Crt Flat 9, DAWRET IT- TUNNARA, MELLIEHA|x||2|Seascape Crt Flat 9 DAWRET IT- TUNNARA|||||m|4
+0, Southridge Blk B11, L- Ahrax Ta' Msid, MELLIEHA|x||2|Southridge Blk B11 L- Ahrax Ta' Msid|||||m|4
+0, Sun Valley Blk 216 Apt 5, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||2|Sun Valley Blk 216 Apt 5 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+0, The Pinnacle Apt 7, TRIQ IN- NOFSINHAR, MELLIEHA|x||2|The Pinnacle Apt 7 TRIQ IN- NOFSINHAR|||||m|4
+0, Town's End BLK D Apt 10, TRIQ HALQ IC-CAWL, MELLIEHA|x||2|Town's End BLK D Apt 10 TRIQ HALQ IC-CAWL|MLH1680||||m|4
+0, Town's End Blk B Apt 9, TRIQ HALQ IC-CAWL, MELLIEHA|x||2|Town's End Blk B Apt 9 TRIQ HALQ IC-CAWL|||||m|4
+0, Town's End Blk C Apt4, TRIQ HALQ IC-CAWL, MELLIEHA|x||2|Town's End Blk C Apt4 TRIQ HALQ IC-CAWL|||||m|4
+0, Town's End Blk F Num 10, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||2|Town's End Blk F Num 10 TRIQ L- IZBARK TAL-FRANCIZI|||||m|4
+0, Town's End Blk K Apt 8, TRIQ HALQ IC-CAWL, MELLIEHA|x||2|Town's End Blk K Apt 8 TRIQ HALQ IC-CAWL|||||m|4
+0, Towns End Complex Block B Apartment 10, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||2|Towns End Complex Block B Apartment 10 TRIQ L- IZBARK TAL-FRANCIZI|MLH 1656||||m|4
+0, Townsend A13, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||2|Townsend A13 TRIQ L- IZBARK TAL-FRANCIZI|||||m|4
+0, Trelisk Flat 907, Triq Il- Qarnit, Mellieha|x||2|Trelisk Flat 907 Triq Il- Qarnit|||||m|4
+0, Valey Vista Suites Apt 13, TRIQ SAMMY BARTOLO, MELLIEHA|x||2|Valey Vista Suites Apt 13 TRIQ SAMMY BARTOLO|||||m|4
+0, Victory Court Blk A Penthouse 9, Triq Salvu Camilleri, Mellieha|x||2|Victory Court Blk A Penthouse 9 Triq Salvu Camilleri|||||m|4
+0, View Point Penthouse, DAWRET IT- TUNNARA, MELLIEHA|x||2|View Point Penthouse DAWRET IT- TUNNARA|||||m|4
+0, Viewpoint Flat 2, DAWRET IT- TUNNARA, MELLIEHA|x||2|Viewpoint Flat 2 DAWRET IT- TUNNARA|||||m|4
+00, 10 Apt 3, Triq Il- Gojjin, Mellieha|x||2|10 Apt 3 Triq Il- Gojjin|||||m|4
+00, 22B Alden Flat 2, TRIQ GNIEN INGRAW, MELLIEHA|x||2|22B Alden Flat 2 TRIQ GNIEN INGRAW|||||m|4
+00, Apartment 733, Block 7, It- Telgħa ta' Selmun, MELLIEHA|x||2|Apartment 733, Block 7 It- Telgħa ta' Selmun|||||m|4
+00, Avenue Apts Blk A Flt 8, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||2|Avenue Apts Blk A Flt 8 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+00, Brise De Mer, Blk C, Fl 3, Triq Il-barkazza, Mellieha|x||2|Brise De Mer, Blk C, Fl 3 Triq Il-barkazza|MLH 4068||||m|4
+00, Camilleri Court, Flat 6, TRIQ IL- MARLOZZ, MELLIEHA|x||2|Camilleri Court, Flat 6 TRIQ IL- MARLOZZ|||||m|4
+00, Coral Court, Block A, Penthouse 6, TRIQ TAS- SALIB, MELLIEHA|x||2|Coral Court, Block A, Penthouse 6 TRIQ TAS- SALIB|||||m|4
+00, Corner View Court, Flat 5, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||2|Corner View Court, Flat 5 TRIQ IL- MITHNA L-QADIMA|||||m|4
+00, Crest View Flat 2E, TRIQ IS- SAGHTAR, MELLIEHA|x||2|Crest View Flat 2E TRIQ IS- SAGHTAR|||||m|4
+00, Endless Dream Flat 5, TRIQ IL- MARLOZZ, MELLIEHA|x||2|Endless Dream Flat 5 TRIQ IL- MARLOZZ|||||m|4
+00, Fiesta Apts Flt 2, TRIQ IT- TRILL, MELLIEHA|x||2|Fiesta Apts Flt 2 TRIQ IT- TRILL|||||m|4
+00, Highlander Flat 3, TRIQ GHAR U CASA, MELLIEHA|x||2|Highlander Flat 3 TRIQ GHAR U CASA|||||m|4
+00, Hillcrest M2, Triq L- Gholjiet, Mellieha|x||2|Hillcrest M2 Triq L- Gholjiet|mlh2103||||m|4
+00, Margherita Flt 1 Plt 3, TRIQ GHAJN ZEJTUNA, MELLIEHA|x||2|Margherita Flt 1 Plt 3 TRIQ GHAJN ZEJTUNA|||||m|4
+00, Mirage, Apt 8, TRIQ SAN GUZEPP, MELLIEHA|x||2|Mirage, Apt 8 TRIQ SAN GUZEPP|||||m|4
+00, Mirage, Flat 7, TRIQ SAN GUZEPP, MELLIEHA|x||2|Mirage, Flat 7 TRIQ SAN GUZEPP|||||m|4
+00, Mirage, Maisonette 38, TRIQ SAN GUZEPP, MELLIEHA|x||2|Mirage, Maisonette 38 TRIQ SAN GUZEPP|||||m|4
+00, Rivendel Court, Flat 6, TRIQ L- ETNA, MELLIEHA|x||2|Rivendel Court, Flat 6 TRIQ L- ETNA|||||m|4
+00, San Paolo Flat 4, TRIQ IT- TUNNAGG, MELLIEHA|x||2|San Paolo Flat 4 TRIQ IT- TUNNAGG|||||m|4
+00, Sandy Beach Apt No. 10, TRIQ IL- MARLOZZ, MELLIEHA|x||2|Sandy Beach Apt No. 10 TRIQ IL- MARLOZZ|||||m|4
+00, Sealine Court No 9, DAWRET IT- TUNNARA, MELLIEHA|x||2|Sealine Court No 9 DAWRET IT- TUNNARA|||||m|4
+00, Seashore, Flat 3, TRIQ IL- MARFA, MELLIEHA|x||2|Seashore, Flat 3 TRIQ IL- MARFA|||||m|4
+00, Ta Lonza Flat 2, TRIQ SAN GUZEPP (IL-MANIKATA), MELLIEHA|x||2|Ta Lonza Flat 2 TRIQ SAN GUZEPP (IL-MANIKATA)|||||m|4
+00, Ta Lonza Flat 3, TRIQ SAN GUZEPP (IL-MANIKATA), MELLIEHA|x||2|Ta Lonza Flat 3 TRIQ SAN GUZEPP (IL-MANIKATA)|||||m|4
+00, Ta' Lonza flat 1, TRIQ SAN GUZEPP, MELLIEHA|x||2|Ta' Lonza flat 1 TRIQ SAN GUZEPP|||||m|4
+00, Wild Cherry Holiday Apts Flt 4, TRIQ SAN GUZEPP, MELLIEHA|x||2|Wild Cherry Holiday Apts Flt 4 TRIQ SAN GUZEPP|||||m|4
+10, NINE NINE ONE, Flat 6, TRIQ SNAJJIN, MELLIEHA|x||2|NINE NINE ONE, Flat 6 10 TRIQ SNAJJIN|MLH 2068||||m|4
+100, Karizia Apt 2, TRIQ IL- KAPPILLAN MAGRI, MELLIEHA|x||2|Karizia Apt 2 100 TRIQ IL- KAPPILLAN MAGRI|MLH 2212||||m|4
+106, Cara, Apt 5, Triq Il- Kappillan Magri, Mellieha [Il-Mellieħa]|x||2|Cara, Apt 5 106 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+108, Penthouse, TRIQ L- GHASEL, MELLIEHA|x||2|Penthouse 108 TRIQ L- GHASEL|||||m|4
+12, Venice 3, DAWRET IT- TUNNARA, MELLIEHA|x||2|Venice 3 12 DAWRET IT- TUNNARA|||||m|4
+126, Flat 1, DAWRET IT- TUNNARA, MELLIEHA|x||2|Flat 1 126 DAWRET IT- TUNNARA|||||m|4
+13, Apt 1, TRIQ SANTA MARIJA, MELLIEHA|x||2|Apt 1 13 TRIQ SANTA MARIJA|||||m|4
+13, Ta' Ninu U Lela Apartments, Apt 7, Triq Is- Santwarju, Mellieha [Il-Mellieħa]|x||2|Ta' Ninu u Lela Apartments, Apt 7 13 TRIQ IS- SANTWARJU|||||m|4
+148, '' Belvedere '' Flat no 2, TRIQ L- GHERIEN, MELLIEHA|x||2|'' Belvedere '' Flat no 2 148 TRIQ L- GHERIEN|MLH 2283||||m|4
+15, No 15 Gianmarc Apt 3, Triq Il- Modd, Mellieha|x||2|No 15 Gianmarc Apt 3 15 Triq Il- Modd|||||m|4
+15, Shamrock Flat 1, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||2|Shamrock Flat 1 15 TRIQ IL- MITHNA L-QADIMA|||||m|4
+15, Shamrock Flat 2, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||2|Shamrock Flat 2 15 TRIQ IL- MITHNA L-QADIMA|||||m|4
+15, Shamrock Flat 3, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||2|Shamrock Flat 3 15 TRIQ IL- MITHNA L-QADIMA|MLH 1345||||m|4
+15, Shamrock Flt 4, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||2|Shamrock Flt 4 15 TRIQ IL- MITHNA L-QADIMA|||||m|4
+15, Triq Il- Parrocca, Mellieha|x||2|15 Triq Il- Parrocca|MLH1068||||m|4
+154A Ta Titta Apt 4, 0, Triq Il- Mithna L-Gdida, Mellieha [Il-Mellieħa]|x||2|154A Ta Titta Apt 4 TRIQ IL- MITHNA L-GDIDA|||||m|4
+154A, Ta'titta, Apt 1, Triq Il- Mithna L-Gdida, Mellieha [Il-Mellieħa]|x||2|154a, Ta'Titta, Apt 1 TRIQ IL- MITHNA L-GDIDA|||||m|4
+155, Skyline Flat 5, TRIQ L- ETNA, MELLIEHA|x||2|Skyline Flat 5 155 TRIQ L- ETNA|||||m|4
+158, Flat 3, DAWRET IT- TUNNARA, MELLIEHA|x||2|Flat 3 158 DAWRET IT- TUNNARA|ZZZ 0000||||m|4
+18, Residence ARCO Apt 1, TRIQ CHURCHILL, MELLIEHA|x||2|Residence ARCO Apt 1 18 TRIQ CHURCHILL|MLH 1372||||m|4
+182, Rayo Del Sol, TRIQ L- GHERIEN, MELLIEHA|x||2|Rayo Del Sol 182 TRIQ L- GHERIEN|MLH 2281||||m|4
+2, Flat 1, TRIQ GHAJN ZEJTUNA, MELLIEHA|x||2|Flat 1 2 TRIQ GHAJN ZEJTUNA|||||m|4
+23, Flat 2, TRIQ IL- MERILL, MELLIEHA|x||2|Flat 2 23 TRIQ IL- MERILL|||||m|4
+23, Flat 4, TRIQ IL- MERILL, MELLIEHA|x||2|Flat 4 23 TRIQ IL- MERILL|||||m|4
+23, Flat 5, TRIQ IL- MERILL, MELLIEHA|x||2|Flat 5 23 TRIQ IL- MERILL|||||m|4
+23, Ta Gamri Apts, Fl 4, Triq Dun Belin Azzopardi, Mellieha|x||2|Ta Gamri Apts, Fl 4 23 Triq Dun Belin Azzopardi|||||m|4
+25, Eastlynn Flat Apt 2, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|Eastlynn Flat Apt 2 25 TRIQ IS- SAJJIEDA|||||m|4
+25, Riviera Blue, APT 3, TRIQ GHAR U CASA, MELLIEHA|x||2|Riviera Blue, APT 3 25 TRIQ GHAR U CASA|MLH 4060||||m|4
+26, The Ruby Residence Apt 8, TRIQ IL- GARZELLA, MELLIEHA|x||2|The Ruby Residence Apt 8 26 TRIQ IL- GARZELLA|||||m|4
+274, Flt 1, TRIQ IL- MITHNA L-GDIDA, MELLIEHA|x||2|Flt 1 274 TRIQ IL- MITHNA L-GDIDA|||||m|4
+282, Azalea, TRIQ TA' TAHT L-IRDUM, MELLIEHA|x||2|Azalea 282 TRIQ TA' TAHT L-IRDUM|||||m|4
+282, Magnolia, TRIQ TA' TAHT L-IRDUM, MELLIEHA|x||2|Magnolia 282 TRIQ TA' TAHT L-IRDUM|||||m|4
+282, Wisteria, TRIQ TA' TAHT L-IRDUM, MELLIEHA|x||2|Wisteria 282 TRIQ TA' TAHT L-IRDUM|||||m|4
+3, Ridge View Mansions, Apt 1, Triq L- Assedju L-Kbir 1565, Mellieha [Il-Mellieħa]|x||2|Ridge View Mansions, Apt 1 3 TRIQ L- ASSEDJU L-KBIR 1565|||||m|4
+3, Ridge View Mansions, Apt 2, Triq L- Assedju L-Kbir 1565, Mellieha [Il-Mellieħa]|x||2|Ridge View Mansions, Apt 2 3 TRIQ L- ASSEDJU L-KBIR 1565|||||m|4
+31, Lwien, Flat 2, TRIQ TONI PACE, MELLIEHA|x||2|Lwien, Flat 2 31 TRIQ TONI PACE|MLH2450||||m|4
+31, Lwien, Flat 3, TRIQ TONI PACE, MELLIEHA|x||2|Lwien, Flat 3 31 TRIQ TONI PACE|MLH2450||||m|4
+31, The Lodge Flat 10, TRIQ SALVU CAMILLERI, MELLIEHA|x||2|The Lodge Flat 10 31 TRIQ SALVU CAMILLERI|||||m|4
+31, The Lodge Flat 4, TRIQ SALVU CAMILLERI, MELLIEHA|x||2|The Lodge Flat 4 31 TRIQ SALVU CAMILLERI|||||m|4
+32, Seabreeze Flat 1, TRIQ IT- TUMBRELL, MELLIEHA|x||2|Seabreeze Flat 1 32 TRIQ IT- TUMBRELL|||||m|4
+32, Townsend, Blk K, Apt K14, Triq Halq Ic-Cawl, Mellieha [Il-Mellieħa]|x||2|Townsend, Blk K, Apt K14 32 TRIQ HALQ IC-CAWL|||||m|4
+33, Ta' Mazzjettu, Apt 9, TRIQ IR- RAHHALA (IL-MANIKATA), MELLIEHA|x||2|Ta' Mazzjettu, Apt 9 33 TRIQ IR- RAHHALA (IL-MANIKATA)|||||m|4
+36, Valley Vista Suites, Flat 4, TRIQ SAMMY BARTOLO, MELLIEHA|x||2|Valley Vista Suites, Flat 4 36 TRIQ SAMMY BARTOLO|MLH 2042||||m|4
+37A, Triq Gorg Borg Olivier, Mellieha|x||2|37a Triq Gorg Borg Olivier|||||m|4
+38, Flat 5, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|Flat 5 38 TRIQ IS- SAJJIEDA|||||m|4
+38, Serene Apt 6, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|Serene Apt 6 38 TRIQ IS- SAJJIEDA|||||m|4
+38, Serene Flats Apt 8, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|Serene Flats Apt 8 38 TRIQ IS- SAJJIEDA|||||m|4
+4, Brazilia Court, Dawret It- Tunnara, Mellieha|x||2|Brazilia Court 4 Dawret It- Tunnara|MLh 4215||||m|4
+4, Saint Anne Flat 1, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|Saint Anne Flat 1 4 TRIQ IS- SAJJIEDA|||||m|4
+4, Sea Scape, DAWRET IT- TUNNARA, MELLIEHA|x||2|Sea Scape 4 DAWRET IT- TUNNARA|MLH 4216||||m|4
+4, St Anne Flat 2, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|St Anne Flat 2 4 TRIQ IS- SAJJIEDA|MLH 4260||||m|4
+4, St Anne Flat 4, TRIQ IS- SAJJIEDA, MELLIEHA|x||2|St Anne Flat 4 4 TRIQ IS- SAJJIEDA|MLH4260||||m|4
+4, Triq Il- Knisja L-qadima (il-manikata), Mellieha|x||2|4 Triq Il- Knisja L-qadima (il-manikata)|||||m|4
+44, Flt 1, TRIQ L- ETNA, MELLIEHA|x||2|Flt 1 44 TRIQ L- ETNA|||||m|4
+44, Flt 2, TRIQ L- ETNA, MELLIEHA|x||2|Flt 2 44 TRIQ L- ETNA|||||m|4
+44, St. Angelo Apts, TRIQ FRANGISK ZAHRA, MELLIEHA|x||2|St. Angelo Apts 44 TRIQ FRANGISK ZAHRA|||||m|4
+45, Flat 2, TRIQ L- GHERIEN, MELLIEHA|x||2|Flat 2 45 TRIQ L- GHERIEN|||||m|4
+45, Flt 3, TRIQ L- GHERIEN, MELLIEHA|x||2|Flt 3 45 TRIQ L- GHERIEN|||||m|4
+45, Mixirfa Flat 1, TRIQ L- GHERIEN, MELLIEHA|x||2|Mixirfa Flat 1 45 TRIQ L- GHERIEN|||||m|4
+497, Flat 1, TRIQ IL- QORTIN, MELLIEHA|x||2|Flat 1 497 TRIQ IL- QORTIN|||||m|4
+5, Block K, TRIQ HALQ IC-CAWL, MELLIEHA|x||2|Block K 5 TRIQ HALQ IC-CAWL|MLH 1681||||m|4
+5, Seascape Terraces, DAWRET IT- TUNNARA, MELLIEHA|x||2|Seascape Terraces 5 DAWRET IT- TUNNARA|MLH4215||||m|4
+50, Adira Flats Flt 4, Triq Il- Klamari, Mellieha|x||2|Adira Flats Flt 4 50 Triq Il- Klamari|MLH 4153||||m|4
+50, Casablanca Flat 4, TRIQ IT- TUMBRELL, MELLIEHA|x||2|Casablanca Flat 4 50 TRIQ IT- TUMBRELL|||||m|4
+56, Flat 2, Tower View Apts, DAWRET IT- TUNNARA, MELLIEHA|x||2|Flat 2, Tower View Apts 56 DAWRET IT- TUNNARA|||||m|4
+72, Iris Court Flat 10, TRIQ IL- MARLOZZ, MELLIEHA|x||2|Iris Court Flat 10 72 TRIQ IL- MARLOZZ|MLH 4101||||m|4
+8, Mauro Flats, No. 3, TRIQ TAS- SALIB, MELLIEHA|x||2|Mauro Flats, No. 3 8 TRIQ TAS- SALIB|MLH1438||||m|4
+85, Flt 1, TRIQ IL- MADONNA TA' FATIMA, MELLIEHA|x||2|Flt 1 85 TRIQ IL- MADONNA TA' FATIMA|MLH 1050||||m|4
+85, Flt 2, TRIQ IL- MADONNA TA' FATIMA, MELLIEHA|x||2|Flt 2 85 TRIQ IL- MADONNA TA' FATIMA|MLH 1050||||m|4
+85, Penthouse, TRIQ IL- QORTIN, MELLIEHA|x||2|Penthouse 85 TRIQ IL- QORTIN|MLH2504||||m|4
+86, Triq Il- Madonna Ta' Fatima, Mellieha|x||2|86 Triq Il- Madonna Ta' Fatima|MLH 1050||||m|4
+88, Flat 1, TRIQ IX- XAGHRA TA' BARRA, MELLIEHA|x||2|Flat 1 88 TRIQ IX- XAGHRA TA' BARRA|||||m|4
+88, Flat 2, TRIQ IX- XAGHRA TA' BARRA, MELLIEHA|x||2|Flat 2 88 TRIQ IX- XAGHRA TA' BARRA|||||m|4
+9, Flat 1, TRIQ SANTA MARIJA, MELLIEHA|x||2|Flat 1 9 TRIQ SANTA MARIJA|||||m|4
+9, Flat 4, TRIQ SANTA MARIJA, MELLIEHA|x||2|Flat 4 9 TRIQ SANTA MARIJA|||||m|4
+9, Uptown Apt 3, TRIQ SANTA MARIJA, MELLIEHA|x||2|Uptown Apt 3 9 TRIQ SANTA MARIJA|||||m|4
+91, Triq L- Izbark Tal-Francizi, Mellieha|x||2|91 Triq L- Izbark Tal-francizi|||||m|4
+99, Avenue Apartments Block A Fl. 6, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x||2|Avenue Apartments Block A Fl. 6 99 TRIQ DUN FRANGISK SCIBERRAS|MLH2021||||m|4
+Aja , Fabrice Axe Flats, Triq L- Etna, Mellieha|x||2|Aja , Fabrice Axe flats TRIQ L- ETNA|||||m|4
+Alden Flat 1, 30, Triq Gnien Ingraw, Mellieha [Il-Mellieħa]|x||2|Alden Flat 1 30 TRIQ GNIEN INGRAW|||||m|4
+Alden Flats, Maisonette, 32, Triq Gnien Ingraw, Mellieha [Il-Mellieħa]|x||2|Alden Flats, Maisonette 32 TRIQ GNIEN INGRAW|||||m|4
+Apartment 1, 28, Triq Mons. Indri Fenech, Mellieha|x||2|Apartment 1 28 TRIQ MONS. INDRI FENECH|||||m|4
+Apt 5, 111, Triq Gorg Borg Olivier, Mellieha|x||2|Apt 5 111 TRIQ GORG BORG OLIVIER|||||m|4
+Apt No 3, 164, Triq Dun Frangisk Sciberras, Mellieha|x||2|Apt no 3 164 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Aquarius Court, Flat 3, 6, Triq It- Tumbrell, Mellieha|x||2|Aquarius Court, Flat 3 6 TRIQ IT- TUMBRELL|||||m|4
+Bel Sol, Block B, Apt 5, Triq Id- Denci, Mellieha [Il-Mellieħa]|x||2|Bel Sol, Block B, Apt 5 TRIQ ID- DENCI|||||m|4
+Belmon Court, Summer Breeze Apt 6, 137, Triq Ta' Masrija, Mellieha|x||2|Belmon Court, Summer Breeze Apt 6 137 TRIQ TA' MASRIJA|||||m|4
+Belmont  Court , Summer Breeze Apt 1, 137, Triq Ta' Masrija, Mellieha|x||2|Belmont  Court , Summer Breeze Apt 1 137 TRIQ TA' MASRIJA|||||m|4
+Belmont Court , Summer Breeze Apt 2, 137, Triq Ta' Masrija, Mellieha|x||2|Belmont Court , Summer Breeze Apt 2 137 TRIQ TA' MASRIJA|||||m|4
+Belmont Court Apt 3, 137, Triq Ta' Masrija, Mellieha|x||2|Belmont Court Apt 3 137 TRIQ TA' MASRIJA|||||m|4
+Belmont Court, Summer Breeze Apt 5, 137, Triq Ta' Masrija, Mellieha|x||2|Belmont court, Summer Breeze Apt 5 137 TRIQ TA' MASRIJA|||||m|4
+Calypso Court Flat 8, Triq It- Tunnagg, Mellieha|x||2|Calypso Court Flat 8 TRIQ IT- TUNNAGG|||||m|4
+Cara Apts Flat 4, 106, Triq Il- Kappillan Magri, Mellieha|x||2|Cara Apts Flat 4 106 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Cara Apts Flat 6, 106, Triq Il- Kappillan Magri, Mellieha|x||2|Cara Apts Flat 6 106 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Cara Apts Flat 7, 106, Triq Il- Kappillan Magri, Mellieha|x||2|Cara Apts Flat 7 106 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Chiswick Crt Flat 4, 0, Triq Habb Il-Qamh (Il-Manikata), Mellieha|x||2|Chiswick Crt Flat 4 TRIQ HABB IL-QAMH (IL-MANIKATA)|||||m|4
+Comfort Flats Apt 14, 64, Triq Il- Marlozz, Mellieha|x||2|Comfort Flats Apt 14 64 TRIQ IL- MARLOZZ|||||m|4
+Coral Court, Apt 15, Triq It- Tumbrell, Mellieha [Il-Mellieħa]|x||2|Coral Court, Apt 15 TRIQ IT- TUMBRELL|||||m|4
+Creek Court, Flat 5, 83, Triq Tas- Salib, Mellieha|x||2|Creek Court, Flat 5 83 TRIQ TAS- SALIB|||||m|4
+Crystal Mansions , Flat 2, 7, Triq Churchill, Mellieha|x||2|Crystal Mansions , Flat 2 7 TRIQ CHURCHILL|||||m|4
+Crystal Mansions, Flat 1, 7, Triq Churchill, Mellieha|x||2|Crystal Mansions, Flat 1 7 TRIQ CHURCHILL|||||m|4
+Crystal Mansions, Penthouse, 7, Triq Churchill, Mellieha|x||2|Crystal Mansions, Penthouse 7 TRIQ CHURCHILL|||||m|4
+Dolmar Flat 2, Triq It- Tunnagg, Mellieha|x||2|Dolmar Flat 2 TRIQ IT- TUNNAGG|||||m|4
+Fabior, Flat 3, Triq Il- Marfa, Mellieha [Il-Mellieħa]|x||2|Fabior, Flat 3 TRIQ IL- MARFA|||||m|4
+Fablor, Flat 2, Triq Il- Marfa, Mellieha|x||2|Fablor, Flat 2 TRIQ IL- MARFA|||||m|4
+Flat 1 , Mistral Flats, 55, Triq Il- Marlozz, Mellieha|x||2|Flat 1 , Mistral Flats 55 TRIQ IL- MARLOZZ|MLH 4103||||m|4
+Flat 2, 229, Triq Il- Kappillan Magri, Mellieha [Il-Mellieħa]|x||2|Flat 2 229 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Flat 2, 9, Triq Santa Marija, Mellieha|x||2|Flat 2 9 TRIQ SANTA MARIJA|||||m|4
+Flat 5, 157, Dawret It- Tunnara, Mellieha|x||2|Flat 5 157 DAWRET IT- TUNNARA|||||m|4
+Flat 6 Mellieha Bay Apartments, 00, Triq Il- Marfa, Mellieha|x||2|Flat 6 Mellieha Bay Apartments TRIQ IL- MARFA|||||m|4
+Flt 7, 158, Dawret It- Tunnara, Mellieha|x||2|Flt 7 158 DAWRET IT- TUNNARA|||||m|4
+Francis Apartments, Flat 6, Triq Santa Marija, Mellieha|x||2|Francis Apartments, Flat 6 TRIQ SANTA MARIJA|||||m|4
+Franklin Flats 4, Flat 1, Triq Il- Kahli, Mellieha [Il-Mellieħa]|x||2|FRANKLIN FLATS 4, Flat 1 TRIQ IL- KAHLI|MLH 4120||||m|4
+Garden View Flat 1, 00, Triq Il- Mithna L-Gdida, Mellieha|x||2|Garden View Flat 1 TRIQ IL- MITHNA L-GDIDA|||||m|4
+Gezellig Maisonette 1 Aquamarina Court, 94, Triq In- Nahal, Mellieha|x||2|Gezellig Maisonette 1 Aquamarina Court 94 TRIQ IN- NAHAL|||||m|4
+Ghajn Ix-Xemx, Flat 1, 29, Triq It- Trill, Mellieha [Il-Mellieħa]|x||2|Ghajn ix-xemx, Flat 1 29 TRIQ IT- TRILL|MLH1422||||m|4
+Jenoroskel, Flat 1, 00, Triq Gnien Ingraw, Mellieha|x||2|Jenoroskel, Flat 1 TRIQ GNIEN INGRAW|||||m|4
+Jenoroskel, Flat 2, 00, Triq Gnien Ingraw, Mellieha|x||2|Jenoroskel, Flat 2 TRIQ GNIEN INGRAW|||||m|4
+Karmeliri Court, Apt 1, 17, Triq Il- Klamari, Mellieha|x||2|Karmeliri Court, Apt 1 17 TRIQ IL- KLAMARI|||||m|4
+Lily Court, Apt 1, 16, Triq Is- Santwarju, Mellieha|x||2|Lily Court, Apt 1 16 TRIQ IS- SANTWARJU|||||m|4
+Majestic Court North Flat 1, Triq Il- Kbira, Mellieha|x||2|Majestic Court North Flat 1 TRIQ IL- KBIRA|||||m|4
+Mandaley Court, 3, Triq San Guzepp, Mellieha|x||2|Mandaley Court 3 TRIQ SAN GUZEPP|||||m|4
+Marebello Flat 2, Triq L- Arznell, Mellieha|x||2|Marebello flat 2 TRIQ L- ARZNELL|||||m|4
+Masrija Heights, P/H 5, 293, Triq Ta' Masrija, Mellieha|x||2|Masrija Heights, P/H 5 293 TRIQ TA' MASRIJA|||||m|4
+Masrija Heights, Ph 6, 293, Triq Ta' Masrija, Mellieha|x||2|Masrija Heights, PH 6 293 TRIQ TA' MASRIJA|||||m|4
+Mirage, Maisonette 42, Triq San Guzepp, Mellieha|x||2|Mirage, Maisonette 42 TRIQ SAN GUZEPP|||||m|4
+Misty, 4, Dawret It- Tunnara, Mellieha|x||2|Misty 4 DAWRET IT- TUNNARA|||||m|4
+Northvale Point Blk B Apt 11, Triq Il-Peprin, Mellieha|x||2|Northvale Point Blk B Apt 11 TRIQ IL-PEPRIN|||||m|4
+Northvale, Block B, Apt 13, Triq Ta' Masrija, Mellieha|x||2|Northvale, Block B, Apt 13 TRIQ TA' MASRIJA|||||m|4
+Residence Arco Flat 2, 18, Triq Churchill, Mellieha|x||2|Residence Arco Flat 2 18 TRIQ CHURCHILL|MLH1372||||m|4
+Saint Francis Penthouse Flat 7, Triq Santa Marija, Mellieha|x||2|Saint Francis Penthouse Flat 7 TRIQ SANTA MARIJA|||||m|4
+Sea Breeze Court Apartment 2, 0, Triq It- Tunnagg, Mellieha|x||2|Sea Breeze court Apartment 2 TRIQ IT- TUNNAGG|MLH 4135||||m|4
+Sea Breeze Court, Flat 7, 7, Triq It- Tunnagg, Mellieha [Il-Mellieħa]|x||2|Sea Breeze Court, Flat 7 7 TRIQ IT- TUNNAGG|MLH 4135||||m|4
+Seabreeze Court Apt 8, Triq It- Tunnagg, Mellieha|x||2|Seabreeze Court Apt 8 TRIQ IT- TUNNAGG|||||m|4
+Seabreeze Court Flat 9, Dawret It- Tunnara, Mellieha|x||2|Seabreeze Court Flat 9 DAWRET IT- TUNNARA|||||m|4
+Sealine Court, Apt 8, Dawret It- Tunnara, Mellieha|x||2|Sealine Court, Apt 8 DAWRET IT- TUNNARA|||||m|4
+Seascape Court, Flat 11, Dawret It- Tunnara, Mellieha|x||2|Seascape Court, Flat 11 DAWRET IT- TUNNARA|||||m|4
+Seashells Apt 2, Triq Dun Frangisk Sciberras, Mellieha|x||2|Seashells Apt 2 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Serenity Coast I Mellieha Bay Seafront Spa Duplex Penthouse|x||2|Sealine Court, Dawret it-Tunnara MELLIEHA|||||m|4
+Shammrock Flats, Flat 5, 43, Triq Il- Mithna L-Qadima, Mellieha|x||2|Shammrock Flats, Flat 5 43 TRIQ IL- MITHNA L-QADIMA|||||m|4
+Shammrock Flats, Flat 6, 43, Triq Il- Mithna L-Qadima, Mellieha|x||2|Shammrock Flats, Flat 6 43 TRIQ IL- MITHNA L-QADIMA|||||m|4
+Skyline Maisonette A, 155, Triq L- Etna, Mellieha|x||2|Skyline Maisonette A 155 TRIQ L- ETNA|||||m|4
+Snajjin Apts, Flat 13, 107, Triq Dun Frangisk Sciberras, Mellieha|x||2|Snajjin Apts, Flat 13 107 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Snajjin Apts, Flat 14, 107, Triq Dun Frangisk Sciberras, Mellieha|x||2|Snajjin Apts, Flat 14 107 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+Summer Breeze Apt 4, 137, Triq Ta' Masrija, Mellieha|x||2|Summer Breeze Apt 4 137 TRIQ TA' MASRIJA|||||m|4
+Sunrise Flats, Apt 3, 74, Triq It- Tunnagg, Mellieha|x||2|Sunrise Flats, Apt 3 74 TRIQ IT- TUNNAGG|||||m|4
+Sunset Suites, Apt 1, 26, Triq Santa Marija, Mellieha|x||2|Sunset Suites, Apt 1 26 TRIQ SANTA MARIJA|||||m|4
+Sunset Suites, Apt 3, 26, Triq Santa Marija, Mellieha|x||2|Sunset Suites, Apt 3 26 TRIQ SANTA MARIJA|||||m|4
+Swan Court Flat 6, 35, Triq Il- Klamari, Mellieha|x||2|Swan Court Flat 6 35 TRIQ IL- KLAMARI|MLH 4153||||m|4
+Ta Rosaria Flat 2, 62, Triq Ghar U Casa, Mellieha|x||2|Ta Rosaria Flat 2 62 TRIQ GHAR U CASA|||||m|4
+Tas-Sellum Court, Block 4, Apt 431, Dawret It- Tunnara, Mellieha [Il-Mellieħa]|x||2|Tas-Sellum Court, Block 4, Apt 431 DAWRET IT- TUNNARA|MLH4218||||m|4
+Tas-Sellum Residence Apt 922, Triq Il- Padrun, Mellieha [Il-Mellieħa]|x||2|Tas-Sellum Residence Apt 922 TRIQ IL- PADRUN|MLH 2418||||m|4
+The Lodge Flat 3, Triq Salvu Camilleri, Mellieha|x||2|The Lodge Flat 3 TRIQ SALVU CAMILLERI|||||m|4
+The Lodge, Flat 5, Triq Gorg Borg Olivier, Mellieha|x||2|The Lodge, Flat 5 TRIQ GORG BORG OLIVIER|||||m|4
+The Lodge, Flat 6, Triq Salvu Camilleri, Mellieha|x||2|The Lodge, Flat 6 TRIQ SALVU CAMILLERI|||||m|4
+The Lodge, Flat 7, Triq Salvu Camilleri, Mellieha|x||2|The Lodge, Flat 7 TRIQ SALVU CAMILLERI|||||m|4
+The Pinnacle, Flat 2, Triq In- Nofsinhar, Mellieha [Il-Mellieħa]|x||2|The Pinnacle, Flat 2 TRIQ IN- NOFSINHAR|||||m|4
+Town’S End, Block D, Apartment 07, Triq Halq Ic-Cawl, Mellieha|x||2|Town’s End, Block D, Apartment 07 TRIQ HALQ IC-CAWL|MLH1680||||m|4
+Towsend Apt E9, 9, Triq L- Izbark Tal-Francizi, Mellieha|x||2|TowsEnd Apt E9 9 TRIQ L- IZBARK TAL-FRANCIZI|MLH 1651||||m|4
+Trelisk Flt 9, 90, Triq Il- Qarnit, Mellieha|x||2|Trelisk Flt 9 90 TRIQ IL- QARNIT|MLH 4235||||m|4
+Valley View Apartments (Plot 81) Flat 3, 00, Triq Ghar U Casa, Mellieha|x||2|Valley View Apartments (Plot 81) Flat 3 TRIQ GHAR U CASA|||||m|4
+Vantage Point Flat 8, Triq Ghar U Casa, Mellieha|x||2|Vantage Point Flat 8 TRIQ GHAR U CASA|||||m|4
+Village Central Apartments 90/92, Apt 2, Triq Il- Kappillan Magri, Mellieha|x||2|Village Central Apartments 90/92, Apt 2 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Village Central Apartments 90/92, Penthouse 5, Triq Il- Kappillan Magri, Mellieha|x||2|Village Central Apartments 90/92, Penthouse 5 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Ville Michel Apt 202, 0, Triq Il- Wied Ta' Ruman, Mellieha [Il-Mellieħa]|x||2|Ville Michel Apt 202 TRIQ IL- WIED TA' RUMAN|MLH 4021||||m|4
+Ville Michel Apt 302, 0, Triq Il- Wied Ta' Ruman, Mellieha|x||2|Ville Michel Apt 302 TRIQ IL- WIED TA' RUMAN|||||m|4
+Vista Apts, Flat 1, Triq L- Etna, Mellieha|x||2|Vista apts, Flat 1 TRIQ L- ETNA|||||m|4
+-2, Towns' End Complex, Block C, Apartment 5, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||1|Towns' End Complex, Block C, Apartment 5 -2 TRIQ L- IZBARK TAL-FRANCIZI|MLH1590||||m|4
+0, 9 Ten 11 Apt 3, TRIQ IL- MARFA, MELLIEHA|x||1|9 Ten 11 Apt 3 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 6, TRIQ IL- MARFA, MELLIEHA|x||1|9 Ten 11 Apt 6 TRIQ IL- MARFA|||||m|4
+0, 9 Ten 11 Apt 9, TRIQ IL- MARFA, MELLIEHA|x||1|9 Ten 11 Apt 9 TRIQ IL- MARFA|||||m|4
+0, Belsol, A7, TRIQ ID- DENCI, MELLIEHA|x||1|Belsol, A7 TRIQ ID- DENCI|MLH 4110||||m|4
+0, Coral Crt P/H 7, TRIQ TAS- SALIB, MELLIEHA|x||1|Coral Crt P/H 7 TRIQ TAS- SALIB|||||m|4
+0, Half Way Inn Apts Flat 1, Triq Il- Wied Ta' Ruman, Mellieha|x||1|Half Way Inn Apts Flat 1 Triq Il- Wied Ta' Ruman|||||m|4
+0, Half Way Inn Apts Maisonette No 1, Triq Il- Wied Ta' Ruman, Mellieha|x||1|Half Way Inn Apts Maisonette No 1 Triq Il- Wied Ta' Ruman|||||m|4
+0, Tas-Sellum Apt 931, DAWRET IT- TUNNARA, MELLIEHA|x||1|Tas-Sellum Apt 931 DAWRET IT- TUNNARA|||||m|4
+0, Town's End Blk C3, TRIQ HALQ IC-CAWL, MELLIEHA|x||1|Town's End Blk C3 TRIQ HALQ IC-CAWL|MLH 1590||||m|4
+0, Town´s End Block A Apt 5, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||1|Town´s End Block A Apt 5 TRIQ L- IZBARK TAL-FRANCIZI|MLH1590||||m|4
+0, View Point Flat 5, DAWRET IT- TUNNARA, MELLIEHA|x||1|View Point Flat 5 DAWRET IT- TUNNARA|||||m|4
+00, 79/80, Flat 3, DAWRET IT- TUNNARA, MELLIEHA|x||1|79/80, Flat 3 DAWRET IT- TUNNARA|||||m|4
+00, White Stallion Penthouse 3, TRIQ SAN MIKIEL, MELLIEHA|x||1|White Stallion Penthouse 3 TRIQ SAN MIKIEL|||||m|4
+12, Crest View 503, TRIQ IS- SAGHTAR, MELLIEHA|x||1|Crest View 503 12 TRIQ IS- SAGHTAR|MLH2260||||m|4
+12, Venice Flat 4, DAWRET IT- TUNNARA, MELLIEHA|x||1|Venice Flat 4 12 DAWRET IT- TUNNARA|||||m|4
+120, Pearl Court P/H 2, TRIQ IL- FORTIZZA, MELLIEHA|x||1|Pearl Court P/H 2 120 TRIQ IL- FORTIZZA|||||m|4
+13, Ta' Ninu U Lela Apartments, Apt 8, Triq Is- Santwarju, Mellieha [Il-Mellieħa]|x||1|Ta' Ninu u Lela Apartments, Apt 8 13 TRIQ IS- SANTWARJU|||||m|4
+15, Gianmarc Apts P/H 5, TRIQ IL- MODD, MELLIEHA|x||1|Gianmarc Apts P/H 5 15 TRIQ IL- MODD|||||m|4
+187, Triq Il- Mithna L-gdida, Mellieha|x||1|187 Triq Il- Mithna L-gdida|MLH1104||||m|4
+23, Flat 6, TRIQ IL- MERILL, MELLIEHA|x||1|Flat 6 23 TRIQ IL- MERILL|||||m|4
+23, Mermaid Court, Apt 18, TRIQ L- ARZNELL, MELLIEHA|x||1|Mermaid Court, Apt 18 23 TRIQ L- ARZNELL|||||m|4
+23, Town's End Residence Blk I Flt 13, Triq Halq Ic-cawl, Mellieha|x||1|Town's End Residence Blk I Flt 13 23 Triq Halq Ic-cawl|MLH 1681||||m|4
+294, North View, TRIQ IL- MITHNA L-GDIDA, MELLIEHA|x||1|North View 294 TRIQ IL- MITHNA L-GDIDA|||||m|4
+31, The Lodge Apt 2, TRIQ SALVU CAMILLERI, MELLIEHA|x||1|The Lodge Apt 2 31 TRIQ SALVU CAMILLERI|||||m|4
+33, Highlights, Flat 1, TRIQ IL- MITHNA L-QADIMA, MELLIEHA|x||1|Highlights, Flat 1 33 TRIQ IL- MITHNA L-QADIMA|MLH1343||||m|4
+38, Triq Il- Kbira, Mellieha|x||1|38 Triq Il- Kbira|MLH2311||||m|4
+4, Flat 1, TRIQ IL- GOJJIN, MELLIEHA|x||1|Flat 1 4 TRIQ IL- GOJJIN|||||m|4
+4, Flat 2, TRIQ IL- GOJJIN, MELLIEHA|x||1|Flat 2 4 TRIQ IL- GOJJIN|||||m|4
+40, Mgiebagh Apartments No 3, TRIQ SELMUN, MELLIEHA|x||1|Mgiebagh Apartments No 3 40 TRIQ SELMUN|MLH 2442||||m|4
+41, Orion, Apt 11, Triq L- Arznell, Mellieha [Il-Mellieħa]|x||1|Orion, Apt 11 41 TRIQ L- ARZNELL|MLH4174||||m|4
+484, Triq Il- Qortin, Mellieha|x||1|484 Triq Il- Qortin|||||m|4
+5, The Willows, Penthouse 4, TRIQ IL- BARRADA, MELLIEHA|x||1|The Willows, Penthouse 4 5 TRIQ IL- BARRADA|MLH1541||||m|4
+62, Luca Crt P/H 4, TRIQ L- IZBARK TAL-FRANCIZI, MELLIEHA|x||1|Luca Crt P/H 4 62 TRIQ L- IZBARK TAL-FRANCIZI|||||m|4
+79, Brise de Mer, M1, TRIQ IL- MARLOZZ, MELLIEHA|x||1|Brise de Mer, M1 79 TRIQ IL- MARLOZZ|MLH4105||||m|4
+80, Flat 4, DAWRET IT- TUNNARA, MELLIEHA|x||1|Flat 4 80 DAWRET IT- TUNNARA|||||m|4
+96, Victoria, DAWRET IT- TUNNARA, MELLIEHA|x||1|Victoria 96 DAWRET IT- TUNNARA|MHL 5216||||m|4
+A1 The Ruby Residence , 0, Triq Il- Garzella, Mellieha|x||1|A1 The Ruby Residence TRIQ IL- GARZELLA|||||m|4
+Aloha, 133, Triq Il- Kappillan Magri, Mellieha|x||1|Aloha 133 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Apartment 1, 6, Triq San Guzepp, Mellieha|x||1|Apartment 1 6 TRIQ SAN GUZEPP|||||m|4
+Apt 1, 111, Triq Gorg Borg Olivier, Mellieha|x||1|Apt 1 111 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 2, 10, Triq Il- Gojjin, Mellieha|x||1|Apt 2 10 TRIQ IL- GOJJIN|||||m|4
+Apt 2, 111, Triq Gorg Borg Olivier, Mellieha|x||1|Apt 2 111 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 3, 10, Triq Il- Gojjin, Mellieha|x||1|Apt 3 10 TRIQ IL- GOJJIN|||||m|4
+Apt 3, 111, Triq Gorg Borg Olivier, Mellieha|x||1|Apt 3 111 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 4, 111, Triq Gorg Borg Olivier, Mellieha|x||1|Apt 4 111 TRIQ GORG BORG OLIVIER|||||m|4
+Apt 6, 111, Triq Gorg Borg Olivier, Mellieha|x||1|Apt 6 111 TRIQ GORG BORG OLIVIER|||||m|4
+Belsol B Flat 7, Triq Id- Denci, Mellieha|x||1|Belsol B flat 7 TRIQ ID- DENCI|||||m|4
+Bluewaters Flat 6, Triq L- Etna, Mellieha|x||1|Bluewaters Flat 6 TRIQ L- ETNA|||||m|4
+Cara Apts Flat 3, 106, Triq Il- Kappillan Magri, Mellieha|x||1|Cara Apts Flat 3 106 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Classic Court, Flat 4, Triq Il- Kappillan Magri, Mellieha|x||1|Classic Court, Flat 4 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Crescent Court, Flat 17, Triq Il- Marfa, Mellieha|x||1|Crescent Court, Flat 17 TRIQ IL- MARFA|||||m|4
+Dorado Flats, Apartment 8 , 12, Triq L- Imsell, Mellieha|x||1|Dorado Flats, Apartment 8 12 TRIQ L- IMSELL|||||m|4
+Flat 1, 229, Triq Il- Kappillan Magri, Mellieha [Il-Mellieħa]|x||1|Flat 1 229 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Flat 3, 176, Triq Ta' Masrija, Mellieha|x||1|Flat 3 176 TRIQ TA' MASRIJA|||||m|4
+Santa Maria Mansions, Block B, Apt 2, Triq Il- Garzella, Mellieha|x||1|Santa Maria Mansions, Block B, Apt 2 TRIQ IL- GARZELLA|||||m|4
+Southridge A71, Triq Id-Deru, Mellieha|x||1|Southridge A71 TRIQ ID-DERU|MLH 0598||||m|4
+Spedton Court Flat 5, Triq L- Arznell, Mellieha [Il-Mellieħa]|x||1|Spedton Court Flat 5 TRIQ L- ARZNELL|||||m|4
+Spedton Court Flat 8, 46, Triq L- Arznell, Mellieha|x||1|Spedton Court Flat 8 46 TRIQ L- ARZNELL|MLH 4171||||m|4
+Sunset, 19, Triq Il- Qarnit, Mellieha [Il-Mellieħa]|x||1|Sunset 19 TRIQ IL- QARNIT|||||m|4
+Tappu Flat 6, Triq Qasam Barrani, Mellieha|x||1|Tappu Flat 6 TRIQ QASAM BARRANI|||||m|4
+The Lodge, Flat 9, Triq Salvu Camilleri, Mellieha|x||1|The Lodge, Flat 9 TRIQ SALVU CAMILLERI|||||m|4
+Towns End, Block J, Flat 13, Triq Halq Ic-Cawl, Mellieha|x||1|Towns End, Block J, Flat 13 TRIQ HALQ IC-CAWL|||||m|4
+Towns' End, Apartment C8, 0, Triq L- Izbark Tal-Francizi, Mellieha|x||1|Towns' End, Apartment C8 TRIQ L- IZBARK TAL-FRANCIZI|MLH 1590||||m|4
+Village Central Apartments 90/92, Apt 1, Triq Il- Kappillan Magri, Mellieha|x||1|Village Central Apartments 90/92, Apt 1 TRIQ IL- KAPPILLAN MAGRI|||||m|4
+Ville Chapelle, Maisonette 2, Triq Il- Knisja L-Qadima (Il-Manikata), Mellieha|x||1|Ville Chapelle, Maisonette 2 TRIQ IL- KNISJA L-QADIMA (IL-MANIKATA)|||||m|4
+0, Sardinella, Dahlet Is- Sardinell, Mellieha|x|||Sardinella Dahlet Is- Sardinell|MLH 2341||||m|4
+00, Brise De Mar A1, TRIQ L- GHAJN TAL-MELLIEHA, MELLIEHA|x|||Brise De Mar A1 TRIQ L- GHAJN TAL-MELLIEHA|||||m|4
+00, Dorado flat 4, TRIQ L- IMSELL, MELLIEHA|x|||Dorado flat 4 TRIQ L- IMSELL|||||m|4
+00, Sea breeze Flat 4, TRIQ DUN FRANGISK SCIBERRAS, MELLIEHA|x|||Sea breeze Flat 4 TRIQ DUN FRANGISK SCIBERRAS|||||m|4
+132, Artist Terrace Apartments flat 1, TRIQ IZ- ZNUBER, MELLIEHA|x|||Artist Terrace Apartments flat 1 132 TRIQ IZ- ZNUBER|MLH 2545||||m|4
+132, Artist terrace apartments Flat 3, TRIQ IZ- ZNUBER, MELLIEHA|x|||Artist terrace apartments Flat 3 132 TRIQ IZ- ZNUBER|MLH 2545||||m|4
+132, Artist terrace apartments flat 2, TRIQ IZ- ZNUBER, MELLIEHA|x|||Artist terrace apartments flat 2 132 TRIQ IZ- ZNUBER|MLH 2545||||m|4
+46, Spedton Court, Flat 9, TRIQ L- ARZNELL, MELLIEHA|x|||Spedton Court, Flat 9 46 TRIQ L- ARZNELL|mlh4174||||m|4
+Apartment 3, 301, Triq L- Etna, Mellieha|x|||Apartment 3 301 TRIQ L- ETNA|||||m|4

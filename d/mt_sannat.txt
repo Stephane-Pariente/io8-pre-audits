@@ -1,0 +1,50 @@
+@mt_sannat|35.9|14.1|mt|Sannat
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#5|Malta Tourism Authority, licensed establishments (hfps-gozo.csv) (30/11/2026)
+Ta' Cenc Hotel|h|5|83|Triq Ta' Cenc|||xm|164||1
+Quaint Hotel Sannat|h|2|13|19 17 Pjazza Santa Margerita||||||1
+Country Stays|ah||7|Triq Ta' Bardan||||||2
+Ta' Peppi, Triq Il- Kbira, Sannat [Ta' Sannat]|x||5|Ta' Peppi TRIQ IL- KBIRA|SNT 1512||||m|5
+00, Casa Sammy B, TRIQ TA' SAGUNA, SANNAT|x||4|Casa Sammy B TRIQ TA' SAGUNA|||||m|5
+00, Citadel Bastion View Townhouse, No 56B, TRIQ TA' CENC, SANNAT|x||4|Citadel Bastion View Townhouse, No 56B TRIQ TA' CENC|||||m|5
+131, Il-Fekruna, Triq Ta' Cenc, Sannat [Ta' Sannat]|x||4|Il-Fekruna 131 TRIQ TA' CENC|||||m|5
+Elysium, 204, Triq Il- Kbira, Sannat|x||4|Elysium 204 Triq Il- Kbira|||||m|5
+Il-Kampnar, 46, Triq Il- Kbira, Sannat [Ta' Sannat]|x||4|Il-kampnar 46 Triq Il- Kbira|||||m|5
+0, 66b, Triq Dun Xand Aquilina, Sannat|x||3|66b Triq Dun Xand Aquilina|||||m|5
+0, Ahimsa Crt Blk B Flt 4, Triq Ta' Skerla, Sannat|x||3|Ahimsa Crt Blk B Flt 4 Triq Ta' Skerla|||||m|5
+0, CSeven Flat 1, TRIQ TA' SAGUNA, SANNAT|x||3|CSeven Flat 1 TRIQ TA' SAGUNA|||||m|5
+0, Sannat Heights Blk A Flat 7, Triq Ta' Bebunaq, Sannat|x||3|Sannat Heights Blk A Flat 7 Triq Ta' Bebunaq|||||m|5
+0, Ta Cenc Mansions Apt 4, TRIQ TA' SKERLA, SANNAT|x||3|Ta Cenc Mansions Apt 4 TRIQ TA' SKERLA|||||m|5
+0, Vindor, TRIQ TA' CENC, SANNAT|x||3|Vindor TRIQ TA' CENC|||||m|5
+00, B3, Misrah Ta'  Cenc, TRIQ TA' SKERLA, SANNAT|x||3|B3, Misrah Ta'  Cenc TRIQ TA' SKERLA|||||m|5
+17, Ta Gerita, TRIQ IL- KBIRA, SANNAT|x||3|Ta Gerita 17 TRIQ IL- KBIRA|||||m|5
+20, Zabbetta, TRIQ IL- GHAXRA TA' OTTUBRU, 1942, SANNAT|x||3|Zabbetta 20 TRIQ IL- GHAXRA TA' OTTUBRU, 1942|||||m|5
+6, Santa Marija F/H, TRIQ IL- PALAZZ PALINA, SANNAT|x||3|Santa Marija F/H 6 TRIQ IL- PALAZZ PALINA|||||m|5
+Dahlet Ta' Cenc B6, Triq Il- Palazz Palina, Sannat [Ta' Sannat]|x||3|Dahlet Ta' Cenc B6 Triq Il- Palazz Palina|SNT 1281||||m|5
+Panorama Crt Blk B Flt 4, Triq Ta' Cenc, Sannat|x||3|Panorama Crt Blk B Flt 4 Triq Ta' Cenc|||||m|5
+Panorama Crt Blk B Flt 5, Triq Ta' Cenc, Sannat|x||3|Panorama Crt Blk B Flt 5 Triq Ta' Cenc|||||m|5
+Scarlet Oak Gatewood Crt A, Triq Ta' Xaghman, Sannat|x||3|Scarlet Oak Gatewood Crt A Triq Ta' Xaghman|||||m|5
+Ta Zeppi, Triq Ta' Bardan, Sannat|x||3|Ta Zeppi TRIQ TA' BARDAN|||||m|5
+Ta' Sannat, 00, Triq Il- Kbira, Sannat|x||3|Ta' Sannat TRIQ IL- KBIRA|||||m|5
+Villa Palma, Triq Marsilja, Sannat [Ta' Sannat]|x||3|Villa Palma TRIQ MARSILJA|||||m|5
+Warda H4, Triq Il- Paranji, Sannat [Ta' Sannat]|x||3|Warda H4 Triq Il- Paranji|||||m|5
+Xadmos Apt 4, Triq Ta' Dun Luqa, Sannat [Ta' Sannat]|x||3|Xadmos Apt 4 Triq Ta' Dun Luqa|||||m|5
+0, Highfields, Blk B, Flt 4, TRIQ IT- TEMPJU TA' L-IMRAMMA, SANNAT|x||2|Highfields, Blk B, Flt 4 TRIQ IT- TEMPJU TA' L-IMRAMMA|||||m|5
+0, Springfield Court P/H 10, TRIQ TA' DUN LUQA, SANNAT|x||2|Springfield Court P/H 10 TRIQ TA' DUN LUQA|||||m|5
+0, Ta Michelle, TRIQ TA' CENC, SANNAT|x||2|Ta Michelle TRIQ TA' CENC|||||m|5
+00, Garnija Crt Flat 6, TRIQ IT- TEMPJU TA' L-IMRAMMA, SANNAT|x||2|Garnija Crt Flat 6 TRIQ IT- TEMPJU TA' L-IMRAMMA|||||m|5
+00, Garnija Flat 4, TRIQ IT- TEMPJU TA' L-IMRAMMA, SANNAT|x||2|Garnija Flat 4 TRIQ IT- TEMPJU TA' L-IMRAMMA|SNT1117||||m|5
+101, 101A (Taz-Zuzu), TRIQ IX- XABBATA, SANNAT|x||2|101A (Taz-Zuzu) 101 TRIQ IX- XABBATA|snt 1423||||m|5
+194, Ta Keninu, TRIQ IL- KBIRA, SANNAT|x||2|Ta Keninu 194 TRIQ IL- KBIRA|||||m|5
+8, Prime Rose Court, TRIQ IL- HARRUBA, SANNAT|x||2|Prime Rose Court 8 TRIQ IL- HARRUBA|SNT1353||||m|5
+De Rock Blk B Ph 8, Triq Ta' Xaghman, Sannat [Ta' Sannat]|x||2|De Rock Blk B Ph 8 Triq Ta' Xaghman|||||m|5
+Evergreen Gatewood Crt B, Triq Ta' Xaghman, Sannat|x||2|Evergreen Gatewood Crt B Triq Ta' Xaghman|||||m|5
+Highfields Blk D Flt 1, Triq It- Tempju Ta' L-Imramma, Sannat|x||2|Highfields Blk D Flt 1 Triq It- Tempju Ta' L-imramma|||||m|5
+Margot Blk F Flt 10, Triq It- Tempju Ta' L-Imramma, Sannat|x||2|Margot BLK F FLT 10 TRIQ IT- TEMPJU TA' L-IMRAMMA|SNT1361||||m|5
+Marigold Gatewood Crt B, Triq Ta' Xaghman, Sannat|x||2|Marigold Gatewood Crt B Triq Ta' Xaghman|||||m|5
+Sally Crt Flt 11, Triq Ta' Durell, Sannat [Ta' Sannat]|x||2|Sally Crt Flt 11 Triq Ta' Durell|||||m|5
+Ta Pupa, 198, Triq Il- Kbira, Sannat|x||2|Ta Pupa 198 TRIQ IL- KBIRA|||||m|5
+Margot Blk F Apt 9, Triq It- Tempju Ta' L-Imramma, Sannat [Ta' Sannat]|x||1|Margot BLK F APT 9 TRIQ IT- TEMPJU TA' L-IMRAMMA|||||m|5
+Sannat Heights Blk C Ph 22, Triq Il- Paranji, Sannat|x||1|Sannat Heights Blk C Ph 22 Triq Il- Paranji|||||m|5
+Hôtel (nom non renseigné)|h||||||ww|1at|mo

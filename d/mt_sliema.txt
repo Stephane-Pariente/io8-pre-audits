@@ -1,0 +1,1158 @@
+@mt_sliema|35.8|14.3|mt|Sliema
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#2|Malta Tourism Authority, licensed establishments (hostels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Preluna Hotel & Spa|h|4|269|Triq It- Torri|||vi|1lb||1
+Plaza Hotel|h|3|211|Triq It- Torri|SLM 1601|||||1
+Barcelo Fortina Malta|h|5|183|Ix-xatt Ta' Tigne'||||||1
+The Waterfront Hotel|h|4|165|Ix- Xatt|slm 1028|||||1
+Hotel 1926|h|4|161|32 Triq Hughes Hallet|SLM 3134||ug|1m0||1
+Courtyard By Marriot|h|4|151|Triq L. Graham||||||1
+The Victoria Hotel|h|4|142|Triq Gorg Borg Olivier|SLM 1542|||||1
+The Palace Hotel|h|5|140|Triq Il- Kbira|SLM 1542|||||1
+The Diplomat Hotel|h|4|113|Triq It- Torri|SLM 1609||wc|1k9||1
+Days Inn Hotel|h|3|100|76 75 Triq Tal- Katidral|SLM 1524||uq|1l0||1
+The Windsor Hotel|h|4|94|Triq Windsor|slm 1854||w8|1k5||1
+NSTS Hostel|ah||91|Student Residence 60 TRIQ DEPIRO||||||2
+Sliema Marina Hotel|h|3|78|163 Ix-xatt Ta' Tigne'|||u6|1ld||1
+Lands End Hotel|h|4|75|Ix- Xatt||||||1
+Sliema Hotel|h|3|70|59 Ix- Xatt||||||1
+Sliema Chalet Hotel|h|3|62|117 Triq It- Torri|||vb|1le||1
+Europa Hotel|h|2|56|138 Triq It- Torri|SLM 1604||vu|1lb||1
+The Londoner Hotel|h|3|51|83 Ix- Xatt||||||1
+Carlton Hotel (Bed & B'Fast)|h|3|47|Triq It- Torri|SLM 0005|||||1
+The Howard Hotel|h|3|47|Triq Guze' Howard|||w0|1jh||1
+Roma Hotel|h|3|41|Triq Ghar Il-lembi||||||1
+Sliema Tigne Suites hotel|h|4|40|Triq Mattew Pulis||||||1
+Mr Todd|h|3|30|26 Triq Manwel Dimech||||||1
+Ta Tereza Guest House|mh||29|Sqaq Sajjan||||||3
+Tereza Suites Guest House|mh||29|112 Triq Manwel Dimech||||||3
+Amery House Guest House|mh||28|Triq Amery||||||3
+11 Hotel|h|3|25|Triq Pace||||||1
+Citizen Suites|mh||24|39 Triq Viani||||||3
+Palazzo Violetta|mh||24|85 Triq Tonna|||up|1i9||3
+Am Hostel|ah||23|8/9 Triq Gorg Borg Olivier||||||2
+The Maltese Sun Guesthouse|mh||23|54-55 53 Triq Santa Margerita||||||3
+224 Boutique Hostel|ah||22|69 Triq Tal- Katidral||||||2
+Sliema Creek Guest House|mh||22|8/9 Sqaq Bisazza||||||3
+The Sliema Suites|mh||20|60 60 Triq Patri Marjanu Vella||||||3
+Slimiza Suites|mh||19|29 Triq Tal- Katidral|SLM 1523|||||3
+Fort 40 Guest House|mh||18|136 Triq Tigne'||||||3
+M Boutique Guesthoue|mh||18|Triq Sant'enriku||||||3
+32 East Sliema Suites|mh||17|Triq Markizi Zimmermann Barbaro||||||3
+M&M Sliema Suites|mh||17|60 Triq In- Nazzarenu||||||3
+Lady Todd Guest House|mh||16|44 Triq Manwel Dimech|||ud|1jy||3
+Moonstone Suites|mh||15|117 Triq Manwel Dimech||||||3
+Marea Boutique Guest House|mh||14|26 Triq Rodolfu||||||3
+Buena Vista Suites|mh||13|14 Triq San Duminku||||||3
+Isouard Hostel|ah||13|4 Triq Nicolo' Isouard||||||2
+Two Pillows Hostel|ah||13|49 Triq San Piju V|||uo|1kg||2
+Corner Hostel|ah||12|Springfield 6 TRIQ SANTA MARGERITA|||vw|1jf||2
+Bonaci Guest House|mh||10|34 Triq Luzju||||||3
+Kirxa Rooms & Suites|mh||10|35a & 35 Triq Il- Kullegg L-antik||||||3
+The Exiles Suites & Rooms|mh||10|56.57 55 Triq San Frangisk||||||3
+Alba Guesthouse|mh||9|Alba Guesthouse 98 TRIQ RODOLFU||||||3
+Evolve Coliving Guest House|mh||9|/51 50 Triq Tonna||||||3
+Giorgio Guest House|mh||9|75/76 Triq Amery||||||3
+IELS School Hostel|ah||9|IELS School Hostel TRIQ MATTEW PULIS||||||2
+Sliema Sterling Luxury Suites|mh||9|345 Triq Manwel Dimech||||||3
+Belle Boutique Guest House|mh||8|84 Triq Windsor||||||3
+Palazzo Violetta Guest House|mh||8|49 48 Triq Tonna|||up|1i9||3
+D Townhouse|mh||7|84 Triq San Vincenz||||||3
+Boho Rooms|mh||6|93 Triq Il- Lunzjata||||||3
+Casa Lina Suites|mh||6|44 Triq San Nikola||||||3
+Granny's Inn Hostel|ah||6|152 Triq Blanche||||||2
+Hostel 94|ah||6|94 Triq Isouard||||||2
+Hostel On|ah||6|Triq Had-Dingli||||||2
+MH Sliema By Malta Holidays|ah||6|/20 19 Triq San Pietru||||||2
+No 248 Guest House|mh||6|Triq Manwel Dimech||||||3
+O'Clock Guest House|mh||6|139/1 139 Triq It- Torri||||||3
+Ta' Gianni Hostel|ah||6|27 Triq Ganni Bencini||||||2
+Nobilis Boutique Living|mh||4|54 Triq Santa Marija||||||3
+Norfolk Suites|mh||4|51 & 52 Triq Norfolk||||||3
+248 Boutique Studios|h||||||ut|1iq|o
+Alborada Aparthotel|h|2||28 Triq Il- Kbira|SLM 1549||v1|1l4||1
+Buena Vista Holidays|h||||||uf|1m4|o
+New Tower Palace|h||||||w3|1kn|o
+Pace's Guest House|ah|||Triq Sant' Agata 10|||u8|1jt|o
+The Londoner Hotel Sliema|h|||Triq Ix-Xatt 82|1022||u1|1jq|o
+5, Triq L- Imrabat, Sliema|x||8|5 Triq L- Imrabat|||||m|4
+11, Triq Stella Maris, Sliema|x||6|11 Triq Stella Maris|||||m|4
+50, Triq Sir Arturo Mercieca, Sliema|x||6|50 Triq Sir Arturo Mercieca|SLM 1862||||m|4
+Franstann, Flat 3, 134, Triq Santa Marija, Sliema|x||6|Franstann, Flat 3 134 TRIQ SANTA MARIJA|||||m|4
+13, Flat 1, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||5|Flat 1 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+16, Triq Don Mikiel Rua, Sliema|x||5|16 Triq Don Mikiel Rua|||||m|4
+2/3, Triq Patri Marjanu Vella, Sliema|x||5|2/3 Triq Patri Marjanu Vella|||||m|4
+44, Triq San Vincenz, Sliema|x||5|44 Triq San Vincenz|||||m|4
+9, Odessa, TRIQ SANT'ALFONSU, SLIEMA|x||5|Odessa 9 TRIQ SANT'ALFONSU|SLM 2237||||m|4
+Apt 15, 71, Ix- Xatt, Sliema|x||5|Apt 15 71 IX- XATT|||||m|4
+0, Alexandra Mansions Flat 1, TRIQ KARM GALEA, SLIEMA|x||4|Alexandra Mansions Flat 1 TRIQ KARM GALEA|||||m|4
+0, EdgeWare Court flt 3, TRIQ RODOLFU, SLIEMA|x||4|EdgeWare Court flt 3 TRIQ RODOLFU|slm 0000||||m|4
+00, Rocklands Block 1 Flat 9, TRIQ WINDSOR, SLIEMA|x||4|Rocklands Block 1 Flat 9 TRIQ WINDSOR|||||m|4
+112, Triq Tonna, Sliema|x||4|112 Triq Tonna|||||m|4
+13, Flat 2, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||4|Flat 2 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+14, Despott Mansions, apt 6, TRIQ MILNER, SLIEMA|x||4|Despott Mansions, apt 6 14 TRIQ MILNER|||||m|4
+14, Triq Il- Palazz Capua, Sliema|x||4|14 Triq Il- Palazz Capua|||||m|4
+16, Mirabelle Flats, Flat 3, TRIQ HUGHES HALLET, SLIEMA|x||4|Mirabelle Flats, Flat 3 16 TRIQ HUGHES HALLET|||||m|4
+160, Triq Manwel Dimech, Sliema|x||4|160 Triq Manwel Dimech|SLM 1053||||m|4
+18, Triq San Vincenz, Sliema|x||4|18 Triq San Vincenz|||||m|4
+191, Mayflower Mansions, Block 2, Flat 3, TRIQ BISAZZA, SLIEMA|x||4|Mayflower Mansions, Block 2, Flat 3 191 TRIQ BISAZZA|||||m|4
+22, Triq L. Graham, Sliema|x||4|22 Triq L. Graham|||||m|4
+28, Blue Waters Apt 3, TRIQ DON MIKIEL RUA, SLIEMA|x||4|Blue Waters Apt 3 28 TRIQ DON MIKIEL RUA|||||m|4
+28/A, Maisonette 1, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||4|28/a, Maisonette 1 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+30, Brighton Block Blk 6, Triq Milner, Sliema|x||4|Brighton Block Blk 6 30 Triq Milner|SLM 1872||||m|4
+30, Brighton Flats, Flat 5, TRIQ MILNER, SLIEMA|x||4|Brighton Flats, Flat 5 30 TRIQ MILNER|||||m|4
+42, Steeple View Mansions Block B , Apartment 8, TRIQ L- IMRABAT, SLIEMA|x||4|Steeple View Mansions Block B , Apartment 8 42 TRIQ L- IMRABAT|||||m|4
+44, Tigne Mansions, Flat 3, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||4|Tigne Mansions, Flat 3 44 IX-XATT TA' QUI-SI-SANA|||||m|4
+57, Tigne Palace, Flt 4, Triq Bisazza, Sliema [Tas-Sliema]|x||4|Tigne Palace, Flt 4 57 TRIQ BISAZZA|||||m|4
+61, Stella Maris Crt P/H 9, TRIQ IL- KBIRA, SLIEMA|x||4|Stella Maris Crt P/H 9 61 TRIQ IL- KBIRA|||||m|4
+62, AM Language Studio Residence Flat 1, TRIQ MANWEL DIMECH, SLIEMA|x||4|AM Language Studio Residence Flat 1 62 TRIQ MANWEL DIMECH|SLM 1054||||m|4
+62, AM Language Studio Residence Flat 2, TRIQ MANWEL DIMECH, SLIEMA|x||4|AM Language Studio Residence Flat 2 62 TRIQ MANWEL DIMECH|SLM 1054||||m|4
+62, AM Language Studio Residence Flat 3, TRIQ MANWEL DIMECH, SLIEMA|x||4|AM Language Studio Residence Flat 3 62 TRIQ MANWEL DIMECH|SLM 1054||||m|4
+62, AM Language Studio Residence Flat 4, TRIQ MANWEL DIMECH, SLIEMA|x||4|AM Language Studio Residence Flat 4 62 TRIQ MANWEL DIMECH|SLM 1054||||m|4
+62, AM Language Studio Residence Flat 5, TRIQ MANWEL DIMECH, SLIEMA|x||4|AM Language Studio Residence Flat 5 62 TRIQ MANWEL DIMECH|SLM 1054||||m|4
+65, Triq Stella Maris, Sliema [Tas-Sliema]|x||4|65 Triq Stella Maris|||||m|4
+66, Triq Tonna, Sliema|x||4|66 Triq Tonna|||||m|4
+67, AM Language Studio Flat 1, TRIQ IL- KBIRA, SLIEMA|x||4|AM Language Studio Flat 1 67 TRIQ IL- KBIRA|||||m|4
+67, AM Language Studio Flat 2, TRIQ IL- KBIRA, SLIEMA|x||4|AM Language Studio Flat 2 67 TRIQ IL- KBIRA|||||m|4
+67, AM Language Studio Flat 3, TRIQ IL- KBIRA, SLIEMA|x||4|AM Language Studio Flat 3 67 TRIQ IL- KBIRA|||||m|4
+67, AM Language Studio Flat 4, TRIQ IL- KBIRA, SLIEMA|x||4|AM Language Studio Flat 4 67 TRIQ IL- KBIRA|||||m|4
+67, AM Language Studio Flat 5, TRIQ IL- KBIRA, SLIEMA|x||4|AM Language Studio Flat 5 67 TRIQ IL- KBIRA|||||m|4
+7, Benny Flats Apartment 4, TRIQ HUGHES HALLET, SLIEMA|x||4|Benny Flats Apartment 4 7 TRIQ HUGHES HALLET|||||m|4
+74, Triq Rodolfu, Sliema|x||4|74 Triq Rodolfu|||||m|4
+76, Triq Manwel Dimech, Sliema|x||4|76 Triq Manwel Dimech|Slm3664||||m|4
+78, Triq Tonna, Sliema|x||4|78 Triq Tonna|||||m|4
+83, Triq Windsor, Sliema [Tas-Sliema]|x||4|83 Triq Windsor|||||m|4
+9, Triq Il- Lunzjata, Sliema|x||4|9 Triq Il- Lunzjata|||||m|4
+9, Triq San Lawrenz, Sliema|x||4|9 Triq San Lawrenz|||||m|4
+92, Triq San Vincenz, Sliema|x||4|92 Triq San Vincenz|slm1447||||m|4
+A, Apt 1, 239, Triq It- Torri, Sliema|x||4|A, Apt 1 239 TRIQ IT- TORRI|||||m|4
+Alexandra Mansions Flat 2, Triq Karm Galea, Sliema|x||4|Alexandra Mansions Flat 2 TRIQ KARM GALEA|||||m|4
+Clover Court, Flat 3, Triq Robert Arrigo, Sliema|x||4|Clover Court, Flat 3 TRIQ ROBERT ARRIGO|||||m|4
+Edgeware Court Flat 5, 0, Triq Rodolfu, Sliema|x||4|Edgeware Court Flat 5 TRIQ RODOLFU|SLM 1054||||m|4
+Edgeware Crt Flt 6, 0, Triq Rodolfu, Sliema|x||4|Edgeware Crt Flt 6 TRIQ RODOLFU|SLM 1054||||m|4
+Edgeware Crt Flt 7, 00, Triq Rodolfu, Sliema|x||4|Edgeware Crt Flt 7 TRIQ RODOLFU|SLM 1054||||m|4
+Edgeware Crt Flt 8, 00, Triq Rodolfu, Sliema|x||4|Edgeware Crt Flt 8 TRIQ RODOLFU|SLM 1054||||m|4
+Empire Buildings, Flat 1, 136, Triq It- Torri, Sliema|x||4|Empire Buildings, Flat 1 136 TRIQ IT- TORRI|SLM 1604||||m|4
+Flat 1, 178, Triq It- Torri, Sliema|x||4|Flat 1 178 TRIQ IT- TORRI|||||m|4
+Flat 2, 73, Ix- Xatt, Sliema|x||4|Flat 2 73 IX- XATT|||||m|4
+Il- Kwiet, 9, Triq San Gakbu, Sliema|x||4|Il- Kwiet 9 TRIQ SAN GAKBU|SLM 2242||||m|4
+Seabreeze, 11, Triq Dun Karm Psaila, Sliema|x||4|Seabreeze 11 TRIQ DUN KARM PSAILA|||||m|4
+Tigne Palace Flat 6, 5, Triq Bisazza, Sliema [Tas-Sliema]|x||4|Tigne Palace Flat 6 5 TRIQ BISAZZA|||||m|4
+Tigne Palace, Flat 3, 5, Triq Bisazza, Sliema [Tas-Sliema]|x||4|Tigne Palace, Flat 3 5 TRIQ BISAZZA|||||m|4
+Water's Edge Flat 1, 0, Ix-Xatt Ta' Qui-Si-Sana, Sliema|x||4|Water's Edge Flat 1 IX-XATT TA' QUI-SI-SANA|||||m|4
+0, 144/9, Triq It- Torri, Sliema|x||3|144/9 Triq It- Torri|||||m|4
+0, 208/209 Flat 11, TRIQ IT- TORRI, SLIEMA|x||3|208/209 Flat 11 TRIQ IT- TORRI|||||m|4
+0, 208/209 Flat 12, TRIQ IT- TORRI, SLIEMA|x||3|208/209 Flat 12 TRIQ IT- TORRI|||||m|4
+0, 208/209 Flat 13, TRIQ IT- TORRI, SLIEMA|x||3|208/209 Flat 13 TRIQ IT- TORRI|||||m|4
+0, 208/209 Flat 14, TRIQ IT- TORRI, SLIEMA|x||3|208/209 Flat 14 TRIQ IT- TORRI|||||m|4
+0, 243C Flat 9, TRIQ IT- TORRI, SLIEMA|x||3|243C Flat 9 TRIQ IT- TORRI|||||m|4
+0, 35/36 Apt 7, Triq Nathalie Poutiatin Tabone, SLIEMA|x||3|35/36 Apt 7 Triq Nathalie Poutiatin Tabone|SLM 1540||||m|4
+0, 64/65 The Strand P/H 17, IX- XATT, SLIEMA|x||3|64/65 The Strand P/H 17 IX- XATT|||||m|4
+0, Blk C Apt 2, TREJQET SANT'INJAZJU, SLIEMA|x||3|Blk C Apt 2 TREJQET SANT'INJAZJU|||||m|4
+0, Blk C Apt 4, TREJQET SANT'INJAZJU, SLIEMA|x||3|Blk C Apt 4 TREJQET SANT'INJAZJU|||||m|4
+0, Brooklyn Flat 1, TREJQET SANT'INJAZJU, SLIEMA|x||3|Brooklyn Flat 1 TREJQET SANT'INJAZJU|||||m|4
+0, Brooklyn Flat 2, TREJQET SANT'INJAZJU, SLIEMA|x||3|Brooklyn Flat 2 TREJQET SANT'INJAZJU|||||m|4
+0, Caoua Flats Flat 2, TREJQA DUN GENNARO CAMILLERI, SLIEMA|x||3|Caoua Flats Flat 2 TREJQA DUN GENNARO CAMILLERI|||||m|4
+0, Capua Flat 4, TREJQA DUN GENNARO CAMILLERI, SLIEMA|x||3|Capua Flat 4 TREJQA DUN GENNARO CAMILLERI|||||m|4
+0, De Luxe Pointe Flat 14, TRIQ AMERY, SLIEMA|x||3|De Luxe Pointe Flat 14 TRIQ AMERY|||||m|4
+0, De Luxe Pointe Flat 3, TRIQ AMERY, SLIEMA|x||3|De Luxe Pointe Flat 3 TRIQ AMERY|||||m|4
+0, Deluxe Point Apt 8, TRIQ AMERY, SLIEMA|x||3|Deluxe Point Apt 8 TRIQ AMERY|||||m|4
+0, Fort Cambridge Apt W3-1001, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge Apt W3-1001 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge Apt W3-501, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge Apt W3-501 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge W1-101, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge W1-101 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge W2-1201, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge W2-1201 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge W2-901, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge W2-901 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge W3 Apt 1703, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge W3 Apt 1703 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge West 3 603, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge West 3 603 TRIQ TIGNE'|||||m|4
+0, Fortina Residence A 81, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence A 81 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence A101, Ix-Xatt Ta' Tigne', Sliema [Tas-Sliema]|x||3|Fortina Residence A101 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence A102, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence A102 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence A122, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence A122 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence A82, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence A82 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B103, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence B103 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B31, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence B31 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B32, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence B32 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B83, IX-XATT TA' TIGNE', SLIEMA|x||3|Fortina Residence B83 IX-XATT TA' TIGNE'|||||m|4
+0, Francesco Apartments Apt 2, TRIQ RODOLFU, SLIEMA|x||3|Francesco Apartments Apt 2 TRIQ RODOLFU|SLM 1275||||m|4
+0, Golden Wings Flat 10, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Golden Wings Flat 10 TRIQ GORG BORG OLIVIER|||||m|4
+0, Hera Apartments 1008, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Hera Apartments 1008 IX-XATT TA' QUI-SI-SANA|SLM 3180||||m|4
+0, Laida Court Apt 1006, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Laida Court Apt 1006 IX-XATT TA' QUI-SI-SANA|||||m|4
+0, Massabielle Maisonette 1, TRIQ SANT'AGATA, SLIEMA|x||3|Massabielle Maisonette 1 TRIQ SANT'AGATA|SLM 1015||||m|4
+0, Milner Flats Apt 1, TRIQ MILNER, SLIEMA|x||3|Milner Flats Apt 1 TRIQ MILNER|||||m|4
+0, Milner Grove Azure Flat 10, TRIQ GHAR ID-DUD, SLIEMA|x||3|Milner Grove Azure Flat 10 TRIQ GHAR ID-DUD|SLM1054||||m|4
+0, One One 2 Apt B5, TRIQ MANWEL DIMECH, SLIEMA|x||3|One One 2 Apt B5 TRIQ MANWEL DIMECH|||||m|4
+0, One One s Apt B3, TRIQ MANWEL DIMECH, SLIEMA|x||3|One One s Apt B3 TRIQ MANWEL DIMECH|||||m|4
+0, Panorama Flats Apt 1, TRIQ MATTEW PULIS, SLIEMA|x||3|Panorama Flats Apt 1 TRIQ MATTEW PULIS|||||m|4
+0, Rokna Flats Apt 5, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Rokna Flats Apt 5 IX-XATT TA' QUI-SI-SANA|||||m|4
+0, Tigne Mansions 8503, TRIQ CENSU XERRI, SLIEMA|x||3|Tigne Mansions 8503 TRIQ CENSU XERRI|||||m|4
+0, Tower Court Apt 1, TRIQ IT- TORRI, SLIEMA|x||3|Tower Court Apt 1 TRIQ IT- TORRI|SLM 1602||||m|4
+0, Waterpoint Blk B Apt B 2101, IX- XATT, SLIEMA|x||3|Waterpoint Blk B Apt B 2101 IX- XATT|||||m|4
+0, Waterpoint Blk B Apt B 3101, IX- XATT, SLIEMA|x||3|Waterpoint Blk B Apt B 3101 IX- XATT|||||m|4
+00, 76b, Triq Sant'enriku, Sliema|x||3|76b Triq Sant'enriku|||||m|4
+00, Aprilia Flt 3, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Aprilia Flt 3 TRIQ GORG BORG OLIVIER|||||m|4
+00, Aprilia Flt 4, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Aprilia Flt 4 TRIQ GORG BORG OLIVIER|||||m|4
+00, Aprilia Flt 5, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Aprilia Flt 5 TRIQ GORG BORG OLIVIER|||||m|4
+00, Azure Residences, Apt 13, TRIQ IL- MADONNA TAS-SACRO CUOR, SLIEMA|x||3|Azure Residences, Apt 13 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 3010||||m|4
+00, Azure Residences, Apt 14, TRIQ IL- MADONNA TAS-SACRO CUOR, SLIEMA|x||3|Azure Residences, Apt 14 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 3010||||m|4
+00, Azure Residences, Apt 8, TRIQ IL- MADONNA TAS-SACRO CUOR, SLIEMA|x||3|Azure Residences, Apt 8 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 3010||||m|4
+00, Belmont Heights, Block C, Flat 12, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmont Heights, Block C, Flat 12 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block D Flat 11, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block D Flat 11 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block D Flat 3, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block D Flat 3 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block D flat 13, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block D flat 13 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block F Flat 3, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block F Flat 3 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block F flat 1, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block F flat 1 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block F flat 7, TREJQET SANT'INJAZJU, SLIEMA|x||3|Belmonte Heights Block F flat 7 TREJQET SANT'INJAZJU|||||m|4
+00, Caledonia Tower, Apt 3, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Caledonia Tower, Apt 3 IX-XATT TA' QUI-SI-SANA|||||m|4
+00, Capitol Mansions, Apt 7, TRIQ CENSU XERRI, SLIEMA|x||3|Capitol Mansions, Apt 7 TRIQ CENSU XERRI|||||m|4
+00, Flat 5 Dilea Court, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Flat 5 Dilea Court IX-XATT TA' QUI-SI-SANA|||||m|4
+00, Fort Cambridge W 3 Apt 801, TRIQ TIGNE', SLIEMA|x||3|Fort Cambridge W 3 Apt 801 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge, East 1-102, TRIQ ROBERT ARRIGO, SLIEMA|x||3|Fort Cambridge, East 1-102 TRIQ ROBERT ARRIGO|||||m|4
+00, Mercury Residence Flat 4, TRIQ DEPIRO, SLIEMA|x||3|Mercury Residence Flat 4 TRIQ DEPIRO|||||m|4
+00, Mercury residence flat 1, TRIQ DEPIRO, SLIEMA|x||3|Mercury residence flat 1 TRIQ DEPIRO|||||m|4
+00, W2 601, Fort Cambridge, TRIQ TIGNE', SLIEMA|x||3|W2 601, Fort Cambridge TRIQ TIGNE'|||||m|4
+1, Carlew, Flat 3, SQAQ RODOLFU, SLIEMA|x||3|Carlew, Flat 3 1 SQAQ RODOLFU|||||m|4
+100, Highrise Court, Block A, Flat 1, Triq Tigne', Sliema [Tas-Sliema]|x||3|Highrise Court, Block A, Flat 1 100 TRIQ TIGNE'|||||m|4
+104, Flt 4, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||3|Flt 4 104 TRIQ SIR ARTURO MERCIECA|||||m|4
+105, Flat 9,, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Flat 9, 105 TRIQ IL- KULLEGG L-ANTIK|SLM 1377||||m|4
+110, Apt 1032, IX- XATT, SLIEMA|x||3|Apt 1032 110 IX- XATT|||||m|4
+110, Apt 5, Triq Windsor, Sliema|x||3|110, Apt 5 TRIQ WINDSOR|||||m|4
+110, Flat 4, TRIQ MANWEL DIMECH, SLIEMA|x||3|Flat 4 110 TRIQ MANWEL DIMECH|||||m|4
+110, Oneoneo 1011, IX- XATT, SLIEMA|x||3|Oneoneo 1011 110 IX- XATT|||||m|4
+110, Oneoneo Apt 1012, IX- XATT, SLIEMA|x||3|Oneoneo Apt 1012 110 IX- XATT|||||m|4
+110, Oneoneo Apt 1041, IX- XATT, SLIEMA|x||3|Oneoneo Apt 1041 110 IX- XATT|||||m|4
+111, Palmyra Flat 1, TRIQ BLANCHE HUBER, SLIEMA|x||3|Palmyra Flat 1 111 TRIQ BLANCHE HUBER|||||m|4
+114, Apt 7, TRIQ IT- TORRI, SLIEMA|x||3|Apt 7 114 TRIQ IT- TORRI|||||m|4
+114, Flat 4, TRIQ IT- TORRI, SLIEMA|x||3|Flat 4 114 TRIQ IT- TORRI|SLM 1604||||m|4
+115, Manoel Island View Flat 1, TRIQ SAN VINCENZ, SLIEMA|x||3|Manoel Island View Flat 1 115 TRIQ SAN VINCENZ|||||m|4
+115, Triq Rodolfu, Sliema|x||3|115 Triq Rodolfu|||||m|4
+12, Rokna Apartments Fl 9, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Rokna Apartments Fl 9 12 IX-XATT TA' QUI-SI-SANA|Slm 3110||||m|4
+122, Triq Santa Marija, Sliema [Tas-Sliema]|x||3|122 Triq Santa Marija|SLM 1241||||m|4
+13, Bastons Crt, Apt 6, Triq Censu Xerri, Sliema|x||3|13, Bastons Crt, Apt 6 TRIQ CENSU XERRI|||||m|4
+13, Flat 3, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||3|Flat 3 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+13, Flat 4, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||3|Flat 4 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+13, Flat 5, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||3|Flat 5 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+13, Flat 6, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||3|Flat 6 13 TRIQ SIR ADRIAN DINGLI|||||m|4
+13, Triq Il- Kullegg L-antik, Sliema|x||3|13 Triq Il- Kullegg L-antik|||||m|4
+13, Zahrija, TREJQET EMILIO LOMBARDI, SLIEMA|x||3|Zahrija 13 TREJQET EMILIO LOMBARDI|||||m|4
+132, Triq Manwel Dimech, Sliema|x||3|132 Triq Manwel Dimech|||||m|4
+133, Triq Guze' Howard, Sliema|x||3|133 Triq Guze' Howard|||||m|4
+136, Apt 13, TRIQ IT- TORRI, SLIEMA|x||3|Apt 13 136 TRIQ IT- TORRI|||||m|4
+14, St Julians Bay Court, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|St Julians Bay Court 14 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+14, Triq Il- Lunzjata, Sliema [Tas-Sliema]|x||3|14 Triq Il- Lunzjata|||||m|4
+14, Triq Manwel Dimech, Sliema [Tas-Sliema]|x||3|14 Triq Manwel Dimech|||||m|4
+146, Nina, TRIQ BLANCHE HUBER, SLIEMA|x||3|Nina 146 TRIQ BLANCHE HUBER|||||m|4
+15, Triq Il- Hnejja, Sliema|x||3|15 Triq Il- Hnejja|SLM 1353||||m|4
+155, Rodolphe Mansions, Apt 8, TRIQ RODOLFU, SLIEMA|x||3|Rodolphe Mansions, Apt 8 155 TRIQ RODOLFU|||||m|4
+16, St.Julian's Bay Court, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|St.Julian's Bay Court 16 TRIQ IL- KULLEGG L-ANTIK|SLM 1391||||m|4
+161, Tower Mansions, Flat 11, TRIQ IT- TORRI, SLIEMA|x||3|Tower Mansions, Flat 11 161 TRIQ IT- TORRI|||||m|4
+165, Flat 5, Triq It- Torri, Sliema|x||3|165, Flat 5 TRIQ IT- TORRI|||||m|4
+166, Triq Rodolfu, Sliema|x||3|166 Triq Rodolfu|||||m|4
+169, Flat 5, TRIQ IT- TORRI, SLIEMA|x||3|Flat 5 169 TRIQ IT- TORRI|||||m|4
+17, Triq San Vincenz, Sliema|x||3|17 Triq San Vincenz|||||m|4
+178, Flat 2, TRIQ IT- TORRI, SLIEMA|x||3|Flat 2 178 TRIQ IT- TORRI|||||m|4
+18, Byron Court, Flat 5, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Byron Court, Flat 5 18 IX-XATT TA' QUI-SI-SANA|slm1611||||m|4
+18, Flat 2, Ix-Xatt Ta' Tigne', Sliema|x||3|18, Flat 2 IX-XATT TA' TIGNE'|||||m|4
+18, Regent Place, Block B, Apt B3, TRIQ SANT'ANTNIN, SLIEMA|x||3|Regent Place, Block B, Apt B3 18 TRIQ SANT'ANTNIN|slm 3022||||m|4
+183, Tower Reef Apt 9, TRIQ IT- TORRI, SLIEMA|x||3|Tower Reef Apt 9 183 TRIQ IT- TORRI|||||m|4
+19, Flat 2, IX-XATT TA' TIGNE', SLIEMA|x||3|Flat 2 19 IX-XATT TA' TIGNE'|||||m|4
+198, Flat 7, TRIQ IT- TORRI, SLIEMA|x||3|Flat 7 198 TRIQ IT- TORRI|||||m|4
+2, Saint Julians Baycourt, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Saint Julians Baycourt 2 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+20, Ca' De Al Apt 8, TRIQ IL- MADONNA TAS-SACRO CUOR, SLIEMA|x||3|Ca' De Al Apt 8 20 TRIQ IL- MADONNA TAS-SACRO CUOR|slm1040||||m|4
+20, Flat 2, Tax-Xmajjar, TRIQ GUZE' HOWARD, SLIEMA|x||3|Flat 2, Tax-Xmajjar 20 TRIQ GUZE' HOWARD|SLM1751||||m|4
+20, Tax-Xmajjar  Flat 10, Triq Guze' Howard, Sliema [Tas-Sliema]|x||3|TAX-XMAJJAR  Flat 10 20 TRIQ GUZE' HOWARD|slm 1751||||m|4
+20, Unit 9, Level 4, Triq Dun Karm Psaila, Sliema|x||3|Unit 9, Level 4 20 Triq Dun Karm Psaila|SLM 1953||||m|4
+206, Flat 3, TRIQ IT- TORRI, SLIEMA|x||3|Flat 3 206 TRIQ IT- TORRI|||||m|4
+208, Flat 4, TRIQ IT- TORRI, SLIEMA|x||3|Flat 4 208 TRIQ IT- TORRI|||||m|4
+209, Flat 6, TRIQ IT- TORRI, SLIEMA|x||3|Flat 6 209 TRIQ IT- TORRI|||||m|4
+21, Triq Sir Arturo Mercieca, Sliema|x||3|21 Triq Sir Arturo Mercieca|||||m|4
+210, Flat 2 Beblou Flats, TRIQ IT- TORRI, SLIEMA|x||3|Flat 2 Beblou Flats 210 TRIQ IT- TORRI|||||m|4
+212, Tower Point Mansions Flat 11, TRIQ IT- TORRI, SLIEMA|x||3|Tower Point Mansions Flat 11 212 TRIQ IT- TORRI|||||m|4
+23, Apt 12, IX- XATT, SLIEMA|x||3|Apt 12 23 IX- XATT|||||m|4
+24, St Julians Bay Court, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|St Julians Bay Court 24 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+24, The Kent, Flat 5, Triq Santa Margerita, Sliema|x||3|24, The Kent, Flat 5 TRIQ SANTA MARGERITA|||||m|4
+24, Waterside flat 5, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Waterside flat 5 24 IX-XATT TA' QUI-SI-SANA|SLM 3111||||m|4
+25, Court Twenty-Five Apt 5, TRIQ DON MIKIEL RUA, SLIEMA|x||3|Court Twenty-Five Apt 5 25 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+25, Gordon Crt Apt 2, TRIQ DON MIKIEL RUA, SLIEMA|x||3|Gordon Crt Apt 2 25 TRIQ DON MIKIEL RUA|||||m|4
+26, Block B, Apt 9, TRIQ MATTEW PULIS, SLIEMA|x||3|Block B, Apt 9 26 TRIQ MATTEW PULIS|||||m|4
+271, Torri Martez, Flat 6, TRIQ IT- TORRI, SLIEMA|x||3|Torri Martez, Flat 6 271 TRIQ IT- TORRI|SLM 1600||||m|4
+28, 29 Hampton Court Flat 1, TRIQ WINDSOR, SLIEMA|x||3|29 Hampton Court Flat 1 28 TRIQ WINDSOR|||||m|4
+28, Apt 11, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|28, Apt 11 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 3, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|28, Apt 3 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 5, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|28, Apt 5 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 7, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|28, Apt 7 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 9, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|28, Apt 9 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Blue Waters Apt 4, TRIQ DON MIKIEL RUA, SLIEMA|x||3|Blue Waters Apt 4 28 TRIQ DON MIKIEL RUA|||||m|4
+28, Blue Waters Apt 5, TRIQ DON MIKIEL RUA, SLIEMA|x||3|Blue Waters Apt 5 28 TRIQ DON MIKIEL RUA|||||m|4
+3, Casa Noella, TRIQ GANNI BENCINI, SLIEMA|x||3|Casa Noella 3 TRIQ GANNI BENCINI|||||m|4
+30, St Joseph Flat 1, TRIQ DON MIKIEL RUA, SLIEMA|x||3|St Joseph Flat 1 30 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+31, Gaspe, A, Flat 2, TRIQ WINDSOR, SLIEMA|x||3|Gaspe, A, Flat 2 31 TRIQ WINDSOR|||||m|4
+32, Flat 1, TRIQ IL- KBIRA, SLIEMA|x||3|Flat 1 32 TRIQ IL- KBIRA|||||m|4
+33, Regent Court B, Apt 11, Triq Sant'antnin, Sliema [Tas-Sliema]|x||3|Regent Court B, Apt 11 33 TRIQ SANT'ANTNIN|||||m|4
+34, S.Julian's Bay Court, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|S.Julian's Bay Court 34 TRIQ IL- KULLEGG L-ANTIK|SLM 1374||||m|4
+35, Triq Tonna, Sliema [Tas-Sliema]|x||3|35 Triq Tonna|||||m|4
+36, Aprilia Flt 1, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Aprilia Flt 1 36 TRIQ GORG BORG OLIVIER|||||m|4
+36, Aprilia Flt 2, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Aprilia Flt 2 36 TRIQ GORG BORG OLIVIER|||||m|4
+36, St.Julian's Bay Court, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|St.Julian's Bay Court 36 TRIQ IL- KULLEGG L-ANTIK|SLM 1374||||m|4
+36, Triq Depiro, Sliema|x||3|36 Triq Depiro|SLM 2034||||m|4
+37, Apt 7, IX-XATT TA' TIGNE', SLIEMA|x||3|Apt 7 37 IX-XATT TA' TIGNE'|||||m|4
+37, Seaview Apartment, Apt 9, TRIQ GORG BORG OLIVIER, SLIEMA|x||3|Seaview Apartment, Apt 9 37 TRIQ GORG BORG OLIVIER|||||m|4
+37A, 00, Triq Tal- Katidral, Sliema|x||3|37a Triq Tal- Katidral|||||m|4
+38, Flat 9, Princess Court, Triq Nathalie Poutiatin Tabone, SLIEMA|x||3|Flat 9, Princess Court 38 Triq Nathalie Poutiatin Tabone|SLM 1873||||m|4
+39, 1B Torregiani Towers, Ix-Xatt Ta' Qui-Si-Sana, Sliema [Tas-Sliema]|x||3|1B Torregiani Towers 39 IX-XATT TA' QUI-SI-SANA|||||m|4
+4, 65, Triq In- Nazzarenu, Sliema|x||3|4 65 Triq In- Nazzarenu|SLM 2071||||m|4
+4, Mirabell, flat 4, TRIQ HUGHES HALLET, SLIEMA|x||3|Mirabell, flat 4 4 TRIQ HUGHES HALLET|SLM3140||||m|4
+41, Ganni's Crt Flat 3, TRIQ PATRI MARJANU VELLA, SLIEMA|x||3|Ganni's Crt Flat 3 41 TRIQ PATRI MARJANU VELLA|||||m|4
+44, Flat 5 Tigne Mansions, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||3|Flat 5 Tigne Mansions 44 IX-XATT TA' QUI-SI-SANA|||||m|4
+44, Sea View, Ix- Xatt, Sliema [Tas-Sliema]|x||3|Sea view 44 IX- XATT|slm1022||||m|4
+44, St Julians Baycourt, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|St Julians Baycourt 44 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+45, Fleur Apartments Apt 2, TRIQ AMERY, SLIEMA|x||3|Fleur Apartments Apt 2 45 TRIQ AMERY|||||m|4
+45, Fleur Apartments No. 3, TRIQ AMERY, SLIEMA|x||3|Fleur Apartments No. 3 45 TRIQ AMERY|||||m|4
+45, Fleur Apartments No. 4, TRIQ AMERY, SLIEMA|x||3|Fleur Apartments No. 4 45 TRIQ AMERY|||||m|4
+46, Apt 4, TRIQ SANT'AGATA, SLIEMA|x||3|Apt 4 46 TRIQ SANT'AGATA|||||m|4
+46, St.Julian's Bay Court, TELGHET IL- KULLEGG L-ANTIK, SLIEMA|x||3|St.Julian's Bay Court 46 TELGHET IL- KULLEGG L-ANTIK|SLM 1374||||m|4
+47, Flat 5, TRIQ SIR LUIGI CAMILLERI, SLIEMA|x||3|Flat 5 47 TRIQ SIR LUIGI CAMILLERI|||||m|4
+47, Flt 5, IX-XATT TA' TIGNE', SLIEMA|x||3|Flt 5 47 IX-XATT TA' TIGNE'|||||m|4
+49, Triq San Karlu, Sliema|x||3|49 Triq San Karlu|||||m|4
+5, Martello Towers, Flat 4, TRIQ SIR GEORGE BORG, SLIEMA|x||3|Martello Towers, Flat 4 5 TRIQ SIR GEORGE BORG|SLM1964||||m|4
+5, Sqaq Il- Patrunat, Sliema [Tas-Sliema]|x||3|5 Sqaq Il- Patrunat|||||m|4
+50, Amery Court, Flat 5, TRIQ AMERY, SLIEMA|x||3|Amery Court, Flat 5 50 TRIQ AMERY|||||m|4
+52, St. Pauls Court Flat 12, TRIQ BISAZZA, SLIEMA|x||3|St. Pauls Court Flat 12 52 TRIQ BISAZZA|||||m|4
+55, Stella Apt 5, Triq Sir Adrian Dingli, Sliema [Tas-Sliema]|x||3|Stella Apt 5 55 TRIQ SIR ADRIAN DINGLI|DGL1900||||m|4
+56, Triq Windsor, Sliema|x||3|56 Triq Windsor|||||m|4
+57, Flat 2 Tamarisk Crt, TRIQ IN- NAZZARENU, SLIEMA|x||3|Flat 2 Tamarisk Crt 57 TRIQ IN- NAZZARENU|||||m|4
+57, Triq Tigne', Sliema|x||3|57 Triq Tigne'|SLM1500||||m|4
+58, Richmond Crt Flt 9, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||3|Richmond Crt Flt 9 58 TRIQ SIR ARTURO MERCIECA|||||m|4
+6, Solar Court, Apt 3, TRIQ CENSU XERRI, SLIEMA|x||3|Solar Court, Apt 3 6 TRIQ CENSU XERRI|||||m|4
+61, Stella Maris Court Apt 8, TRIQ IL- KBIRA, SLIEMA|x||3|Stella Maris Court Apt 8 61 TRIQ IL- KBIRA|||||m|4
+61, Tropea Court Apt 7, TRIQ IN- NAZZARENU, SLIEMA|x||3|Tropea Court Apt 7 61 TRIQ IN- NAZZARENU|SLM2071||||m|4
+62, Wyndhams, Flat 8, TRIQ TIGNE', SLIEMA|x||3|Wyndhams, Flat 8 62 TRIQ TIGNE'|||||m|4
+64, 65 apt 20, IX- XATT, SLIEMA|x||3|65 apt 20 64 IX- XATT|||||m|4
+64, 65, apt 19, IX- XATT, SLIEMA|x||3|65, apt 19 64 IX- XATT|||||m|4
+64/65, Apt 12, Ix- Xatt, Sliema|x||3|64/65, Apt 12 IX- XATT|||||m|4
+65, Triq San Frangisk, Sliema|x||3|65 Triq San Frangisk|||||m|4
+66, The Strand Flat 8, IX- XATT, SLIEMA|x||3|The Strand Flat 8 66 IX- XATT|SLM 1022||||m|4
+68, Tigne Residence Apt 8, TRIQ PACE, SLIEMA|x||3|Tigne Residence Apt 8 68 TRIQ PACE|||||m|4
+7, Seven, TRIQ SANTA RITA, SLIEMA|x||3|Seven 7 TRIQ SANTA RITA|SLM1486||||m|4
+70, The Strand, Ix- Xatt, Sliema [Tas-Sliema]|x||3|The Strand 70 IX- XATT|||||m|4
+71, The Strand Mansions Flat 1, IX- XATT, SLIEMA|x||3|The Strand Mansions Flat 1 71 IX- XATT|SLm 1022||||m|4
+73, The Strand Apt 3, IX- XATT, SLIEMA|x||3|The Strand Apt 3 73 IX- XATT|||||m|4
+76, Fkat 2, IX- XATT, SLIEMA|x||3|Fkat 2 76 IX- XATT|||||m|4
+76, Flat 1, IX- XATT, SLIEMA|x||3|Flat 1 76 IX- XATT|||||m|4
+76, Flat 3, Ix- Xatt, Sliema|x||3|76, Flat 3 IX- XATT|||||m|4
+76, Flat 5, IX- XATT, SLIEMA|x||3|Flat 5 76 IX- XATT|||||m|4
+76, Flat 6, IX- XATT, SLIEMA|x||3|Flat 6 76 IX- XATT|||||m|4
+79, 80 Westone Flat 1, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||3|80 Westone Flat 1 79 TRIQ SIR ARTURO MERCIECA|||||m|4
+79, Laguna Court, Flat 11, Triq Sir Arturo Mercieca, Sliema [Tas-Sliema]|x||3|Laguna Court, Flat 11 79 TRIQ SIR ARTURO MERCIECA|SLM 1865||||m|4
+8, Triq Norfolk, Sliema|x||3|8 Triq Norfolk|||||m|4
+86, P/h 16, Ix- Xatt, Sliema|x||3|P/h 16 86 Ix- Xatt|slm 1022||||m|4
+9, Crystal Blue, TRIQ MAC IVER, SLIEMA|x||3|Crystal Blue 9 TRIQ MAC IVER|SLM 3130||||m|4
+94, Ta Rita P/H 2, TRIQ SAN TROFIMU, SLIEMA|x||3|Ta Rita P/H 2 94 TRIQ SAN TROFIMU|SLM1114||||m|4
+95, Triq Gafar, Sliema|x||3|95 Triq Gafar|||||m|4
+96, Apt 3, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Apt 3 96 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+96, Apt Num 2, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Apt Num 2 96 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+96, Apt Num 4, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Apt Num 4 96 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+96, Flat 5, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Flat 5 96 TRIQ IL- KULLEGG L-ANTIK|SLM 1379||||m|4
+96, Flat 6, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Flat 6 96 TRIQ IL- KULLEGG L-ANTIK|SLM 1379||||m|4
+96, Flat 8, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||3|Flat 8 96 TRIQ IL- KULLEGG L-ANTIK|SLM 1379||||m|4
+98, Triq Manwel Dimech, Sliema|x||3|98 Triq Manwel Dimech|STR 1234||||m|4
+Adelphia Flat 3, 165, Triq Manwel Dimech, Sliema|x||3|Adelphia Flat 3 165 TRIQ MANWEL DIMECH|||||m|4
+Apartment 4, 59, Triq Gafar, Sliema|x||3|Apartment 4 59 TRIQ GAFAR|||||m|4
+Apartment 8, 271, Triq It- Torri, Sliema|x||3|Apartment 8 271 TRIQ IT- TORRI|||||m|4
+Apartment No 3, 169, Triq It- Torri, Sliema|x||3|Apartment no 3 169 TRIQ IT- TORRI|||||m|4
+Apt 13, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Apt 13 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 15, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Apt 15 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 17, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Apt 17 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 19, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Apt 19 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 21, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Apt 21 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 4, 97, Triq Il- Kullegg L-Antik, Sliema [Tas-Sliema]|x||3|Apt 4 97 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+Apt 8A, 110, Triq Manwel Dimech, Sliema|x||3|Apt 8A 110 TRIQ MANWEL DIMECH|||||m|4
+Artmaur Flats, Apt 3, 32, Triq Hughes Hallet, Sliema|x||3|Artmaur Flats, Apt 3 32 TRIQ HUGHES HALLET|||||m|4
+Azure Residence, Apt 1, 22, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Azure Residence, Apt 1 22 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Azure Residence, Apt 11, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Azure Residence, Apt 11 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Azure Residence, Apt 12, Triq Il- Madonna Tas-Sacro Cuor, Sliema [Tas-Sliema]|x||3|Azure Residence, Apt 12 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Azure Residence, Apt 2, 22, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Azure Residence, Apt 2 22 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Azure Residence, Apt 7, 18, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Azure Residence, Apt 7 18 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Azure Residence, Apt 9, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||3|Azure Residence, Apt 9 TRIQ IL- MADONNA TAS-SACRO CUOR|||||m|4
+Bellavista, Fl 3, 4, Triq Rodolfu, Sliema|x||3|Bellavista, FL 3 4 TRIQ RODOLFU|SLM 1270||||m|4
+Belmonte Heights, Blk D, Flt 16, St Ignatius Str C/W, Triq Depiro, Sliema|x||3|Belmonte Heights, Blk D, Flt 16, St Ignatius str c/w TRIQ DEPIRO|||||m|4
+Belmonte Heights, Block C, Apt 5, Trejqet Sant'injazju, Sliema [Tas-Sliema]|x||3|Belmonte Heights, Block C, Apt 5 TREJQET SANT'INJAZJU|||||m|4
+Blk B Flat 1.3, 448, Triq D' Argens, Sliema|x||3|Blk B Flat 1.3 448 Triq D' Argens|||||m|4
+Blk T10/F, Flt 18/A, Il-Ponta Ta' Tigne', Sliema|x||3|Blk T10/F, Flt 18/A IL-PONTA TA' TIGNE'|||||m|4
+Block 10, Flat 33, Il-Ponta Ta' Tigne', Sliema|x||3|Block 10, Flat 33 IL-PONTA TA' TIGNE'|||||m|4
+Castle Tower, 2, Triq Guze' Cardona, Sliema [Tas-Sliema]|x||3|Castle Tower 2 TRIQ GUZE' CARDONA|||||m|4
+Depiro Apts, Flat 4, Triq Depiro, Sliema|x||3|Depiro Apts, Flat 4 TRIQ DEPIRO|||||m|4
+Dingli Court, Flat 12, Triq Guze' Howard, Sliema|x||3|Dingli Court, Flat 12 TRIQ GUZE' HOWARD|||||m|4
+Flat 1, 58, Triq Falzon, Sliema [Tas-Sliema]|x||3|Flat 1 58 TRIQ FALZON|||||m|4
+Flat 13, 271, Triq It- Torri, Sliema|x||3|Flat 13 271 TRIQ IT- TORRI|||||m|4
+Flat 15 , 37, Triq Hughes Hallet, Sliema [Tas-Sliema]|x||3|Flat 15 37 TRIQ HUGHES HALLET|||||m|4
+Flat 2, 157, Triq It- Torri, Sliema|x||3|Flat 2 157 TRIQ IT- TORRI|||||m|4
+Flat 2, 30, Triq Don Mikiel Rua, Sliema|x||3|Flat 2 30 TRIQ DON MIKIEL RUA|||||m|4
+Flat 3, 196, Triq It- Torri, Sliema|x||3|Flat 3 196 TRIQ IT- TORRI|||||m|4
+Flat 4, 290, Triq Pace, Sliema|x||3|Flat 4 290 TRIQ PACE|||||m|4
+Flat 4, Galileo Apartments, 7, Ix- Xatt, Sliema|x||3|Flat 4, Galileo Apartments 7 IX- XATT|slm1026||||m|4
+Flat 5, 142, Triq It- Torri, Sliema|x||3|Flat 5 142 TRIQ IT- TORRI|SLM1604||||m|4
+Flat 6, 148, Triq It- Torri, Sliema [Tas-Sliema]|x||3|Flat 6 148 TRIQ IT- TORRI|||||m|4
+Flat 6, 171, Triq It- Torri, Sliema [Tas-Sliema]|x||3|Flat 6 171 TRIQ IT- TORRI|||||m|4
+Flat 6, 82, Triq Tigne', Sliema|x||3|Flat 6 82 TRIQ TIGNE'|||||m|4
+Flat 8, 241, Triq It- Torri, Sliema|x||3|Flat 8 241 TRIQ IT- TORRI|||||m|4
+Fort Cambridge E3-1602, 00, Triq Tigne', Sliema|x||3|Fort Cambridge e3-1602 TRIQ TIGNE'|||||m|4
+Fort Cambridge W1 502, 0, Triq Tigne', Sliema|x||3|Fort Cambridge W1 502 TRIQ TIGNE'|||||m|4
+Fort Cambridge W1 602, 0, Triq Tigne', Sliema|x||3|Fort Cambridge W1 602 TRIQ TIGNE'|||||m|4
+Fort Cambridge W2 801, 0, Triq Tigne', Sliema|x||3|Fort Cambridge W2 801 TRIQ TIGNE'|||||m|4
+Fort Cambridge W2-1501, Triq Robert Arrigo, Sliema|x||3|Fort Cambridge W2-1501 TRIQ ROBERT ARRIGO|SLM 3175||||m|4
+Fort Cambridge W3-704, 25, Triq Tigne', Sliema|x||3|Fort Cambridge W3-704 25 TRIQ TIGNE'|||||m|4
+Fort Cambridge W3-802, 00, Triq Tigne', Sliema|x||3|Fort Cambridge w3-802 TRIQ TIGNE'|||||m|4
+Fort Cambridge West 3 Unit 903, Triq Tigne', Sliema|x||3|Fort Cambridge West 3 Unit 903 TRIQ TIGNE'|||||m|4
+Fort Cambridge, E4-601, 25, Triq Tigne', Sliema [Tas-Sliema]|x||3|Fort Cambridge, E4-601 25 TRIQ TIGNE'|||||m|4
+Fort Cambridge, E5-1601, 25, Triq Tigne', Sliema [Tas-Sliema]|x||3|Fort Cambridge, E5-1601 25 TRIQ TIGNE'|||||m|4
+Fort Cambridge, E5-501, 25, Triq Tigne', Sliema [Tas-Sliema]|x||3|Fort Cambridge, E5-501 25 TRIQ TIGNE'|||||m|4
+Fort Cambridge, Level 9, West 3, Apt 904, Ix-Xatt Ta' Tigne', Sliema|x||3|Fort Cambridge, Level 9, West 3, Apt 904 IX-XATT TA' TIGNE'|||||m|4
+Highrise Court A Flat 6, 100, Triq Tigne', Sliema|x||3|Highrise Court A Flat 6 100 TRIQ TIGNE'|||||m|4
+Imperial Bldg Flat 2, 39, Triq Ganni Bencini, Sliema|x||3|Imperial Bldg Flat 2 39 TRIQ GANNI BENCINI|||||m|4
+Imperial Court, 13, Triq Depiro, Sliema|x||3|Imperial Court 13 TRIQ DEPIRO|SLM 2032||||m|4
+Laida Apts Flat 1007, 0, Ix-Xatt Ta' Qui-Si-Sana, Sliema|x||3|Laida Apts Flat 1007 IX-XATT TA' QUI-SI-SANA|||||m|4
+Laila Court, Flat 2, Triq Ganni Bencini, Sliema [Tas-Sliema]|x||3|Laila Court, Flat 2 TRIQ GANNI BENCINI|SLM 1203||||m|4
+Lily, 29, Triq Luzju, Sliema|x||3|Lily 29 TRIQ LUZJU|||||m|4
+Mayflower Mansion, Blk 1, Ph 7, 23, Triq Bisazza, Sliema [Tas-Sliema]|x||3|Mayflower Mansion, Blk 1, PH 7 23 TRIQ BISAZZA|||||m|4
+Mayflower Mansions, Block 1 ,Flat 2, Triq Amery, Sliema [Tas-Sliema]|x||3|Mayflower Mansions, Block 1 ,Flat 2 TRIQ AMERY|||||m|4
+Mercury Pear;, Mercury Flats 1, Triq Parisio, Sliema|x||3|Mercury Pear;, Mercury Flats 1 TRIQ PARISIO|||||m|4
+Mercury Residence Flat 3, 00, Triq Depiro, Sliema|x||3|Mercury residence flat 3 TRIQ DEPIRO|||||m|4
+Mercury Residence Flat 5, Triq Depiro, Sliema|x||3|Mercury Residence flat 5 TRIQ DEPIRO|||||m|4
+Mercury Residence, Flat 1, Triq Depiro, Sliema [Tas-Sliema]|x||3|Mercury Residence, Flat 1 TRIQ DEPIRO|||||m|4
+Mercury Residence, Flat 3, Triq Depiro, Sliema [Tas-Sliema]|x||3|Mercury Residence, Flat 3 TRIQ DEPIRO|||||m|4
+Nazzareno Apts, Apt 14, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||3|Nazzareno Apts, Apt 14 TRIQ IN- NAZZARENU|||||m|4
+Nazzareno Apts, Ph 16, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||3|Nazzareno Apts, PH 16 TRIQ IN- NAZZARENU|||||m|4
+One One O, Block E, Apt 3012, Ix- Xatt, Sliema [Tas-Sliema]|x||3|One One O, Block E, Apt 3012 IX- XATT|||||m|4
+Oneoneo, Block A, 1022, Ix- Xatt, Sliema|x||3|OneoneO, Block A, 1022 IX- XATT|||||m|4
+Ph 7, 110, Triq Manwel Dimech, Sliema|x||3|Ph 7 110 Triq Manwel Dimech|||||m|4
+Seabay Apts, Flat 3, 97, Triq Il- Kullegg L-Antik, Sliema|x||3|Seabay Apts, Flat 3 97 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+Southsea House, Flat 2, 133, Triq It- Torri, Sliema|x||3|Southsea House, Flat 2 133 TRIQ IT- TORRI|||||m|4
+Stika Court, Flat 2, 37, Ix-Xatt Ta' Qui-Si-Sana, Sliema|x||3|Stika Court, Flat 2 37 IX-XATT TA' QUI-SI-SANA|SLM 3112||||m|4
+Strand Mansions, Apt 16A, 16, Ix- Xatt, Sliema [Tas-Sliema]|x||3|Strand Mansions, Apt 16A 16 IX- XATT|||||m|4
+The Lyric Apartment, Apt 1, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 1 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 10, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 10 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 11, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 11 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 2, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 2 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 3, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 3 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 4, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 4 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 5, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 5 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 6, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 6 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 7, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 7 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 8, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 8 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Apt 9, Triq Parisio, Sliema [Tas-Sliema]|x||3|The Lyric Apartment, Apt 9 TRIQ PARISIO|||||m|4
+The Oaks Apt 8, 0, Triq Gorg Borg Olivier, Sliema|x||3|The Oaks Apt 8 TRIQ GORG BORG OLIVIER|||||m|4
+The Rocklands Blk 2 Flat 13, 0, Triq Windsor, Sliema|x||3|The Rocklands Blk 2 Flat 13 TRIQ WINDSOR|||||m|4
+The Rocklands Block 1 Flat 15, 0, Triq Windsor, Sliema|x||3|The Rocklands Block 1 Flat 15 TRIQ WINDSOR|SLM1859||||m|4
+The Rocklands, Block B, Apt 12, 00, Triq It- Torri, Sliema|x||3|The Rocklands, Block B, APT 12 TRIQ IT- TORRI|||||m|4
+Tigne Mansions, Flat 6, 44, Ix-Xatt Ta' Qui-Si-Sana, Sliema [Tas-Sliema]|x||3|Tigne Mansions, Flat 6 44 IX-XATT TA' QUI-SI-SANA|||||m|4
+Tigne Palace, Apt 5, 57, Triq Bisazza, Sliema|x||3|Tigne Palace, Apt 5 57 TRIQ BISAZZA|||||m|4
+Torregiani, Blk B, Flat 9, 39, Ix-Xatt Ta' Qui-Si-Sana, Sliema|x||3|Torregiani, Blk B, Flat 9 39 IX-XATT TA' QUI-SI-SANA|||||m|4
+Victoria Towers Flat 1, Triq Gorg Borg Olivier, Sliema|x||3|Victoria Towers Flat 1 TRIQ GORG BORG OLIVIER|||||m|4
+West 2 101 Fort Cambridge, 00, Triq Tigne', Sliema|x||3|West 2 101 Fort Cambridge TRIQ TIGNE'|||||m|4
+Xmajjar Apts Apt 7, 20, Triq Guze' Howard, Sliema [Tas-Sliema]|x||3|Xmajjar Apts Apt 7 20 TRIQ GUZE' HOWARD|SLM 1751||||m|4
+Xmajjar Flat 11, 20, Triq Guze' Howard, Sliema|x||3|Xmajjar Flat 11 20 TRIQ GUZE' HOWARD|||||m|4
+Xmajjar Flat 12, 20, Triq Guze' Howard, Sliema|x||3|Xmajjar Flat 12 20 TRIQ GUZE' HOWARD|||||m|4
+0, 13A Pearl Crt Flat 6, TRIQ MATTEW PULIS, SLIEMA|x||2|13A Pearl Crt Flat 6 TRIQ MATTEW PULIS|||||m|4
+0, 141A Flat 1, TRIQ IT- TORRI, SLIEMA|x||2|141A Flat 1 TRIQ IT- TORRI|SLM1604||||m|4
+0, 160A Apt 2, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|160A Apt 2 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+0, 165 A Adelphia, Fl 2, Triq Manwel Dimech, Sliema|x||2|165 A Adelphia, Fl 2 Triq Manwel Dimech|||||m|4
+0, 27B Flat 1 Cover Crt, TRIQ SAN FRANGISK, SLIEMA|x||2|27B Flat 1 Cover Crt TRIQ SAN FRANGISK|||||m|4
+0, 41/2, Triq Mattew Pulis, Sliema|x||2|41/2 Triq Mattew Pulis|||||m|4
+0, 96/4, Triq Windsor, Sliema|x||2|96/4 Triq Windsor|||||m|4
+0, 9A Galileo Flat 18, IX- XATT, SLIEMA|x||2|9A Galileo Flat 18 IX- XATT|||||m|4
+0, Belmonte Heights (Block I), Flat 23, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights (Block I), Flat 23 TREJQET SANT'INJAZJU|SLM 2023||||m|4
+0, Belmonte Heights Flat 2 Blk I, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Flat 2 Blk I TREJQET SANT'INJAZJU|||||m|4
+0, Belmonte Heights Flat 26 Block K, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Flat 26 Block K TREJQET SANT'INJAZJU|||||m|4
+0, Belmonte Heights Flat 30 Blk I, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Flat 30 Blk I TREJQET SANT'INJAZJU|||||m|4
+0, Blk C Apt 14, TRIQ DEPIRO, SLIEMA|x||2|Blk C Apt 14 TRIQ DEPIRO|||||m|4
+0, Block 6, Parisio Place Apartment 7, TRIQ PARISIO, SLIEMA|x||2|Block 6, Parisio Place Apartment 7 TRIQ PARISIO|SLM1222||||m|4
+0, Capua Flats Apt 3, TREJQA DUN GENNARO CAMILLERI, SLIEMA|x||2|Capua Flats Apt 3 TREJQA DUN GENNARO CAMILLERI|||||m|4
+0, Carlton Court Apt 12, TRIQ IT- TORRI, SLIEMA|x||2|Carlton Court Apt 12 TRIQ IT- TORRI|||||m|4
+0, Carrie 54b, Triq San Frangisk, Sliema|x||2|Carrie 54b Triq San Frangisk|sLM2065||||m|4
+0, Castle Towers Flat 4, TRIQ DEPIRO, SLIEMA|x||2|Castle Towers Flat 4 TRIQ DEPIRO|||||m|4
+0, Cool Waters Flat 4, TRIQ SANT'ANTNIN, SLIEMA|x||2|Cool Waters Flat 4 TRIQ SANT'ANTNIN|||||m|4
+0, Cool Waters Flat 5, TRIQ SANT'ANTNIN, SLIEMA|x||2|Cool Waters Flat 5 TRIQ SANT'ANTNIN|||||m|4
+0, Crown court Flat 3, TRIQ TAL- KATIDRAL, SLIEMA|x||2|Crown court Flat 3 TRIQ TAL- KATIDRAL|||||m|4
+0, De Luxe pointe P/H 17, TRIQ AMERY, SLIEMA|x||2|De Luxe pointe P/H 17 TRIQ AMERY|||||m|4
+0, Depiro Point Blk F Apt 3, TRIQ DEPIRO, SLIEMA|x||2|Depiro Point Blk F Apt 3 TRIQ DEPIRO|||||m|4
+0, Depiro Point, Flat 3d, Triq Depiro, Sliema|x||2|Depiro Point, Flat 3d Triq Depiro|SLM2033||||m|4
+0, Despott Mansions Flat 3, TRIQ MILNER, SLIEMA|x||2|Despott Mansions Flat 3 TRIQ MILNER|||||m|4
+0, E1 - 401, Fort Cambridge, TRIQ TIGNE', SLIEMA|x||2|E1 - 401, Fort Cambridge TRIQ TIGNE'|SLM 3175||||m|4
+0, Fort Cambridge Apt W3-1402, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge Apt W3-1402 TRIQ TIGNE'|||||m|4
+0, Fort Cambridge E2-701, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge E2-701 TRIQ TIGNE'|SLm 3175||||m|4
+0, Fort Cambridge W3-1302, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge W3-1302 TRIQ TIGNE'|SLM 3175||||m|4
+0, Fortina Residence B 81, IX-XATT TA' TIGNE', SLIEMA|x||2|Fortina Residence B 81 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B101, IX-XATT TA' TIGNE', SLIEMA|x||2|Fortina Residence B101 IX-XATT TA' TIGNE'|||||m|4
+0, Highend Residence Flat 5, TRIQ SAN FRANGISK, SLIEMA|x||2|Highend Residence Flat 5 TRIQ SAN FRANGISK|SLM 2066||||m|4
+0, Highend Residence Flat 7, TRIQ SAN FRANGISK, SLIEMA|x||2|Highend Residence Flat 7 TRIQ SAN FRANGISK|||||m|4
+0, Howard Residence Apt 8, TRIQ GUZE' HOWARD, SLIEMA|x||2|Howard Residence Apt 8 TRIQ GUZE' HOWARD|||||m|4
+0, Il-piazzetta Flat 11, Triq It- Torri, Sliema|x||2|Il-piazzetta Flat 11 Triq It- Torri|SLM 1605||||m|4
+0, Imperial Court Apt 11, TRIQ DEPIRO, SLIEMA|x||2|Imperial Court Apt 11 TRIQ DEPIRO|SLm2032||||m|4
+0, Ix-xatt Ta' Tigne', Sliema|x||2|Ix-xatt Ta' Tigne'|||||m|4
+0, Les Roches Flat 4, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||2|Les Roches Flat 4 IX-XATT TA' QUI-SI-SANA|SLM 3113||||m|4
+0, Massabielle Blk 1 Flat 3, TRIQ SANT'AGATA, SLIEMA|x||2|Massabielle Blk 1 Flat 3 TRIQ SANT'AGATA|SLM1015||||m|4
+0, Mc Iver Apt 1B, TRIQ IL- PONTA TA' DRAGUT, SLIEMA|x||2|Mc Iver Apt 1B TRIQ IL- PONTA TA' DRAGUT|||||m|4
+0, Navarrino Court Flat 20, TREJQET LUZJU, SLIEMA|x||2|Navarrino Court Flat 20 TREJQET LUZJU|SLM 1741||||m|4
+0, Paris Court Flat 11, Triq Locker, Sliema|x||2|Paris Court Flat 11 Triq Locker|SLM 3120||||m|4
+0, Paris Court Flat 9, Triq Locker, Sliema|x||2|Paris Court Flat 9 Triq Locker|SLM 3120||||m|4
+0, Pepprina Flat 6, TRIQ NICOLO' ISOUARD, SLIEMA|x||2|Pepprina Flat 6 TRIQ NICOLO' ISOUARD|||||m|4
+0, Piazzetta 24B, TRIQ IT- TORRI, SLIEMA|x||2|Piazzetta 24B TRIQ IT- TORRI|||||m|4
+0, Q2-738, Il-ponta Ta' Tigne', Sliema|x||2|Q2-738 Il-ponta Ta' Tigne'|||||m|4
+0, Regent Hoouse Apt 42, TRIQ BISAZZA, SLIEMA|x||2|Regent Hoouse Apt 42 TRIQ BISAZZA|slm1640||||m|4
+0, River Oaks Blk A Flat 175, Triq Parisio, Sliema|x||2|River Oaks Blk A Flat 175 Triq Parisio|||||m|4
+0, River Oaks Blk E Flat 231, SQAQ RODOLFU, SLIEMA|x||2|River Oaks Blk E Flat 231 SQAQ RODOLFU|||||m|4
+0, Savoy Living Flat 3, TRIQ VIANI, SLIEMA|x||2|Savoy Living Flat 3 TRIQ VIANI|||||m|4
+0, Siena Apts Apt 6, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||2|Siena Apts Apt 6 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+0, The River Oaks Blk C Apt 208, TRIQ MORONI, SLIEMA|x||2|The River Oaks Blk C Apt 208 TRIQ MORONI|||||m|4
+0, The River Oaks, Block E Flat 241, SQAQ RODOLFU, SLIEMA|x||2|The River Oaks, Block E Flat 241 SQAQ RODOLFU|SLM1240||||m|4
+0, Tigne 44 Apt No 1, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 1 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 Apt No 2, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 2 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 Apt No 3, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 3 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 Apt No 4, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 4 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 Apt No 6, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 6 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 Apt No 7, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 Apt No 7 IX-XATT TA' TIGNE'|||||m|4
+0, Tigne 44 No 8, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne 44 No 8 IX-XATT TA' TIGNE'|||||m|4
+00, 16 Flt 5, TRIQ GHAR IL-LEMBI, SLIEMA|x||2|16 Flt 5 TRIQ GHAR IL-LEMBI|||||m|4
+00, 26/6 Seaside Apts, TRIQ SAN KARLU, SLIEMA|x||2|26/6 Seaside Apts TRIQ SAN KARLU|||||m|4
+00, 31a, Apt 2, Triq Markizi Zimmermann Barbaro, Sliema|x||2|31a, Apt 2 Triq Markizi Zimmermann Barbaro|||||m|4
+00, 46/47 Flat 10, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 10 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 2, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 2 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 3, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 3 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 4, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 4 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 5, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 5 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 6, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 6 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 8, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 8 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flat 9, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flat 9 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 46/47 Flt 7, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|46/47 Flt 7 TRIQ SIR ARTURO MERCIECA|||||m|4
+00, 72/1 Sliema Townhouse Apatment, TRIQ NICOLO' ISOUARD, SLIEMA|x||2|72/1 Sliema Townhouse Apatment TRIQ NICOLO' ISOUARD|||||m|4
+00, A12 Block A Belmonte Heights, TREJQET SANT'INJAZJU, SLIEMA|x||2|A12 Block A Belmonte Heights TREJQET SANT'INJAZJU|SLM 2023||||m|4
+00, Annie's Apartment Syrana Flt 4, TRIQ KARM GALEA, SLIEMA|x||2|Annie's Apartment Syrana Flt 4 TRIQ KARM GALEA|||||m|4
+00, Apartment 301, East 1,Fort Cambridge, TRIQ TIGNE', SLIEMA|x||2|Apartment 301, East 1,Fort Cambridge TRIQ TIGNE'|||||m|4
+00, Apt 4 Blk D, TRIQ DEPIRO, SLIEMA|x||2|Apt 4 Blk D TRIQ DEPIRO|||||m|4
+00, Apt 4 Block E Depiro Point, TRIQ DEPIRO, SLIEMA|x||2|Apt 4 Block E Depiro Point TRIQ DEPIRO|||||m|4
+00, Bellmonte Heights, Block A, Apt 4, TREJQET SANT'INJAZJU, SLIEMA|x||2|Bellmonte Heights, Block A, Apt 4 TREJQET SANT'INJAZJU|SLM 2023||||m|4
+00, Belmont Heights, Block A, Flat 2, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmont Heights, Block A, Flat 2 TREJQET SANT'INJAZJU|||||m|4
+00, Belmonte Heights Block J Apartment 14, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Block J Apartment 14 TREJQET SANT'INJAZJU|SLM 2023||||m|4
+00, Block B , B24 , Depiro Point, TRIQ DEPIRO, SLIEMA|x||2|Block B , B24 , Depiro Point TRIQ DEPIRO|||||m|4
+00, Block Q1 Flat 3, IL-PONTA TA' TIGNE', SLIEMA|x||2|Block Q1 Flat 3 IL-PONTA TA' TIGNE'|||||m|4
+00, Clifton Crt 16/1, TRIQ SIR LUIGI CAMILLERI, SLIEMA|x||2|Clifton Crt 16/1 TRIQ SIR LUIGI CAMILLERI|||||m|4
+00, De Luxe Pointe, Flat 10, TRIQ AMERY, SLIEMA|x||2|De Luxe Pointe, Flat 10 TRIQ AMERY|||||m|4
+00, De Luxe Pointe, TRIQ AMERY, SLIEMA|x||2|De Luxe Pointe TRIQ AMERY|||||m|4
+00, Depiro Point B 16, TRIQ DEPIRO, SLIEMA|x||2|Depiro Point B 16 TRIQ DEPIRO|||||m|4
+00, Depiro Point, Block D, Flat 9, TRIQ DEPIRO, SLIEMA|x||2|Depiro Point, Block D, Flat 9 TRIQ DEPIRO|||||m|4
+00, Diana House Flat 5a, TRIQ WINDSOR, SLIEMA|x||2|Diana House Flat 5a TRIQ WINDSOR|||||m|4
+00, Fort Cambridge E1-801, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge E1-801 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge S1-201, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge S1-201 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge West 3 Apt 1202, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge West 3 Apt 1202 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge, East 2, Apt 1601, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge, East 2, Apt 1601 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge, South Block, Level One, Flat 101, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge, South Block, Level One, Flat 101 TRIQ TIGNE'|||||m|4
+00, Highend Residence, Flat 1, TRIQ SAN FRANGISK, SLIEMA|x||2|Highend Residence, Flat 1 TRIQ SAN FRANGISK|||||m|4
+00, Howard Milner Apts Apt 10 Residence 1, TRIQ MILNER, SLIEMA|x||2|Howard Milner Apts Apt 10 Residence 1 TRIQ MILNER|||||m|4
+00, K9 Block K Belmonte Heights, TREJQET SANT'INJAZJU, SLIEMA|x||2|K9 Block K Belmonte Heights TREJQET SANT'INJAZJU|SLM 2023||||m|4
+00, Mayfair Apartments , Apt 1, TRIQ GINO MUSCAT AZZOPARDI, SLIEMA|x||2|Mayfair Apartments , Apt 1 TRIQ GINO MUSCAT AZZOPARDI|||||m|4
+00, Rockland, Block C, Apt 4, TRIQ STELLA MARIS, SLIEMA|x||2|Rockland, Block C, Apt 4 TRIQ STELLA MARIS|||||m|4
+00, San Pawl, Mais 1, TRIQ DEPIRO, SLIEMA|x||2|San Pawl, Mais 1 TRIQ DEPIRO|||||m|4
+00, Tropea Crt Rear Blk Flt 14, TRIQ IN- NAZZARENU, SLIEMA|x||2|Tropea Crt Rear Blk Flt 14 TRIQ IN- NAZZARENU|||||m|4
+00, Village Point Apartment 1, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Village Point Apartment 1 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+00, Village Point Apartment 2, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Village Point Apartment 2 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+1, Flat 3, TRIQ SANT'ANTNIN, SLIEMA|x||2|Flat 3 1 TRIQ SANT'ANTNIN|SLM 3020||||m|4
+1, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 1 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+1, Pauline, TRIQ MILNER, SLIEMA|x||2|Pauline 1 TRIQ MILNER|||||m|4
+10, 6c, Triq Hughes Hallet, Sliema|x||2|6c 10 Triq Hughes Hallet|SLM3142||||m|4
+10, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 10 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+100, Flat 8, TRIQ VIANI, SLIEMA|x||2|Flat 8 100 TRIQ VIANI|||||m|4
+1008, Laida, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||2|Laida 1008 IX-XATT TA' QUI-SI-SANA|||||m|4
+101, No.17, IX- XATT, SLIEMA|x||2|No.17 101 IX- XATT|||||m|4
+103, Triq San Trofimu, Sliema [Tas-Sliema]|x||2|103 Triq San Trofimu|SLM 1116||||m|4
+105, Flat 4, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Flat 4 105 TRIQ IL- KULLEGG L-ANTIK|SLM 1377||||m|4
+11, Flat 1, TRIQ SANT'ANTNIN, SLIEMA|x||2|Flat 1 11 TRIQ SANT'ANTNIN|SLM 3020||||m|4
+110, Oneone apt 1021, IX- XATT, SLIEMA|x||2|Oneone apt 1021 110 IX- XATT|||||m|4
+110, oneone apt 1051, IX- XATT, SLIEMA|x||2|oneone apt 1051 110 IX- XATT|||||m|4
+111, Palmyra Apt 3, TRIQ BLANCHE HUBER, SLIEMA|x||2|Palmyra Apt 3 111 TRIQ BLANCHE HUBER|||||m|4
+112, Triq Depiro, Sliema|x||2|112 Triq Depiro|||||m|4
+116, Flt 3, TRIQ DEPIRO, SLIEMA|x||2|Flt 3 116 TRIQ DEPIRO|||||m|4
+116, Flt 4, TRIQ DEPIRO, SLIEMA|x||2|Flt 4 116 TRIQ DEPIRO|||||m|4
+116, Triq Depiro, Sliema|x||2|116 Triq Depiro|||||m|4
+117, Triq Santa Marija, Sliema|x||2|117 Triq Santa Marija|||||m|4
+118, Apt 4A, TRIQ TIGNE', SLIEMA|x||2|Apt 4A 118 TRIQ TIGNE'|SLM3174||||m|4
+118, Apt 5A, TRIQ TIGNE', SLIEMA|x||2|Apt 5A 118 TRIQ TIGNE'|SLM3174||||m|4
+124, Apt 4, TRIQ VIANI, SLIEMA|x||2|Apt 4 124 TRIQ VIANI|||||m|4
+13, Bastion View Flt 2, TRIQ CENSU XERRI, SLIEMA|x||2|Bastion View Flt 2 13 TRIQ CENSU XERRI|||||m|4
+13, Triq Il- Creche, Sliema|x||2|13 Triq Il- Creche|SLM 1190||||m|4
+13A The Pearl Apt 4, 0, Triq Mattew Pulis, Sliema|x||2|13A The Pearl Apt 4 TRIQ MATTEW PULIS|||||m|4
+141, Triq It- Torri, Sliema|x||2|141 Triq It- Torri|||||m|4
+142, Triq Sant'elena, Sliema|x||2|142 Triq Sant'elena|SLM2135||||m|4
+143, The River Oaks - Block C Apartment 213, TRIQ MORONI, SLIEMA|x||2|The River Oaks - Block C Apartment 213 143 TRIQ MORONI|SLM 1210||||m|4
+153, Flat 1, Beverly Court, TRIQ GUZE' HOWARD, SLIEMA|x||2|Flat 1, Beverly Court 153 TRIQ GUZE' HOWARD|SLM 1758||||m|4
+155, Apt 1.2, TRIQ IT- TORRI, SLIEMA|x||2|Apt 1.2 155 TRIQ IT- TORRI|||||m|4
+16, Flat 2, TRIQ TAL- KATIDRAL, SLIEMA|x||2|Flat 2 16 TRIQ TAL- KATIDRAL|SLM 1527||||m|4
+16, Triq Karm Galea, Sliema|x||2|16 Triq Karm Galea|||||m|4
+162, Flat 2, TRIQ SANT'ELENA, SLIEMA|x||2|Flat 2 162 TRIQ SANT'ELENA|||||m|4
+169, Flat 6, TRIQ IT- TORRI, SLIEMA|x||2|Flat 6 169 TRIQ IT- TORRI|SLM1603||||m|4
+17, Flat 1, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Flat 1 17 TRIQ DON MIKIEL RUA|||||m|4
+17, Flat 2, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Flat 2 17 TRIQ DON MIKIEL RUA|||||m|4
+17, Flat 3, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Flat 3 17 TRIQ DON MIKIEL RUA|||||m|4
+17, Flat 4, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Flat 4 17 TRIQ DON MIKIEL RUA|||||m|4
+17, Flat 5, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Flat 5 17 TRIQ DON MIKIEL RUA|||||m|4
+178, River Oaks Blk A Apt 178, Triq Parisio, Sliema|x||2|River Oaks Blk A Apt 178 178 Triq Parisio|SLM 1221||||m|4
+18, Flat 8, IX-XATT TA' TIGNE', SLIEMA|x||2|Flat 8 18 IX-XATT TA' TIGNE'|||||m|4
+18, Triq San Gacintu, Sliema|x||2|18 Triq San Gacintu|||||m|4
+18, Triq San Publju, Sliema|x||2|18 Triq San Publju|||||m|4
+19, Apt 7, IX-XATT TA' TIGNE', SLIEMA|x||2|Apt 7 19 IX-XATT TA' TIGNE'|SLM 3010||||m|4
+19, Isis, Flat 6, TRIQ L. GRAHAM, SLIEMA|x||2|Isis, Flat 6 19 TRIQ L. GRAHAM|SLM 1712||||m|4
+19, Riverpoint, Apt A3, TRIQ SIR GEORGE BORG, SLIEMA|x||2|Riverpoint, Apt A3 19 TRIQ SIR GEORGE BORG|||||m|4
+19, Riverpoint, Apt A5, TRIQ SIR GEORGE BORG, SLIEMA|x||2|Riverpoint, Apt A5 19 TRIQ SIR GEORGE BORG|||||m|4
+19, Trejqet Emilio Lombardi, Sliema|x||2|19 Trejqet Emilio Lombardi|slm1060||||m|4
+194, The River Oaks, Block B, Triq Parisio, Sliema|x||2|The River Oaks, Block B 194 Triq Parisio|SLM 1225||||m|4
+195, The River Oaks, Block B, Triq Parisio, Sliema|x||2|The River Oaks, Block B 195 Triq Parisio|SLM 1225||||m|4
+198, St Helen Crt Flat 2, Triq Sant'elena, Sliema [Tas-Sliema]|x||2|St Helen Crt Flat 2 198 TRIQ SANT'ELENA|||||m|4
+2, Hacienda, Triq Sir Adrian Dingli, Sliema [Tas-Sliema]|x||2|Hacienda 2 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+20, Triq San Piju V, Sliema|x||2|20 Triq San Piju V|Slm 1422||||m|4
+204, Fort Cambridge S1, TRIQ TIGNE', SLIEMA|x||2|Fort Cambridge S1 204 TRIQ TIGNE'|||||m|4
+209, De Redin, Flat 16, Triq It- Torri, Sliema [Tas-Sliema]|x||2|De Redin, Flat 16 209 TRIQ IT- TORRI|||||m|4
+21, Shanti, Flat 1, TRIQ GAFAR, SLIEMA|x||2|Shanti, Flat 1 21 TRIQ GAFAR|||||m|4
+21, Shanti, Flat 2, TRIQ GAFAR, SLIEMA|x||2|Shanti, Flat 2 21 TRIQ GAFAR|||||m|4
+21, Triq San Publju, Sliema|x||2|21 Triq San Publju|SLM1501||||m|4
+22, Triq San Trofimu, Sliema|x||2|22 Triq San Trofimu|||||m|4
+23, Triq L. Graham, Sliema|x||2|23 Triq L. Graham|||||m|4
+235, Flat 13, TRIQ IT- TORRI, SLIEMA|x||2|Flat 13 235 TRIQ IT- TORRI|||||m|4
+239, Flat 5A, TRIQ IT- TORRI, SLIEMA|x||2|Flat 5A 239 TRIQ IT- TORRI|||||m|4
+24, El Shaddai Apartments, Flat 2, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|El Shaddai Apartments, Flat 2 24 TRIQ SIR ARTURO MERCIECA|SLM1868||||m|4
+24, THE KENT Apt 3, TRIQ SANTA MARGERITA, SLIEMA|x||2|THE KENT Apt 3 24 TRIQ SANTA MARGERITA|SLM1975||||m|4
+24, THE KENT Flat 2, TRIQ SANTA MARGERITA, SLIEMA|x||2|THE KENT Flat 2 24 TRIQ SANTA MARGERITA|SLM1975||||m|4
+24, Waterside Place fl 8, IX-XATT TA' QUI-SI-SANA, SLIEMA|x||2|Waterside Place fl 8 24 IX-XATT TA' QUI-SI-SANA|SLM3111||||m|4
+243, Garden view Apt 7, TRIQ IT- TORRI, SLIEMA|x||2|Garden view Apt 7 243 TRIQ IT- TORRI|SLM1601||||m|4
+26, Antonin Flats, Flat 5, Triq Sant'agata, Sliema [Tas-Sliema]|x||2|Antonin Flats, Flat 5 26 TRIQ SANT'AGATA|||||m|4
+26, Belmonte Heights Blk I, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Blk I 26 TREJQET SANT'INJAZJU|SLM 2023||||m|4
+26, Triq San Gwann Battista, Sliema|x||2|26 Triq San Gwann Battista|SLm1124||||m|4
+267, Carlton Court Apt 4, TRIQ IT- TORRI, SLIEMA|x||2|Carlton Court Apt 4 267 TRIQ IT- TORRI|||||m|4
+27, Belmonte Heights Blk L, TREJQET SANT'INJAZJU, SLIEMA|x||2|Belmonte Heights Blk L 27 TREJQET SANT'INJAZJU|SLM2023||||m|4
+27, Covet Court, Apt 2, Triq San Frangisk, Sliema|x||2|27, Covet Court, Apt 2 TRIQ SAN FRANGISK|||||m|4
+27, Doris Suites  /   Apartment 1, Triq Don Mikiel Rua, Sliema|x||2|Doris Suites  /   Apartment 1 27 Triq Don Mikiel Rua|SLM1881||||m|4
+27, Doris Suites  Apartments 4, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Doris Suites  Apartments 4 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+27, Doris Suites Apartment 3, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Doris Suites Apartment 3 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+27, Doris Suites Apt 2, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Doris Suites Apt 2 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+27, Doris Suites Apt 5, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Doris Suites Apt 5 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+27, Doris Suites Apt 6, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Doris Suites Apt 6 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+28, 00, Triq Rodolfu, Sliema|x||2|28 Triq Rodolfu|||||m|4
+28, Apt 12, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|28, Apt 12 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 2, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|28, Apt 2 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 4, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|28, Apt 4 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 6, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|28, Apt 6 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Apt 8, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|28, Apt 8 TRIQ IL- MADONNA TAS-SACRO CUOR|SLM 1040||||m|4
+28, Azure Lodge, TRIQ SAN FRANGISK, SLIEMA|x||2|Azure Lodge 28 TRIQ SAN FRANGISK|Slm 2066||||m|4
+28, Blue Waters Apt 1, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Blue Waters Apt 1 28 TRIQ DON MIKIEL RUA|||||m|4
+28, Blue Waters Apt 2, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Blue Waters Apt 2 28 TRIQ DON MIKIEL RUA|||||m|4
+28, Blue Waters Apt 6, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Blue Waters Apt 6 28 TRIQ DON MIKIEL RUA|||||m|4
+28, Flat 3, TRIQ TAL- KATIDRAL, SLIEMA|x||2|Flat 3 28 TRIQ TAL- KATIDRAL|||||m|4
+286, Two86A residence Flat 4, TRIQ MANWEL DIMECH, SLIEMA|x||2|Two86A residence Flat 4 286 TRIQ MANWEL DIMECH|Slm1054||||m|4
+298, Flat No. 2, TRIQ MANWEL DIMECH, SLIEMA|x||2|Flat No. 2 298 TRIQ MANWEL DIMECH|slm 1054||||m|4
+3, 67, Triq Sir Arturo Mercieca, Sliema|x||2|67 3 Triq Sir Arturo Mercieca|||||m|4
+3, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 3 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+3, Point6, Flat 3, TRIQ SIR GEORGE BORG, SLIEMA|x||2|Point6, Flat 3 3 TRIQ SIR GEORGE BORG|SLM 1962||||m|4
+3, St Anne Court, TRIQ BISAZZA, SLIEMA|x||2|St Anne Court 3 TRIQ BISAZZA|||||m|4
+30, Apartment 5, TRIQ DON MIKIEL RUA, SLIEMA|x||2|Apartment 5 30 TRIQ DON MIKIEL RUA|SLM1181||||m|4
+32, Antida Flats Flat 3, TRIQ SANT'ENRIKU, SLIEMA|x||2|Antida Flats Flat 3 32 TRIQ SANT'ENRIKU|SLM1323||||m|4
+32, White Mansions Apt 501, TRIQ GHAR ID-DUD, SLIEMA|x||2|White Mansions Apt 501 32 TRIQ GHAR ID-DUD|SLM1570||||m|4
+32, White Mansions, Apt 301, TRIQ GHAR ID-DUD, SLIEMA|x||2|White Mansions, Apt 301 32 TRIQ GHAR ID-DUD|||||m|4
+33, Apt 3, TRIQ GANNI BENCINI, SLIEMA|x||2|Apt 3 33 TRIQ GANNI BENCINI|||||m|4
+33, Apt 4, Triq Ganni Bencini, Sliema|x||2|Apt 4 33 Triq Ganni Bencini|||||m|4
+33, Apt 5, Triq Ganni Bencini, Sliema|x||2|Apt 5 33 Triq Ganni Bencini|||||m|4
+33, Apt 6, TRIQ GANNI BENCINI, SLIEMA|x||2|Apt 6 33 TRIQ GANNI BENCINI|||||m|4
+33, Blk 2 Apt 20, TRIQ CENSU XERRI, SLIEMA|x||2|Blk 2 Apt 20 33 TRIQ CENSU XERRI|||||m|4
+33, Blk 2 Apt 28, Triq Censu Xerri, Sliema [Tas-Sliema]|x||2|Blk 2 Apt 28 33 TRIQ CENSU XERRI|||||m|4
+33, Cool Waters Flat 6, TRIQ SANT'ANTNIN, SLIEMA|x||2|Cool Waters Flat 6 33 TRIQ SANT'ANTNIN|||||m|4
+33, Cool Waters Flat 7, TRIQ SANT'ANTNIN, SLIEMA|x||2|Cool Waters Flat 7 33 TRIQ SANT'ANTNIN|||||m|4
+33, Flat 5, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||2|Flat 5 33 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+33, St Mary's Flats Apt 26, TRIQ CENSU XERRI, SLIEMA|x||2|St Mary's Flats Apt 26 33 TRIQ CENSU XERRI|||||m|4
+33, St. Mary's Flats Apt 27, TRIQ CENSU XERRI, SLIEMA|x||2|St. Mary's Flats Apt 27 33 TRIQ CENSU XERRI|||||m|4
+33, St. Mary;s Flats Apt 25, TRIQ CENSU XERRI, SLIEMA|x||2|St. Mary;s Flats Apt 25 33 TRIQ CENSU XERRI|||||m|4
+33, Triq Markizi Zimmermann Barbaro, Sliema|x||2|33 Triq Markizi Zimmermann Barbaro|SLM3030||||m|4
+34, Navarino Court, Flat 26, TRIQ STELLA MARIS, SLIEMA|x||2|Navarino Court, Flat 26 34 TRIQ STELLA MARIS|SLM 1540||||m|4
+35, Flat 2, IX-XATT TA' TIGNE', SLIEMA|x||2|Flat 2 35 IX-XATT TA' TIGNE'|||||m|4
+36, Apt 1, TRIQ SAN TROFIMU, SLIEMA|x||2|Apt 1 36 TRIQ SAN TROFIMU|||||m|4
+36, Baroque Crt Flat 5, TRIQ SAN FRANGISK, SLIEMA|x||2|Baroque Crt Flat 5 36 TRIQ SAN FRANGISK|||||m|4
+37, Blk 1 Apt 17, Triq Censu Xerri, Sliema [Tas-Sliema]|x||2|Blk 1 Apt 17 37 TRIQ CENSU XERRI|||||m|4
+37, Blk 1 Apt 20, Triq Censu Xerri, Sliema [Tas-Sliema]|x||2|Blk 1 Apt 20 37 TRIQ CENSU XERRI|||||m|4
+37, Blk 1 Apt 21, TRIQ CENSU XERRI, SLIEMA|x||2|Blk 1 Apt 21 37 TRIQ CENSU XERRI|||||m|4
+37, Flat 3, TRIQ GUZE' HOWARD, SLIEMA|x||2|Flat 3 37 TRIQ GUZE' HOWARD|Slm1752||||m|4
+37, Flat 4, TRIQ GUZE' HOWARD, SLIEMA|x||2|Flat 4 37 TRIQ GUZE' HOWARD|SLM1752||||m|4
+39, Belmar Flat 6, TRIQ GHAR ID-DUD, SLIEMA|x||2|Belmar Flat 6 39 TRIQ GHAR ID-DUD|||||m|4
+4, Deauville Apartments, Flat 2, TRIQ GUZE' HOWARD, SLIEMA|x||2|Deauville Apartments, Flat 2 4 TRIQ GUZE' HOWARD|SLM 1751||||m|4
+4, Deauville Apts, Apt 11, TRIQ GUZE' HOWARD, SLIEMA|x||2|Deauville Apts, Apt 11 4 TRIQ GUZE' HOWARD|||||m|4
+4, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 4 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+40, Apt 2, TRIQ IL- KNISJA, SLIEMA|x||2|Apt 2 40 TRIQ IL- KNISJA|||||m|4
+40, Ganni's Court Flat 4, TRIQ PATRI MARJANU VELLA, SLIEMA|x||2|Ganni's Court Flat 4 40 TRIQ PATRI MARJANU VELLA|SLM1303||||m|4
+40, Sant Antnin Flat 2, TRIQ SANT'ANTNIN, SLIEMA|x||2|Sant Antnin Flat 2 40 TRIQ SANT'ANTNIN|||||m|4
+40, Sant Antnin Flat 3, TRIQ SANT'ANTNIN, SLIEMA|x||2|Sant Antnin Flat 3 40 TRIQ SANT'ANTNIN|||||m|4
+40, Sant Antnin Flat 5, TRIQ SANT'ANTNIN, SLIEMA|x||2|Sant Antnin Flat 5 40 TRIQ SANT'ANTNIN|||||m|4
+40, Sant Antnin flat 4, TRIQ SANT'ANTNIN, SLIEMA|x||2|Sant Antnin flat 4 40 TRIQ SANT'ANTNIN|||||m|4
+40, flat 7, TRIQ WINDSOR, SLIEMA|x||2|flat 7 40 TRIQ WINDSOR|||||m|4
+41, Apt 2, IX-XATT TA' TIGNE', SLIEMA|x||2|Apt 2 41 IX-XATT TA' TIGNE'|||||m|4
+42, Apartment 8, IX- XATT, SLIEMA|x||2|Apartment 8 42 IX- XATT|SLM 1022||||m|4
+43, Clover Crt Flat 6, TRIQ ROBERT ARRIGO, SLIEMA|x||2|Clover Crt Flat 6 43 TRIQ ROBERT ARRIGO|||||m|4
+43, Middlebrook Flats, Flat 8, Triq L. Graham, Sliema [Tas-Sliema]|x||2|Middlebrook Flats, Flat 8 43 TRIQ L. GRAHAM|SLM1171||||m|4
+44, Maisonette, TRIQ NORFOLK, SLIEMA|x||2|Maisonette 44 TRIQ NORFOLK|||||m|4
+45, Fleur Apartments Apt 5, TRIQ AMERY, SLIEMA|x||2|Fleur Apartments Apt 5 45 TRIQ AMERY|||||m|4
+46, A, Flat 6, TRIQ IL- KBIRA, SLIEMA|x||2|A, Flat 6 46 TRIQ IL- KBIRA|||||m|4
+46, Apartment 2, TRIQ BLANCHE HUBER, SLIEMA|x||2|Apartment 2 46 TRIQ BLANCHE HUBER|||||m|4
+46, Apt 1, TRIQ BLANCHE HUBER, SLIEMA|x||2|Apt 1 46 TRIQ BLANCHE HUBER|||||m|4
+46, Apt 3, TRIQ BLANCHE HUBER, SLIEMA|x||2|Apt 3 46 TRIQ BLANCHE HUBER|||||m|4
+46/47, Flat 1, Triq Sir Arturo Mercieca, Sliema [Tas-Sliema]|x||2|46/47, Flat 1 TRIQ SIR ARTURO MERCIECA|||||m|4
+47, 000, Triq Sir Arturo Mercieca, Sliema|x||2|47 Triq Sir Arturo Mercieca|||||m|4
+47, Navarino Flats, TRIQ STELLA MARIS, SLIEMA|x||2|Navarino Flats 47 TRIQ STELLA MARIS|slm 1763||||m|4
+48, Flat 1, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 1 48 TRIQ SIR ARTURO MERCIECA|||||m|4
+48, Flat 3, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 3 48 TRIQ SIR ARTURO MERCIECA|||||m|4
+48, Flat 4, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 4 48 TRIQ SIR ARTURO MERCIECA|||||m|4
+48, Flat 5, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 5 48 TRIQ SIR ARTURO MERCIECA|||||m|4
+48, Flat 6, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 6 48 TRIQ SIR ARTURO MERCIECA|||||m|4
+49, Apt 2, IX- XATT, SLIEMA|x||2|Apt 2 49 IX- XATT|||||m|4
+49, Tigne Mansions, Apt 10, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne Mansions, Apt 10 49 IX-XATT TA' TIGNE'|||||m|4
+49, Tigne Point Mansions Flat 7, IX-XATT TA' TIGNE', SLIEMA|x||2|Tigne Point Mansions Flat 7 49 IX-XATT TA' TIGNE'|||||m|4
+5, Alahambra Flat 18, TRIQ IT- TORRI, SLIEMA|x||2|Alahambra Flat 18 5 TRIQ IT- TORRI|||||m|4
+5, Flat 3, Triq Censu Xerri, Sliema [Tas-Sliema]|x||2|Flat 3 5 TRIQ CENSU XERRI|||||m|4
+5, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 5 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+5, Triq San Karlu, Sliema [Tas-Sliema]|x||2|5 Triq San Karlu|||||m|4
+5/3, 0, Pjazza Sant'anna, Sliema|x||2|5/3 Pjazza Sant'anna|||||m|4
+50, Amery Court, Flat 14, TRIQ AMERY, SLIEMA|x||2|Amery Court, Flat 14 50 TRIQ AMERY|||||m|4
+52, Flat 1, St Agatha Flats, Triq Sant'agata, Sliema|x||2|52, Flat 1, St Agatha Flats TRIQ SANT'AGATA|||||m|4
+52, Quana, TRIQ SIR LUIGI CAMILLERI, SLIEMA|x||2|Quana 52 TRIQ SIR LUIGI CAMILLERI|SLM 1842||||m|4
+58, Flat 4, IX- XATT, SLIEMA|x||2|Flat 4 58 IX- XATT|||||m|4
+58, Flt 1, Triq Sant'elena, Sliema|x||2|58, Flt 1 TRIQ SANT'ELENA|||||m|4
+59, Apt 3, Triq Gafar, Sliema|x||2|59, Apt 3 TRIQ GAFAR|||||m|4
+59, Graham Crt Flat 6, TRIQ L. GRAHAM, SLIEMA|x||2|Graham Crt Flat 6 59 TRIQ L. GRAHAM|||||m|4
+6, Parisio Place Apt 1, TRIQ PARISIO, SLIEMA|x||2|Parisio Place Apt 1 6 TRIQ PARISIO|||||m|4
+6, Triq Sir Adrian Dingli, Sliema|x||2|6 Triq Sir Adrian Dingli|SLM 1904||||m|4
+60, Triq Gafar, Sliema|x||2|60 Triq Gafar|||||m|4
+62, Bayside, FLT 3, TRIQ SAN FRANGISK, SLIEMA|x||2|Bayside, FLT 3 62 TRIQ SAN FRANGISK|||||m|4
+62, Emerald Crt Apt 2, TRIQ SANT'ENRIKU, SLIEMA|x||2|Emerald Crt Apt 2 62 TRIQ SANT'ENRIKU|||||m|4
+63, Apt 9, TRIQ IN- NAZZARENU, SLIEMA|x||2|Apt 9 63 TRIQ IN- NAZZARENU|||||m|4
+64, Flat 1, TRIQ TIGNE', SLIEMA|x||2|Flat 1 64 TRIQ TIGNE'|SLM 3172||||m|4
+65, Hunters Palace Flat 2, TRIQ IL- KBIRA, SLIEMA|x||2|Hunters Palace Flat 2 65 TRIQ IL- KBIRA|SLM 1541||||m|4
+65, flat 3, TRIQ WINDSOR, SLIEMA|x||2|flat 3 65 TRIQ WINDSOR|SLM1853||||m|4
+65A Apt 5, 0, Triq San Trofimu, Sliema|x||2|65A Apt 5 TRIQ SAN TROFIMU|||||m|4
+66, Triq Nicolo' Isouard, Sliema|x||2|66 Triq Nicolo' Isouard|||||m|4
+67, Craigflower, Flat 2, TRIQ PACE, SLIEMA|x||2|Craigflower, Flat 2 67 TRIQ PACE|SLM 3070||||m|4
+67, Craigflower, Flat 3, TRIQ PACE, SLIEMA|x||2|Craigflower, Flat 3 67 TRIQ PACE|SLM 3070||||m|4
+69, The Creek Flat 3, Triq Il- Kullegg L-Antik, Sliema [Tas-Sliema]|x||2|The Creek Flat 3 69 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+69, The Creek Flat 4, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|The Creek Flat 4 69 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+69, The Creek Flat 5, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|The Creek Flat 5 69 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+7, Antonin, TRIQ SANT'AGATA, SLIEMA|x||2|Antonin 7 TRIQ SANT'AGATA|||||m|4
+7, Caprice, Flat 2, TRIQ GHAR IL-LEMBI, SLIEMA|x||2|Caprice, Flat 2 7 TRIQ GHAR IL-LEMBI|SLM 1562||||m|4
+7, Hacienda, Triq Sir Adrian Dingli, Sliema [Tas-Sliema]|x||2|Hacienda 7 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+7, Patronate lane, TRIQ TIGNE', SLIEMA|x||2|Patronate lane 7 TRIQ TIGNE'|||||m|4
+71, Flat 8, Licinia, TRIQ ROBERT ARRIGO, SLIEMA|x||2|Flat 8, Licinia 71 TRIQ ROBERT ARRIGO|SLM3160||||m|4
+71, Licinia Flat 6, TRIQ ROBERT ARRIGO, SLIEMA|x||2|Licinia Flat 6 71 TRIQ ROBERT ARRIGO|SLM3160||||m|4
+72, Strand Park flat 1, TRIQ SAN PIJU V, SLIEMA|x||2|Strand Park flat 1 72 TRIQ SAN PIJU V|||||m|4
+74, Flat 3A, TELGHET IL- KULLEGG L-ANTIK, SLIEMA|x||2|Flat 3A 74 TELGHET IL- KULLEGG L-ANTIK|SLM 1378||||m|4
+75, Flat 8, TRIQ GUZE' HOWARD, SLIEMA|x||2|Flat 8 75 TRIQ GUZE' HOWARD|SLM 1757||||m|4
+76/77/78, Flat 9, Ix- Xatt, Sliema|x||2|76/77/78, Flat 9 IX- XATT|||||m|4
+7L, Castle Towers, 7L, Apt 17, Triq Depiro, Sliema|x||2|7L, Castle Towers, 7L, Apt 17 TRIQ DEPIRO|||||m|4
+8, Flat 4, TRIQ SAN DUMINKU, SLIEMA|x||2|Flat 4 8 TRIQ SAN DUMINKU|SLM 1406||||m|4
+8, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 8 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+82, Ix- Xatt, Sliema|x||2|82 Ix- Xatt|||||m|4
+85, Apartment 5, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Apartment 5 85 TRIQ IL- KULLEGG L-ANTIK|SLM 1378||||m|4
+85, Triq Guze' Howard, Sliema|x||2|85 Triq Guze' Howard|||||m|4
+85, Triq Sir Adrian Dingli, Sliema|x||2|85 Triq Sir Adrian Dingli|||||m|4
+88, 00, Triq Sir Arturo Mercieca, Sliema|x||2|88 Triq Sir Arturo Mercieca|SLM 1903||||m|4
+88, Triq Tonna, Sliema|x||2|88 Triq Tonna|||||m|4
+89, Flat 2A, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 2A 89 TRIQ SIR ARTURO MERCIECA|SLM 1903||||m|4
+89, Flat 3, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 3 89 TRIQ SIR ARTURO MERCIECA|||||m|4
+89, Flat 3A, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 3A 89 TRIQ SIR ARTURO MERCIECA|SLM 1903||||m|4
+89, Flat 4A, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Flat 4A 89 TRIQ SIR ARTURO MERCIECA|SLM 1903||||m|4
+9, Hacienda, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||2|Hacienda 9 TRIQ SIR ADRIAN DINGLI|SLM 1904||||m|4
+9, Maisonette 1, TRIQ PACE, SLIEMA|x||2|Maisonette 1 9 TRIQ PACE|||||m|4
+90, Stellenbosch, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||2|Stellenbosch 90 TRIQ SIR ARTURO MERCIECA|SLM 1867||||m|4
+91, Triq Il- Lunzjata, Sliema|x||2|91 Triq Il- Lunzjata|SLm 1469||||m|4
+92, Triq Rodolfu, Sliema [Tas-Sliema]|x||2|92 Triq Rodolfu|||||m|4
+934, Linson Apt 2, TRIQ VIANI, SLIEMA|x||2|Linson Apt 2 934 TRIQ VIANI|||||m|4
+94, Flat 2 Katerina, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Flat 2 Katerina 94 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+94, Triq Tonna, Sliema|x||2|94 Triq Tonna|||||m|4
+94A Flat 2, 0, Triq Sir Arturo Mercieca, Sliema|x||2|94A Flat 2 TRIQ SIR ARTURO MERCIECA|||||m|4
+95, BLK 1 Flt 2, TRIQ SAN GWANN BATTISTA, SLIEMA|x||2|BLK 1 Flt 2 95 TRIQ SAN GWANN BATTISTA|SLM 1054||||m|4
+95, BLK 1 Flt 3, TRIQ SAN GWANN BATTISTA, SLIEMA|x||2|BLK 1 Flt 3 95 TRIQ SAN GWANN BATTISTA|SLM 1054||||m|4
+95, BLK 1 Flt 4, TRIQ SAN GWANN BATTISTA, SLIEMA|x||2|BLK 1 Flt 4 95 TRIQ SAN GWANN BATTISTA|SLM 1054||||m|4
+95, Triq Santa Marija, Sliema|x||2|95 Triq Santa Marija|Slm1103||||m|4
+96, Apt Num 1, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Apt Num 1 96 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+96, Flat 7, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||2|Flat 7 96 TRIQ IL- KULLEGG L-ANTIK|SLM 1379||||m|4
+97, Triq Santa Marija, Sliema [Tas-Sliema]|x||2|97 Triq Santa Marija|||||m|4
+Alhambra Complex, Apt 12, 5, Triq It- Torri, Sliema|x||2|Alhambra Complex, Apt 12 5 TRIQ IT- TORRI|SLM1609||||m|4
+Allies Flats, 37, Triq Ganni Bencini, Sliema|x||2|Allies Flats 37 TRIQ GANNI BENCINI|SLM 1201||||m|4
+Apartment 2, 100, Triq Viani, Sliema|x||2|Apartment 2 100 TRIQ VIANI|||||m|4
+Apt 14, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|Apt 14 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 16, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|Apt 16 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 18, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|Apt 18 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 20, 28, Triq Il- Madonna Tas-Sacro Cuor, Sliema|x||2|Apt 20 28 Triq Il- Madonna Tas-sacro Cuor|||||m|4
+Apt 4, 39, Triq Sant'enriku, Sliema [Tas-Sliema]|x||2|Apt 4 39 TRIQ SANT'ENRIKU|||||m|4
+Apt 8082 One One O The Strand, 00, Ix- Xatt, Sliema|x||2|Apt 8082 One One O The Strand IX- XATT|||||m|4
+Apt 9, 39, Triq Markizi Zimmermann Barbaro, Sliema [Tas-Sliema]|x||2|Apt 9 39 Triq Markizi Zimmermann Barbaro|||||m|4
+Artmour Penthouse 9, 32, Triq Hughes Hallet, Sliema [Tas-Sliema]|x||2|Artmour Penthouse 9 32 TRIQ HUGHES HALLET|||||m|4
+Belmar Flat 1, Triq Ghar Id-Dud, Sliema|x||2|Belmar Flat 1 Triq Ghar Id-dud|||||m|4
+Belmonte Heights Block E Flat 6, 0, Trejqet Sant'injazju, Sliema|x||2|Belmonte Heights Block E Flat 6 TREJQET SANT'INJAZJU|SLM2023||||m|4
+Belmonte Heights, Flat 20, St Ignatius Str, Triq Depiro, Sliema|x||2|Belmonte Heights, Flat 20, St Ignatius Str TRIQ DEPIRO|||||m|4
+Bencini Court Flat 1, 14, Triq Ganni Bencini, Sliema|x||2|Bencini Court Flat 1 14 TRIQ GANNI BENCINI|SLM 1203||||m|4
+Bencini Court, Flat 2, 14, Triq Ganni Bencini, Sliema|x||2|Bencini Court, Flat 2 14 TRIQ GANNI BENCINI|||||m|4
+Blu Mist, 41, Triq In- Nazzarenu, Sliema|x||2|Blu Mist 41 TRIQ IN- NAZZARENU|||||m|4
+Blue Mist, Apartment 10, 41, Triq In- Nazzarenu, Sliema|x||2|Blue Mist, Apartment 10 41 TRIQ IN- NAZZARENU|SLM 1111||||m|4
+Boylan, Apt 8, 14, Triq Ghar Il-Lembi, Sliema [Tas-Sliema]|x||2|Boylan, Apt 8 14 TRIQ GHAR IL-LEMBI|SLM 1562||||m|4
+Capitol Mans Blk C, Flat 12, 24, Triq Mattew Pulis, Sliema|x||2|Capitol Mans Blk C, Flat 12 24 TRIQ MATTEW PULIS|||||m|4
+Casamento, Sacro Cuore, Apt 3, Triq Viani, Sliema|x||2|Casamento, Sacro Cuore, Apt 3 TRIQ VIANI|||||m|4
+Castle Tower, Apt 5, Triq Depiro, Sliema [Tas-Sliema]|x||2|Castle Tower, Apt 5 TRIQ DEPIRO|||||m|4
+Cathedral Mansions, Ph 7, Triq Tal- Katidral, Sliema [Tas-Sliema]|x||2|Cathedral Mansions, PH 7 TRIQ TAL- KATIDRAL|||||m|4
+Cathedral Mansions, Ph 8, Triq Tal- Katidral, Sliema [Tas-Sliema]|x||2|Cathedral Mansions, PH 8 TRIQ TAL- KATIDRAL|||||m|4
+Clovelly Residence Flat 13, 10, Triq Dun Karm Psaila, Sliema [Tas-Sliema]|x||2|Clovelly Residence Flat 13 10 TRIQ DUN KARM PSAILA|SLM 1951||||m|4
+College Court, Flat 8, 80, Triq Il- Kullegg L-Antik, Sliema|x||2|College Court, Flat 8 80 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+Corner Residence, 16, Triq Pace, Sliema [Tas-Sliema]|x||2|Corner Residence 16 Triq Pace|SLM 3174||||m|4
+De Luxe Pointe, Flat 2B, 40, Triq Amery, Sliema [Tas-Sliema]|x||2|De Luxe Pointe, Flat 2B 40 TRIQ AMERY|||||m|4
+De Luxe Pointe, Flat 5, 40, Triq Amery, Sliema [Tas-Sliema]|x||2|De Luxe Pointe, Flat 5 40 TRIQ AMERY|||||m|4
+De Piro Point Blk D Apt 5, 0, Triq Depiro, Sliema|x||2|De Piro Point Blk D Apt 5 TRIQ DEPIRO|||||m|4
+Depiro Point, Flat 10B, Triq Depiro, Sliema [Tas-Sliema]|x||2|Depiro Point, Flat 10B TRIQ DEPIRO|SLM2032||||m|4
+Doripher Flats No 2, 00, Triq Sir Adrian Dingli, Sliema|x||2|Doripher Flats No 2 TRIQ SIR ADRIAN DINGLI|||||m|4
+Doripher, Flat 3, Triq Sir Adrian Dingli, Sliema|x||2|Doripher, Flat 3 TRIQ SIR ADRIAN DINGLI|||||m|4
+El Shedai Apts, Flat 3, 24, Triq Sir Arturo Mercieca, Sliema [Tas-Sliema]|x||2|El Shedai Apts, Flat 3 24 TRIQ SIR ARTURO MERCIECA|||||m|4
+Favlyn Flats, Flat 2, 458, Triq D' Argens, Sliema [Tas-Sliema]|x||2|Favlyn Flats, Flat 2 458 TRIQ D' ARGENS|||||m|4
+Fl 6, Antonin Flats, Triq Sant'agata, Sliema|x||2|FL 6, Antonin Flats TRIQ SANT'AGATA|||||m|4
+Flat 1, 298, Triq Manwel Dimech, Sliema|x||2|Flat 1 298 TRIQ MANWEL DIMECH|||||m|4
+Flat 1, 35, Triq Pace, Sliema [Tas-Sliema]|x||2|Flat 1 35 TRIQ PACE|||||m|4
+Flat 1, 39, Triq San Guzepp, Sliema|x||2|Flat 1 39 TRIQ SAN GUZEPP|||||m|4
+Flat 1, 40, Triq Sant'antnin, Sliema [Tas-Sliema]|x||2|Flat 1 40 TRIQ SANT'ANTNIN|||||m|4
+Flat 1, 9, Triq San Trofimu, Sliema|x||2|Flat 1 9 TRIQ SAN TROFIMU|||||m|4
+Flat 10, 196, Triq It- Torri, Sliema|x||2|Flat 10 196 TRIQ IT- TORRI|SLM1602||||m|4
+Flat 2, 10, Sqaq Sant'elena, Sliema|x||2|Flat 2 10 SQAQ SANT'ELENA|||||m|4
+Flat 2, 102, Triq Windsor, Sliema|x||2|Flat 2 102 TRIQ WINDSOR|||||m|4
+Flat 2, 14, Triq L. Graham, Sliema|x||2|Flat 2 14 TRIQ L. GRAHAM|SLM 1710||||m|4
+Flat 2, 51, Triq Windsor, Sliema|x||2|Flat 2 51 TRIQ WINDSOR|||||m|4
+Flat 2, 58, Ix- Xatt, Sliema|x||2|Flat 2 58 IX- XATT|||||m|4
+Flat 2, 59, Triq Gafar, Sliema|x||2|Flat 2 59 TRIQ GAFAR|SLM 1345||||m|4
+Flat 2, 70, Triq It- Torri, Sliema|x||2|Flat 2 70 TRIQ IT- TORRI|||||m|4
+Flat 2A, 118, Triq Santa Marija, Sliema|x||2|Flat 2A 118 TRIQ SANTA MARIJA|||||m|4
+Flat 3, 119, Triq Viani, Sliema [Tas-Sliema]|x||2|Flat 3 119 TRIQ VIANI|SLM1125||||m|4
+Flat 3, 298, Triq Manwel Dimech, Sliema [Tas-Sliema]|x||2|Flat 3 298 TRIQ MANWEL DIMECH|||||m|4
+Flat 3, 58, Ix- Xatt, Sliema|x||2|Flat 3 58 IX- XATT|||||m|4
+Flat 31, 88, Triq Bisazza, Sliema|x||2|Flat 31 88 TRIQ BISAZZA|slm 1640||||m|4
+Flat 4, 32, Ix-Xatt Ta' Tigne', Sliema|x||2|Flat 4 32 IX-XATT TA' TIGNE'|SLM 3010||||m|4
+Flat 5, 18, Triq Ganni Bencini, Sliema [Tas-Sliema]|x||2|Flat 5 18 TRIQ GANNI BENCINI|||||m|4
+Flat 6, 25, Triq Sir Luigi Camilleri, Sliema|x||2|Flat 6 25 TRIQ SIR LUIGI CAMILLERI|SLM1843||||m|4
+Flat 6, 69, Triq Il- Kullegg L-Antik, Sliema|x||2|Flat 6 69 TRIQ IL- KULLEGG L-ANTIK|SLM 1378||||m|4
+Flat 7, 100, Triq Viani, Sliema|x||2|Flat 7 100 TRIQ VIANI|||||m|4
+Flat 7, 69, Triq Il- Kullegg L-Antik, Sliema|x||2|Flat 7 69 TRIQ IL- KULLEGG L-ANTIK|SLM1378||||m|4
+Fort Cambridge Apartment E2-301, Triq Tigne', Sliema [Tas-Sliema]|x||2|Fort Cambridge Apartment E2-301 TRIQ TIGNE'|||||m|4
+Fort Cambridge E2-601, Triq Robert Arrigo, Sliema|x||2|Fort Cambridge E2-601 TRIQ ROBERT ARRIGO|SLM 3175||||m|4
+Fort Cambridge W3-901, Triq Robert Arrigo, Sliema|x||2|Fort Cambridge W3-901 TRIQ ROBERT ARRIGO|SLM 3175||||m|4
+Fort Cambridge, Apt 304, South 1 Blk, Triq Robert Arrigo, Sliema|x||2|Fort Cambridge, Apt 304, South 1 Blk TRIQ ROBERT ARRIGO|||||m|4
+Fort Cambridge, E2-201 , Triq Robert Arrigo, Sliema [Tas-Sliema]|x||2|Fort Cambridge, E2-201 TRIQ ROBERT ARRIGO|||||m|4
+Fort Cambridge, E4-602, 25, Triq Tigne', Sliema [Tas-Sliema]|x||2|Fort Cambridge, E4-602 25 TRIQ TIGNE'|||||m|4
+Fort Cambridge, West 3, Flat 702, Triq Tigne', Sliema [Tas-Sliema]|x||2|Fort Cambridge, West 3, Flat 702 TRIQ TIGNE'|||||m|4
+Fort Cambridge, West Block 3, P/H 1902, Triq Il-Ponta Ta Dragut C/W, Triq Robert Arrigo, Sliema|x||2|Fort Cambridge, West Block 3, P/H 1902, Triq il-Ponta ta Dragut c/w TRIQ ROBERT ARRIGO|||||m|4
+Galileo Flat 6, 7, Ix- Xatt, Sliema|x||2|Galileo Flat 6 7 IX- XATT|||||m|4
+Galileo P/H 20, 9, Ix- Xatt, Sliema|x||2|Galileo P/H 20 9 IX- XATT|||||m|4
+Galileo, Flat 17, 7, Ix- Xatt, Sliema|x||2|Galileo, Flat 17 7 IX- XATT|||||m|4
+Ground Floor Maisonette, 41, Triq Nathalie Poutiatin Tabone, Sliema|x||2|Ground Floor Maisonette 41 Triq Nathalie Poutiatin Tabone|||||m|4
+Helen, Apt 3, 17, Triq Il- Freres, Sliema|x||2|Helen, Apt 3 17 TRIQ IL- FRERES|||||m|4
+Highend Residence, 3, Triq San Frangisk, Sliema|x||2|Highend Residence 3 TRIQ SAN FRANGISK|SLM 2035||||m|4
+Hola Barcelona, Block 19, Apt 2, 19, Triq Il- Kbira, Sliema [Tas-Sliema]|x||2|Hola Barcelona, Block 19, Apt 2 19 TRIQ IL- KBIRA|||||m|4
+Hola Barcelona, Block 19, Apt 3, 19, Triq Il- Kbira, Sliema [Tas-Sliema]|x||2|Hola Barcelona, Block 19, Apt 3 19 TRIQ IL- KBIRA|||||m|4
+Hola Barcelona, Block 19, Apt 4, 19, Triq Il- Kbira, Sliema [Tas-Sliema]|x||2|Hola Barcelona, Block 19, Apt 4 19 TRIQ IL- KBIRA|||||m|4
+Howard Flats Flat 10, 2, Triq Dun Karm Psaila, Sliema [Tas-Sliema]|x||2|HOWARD FLATS Flat 10 2 TRIQ DUN KARM PSAILA|SLM 1951||||m|4
+Howard Milner Residence 1, Flat 7, Triq Milner, Sliema [Tas-Sliema]|x||2|Howard Milner Residence 1, Flat 7 TRIQ MILNER|SLM1723||||m|4
+Is-Sa Maria, 26, Triq Nicolo' Isouard, Sliema [Tas-Sliema]|x||2|Is-Sa Maria 26 TRIQ NICOLO' ISOUARD|||||m|4
+Is-Sa Maria, 27, Triq Nicolo' Isouard, Sliema [Tas-Sliema]|x||2|Is-Sa Maria 27 TRIQ NICOLO' ISOUARD|||||m|4
+King, 20, Triq Depiro, Sliema|x||2|King 20 TRIQ DEPIRO|||||m|4
+Kortin, Flat 1, Triq Mattew Pulis, Sliema|x||2|Kortin, Flat 1 TRIQ MATTEW PULIS|||||m|4
+L15 Block L Belmonte Heights, 00, Trejqet Sant'injazju, Sliema|x||2|L15 Block L Belmonte Heights TREJQET SANT'INJAZJU|SLM 2023||||m|4
+Maisonette 1, 38, Triq Melita, Sliema|x||2|Maisonette 1 38 TRIQ MELITA|SLM 1983||||m|4
+Marphill, Flat 11, 43, Triq Gorg Borg Olivier, Sliema|x||2|Marphill, Flat 11 43 TRIQ GORG BORG OLIVIER|||||m|4
+May Flower Mansions, Apt 9, Triq Bisazza, Sliema|x||2|May Flower Mansions, Apt 9 TRIQ BISAZZA|||||m|4
+Mayfair, Flat 4, 8, Triq Gino Muscat Azzopardi, Sliema|x||2|Mayfair, Flat 4 8 TRIQ GINO MUSCAT AZZOPARDI|||||m|4
+Micros Apartments, Flat 3, 6, Triq San Pietru, Sliema [Tas-Sliema]|x||2|Micros Apartments, Flat 3 6 TRIQ SAN PIETRU|||||m|4
+Milner Grove, 19, Triq Ghar Id-Dud, Sliema|x||2|Milner Grove 19 TRIQ GHAR ID-DUD|||||m|4
+Mrabat Flats, Flat 2, Triq Patri Marjanu Vella, Sliema|x||2|Mrabat Flats, Flat 2 TRIQ PATRI MARJANU VELLA|||||m|4
+Mrabat, Flat 1, Triq Patri Marjanu Vella, Sliema [Tas-Sliema]|x||2|Mrabat, Flat 1 TRIQ PATRI MARJANU VELLA|||||m|4
+Nazzareno Apts, Apt 15, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||2|Nazzareno Apts, Apt 15 TRIQ IN- NAZZARENU|||||m|4
+No.25, Bupa Flats, Apt 1, Triq Sant'antnin, Sliema|x||2|No.25, Bupa Flats, Apt 1 TRIQ SANT'ANTNIN|||||m|4
+One One O, Block E, Apt 5032, Ix- Xatt, Sliema [Tas-Sliema]|x||2|One One O, Block E, Apt 5032 IX- XATT|||||m|4
+One One O, Block E, Apt 8041, Ix- Xatt, Sliema [Tas-Sliema]|x||2|One One O, Block E, Apt 8041 IX- XATT|||||m|4
+One One Phase 1, Block H, Flat 8061, 110, Ix- Xatt, Sliema [Tas-Sliema]|x||2|One One Phase 1, Block H, Flat 8061 110 IX- XATT|||||m|4
+Ortensia, Flat 2, 101, Triq San Vincenz, Sliema [Tas-Sliema]|x||2|Ortensia, Flat 2 101 TRIQ SAN VINCENZ|||||m|4
+P/H 7, 165, Triq It- Torri, Sliema|x||2|P/h 7 165 Triq It- Torri|||||m|4
+Regent House, Apt 44A, 8, Triq Bisazza, Sliema|x||2|Regent House, Apt 44A 8 TRIQ BISAZZA|||||m|4
+Regent House, Apt 72 A, 8, Triq Bisazza, Sliema|x||2|Regent House, Apt 72 A 8 TRIQ BISAZZA|||||m|4
+Regent Place, Apt 14, Triq Sant'antnin, Sliema [Tas-Sliema]|x||2|Regent Place, Apt 14 TRIQ SANT'ANTNIN|SLM3022||||m|4
+River Oaks Apts Blk E Apt 232, Triq Rodolfu, Sliema|x||2|River Oaks Apts Blk E Apt 232 TRIQ RODOLFU|||||m|4
+River Oaks, Block A, Apt 180, 18, Triq Parisio, Sliema|x||2|River Oaks, Block A, Apt 180 18 TRIQ PARISIO|SLM 1221||||m|4
+Seaview Flat 6, 0, Ix-Xatt Ta' Qui-Si-Sana, Sliema|x||2|Seaview Flat 6 IX-XATT TA' QUI-SI-SANA|||||m|4
+Sonoli Court, Apt 2, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 2 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Apt 4, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 4 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Apt 5, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 5 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Apt 6, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 6 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Apt 7, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 7 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Apt 8, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Apt 8 TRIQ IL- PONTA TA' DRAGUT|||||m|4
+Sonoli Court, Flat 10B, 10, Triq Il- Ponta Ta' Dragut, Sliema|x||2|Sonoli Court, Flat 10B 10 TRIQ IL- PONTA TA' DRAGUT|SLM0000||||m|4
+The Lyric Apartment, Ph 1, Triq Parisio, Sliema [Tas-Sliema]|x||2|The Lyric Apartment, PH 1 TRIQ PARISIO|||||m|4
+The Lyric Apartment, Ph 2, Triq Parisio, Sliema [Tas-Sliema]|x||2|The Lyric Apartment, PH 2 TRIQ PARISIO|||||m|4
+The Penthouse, Flat 9, 44, Triq Amery, Sliema|x||2|The Penthouse, Flat 9 44 TRIQ AMERY|||||m|4
+The Strand, Apt 13, 101, Triq Amery, Sliema|x||2|The Strand, Apt 13 101 TRIQ AMERY|||||m|4
+Tigne Corner Residence Flat 5, 9, Triq Pace, Sliema|x||2|Tigne Corner Residence Flat 5 9 TRIQ PACE|||||m|4
+Tigne Mansions Apt 9, 49, Ix- Xatt, Sliema|x||2|Tigne Mansions Apt 9 49 IX- XATT|SLM1234||||m|4
+Tigne Point Mansions Apt 8, 49, Ix-Xatt Ta' Tigne', Sliema|x||2|Tigne Point Mansions Apt 8 49 IX-XATT TA' TIGNE'|SLM5011||||m|4
+Todd's, Flat 1, Triq Bisazza, Sliema [Tas-Sliema]|x||2|Todd's, Flat 1 TRIQ BISAZZA|||||m|4
+Waterpoint Blk B Apt B1101, 0, Ix- Xatt, Sliema|x||2|Waterpoint Blk B Apt B1101 IX- XATT|||||m|4
+Waterpoint Blk B Apt B6101, 0, Ix- Xatt, Sliema|x||2|Waterpoint Blk B Apt B6101 IX- XATT|||||m|4
+Waterpoint Blk B Apt B7101, 0, Ix- Xatt, Sliema|x||2|Waterpoint Blk B Apt B7101 IX- XATT|||||m|4
+Waterpoint Blk B Apt B8101, 0, Ix- Xatt, Sliema|x||2|Waterpoint Blk B Apt B8101 IX- XATT|||||m|4
+0, 16/4, Triq Ghar Il-lembi, Sliema|x||1|16/4 Triq Ghar Il-lembi|||||m|4
+0, 35 Fort Mansions Flat 8, TRIQ TIGNE', SLIEMA|x||1|35 Fort Mansions Flat 8 TRIQ TIGNE'|SLM3174||||m|4
+0, 41/3, Triq Norfolk, Sliema|x||1|41/3 Triq Norfolk|||||m|4
+0, 5a, TRIQ RODOLFU, SLIEMA|x||1|5a TRIQ RODOLFU|SLM 1275||||m|4
+0, 8A, Flat 1, TRIQ SANT'ANGLU, SLIEMA|x||1|8A, Flat 1 TRIQ SANT'ANGLU|SLM1234||||m|4
+0, Antonin Flat 2, TRIQ SANT'AGATA, SLIEMA|x||1|Antonin Flat 2 TRIQ SANT'AGATA|||||m|4
+0, Camelot Apt Flat 7, TRIQ SIR GEORGE BORG, SLIEMA|x||1|Camelot Apt Flat 7 TRIQ SIR GEORGE BORG|||||m|4
+0, Castle Towers Flat 1, TRIQ DEPIRO, SLIEMA|x||1|Castle Towers Flat 1 TRIQ DEPIRO|SLM 2033||||m|4
+0, Castle Towers Flat 14, TRIQ DEPIRO, SLIEMA|x||1|Castle Towers Flat 14 TRIQ DEPIRO|||||m|4
+0, Danube Apt 2, IX-XATT TA' TIGNE', SLIEMA|x||1|Danube Apt 2 IX-XATT TA' TIGNE'|||||m|4
+0, Depiro Point Apt 6 Blk F, TRIQ DEPIRO, SLIEMA|x||1|Depiro Point Apt 6 Blk F TRIQ DEPIRO|SLM 2033||||m|4
+0, Durham Court Flat 7, TRIQ L. GRAHAM, SLIEMA|x||1|Durham Court Flat 7 TRIQ L. GRAHAM|||||m|4
+0, Fortina Residence B102, IX-XATT TA' TIGNE', SLIEMA|x||1|Fortina Residence B102 IX-XATT TA' TIGNE'|||||m|4
+0, Fortina Residence B82, IX-XATT TA' TIGNE', SLIEMA|x||1|Fortina Residence B82 IX-XATT TA' TIGNE'|||||m|4
+0, Highend Residence Flat 6, Triq San Frangisk, Sliema|x||1|Highend Residence Flat 6 Triq San Frangisk|SLM 2066||||m|4
+0, Howard Apts Flat 14, Triq Dun Karm Psaila, Sliema|x||1|Howard Apts Flat 14 Triq Dun Karm Psaila|||||m|4
+0, Kensington Flat 5, TRIQ IN- NAZZARENU, SLIEMA|x||1|Kensington Flat 5 TRIQ IN- NAZZARENU|||||m|4
+0, Muriel Flat 1, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 1 TRIQ MATTEW PULIS|||||m|4
+0, Muriel Flat 5, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 5 TRIQ MATTEW PULIS|||||m|4
+0, Muriel Flat 6, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 6 TRIQ MATTEW PULIS|||||m|4
+0, Muriel Flat 7, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 7 TRIQ MATTEW PULIS|||||m|4
+0, Muriel Flat 8, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 8 TRIQ MATTEW PULIS|||||m|4
+0, Muriel Flat 9, TRIQ MATTEW PULIS, SLIEMA|x||1|Muriel Flat 9 TRIQ MATTEW PULIS|||||m|4
+0, Navarrino Court Flat 1A, TRIQ STELLA MARIS, SLIEMA|x||1|Navarrino Court Flat 1A TRIQ STELLA MARIS|||||m|4
+0, Piazzetta 24A, TRIQ IT- TORRI, SLIEMA|x||1|Piazzetta 24A TRIQ IT- TORRI|||||m|4
+0, Q2 Apt 737, IL-PONTA TA' TIGNE', SLIEMA|x||1|Q2 Apt 737 IL-PONTA TA' TIGNE'|||||m|4
+0, Regent House Apt 41, TRIQ BISAZZA, SLIEMA|x||1|Regent House Apt 41 TRIQ BISAZZA|slm 1640||||m|4
+0, River Oaks Blk B Flat 191, TRIQ PARISIO, SLIEMA|x||1|River Oaks Blk B Flat 191 TRIQ PARISIO|||||m|4
+0, Suites 31A Apt 3, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||1|Suites 31A Apt 3 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+0, Suites 31A Apt 4, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||1|Suites 31A Apt 4 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+0, Suites 31A Apt 5, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||1|Suites 31A Apt 5 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+0, Suites 31A Apt 6, TRIQ MARKIZI ZIMMERMANN BARBARO, SLIEMA|x||1|Suites 31A Apt 6 TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+0, The Trend Flat 1 Towncourt, TRIQ GORG BORG OLIVIER, SLIEMA|x||1|The Trend Flat 1 Towncourt TRIQ GORG BORG OLIVIER|CCC 2223||||m|4
+0, Tods Flats Flat 11, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 11 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 2, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 2 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 3, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 3 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 4, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 4 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 5, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 5 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 6, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 6 TRIQ BISAZZA|SIL1640||||m|4
+0, Tods Flats Flat 7, TRIQ BISAZZA, SLIEMA|x||1|Tods Flats Flat 7 TRIQ BISAZZA|SIL1640||||m|4
+0, Tropea Court Front Blk Apt 5A, TRIQ IN- NAZZARENU, SLIEMA|x||1|Tropea Court Front Blk Apt 5A TRIQ IN- NAZZARENU|||||m|4
+0, Tropea Court Front Blk Apt 5B, TRIQ IN- NAZZARENU, SLIEMA|x||1|Tropea Court Front Blk Apt 5B TRIQ IN- NAZZARENU|||||m|4
+0, Two 86A Apt 1, TRIQ MANWEL DIMECH, SLIEMA|x||1|Two 86A Apt 1 TRIQ MANWEL DIMECH|||||m|4
+0, Wilton Apts 8, TRIQ DEPIRO, SLIEMA|x||1|Wilton Apts 8 TRIQ DEPIRO|||||m|4
+0, Wilton Court Apt 3, TRIQ DEPIRO, SLIEMA|x||1|Wilton Court Apt 3 TRIQ DEPIRO|SLM2030||||m|4
+0, point 6 Flat 1, TRIQ GORG BORG OLIVIER, SLIEMA|x||1|point 6 Flat 1 TRIQ GORG BORG OLIVIER|||||m|4
+00, 22, Triq San Karlu, Sliema|x||1|22 Triq San Karlu|||||m|4
+00, Bronze 160A , Apartment 1, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||1|Bronze 160A , Apartment 1 TRIQ IL- KULLEGG L-ANTIK|||||m|4
+00, F10 Block F Belmonte Heights, TREJQET SANT'INJAZJU, SLIEMA|x||1|F10 Block F Belmonte Heights TREJQET SANT'INJAZJU|SLM 2023||||m|4
+00, Fort Cambridge E2-402, TRIQ TIGNE', SLIEMA|x||1|Fort Cambridge E2-402 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge S1-203, TRIQ TIGNE', SLIEMA|x||1|Fort Cambridge S1-203 TRIQ TIGNE'|||||m|4
+00, Muscat Flats 1, TRIQ IL- FRERES, SLIEMA|x||1|Muscat Flats 1 TRIQ IL- FRERES|||||m|4
+00, The Strand Apt 3081 , One One O, IX- XATT, SLIEMA|x||1|The Strand Apt 3081 , One One O IX- XATT|||||m|4
+00, Tigne Apartments Flat 4, TRIQ TIGNE', SLIEMA|x||1|Tigne Apartments Flat 4 TRIQ TIGNE'|||||m|4
+00, Tigne Apartments flat 1, TRIQ TIGNE', SLIEMA|x||1|Tigne Apartments flat 1 TRIQ TIGNE'|||||m|4
+00, Tropea Court, Front Block Apt 07, TRIQ IN- NAZZARENU, SLIEMA|x||1|Tropea Court, Front Block Apt 07 TRIQ IN- NAZZARENU|||||m|4
+1, Fashion Note, TRIQ HUGHES HALLET, SLIEMA|x||1|Fashion Note 1 TRIQ HUGHES HALLET|||||m|4
+102, 1a, Triq Windsor, Sliema|x||1|1a 102 Triq Windsor|||||m|4
+103, Flat 5, TRIQ VIANI, SLIEMA|x||1|Flat 5 103 TRIQ VIANI|slm1255||||m|4
+104, Triq San Trofimu, Sliema|x||1|104 Triq San Trofimu|SLM 1116||||m|4
+11, Triq Tonna, Sliema|x||1|11 Triq Tonna|||||m|4
+113, Tulipa Crt Apt 1, TRIQ IL- KBIRA, SLIEMA|x||1|Tulipa Crt Apt 1 113 TRIQ IL- KBIRA|||||m|4
+115, Triq Santa Marija, Sliema|x||1|115 Triq Santa Marija|||||m|4
+118, Apt 4B, TRIQ TIGNE', SLIEMA|x||1|Apt 4B 118 TRIQ TIGNE'|SLM 3174||||m|4
+118, Apt 5B, TRIQ TIGNE', SLIEMA|x||1|Apt 5B 118 TRIQ TIGNE'|SLM 3174||||m|4
+123, Apt 2A, Triq Rodolfu, Sliema|x||1|123, Apt 2A TRIQ RODOLFU|||||m|4
+139B, Flat 1, Triq Rodolfu, Sliema [Tas-Sliema]|x||1|139B, Flat 1 TRIQ RODOLFU|||||m|4
+14, Olivier Residence, Studio 1, TRIQ SIR LUIGI CAMILLERI, SLIEMA|x||1|Olivier Residence, Studio 1 14 TRIQ SIR LUIGI CAMILLERI|SLM 1802||||m|4
+146, Flat 6, TRIQ GUZE' HOWARD, SLIEMA|x||1|Flat 6 146 TRIQ GUZE' HOWARD|SLM 1759||||m|4
+150, Flat 3, TRIQ VIANI, SLIEMA|x||1|Flat 3 150 TRIQ VIANI|||||m|4
+155, Apt 1.1, TRIQ IT- TORRI, SLIEMA|x||1|Apt 1.1 155 TRIQ IT- TORRI|||||m|4
+155, Apt 5b, TRIQ RODOLFU, SLIEMA|x||1|Apt 5b 155 TRIQ RODOLFU|SLM 1275||||m|4
+16, Apartment 1, TRIQ SAN PIJU V, SLIEMA|x||1|Apartment 1 16 TRIQ SAN PIJU V|SLM 1421||||m|4
+16, Apartment 2, TRIQ SAN PIJU V, SLIEMA|x||1|Apartment 2 16 TRIQ SAN PIJU V|SLM 1421||||m|4
+16, Apartment 3, TRIQ SAN PIJU V, SLIEMA|x||1|Apartment 3 16 TRIQ SAN PIJU V|SLM 1421||||m|4
+16, Flat 6, TRIQ GHAR IL-LEMBI, SLIEMA|x||1|Flat 6 16 TRIQ GHAR IL-LEMBI|||||m|4
+16, St Helen (Ground), TRIQ IL- FRERES, SLIEMA|x||1|St Helen (Ground) 16 TRIQ IL- FRERES|||||m|4
+16, Triq San Pietru, Sliema|x||1|16 Triq San Pietru|||||m|4
+18, Fort Cambridge, Block South 2, Flat 602,, Triq Robert Arrigo, Sliema [Tas-Sliema]|x||1|Fort Cambridge, Block South 2, Flat 602, 18 TRIQ ROBERT ARRIGO|||||m|4
+19, Cornerstone, TRIQ LUZJU, SLIEMA|x||1|Cornerstone 19 TRIQ LUZJU|||||m|4
+1A, Triq Melita, Sliema|x||1|1a Triq Melita|||||m|4
+21, Shanti Flats, Flat 3, TRIQ GAFAR, SLIEMA|x||1|Shanti Flats, Flat 3 21 TRIQ GAFAR|||||m|4
+22, Daniele Apts Apt 3, TRIQ SANT'AGATA, SLIEMA|x||1|Daniele Apts Apt 3 22 TRIQ SANT'AGATA|||||m|4
+23, Trejqet Sant'injazju, Sliema|x||1|23 Trejqet Sant'injazju|||||m|4
+23A, Flat 1, Triq San Karlu, Sliema|x||1|23A, Flat 1 TRIQ SAN KARLU|||||m|4
+24, Little Angels, Flat 1, Triq Sant'elena, Sliema [Tas-Sliema]|x||1|Little Angels, Flat 1 24 TRIQ SANT'ELENA|||||m|4
+24, Little Angels, Flat 2, Triq Sant'elena, Sliema [Tas-Sliema]|x||1|Little Angels, Flat 2 24 TRIQ SANT'ELENA|||||m|4
+24, Little Angels, Flat 3, Triq Sant'elena, Sliema [Tas-Sliema]|x||1|Little Angels, Flat 3 24 TRIQ SANT'ELENA|||||m|4
+24, Little Angels, Flat 4, Triq Sant'elena, Sliema [Tas-Sliema]|x||1|Little Angels, Flat 4 24 TRIQ SANT'ELENA|||||m|4
+24, Triq Sir George Borg, Sliema|x||1|24 Triq Sir George Borg|||||m|4
+25, The Penthouse, Court Twenty-five, TRIQ DON MIKIEL RUA, SLIEMA|x||1|The Penthouse, Court Twenty-five 25 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+25, Triq San Pawl, Sliema|x||1|25 Triq San Pawl|||||m|4
+25, Triq San Pietru, Sliema [Tas-Sliema]|x||1|25 Triq San Pietru|||||m|4
+26/28, Veca Suites, Flat 6, Triq Sant'antnin, Sliema|x||1|26/28, Veca Suites, Flat 6 TRIQ SANT'ANTNIN|||||m|4
+27, Doris Suites Apt. 7, TRIQ DON MIKIEL RUA, SLIEMA|x||1|Doris Suites Apt. 7 27 TRIQ DON MIKIEL RUA|SLM1881||||m|4
+28, Alborada Apartment 2b, Triq Il- Kbira, Sliema|x||1|Alborada Apartment 2b 28 Triq Il- Kbira|SLM 1549||||m|4
+29, Flat 2, TRIQ TIGNE', SLIEMA|x||1|Flat 2 29 TRIQ TIGNE'|||||m|4
+3, Park Chinois Apartment 1, TRIQ SAN FRANGISK, SLIEMA|x||1|Park Chinois Apartment 1 3 TRIQ SAN FRANGISK|||||m|4
+3, Park Chinois Apartment 6, TRIQ SAN FRANGISK, SLIEMA|x||1|Park Chinois Apartment 6 3 TRIQ SAN FRANGISK|||||m|4
+33, Cool Waters Flat 1, TRIQ SANT'ANTNIN, SLIEMA|x||1|Cool Waters Flat 1 33 TRIQ SANT'ANTNIN|||||m|4
+33, Cool Waters Flat 8, TRIQ SANT'ANTNIN, SLIEMA|x||1|Cool Waters Flat 8 33 TRIQ SANT'ANTNIN|||||m|4
+35, Flat 11, TRIQ PACE, SLIEMA|x||1|Flat 11 35 TRIQ PACE|||||m|4
+36, Triq Sant'antnin, Sliema|x||1|36 Triq Sant'antnin|||||m|4
+36-38, Apt 1, Triq Sant'elena, Sliema|x||1|36-38, Apt 1 TRIQ SANT'ELENA|||||m|4
+36-38, Apt 2, Triq Sant'elena, Sliema|x||1|36-38, Apt 2 TRIQ SANT'ELENA|||||m|4
+36-38, Apt 3, Triq Sant'elena, Sliema|x||1|36-38, Apt 3 TRIQ SANT'ELENA|||||m|4
+37, Flat 10, TRIQ HUGHES HALLET, SLIEMA|x||1|Flat 10 37 TRIQ HUGHES HALLET|||||m|4
+38, Flat 3, TRIQ LUZJU, SLIEMA|x||1|Flat 3 38 TRIQ LUZJU|||||m|4
+38, Flat 4, TRIQ LUZJU, SLIEMA|x||1|Flat 4 38 TRIQ LUZJU|||||m|4
+38, Flat 5, TRIQ LUZJU, SLIEMA|x||1|Flat 5 38 TRIQ LUZJU|||||m|4
+39, Triq San Publju, Sliema|x||1|39 Triq San Publju|||||m|4
+4, Apartment 1, TRIQ SAN FRANGISK, SLIEMA|x||1|Apartment 1 4 TRIQ SAN FRANGISK|||||m|4
+4, Triq L- Imrabat, Sliema|x||1|4 Triq L- Imrabat|||||m|4
+4, apartment 6, TRIQ SAN FRANGISK, SLIEMA|x||1|apartment 6 4 TRIQ SAN FRANGISK|||||m|4
+40, Flat 6, Triq Sant'antnin, Sliema [Tas-Sliema]|x||1|Flat 6 40 TRIQ SANT'ANTNIN|||||m|4
+40, Penthouse, TRIQ IL- KNISJA, SLIEMA|x||1|Penthouse 40 TRIQ IL- KNISJA|||||m|4
+41, Penthouse, TRIQ SIR ARTURO MERCIECA, SLIEMA|x||1|Penthouse 41 TRIQ SIR ARTURO MERCIECA|||||m|4
+41, Triq Santa Rita, Sliema|x||1|41 Triq Santa Rita|SLM 1483||||m|4
+42 Q2, 0, Il-Ponta Ta' Tigne', Sliema|x||1|42 Q2 Il-ponta Ta' Tigne'|SLM 3190||||m|4
+44, Flat 1, Triq Il- Kbira, Sliema [Tas-Sliema]|x||1|Flat 1 44 TRIQ IL- KBIRA|||||m|4
+44, Flat 2, TRIQ IL- KBIRA, SLIEMA|x||1|Flat 2 44 TRIQ IL- KBIRA|||||m|4
+44, Flat 3, TRIQ IL- KBIRA, SLIEMA|x||1|Flat 3 44 TRIQ IL- KBIRA|||||m|4
+46, Apartment 3, La Rive Court, Triq Sant'antnin, Sliema|x||1|Apartment 3, La Rive Court 46 Triq Sant'antnin|SLM3021||||m|4
+49, Flat 1, TRIQ L. GRAHAM, SLIEMA|x||1|Flat 1 49 TRIQ L. GRAHAM|||||m|4
+49, Tigne Mansions, P/H 11, IX-XATT TA' TIGNE', SLIEMA|x||1|Tigne Mansions, P/H 11 49 IX-XATT TA' TIGNE'|||||m|4
+49, Triq San Frangisk, Sliema [Tas-Sliema]|x||1|49 Triq San Frangisk|||||m|4
+5, Triq Parisio, Sliema|x||1|5 Triq Parisio|||||m|4
+50, Triq Norfolk, Sliema|x||1|50 Triq Norfolk|||||m|4
+51, St Joseph, TRIQ IL- KULLEGG L-ANTIK, SLIEMA|x||1|St Joseph 51 TRIQ IL- KULLEGG L-ANTIK|slm1376||||m|4
+51, Triq Tal- Katidral, Sliema [Tas-Sliema]|x||1|51 Triq Tal- Katidral|||||m|4
+58, Apt 2, TRIQ SANT'ELENA, SLIEMA|x||1|Apt 2 58 TRIQ SANT'ELENA|||||m|4
+58, Apt 4, TRIQ SANT'ELENA, SLIEMA|x||1|Apt 4 58 TRIQ SANT'ELENA|||||m|4
+59, Triq Santa Rita, Sliema [Tas-Sliema]|x||1|59 Triq Santa Rita|||||m|4
+6, Dolphin Court, IX-XATT TA' TIGNE', SLIEMA|x||1|Dolphin Court 6 IX-XATT TA' TIGNE'|SLM 3012||||m|4
+6, Piazza Apartments T4P, TRIQ CENSU XERRI, SLIEMA|x||1|Piazza Apartments T4P 6 TRIQ CENSU XERRI|slm 3190||||m|4
+60, Maisonette, Triq Santa Rita, Sliema [Tas-Sliema]|x||1|Maisonette 60 TRIQ SANTA RITA|||||m|4
+60A Flat 1, 0, Triq Santa Rita, Sliema|x||1|60A Flat 1 TRIQ SANTA RITA|||||m|4
+60A Flat 2, 0, Triq Santa Rita, Sliema|x||1|60A Flat 2 TRIQ SANTA RITA|||||m|4
+60A Flat 3, 0, Triq Santa Rita, Sliema|x||1|60A Flat 3 TRIQ SANTA RITA|||||m|4
+60A Flat 4, 0, Triq Santa Rita, Sliema|x||1|60A Flat 4 TRIQ SANTA RITA|||||m|4
+61, Triq Santa Rita, Sliema [Tas-Sliema]|x||1|61 Triq Santa Rita|||||m|4
+65, Maisonette, TRIQ SAN TROFIMU, SLIEMA|x||1|Maisonette 65 TRIQ SAN TROFIMU|||||m|4
+65A Apt 1, 0, Triq San Trofimu, Sliema|x||1|65A Apt 1 TRIQ SAN TROFIMU|||||m|4
+65A Apt 2, 0, Triq San Trofimu, Sliema|x||1|65A Apt 2 TRIQ SAN TROFIMU|||||m|4
+65A Apt 3, 0, Triq San Trofimu, Sliema|x||1|65A Apt 3 TRIQ SAN TROFIMU|||||m|4
+65A Apt 4, 0, Triq San Trofimu, Sliema|x||1|65A Apt 4 TRIQ SAN TROFIMU|||||m|4
+66, Flat 2, TRIQ IT- TORRI, SLIEMA|x||1|Flat 2 66 TRIQ IT- TORRI|||||m|4
+66, Flat 3, TRIQ IT- TORRI, SLIEMA|x||1|Flat 3 66 TRIQ IT- TORRI|||||m|4
+66, Flat 4, TRIQ IT- TORRI, SLIEMA|x||1|Flat 4 66 TRIQ IT- TORRI|||||m|4
+66, Flat 5, TRIQ IT- TORRI, SLIEMA|x||1|Flat 5 66 TRIQ IT- TORRI|||||m|4
+66, Flat 6, TRIQ IT- TORRI, SLIEMA|x||1|Flat 6 66 TRIQ IT- TORRI|||||m|4
+66, Flat 7, TRIQ IT- TORRI, SLIEMA|x||1|Flat 7 66 TRIQ IT- TORRI|||||m|4
+7, Block F, TRIQ DEPIRO, SLIEMA|x||1|Block F 7 TRIQ DEPIRO|SLM 2225||||m|4
+7, Triq Nicolo' Isouard, Sliema|x||1|7 Triq Nicolo' Isouard|SLM 2083||||m|4
+71 A, Apt 2, TRIQ SANT'ENRIKU, SLIEMA|x||1|Apt 2 71 A TRIQ SANT'ENRIKU|||||m|4
+71, 72 Flat 2, TRIQ IL- LUNZJATA, SLIEMA|x||1|72 Flat 2 71 TRIQ IL- LUNZJATA|||||m|4
+71, Apt 1, TRIQ SANT'ENRIKU, SLIEMA|x||1|Apt 1 71 TRIQ SANT'ENRIKU|||||m|4
+71, Apt 3, TRIQ SANT'ENRIKU, SLIEMA|x||1|Apt 3 71 TRIQ SANT'ENRIKU|||||m|4
+8, Apt 1, SQAQ IT- TORRI, SLIEMA|x||1|Apt 1 8 SQAQ IT- TORRI|||||m|4
+8, Apt 2, SQAQ IT- TORRI, SLIEMA|x||1|Apt 2 8 SQAQ IT- TORRI|||||m|4
+8, Apt 3, SQAQ IT- TORRI, SLIEMA|x||1|Apt 3 8 SQAQ IT- TORRI|||||m|4
+8, Apt 4, SQAQ IT- TORRI, SLIEMA|x||1|Apt 4 8 SQAQ IT- TORRI|||||m|4
+8, Apt 5, SQAQ IT- TORRI, SLIEMA|x||1|Apt 5 8 SQAQ IT- TORRI|||||m|4
+8, Triq Sant'anglu, Sliema|x||1|8 Triq Sant'anglu|SLM1234||||m|4
+82, Flat 2 Sir Adrian Dingli Studio, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||1|Flat 2 Sir Adrian Dingli Studio 82 TRIQ SIR ADRIAN DINGLI|||||m|4
+82, Sir Adrian Dingli Studio Flat 3, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||1|Sir Adrian Dingli Studio Flat 3 82 TRIQ SIR ADRIAN DINGLI|||||m|4
+82, Sir Adrian Dingli Studio Flat 4, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||1|Sir Adrian Dingli Studio Flat 4 82 TRIQ SIR ADRIAN DINGLI|||||m|4
+82, Sir Adrian Dingli Studio Flat 5, TRIQ SIR ADRIAN DINGLI, SLIEMA|x||1|Sir Adrian Dingli Studio Flat 5 82 TRIQ SIR ADRIAN DINGLI|||||m|4
+88, Triq Sant'elena, Sliema [Tas-Sliema]|x||1|88 Triq Sant'elena|SLM 2151||||m|4
+8A Flat 2, 8, Triq Sant'anglu, Sliema|x||1|8A Flat 2 8 TRIQ SANT'ANGLU|SLM1333||||m|4
+9, Flat No 3, TREJQET EMILIO LOMBARDI, SLIEMA|x||1|Flat No 3 9 TREJQET EMILIO LOMBARDI|SLm 0011||||m|4
+9, Flat No.4, TREJQET EMILIO LOMBARDI, SLIEMA|x||1|Flat No.4 9 TREJQET EMILIO LOMBARDI|SLM 0011||||m|4
+9, Flt No. 2, Trejqet Emilio Lombardi, Sliema|x||1|Flt No. 2 9 Trejqet Emilio Lombardi|SLM 0011||||m|4
+92, Triq Tonna, Sliema|x||1|92 Triq Tonna|||||m|4
+Apartment 6, 59, Triq Gafar, Sliema|x||1|Apartment 6 59 TRIQ GAFAR|||||m|4
+Apt 1B, 2, Triq San Girgor, Sliema|x||1|Apt 1b 2 TRIQ SAN GIRGOR|||||m|4
+Apt 2, 39, Triq Sant'enriku, Sliema|x||1|Apt 2 39 TRIQ SANT'ENRIKU|||||m|4
+Apt 3, 2, Triq San Girgor, Sliema|x||1|Apt 3 2 TRIQ SAN GIRGOR|||||m|4
+Apt 3, 39, Triq Sant'enriku, Sliema|x||1|Apt 3 39 TRIQ SANT'ENRIKU|||||m|4
+Apt 9, 35, Triq Pace, Sliema|x||1|Apt 9 35 TRIQ PACE|||||m|4
+Aster Flats Flt 1B, Triq Sir George Borg, Sliema|x||1|Aster Flats Flt 1B TRIQ SIR GEORGE BORG|||||m|4
+Belmonte Heights, Blk K, Flat 4, 4, Trejqet Sant'injazju, Sliema|x||1|Belmonte Heights, Blk K, Flat 4 4 TREJQET SANT'INJAZJU|SLM 2022||||m|4
+Door C  Navarrino Flats, Trejqet Luzju, Sliema|x||1|Door C  Navarrino Flats TREJQET LUZJU|||||m|4
+Emerald Court Penthouse 3, Triq Sant'enriku, Sliema|x||1|Emerald Court Penthouse 3 TRIQ SANT'ENRIKU|||||m|4
+Emilio's Flat 1, 9, Trejqet Emilio Lombardi, Sliema|x||1|Emilio's Flat 1 9 TREJQET EMILIO LOMBARDI|||||m|4
+Favlyn Flats, Flat 3, 458, Triq D' Argens, Sliema|x||1|Favlyn Flats, Flat 3 458 TRIQ D' ARGENS|||||m|4
+Flat 1, 223, Triq Manwel Dimech, Sliema|x||1|Flat 1 223 TRIQ MANWEL DIMECH|||||m|4
+Flat 1, 31, Triq Santa Rita, Sliema|x||1|Flat 1 31 TRIQ SANTA RITA|||||m|4
+Flat 1, 58, Ix- Xatt, Sliema|x||1|Flat 1 58 IX- XATT|||||m|4
+Flat 2, 35, Triq Pace, Sliema|x||1|Flat 2 35 TRIQ PACE|||||m|4
+Flat 2, 59, Triq Tal- Katidral, Sliema|x||1|Flat 2 59 TRIQ TAL- KATIDRAL|||||m|4
+Flat 2B, 118, Triq Santa Marija, Sliema|x||1|Flat 2B 118 TRIQ SANTA MARIJA|||||m|4
+Flat 3, 35, Triq Pace, Sliema|x||1|Flat 3 35 TRIQ PACE|||||m|4
+Flat 5, 59, Triq Gafar, Sliema|x||1|Flat 5 59 TRIQ GAFAR|SLM 1345||||m|4
+Front Blk. Tropea Crt. Apt.6A, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||1|Front Blk. Tropea Crt. Apt.6A TRIQ IN- NAZZARENU|||||m|4
+Hola Barcelona, Block 19, Apt 1, 19, Triq Il- Kbira, Sliema [Tas-Sliema]|x||1|Hola Barcelona, Block 19, Apt 1 19 TRIQ IL- KBIRA|||||m|4
+Hola Barcelona, Block 19, Apt 5, 19, Triq Il- Kbira, Sliema [Tas-Sliema]|x||1|Hola Barcelona, Block 19, Apt 5 19 TRIQ IL- KBIRA|||||m|4
+Howard Milner Residence 2 Apt 12, Triq Guze' Howard, Sliema [Tas-Sliema]|x||1|Howard Milner Residence 2 Apt 12 TRIQ GUZE' HOWARD|||||m|4
+Howard Milner Residence Block B, Flat 2, 22, Triq Guze' Howard, Sliema|x||1|Howard Milner Residence Block B, Flat 2 22 TRIQ GUZE' HOWARD|SLM1605||||m|4
+La Rive Fl 4, 46, Triq Sant'antnin, Sliema|x||1|La Rive Fl 4 46 TRIQ SANT'ANTNIN|SLM 1727||||m|4
+Lunik Flat 1, 13, Triq Camenzuli, Sliema|x||1|Lunik Flat 1 13 TRIQ CAMENZULI|||||m|4
+Lunik Flat 2, 13, Triq Camenzuli, Sliema|x||1|Lunik Flat 2 13 TRIQ CAMENZULI|||||m|4
+M, 44, Triq Santa Rita, Sliema|x||1|M 44 Triq Santa Rita|||||m|4
+Manche Flats, Apt 6, 13, St Ignatius Junction, Sliema|x||1|Manche Flats, Apt 6 13 ST IGNATIUS JUNCTION|||||m|4
+Micro Flats, Flat 1, 6, Triq San Pietru, Sliema|x||1|Micro Flats, Flat 1 6 TRIQ SAN PIETRU|||||m|4
+Micro Flats, Flat 2, 6, Triq San Pietru, Sliema|x||1|Micro Flats, Flat 2 6 TRIQ SAN PIETRU|||||m|4
+Peter, 28, Triq Luzju, Sliema|x||1|Peter 28 TRIQ LUZJU|||||m|4
+Regent House, Flat 72B, 8, Triq Bisazza, Sliema|x||1|Regent House, Flat 72B 8 TRIQ BISAZZA|||||m|4
+Sonoli Court 11A, Triq Il- Ponta Ta' Dragut, Sliema|x||1|Sonoli Court 11A TRIQ IL- PONTA TA' DRAGUT|||||m|4
+St Helen , Apt 4, 17, Triq Il- Freres, Sliema|x||1|St Helen , Apt 4 17 TRIQ IL- FRERES|||||m|4
+St Helen Apt 2, 17, Triq Il- Freres, Sliema|x||1|St Helen Apt 2 17 TRIQ IL- FRERES|||||m|4
+St Joseph, Penthouse Flat 3, 4, Triq Sir Arturo Mercieca, Sliema|x||1|St Joseph, Penthouse flat 3 4 TRIQ SIR ARTURO MERCIECA|SLM 1868||||m|4
+St.Helen, Apt 5, 17, Triq Il- Freres, Sliema|x||1|St.Helen, Apt 5 17 TRIQ IL- FRERES|||||m|4
+T7p Piazza Apts Flat 13, 0, Il-Ponta Ta' Tigne', Sliema|x||1|T7P Piazza Apts Flat 13 IL-PONTA TA' TIGNE'|||||m|4
+Taormina Flat 8, 264, Triq It- Torri, Sliema|x||1|Taormina Flat 8 264 TRIQ IT- TORRI|||||m|4
+Tigne Point Q2 Apt 5, 0, Ix-Xatt Ta' Tigne', Sliema|x||1|Tigne Point Q2 Apt 5 IX-XATT TA' TIGNE'|||||m|4
+Tigne Terrace, Flt 7, 23, Triq Mattew Pulis, Sliema|x||1|Tigne Terrace, Flt 7 23 TRIQ MATTEW PULIS|||||m|4
+Tower Point Mansions  14, 212, Triq It- Torri, Sliema|x||1|Tower Point Mansions  14 212 TRIQ IT- TORRI|SLM 1602||||m|4
+Tropea Court, Apt 4A Front Block, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||1|Tropea Court, Apt 4A Front Block TRIQ IN- NAZZARENU|||||m|4
+Tropea Court, Apt 4B, Front Block, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||1|Tropea Court, Apt 4b, Front Block TRIQ IN- NAZZARENU|||||m|4
+Tropea Court, Front Block. Apt 6B, Triq In- Nazzarenu, Sliema [Tas-Sliema]|x||1|Tropea Court, Front Block. Apt 6B TRIQ IN- NAZZARENU|||||m|4
+U Collection, 51, Triq San Frangisk, Sliema|x||1|U Collection 51 TRIQ SAN FRANGISK|||||m|4
+Ward U Rand, Flat 3, 19, Triq Gafar, Sliema|x||1|Ward u Rand, Flat 3 19 TRIQ GAFAR|||||m|4
+Waves Apt 2A, Triq Markizi Zimmermann Barbaro, Sliema|x||1|Waves Apt 2A TRIQ MARKIZI ZIMMERMANN BARBARO|||||m|4
+White Rose Apt 2, 36, Triq Amery, Sliema|x||1|White Rose Apt 2 36 TRIQ AMERY|||||m|4
+White Rose Apt 3, 36, Triq Amery, Sliema|x||1|White Rose Apt 3 36 TRIQ AMERY|||||m|4
+0, Depiro Point Blk E Apt 13, TRIQ DEPIRO, SLIEMA|x|||Depiro Point Blk E Apt 13 TRIQ DEPIRO|||||m|4
+00, 107b, Triq Rodolfu, Sliema|x|||107b Triq Rodolfu|||||m|4
+00, Fort Cambridge E3-1902, TRIQ TIGNE', SLIEMA|x|||Fort Cambridge E3-1902 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge W3-601, TRIQ TIGNE', SLIEMA|x|||Fort Cambridge W3-601 TRIQ TIGNE'|||||m|4
+00, Fort Cambridge W3-701, TRIQ TIGNE', SLIEMA|x|||Fort Cambridge W3-701 TRIQ TIGNE'|||||m|4
+00, Mercury Residence Flat 10, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 10 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 11, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 11 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 12, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 12 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 13, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 13 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 14, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 14 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 15, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 15 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 16, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 16 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 2, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 2 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 6, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 6 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 7, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 7 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 8, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 8 TRIQ DEPIRO|||||m|4
+00, Mercury Residence Flat 9, TRIQ DEPIRO, SLIEMA|x|||Mercury Residence Flat 9 TRIQ DEPIRO|||||m|4
+00, Tropea Crt Rear Blk Apt 2, TRIQ IN- NAZZARENU, SLIEMA|x|||Tropea Crt Rear Blk Apt 2 TRIQ IN- NAZZARENU|||||m|4
+2, Apt 1a, TRIQ SAN GIRGOR, SLIEMA|x|||Apt 1a 2 TRIQ SAN GIRGOR|||||m|4
+2, Apt 2, TRIQ SAN GIRGOR, SLIEMA|x|||Apt 2 2 TRIQ SAN GIRGOR|||||m|4
+37, Triq Sant'anglu, Sliema|x|||37 Triq Sant'anglu|||||m|4
+44, Triq Rodolfu, Sliema|x|||44 Triq Rodolfu|||||m|4
+5, Dolphin Court, IX-XATT TA' TIGNE', SLIEMA|x|||Dolphin Court 5 IX-XATT TA' TIGNE'|slm 3012||||m|4
+61, Triq Falzon, Sliema|x|||61 Triq Falzon|||||m|4
+65, ChristChurch Crt Flat 2, TRIQ IN- NAZZARENU, SLIEMA|x|||ChristChurch Crt Flat 2 65 TRIQ IN- NAZZARENU|||||m|4
+Hôtel (nom non renseigné)|h||||||ua|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uz|1jb|mo
+The Penthouse Suite|ap|||Triq Don Mikiel Rua 24|||w0|1k1|mo

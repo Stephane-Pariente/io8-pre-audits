@@ -1,0 +1,48 @@
+@mt_mosta|0|0|mt|Mosta
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Mosta Guest House|mh||25|Triq Il- Kbira||||||3
+Mosta Dome B&B|mh||13|Triq Il- Pont||||||3
+Cinematique Boutique Guest House|mh||9|65 Triq Il- Kostituzzjoni||||||3
+Julina Guest House|mh||9|168 Triq Il- Kbira||||||3
+Elementi|mh||5|Elementi 106 TRIQ IL- KBIRA||||||3
+81, Flt 1, Triq Il- Kostituzzjoni, Mosta|x||4|Flt 1 81 Triq Il- Kostituzzjoni|||||m|4
+0, Flat 1, Triq San Valley Court, TRIQ SAN GUZEPP, MOSTA|x||3|Flat 1, Triq San Valley Court TRIQ SAN GUZEPP|MST1262||||m|4
+0, Kenn Taghna Flats No 2, TRIQ IL- FORTIZZA, MOSTA|x||3|Kenn Taghna Flats No 2 TRIQ IL- FORTIZZA|MST 1851||||m|4
+00, Barka 21, TRIQ IT- TORRI, MOSTA|x||3|Barka 21 TRIQ IT- TORRI|||||m|4
+203, Assumpta Apt.2 , Triq Il- Htajriet, Mosta [Il-Mosta]|x||3|Assumpta Apt.2 203 TRIQ IL- HTAJRIET|mst 3064||||m|4
+26, Flat 2, TRIQ IL- BARRIERI, MOSTA|x||3|Flat 2 26 TRIQ IL- BARRIERI|MST3453||||m|4
+5, Edmaure, Flat 1, TRIQ L- ASSEMBLEA NAZZJONALI, MOSTA|x||3|Edmaure, Flat 1 5 TRIQ L- ASSEMBLEA NAZZJONALI|||||m|4
+57, Legacy Crt Flat 1, TRIQ IL- PONT, MOSTA|x||3|Legacy Crt Flat 1 57 TRIQ IL- PONT|||||m|4
+6, 6 Alpha Crt Apt 1, Triq Tal- Qares, Mosta|x||3|6 Alpha Crt Apt 1 6 Triq Tal- Qares|||||m|4
+82, Triq Il-Bazilika, Mosta|x||3|82 Triq Il-bazilika|||||m|4
+91, The Ives, Penthouse No.5, TRIQ BASKAL BUHAGIAR, MOSTA|x||3|The Ives, Penthouse No.5 91 TRIQ BASKAL BUHAGIAR|MST 2134||||m|4
+Caterina Suites, 11, Triq Tal- Qares, Mosta|x||3|Caterina Suites 11 TRIQ TAL- QARES|MST 1750||||m|4
+Legacy Court, 5, Triq Il- Pont, Mosta|x||3|Legacy Court 5 TRIQ IL- PONT|||||m|4
+Meadows Blk A, 7, Triq Sir Temi Zammit, Mosta|x||3|Meadows Blk A 7 TRIQ SIR TEMI ZAMMIT|||||m|4
+Ok Flats, 10C, 260, Triq Il- Kungress Ewkaristiku, Mosta|x||3|Ok Flats, 10C 260 TRIQ IL- KUNGRESS EWKARISTIKU|||||m|4
+Villa Naspli, 9, Pjazza San Leonardu, Mosta|x||3|Villa Naspli 9 PJAZZA SAN LEONARDU|||||m|4
+00, Flt 1, TRIQ CARMELO DIMECH, MOSTA|x||2|Flt 1 TRIQ CARMELO DIMECH|||||m|4
+00, Flt 2, TRIQ CARMELO DIMECH, MOSTA|x||2|Flt 2 TRIQ CARMELO DIMECH|||||m|4
+106, Flat 1, TRIQ IL- KOSTITUZZJONI, MOSTA|x||2|Flat 1 106 TRIQ IL- KOSTITUZZJONI|||||m|4
+106, Flat 3, TRIQ IL- KOSTITUZZJONI, MOSTA|x||2|Flat 3 106 TRIQ IL- KOSTITUZZJONI|||||m|4
+106, Flat 4, TRIQ IL- KOSTITUZZJONI, MOSTA|x||2|Flat 4 106 TRIQ IL- KOSTITUZZJONI|||||m|4
+16, Palladium Court, Penthouse 2, TRIQ SALVU DIMECH, MOSTA|x||2|Palladium Court, Penthouse 2 16 TRIQ SALVU DIMECH|MST1165||||m|4
+225, Dome Apts Apt 6, TRIQ IL- KBIRA, MOSTA|x||2|Dome Apts Apt 6 225 TRIQ IL- KBIRA|||||m|4
+255, 255, Dome Apt, Flat No 3, Triq il-Kbira, TRIQ L- AHWA GALEA, MOSTA|x||2|255, Dome Apt, Flat No 3, Triq il-Kbira 255 TRIQ L- AHWA GALEA|MST 1017||||m|4
+275, Bazilika Apts Flat 4, TRIQ IL-BAZILIKA, MOSTA|x||2|Bazilika Apts Flat 4 275 TRIQ IL-BAZILIKA|||||m|4
+31, Dome Penthouse 2, TRIQ IL-BAZILIKA, MOSTA|x||2|Dome Penthouse 2 31 TRIQ IL-BAZILIKA|||||m|4
+35, Blossom, Santa Maria Residence, TRIQ L- GHAMMIEL TAL-BEJT, MOSTA|x||2|Blossom, Santa Maria Residence 35 TRIQ L- GHAMMIEL TAL-BEJT|MST 4533||||m|4
+44, Pax, TRIQ IL- BISTRA, MOSTA|x||2|Pax 44 TRIQ IL- BISTRA|||||m|4
+57, Legacy Crt P/H7, TRIQ IL- PONT, MOSTA|x||2|Legacy Crt P/H7 57 TRIQ IL- PONT|||||m|4
+Dome Apts Flat 5, 295, Triq Il- Kbira, Mosta|x||2|Dome Apts Flat 5 295 TRIQ IL- KBIRA|||||m|4
+Eugenia Court Apt 1, 0, Triq Valletta, Mosta|x||2|Eugenia Court Apt 1 TRIQ VALLETTA|||||m|4
+Flat 6, 57, Triq Il- Pont, Mosta|x||2|Flat 6 57 TRIQ IL- PONT|MST 2174||||m|4
+Nicros, Apt 1, Pjazza San Leonardu, Mosta|x||2|Nicros, Apt 1 PJAZZA SAN LEONARDU|||||m|4
+Nicros, Apt 2, Pjazza San Leonardu, Mosta|x||2|Nicros, Apt 2 PJAZZA SAN LEONARDU|||||m|4
+Salvinos Flats, Flat 2, Triq Tal- Wej, Mosta|x||2|Salvinos Flats, Flat 2 TRIQ TAL- WEJ|||||m|4
+106, Flat 6, TRIQ IL- KOSTITUZZJONI, MOSTA|x||1|Flat 6 106 TRIQ IL- KOSTITUZZJONI|||||m|4
+128, Triq Ponsonby, Mosta|x||1|128 Triq Ponsonby|||||m|4
+86, Triq Sant'anna, Mosta [Il-Mosta]|x||1|86 Triq Sant'anna|||||m|4
+Ta Ziri, Ph 11, 5, Triq Il- Parrocca, Mosta [Il-Mosta]|x||1|Ta Ziri, PH 11 5 TRIQ IL- PARROCCA|||||m|4
+00, Dome Apartments, Flat 1, TRIQ IL- KBIRA, MOSTA|x|||Dome Apartments, Flat 1 TRIQ IL- KBIRA|||||m|4

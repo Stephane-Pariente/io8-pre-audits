@@ -1,0 +1,43 @@
+@mt_naxxar|35.8|14.3|mt|Naxxar
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+Salini Resort Hotel|h|4|237|Il- Bajja Tas-salini|||152|zg||1
+The Village Guest House|mh||29|1 Sqaq Giuseppe Stivala||||||3
+Whitestar Guest House|mh||15|Triq Il- Latmija||||||3
+Chapel 5 Suites|mh||13|Triq Santa Lucija, Sqaq Nru.  5|NXR 1551|||||3
+Loggia Mariposa Guest House|mh||5|14 Triq Santa Lucija, Sqaq Nru.  3|NXR 1530|||||3
+Sbejha Guest House|mh||4|Triq Is- Salib, Sqaq Nru. 1||||||3
+Velver Mansions, 8, Trejqet Nicholas Monsarrat, Naxxar|x||6|Velver Mansions 8 TREJQET NICHOLAS MONSARRAT|||||m|4
+Aracia, 1, Triq Wied Anglu, Naxxar|x||5|Aracia 1 TRIQ WIED ANGLU|||||m|4
+Klementina, 83, Triq San Gorg, Naxxar [In-Naxxar]|x||4|Klementina 83 TRIQ SAN GORG|NXR 2549||||m|4
+Razzett Carmena , Tal- Qadi, Limiti Tan-, Naxxar|x||4|Razzett Carmena TAL- QADI, LIMITI TAN-|||||m|4
+0, Amber, TRIQ G. SANDYS, NAXXAR|x||3|Amber TRIQ G. SANDYS|||||m|4
+0, Bayview Apt Flat 2, TRIQ IL- BAJJA TAS-SALINI, NAXXAR|x||3|Bayview Apt Flat 2 TRIQ IL- BAJJA TAS-SALINI|||||m|4
+0, Naxxar Gardens Blk E P/H 26, TRIQ IL- KONTI MANDUCA, NAXXAR|x||3|Naxxar Gardens Blk E P/H 26 TRIQ IL- KONTI MANDUCA|||||m|4
+00, Id-Dwejra, TRIQ IL- KATAKOMBI, NAXXAR|x||3|Id-Dwejra TRIQ IL- KATAKOMBI|||||m|4
+00, Jungfrau, TUL IL- KOSTA, NAXXAR|x||3|Jungfrau TUL IL- KOSTA|||||m|4
+13, Flat 4 Fagosta Apts, TRIQ FRANCISCO XIMENES, NAXXAR|x||3|Flat 4 Fagosta Apts 13 TRIQ FRANCISCO XIMENES|||||m|4
+153, Triq Santa Lucija, Naxxar [In-Naxxar]|x||3|153 Triq Santa Lucija|||||m|4
+223, Shanti, VJAL IL- WIEHED U GHOXRIN TA' SETTEMBRU, NAXXAR|x||3|Shanti 223 VJAL IL- WIEHED U GHOXRIN TA' SETTEMBRU|nxr 1107||||m|4
+38, Parisio Court, Apt 1, TRIQ IL- BUZJETT, NAXXAR|x||3|Parisio Court, Apt 1 38 TRIQ IL- BUZJETT|NXR 2533||||m|4
+52, Norfolk Flats, Flat 12, TRIQ IL- KAPPELLA TAL-LUNZJATA, NAXXAR|x||3|Norfolk Flats, Flat 12 52 TRIQ IL- KAPPELLA TAL-LUNZJATA|NXR 6032||||m|4
+7, Triq Ix- Xehda, Naxxar [In-Naxxar]|x||3|7 Triq Ix- Xehda|||||m|4
+Mandala, Triq Dun Gakominu Galea, Naxxar [In-Naxxar]|x||3|Mandala TRIQ DUN GAKOMINU GALEA|||||m|4
+Pearl Court, Flat 2, 32, Triq In- Nutar Manuel Debono, Naxxar [In-Naxxar]|x||3|Pearl Court, Flat 2 32 TRIQ IN- NUTAR MANUEL DEBONO|||||m|4
+0, Anfield, TRIQ IL- BAJJA TAS-SALINI, NAXXAR|x||2|Anfield TRIQ IL- BAJJA TAS-SALINI|||||m|4
+0, Tan Namrat, TRIQ SANTA MARIJA, NAXXAR|x||2|Tan Namrat TRIQ SANTA MARIJA|||||m|4
+101, Triq Il- Kbira, Naxxar [In-Naxxar]|x||2|101 Triq Il- Kbira|||||m|4
+46, Ground Floor Mais, TRIQ L- IMDINA, NAXXAR|x||2|Ground Floor Mais 46 TRIQ L- IMDINA|NXR1900||||m|4
+9, Degiorgio Apartments, Fl 1, TRIQ HAL MUSULMETT, NAXXAR|x||2|Degiorgio Apartments, Fl 1 9 TRIQ HAL MUSULMETT|NXR1273||||m|4
+Cabachon P/H 7, 0, Triq L- Oratorju, Naxxar|x||2|Cabachon P/H 7 TRIQ L- ORATORJU|||||m|4
+Flat 5 Block C Massabielle Court, Triq Jean De La Valette, Naxxar|x||2|Flat 5 Block C Massabielle Court TRIQ JEAN DE LA VALETTE|||||m|4
+Naxxar Apartment, 40, Triq Is- Salib, Naxxar|x||2|Naxxar Apartment 40 TRIQ IS- SALIB|NXR 1871||||m|4
+Naxxar Gardens, Block D Apt 5, 0, Triq Il- Konti Manduca, Naxxar|x||2|Naxxar Gardens, Block D Apt 5 TRIQ IL- KONTI MANDUCA|NXR1123||||m|4
+Oulton, Suffolk House, 15, Triq Sir Arthur Fremantle, Naxxar|x||2|Oulton, Suffolk House 15 TRIQ SIR ARTHUR FREMANTLE|NXR 1383||||m|4
+0, Village Gate BLK A Flat 6, TRIQ VICTOR SCERRI, NAXXAR|x||1|Village Gate BLK A Flat 6 TRIQ VICTOR SCERRI|NXR 1032||||m|4
+00, Salina Mansions Apt 4 ENT A, Triq is- Salina, NAXXAR|x||1|Salina Mansions Apt 4 ENT A Triq is- Salina|NXR 1468||||m|4
+30, Triq Giuseppe Stivala, Naxxar|x||1|30 Triq Giuseppe Stivala|||||m|4
+46, Penthouse, TRIQ LELI FALZON, NAXXAR|x||1|Penthouse 46 TRIQ LELI FALZON|||||m|4
+Grey Shades P/H 2C, 0, Triq Ic- Cili', Naxxar|x||1|Grey Shades P/H 2C TRIQ IC- CILI'|||||m|4
+4, Triq Il- Markiz Giuseppe Scicluna, Naxxar|x|||4 Triq Il- Markiz Giuseppe Scicluna|||||m|4

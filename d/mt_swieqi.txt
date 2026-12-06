@@ -1,0 +1,518 @@
+@mt_swieqi|0|0|mt|Swieqi
+#1|Malta Tourism Authority, licensed establishments (hotels.csv) (30/11/2026)
+#3|Malta Tourism Authority, licensed establishments (guest-houses.csv) (30/11/2026)
+#4|Malta Tourism Authority, licensed establishments (hfps-malta.csv) (30/11/2026)
+The District Hotel (3 Star Bed & B'Fast)|h|3|39|Triq Raymond Pitre|SWQ 3312|||||1
+Thirty-Three Boutique|mh||30|Sqaq Lourdes||||||3
+Villa Kavalieri Guest House|mh||15|Triq Il- Qasam|SWQ 3028|||||3
+Green Grove Guest House|mh||12|Triq Id- Dris|SWQ 3727|||||3
+Garden View Aparthotel|h|3||Triq Is- Sidra||||||1
+00, Villa La Vallette, TRIQ IL- KEFFA, SWIEQI|x||9|Villa La Vallette TRIQ IL- KEFFA|||||m|4
+7, Belview, TRIQ IL- MARBAT, SWIEQI|x||9|Belview 7 TRIQ IL- MARBAT|||||m|4
+56, Basecamp, TRIQ IT- TIBEN, SWIEQI|x||8|Basecamp 56 TRIQ IT- TIBEN|SWQ 3036||||m|4
+00, Palazzo Villa Rosa, TRIQ IN- NEMES, SWIEQI|x||6|Palazzo Villa Rosa TRIQ IN- NEMES|||||m|4
+00, Valley View Flt 5, TRIQ IL- GIZIMIN, SWIEQI|x||6|Valley View Flt 5 TRIQ IL- GIZIMIN|||||m|4
+Jars Flat 1 Villa San Tropez, 73, Triq Is- Swieqi, Swieqi|x||6|Jars Flat 1 Villa San Tropez 73 TRIQ IS- SWIEQI|||||m|4
+Villa Arjuza, 00, Triq Josef Kalleya, Swieqi|x||6|Villa Arjuza TRIQ JOSEF KALLEYA|||||m|4
+00, Claret Apts Flat 1, TRIQ IL- MOLLETTA, SWIEQI|x||5|Claret Apts Flat 1 TRIQ IL- MOLLETTA|||||m|4
+00, Claret Apts Flat 2, TRIQ IL- MOLLETTA, SWIEQI|x||5|Claret Apts Flat 2 TRIQ IL- MOLLETTA|||||m|4
+00, Claret Apts Flat 3, TRIQ IL- MOLLETTA, SWIEQI|x||5|Claret Apts Flat 3 TRIQ IL- MOLLETTA|||||m|4
+00, Claret Apts Flat 4, TRIQ IL- MOLLETTA, SWIEQI|x||5|Claret Apts Flat 4 TRIQ IL- MOLLETTA|||||m|4
+00, Valley View FLT 1, TRIQ JOSEF KALLEYA, SWIEQI|x||5|Valley View FLT 1 TRIQ JOSEF KALLEYA|||||m|4
+00, Valley View Flt 2, TRIQ JOSEF KALLEYA, SWIEQI|x||5|Valley View Flt 2 TRIQ JOSEF KALLEYA|||||m|4
+00, Villa De Rohan, TRIQ IL- KEFFA, SWIEQI|x||5|Villa De Rohan TRIQ IL- KEFFA|||||m|4
+17, Thistleben, Triq Habb Il-Qamh, Swieqi [Is-Swieqi]|x||5|Thistleben 17 TRIQ HABB IL-QAMH|||||m|4
+Torri Katur Apt 1, 28, Triq In- Nemes, Swieqi|x||5|Torri Katur Apt 1 28 TRIQ IN- NEMES|||||m|4
+Torri Katur, 2, Triq In- Nemes, Swieqi|x||5|Torri Katur 2 TRIQ IN- NEMES|||||m|4
+Wonderland, Apt 1, 0, Triq Il- Gizimin, Swieqi|x||5|Wonderland, Apt 1 TRIQ IL- GIZIMIN|||||m|4
+Wonderland, Apt 1, 00, Triq Josef Kalleya, Swieqi|x||5|Wonderland, Apt 1 TRIQ JOSEF KALLEYA|||||m|4
+Wonderland, Apt 2, 00, Triq Josef Kalleya, Swieqi|x||5|Wonderland, Apt 2 TRIQ JOSEF KALLEYA|||||m|4
+Wonderland, Apt 3, 0, Triq Il- Gizimin, Swieqi|x||5|Wonderland, Apt 3 TRIQ IL- GIZIMIN|||||m|4
+-1, Brewmaster Residence Flat 6, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||4|Brewmaster Residence Flat 6 -1 TRIQ SANT'ANDRIJA|||||m|4
+0, Miranda, Apartment 1, TRIQ L- ILQUGH, SWIEQI|x||4|Miranda, Apartment 1 TRIQ L- ILQUGH|||||m|4
+00, Miranda 50/2, TRIQ L- ILQUGH, SWIEQI|x||4|Miranda 50/2 TRIQ L- ILQUGH|||||m|4
+00, Valley View Flt 4, TRIQ IL- GIZIMIN, SWIEQI|x||4|Valley View Flt 4 TRIQ IL- GIZIMIN|||||m|4
+00, Villa Angelina, TRIQ IL- BARMIL, SWIEQI|x||4|Villa Angelina TRIQ IL- BARMIL|||||m|4
+00, Villa Giovanni, TRIQ L- ISKUD, SWIEQI|x||4|Villa Giovanni TRIQ L- ISKUD|||||m|4
+000, Valley View Flt 3, TRIQ IL- GIZIMIN, SWIEQI|x||4|Valley View Flt 3 TRIQ IL- GIZIMIN|||||m|4
+109, Triq Il- Ghajn, Swieqi|x||4|109 Triq Il- Ghajn|||||m|4
+128, Triq It- Tiben, Swieqi|x||4|128 Triq It- Tiben|||||m|4
+134, The Wings, Block K, Mais 1, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||4|The Wings, Block K, Mais 1 134 TRIQ IL- QASAM|||||m|4
+171, Mon Delice, TRIQ IL- QANTAR, SWIEQI|x||4|Mon Delice 171 TRIQ IL- QANTAR|||||m|4
+20, Bryds, TRIQ IL- BRAMEL, SWIEQI|x||4|Bryds 20 TRIQ IL- BRAMEL|||||m|4
+200, Flat 4, TRIQ IS- SWIEQI, SWIEQI|x||4|Flat 4 200 TRIQ IS- SWIEQI|||||m|4
+24, Villa Foca, FUQ IL- GONNA, SWIEQI|x||4|Villa Foca 24 FUQ IL- GONNA|||||m|4
+36, Teresa, TRIQ IL- FAXXINA, SWIEQI|x||4|Teresa 36 TRIQ IL- FAXXINA|||||m|4
+4, Segoville, TRIQ IL- LIEBRU, SWIEQI|x||4|Segoville 4 TRIQ IL- LIEBRU|||||m|4
+43, Flat 3, TRIQ IT- TIBEN, SWIEQI|x||4|Flat 3 43 TRIQ IT- TIBEN|SWQ 3037||||m|4
+49, Stonehenge, TRIQ IL- WASLIET, SWIEQI|x||4|Stonehenge 49 TRIQ IL- WASLIET|||||m|4
+5, Joan, TRIQ IL- MARBAT, SWIEQI|x||4|Joan 5 TRIQ IL- MARBAT|||||m|4
+6, Villa Delphi, TRIQ IL- QASAM, SWIEQI|x||4|Villa Delphi 6 TRIQ IL- QASAM|||||m|4
+73, Coral Court flat 4, TRIQ IS- SIDRA, SWIEQI|x||4|Coral Court flat 4 73 TRIQ IS- SIDRA|||||m|4
+73, Coral court flat 2, TRIQ IS- SIDRA, SWIEQI|x||4|Coral court flat 2 73 TRIQ IS- SIDRA|||||m|4
+73, Coral court flat 3, TRIQ IS- SIDRA, SWIEQI|x||4|Coral court flat 3 73 TRIQ IS- SIDRA|||||m|4
+Brewmaster Residence Flat 5, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||4|Brewmaster Residence Flat 5 TRIQ SANT'ANDRIJA|||||m|4
+Dusk Flat 2, 138, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||4|Dusk Flat 2 138 TRIQ IL- QASAM|||||m|4
+Dusk, Flat 1, 138, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||4|Dusk, Flat 1 138 TRIQ IL- QASAM|||||m|4
+Dusk, Flat 3, 138, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||4|Dusk, Flat 3 138 TRIQ IL- QASAM|||||m|4
+Fatima, 75, Triq Il- Hemel, Swieqi [Is-Swieqi]|x||4|Fatima 75 Triq Il- Hemel|SWQ 3053||||m|4
+Flat 2, 72, Triq Is- Sirk, Swieqi|x||4|Flat 2 72 TRIQ IS- SIRK|SWQ 3215||||m|4
+Santa Marija, 107, Triq Il- Ghajn, Swieqi|x||4|Santa Marija 107 TRIQ IL- GHAJN|||||m|4
+Villa Tarka, Triq Sant'andrija, Swieqi|x||4|Villa Tarka TRIQ SANT'ANDRIJA|||||m|4
+Wonderland, Apt 2, 0, Triq Il- Gizimin, Swieqi|x||4|Wonderland, Apt 2 TRIQ IL- GIZIMIN|||||m|4
+.0, Vela Apts Blk A Apt 8, TRIQ TA' L- IBRAG, SWIEQI|x||3|Vela Apts Blk A Apt 8 .0 TRIQ TA' L- IBRAG|||||m|4
+0, 153/2 Richmond Crt, TRIQ IL- QASAM, SWIEQI|x||3|153/2 Richmond Crt TRIQ IL- QASAM|||||m|4
+0, 16/18 Bayside A Apt 2, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 2 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 3, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 3 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 4, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 4 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 5, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 5 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 6, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 6 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 7, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 7 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 8, TRIQ IS- SWIEQI, SWIEQI|x||3|16/18 Bayside A Apt 8 TRIQ IS- SWIEQI|||||m|4
+0, Apt 501 High Grove, TRIQ IL- KWARTA, SWIEQI|x||3|Apt 501 High Grove TRIQ IL- KWARTA|SWQ2045||||m|4
+0, BL D Apartment 4, Ta Marija Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|BL D Apartment 4, Ta Marija Mansions TRIQ IL- QANTAR|SWQ2221||||m|4
+0, BLK D Penthouse 10, Ta Marija Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|BLK D Penthouse 10, Ta Marija Mansions TRIQ IL- QANTAR|SWQ2221||||m|4
+0, Blk 11 Flat 3 Verde Mare Apts, TRIQ IL- WIZNA, SWIEQI|x||3|Blk 11 Flat 3 Verde Mare Apts TRIQ IL- WIZNA|SWQ 2303||||m|4
+0, Blk A Apt 1 Vela Apts, TRIQ TA' L- IBRAG, SWIEQI|x||3|Blk A Apt 1 Vela Apts TRIQ TA' L- IBRAG|||||m|4
+0, Blk A Apt 2 La Vela No 34 A, TRIQ TA' L- IBRAG, SWIEQI|x||3|Blk A Apt 2 La Vela No 34 A TRIQ TA' L- IBRAG|||||m|4
+0, Blk A Apt 3 Vela Apts, TRIQ TA' L- IBRAG, SWIEQI|x||3|Blk A Apt 3 Vela Apts TRIQ TA' L- IBRAG|||||m|4
+0, Blk A Apt 4 Vela Apts, TRIQ TA' L- IBRAG, SWIEQI|x||3|Blk A Apt 4 Vela Apts TRIQ TA' L- IBRAG|||||m|4
+0, Blk A Apt 5 Vela Apts, TRIQ TA' L- IBRAG, SWIEQI|x||3|Blk A Apt 5 Vela Apts TRIQ TA' L- IBRAG|||||m|4
+0, Blk A Apt 6 Ta Maria Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|Blk A Apt 6 Ta Maria Mansions TRIQ IL- QANTAR|||||m|4
+0, Blk A Apt 8 Ta Maria Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|Blk A Apt 8 Ta Maria Mansions TRIQ IL- QANTAR|||||m|4
+0, Blk D Apartment 6, Ta Marija Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|Blk D Apartment 6, Ta Marija Mansions TRIQ IL- QANTAR|SWQ2221||||m|4
+0, Blk D Maisonette 2, Ta Marija Mansions, TRIQ IL- QANTAR, SWIEQI|x||3|Blk D Maisonette 2, Ta Marija Mansions TRIQ IL- QANTAR|SWQ2221||||m|4
+0, Bursley Terrace Apartment 8 Tr, TRIQ L- GHAMAD, SWIEQI|x||3|Bursley Terrace Apartment 8 Tr TRIQ L- GHAMAD|SWQ 3462||||m|4
+0, Bursley Terrace Apt 2, TRIQ L- GHAMAD, SWIEQI|x||3|Bursley Terrace Apt 2 TRIQ L- GHAMAD|||||m|4
+0, Bursley Terrace Apt 5, TRIQ L- GHAMAD, SWIEQI|x||3|Bursley Terrace Apt 5 TRIQ L- GHAMAD|||||m|4
+0, Crimson Court Blk A Mais 1, TRIQ IL- MOLLETTA, SWIEQI|x||3|Crimson Court Blk A Mais 1 TRIQ IL- MOLLETTA|||||m|4
+0, Dove Valley, TRIQ VILLA ROSA, SWIEQI|x||3|Dove Valley TRIQ VILLA ROSA|||||m|4
+0, Emerald Court Penthouse, TRIQ IL- QATTA, SWIEQI|x||3|Emerald Court Penthouse TRIQ IL- QATTA|||||m|4
+0, Fair Water Homes Flat 6, TRIQ IL- GHAJN, SWIEQI|x||3|Fair Water Homes Flat 6 TRIQ IL- GHAJN|SWQ 3123||||m|4
+0, G1 Creekville, TRIQ IL- PASSIFLORA, SWIEQI|x||3|G1 Creekville TRIQ IL- PASSIFLORA|||||m|4
+0, Goa, TRIQ IL- HABBA, SWIEQI|x||3|Goa TRIQ IL- HABBA|||||m|4
+0, M11 Swieqi Residential Complex, TRIQ IL- QATTA, SWIEQI|x||3|M11 Swieqi Residential Complex TRIQ IL- QATTA|||||m|4
+0, Maisonette 1, Ta' Marija Mansions Block D, TRIQ IL- QANTAR, SWIEQI|x||3|Maisonette 1, Ta' Marija Mansions Block D TRIQ IL- QANTAR|SWQ 2221||||m|4
+0, Maurin Apts Flat 2, TRIQ IS- SIDRA, SWIEQI|x||3|Maurin Apts Flat 2 TRIQ IS- SIDRA|||||m|4
+0, Mayfair Apt 1, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Apt 1 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 4, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Apt 4 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 6, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Apt 6 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 7, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Apt 7 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 9, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Apt 9 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Flat 3, TRIQ IT- TIBEN, SWIEQI|x||3|Mayfair Flat 3 TRIQ IT- TIBEN|||||m|4
+0, Morning Glory, TRIQ JOSEF KALLEYA, SWIEQI|x||3|Morning Glory TRIQ JOSEF KALLEYA|||||m|4
+0, Ta Maria Mansions Blk C Apt 3, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Maria Mansions Blk C Apt 3 TRIQ IL- QANTAR|||||m|4
+0, Ta Maria Mansions Blk C Apt 4, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Maria Mansions Blk C Apt 4 TRIQ IL- QANTAR|||||m|4
+0, Ta Maria Mansions Blk C Apt 5, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Maria Mansions Blk C Apt 5 TRIQ IL- QANTAR|||||m|4
+0, Ta Maria Mansions Blk C Apt 7, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Maria Mansions Blk C Apt 7 TRIQ IL- QANTAR|||||m|4
+0, Ta Maria Mansions Blk C Apt 8, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Maria Mansions Blk C Apt 8 TRIQ IL- QANTAR|||||m|4
+0, Ta Marija Mansions Apt 1, TRIQ IL- QANTAR, SWIEQI|x||3|Ta Marija Mansions Apt 1 TRIQ IL- QANTAR|||||m|4
+0, The Forum Residence Flat 14 Blk F, TRIQ TA' GOKONDU, SWIEQI|x||3|The Forum Residence Flat 14 Blk F TRIQ TA' GOKONDU|||||m|4
+0, The Forum Residence Flat 16 Blk F, TRIQ TA' GOKONDU, SWIEQI|x||3|The Forum Residence Flat 16 Blk F TRIQ TA' GOKONDU|||||m|4
+0, The Forum Residences Blk H Flat 11, TRIQ L- UQIJA, SWIEQI|x||3|The Forum Residences Blk H Flat 11 TRIQ L- UQIJA|||||m|4
+0, Urban Front Maisonette 1B, TREJQA ALBERT M. CASSOLA, SWIEQI|x||3|Urban Front Maisonette 1B TREJQA ALBERT M. CASSOLA|SWQ2633||||m|4
+0, Vela Apts Blk A Apt 6, TRIQ TA' L- IBRAG, SWIEQI|x||3|Vela Apts Blk A Apt 6 TRIQ TA' L- IBRAG|||||m|4
+0, Vela Apts Blk A Apt 7, TRIQ TA' L- IBRAG, SWIEQI|x||3|Vela Apts Blk A Apt 7 TRIQ TA' L- IBRAG|||||m|4
+0, Verdemare Apt 4, TRIQ IL- WIZNA, SWIEQI|x||3|Verdemare Apt 4 TRIQ IL- WIZNA|||||m|4
+0, Verdemare Apt 5, TRIQ IL- WIZNA, SWIEQI|x||3|Verdemare Apt 5 TRIQ IL- WIZNA|||||m|4
+0, Verdemare Apt 6, TRIQ IL- WIZNA, SWIEQI|x||3|Verdemare Apt 6 TRIQ IL- WIZNA|||||m|4
+0, Waterlily Apt 1, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 1 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 10, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 10 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 2, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 2 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 3, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 3 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 5, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 5 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 7, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 7 TRIQ TA' L- GHOQOD|||||m|4
+0, Waterlily Apt 9, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Waterlily Apt 9 TRIQ TA' L- GHOQOD|||||m|4
+00, 16/18  Tamarisk Flat 2, TRIQ IS- SIDRA, SWIEQI|x||3|16/18  Tamarisk Flat 2 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Flat 1, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Flat 1 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Flat 3, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Flat 3 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Flat 4, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Flat 4 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Maisonette 1, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Maisonette 1 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Maisonette 2, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Maisonette 2 TRIQ IS- SIDRA|||||m|4
+00, 16/18 Tamarisk Penthouse, TRIQ IS- SIDRA, SWIEQI|x||3|16/18 Tamarisk Penthouse TRIQ IS- SIDRA|||||m|4
+00, Apartment 1 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 1 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 1 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 1 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 2 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 2 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 2 Elsem residence, TRIQ IL- GHAJN, SWIEQI|x||3|Apartment 2 Elsem residence TRIQ IL- GHAJN|||||m|4
+00, Apartment 3 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 3 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 4 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 4 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 5 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 5 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Apartment 6 Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Apartment 6 Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Astolat Mansions Unit A Maisonette Block A, TRIQ IL- QATTA, SWIEQI|x||3|Astolat Mansions Unit A Maisonette Block A TRIQ IL- QATTA|||||m|4
+00, Compass Point Apartment S 14, TRIQ IL- KEFFA, SWIEQI|x||3|Compass Point Apartment S 14 TRIQ IL- KEFFA|||||m|4
+00, Eljem Residence Flt 10, TRIQ IL- GHAJN, SWIEQI|x||3|Eljem Residence Flt 10 TRIQ IL- GHAJN|||||m|4
+00, Rubelitte, TRIQ IL- QATTA, SWIEQI|x||3|Rubelitte TRIQ IL- QATTA|||||m|4
+00, Skylark Apartments, Apt 1, TRIQ IS- SWIEQI, SWIEQI|x||3|Skylark Apartments, Apt 1 TRIQ IS- SWIEQI|||||m|4
+00, Skylark Apartments, Apt 3, TRIQ IS- SWIEQI, SWIEQI|x||3|Skylark Apartments, Apt 3 TRIQ IS- SWIEQI|||||m|4
+00, Springfield Court Apt 1, TRIQ IL- WIZNA, SWIEQI|x||3|Springfield Court Apt 1 TRIQ IL- WIZNA|||||m|4
+00, Springfield Court Apt 2, TRIQ IL- WIZNA, SWIEQI|x||3|Springfield Court Apt 2 TRIQ IL- WIZNA|||||m|4
+00, Ta' Marija Mansions, Block B, Apt 5, TRIQ IL- QANTAR, SWIEQI|x||3|Ta' Marija Mansions, Block B, Apt 5 TRIQ IL- QANTAR|||||m|4
+00, Ta' Marija Mansions, Block B, Apt 7, TRIQ IL- QANTAR, SWIEQI|x||3|Ta' Marija Mansions, Block B, Apt 7 TRIQ IL- QANTAR|||||m|4
+00, Ta' Marija Mansions, block B, Apt 3, TRIQ IL- QANTAR, SWIEQI|x||3|Ta' Marija Mansions, block B, Apt 3 TRIQ IL- QANTAR|||||m|4
+00, Ta' Marija, Block B, Apt 1, TRIQ IL- QANTAR, SWIEQI|x||3|Ta' Marija, Block B, Apt 1 TRIQ IL- QANTAR|||||m|4
+00, The Forum Residences Block C , Penthouse 113, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||3|The Forum Residences Block C , Penthouse 113 TRIQ SANT'ANDRIJA|||||m|4
+00, The Forum, Penthouse D13, TRIQ IR-RAMPILA, SWIEQI|x||3|The Forum, Penthouse D13 TRIQ IR-RAMPILA|||||m|4
+00, The Helm Flat 3a, TRIQ IL- HEMEL, SWIEQI|x||3|The Helm Flat 3a TRIQ IL- HEMEL|||||m|4
+00, The Helm Flat 5B, TRIQ IL- HEMEL, SWIEQI|x||3|The Helm Flat 5B TRIQ IL- HEMEL|||||m|4
+00, The Helm, Block A, Flat 4, TRIQ IL- HEMEL, SWIEQI|x||3|The Helm, Block A, Flat 4 TRIQ IL- HEMEL|||||m|4
+00, Tulip 5, TRIQ L- IMGHAZEL, SWIEQI|x||3|Tulip 5 TRIQ L- IMGHAZEL|||||m|4
+00, Unit B Maisonette Block A Astolat Mansions, TRIQ IL- QATTA, SWIEQI|x||3|Unit B Maisonette Block A Astolat Mansions TRIQ IL- QATTA|||||m|4
+00, Valleyside Apts, Maisonette 1, TRIQ IL- GIEBJA, SWIEQI|x||3|Valleyside Apts, Maisonette 1 TRIQ IL- GIEBJA|SWQ3505||||m|4
+00, Victoria Place Flat 2, TRIQ IL- MEZZA, SWIEQI|x||3|Victoria Place Flat 2 TRIQ IL- MEZZA|||||m|4
+00, Victoria Place Flat 3, TRIQ IL- MEZZA, SWIEQI|x||3|Victoria Place Flat 3 TRIQ IL- MEZZA|||||m|4
+00, Victoria Place Flat 4, TRIQ IL- MEZZA, SWIEQI|x||3|Victoria Place Flat 4 TRIQ IL- MEZZA|||||m|4
+1, Springfield Court, Apt 3, Triq Il- Wizna, Swieqi [Is-Swieqi]|x||3|Springfield Court, Apt 3 1 TRIQ IL- WIZNA|||||m|4
+101, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||3|Apt 2 101 TRIQ IL- KTAJJEN|||||m|4
+105, Taylor Court, Flat 2, TRIQ L- UQIJA, SWIEQI|x||3|Taylor Court, Flat 2 105 TRIQ L- UQIJA|SWQ2333||||m|4
+108, Limestone Court Flat 4, TRIQ IS- SIRK, SWIEQI|x||3|Limestone Court Flat 4 108 TRIQ IS- SIRK|SWQ 3211||||m|4
+114, Pinewood court, TRIQ IS- SIRK, SWIEQI|x||3|Pinewood court 114 TRIQ IS- SIRK|||||m|4
+114, Tulip, TRIQ IL- HEMEL, SWIEQI|x||3|Tulip 114 TRIQ IL- HEMEL|||||m|4
+115, Apt 1, TRIQ IS- SIDRA, SWIEQI|x||3|Apt 1 115 TRIQ IS- SIDRA|||||m|4
+115, Apt 2, TRIQ IS- SIDRA, SWIEQI|x||3|Apt 2 115 TRIQ IS- SIDRA|||||m|4
+115, Apt 3, TRIQ IS- SIDRA, SWIEQI|x||3|Apt 3 115 TRIQ IS- SIDRA|||||m|4
+115, Apt 4, TRIQ IS- SIDRA, SWIEQI|x||3|Apt 4 115 TRIQ IS- SIDRA|||||m|4
+12, Misty Flat 4, TRIQ IX- XIBER, SWIEQI|x||3|Misty Flat 4 12 TRIQ IX- XIBER|SWQ 2456||||m|4
+120, Wind Gates Flat 1, TRIQ IL- GIEBJA, SWIEQI|x||3|Wind Gates Flat 1 120 TRIQ IL- GIEBJA|SWQ 3505||||m|4
+122, Flat 2, TRIQ IS- SIDRA, SWIEQI|x||3|Flat 2 122 TRIQ IS- SIDRA|||||m|4
+128/A, The Wings, Block J, Apt 3, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 3 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 4, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 4 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 5, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 5 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 6, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 6 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 7, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 7 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 8, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|128/A, The Wings, Block J, Apt 8 TRIQ IL- QASAM|||||m|4
+13, Flat 1, Aria, TRIQ IL- WASLIET, SWIEQI|x||3|Flat 1, Aria 13 TRIQ IL- WASLIET|SWQ 3113||||m|4
+133, Apt 1, TRIQ IS- SWIEQI, SWIEQI|x||3|Apt 1 133 TRIQ IS- SWIEQI|||||m|4
+134, The Wings, Block K, Apt 3, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 3 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 4, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 4 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 5, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 5 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 6, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 6 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 7, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 7 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 8, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Apt 8 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Mais 2, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block K, Mais 2 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block L, Apt 1, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block L, Apt 1 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block L, Apt 2, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block L, Apt 2 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block L, Apt 3, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|The Wings, Block L, Apt 3 134 TRIQ IL- QASAM|||||m|4
+15, Flat 1 , Heven Court, TRIQ IL- MOLLETTA, SWIEQI|x||3|Flat 1 , Heven Court 15 TRIQ IL- MOLLETTA|||||m|4
+17, Jade Apt 4, TRIQ IL- GOGI, SWIEQI|x||3|Jade Apt 4 17 TRIQ IL- GOGI|||||m|4
+17, Jade Apt 6, TRIQ IL- GOGI, SWIEQI|x||3|Jade Apt 6 17 TRIQ IL- GOGI|||||m|4
+17, Jade Apt 8, TRIQ IL- GOGI, SWIEQI|x||3|Jade Apt 8 17 TRIQ IL- GOGI|||||m|4
+17, Palazzo Serra Apt 1, Triq F. Vidal, Swieqi [Is-Swieqi]|x||3|Palazzo Serra Apt 1 17 TRIQ F. VIDAL|||||m|4
+19, Spring Vale, TRIQ WIED MEJXU, SWIEQI|x||3|Spring Vale 19 TRIQ WIED MEJXU|||||m|4
+199, Melita, No. 8, TRIQ IS- SWIEQI, SWIEQI|x||3|Melita, No. 8 199 TRIQ IS- SWIEQI|swq3417||||m|4
+2, Elysium, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Elysium 2 TRIQ TA' L- GHOQOD|||||m|4
+2, Valleyside,, TRIQ IL- GIEBJA, SWIEQI|x||3|Valleyside, 2 TRIQ IL- GIEBJA|SWQ 3505||||m|4
+21, Elsem Residence Apt 1, TRIQ IL- GHAJN, SWIEQI|x||3|Elsem Residence Apt 1 21 TRIQ IL- GHAJN|||||m|4
+23, Casa Birricchino, TRIQ IL- GEJZA, SWIEQI|x||3|Casa Birricchino 23 TRIQ IL- GEJZA|SWQ 3222||||m|4
+23, High Grove apartments, Flat 104, TRIQ IL- MEZZA, SWIEQI|x||3|High Grove apartments, Flat 104 23 TRIQ IL- MEZZA|||||m|4
+235, Paradise, Apt 1, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Paradise, Apt 1 235 TRIQ IS- SWIEQI|||||m|4
+235, Paradise, Apt 2, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Paradise, Apt 2 235 TRIQ IS- SWIEQI|||||m|4
+235, Paradise, Apt 3, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Paradise, Apt 3 235 TRIQ IS- SWIEQI|||||m|4
+235, Paradise, Apt 4, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Paradise, Apt 4 235 TRIQ IS- SWIEQI|||||m|4
+24, Joelda, TRIQ IN- NEMES, SWIEQI|x||3|Joelda 24 TRIQ IN- NEMES|||||m|4
+27, Gardenville, TRIQ TA' L- GHOQOD, SWIEQI|x||3|Gardenville 27 TRIQ TA' L- GHOQOD|||||m|4
+28, Triq Il- Qatta, Swieqi|x||3|28 Triq Il- Qatta|||||m|4
+34, The Forum Block H, Flat 12, TRIQ L- UQIJA, SWIEQI|x||3|The Forum Block H, Flat 12 34 TRIQ L- UQIJA|SWQ 2334||||m|4
+35, Interno Place, Mais 1, TRIQ L- ISPIERA, SWIEQI|x||3|Interno Place, Mais 1 35 TRIQ L- ISPIERA|||||m|4
+35, Marquis Suites, Apt 2, Triq Il- Gogi, Swieqi|x||3|35, Marquis Suites, Apt 2 TRIQ IL- GOGI|||||m|4
+37, Anfield, Flat 1, TRIQ V. MENVILLE, SWIEQI|x||3|Anfield, Flat 1 37 TRIQ V. MENVILLE|||||m|4
+39, 39C SWIEQI RESIDENTIAL COMPLEX, Mais 15, TRIQ IL- QASAM, SWIEQI|x||3|39C SWIEQI RESIDENTIAL COMPLEX, Mais 15 39 TRIQ IL- QASAM|SWQ 3025||||m|4
+4, Wakefield, Flat 2, Triq V. Menville, Swieqi|x||3|4, Wakefield, Flat 2 TRIQ V. MENVILLE|||||m|4
+4, Wakefield, Flat 3, Triq V. Menville, Swieqi|x||3|4, Wakefield, Flat 3 TRIQ V. MENVILLE|||||m|4
+40, Mirage, Flat 2, TRIQ IL- MODD, SWIEQI|x||3|Mirage, Flat 2 40 TRIQ IL- MODD|||||m|4
+41, Skyfall, Apt 9, Triq Il- Ktajjen, Swieqi|x||3|41, Skyfall, Apt 9 TRIQ IL- KTAJJEN|||||m|4
+41A Dorville, Triq Il- Hemel, Swieqi|x||3|41A Dorville TRIQ IL- HEMEL|||||m|4
+42, Emerald Court Apt 2, TRIQ IL- QATTA, SWIEQI|x||3|Emerald Court Apt 2 42 TRIQ IL- QATTA|||||m|4
+42, Emerald Court Apt 3, TRIQ IL- QATTA, SWIEQI|x||3|Emerald Court Apt 3 42 TRIQ IL- QATTA|||||m|4
+42, Emerald Court Apt. 1, TRIQ IL- QATTA, SWIEQI|x||3|Emerald Court Apt. 1 42 TRIQ IL- QATTA|||||m|4
+48, Vanessa Crt Flat 3, TRIQ IL- GEJZA, SWIEQI|x||3|Vanessa Crt Flat 3 48 TRIQ IL- GEJZA|||||m|4
+5, Ivory Coast, Mais 1, TRIQ SANT'ANDRIJA, SWIEQI|x||3|Ivory Coast, Mais 1 5 TRIQ SANT'ANDRIJA|||||m|4
+50, Miranda Fl 4, TRIQ L- ILQUGH, SWIEQI|x||3|Miranda Fl 4 50 TRIQ L- ILQUGH|SWQ 3422||||m|4
+502, HighGrove, TRIQ IL- KWARTA, SWIEQI|x||3|HighGrove 502 TRIQ IL- KWARTA|SWQ2045||||m|4
+701, High Grove, TRIQ IL- KWARTA, SWIEQI|x||3|High Grove 701 TRIQ IL- KWARTA|||||m|4
+73, Maisonette Oplolite, TRIQ IS- SIDRA, SWIEQI|x||3|Maisonette Oplolite 73 TRIQ IS- SIDRA|||||m|4
+76, Rustica Apt 2, Triq Is- Siegh, Swieqi|x||3|Rustica Apt 2 76 Triq Is- Siegh|SWQ 2402||||m|4
+76, Triq Ir- Ratal, Swieqi|x||3|76 Triq Ir- Ratal|swq2312||||m|4
+8, Luxe Suites Residence 4, Triq Il- Qasam, Swieqi|x||3|Luxe Suites Residence 4 8 Triq Il- Qasam|||||m|4
+80, Ortigia Apt 2, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 2 80 FUQ IL- GONNA|SWQ 3526||||m|4
+80, Ortigia Apt 3, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 3 80 FUQ IL- GONNA|SWQ 3526||||m|4
+80, Ortigia Apt 4, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 4 80 FUQ IL- GONNA|SWQ 3526||||m|4
+80, Ortigia Apt 5, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 5 80 FUQ IL- GONNA|SWQ 3526||||m|4
+80, Ortigia Apt 6, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 6 80 FUQ IL- GONNA|SWQ 3526||||m|4
+80, Ortigia Apt 7, FUQ IL- GONNA, SWIEQI|x||3|Ortigia Apt 7 80 FUQ IL- GONNA|SWQ 3526||||m|4
+Alice Springs Maisonette, Mais, 19, Triq Il- Ghajn, Swieqi|x||3|Alice Springs Maisonette, Mais 19 TRIQ IL- GHAJN|||||m|4
+Alice Springs, Apt 1, 19, Triq Il- Ghajn, Swieqi|x||3|Alice Springs, Apt 1 19 TRIQ IL- GHAJN|||||m|4
+Alice Springs, Apt 2, 19, Triq Il- Ghajn, Swieqi|x||3|Alice Springs, Apt 2 19 TRIQ IL- GHAJN|||||m|4
+Alice Springs, Apt 3, 19, Triq Il- Ghajn, Swieqi|x||3|Alice Springs, Apt 3 19 TRIQ IL- GHAJN|||||m|4
+Amber Court Apt 1, 18, Triq Il- Keffa, Swieqi|x||3|Amber Court Apt 1 18 TRIQ IL- KEFFA|||||m|4
+Amber Court Apt 2, 18, Triq Il- Keffa, Swieqi|x||3|Amber Court Apt 2 18 TRIQ IL- KEFFA|||||m|4
+Apartment 1, 5, Triq Il- Gogi, Swieqi|x||3|Apartment 1 5 TRIQ IL- GOGI|SWQ3132||||m|4
+Avanti, Apt 1, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 1 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 2, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 2 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 3, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 3 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 4, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 4 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 5, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 5 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 6, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 6 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 7, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 7 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 8, Triq Il- Molletta, Swieqi|x||3|Avanti, Apt 8 TRIQ IL- MOLLETTA|||||m|4
+Brewmaster Residence Flat 1, Triq Sant'andrija, Swieqi|x||3|Brewmaster Residence Flat 1 TRIQ SANT'ANDRIJA|||||m|4
+Brewmaster Residence Flat 2, Triq Sant'andrija, Swieqi|x||3|Brewmaster Residence Flat 2 TRIQ SANT'ANDRIJA|||||m|4
+Brewmaster Residence Flat 3, Triq Sant'andrija, Swieqi|x||3|Brewmaster Residence Flat 3 TRIQ SANT'ANDRIJA|||||m|4
+Brewmaster Residence Flat 4, Triq Sant'andrija, Swieqi|x||3|Brewmaster Residence Flat 4 TRIQ SANT'ANDRIJA|||||m|4
+Brewmaster Residence Flat 7, 0, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||3|Brewmaster Residence Flat 7 TRIQ SANT'ANDRIJA|||||m|4
+Brewmaster Residence Flat 8, 0, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||3|Brewmaster Residence Flat 8 TRIQ SANT'ANDRIJA|||||m|4
+Carol Gables A, 00, Triq Josef Kalleya, Swieqi [Is-Swieqi]|x||3|Carol Gables A TRIQ JOSEF KALLEYA|||||m|4
+Carville, 116, Triq It- Tiben, Swieqi [Is-Swieqi]|x||3|Carville 116 TRIQ IT- TIBEN|||||m|4
+Cataleya, Block A, Apt 5, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cataleya, Block A, Apt 5 TRIQ S. CANNATACI|||||m|4
+Cataleya, Block A, Apt 6, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cataleya, Block A, Apt 6 TRIQ S. CANNATACI|||||m|4
+Cataleya, Block A, Apt 7, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cataleya, Block A, Apt 7 TRIQ S. CANNATACI|||||m|4
+Cataleya, Block A, Apt 8, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cataleya, Block A, Apt 8 TRIQ S. CANNATACI|||||m|4
+Cataleya, Block A, Apt 9, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cataleya, Block A, Apt 9 TRIQ S. CANNATACI|||||m|4
+Cateleya, Block A, Apt 10, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cateleya, Block A, Apt 10 TRIQ S. CANNATACI|||||m|4
+Cateleya, Block A, Apt 3, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cateleya, Block A, Apt 3 TRIQ S. CANNATACI|||||m|4
+Cateleya, Block A, Apt 4, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cateleya, Block A, Apt 4 TRIQ S. CANNATACI|||||m|4
+Cateleya, Block A, M1, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cateleya, Block A, M1 TRIQ S. CANNATACI|||||m|4
+Cateleya, Block A, M2, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cateleya, Block A, M2 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 10, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 10 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 3, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 3 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 4, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 4 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 5, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 5 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 6, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 6 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 7, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 7 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 8, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 8 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Apt 9, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Apt 9 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Maisonette 1, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Maisonette 1 TRIQ S. CANNATACI|||||m|4
+Cayden Blk C Maisonette 2, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Cayden Blk C Maisonette 2 TRIQ S. CANNATACI|||||m|4
+De Mais, 217, Triq Ta' L- Ibrag, Swieqi [Is-Swieqi]|x||3|De Mais 217 TRIQ TA' L- IBRAG|||||m|4
+Eljem Residence, 5, Triq Il- Ghajn, Swieqi|x||3|Eljem Residence 5 TRIQ IL- GHAJN|||||m|4
+Fair Water Homes Flat 5, 0, Triq Il- Ghajn, Swieqi|x||3|Fair Water Homes Flat 5 TRIQ IL- GHAJN|||||m|4
+Flat 1, 42, Triq C. Tridenti, Swieqi|x||3|Flat 1 42 TRIQ C. TRIDENTI|||||m|4
+Garden Place, Flat 4, 194, Triq Is- Swieqi, Swieqi|x||3|Garden Place, Flat 4 194 TRIQ IS- SWIEQI|SWQ 3416||||m|4
+High Grove Blk 400 Flat 407, 0, Triq Il- Kwarta, Swieqi|x||3|High Grove Blk 400 Flat 407 TRIQ IL- KWARTA|||||m|4
+Ivy Mansion, Flat 5, Triq L- Imghazel, Swieqi|x||3|Ivy Mansion, Flat 5 TRIQ L- IMGHAZEL|||||m|4
+L-Arcadia, 20, Triq In- Nemes, Swieqi|x||3|L-Arcadia 20 TRIQ IN- NEMES|||||m|4
+Laura Block B, Apt 6, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura Block B, Apt 6 TRIQ S. CANNATACI|||||m|4
+Laura Block B, Apt 7, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura Block B, Apt 7 TRIQ S. CANNATACI|||||m|4
+Laura Block B, Apt 8, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura Block B, Apt 8 TRIQ S. CANNATACI|||||m|4
+Laura Block B, M1, Triq S. Cannataci, Swieqi|x||3|Laura Block B, M1 TRIQ S. CANNATACI|||||m|4
+Laura Block B, Ph 9 , Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura Block B, PH 9 TRIQ S. CANNATACI|||||m|4
+Laura, Block B, Apt 3, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura, Block B, Apt 3 TRIQ S. CANNATACI|||||m|4
+Laura, Block B, Apt 4, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura, Block B, Apt 4 TRIQ S. CANNATACI|||||m|4
+Laura, Block B, Apt 5, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura, Block B, Apt 5 TRIQ S. CANNATACI|||||m|4
+Laura, Block B, M2, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|Laura, Block B, M2 TRIQ S. CANNATACI|||||m|4
+Mayfair Maisonette 1, 59, Triq It- Tiben, Swieqi|x||3|Mayfair Maisonette 1 59 TRIQ IT- TIBEN|||||m|4
+Melita, Apt 4, 199, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Melita, Apt 4 199 TRIQ IS- SWIEQI|||||m|4
+New Aurora, 2, Triq S. Cannataci, Swieqi|x||3|New Aurora 2 TRIQ S. CANNATACI|SWQ 2283||||m|4
+Parkside Building, Apt 7, Triq S. Cannataci, Swieqi|x||3|Parkside Building, Apt 7 TRIQ S. CANNATACI|||||m|4
+Queensgate Flat 1, 26, Triq Il- Qasam, Swieqi|x||3|Queensgate Flat 1 26 TRIQ IL- QASAM|SWQ 3020||||m|4
+Richmond Court Apt.2, 153, Triq Il- Qasam, Swieqi|x||3|Richmond Court Apt.2 153 TRIQ IL- QASAM|||||m|4
+San Andrea Crt C/7, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||3|San Andrea Crt C/7 TRIQ SANT'ANDRIJA|||||m|4
+Sandalwood, 116, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||3|Sandalwood 116 TRIQ IS- SWIEQI|SWQ 3412||||m|4
+Solana Court, Flt 7, 43, Triq Is- Sirk, Swieqi|x||3|Solana Court, Flt 7 43 TRIQ IS- SIRK|||||m|4
+Sydney Flat 2, 72, Triq Ir- Ratal, Swieqi|x||3|Sydney flat 2 72 TRIQ IR- RATAL|||||m|4
+Ta Marija Mansions Flat 3 Blk D, 0, Triq Il- Qantar, Swieqi|x||3|Ta Marija Mansions Flat 3 Blk D TRIQ IL- QANTAR|||||m|4
+Ta' Marija Mansions, Block B, Apt 2, 00, Triq Il- Qantar, Swieqi [Is-Swieqi]|x||3|Ta' Marija Mansions, Block B, Apt 2 TRIQ IL- QANTAR|||||m|4
+The Carobs, Apt 2, Triq Il- Giebja, Swieqi|x||3|The Carobs, Apt 2 TRIQ IL- GIEBJA|||||m|4
+The Forum Residence Flat 13 Blk F, 0, Triq Ta' Gokondu, Swieqi|x||3|The Forum Residence Flat 13 Blk F TRIQ TA' GOKONDU|||||m|4
+The Vineyard, 27, Triq Is- Swieqi, Swieqi|x||3|The Vineyard 27 TRIQ IS- SWIEQI|||||m|4
+The Wings, Block D, D1 , Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D1 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D2, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D2 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D3, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D3 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D4, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D4 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D5, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D5 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D6, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D6 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D7, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D7 TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D8, Triq S. Cannataci, Swieqi|x||3|The Wings, Block D, D8 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 1, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 1 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 11, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 11 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 12, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 12 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 14, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 14 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 3, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 3 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 4, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 4 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 5, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 5 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 6, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 6 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 8, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||3|The Wings, Block E, Apt 8 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 9, Triq S. Cannataci, Swieqi|x||3|The Wings, Block E, Apt 9 TRIQ S. CANNATACI|||||m|4
+Thea Apt, 114, Triq Il- Mizura, Swieqi|x||3|Thea Apt 114 TRIQ IL- MIZURA|||||m|4
+Valley Side, Apt 8, Triq Il- Giebja, Swieqi [Is-Swieqi]|x||3|Valley Side, Apt 8 TRIQ IL- GIEBJA|||||m|4
+Valley View Court Flat 2, 154, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||3|Valley View Court Flat 2 154 TRIQ IL- QASAM|||||m|4
+Valley Villa, Triq Il- Gizi, Swieqi|x||3|Valley Villa TRIQ IL- GIZI|||||m|4
+Windgates, Flat 3, Triq Il- Giebja, Swieqi|x||3|Windgates, Flat 3 TRIQ IL- GIEBJA|||||m|4
+0, 16/18 Bayside A Apt 1, TRIQ IS- SWIEQI, SWIEQI|x||2|16/18 Bayside A Apt 1 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 10, TRIQ IS- SWIEQI, SWIEQI|x||2|16/18 Bayside A Apt 10 TRIQ IS- SWIEQI|||||m|4
+0, 16/18 Bayside A Apt 9, TRIQ IS- SWIEQI, SWIEQI|x||2|16/18 Bayside A Apt 9 TRIQ IS- SWIEQI|||||m|4
+0, Block 2, Piazza Navona  Apt 2, TRIQ TA' L- IBRAG, SWIEQI|x||2|Block 2, Piazza Navona  Apt 2 TRIQ TA' L- IBRAG|SWQ2031||||m|4
+0, Compass Point South BLK FL S13, TREJQA ALBERT M. CASSOLA, SWIEQI|x||2|Compass Point South BLK FL S13 TREJQA ALBERT M. CASSOLA|||||m|4
+0, Crimson Court Blk B Penthouse 5, TRIQ IL- MOLLETTA, SWIEQI|x||2|Crimson Court Blk B Penthouse 5 TRIQ IL- MOLLETTA|||||m|4
+0, Flat 1, Parkside, TRIQ S. CANNATACI, SWIEQI|x||2|Flat 1, Parkside TRIQ S. CANNATACI|SWQ 2283||||m|4
+0, Flat 4B, Maritno, TRIQ IS- SWIEQI, SWIEQI|x||2|Flat 4B, Maritno TRIQ IS- SWIEQI|||||m|4
+0, Martino, Flat 4A, TRIQ IS- SWIEQI, SWIEQI|x||2|Martino, Flat 4A TRIQ IS- SWIEQI|||||m|4
+0, Mattei Court Maisonette 1A, TRIQ IS- SIDRA, SWIEQI|x||2|Mattei Court Maisonette 1A TRIQ IS- SIDRA|SWQ 3159||||m|4
+0, Mayfair Maisonette 2, TRIQ IT- TIBEN, SWIEQI|x||2|Mayfair Maisonette 2 TRIQ IT- TIBEN|||||m|4
+0, Mayfair P/H 1, TRIQ IT- TIBEN, SWIEQI|x||2|Mayfair P/H 1 TRIQ IT- TIBEN|||||m|4
+0, Mayfair P/H 2, TRIQ IT- TIBEN, SWIEQI|x||2|Mayfair P/H 2 TRIQ IT- TIBEN|||||m|4
+0, Ortigia Apt 1, FUQ IL- GONNA, SWIEQI|x||2|Ortigia Apt 1 FUQ IL- GONNA|SWQ 3526||||m|4
+0, Skylark 2 Flat 1, TRIQ IS- SWIEQI, SWIEQI|x||2|Skylark 2 Flat 1 TRIQ IS- SWIEQI|||||m|4
+0, Skylark 2 Flat 2, TRIQ IS- SWIEQI, SWIEQI|x||2|Skylark 2 Flat 2 TRIQ IS- SWIEQI|||||m|4
+0, Skylark 2 Flat 3, TRIQ IS- SWIEQI, SWIEQI|x||2|Skylark 2 Flat 3 TRIQ IS- SWIEQI|||||m|4
+0, Spinola Court Apt 44, FUQ IL- GONNA, SWIEQI|x||2|Spinola Court Apt 44 FUQ IL- GONNA|SWQ 3525||||m|4
+0, Ta Maria Mansions Blk C Apt 10, TRIQ IL- QANTAR, SWIEQI|x||2|Ta Maria Mansions Blk C Apt 10 TRIQ IL- QANTAR|||||m|4
+0, The Forum Residences Blk H Flat 10, TRIQ L- UQIJA, SWIEQI|x||2|The Forum Residences Blk H Flat 10 TRIQ L- UQIJA|||||m|4
+0, Vela Apts Blk A Apt 10, TRIQ TA' L- IBRAG, SWIEQI|x||2|Vela Apts Blk A Apt 10 TRIQ TA' L- IBRAG|||||m|4
+00, Garden Place Apt 5, TRIQ IS- SWIEQI, SWIEQI|x||2|Garden Place Apt 5 TRIQ IS- SWIEQI|||||m|4
+00, Garden Place Apt 7, TRIQ IS- SWIEQI, SWIEQI|x||2|Garden Place Apt 7 TRIQ IS- SWIEQI|||||m|4
+00, The Seven FLT 18, TRIQ TA' L- IBRAG, SWIEQI|x||2|The Seven FLT 18 TRIQ TA' L- IBRAG|||||m|4
+00, Victoria Place Flat 1, TRIQ IL- MEZZA, SWIEQI|x||2|Victoria Place Flat 1 TRIQ IL- MEZZA|||||m|4
+00, Victoria Place Flat 5 Penthouse, TRIQ IL- MEZZA, SWIEQI|x||2|Victoria Place Flat 5 Penthouse TRIQ IL- MEZZA|||||m|4
+00, Villa Trieste Flat 1, FUQ IL- GONNA, SWIEQI|x||2|Villa Trieste Flat 1 FUQ IL- GONNA|||||m|4
+00, Waterlily, Apt 6, TRIQ TA' L- GHOQOD, SWIEQI|x||2|Waterlily, Apt 6 TRIQ TA' L- GHOQOD|||||m|4
+00, Waterlily, Apt 8, TRIQ TA' L- GHOQOD, SWIEQI|x||2|Waterlily, Apt 8 TRIQ TA' L- GHOQOD|||||m|4
+001, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||2|Apt 2 001 TRIQ IL- KTAJJEN|||||m|4
+1, Ivy Mansions, TRIQ IL- QASAM, SWIEQI|x||2|Ivy Mansions 1 TRIQ IL- QASAM|||||m|4
+1, Kampanella, Flat 4, TRIQ IL- GIEBJA, SWIEQI|x||2|Kampanella, Flat 4 1 TRIQ IL- GIEBJA|SWQ 3502||||m|4
+10, Waterlily, Apt 4, TRIQ TA' L- GHOQOD, SWIEQI|x||2|Waterlily, Apt 4 10 TRIQ TA' L- GHOQOD|||||m|4
+11, Porto, Apartment 6, TRIQ IS- SIRK, SWIEQI|x||2|Porto, Apartment 6 11 TRIQ IS- SIRK|Swq3218||||m|4
+115, Apt 5, TRIQ IS- SIDRA, SWIEQI|x||2|Apt 5 115 TRIQ IS- SIDRA|||||m|4
+117, Darrell Apartment, Apt 5, Triq Il- Qasam, Swieqi|x||2|117, Darrell Apartment, Apt 5 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 10, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|128/A, The Wings, Block J, Apt 10 TRIQ IL- QASAM|||||m|4
+128/A, The Wings, Block J, Apt 9, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|128/A, The Wings, Block J, Apt 9 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 10, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|The Wings, Block K, Apt 10 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block K, Apt 9, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|The Wings, Block K, Apt 9 134 TRIQ IL- QASAM|||||m|4
+134, The Wings, Block L, Penthouse 4, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|The Wings, Block L, Penthouse 4 134 TRIQ IL- QASAM|||||m|4
+144, Flat 1 - Gold Circle Court, TRIQ IS- SWIEQI, SWIEQI|x||2|Flat 1 - Gold Circle Court 144 TRIQ IS- SWIEQI|SWQ 3412||||m|4
+15, Maisonette 2 In -Nahla, TRIQ TA' L- GHOQOD, SWIEQI|x||2|Maisonette 2 In -Nahla 15 TRIQ TA' L- GHOQOD|||||m|4
+17, Jade Apt 2, TRIQ IL- GOGI, SWIEQI|x||2|Jade Apt 2 17 TRIQ IL- GOGI|||||m|4
+17, Jade Apt 3, TRIQ IL- GOGI, SWIEQI|x||2|Jade Apt 3 17 TRIQ IL- GOGI|||||m|4
+17, Jade Apt 5, TRIQ IL- GOGI, SWIEQI|x||2|Jade Apt 5 17 TRIQ IL- GOGI|||||m|4
+17, Jade Apt 7, TRIQ IL- GOGI, SWIEQI|x||2|Jade Apt 7 17 TRIQ IL- GOGI|||||m|4
+178, Apartment 1, TRIQ IL- KEFFA, SWIEQI|x||2|Apartment 1 178 TRIQ IL- KEFFA|SWQ2252||||m|4
+19, P/h 9, Triq Il- Bramel, Swieqi|x||2|P/h 9 19 Triq Il- Bramel|||||m|4
+2, Kampanella Flat 3, TRIQ IL- GIEBJA, SWIEQI|x||2|Kampanella Flat 3 2 TRIQ IL- GIEBJA|||||m|4
+2, Pearl Court, TRIQ L- ISPIERA, SWIEQI|x||2|Pearl Court 2 TRIQ L- ISPIERA|SWQ3082||||m|4
+202, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||2|Apt 2 202 TRIQ IL- KTAJJEN|||||m|4
+226, Park View, Apt 1, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||2|Park View, Apt 1 226 TRIQ IS- SWIEQI|||||m|4
+226, Park View, Apt 2, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||2|Park View, Apt 2 226 TRIQ IS- SWIEQI|||||m|4
+226, Park View, Apt 3, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||2|Park View, Apt 3 226 TRIQ IS- SWIEQI|||||m|4
+24, Flat 1, TRIQ IS- SIRK, SWIEQI|x||2|Flat 1 24 TRIQ IS- SIRK|||||m|4
+24, Flat 2, TRIQ IS- SIRK, SWIEQI|x||2|Flat 2 24 TRIQ IS- SIRK|||||m|4
+28, Sliem, Apt 2, Triq Il- Gabillott, Swieqi [Is-Swieqi]|x||2|Sliem, Apt 2 28 TRIQ IL- GABILLOTT|||||m|4
+302, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||2|Apt 2 302 TRIQ IL- KTAJJEN|||||m|4
+31, Spinola court complex, Apartment 39, FUQ IL- GONNA, SWIEQI|x||2|Spinola court complex, Apartment 39 31 FUQ IL- GONNA|SWQ3522||||m|4
+33, Fl. 20 Spinola Court,, FUQ IL- GONNA, SWIEQI|x||2|Fl. 20 Spinola Court, 33 FUQ IL- GONNA|SWQ 3525||||m|4
+36, Malaika Flat 1, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 1 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaika Flat 10, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 10 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaika Flat 3, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 3 36 TRIQ IL- QATTA|||||m|4
+36, Malaika Flat 4, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 4 36 TRIQ IL- QATTA|||||m|4
+36, Malaika Flat 5, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 5 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaika Flat 6, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 6 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaika Flat 7, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 7 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaika Flat 9, TRIQ IL- QATTA, SWIEQI|x||2|Malaika Flat 9 36 TRIQ IL- QATTA|SWQ 3062||||m|4
+36, Malaka Flat 2, TRIQ IL- QATTA, SWIEQI|x||2|Malaka Flat 2 36 TRIQ IL- QATTA|||||m|4
+36, Malaka Flat 8, TRIQ IL- QATTA, SWIEQI|x||2|Malaka Flat 8 36 TRIQ IL- QATTA|||||m|4
+36, Odivia Flat 1, TRIQ IL- BRAMEL, SWIEQI|x||2|Odivia Flat 1 36 TRIQ IL- BRAMEL|SWQ 3230||||m|4
+38, Bellagio Flat 4, TRIQ IL- WASLIET, SWIEQI|x||2|Bellagio Flat 4 38 TRIQ IL- WASLIET|||||m|4
+38, Urban Apartments, Apts 2, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||2|Urban Apartments, Apts 2 38 TRIQ IS- SWIEQI|SWQ 2030||||m|4
+38, Urban Apts, Ph 4, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||2|Urban Apts, PH 4 38 TRIQ IS- SWIEQI|||||m|4
+4, Wakefield, Flat 1, Triq V. Menville, Swieqi|x||2|4, Wakefield, Flat 1 TRIQ V. MENVILLE|||||m|4
+401, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||2|Apt 2 401 TRIQ IL- KTAJJEN|||||m|4
+41, Daffodil Court Flat 1, Triq L- Imghazel, Swieqi|x||2|Daffodil Court Flat 1 41 Triq L- Imghazel|||||m|4
+41, Triq F. Vidal, Swieqi|x||2|41 Triq F. Vidal|||||m|4
+42/44, Apt 4, Triq C. Tridenti, Swieqi|x||2|42/44, Apt 4 TRIQ C. TRIDENTI|||||m|4
+43, Flat 2, TRIQ IT- TIBEN, SWIEQI|x||2|Flat 2 43 TRIQ IT- TIBEN|SWQ 3037||||m|4
+43, Flat 4, TRIQ IT- TIBEN, SWIEQI|x||2|Flat 4 43 TRIQ IT- TIBEN|SWQ 3037||||m|4
+48, Vanessa Crt Flat 2, TRIQ IL- GEJZA, SWIEQI|x||2|Vanessa Crt Flat 2 48 TRIQ IL- GEJZA|||||m|4
+49, Flat 3, TRIQ IL- KARTOCC, SWIEQI|x||2|Flat 3 49 TRIQ IL- KARTOCC|||||m|4
+51A, The Bramble, Apt 2, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|51A, The Bramble, Apt 2 TRIQ IL- QASAM|||||m|4
+57, Flat 1, TRIQ IL- QASAM, SWIEQI|x||2|Flat 1 57 TRIQ IL- QASAM|||||m|4
+57, Flat 2, TRIQ IL- QASAM, SWIEQI|x||2|Flat 2 57 TRIQ IL- QASAM|||||m|4
+59, Block C, Spinola Court, FUQ IL- GONNA, SWIEQI|x||2|Block C, Spinola Court 59 FUQ IL- GONNA|||||m|4
+70, Adagio, TRIQ L- GHARBIEL, SWIEQI|x||2|Adagio 70 TRIQ L- GHARBIEL|||||m|4
+71, Rajjes Apt 4, TRIQ IS- SIRK, SWIEQI|x||2|Rajjes Apt 4 71 TRIQ IS- SIRK|||||m|4
+73, Coral Court flat5/penthouse, TRIQ IS- SIDRA, SWIEQI|x||2|Coral Court flat5/penthouse 73 TRIQ IS- SIDRA|||||m|4
+76, Triq Il- Barmil, Swieqi|x||2|76 Triq Il- Barmil|SWQ2058||||m|4
+80, Cumbria, Apt 5, TRIQ TA' L- GHOQOD, SWIEQI|x||2|Cumbria, Apt 5 80 TRIQ TA' L- GHOQOD|||||m|4
+80, Ortigia, Flat 9, Fuq Il- Gonna, Swieqi [Is-Swieqi]|x||2|Ortigia, Flat 9 80 FUQ IL- GONNA|||||m|4
+82, Aria, Mais 2, Triq Il- Wasliet, Swieqi [Is-Swieqi]|x||2|Aria, Mais 2 82 TRIQ IL- WASLIET|||||m|4
+Accacia Avenue, Flt 10, Blk B, Triq Ir- Ratal, Swieqi|x||2|Accacia Avenue, Flt 10, Blk B TRIQ IR- RATAL|||||m|4
+Amber Court Apt 3, 18, Triq Il- Keffa, Swieqi|x||2|Amber Court Apt 3 18 TRIQ IL- KEFFA|||||m|4
+Amber Court Apt 4, 18, Triq Il- Keffa, Swieqi|x||2|Amber Court Apt 4 18 TRIQ IL- KEFFA|||||m|4
+Apt 3, 24, Triq Is- Sirk, Swieqi [Is-Swieqi]|x||2|Apt 3 24 TRIQ IS- SIRK|||||m|4
+Apt 5, 19, Triq Il- Bramel, Swieqi|x||2|Apt 5 19 TRIQ IL- BRAMEL|SWQ 3230||||m|4
+Apt 6, 19, Triq Il- Bramel, Swieqi|x||2|Apt 6 19 TRIQ IL- BRAMEL|SWQ 3230||||m|4
+Avanti, Apt 10, Triq Il- Molletta, Swieqi|x||2|Avanti, Apt 10 TRIQ IL- MOLLETTA|||||m|4
+Avanti, Apt 9, Triq Il- Molletta, Swieqi|x||2|Avanti, Apt 9 TRIQ IL- MOLLETTA|||||m|4
+Brewmaster Residence Maisonette, 0, Triq Sant'andrija, Swieqi [Is-Swieqi]|x||2|Brewmaster Residence Maisonette TRIQ SANT'ANDRIJA|||||m|4
+Cirasa, Flat 1, 72, Triq Is- Sidra, Swieqi [Is-Swieqi]|x||2|Cirasa, Flat 1 72 TRIQ IS- SIDRA|||||m|4
+Cornerstone Residence, Flat 4D, 2, Triq Il- Ghajn, Swieqi [Is-Swieqi]|x||2|Cornerstone Residence, Flat 4D 2 TRIQ IL- GHAJN|||||m|4
+Darrel Apt 4, 117, Triq Il- Qasam, Swieqi [Is-Swieqi]|x||2|Darrel Apt 4 117 TRIQ IL- QASAM|||||m|4
+Flat 1 Link Court, 149, Triq Il- Hemel, Swieqi|x||2|Flat 1 Link court 149 TRIQ IL- HEMEL|SWQ 3053||||m|4
+Flat 3, 72, Triq Is- Sirk, Swieqi|x||2|Flat 3 72 TRIQ IS- SIRK|SWQ 3215||||m|4
+Flat 4, 26, Triq Il- Bramel, Swieqi|x||2|Flat 4 26 TRIQ IL- BRAMEL|||||m|4
+Flat 4B Swieqi Residences, Triq Il- Qatta, Swieqi [Is-Swieqi]|x||2|Flat 4B Swieqi Residences TRIQ IL- QATTA|||||m|4
+Hillside Apt 1, Triq Il- Giebja, Swieqi|x||2|Hillside Apt 1 TRIQ IL- GIEBJA|SWQ 3505||||m|4
+Htr Suites By Jl, Apt 1, Triq Is- Sirk, Swieqi|x||2|HTR Suites by JL, Apt 1 TRIQ IS- SIRK|||||m|4
+Htr Suites By Jl, Apt 3, Triq Is- Sirk, Swieqi|x||2|HTR Suites by JL, Apt 3 TRIQ IS- SIRK|||||m|4
+Htr Suites By Jl, Apt 4, Triq Is- Sirk, Swieqi|x||2|HTR Suites by JL, Apt 4 TRIQ IS- SIRK|||||m|4
+Htr Suites By Jl, Triq Is- Sirk, Swieqi|x||2|HTR Suites by JL TRIQ IS- SIRK|||||m|4
+Ivy Mansions, Flat 18, Triq L- Imghazel, Swieqi [Is-Swieqi]|x||2|Ivy Mansions, Flat 18 TRIQ L- IMGHAZEL|||||m|4
+Jesmine, Flat 1, 10, Triq Is- Sirk, Swieqi [Is-Swieqi]|x||2|Jesmine, Flat 1 10 TRIQ IS- SIRK|||||m|4
+Jl Apartments Tas- Sidra Complex Block E, 265, Triq Is- Swieqi, Swieqi|x||2|JL Apartments Tas- Sidra Complex Block E 265 TRIQ IS- SWIEQI|||||m|4
+Link Court Flat 2, 149, Triq Il- Hemel, Swieqi|x||2|Link court Flat 2 149 TRIQ IL- HEMEL|SWQ 3053||||m|4
+Link Crt Flat 3, 149, Triq Il- Hemel, Swieqi|x||2|Link Crt Flat 3 149 TRIQ IL- HEMEL|SWQ 3053||||m|4
+Mika, 94, Triq Il- Hemel, Swieqi|x||2|Mika 94 TRIQ IL- HEMEL|||||m|4
+Onyx, Apartment 5, 97, Triq Il- Kwartin, Swieqi [Is-Swieqi]|x||2|Onyx, Apartment 5 97 TRIQ IL- KWARTIN|SWQ 2204||||m|4
+Oriana Court, Apt 6, Triq M. Pianta, Swieqi|x||2|Oriana Court, Apt 6 TRIQ M. PIANTA|||||m|4
+Pine Valley, Flat 6, 20, Triq F. Vidal, Swieqi|x||2|Pine Valley, Flat 6 20 TRIQ F. VIDAL|SWQ 3032||||m|4
+Rawhide Court, Flat 5, Triq Il- Qratas, Swieqi [Is-Swieqi]|x||2|Rawhide Court, Flat 5 TRIQ IL- QRATAS|||||m|4
+Shakkei, Apt 2, 213, Triq Tal- Franciz, Swieqi|x||2|Shakkei, Apt 2 213 TRIQ TAL- FRANCIZ|||||m|4
+Spinola Court Flat 19, Fuq Il- Gonna, Swieqi|x||2|Spinola Court Flat 19 FUQ IL- GONNA|||||m|4
+Spinola Court Flat 21, 33, Fuq Il- Gonna, Swieqi|x||2|Spinola Court Flat 21 33 FUQ IL- GONNA|SWQ3525||||m|4
+Ta Maria Mansions Blk C Apt 9, Triq Il- Qantar, Swieqi [Is-Swieqi]|x||2|Ta Maria Mansions Blk C Apt 9 TRIQ IL- QANTAR|||||m|4
+Tamarisk, Flat No 4, 44, Triq L- Ilqugh, Swieqi|x||2|Tamarisk, flat no 4 44 TRIQ L- ILQUGH|SWQ3422||||m|4
+The Wings, Block D, D10 Ph, Triq S. Cannataci, Swieqi|x||2|The Wings, Block D, D10 PH TRIQ S. CANNATACI|||||m|4
+The Wings, Block D, D9 Ph, Triq S. Cannataci, Swieqi|x||2|The Wings, Block D, D9 PH TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 10, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||2|The Wings, Block E, Apt 10 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 15, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||2|The Wings, Block E, Apt 15 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 2, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||2|The Wings, Block E, Apt 2 TRIQ S. CANNATACI|||||m|4
+The Wings, Block E, Apt 7, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||2|The Wings, Block E, Apt 7 TRIQ S. CANNATACI|||||m|4
+Unit 4, 19, Triq Il- Bramel, Swieqi [Is-Swieqi]|x||2|Unit 4 19 TRIQ IL- BRAMEL|||||m|4
+0, Mahe' Maisonette 1, TRIQ IL- GIEBJA, SWIEQI|x||1|Mahe' Maisonette 1 TRIQ IL- GIEBJA|SWQ 3501||||m|4
+0, Maisonette 2A Blk A Ta Maria Mansions, TRIQ IL- QANTAR, SWIEQI|x||1|Maisonette 2A Blk A Ta Maria Mansions TRIQ IL- QANTAR|||||m|4
+0, Mayfair Apt 2, TRIQ IT- TIBEN, SWIEQI|x||1|Mayfair Apt 2 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 5, TRIQ IT- TIBEN, SWIEQI|x||1|Mayfair Apt 5 TRIQ IT- TIBEN|||||m|4
+0, Mayfair Apt 8, TRIQ IT- TIBEN, SWIEQI|x||1|Mayfair Apt 8 TRIQ IT- TIBEN|||||m|4
+0, Porto 9 Apt 5, TRIQ IS- SIRK, SWIEQI|x||1|Porto 9 Apt 5 TRIQ IS- SIRK|||||m|4
+0, Porto Flat 9, TRIQ IS- SIRK, SWIEQI|x||1|Porto Flat 9 TRIQ IS- SIRK|||||m|4
+0, Snowdrops Mais, TRIQ IL- HEMEL, SWIEQI|x||1|Snowdrops Mais TRIQ IL- HEMEL|SWQ 1403||||m|4
+0, Vela Apts Blk A Apt 9, TRIQ TA' L- IBRAG, SWIEQI|x||1|Vela Apts Blk A Apt 9 TRIQ TA' L- IBRAG|||||m|4
+0, Verdemare Apt 7, TRIQ IL- WIZNA, SWIEQI|x||1|Verdemare Apt 7 TRIQ IL- WIZNA|||||m|4
+0, Verdemare Apt 8, TRIQ IL- WIZNA, SWIEQI|x||1|Verdemare Apt 8 TRIQ IL- WIZNA|||||m|4
+00, Carm Dor 4, TRIQ IL- QASAM, SWIEQI|x||1|Carm Dor 4 TRIQ IL- QASAM|||||m|4
+00, Carm Dor 5, TRIQ IL- QASAM, SWIEQI|x||1|Carm Dor 5 TRIQ IL- QASAM|||||m|4
+00, Springfield Court Penthouse, TRIQ IL- WIZNA, SWIEQI|x||1|Springfield Court Penthouse TRIQ IL- WIZNA|||||m|4
+1, Carm Dor, TRIQ IL- QASAM, SWIEQI|x||1|Carm Dor 1 TRIQ IL- QASAM|||||m|4
+1, Zen Loft  (Isis Temple ), TRIQ TA' L- IBRAG, SWIEQI|x||1|Zen Loft  (Isis Temple ) 1 TRIQ TA' L- IBRAG|SWQ 2030||||m|4
+13, Orana Court, Flat 4, TRIQ IS- SIRK, SWIEQI|x||1|Orana Court, Flat 4 13 TRIQ IS- SIRK|||||m|4
+133, Residence, Flat 5A, TRIQ IL- GEJZA, SWIEQI|x||1|Residence, Flat 5A 133 TRIQ IL- GEJZA|SWQ3223||||m|4
+139, P/h 5, Triq Is- Swieqi, Swieqi|x||1|P/h 5 139 Triq Is- Swieqi|Swq3413||||m|4
+14, Duplex Penthouse, TRIQ IL- HAWT, SWIEQI|x||1|Duplex Penthouse 14 TRIQ IL- HAWT|||||m|4
+16, Triq Il- Hawt, Swieqi|x||1|16 Triq Il- Hawt|||||m|4
+201, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||1|Apt 2 201 TRIQ IL- KTAJJEN|||||m|4
+226, Park View, Apt 4, Triq Is- Swieqi, Swieqi [Is-Swieqi]|x||1|Park View, Apt 4 226 TRIQ IS- SWIEQI|||||m|4
+26, Flat 3, Triq Il- Gejza, Swieqi [Is-Swieqi]|x||1|Flat 3 26 Triq Il- Gejza|SWQ 3223||||m|4
+3, Carm Dor, TRIQ IL- QASAM, SWIEQI|x||1|Carm Dor 3 TRIQ IL- QASAM|||||m|4
+301, Apt 2, Triq Il- Ktajjen, Swieqi [Is-Swieqi]|x||1|Apt 2 301 TRIQ IL- KTAJJEN|||||m|4
+4, Gianluca Flat 1, TRIQ IL- GABILLOTT, SWIEQI|x||1|Gianluca Flat 1 4 TRIQ IL- GABILLOTT|SWQ3163||||m|4
+4, Wakefield, Flat 4, Triq V. Menville, Swieqi|x||1|4, Wakefield, Flat 4 TRIQ V. MENVILLE|||||m|4
+9, Porto Flat 1, TRIQ IS- SIRK, SWIEQI|x||1|Porto Flat 1 9 TRIQ IS- SIRK|||||m|4
+Dowman Court  Apt 8, 0, Triq Il- Migbed, Swieqi [Is-Swieqi]|x||1|Dowman Court  Apt 8 TRIQ IL- MIGBED|SWQ 3241||||m|4
+Goodwood Residence, Ph 7, Triq Ir- Ratal, Swieqi [Is-Swieqi]|x||1|Goodwood Residence, PH 7 TRIQ IR- RATAL|||||m|4
+Kama's Court Blk 9 Flat 1A, Triq Il- Wasliet, Swieqi [Is-Swieqi]|x||1|Kama's Court Blk 9 Flat 1A TRIQ IL- WASLIET|SWQ 3113||||m|4
+Link Court Flat 4, 149, Triq Il- Hemel, Swieqi|x||1|Link Court Flat 4 149 TRIQ IL- HEMEL|SWQ 3053||||m|4
+Skyfall, Flat 4, 37, Triq Il- Ktajjen, Swieqi|x||1|Skyfall, Flat 4 37 TRIQ IL- KTAJJEN|||||m|4
+Skylark 2 The Penthouse, 162, Triq Is- Swieqi, Swieqi|x||1|Skylark 2 The Penthouse 162 TRIQ IS- SWIEQI|||||m|4
+The Pines Flat 13, 236, Triq Is- Swieqi, Swieqi|x||1|The Pines Flat 13 236 TRIQ IS- SWIEQI|||||m|4
+The Wings, Block E, Apt 13, Triq S. Cannataci, Swieqi [Is-Swieqi]|x||1|The Wings, Block E, Apt 13 TRIQ S. CANNATACI|||||m|4
+Tikka Apartments, Apt 4, 25, Triq Il- Gabillott, Swieqi|x||1|Tikka Apartments, Apt 4 25 TRIQ IL- GABILLOTT|SWQ 3160||||m|4
+0, Compass Point South BLK FL S13, TREJQA ALBERT M. CASSOLA, SWIEQI|x|||Compass Point South BLK FL S13 TREJQA ALBERT M. CASSOLA|||||m|4
+0, Compass Point South BLK FL S13, TREJQA ALBERT M. CASSOLA, SWIEQI|x|||Compass Point South BLK FL S13 TREJQA ALBERT M. CASSOLA|||||m|4
+7, Lil Haven, TRIQ IL- GIFNA, SWIEQI|x|||Lil Haven 7 TRIQ IL- GIFNA|SWQ 3570||||m|4
