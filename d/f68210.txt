@@ -1,5 +1,5 @@
 @f68210|47.8|6.8|fr|Mittlach
-Auberge du Steinwasen|mh|||Route des Crêtes|68380||1hx|1fm
-Hôtel Restaurant Bar Valneige|h|2||Rue Principale 21|68380||1km|1sw
+Auberge du Steinwasen|mh|||Route des Crêtes|68380||1hx|1fm|o
+Hôtel Restaurant Bar Valneige|h|2||Rue Principale 21|68380||1km|1sw|o
 Camping Municipal du Langenwasen|cp|1||Lieu-dit langenwasen|68380||1gf|1pv|m
-Chalet Rothenbach|ch|||Rue Erbersch 16A|68380||1kt|1s6|m
+Chalet Rothenbach|ch|||Rue Erbersch 16A|68380||1kt|1s6|mo

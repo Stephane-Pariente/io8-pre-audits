@@ -20,7 +20,7 @@ Quinta do Casal Bystol Casas 1 e 2|ag||6|Rua da Calçada, 1010|5085-010|Pinhão|
 Quinta do Reconco|cc||6|Lugar do Reconco|5070-411|Santa Eugénia|2ov|29p
 Casa da Portela|cc||5|Estrada Nacional 212, Nº289|5070-313|União Das Freguesias De Pópulo E Ribalonga|2vx|1ii
 Casa da Seara|ag||5|Rua Nossa Senhora do Couto|5085-120|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1lu|1bo
-Quinta da Galeira|mh||5|EM 585|5085-038||1hr|179
+Quinta da Galeira|mh||5|EM 585|5085-038||1hr|179|o
 Agroturismo da Quinta de Merouço|ag||4|Apeadeiro de Merouços|5070-231|União Das Freguesias De Castedo E Cotas|1mg|1uj
 Bonelli House|ag||4|Senhora da Cunha|5070-204|União Das Freguesias De Carlão E Amieiro|25m|286
 Casa d´Arcã|cc||4|Geral@casadarca.pt|5070-032|Alijó|24g|1s0
@@ -28,17 +28,17 @@ Quinta Rainha Santa Mafalda|ag||4|Lugar da Costa, Calçada Real do Pinhão para 
 Quinta da Lua|cc||4|Lugar da Rebentinha|5085-100|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1om|1c8
 Casa de Mendiz|cc||3|Rua da Cabana nº2|5085-100|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1pl|1a2
 D'Origem|ag||2|Rua da Praça 4|5085-010|União Das Freguesias De Vale De Mendiz, Casal De Loivos E Vilarinho De Cotas|1jo|1a5
-Alojamento dos Santos|mh|||Urbanização Quinta Amarela 25|5085-038||1h9|16x
-Cantinho dos Reais|mh|||Rua António Manuel Saraiva 46|5085-037||1he|167
-Casa Dona Edite|mh|||Av da Fonte 72, Vilarhino de Cotas, Pinhao 72|||1nh|1br
-Casa Moinho da Mouta|h||||||2ny|uu
-Casa Seixas Batista|mh|||Rua do Bairro 10|5085-043||1h6|16c
-Casa da Encosta|mh|||EM 590, Pinhão|5085-243||1i2|15x
-Casas Botelho Elias|mh||||||1hb|16b
-Helena's family house|mh|||Rua Nossa Senhora do Bom Sucesso 9|5085-038||1hn|16o
-Pousada de Alijó - Barão de Forrester|h||||||24i|1qk
-Pousada de Juventude de Alijó|ah||||||25d|1q4
-Quinta do Noval|mh|||Vale de Mendiz|5085||1n7|192
-R. da Praia, 5085-042 Pinhão|h|||Travessa da Rua da Praia|5085-042||1h7|162
-Residencial Oásis|h||||||24m|1qd
-Residencial Ponto Grande|mh|||Rua António Manuel Saraiva 41|5085-037||1h0|16v
+Alojamento dos Santos|mh|||Urbanização Quinta Amarela 25|5085-038||1h9|16x|o
+Cantinho dos Reais|mh|||Rua António Manuel Saraiva 46|5085-037||1he|167|o
+Casa Dona Edite|mh|||Av da Fonte 72, Vilarhino de Cotas, Pinhao 72|||1nh|1br|o
+Casa Moinho da Mouta|h||||||2ny|uu|o
+Casa Seixas Batista|mh|||Rua do Bairro 10|5085-043||1h6|16c|o
+Casa da Encosta|mh|||EM 590, Pinhão|5085-243||1i2|15x|o
+Casas Botelho Elias|mh||||||1hb|16b|o
+Helena's family house|mh|||Rua Nossa Senhora do Bom Sucesso 9|5085-038||1hn|16o|o
+Pousada de Alijó - Barão de Forrester|h||||||24i|1qk|o
+Pousada de Juventude de Alijó|ah||||||25d|1q4|o
+Quinta do Noval|mh|||Vale de Mendiz|5085||1n7|192|o
+R. da Praia, 5085-042 Pinhão|h|||Travessa da Rua da Praia|5085-042||1h7|162|o
+Residencial Oásis|h||||||24m|1qd|o
+Residencial Ponto Grande|mh|||Rua António Manuel Saraiva 41|5085-037||1h0|16v|o

@@ -1,7 +1,7 @@
 @f89344|47.5|2.9|fr|Saint-Fargeau
 Hôtel le Relais du Château|h|2|28|Promenade du Grillon|89170||133|1at
 Hôtel les Grands Chênes|h|3|14|Les Berthes Bailly|89170||tc|1fe
-Base de loisirs du Bourdon – Daniel Bailly|ah||||89170||uh|1ns
-Ferme Equestre|ah||||89170||v4|1kr
+Base de loisirs du Bourdon – Daniel Bailly|ah||||89170||uh|1ns|o
+Ferme Equestre|ah||||89170||v4|1kr|o
 Camping Municipal la Calanque|cp|3||Lieu-Dit La Calanque|89170||uk|1n7|m
-Le Hameau des Grilles|ch||||89170||va|1ky|m
+Le Hameau des Grilles|ch||||89170||va|1ky|mo

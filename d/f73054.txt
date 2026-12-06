@@ -23,64 +23,64 @@ Résidence Chalet de l'Ours|rt|5|20|Station Arc 2000|73700||1dx|1q7
 L'aiguille Grive Chalets Hôtel|h|4|17|Charmettoger|73700||1ax|1d4
 Hôtel Arolla|h|2|11|192 avenue du Centenaire|73700||1o7|1ay
 Hôtel le Savoyard|h|2|6|180 grande rue|73700||1oe|1aj
-Angival|h|2|15||73700||1oh|1at
-Auberge Refuge de la Nova|h||15|Rte des Chapieux|73700||2ae|116
-Auberge Jérôme|h||||73700||1c0|1r1
-Bergerie du Miravidi|mh||||73700||1hv|17r
-Chalet des Lys|h||||73700||1c6|1r6
-Club Med Arc Extrême|h||||73700||1bz|1t1
-Club Med les Arcs Panorama|h|||Arc 1600|73700||1il|1jo
-Gîte Les Chambres du Soleil|h||||73700||2ah|119
-La Halle des Cascades|h|||182|73700||1as|1rz
-La Petite Auberge|h||||73700||1mm|18o
-Le Belambra VVF|h||||73700||1bo|1sc
-Le Hameau du Glacier|h||||73700||1br|1r1
-Le Manoir Savoie|h|5|||73700||1c8|1rc
-Le Prince des Cîmes|h||||73700||1br|1r9
-Le Refuge du Montagnard|h||||73700||1bv|1qy
-Les Alpages de Chantel|h||||73700||1cg|1fa
-Les Jardins de la Cascade|h||||73700||1bx|1rc
-Refuges en Ville|mh||||73700||1na|19v
-Relais de la Vanoise|h||||73700||1pm|1cd
-Résidence Orfea Bourg St Maurice|h|||Place de la Gare|73700||1om|1bl
-Sources de Marie|h||||73700||1c9|1r3
-Amsa -Alpissime.com|ap||||73700||1c6|1di|m
-Alpissime charvet|ap||||73700||1d4|1ea|m
-Appartement touristique (nom non renseigné)|ap||||73700||1cw|1em|m
-B|ap||||73700||1cp|1gh|m
-Belmont - Pierre et Vacances|ap|||116|73700||1b9|1dq|m
-C|ap||||73700||1cs|1gn|m
-CCAS colonie|ch|||Route des Chapieux|73700||2a5|113|m
-Cachette des Anges|ch||||73700||1gr|1iv|m
+Angival|h|2|15||73700||1oh|1at|o
+Auberge Refuge de la Nova|h||15|Rte des Chapieux|73700||2ae|116|o
+Auberge Jérôme|h||||73700||1c0|1r1|o
+Bergerie du Miravidi|mh||||73700||1hv|17r|o
+Chalet des Lys|h||||73700||1c6|1r6|o
+Club Med Arc Extrême|h||||73700||1bz|1t1|o
+Club Med les Arcs Panorama|h|||Arc 1600|73700||1il|1jo|o
+Gîte Les Chambres du Soleil|h||||73700||2ah|119|o
+La Halle des Cascades|h|||182|73700||1as|1rz|o
+La Petite Auberge|h||||73700||1mm|18o|o
+Le Belambra VVF|h||||73700||1bo|1sc|o
+Le Hameau du Glacier|h||||73700||1br|1r1|o
+Le Manoir Savoie|h|5|||73700||1c8|1rc|o
+Le Prince des Cîmes|h||||73700||1br|1r9|o
+Le Refuge du Montagnard|h||||73700||1bv|1qy|o
+Les Alpages de Chantel|h||||73700||1cg|1fa|o
+Les Jardins de la Cascade|h||||73700||1bx|1rc|o
+Refuges en Ville|mh||||73700||1na|19v|o
+Relais de la Vanoise|h||||73700||1pm|1cd|o
+Résidence Orfea Bourg St Maurice|h|||Place de la Gare|73700||1om|1bl|o
+Sources de Marie|h||||73700||1c9|1r3|o
+Amsa -Alpissime.com|ap||||73700||1c6|1di|mo
+Alpissime charvet|ap||||73700||1d4|1ea|mo
+Appartement touristique (nom non renseigné)|ap||||73700||1cw|1em|mo
+B|ap||||73700||1cp|1gh|mo
+Belmont - Pierre et Vacances|ap|||116|73700||1b9|1dq|mo
+C|ap||||73700||1cs|1gn|mo
+CCAS colonie|ch|||Route des Chapieux|73700||2a5|113|mo
+Cachette des Anges|ch||||73700||1gr|1iv|mo
 Camping Huttopia Bourg Saint Maurice|cp|4||Route des Arcs|73700||1it|1e3|m
-Chalet (nom non renseigné)|ch||||73700||1ox|18k|m
-Chalet Nature|ap||||73700||1cd|1f9|m
-Chalet de la Bergerie|ap||||73700||1cj|1f8|m
-Gîte du ruisseau|ch||||73700||1oz|18l|m
-L'Alliet|ap||||73700||1b2|1d5|m
-L'Archeboc|ap||||73700||1bb|1df|m
-L'Armoise|ap||||73700||1c6|1d7|m
-La Côte St Michel|ch||||73700||1oz|18c|m
-La Grange des Eulets|ch||||73700||1n9|1dp|m
-Le Grand Arbois|ap||||73700||1c7|1d4|m
-Le Grand Roignais|ch|||714|73700||1ki|1id|m
-Le Petit Saint-Bernard|ch|||712|73700||1ki|1ii|m
-Le Roc Belle Face|ap||||73700||1iq|1ig|m
-Le Ruitor|ap||||73700||1be|1cx|m
-Le Thuria|ap||||73700||1bi|1d4|m
-Les Arrandières|ap||||73700||1by|1da|m
-Les Balcons du Chantel|ap||||73700||1d3|1fb|m
-Les Belles Challes|ap||||73700||1cx|1eg|m
-Les Deux Têtes|ch|||700|73700||1kb|1ik|m
-Les Lauzières|ap||||73700||1cv|1ep|m
-Les Toniettes|ch|||7770|73700||23h|18w|m
-L’Aiguille Grive|ch|||708|73700||1kf|1il|m
-Pierra Menta|ap||||73700||1d8|1e9|m
-Résidence Edenarc Les Monarques II|ap|||Les alpages du Chantel|73700||1c9|1fw|m
-Ski Beat|ap||||73700||1mr|1b0|m
-UCPA Les Arcs|ap|||57|73700||1j1|1jc|m
+Chalet (nom non renseigné)|ch||||73700||1ox|18k|mo
+Chalet Nature|ap||||73700||1cd|1f9|mo
+Chalet de la Bergerie|ap||||73700||1cj|1f8|mo
+Gîte du ruisseau|ch||||73700||1oz|18l|mo
+L'Alliet|ap||||73700||1b2|1d5|mo
+L'Archeboc|ap||||73700||1bb|1df|mo
+L'Armoise|ap||||73700||1c6|1d7|mo
+La Côte St Michel|ch||||73700||1oz|18c|mo
+La Grange des Eulets|ch||||73700||1n9|1dp|mo
+Le Grand Arbois|ap||||73700||1c7|1d4|mo
+Le Grand Roignais|ch|||714|73700||1ki|1id|mo
+Le Petit Saint-Bernard|ch|||712|73700||1ki|1ii|mo
+Le Roc Belle Face|ap||||73700||1iq|1ig|mo
+Le Ruitor|ap||||73700||1be|1cx|mo
+Le Thuria|ap||||73700||1bi|1d4|mo
+Les Arrandières|ap||||73700||1by|1da|mo
+Les Balcons du Chantel|ap||||73700||1d3|1fb|mo
+Les Belles Challes|ap||||73700||1cx|1eg|mo
+Les Deux Têtes|ch|||700|73700||1kb|1ik|mo
+Les Lauzières|ap||||73700||1cv|1ep|mo
+Les Toniettes|ch|||7770|73700||23h|18w|mo
+L’Aiguille Grive|ch|||708|73700||1kf|1il|mo
+Pierra Menta|ap||||73700||1d8|1e9|mo
+Résidence Edenarc Les Monarques II|ap|||Les alpages du Chantel|73700||1c9|1fw|mo
+Ski Beat|ap||||73700||1mr|1b0|mo
+UCPA Les Arcs|ap|||57|73700||1j1|1jc|mo
 Village de Vacances Club Med les Arcs Panorama|vv|4||Les Arcs 1600|73700||1jj|1jo|m
 Village de Vacances Club du Soleil Arcs 1800|vv|4||Charmettoger|73700||1ax|1d4|m
 Village de Vacances Mmv Altitude|vv|4||Arc Altitude|73700||1it|1e3|m
 Village de Vacances Mmv les Mélèzes|vv|4||Arcs 2000|73700||1dx|1q7|m
-chalet La Grange d’Alice|ch|||Les Granges|73700||1ku|1ff|m
+chalet La Grange d’Alice|ch|||Les Granges|73700||1ku|1ff|mo

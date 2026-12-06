@@ -1,24 +1,24 @@
 @f07110|44.3|4.1|fr|Joyeuse
 Hôtel les Cèdres|h|3|43|La Glacière|07260||1dx|145
-L'Europe|h||||07260||1e1|11c
-1|ch||||07260||1bq|10t|m
-10|ch||||07260||1bw|111|m
-11|ch||||07260||1bx|113|m
-14|ch||||07260||1bv|113|m
-16|ch||||07260||1bu|113|m
-17|ch||||07260||1bu|115|m
-18|ch||||07260||1bt|117|m
-2|ch||||07260||1bq|10v|m
-3|ch||||07260||1br|10w|m
-4|ch||||07260||1bo|10t|m
-5|ch||||07260||1bp|10v|m
-6|ch||||07260||1bp|10y|m
-7|ch||||07260||1bn|10v|m
-8|ch||||07260||1bo|10w|m
-9|ch||||07260||1bo|10y|m
+L'Europe|h||||07260||1e1|11c|o
+1|ch||||07260||1bq|10t|mo
+10|ch||||07260||1bw|111|mo
+11|ch||||07260||1bx|113|mo
+14|ch||||07260||1bv|113|mo
+16|ch||||07260||1bu|113|mo
+17|ch||||07260||1bu|115|mo
+18|ch||||07260||1bt|117|mo
+2|ch||||07260||1bq|10v|mo
+3|ch||||07260||1br|10w|mo
+4|ch||||07260||1bo|10t|mo
+5|ch||||07260||1bp|10v|mo
+6|ch||||07260||1bp|10y|mo
+7|ch||||07260||1bn|10v|mo
+8|ch||||07260||1bo|10w|mo
+9|ch||||07260||1bo|10y|mo
 Camping Bois Simonet|cp|4||2771 route de Valgorge|07260||1ii|xq|m
 Camping la Nouzarède|cp|3||Chemin d'Orival|07260||1f4|11a|m
 Camping le sous Perret|cp|3||Sous Perret|07260||1d8|176|m
-Isla Cool Douce|ap||||07260||1dn|16j|m
-La Lauzette|ch||||07260||19r|155|m
-Mas de la Grenouillère|ch|||Chemin de Jamelle 583|07260||1br|110|m
+Isla Cool Douce|ap||||07260||1dn|16j|mo
+La Lauzette|ch||||07260||19r|155|mo
+Mas de la Grenouillère|ch|||Chemin de Jamelle 583|07260||1br|110|mo

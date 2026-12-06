@@ -43,7 +43,7 @@ Casa de Campo Sandoco House- Golf Adventure|cc||6|Rua do Sandoco, nº 135|4990-2
 Casa do Carvalho|ag||6|Rua do Outeiro n.º 96-104|4990-770|Rebordões (Souto)|1p2|1uc
 Casa do Salgueirinho|cc||6|Arcozelo|4990-257|Arcozelo|23n|1ke
 Casa dos Macieis|ag||6|Rua dos Macieis, nº. 157|4990-604|Facha|1p1|1e9
-Old Village Hostel|ah||6||||20d|1p2
+Old Village Hostel|ah||6||||20d|1p2|o
 Quinta da Igreja|cc||6|Rua da Igreja nº 513|4990-354|Feitosa|1y5|1lx
 Quinta da Roseira|ag||6|Lugar da Roseira|4990-298|Arca E Ponte De Lima|1za|1li
 Quinta do Ameal|ag||6|Rua do Amial, nº1079|4990-707|Refóios Do Lima|27u|258
@@ -63,7 +63,7 @@ Casa Rainha|cc||4|Travessa da Rainha 198|4990-740|Santa Comba|23g|1gl
 Casa da Belina|cc||4|Travessa de Vinhó de Cima, 46 - Labruja|4990-655|Labruja|2ng|1jt
 Casa da Bragunda|ag||4|Rua da Portelinha, nº 459|4990-645|Gemieira|24t|283
 Casa da Escola Antiga|cc||4|Rua de Gafarim, 580 - Estorãos - Ponte de Lima|4990-590|Estorãos|2b0|140
-Casa do Jão|mh||4|Rua das Minas de Cabanas 60|4990-250||2be|1kd
+Casa do Jão|mh||4|Rua das Minas de Cabanas 60|4990-250||2be|1kd|o
 Casa dos Vigilantes|cc||4|Rua de Paredes, nº 14|4990-530|São Pedro D'Arcos|23u|14w
 Casas de Correndelos|cc||4|Rua de Correndelos|4990-630|Friastelas|1dp|1pu
 Cerquido Village|cc||4|Rua Bouça de Abade, 240 e Rua do Curral Novo, 326 e 361|4990-590|Estorãos|2dv|yc
@@ -75,7 +75,7 @@ A046 Riba Rio|cc||3|Rua de Borralhos 441|4990-236|Arcozelo|2dn|1k2
 A046 Riba Rio 2|cc||3|Rua de Borralhos 441|4990-236|Arcozelo|2dn|1k2
 Arc My House|cc||3|Largo da Alegria, S/N|4990-154|Arcozelo|22x|1ml
 Casa da Cabração|cc||3|Avenida da Cabração 2844|4990-570|Cabração E Moreira Do Lima|2le|15y
-Casa da Chitas|mh||3|Rua da Valada 68|4990-655||2le|1k8
+Casa da Chitas|mh||3|Rua da Valada 68|4990-655||2le|1k8|o
 Casa da Cuca|cc||3|Rua de Ribes, nº 469|4990-673|Cabração E Moreira Do Lima|28b|1f4
 Casa da Cuquinha|cc||3|Cabração Moreira do lima Rua do couto, Nº239 - couto|4990-670|Cabração E Moreira Do Lima|28d|1f8
 Casa de Vitorino de Piães|cc||3|Rua de Carreiras, N.º 1441 - Navio e Vitorino de Piães|4990-816|Navió E Vitorino Dos Piães|1bv|18n
@@ -104,33 +104,33 @@ Casa do Jardim|cc||2|Ponte de Lima|4990-600|Facha|1of|1el
 Casa do Tamanqueiro|cc||2|Rua da Capela de Santo Amaro, nº 503|4990-590|Estorãos|26z|17y
 Centro Comunitário de Labrujó|cc||2|Rua das Carvalhas 29|4990-660|Labrujó, Rendufe E Vilar Do Monte|2ql|1zf
 Abrigo da Madalena|cc||1|Lugar de Arca|4990-205|Arca E Ponte De Lima|1yf|1su
-Albergue Casa Fernanda|ah||1||||1aq|1cm
+Albergue Casa Fernanda|ah||1||||1aq|1cm|o
 Azenha de Estorãos|cc||1|Rua da Capela de Santo Amaro, nº 781 - Estorãos|4990-590|Estorãos|27e|178
 Casa de Labrujó|cc||1|Rua das Carvalhas 29|4990-660|Labrujó, Rendufe E Vilar Do Monte|2qk|1zr
 Casa de Rendufe - Casa 1|cc||1|Rua de Casal de Pedro n.º 214|4990-725|Labrujó, Rendufe E Vilar Do Monte|2r7|1w6
 Casa de Rendufe - Casa 2|cc||1|Rua de Casal de Pedro n.º 214|4990-725|Labrujó, Rendufe E Vilar Do Monte|2r7|1w8
 Casa do Caminho|cc||1|Rua da Bouça do Abade, nº 47|4990-590|Estorãos|2df|yc
 Casa dos Três Irmãos|cc||1|Lugar de Entre Rios|4990-570|Cabração E Moreira Do Lima|2lt|15y
-Albergaria de São João de Deus|h||||||226|1os
-Albergue da Quinta de Pentieiros|ah||||||248|14p
-Albergue de Peregrinos de Ponte de Lima|ah|||Largo da Alegria 20|4990-172||22z|1mk
-Cardido|mh||||||2am|1tf
-Casa Da Valada|mh||||||2m3|1ja
-Casa da Travessa|h|||Rua do Carrezido 2|||228|1o4
-Casa de Chandezil|mh|||Rua da Capela do Senhor dos Aflitos 566|4990-740||23f|1hb
-Casa do Pinheiro|h||||||21p|1nz
-Casinha do Poço|ah||||||27n|1tc
-Noah's Ark|ah||||||2df|1k8
-O Conforto Albergue|ah|||Rua Camino Portugués de Santiago|||2m4|1j9
-Pousada de Juventude|ah|||Rua Papa João Paulo II 815|||20g|1m8
-Quinta Labruja|mh|||Rua dos Valinhos 2|4990-655||2lf|1kc
-Quinta da Portela|mh||||||1k1|1ct
-Residencial Eido do Bispo|mo||||||261|1wm
-Residencial Marquês|h||||||21y|1jk
-Residencial O Garfo|mh||||||23k|1qv
-Residencial Pinheiro Manso|h|3|||||1s2|1bd
-Residencial Solar do Pessegueiro|h||||||1so|190
-Maison d'hôtes (nom non renseigné)|mh||||||2hu|1kr|m
+Albergaria de São João de Deus|h||||||226|1os|o
+Albergue da Quinta de Pentieiros|ah||||||248|14p|o
+Albergue de Peregrinos de Ponte de Lima|ah|||Largo da Alegria 20|4990-172||22z|1mk|o
+Cardido|mh||||||2am|1tf|o
+Casa Da Valada|mh||||||2m3|1ja|o
+Casa da Travessa|h|||Rua do Carrezido 2|||228|1o4|o
+Casa de Chandezil|mh|||Rua da Capela do Senhor dos Aflitos 566|4990-740||23f|1hb|o
+Casa do Pinheiro|h||||||21p|1nz|o
+Casinha do Poço|ah||||||27n|1tc|o
+Noah's Ark|ah||||||2df|1k8|o
+O Conforto Albergue|ah|||Rua Camino Portugués de Santiago|||2m4|1j9|o
+Pousada de Juventude|ah|||Rua Papa João Paulo II 815|||20g|1m8|o
+Quinta Labruja|mh|||Rua dos Valinhos 2|4990-655||2lf|1kc|o
+Quinta da Portela|mh||||||1k1|1ct|o
+Residencial Eido do Bispo|mo||||||261|1wm|o
+Residencial Marquês|h||||||21y|1jk|o
+Residencial O Garfo|mh||||||23k|1qv|o
+Residencial Pinheiro Manso|h|3|||||1s2|1bd|o
+Residencial Solar do Pessegueiro|h||||||1so|190|o
+Maison d'hôtes (nom non renseigné)|mh||||||2hu|1kr|mo
 Parque de Campismo e Caravanismo da Quinta de Pentieiros|cp|3||Rua de Pentieiros|4990-530|São Pedro D'Arcos|24g|15q|m
-Quartéis de Santa Justa|ch||||||278|xk|m
-Quinta da Ribeira|ch||||||271|23u|m
+Quartéis de Santa Justa|ch||||||278|xk|mo
+Quinta da Ribeira|ch||||||271|23u|mo

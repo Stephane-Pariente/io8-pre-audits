@@ -36,17 +36,17 @@ Nouvel Hôtel|h|2|12|66 Avenue Henri Vadon|83700||xx|1b2
 Hôtel Restaurant le Touring|h|4|10|1 Quai Albert 1er|83700||yg|1aa
 Hotel du Vieux Port|h|3|9|108 AVENUE DU COMMANDANT GUILBAUD|83700||yl|19u
 Hôtel Manalodj|h|4|5|1090 Avenue du Colonel Brooke|83700||15m|1dx
-Albert 1er|h|5|||83700||yf|1ab
-Auberge Provençale|h|2||Impasse des Sangliers 73|83530||xd|1x7
-Hôtel Igesa Agay|h||||83530||12a|1zy
-Hôtel Robinson Crusoé|h|||Boulevard Eugène Brieux 499|83530||za|24r
-Hôtel de la plage|h||||83530||xb|1yy
-La Kia Ora|mh|||Boulevard Jean Georges Branché 641|83530||1di|2i9
-Les Flots Bleus|h|3|||83530||12b|29d
-Mercure Saint-Raphaël Valescure|h|3|||83700||166|1gu
-Mistral|h||||83700||yo|1aa
-Relais des Calanques|h||||83530||1c9|2hw
-Royal Baumette|h|||Boulevard Eugène Brieux 45|83530||z6|23n
+Albert 1er|h|5|||83700||yf|1ab|o
+Auberge Provençale|h|2||Impasse des Sangliers 73|83530||xd|1x7|o
+Hôtel Igesa Agay|h||||83530||12a|1zy|o
+Hôtel Robinson Crusoé|h|||Boulevard Eugène Brieux 499|83530||za|24r|o
+Hôtel de la plage|h||||83530||xb|1yy|o
+La Kia Ora|mh|||Boulevard Jean Georges Branché 641|83530||1di|2i9|o
+Les Flots Bleus|h|3|||83530||12b|29d|o
+Mercure Saint-Raphaël Valescure|h|3|||83700||166|1gu|o
+Mistral|h||||83700||yo|1aa|o
+Relais des Calanques|h||||83530||1c9|2hw|o
+Royal Baumette|h|||Boulevard Eugène Brieux 45|83530||z6|23n|o
 Camping Agay Soleil|cp|1||1152 boulevard de la plage|83530||10z|22n|m
 Camping Azur Rivage|cp|2||1785 boulevard des lucioles|83530||124|290|m
 Camping Plage du  Dramont|cp|4||986 boulevard de la 36ème division du Texas|83700||||m
@@ -56,14 +56,14 @@ Camping de l'Ile d'Or|cp|4||4415 route de la Corniche|83700||wn|1t6|m
 Camping de l'Éléphant|cp|2||300 Avenue de Boulouris|83700||x4|1jc|m
 Camping la Vallée du Paradis|cp|4||Avenue de Gratadis|83530||12d|1y3|m
 Camping les Rives de l'Agay|cp|4||575 Avenue du Gratadis|83530||118|1y7|m
-Chalet (nom non renseigné)|ch||||83530||108|26l|m
-Hôtel (nom non renseigné)|h||||83700||xv|1ax|m
-Résidence Odalys le Nautic|ap|||Rue Agathonis 256|83530||10t|1z1|m
-Villa Domaine du Golf|ap|||Avenue des Golfs|83700||16m|1ef|m
+Chalet (nom non renseigné)|ch||||83530||108|26l|mo
+Hôtel (nom non renseigné)|h||||83700||xv|1ax|mo
+Résidence Odalys le Nautic|ap|||Rue Agathonis 256|83530||10t|1z1|mo
+Villa Domaine du Golf|ap|||Avenue des Golfs|83700||16m|1ef|mo
 Village de Vacances Asf Vacances l'Aigue Marine|vv|2||1030 boulevard de la plage|83530||112|22g|m
 Village de Vacances Saint-Raphaël Valescure|vv|2||182 Avenue des Mimosas|83700||13g|1df|m
 Village de Vacances Ufcv le Haut-Peyron|vv|1||50 boulevard jean dorat|83700||z6|1gp|m
 Village de Vacances les Genévriers|vv|3||112 Boulevard du Suveret|83700||14l|1d3|m
-Village de vacances|ch||||83700||12z|1cl|m
+Village de vacances|ch||||83700||12z|1cl|mo
 Vv le Rebori|vv|2||Avenue des Magnolias|83700||vm|1fd|m
-le Belvedere|ap||||83700||yi|1cj|m
+le Belvedere|ap||||83700||yi|1cj|mo

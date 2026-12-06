@@ -1,7 +1,7 @@
 @f84049|44.0|4.9|fr|Gigondas
 Hôtel Restaurant Montmirail|h|3|29|Château des Eaux|84190||12b|t8
 Hôtel les Florets|h|3|15|1243 Route des florets|84190||19e|wg
-Gite d'étape des Dentelles de Montmirail|mh||||84190||19y|t3
-Gîte Grande Montagne|mh||||84190||1dm|z9
-Les Chambres de l'Oustalet|mh|||Place de la Fontaine|84190||19g|t6
-Mas de Lencieux|mh|||Chemin de Lencieu 2695|84190||1ed|10h
+Gite d'étape des Dentelles de Montmirail|mh||||84190||19y|t3|o
+Gîte Grande Montagne|mh||||84190||1dm|z9|o
+Les Chambres de l'Oustalet|mh|||Place de la Fontaine|84190||19g|t6|o
+Mas de Lencieux|mh|||Chemin de Lencieu 2695|84190||1ed|10h|o

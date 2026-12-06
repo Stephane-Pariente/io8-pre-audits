@@ -1,13 +1,13 @@
 @f66048|42.3|3.0|fr|Cerbère
 Hôtel la Vigie|h|3|19|3 route d'Espagne|66290||12z|1ar
-Epaf Vacances|h||||66290||134|19y
-Hôtel Arago|h|||Rue des Porteurs 9|66290||12r|1ag
-Hôtel Belvédère du Rayon Vert|ap||||66290||141|1ak
-Hôtel Central|h||||66290||136|19h
-Hôtel Le Ribéral|h||||66290||138|19m
-La Dorade|h||||66290||139|19w
-La Villa Rosace|mh||||66290||130|19y
-Résidence Orfea Cerbère|h|||Rue des Oliviers|66290||13r|18h
-Résidence Victor Jara|h||||66290||12w|1a8
-Village des Aloès|h|3||Avenue de Peyrefitte 65|66290||16z|18j
-Location Mer-vermeille|ch||||66290||18d|17a|m
+Epaf Vacances|h||||66290||134|19y|o
+Hôtel Arago|h|||Rue des Porteurs 9|66290||12r|1ag|o
+Hôtel Belvédère du Rayon Vert|ap||||66290||141|1ak|o
+Hôtel Central|h||||66290||136|19h|o
+Hôtel Le Ribéral|h||||66290||138|19m|o
+La Dorade|h||||66290||139|19w|o
+La Villa Rosace|mh||||66290||130|19y|o
+Résidence Orfea Cerbère|h|||Rue des Oliviers|66290||13r|18h|o
+Résidence Victor Jara|h||||66290||12w|1a8|o
+Village des Aloès|h|3||Avenue de Peyrefitte 65|66290||16z|18j|o
+Location Mer-vermeille|ch||||66290||18d|17a|mo

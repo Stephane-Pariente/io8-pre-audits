@@ -2,9 +2,9 @@
 Résidence Cap Green|rt|3|78|17 avenue du Golf|22240||12k|1ma
 Hôtel de Diane|h|4|45|12 allée des acacias|22240||12g|1hx
 Hôtel le Manoir Saint-Michel|h|3|20|38 rue de la carquois|22240||13p|1mn
-Chambre d´hote|mh||||22240||121|1lh
-Hôtel Au Bon Accueil|h|||Allée des Acacias Sables d Or les Pins|22240||12b|1hp
-Hôtel des Pins|h|||Avenue des Acacias Sables d Or les Pins|22240||12a|1hw
-La Fontaine de Resnel|mh||||22240||158|1rz
+Chambre d´hote|mh||||22240||121|1lh|o
+Hôtel Au Bon Accueil|h|||Allée des Acacias Sables d Or les Pins|22240||12b|1hp|o
+Hôtel des Pins|h|||Avenue des Acacias Sables d Or les Pins|22240||12a|1hw|o
+La Fontaine de Resnel|mh||||22240||158|1rz|o
 Camping d'Armor|cp|2||La ville Oie, Pléhérel Plage|22240||172|1v8|m
-Lagrange Vacances|ap|||Avenue du Golf 17|22240||12a|1mj|m
+Lagrange Vacances|ap|||Avenue du Golf 17|22240||12a|1mj|mo

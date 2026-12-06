@@ -3,10 +3,10 @@ Hôtel le Pavillon|h|3|75|La Montagnette|34420||10f|1fx
 Hôtel Première Classe Béziers Villeneuve-Lès-Béziers|h|1|72|1 rue de l'Acropole|34420||117|1cw
 Hôtel B&B Béziers|h|2|60|Rue de l'Acropole|34420||119|1cs
 Hôtel ibis Budget Béziers Est Méditerranée|h|2|42|4 rue Actipolis|34420||10u|1d6
-B&B Hôtel|h|||Parc actipolis|34420||116|1co
-Campanile|h|2|||34420||119|1d0
-Ibis|h||||34420||11h|1di
-La Chamberte|mh|||Rue de la Source 10|34420||vf|1ei
-P'tit Dej Hôtel Beziers|h||||34420||zz|1g7
-Péniche Durandal|mh||||34420||y4|19i
+B&B Hôtel|h|||Parc actipolis|34420||116|1co|o
+Campanile|h|2|||34420||119|1d0|o
+Ibis|h||||34420||11h|1di|o
+La Chamberte|mh|||Rue de la Source 10|34420||vf|1ei|o
+P'tit Dej Hôtel Beziers|h||||34420||zz|1g7|o
+Péniche Durandal|mh||||34420||y4|19i|o
 Camping les Berges du Canal|cp|4||Promenade des vernets|34420||wn|1eh|m

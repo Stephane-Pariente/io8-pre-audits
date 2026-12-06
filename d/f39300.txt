@@ -5,12 +5,12 @@ Hotel du Beryl|h|3|40|805 Boulevard de l'Europe|39000||1fd|1a4
 Logis Hôtel Restaurant le Grill|h|3|40|1055 boulevard de l'Europe|39000||1fr|19s
 Hôtel du Parc Restaurant Rouget de Lisle|h|3|34|9 avenue Jean Moulin|39000||1c2|17q
 Nouvel Hôtel Lons-Le-Saunier|h|2|25|50 rue Lecourbe|39000||1ck|15g
-Hôtel Gambetta|h|||Boulevard Gambetta 4|39000||1b1|16m
-Hôtel Terminus|h|||Avenue Aristide Briand 37|39000||1az|163
-Évasion secrète|ap||2||39000||1b9|128|m
-Appart cocooning terrasse|ap|||72 B|39000||1c8|13c|m
-Appartement touristique (nom non renseigné)|ap||||39000||1ch|16t|m
+Hôtel Gambetta|h|||Boulevard Gambetta 4|39000||1b1|16m|o
+Hôtel Terminus|h|||Avenue Aristide Briand 37|39000||1az|163|o
+Évasion secrète|ap||2||39000||1b9|128|mo
+Appart cocooning terrasse|ap|||72 B|39000||1c8|13c|mo
+Appartement touristique (nom non renseigné)|ap||||39000||1ch|16t|mo
 Camping de la Marjorie|cp|4||640 boulevard de l'Europe|39000||1fa|1au|m
-La Maison de la Douce Heure|ap||||39000||1bx|17f|m
-Le 16|ap||||39000||1cn|17h|m
-Les Gîtes d'Élytine|ap||||39000||1az|12f|m
+La Maison de la Douce Heure|ap||||39000||1bx|17f|mo
+Le 16|ap||||39000||1cn|17h|mo
+Les Gîtes d'Élytine|ap||||39000||1az|12f|mo

@@ -9,16 +9,16 @@ Hôtel de France et d'Europe|h|3|22|9 Avenue de la gare|29900||1cl|1ea
 Hôtel les Sables Blancs|h|4|21|45 rue des Sables Blancs|29900||1eg|1ah
 Hôtel du Port|h|2|11|11 bis avenue Pierre Guéguin|29900||1c3|1ei
 Hôtel Kermor|h|3|11|37 rue des sables blancs|29900||1ec|1ao
-Auberge de jeunesse|ah||8||29900||1au|1ep
-Hôtel Modern|h|||Rue du Lin 5|29900||1cu|1f8
-Hôtel des Gens de Mer|h||||29900||1d2|1gq
-Ker Moor|h|||Rue des Sables-Blancs 37|29900||1ec|1am
-Les Grand Voyageurs|h||||29900||1bl|1ej
-Villa des Sables|mh|||Boulevard Alfred Guillou 12|29900||1c6|1bn
+Auberge de jeunesse|ah||8||29900||1au|1ep|o
+Hôtel Modern|h|||Rue du Lin 5|29900||1cu|1f8|o
+Hôtel des Gens de Mer|h||||29900||1d2|1gq|o
+Ker Moor|h|||Rue des Sables-Blancs 37|29900||1ec|1am|o
+Les Grand Voyageurs|h||||29900||1bl|1ej|o
+Villa des Sables|mh|||Boulevard Alfred Guillou 12|29900||1c6|1bn|o
 Camping de Lochrist|cp|2||3 chemin de Lochrist|29900||1kr|1e7|m
 Camping du Moulin d'Aurore|cp|2||49 rue de trégunc|29900||1ai|1ij|m
 Camping le Cabellou Plage|cp|5||Avenue du Cabellou|29900||17y|1jy|m
 Camping les Prés Verts|cp|3||Chemin de Kernous|29900||1gv|18s|m
 Camping les Sables Blancs|cp|4||17 Avenue du dorlett|29900||1el|1bk|m
-Gîte Grand Moros|ch|||Rue de Kérose 70|29900||1dn|1kx|m
-Pontage|ch||||29900||1da|1pv|m
+Gîte Grand Moros|ch|||Rue de Kérose 70|29900||1dn|1kx|mo
+Pontage|ch||||29900||1da|1pv|mo

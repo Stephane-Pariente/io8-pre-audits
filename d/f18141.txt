@@ -1,7 +1,7 @@
 @f18141|47.0|2.1|fr|Mehun-sur-Yèvre
 Hôtel le Dormeux|h|2|8|5 rue Henri Boulard|18500||145|vr
-Les Aubuées|mh||2|Rue de Montcameau 51|18500||112|12a
-Au Clair de Lune|mh|||Impasse de la Croix Blanche 1|18500||147|xa
+Les Aubuées|mh||2|Rue de Montcameau 51|18500||112|12a|o
+Au Clair de Lune|mh|||Impasse de la Croix Blanche 1|18500||147|xa|o
 Camping Municipal de Mehun sur Yèvre|cp|2||AVENUE DU CHAMPS DE FOIRE|18500||15b|wt|m
-Gîte du Château Charles VII|ap|2||Chemin Tour des Champs 15|18500||13g|xp|m
-Le Moulin de Crécy|ap|3|||18500||170|sz|m
+Gîte du Château Charles VII|ap|2||Chemin Tour des Champs 15|18500||13g|xp|mo
+Le Moulin de Crécy|ap|3|||18500||170|sz|mo

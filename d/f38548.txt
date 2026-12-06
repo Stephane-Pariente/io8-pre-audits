@@ -9,15 +9,15 @@ Hôtel la Taïga|h|2|10|150 rue des Jeux Olympiques de 1968|38250||180|14u
 Hôtel du Centre|h|1|9|54 RUE GAMBETTA|38250||1b5|15y
 Hôtel à la Ferme du Bois Barbu|h|2|8|Ferme du Bois Barbu|38250||1a9|10w
 Hôtel le Val Lachard|h|4|6|Chemin des prés|38250||18e|15w
-JOY Villard de Lans|h||18|Avenue du Professeur Nobécourt 309|38250||1ap|16n
-Auberge les 4 Montagnes|h||||38250||1cg|16n
-Gîte d'étape l'Essendole|ah||||38250||1bs|1c7
-Hôtel Les Bruyères|h||||38250||1b5|15h
-Résidence Diamant|ah|||52|38250||1cc|18e
+JOY Villard de Lans|h||18|Avenue du Professeur Nobécourt 309|38250||1ap|16n|o
+Auberge les 4 Montagnes|h||||38250||1cg|16n|o
+Gîte d'étape l'Essendole|ah||||38250||1bs|1c7|o
+Hôtel Les Bruyères|h||||38250||1b5|15h|o
+Résidence Diamant|ah|||52|38250||1cc|18e|o
 Camping le Domaine de l'Oursière|cp|4||1080 avenue du Général de Gaulle|38250||1dd|17e|m
-Chalet (nom non renseigné)|ch||||38250||1e0|16s|m
-Chalet (nom non renseigné)|ch||||38250||1b0|15n|m
-Gîte du Col Vert|ch||||38250||197|17z|m
-La Croix Margot|ap||||38250||1bq|17h|m
-Le Refuge du Balcon - meublé 4 étoiles|ap|||Résidence Les Arolles 16k allée des Chamois|38250||14k|18n|m
-Résidence les tennis|ap|||Rue de la Fleur du Roy|38250||1a6|15c|m
+Chalet (nom non renseigné)|ch||||38250||1e0|16s|mo
+Chalet (nom non renseigné)|ch||||38250||1b0|15n|mo
+Gîte du Col Vert|ch||||38250||197|17z|mo
+La Croix Margot|ap||||38250||1bq|17h|mo
+Le Refuge du Balcon - meublé 4 étoiles|ap|||Résidence Les Arolles 16k allée des Chamois|38250||14k|18n|mo
+Résidence les tennis|ap|||Rue de la Fleur du Roy|38250||1a6|15c|mo

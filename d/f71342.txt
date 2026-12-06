@@ -6,13 +6,13 @@ Hôtel de la Basilique|h|3|40|18 rue de la Visitation|71600||15x|xw
 The Originals City Hotel Paray le Monial|h|3|28|Zone d'Activité Commerciale du champ bossu|71600||1aq|wp
 Hôtel Restaurant aux Vendanges de Bourgogne|h|2|15|5 rue Denis Papin|71600||14q|wi
 Hôtel l'Apostrophe|h|3|14|27 avenue de la Gare|71600||156|vi
-Maison du sacre coeur centre spirituel|h||34||71600||16b|xw
-B&B Hôtel|h|2||Rue de la Grande Bruyère|71600||1aw|x4
-Bar-Hôtel-Restaurant du Champ de Foire|h|||Rue Louis Desrichard 2|71600||16j|x7
-La Maison de Verneuil|h|||Avenue de Bethléem 2|71600||162|yy
-Le Clos des Étoiles|mh|||Avenue Charles de Gaulle 57|71600||15e|w9
-Maison Cor Christi|h|||14 Rue de la Visitation|71600||15z|xt
-Hôtel (nom non renseigné)|h||9||71600||159|10r|m
-Gîte du Quai Sud|ch||2|Espace Quai Sud|71600||15j|v0|m
+Maison du sacre coeur centre spirituel|h||34||71600||16b|xw|o
+B&B Hôtel|h|2||Rue de la Grande Bruyère|71600||1aw|x4|o
+Bar-Hôtel-Restaurant du Champ de Foire|h|||Rue Louis Desrichard 2|71600||16j|x7|o
+La Maison de Verneuil|h|||Avenue de Bethléem 2|71600||162|yy|o
+Le Clos des Étoiles|mh|||Avenue Charles de Gaulle 57|71600||15e|w9|o
+Maison Cor Christi|h|||14 Rue de la Visitation|71600||15z|xt|o
+Hôtel (nom non renseigné)|h||9||71600||159|10r|mo
+Gîte du Quai Sud|ch||2|Espace Quai Sud|71600||15j|v0|mo
 Camping au Bon Endroit|cp|4||19 rue du gué léger|71600||17r|t4|m
-Maison d'hôtes (nom non renseigné)|mh||||71600||1p2|ym|m
+Maison d'hôtes (nom non renseigné)|mh||||71600||1p2|ym|mo

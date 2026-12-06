@@ -8,6 +8,6 @@ Residence Carlton|rt|4|29|9 Bis avenue Albert 1er|06310||tc|zu
 Hôtel Marcellin|h|2|19|18 avenue Albert 1er|06310||th|zr
 Hôtel Select|h|2|19|1 rue André Cane|06310||tu|10a
 Hôtel le Havre Bleu|h|2|11|29 boulevard Maréchal Joffre|06310||td|zc
-Le Chaudron|h|2|||06310||se|zb
-Madame Brouchet|mh||||06310||un|yv
-Riviera|h|3|||06310||tg|116
+Le Chaudron|h|2|||06310||se|zb|o
+Madame Brouchet|mh||||06310||un|yv|o
+Riviera|h|3|||06310||tg|116|o

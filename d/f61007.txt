@@ -1,13 +1,13 @@
 @f61007|48.6|-0.6|fr|Athis-Val de Rouvre
-Gîte G182|mh||||61100||1hy|v2
-La boutique de Laurence|mh||||61100||1mr|1fm
-Chalet (nom non renseigné)|ch||||61430||1g7|1gp|m
-Chalet (nom non renseigné)|ch||||61100||1n6|1mn|m
-Fleurs de Pommiers|ch||||61100||1qi|1h5|m
-Gite des Rivières|ch||||61430||1l1|1kj|m
-La Petite Crêmerie|ch|||La Rue|61100||1oj|1k5|m
-La Roulotte à Bruno|ch|||La Rue|61100||1oi|1ke|m
-Le Chalet du Bout du Monde|ch|||La Rue|61100||1on|1k7|m
-Le Cottage|ch|||La Rue|61100||1oj|1k7|m
-Le Four à Pain|ch|||La Rue|61100||1om|1kb|m
-Pommes à Cidre|ch||||61100||1qi|1h7|m
+Gîte G182|mh||||61100||1hy|v2|o
+La boutique de Laurence|mh||||61100||1mr|1fm|o
+Chalet (nom non renseigné)|ch||||61430||1g7|1gp|mo
+Chalet (nom non renseigné)|ch||||61100||1n6|1mn|mo
+Fleurs de Pommiers|ch||||61100||1qi|1h5|mo
+Gite des Rivières|ch||||61430||1l1|1kj|mo
+La Petite Crêmerie|ch|||La Rue|61100||1oj|1k5|mo
+La Roulotte à Bruno|ch|||La Rue|61100||1oi|1ke|mo
+Le Chalet du Bout du Monde|ch|||La Rue|61100||1on|1k7|mo
+Le Cottage|ch|||La Rue|61100||1oj|1k7|mo
+Le Four à Pain|ch|||La Rue|61100||1om|1kb|mo
+Pommes à Cidre|ch||||61100||1qi|1h7|mo

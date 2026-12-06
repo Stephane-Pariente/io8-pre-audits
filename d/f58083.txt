@@ -1,6 +1,6 @@
 @f58083|47.1|3.5|fr|Corbigny
 Hôtel la Buissonnière|h|3|24|36 Place Saint-Jean|58800||16x|1du
 Hôtel de l'Europe|h|3|18|7 Grande rue|58800||17m|1f2
-Aux Poids Lourds|h||||58800||17d|1eq
-La Buissonière|h||||58800||16y|1dt
-La ferme des douceurs|mh|||Rue Jotine|58800||17a|1tj
+Aux Poids Lourds|h||||58800||17d|1eq|o
+La Buissonière|h||||58800||16y|1dt|o
+La ferme des douceurs|mh|||Rue Jotine|58800||17a|1tj|o

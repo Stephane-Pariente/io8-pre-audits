@@ -12,6 +12,6 @@ Hôtel Marin|h|2|26|102 avenue Robert Buron|53000||1cs|12k
 Hôtel du Maine|h|3|19|98 avenue Robert Buron|53000||1c6|120
 Hostellerie à la Bonne Auberge|h|2|17|170 rue de Bretagne|53000||1b9|vc
 Auberge des Remparts|h|2|12|2-4 Carrefour aux Toiles|53000||1b7|yi
-B&B Hotel|h|2|66|Boulevard Bertrand du Guesclin|53000||1bn|tb
-Foyer Etudiants|h||||53000||18w|13b
-Manoir de Rouessé|mh||||53000||19c|t8
+B&B Hotel|h|2|66|Boulevard Bertrand du Guesclin|53000||1bn|tb|o
+Foyer Etudiants|h||||53000||18w|13b|o
+Manoir de Rouessé|mh||||53000||19c|t8|o

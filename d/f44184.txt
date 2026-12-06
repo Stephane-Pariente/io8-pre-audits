@@ -12,8 +12,8 @@ Hotel de l’Europe The Originals City Saint Nazaire|h|3|34|2 Place des martyrs 
 Best Western Hôtel de la Plage|h|3|31|37 rue du Commandant Charcot|44600||12f|xf
 Hôtel Anaïade|h|3|30|45 route de fondeline|44600||1fs|s5
 Hôtel le Berry|h|3|27|1 place Pierre Semard|44600||1fe|1gh
-Hôtel Le Bretagne|h||||44600||1ck|1fr
-La Belle Etoile|h|||Rue Jean Jaurès 45|44600||1du|1gm
-Le Poulpe|ah||||44600||1cb|1hd
+Hôtel Le Bretagne|h||||44600||1ck|1fr|o
+La Belle Etoile|h|||Rue Jean Jaurès 45|44600||1du|1gm|o
+Le Poulpe|ah||||44600||1cb|1hd|o
 Camping de l'Eve|cp|4||Route du fort de l'Eve Saint Marc sur Mer|44600||135|yr|m
-Hôtel (nom non renseigné)|h||||44600||1cg|1ho|m
+Hôtel (nom non renseigné)|h||||44600||1cg|1ho|mo

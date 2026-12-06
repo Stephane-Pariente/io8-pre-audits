@@ -23,22 +23,22 @@ Hôtel Louise de Savoie|h|2|19|6-8 rue du docteur ducoux|41000||1hn|wo
 Hôtel Restaurant le Pavillon|h|2|17|2 avenue du Président Wilson|41000||1f4|12q
 Hôtel Côté Loire|h|2|8|2 place de la Grève|41000||1es|10d
 Hôtel le Médicis|h|3|8|2 ALLéE FRANCOIS Ier|41000||1f8|wm
-Centre Régional Jeunesse et Sport|ah||28|11|41000||1c7|sp
-Hôtel du Lycée d'hotellerie et du Tourisme|h||6|174|41000||1bu|tj
-Appart'Tourisme Blois Châteaux de la Loire|h||||41000||1ff|10p
-B&B Hotel|h||||41000||1ma|113
-Beelodge Blois|h|||Rue Germaine Tillion 1|41000||1fn|yn
-Demeure des Cordeliers|mh||||41000||1gg|116
-Hôtel du Bellay|h||||41000||1ge|109
-La Forge du Roy|mh||||41000||1fq|10k
-La Renaissance|h|2|||41000||1g3|zl
-Les Grouets|ah||||41000||16j|o1
-Maison de Thomas|mh|||Rue Beauvoir 12|41000||1gb|10m
-Les Suites de Blois|ap||4|Rue de la Voûte du Château 1|41000||1fr|10i|m
-HAPPY LOFT - Location meublée touristique|ap||2|Rue des Trois Marchands 11|41000||1f8|10a|m
-Happy Cocoon|ap||2||41000||1gc|12f|m
-Happy Kool|ap||1|Rue Franciade 10|41000||1gs|zl|m
-Chez Alicia|ch||||41000||1hd|133|m
-Tio Roberto|ap|||73|41000||1e6|12r|m
-Tour Beauvoir|ch||||41000||1gc|10p|m
-maison de vacances|ap||||41000||1es|145|m
+Centre Régional Jeunesse et Sport|ah||28|11|41000||1c7|sp|o
+Hôtel du Lycée d'hotellerie et du Tourisme|h||6|174|41000||1bu|tj|o
+Appart'Tourisme Blois Châteaux de la Loire|h||||41000||1ff|10p|o
+B&B Hotel|h||||41000||1ma|113|o
+Beelodge Blois|h|||Rue Germaine Tillion 1|41000||1fn|yn|o
+Demeure des Cordeliers|mh||||41000||1gg|116|o
+Hôtel du Bellay|h||||41000||1ge|109|o
+La Forge du Roy|mh||||41000||1fq|10k|o
+La Renaissance|h|2|||41000||1g3|zl|o
+Les Grouets|ah||||41000||16j|o1|o
+Maison de Thomas|mh|||Rue Beauvoir 12|41000||1gb|10m|o
+Les Suites de Blois|ap||4|Rue de la Voûte du Château 1|41000||1fr|10i|mo
+HAPPY LOFT - Location meublée touristique|ap||2|Rue des Trois Marchands 11|41000||1f8|10a|mo
+Happy Cocoon|ap||2||41000||1gc|12f|mo
+Happy Kool|ap||1|Rue Franciade 10|41000||1gs|zl|mo
+Chez Alicia|ch||||41000||1hd|133|mo
+Tio Roberto|ap|||73|41000||1e6|12r|mo
+Tour Beauvoir|ch||||41000||1gc|10p|mo
+maison de vacances|ap||||41000||1es|145|mo

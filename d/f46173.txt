@@ -1,7 +1,7 @@
 @f46173|44.2|1.6|fr|Limogne-en-Quercy
-Au Bon Marché|mh||||46260||1j0|1b1
-Gîte Communal|mo|||Rue de la Halle|46260||1j2|1bd
-La maison en chemin|mh||||46260||1iz|1b0
-Mas du cartographe|mh||||46260||1li|1iu
+Au Bon Marché|mh||||46260||1j0|1b1|o
+Gîte Communal|mo|||Rue de la Halle|46260||1j2|1bd|o
+La maison en chemin|mh||||46260||1iz|1b0|o
+Mas du cartographe|mh||||46260||1li|1iu|o
 Camping le Bel Air|cp|2||Rue de la Piscine|46260||1ie|19t|m
-Le Séchoir de Limogne|ap|||Route de l'Aveyron 1690|46260||1h3|1hm|m
+Le Séchoir de Limogne|ap|||Route de l'Aveyron 1690|46260||1h3|1hm|mo

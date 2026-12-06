@@ -17,72 +17,72 @@ Hôtel les Grangettes|h|2|28|2 La Chaudanne|73550|||
 Hôtel & Lodge Adray Telebar|h|3|23|2020 ROUTE DE L'ALTIPORT|73550||1ih|1bq
 Hôtel l'Hélios|h|5|18|Route de la Renarde, chemin Durupt|73550||1j2|1av
 Hotel la Croix Jean-Claude|h|3|15|Rue de la Resse|73550||1s3|17c
-Mont Vallon|h|4|85|Route du Châtelet|73550||1bm|1ej
-L'Éterlou|h|3|62||73550||1i0|1aa
-Le Savoy|h|4|38||73550||1io|1a3
-Refuge de la Traye|h|5|7||73550||1ry|10d
-Allodis|h||||73550||1hm|1cp
-Altiport Hotel|h||||73550||1lf|1dv
-Aspen Park|h||||73550||1iu|1cw
-Hotel Le Tremplin|h||||73550||1hv|1ae
-Le Grand Cœur|h||||73550||1ix|1ae
-Les Chalets Morel|h||||73550||1kp|1ae
-Les Cimes de Morel|h|||Route de Morel|73550||1kh|1at
-Maéva Les Bleuets Club Hôtel|ap||||73550||1c6|1dx
-TTR Mountain Lodge|h||||73550||1ch|1cw
-L’Hévana|ap||92||73550||1iw|19v|m
-Chalet La Petite Caché|ch||5|Rue des Cezares|73550||1tk|16k|m
-Alpages du Mottaret A|ap||||73550||1ar|1f7|m
-Appartement touristique (nom non renseigné)|ap||||73550||1cm|1eb|m
-Appartement touristique (nom non renseigné)|ap||||73550||1ct|1ee|m
-Appartement touristique (nom non renseigné)|ap||||73550||1cf|1d1|m
-Appartement touristique (nom non renseigné)|ap||||73550||1br|1ew|m
-Appartement touristique (nom non renseigné)|ap||||73550||1av|1fc|m
-Cassines A|ap||||73550||1cp|1cs|m
-Chalet Clémentine|ap||||73550||1ay|1f6|m
-Chalet La Tourterelle|ch||||73550||1nl|19f|m
-Chalet Teranga Meribel|ch|||119|73550||1sj|17i|m
-Florilege|ap||||73550||1b2|1f7|m
-Gaillard|ap||||73550||1b0|1fa|m
-Grand Dou 8|ap||||73550||1co|1ec|m
-L'Aiguille du Fruit|ap||||73550||1c8|1cz|m
-L'Alpinéa|ap||||73550||1c2|1ck|m
-L'Antarès|ap||||73550||1cm|1cb|m
-L'Arc en Ciel|ap||||73550||1cg|1c2|m
-L'Arpasson|ap||||73550||1c5|1c4|m
-L'Orionde|ap||||73550||1cl|1d1|m
-La Grande Rosière|ap||||73550||1c4|1dj|m
-La Grange|ap|||Route Saint-Joseph|73550||1sk|17a|m
-La Saulire|ap||||73550||1by|1cs|m
-Lama|ap||||73550||1bb|1f4|m
-Le Cairn de Tuéda|ap||||73550||1at|1fc|m
-Le Cassiopée|ap||||73550||1cn|1cx|m
-Le Creux de l'Ours|ap||||73550||1cc|1bk|m
-Le Dandy|ap||||73550||1c8|1c6|m
-Le Fontany|ap||||73550||1c5|1cd|m
-Le Gébroulaz|ap||||73550||1c7|1by|m
-Le Lac Blanc|ap||||73550||1cd|1ba|m
-Le Mont Vallon|ap||||73550||1c8|1d8|m
-Le Nantchu|ap||||73550||1ca|1bp|m
-Le Pas du Lac|ap||||73550||1c3|1d6|m
-Le Peillon|ap|3||Rue des Jeux Olympiques 449|73550||1iq|1a2|m
-Le Plein Soleil|ap||||73550||1c7|1dn|m
-Le Pralin|ap||||73550||1bi|1er|m
-Le Roc de Tougne|ap||||73550||1c3|1dd|m
-Le Sherpa|ap||||73550||1b8|1f1|m
-Les Asphodeles|ap||||73550||1ce|1ci|m
-Les Cembros|ap||||73550||1c2|1c9|m
-Les Cimes 1|ap||||73550||1cb|1b6|m
-Les Granges de Chandon|ch|||Chemin des Champs|73350||1ov|171|m
-Les Plattières|ap||||73550||1bp|1er|m
-Les Provères|ap||||73550||1by|1d0|m
-Les Sonnailles|ap||||73550||1c1|1ct|m
-Les Verdons|ap||||73550||1by|1cn|m
-Les Érines|ap||||73550||1c3|1d0|m
-Moraine|ap||||73550||1bb|1fc|m
-Méribel Chalet|ch|||Impasse Plan du Moulin|73550||1ji|1ak|m
-Olympie|ap||||73550||1bd|1eq|m
-Plan du Lac|ap||||73550||1bb|1eu|m
-Tuéda|ap||||73550||1bk|1f3|m
+Mont Vallon|h|4|85|Route du Châtelet|73550||1bm|1ej|o
+L'Éterlou|h|3|62||73550||1i0|1aa|o
+Le Savoy|h|4|38||73550||1io|1a3|o
+Refuge de la Traye|h|5|7||73550||1ry|10d|o
+Allodis|h||||73550||1hm|1cp|o
+Altiport Hotel|h||||73550||1lf|1dv|o
+Aspen Park|h||||73550||1iu|1cw|o
+Hotel Le Tremplin|h||||73550||1hv|1ae|o
+Le Grand Cœur|h||||73550||1ix|1ae|o
+Les Chalets Morel|h||||73550||1kp|1ae|o
+Les Cimes de Morel|h|||Route de Morel|73550||1kh|1at|o
+Maéva Les Bleuets Club Hôtel|ap||||73550||1c6|1dx|o
+TTR Mountain Lodge|h||||73550||1ch|1cw|o
+L’Hévana|ap||92||73550||1iw|19v|mo
+Chalet La Petite Caché|ch||5|Rue des Cezares|73550||1tk|16k|mo
+Alpages du Mottaret A|ap||||73550||1ar|1f7|mo
+Appartement touristique (nom non renseigné)|ap||||73550||1cm|1eb|mo
+Appartement touristique (nom non renseigné)|ap||||73550||1ct|1ee|mo
+Appartement touristique (nom non renseigné)|ap||||73550||1cf|1d1|mo
+Appartement touristique (nom non renseigné)|ap||||73550||1br|1ew|mo
+Appartement touristique (nom non renseigné)|ap||||73550||1av|1fc|mo
+Cassines A|ap||||73550||1cp|1cs|mo
+Chalet Clémentine|ap||||73550||1ay|1f6|mo
+Chalet La Tourterelle|ch||||73550||1nl|19f|mo
+Chalet Teranga Meribel|ch|||119|73550||1sj|17i|mo
+Florilege|ap||||73550||1b2|1f7|mo
+Gaillard|ap||||73550||1b0|1fa|mo
+Grand Dou 8|ap||||73550||1co|1ec|mo
+L'Aiguille du Fruit|ap||||73550||1c8|1cz|mo
+L'Alpinéa|ap||||73550||1c2|1ck|mo
+L'Antarès|ap||||73550||1cm|1cb|mo
+L'Arc en Ciel|ap||||73550||1cg|1c2|mo
+L'Arpasson|ap||||73550||1c5|1c4|mo
+L'Orionde|ap||||73550||1cl|1d1|mo
+La Grande Rosière|ap||||73550||1c4|1dj|mo
+La Grange|ap|||Route Saint-Joseph|73550||1sk|17a|mo
+La Saulire|ap||||73550||1by|1cs|mo
+Lama|ap||||73550||1bb|1f4|mo
+Le Cairn de Tuéda|ap||||73550||1at|1fc|mo
+Le Cassiopée|ap||||73550||1cn|1cx|mo
+Le Creux de l'Ours|ap||||73550||1cc|1bk|mo
+Le Dandy|ap||||73550||1c8|1c6|mo
+Le Fontany|ap||||73550||1c5|1cd|mo
+Le Gébroulaz|ap||||73550||1c7|1by|mo
+Le Lac Blanc|ap||||73550||1cd|1ba|mo
+Le Mont Vallon|ap||||73550||1c8|1d8|mo
+Le Nantchu|ap||||73550||1ca|1bp|mo
+Le Pas du Lac|ap||||73550||1c3|1d6|mo
+Le Peillon|ap|3||Rue des Jeux Olympiques 449|73550||1iq|1a2|mo
+Le Plein Soleil|ap||||73550||1c7|1dn|mo
+Le Pralin|ap||||73550||1bi|1er|mo
+Le Roc de Tougne|ap||||73550||1c3|1dd|mo
+Le Sherpa|ap||||73550||1b8|1f1|mo
+Les Asphodeles|ap||||73550||1ce|1ci|mo
+Les Cembros|ap||||73550||1c2|1c9|mo
+Les Cimes 1|ap||||73550||1cb|1b6|mo
+Les Granges de Chandon|ch|||Chemin des Champs|73350||1ov|171|mo
+Les Plattières|ap||||73550||1bp|1er|mo
+Les Provères|ap||||73550||1by|1d0|mo
+Les Sonnailles|ap||||73550||1c1|1ct|mo
+Les Verdons|ap||||73550||1by|1cn|mo
+Les Érines|ap||||73550||1c3|1d0|mo
+Moraine|ap||||73550||1bb|1fc|mo
+Méribel Chalet|ch|||Impasse Plan du Moulin|73550||1ji|1ak|mo
+Olympie|ap||||73550||1bd|1eq|mo
+Plan du Lac|ap||||73550||1bb|1eu|mo
+Tuéda|ap||||73550||1bk|1f3|mo
 Village Vacances le Chamois d'Or|vv|3||Chemin Robert Rondi|73550||1ka|1bf|m
 Village de Vacances Atscaf Altitude 1600|vv|1||716 route de l'Altiport|73550||1jr|1b7|m

@@ -28,23 +28,23 @@ Hôtel de la Loge|h|3|22|1 rue Fabriques d'en Nabot|66000||1jg|1hx
 Hôtel Paris Barcelone|h|3|22|1 avenue du général de gaulle|66000||1il|1e3
 Hôtel Nyx|h|3|17|62 bis avenue du Général de Gaulle|66100|||
 Hôtel Aragon|h|2|15|17 avenue Gilbert Brutus|66000||1ht|1gq
-Aparthotel Adagio Access Perpignan|h||||66000||1k4|1h8
-Auberge de Jeunesse|ah|2|||66000||1ju|1f4
-B&B Hotels|h|3||Boulevard Thomas Wilson 8|66000||1k2|1ig
-B&w|h||||66000||1rd|1d5
-B&b Hôtel|h||||66000||1vm|1hp
-B&b Hôtel Perpignan Saint-Charles|h|||Avenue Julien Panchot 3429|66000||1d9|15r
-Brit Hotel Porta d'Espanya|h|3|||66100||18d|1fd
-Château La Tour Apollinaire|h||||66000||1m1|1gm
-Fasthotel|h||||66000||1fj|19b
-Hôtel Mercure Centre|h|4|||66000||1k8|1i5
-Hôtel l'Express|h||||66000||1im|1e8
-Ibis Perpignan Sud St Charles|h||||66000||1e8|16d
-La maison du pèlerin à Perpignan|mh||||66000||1ir|1he
-Maison du Pèlerin - Chemin de Saint-Jacques-de-Compostelle|ah||||66000||1ia|1gw
-Mondial Hotel Perpignan **|h|3|||66000||1jk|1gi
-Résidence Jules Verne|mh||||66000||1gu|1hm
-Villa Duflot Perpignan|h|4|||66000||1cb|1fh
-Les Cottages de Perpignan|ch|4|||66000||1ro|1pm|m
-Myperpignan|ap||||66000||1ip|1j2|m
+Aparthotel Adagio Access Perpignan|h||||66000||1k4|1h8|o
+Auberge de Jeunesse|ah|2|||66000||1ju|1f4|o
+B&B Hotels|h|3||Boulevard Thomas Wilson 8|66000||1k2|1ig|o
+B&w|h||||66000||1rd|1d5|o
+B&b Hôtel|h||||66000||1vm|1hp|o
+B&b Hôtel Perpignan Saint-Charles|h|||Avenue Julien Panchot 3429|66000||1d9|15r|o
+Brit Hotel Porta d'Espanya|h|3|||66100||18d|1fd|o
+Château La Tour Apollinaire|h||||66000||1m1|1gm|o
+Fasthotel|h||||66000||1fj|19b|o
+Hôtel Mercure Centre|h|4|||66000||1k8|1i5|o
+Hôtel l'Express|h||||66000||1im|1e8|o
+Ibis Perpignan Sud St Charles|h||||66000||1e8|16d|o
+La maison du pèlerin à Perpignan|mh||||66000||1ir|1he|o
+Maison du Pèlerin - Chemin de Saint-Jacques-de-Compostelle|ah||||66000||1ia|1gw|o
+Mondial Hotel Perpignan **|h|3|||66000||1jk|1gi|o
+Résidence Jules Verne|mh||||66000||1gu|1hm|o
+Villa Duflot Perpignan|h|4|||66000||1cb|1fh|o
+Les Cottages de Perpignan|ch|4|||66000||1ro|1pm|mo
+Myperpignan|ap||||66000||1ip|1j2|mo
 Roussillon Camping Catalan|cp|4||3252 avenue de la Salanque|66000||1rv|1pn|m

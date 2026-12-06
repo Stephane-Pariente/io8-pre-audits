@@ -1,10 +1,10 @@
 @f50493|48.7|-1.6|fr|Saint-Jean-des-Champs
-Location Maison Granville|ch||4||50320||16g|128|m
-Location saisonnière|ch||3||50320||wb|11f|m
-Gîte|ch||2||50320||x0|121|m
-La Petite Maison|ch||2||50320||13k|zt|m
-Le Relais de la Vaudonnière|ch||1||50320||112|13l|m
-Hestia Conciergerie|ap||||50320||sc|18b|m
-L'Escale Normande|ap||||50320||13e|w9|m
-La Cour du Bourg|ch||||50320||z9|11e|m
-Location maison|ch||||50320||15s|ze|m
+Location Maison Granville|ch||4||50320||16g|128|mo
+Location saisonnière|ch||3||50320||wb|11f|mo
+Gîte|ch||2||50320||x0|121|mo
+La Petite Maison|ch||2||50320||13k|zt|mo
+Le Relais de la Vaudonnière|ch||1||50320||112|13l|mo
+Hestia Conciergerie|ap||||50320||sc|18b|mo
+L'Escale Normande|ap||||50320||13e|w9|mo
+La Cour du Bourg|ch||||50320||z9|11e|mo
+Location maison|ch||||50320||15s|ze|mo

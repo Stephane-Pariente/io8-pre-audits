@@ -1,10 +1,10 @@
 @f63003|45.4|3.6|fr|Ambert
 Hôtel la Chaumière|h|2|17|41 avenue Maréchal Foch|63600||15s|11u
 Hôtel Restaurant les Copains|h|2|10|42 Boulevard Henri IV|63600||15c|13r
-Divin Mélange|mh||||63600||15e|138
-Hôtel de la Gare|h|||Avenue de la Gare 15|63600||15l|11p
-Le Relais|h||||63600||161|12t
-Moulin La Combe Basse|mh||||63600||13x|1g2
-Moulin de Nouara|mh||||63600||15s|1dq
+Divin Mélange|mh||||63600||15e|138|o
+Hôtel de la Gare|h|||Avenue de la Gare 15|63600||15l|11p|o
+Le Relais|h||||63600||161|12t|o
+Moulin La Combe Basse|mh||||63600||13x|1g2|o
+Moulin de Nouara|mh||||63600||15s|1dq|o
 Camping les 3 Chênes|cp|3||449 route du Puy|63600||12e|zk|m
-Hébergement le Coral|ap|||Rue Pierre de Coubertin 4|63600||130|15p|m
+Hébergement le Coral|ap|||Rue Pierre de Coubertin 4|63600||130|15p|mo

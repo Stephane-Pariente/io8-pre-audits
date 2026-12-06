@@ -1,13 +1,13 @@
 @f46127|44.6|1.2|fr|Gourdon
-Accueil jacquaire|mh||||46300||11m|1e7
-Hôtel de la Madeleine|h||||46300||139|1hp
-L'Étang de Laval|mh||||46300||15v|1l9
-La Promenade|h||||46300||129|1e2
-Le Clos Fleuri|mh||||46300||11b|1e0
-Le Tranquillou|mh||||46300||109|192
+Accueil jacquaire|mh||||46300||11m|1e7|o
+Hôtel de la Madeleine|h||||46300||139|1hp|o
+L'Étang de Laval|mh||||46300||15v|1l9|o
+La Promenade|h||||46300||129|1e2|o
+Le Clos Fleuri|mh||||46300||11b|1e0|o
+Le Tranquillou|mh||||46300||109|192|o
 Camping le Champ de Guiral|cp|3||Le Champ de Guiral Prouilhac|46300||18s|1js|m
 Camping le Paradis|cp|3||La peyrugue|46300||y7|1cc|m
-Centre de vacances CCAS « Écoute s’il pleut »|ch||||46300||14t|1d4|m
-Hôtel (nom non renseigné)|h||||46300||11l|1fj|m
-Hôtel (nom non renseigné)|h||||46300||12c|1dq|m
+Centre de vacances CCAS « Écoute s’il pleut »|ch||||46300||14t|1d4|mo
+Hôtel (nom non renseigné)|h||||46300||11l|1fj|mo
+Hôtel (nom non renseigné)|h||||46300||12c|1dq|mo
 Village de Vacances de Montmarsis|vv|5||Chemin de Montmarsis|46300||14n|1d9|m

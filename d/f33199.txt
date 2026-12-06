@@ -2,10 +2,10 @@
 Hôtel B&B Arcachon Gujan Mestras|h|3|77|1 Avenue des Loisirs|33470||w9|ss
 Hôtel ibis Styles Arcachon Gujan Mestras|h|3|60|3 AVENUE DES LOISIRS|33470||wa|sf
 Résidence Odalys les Greens du Bassin|rt|3|60|Golf de Gujan Mestras|33470||ss|tx
-B&B Hotel|h||77|Avenue des Loisirs 1|33470||wc|sp
-Casino|h||||33470||wi|tb
-La Baie des Landes|h||||33470||120|vd
+B&B Hotel|h||77|Avenue des Loisirs 1|33470||wc|sp|o
+Casino|h||||33470||wi|tb|o
+La Baie des Landes|h||||33470||120|vd|o
 Camping Atc Routes du Monde|cp|2||Allée de l'Infante, La Hume|33470||13z|ny|m
 Camping de Verdalle|cp|2||2 allée de l'Infante|33470||13w|o1|m
-Maison d'hôtes (nom non renseigné)|mh||||33470||12u|yy|m
-Parc résidentiel de loisir - Le Parc de la Plage|ch||||33470||13o|oy|m
+Maison d'hôtes (nom non renseigné)|mh||||33470||12u|yy|mo
+Parc résidentiel de loisir - Le Parc de la Plage|ch||||33470||13o|oy|mo

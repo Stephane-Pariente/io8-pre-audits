@@ -1,11 +1,11 @@
 @f88351|47.8|6.3|fr|Plombières-les-Bains
 Le Grand Hôtel|h|3|74|2/4 avenue des états-Unis|88370||197|17a
 Celine Hotel le Meridan|h|1|26|16 Rue Camillo Benso di Cavour 88370|88370||1a8|193
-Hôtel Restaurant Fontaine Stanislas|h|2|14|Fontaine Stanislas 1|88370||16l|11i
-L'Empereur, sa femme et le petit prince|h||12|Avenue du Général de Gaulle 2|88370||19k|17p
-Central Hôtel|ap||||88370||19k|182
-De Sportherberg|h||||88370||16i|zt
-Hôtel Restaurant d'Alsace|h|2|||88370||19n|17u
+Hôtel Restaurant Fontaine Stanislas|h|2|14|Fontaine Stanislas 1|88370||16l|11i|o
+L'Empereur, sa femme et le petit prince|h||12|Avenue du Général de Gaulle 2|88370||19k|17p|o
+Central Hôtel|ap||||88370||19k|182|o
+De Sportherberg|h||||88370||16i|zt|o
+Hôtel Restaurant d'Alsace|h|2|||88370||19n|17u|o
 Camping Fraiteux|cp|3||81 rue du camping|88370||1a1|wh|m
 Camping de l'Hermitage|cp|3||54 rue du boulot|88370||1ak|14x|m
-Résidence des Acacias|ap||||88370||19d|17u|m
+Résidence des Acacias|ap||||88370||19d|17u|mo

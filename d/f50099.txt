@@ -1,14 +1,14 @@
 @f50099|49.2|-1.4|fr|Carentan-les-Marais
 Hôtel Kyriad Carentan|h|3|39|Rue du mesnil|50500||s8|1fr
-B&B Domaine St. Hilaire|mh||4||50500||tu|1ch
-101e Airborne|mh||||50500||t2|15m
-Auberge|mh|||Route du Cotentin 23|50500||ju|1ue
-Domaine Airborne|mh||||50480||14u|136
-Gîte Le Clos du Mont|mh||||50500||11l|z9
-Hôtel Durand de la Borderie|h||||50500||sf|163
-L'Escapade|h||||50500||sn|173
-M et Mme Meylheuc Robert et Nicole|mh||||50620||i3|1q6
+B&B Domaine St. Hilaire|mh||4||50500||tu|1ch|o
+101e Airborne|mh||||50500||t2|15m|o
+Auberge|mh|||Route du Cotentin 23|50500||ju|1ue|o
+Domaine Airborne|mh||||50480||14u|136|o
+Gîte Le Clos du Mont|mh||||50500||11l|z9|o
+Hôtel Durand de la Borderie|h||||50500||sf|163|o
+L'Escapade|h||||50500||sn|173|o
+M et Mme Meylheuc Robert et Nicole|mh||||50620||i3|1q6|o
 Camping le Haut Dick|cp|4||30 chemin du grand bas pays|50500||ui|18p|m
-Chambre d’hôtes Les Chapelles|ch|||Rue des Chapelles 2|50480||172|1bu|m
-Kyle Lodge Nomandy HQ|ch|||La Pierre 2|50480||17g|vx|m
-Maison d'hôtes (nom non renseigné)|mh||||50480||157|14p|m
+Chambre d’hôtes Les Chapelles|ch|||Rue des Chapelles 2|50480||172|1bu|mo
+Kyle Lodge Nomandy HQ|ch|||La Pierre 2|50480||17g|vx|mo
+Maison d'hôtes (nom non renseigné)|mh||||50480||157|14p|mo

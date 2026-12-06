@@ -7,11 +7,11 @@ Hotel Miramar - São Pedro de Moel|h|3|47|Rua dos Serviços Florestais nº 2 Sã
 Hotel Ouro Verde|h|3|32|Rua D. Dinis, n.º 54|2430-671|Vieira De Leiria|24s|1th
 Hotel Verde Pinho|h|2|30|Rua das Saudades 15|2430-492|Marinha Grande|16i|1bk
 Hotel Estrela do Mar|h|2|24|Rua José Loureiro Botas, n.º 18|2430-694|Vieira De Leiria|24d|1rk
-Residencial Paris|mh||25|Avenida Vitor Gallo 13|2430-171||14w|22e
-Pinhal Litoral|mh||8|Rua da Estação 62|2430-132||124|23z
-Albergaria Pedra D'Ouro|h||||||zi|176
-colónia de férias da caritas diocesana de leiria|mh||||||2iy|1xy
-Água de Madeiros|h||||||12x|198
-Apto Lourdes|ap|||Rua Luciano Miguéis 18|2430-300||16y|228|m
-Casa|ap||||||14g|21f|m
+Residencial Paris|mh||25|Avenida Vitor Gallo 13|2430-171||14w|22e|o
+Pinhal Litoral|mh||8|Rua da Estação 62|2430-132||124|23z|o
+Albergaria Pedra D'Ouro|h||||||zi|176|o
+colónia de férias da caritas diocesana de leiria|mh||||||2iy|1xy|o
+Água de Madeiros|h||||||12x|198|o
+Apto Lourdes|ap|||Rua Luciano Miguéis 18|2430-300||16y|228|mo
+Casa|ap||||||14g|21f|mo
 Parque de Campismo e Caravanismo Orbitur S. Pedro de Moel|cp|3||Rua Volta do Sete - S. Pedro de Moel|2430-532|Marinha Grande|18g|1cm|m

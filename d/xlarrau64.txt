@@ -1,29 +1,29 @@
 @xlarrau64|0|0|fr|Larrau
 Hôtel Etchémaïté|h|3|17|Le Bourg|64560|||
-Charmance|mh||||64560||97xp|-7dj
-Chez Despouey|ah||||64560||97xb|-7d5
-Anie 1|ch||||64560||9838|-7x4|m
-Anie 2|ch||||64560||983l|-7xf|m
-Appartement touristique (nom non renseigné)|ap||||64560||9838|-7xl|m
-Aspin|ch||||64560||983m|-7xp|m
+Charmance|mh||||64560||97xp|-7dj|o
+Chez Despouey|ah||||64560||97xb|-7d5|o
+Anie 1|ch||||64560||9838|-7x4|mo
+Anie 2|ch||||64560||983l|-7xf|mo
+Appartement touristique (nom non renseigné)|ap||||64560||9838|-7xl|mo
+Aspin|ch||||64560||983m|-7xp|mo
 Camping Ixtila|cp|2||Le Village|64560||||m
-Delta V2|ch||||64560||982c|-800|m
-Europa 1|ch||||64560||983m|-7x3|m
-Europa 2|ch||||64560||982l|-7xg|m
-Gabizo 1|ch||||64560||983b|-7x8|m
-Gabizo 2|ch||||64560||983g|-7x8|m
-Gabizo 3|ch||||64560||9839|-7xe|m
-Gabizo 4|ch||||64560||983j|-7xf|m
-Gabizo 5|ch||||64560||983e|-7xi|m
-Les Chalets d'Iraty|ch|||Quartier d'Iraty|64560||9833|-7xe|m
-Maison de l'ornithologie|ap||||64560||9830|-7xg|m
-Montcalm 1|ch||||64560||982w|-7x8|m
-Montcalm 2|ch||||64560||982q|-7x9|m
-Orhy 1|ch||||64560||982t|-7xl|m
-Orhy 2|ch||||64560||982l|-7x8|m
-Orhy 3|ch||||64560||982i|-7xc|m
-Orhy 4|ch||||64560||982x|-7xd|m
-Ossau 1&2|ch||||64560||983n|-7wv|m
-Schroth 1|ch||||64560||983r|-7x0|m
-Schroth 4|ch||||64560||983v|-7ww|m
+Delta V2|ch||||64560||982c|-800|mo
+Europa 1|ch||||64560||983m|-7x3|mo
+Europa 2|ch||||64560||982l|-7xg|mo
+Gabizo 1|ch||||64560||983b|-7x8|mo
+Gabizo 2|ch||||64560||983g|-7x8|mo
+Gabizo 3|ch||||64560||9839|-7xe|mo
+Gabizo 4|ch||||64560||983j|-7xf|mo
+Gabizo 5|ch||||64560||983e|-7xi|mo
+Les Chalets d'Iraty|ch|||Quartier d'Iraty|64560||9833|-7xe|mo
+Maison de l'ornithologie|ap||||64560||9830|-7xg|mo
+Montcalm 1|ch||||64560||982w|-7x8|mo
+Montcalm 2|ch||||64560||982q|-7x9|mo
+Orhy 1|ch||||64560||982t|-7xl|mo
+Orhy 2|ch||||64560||982l|-7x8|mo
+Orhy 3|ch||||64560||982i|-7xc|mo
+Orhy 4|ch||||64560||982x|-7xd|mo
+Ossau 1&2|ch||||64560||983n|-7wv|mo
+Schroth 1|ch||||64560||983r|-7x0|mo
+Schroth 4|ch||||64560||983v|-7ww|mo
 Village de Vacances les Chalets d'Iraty|vv|3||Iraty|64560||||m

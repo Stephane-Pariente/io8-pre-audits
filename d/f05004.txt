@@ -1,7 +1,7 @@
 @f05004|44.5|6.1|fr|Ancelle
 Hôtel les Autanes|h|4|20|Place du village|05260||ya|tf
-Hotel Le Torrent|h||||05260||xv|sg
-La Martegale|ah||||05260||xk|ob
+Hotel Le Torrent|h||||05260||xv|sg|o
+La Martegale|ah||||05260||xk|ob|o
 Camping Caravaneige les Taillas|cp|2||Route des Taillas|05260||wy|uk|m
 Camping les Auches|cp|3||Quartier des Auches|05260||||m
-Gîte l'Establa|ch||||05260||x3|qd|m
+Gîte l'Establa|ch||||05260||x3|qd|mo

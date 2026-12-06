@@ -3,8 +3,8 @@ Résidence Aiga Resort|rt|4|90|9 A Avenue du général de Gaulle|63140||y0|19u
 Hôtel Bellevue|h|3|38|4 RUE ALFRED PUNETT|63140||ww|19k
 Hôtel Chante-Grelet|h|3|22|32 avenue du général de gaulle|63140||y5|1a0
 Hôtel du Théâtre|h|3|12|14 avenue baraduc|63140||x8|19r
-Grand Hôtel|h||||63140||xd|19h
-Hôtel Continental|h||||63140||wy|197
-Les birondelles|h||||63140||x5|1as
+Grand Hôtel|h||||63140||xd|19h|o
+Hôtel Continental|h||||63140||wy|197|o
+Les birondelles|h||||63140||x5|1as|o
 Camping de la Croze|cp|3||Saint Hippolyte|63140||ug|16f|m
 Camping le Ranch des Volcans|cp|4||Route de la piscine|63140||wn|1cz|m

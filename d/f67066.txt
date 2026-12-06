@@ -1,8 +1,8 @@
 @f67066|48.3|7.0|fr|La Broque
 Hôtel Restaurant Neuhauser|h|3|17|Les Quelles|67130||15d|17g
-La Rubanerie|h|3|11|Rue des Jardins 14|67130||18r|1ld
-Foyer d'Amitié Internationale La Claquette|ah||||67570||18r|1kw
-Gîte "La bruche"|mh|||Rue du Général de Gaulle 20|67130||1d2|1o4
-Logis Hôtel Neuhauser|h|||Route Forestière des Quelles|67130||15b|170
-Chez Rosabelle|ch|||Rue de la Chapelle 10|67130||1bp|1ef|m
-Les Amis de la Nature|ch|||Rue Principale 33|67130||1bw|1dr|m
+La Rubanerie|h|3|11|Rue des Jardins 14|67130||18r|1ld|o
+Foyer d'Amitié Internationale La Claquette|ah||||67570||18r|1kw|o
+Gîte "La bruche"|mh|||Rue du Général de Gaulle 20|67130||1d2|1o4|o
+Logis Hôtel Neuhauser|h|||Route Forestière des Quelles|67130||15b|170|o
+Chez Rosabelle|ch|||Rue de la Chapelle 10|67130||1bp|1ef|mo
+Les Amis de la Nature|ch|||Rue Principale 33|67130||1bw|1dr|mo

@@ -1,7 +1,7 @@
 @f34277|43.7|3.4|fr|Saint-Maurice-Navacelles
 Auberge de la Cascade|ac||8|18 chemin des Faïsses|34520||1i1|v1
-Auberge de la Baume Auriol|h||||34520||1g3|ug
-Gite d'Etape|mh||||34520||14s|wv
-L'Ammonite|mh||||34520||1i3|uh
-L'Oustal d'El Passejaire|mh||||34520||1i3|uc
-Oustalette de la draille|mh||||34520||14l|wu
+Auberge de la Baume Auriol|h||||34520||1g3|ug|o
+Gite d'Etape|mh||||34520||14s|wv|o
+L'Ammonite|mh||||34520||1i3|uh|o
+L'Oustal d'El Passejaire|mh||||34520||1i3|uc|o
+Oustalette de la draille|mh||||34520||14l|wu|o

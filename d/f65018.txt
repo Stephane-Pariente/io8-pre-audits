@@ -1,9 +1,9 @@
 @f65018|42.8|-0.4|fr|Arbéost
-Auberge de L'Ouzom|h||||65560||1j5|vm
-Les Marmottes|mh||||65560||1lv|120
-Gite des Volets Rouges|ch||||65560||1h7|yb|m
-Gite du Moulin du Lanet|ch||||65560||1lv|125|m
-Halte en Ouzoum|ch||||65560||1ip|vp|m
-La Grange du Harnassat|ch||||65560||1hk|101|m
-Le Hougarou|ch||||65560||1m4|11m|m
-Maison Lacape|ch||||65560||1ii|ys|m
+Auberge de L'Ouzom|h||||65560||1j5|vm|o
+Les Marmottes|mh||||65560||1lv|120|o
+Gite des Volets Rouges|ch||||65560||1h7|yb|mo
+Gite du Moulin du Lanet|ch||||65560||1lv|125|mo
+Halte en Ouzoum|ch||||65560||1ip|vp|mo
+La Grange du Harnassat|ch||||65560||1hk|101|mo
+Le Hougarou|ch||||65560||1m4|11m|mo
+Maison Lacape|ch||||65560||1ii|ys|mo

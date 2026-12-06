@@ -1,6 +1,6 @@
 @f84027|44.0|4.6|fr|Caderousse
-Bastide la Buissière|mh|||Rue Saint-Michel 22|84860||s5|17a
-Chambres d'hôtes "Numéro 7"|mh|||Rue Saint-Louis 7|84860||sn|17l
-L'Accroche-Coeur|mh||||84860||rz|17j
-La bastide des princes|mh||||84860||10x|165
-Mas de Mélusine|ap||||84860||v3|1dm|m
+Bastide la Buissière|mh|||Rue Saint-Michel 22|84860||s5|17a|o
+Chambres d'hôtes "Numéro 7"|mh|||Rue Saint-Louis 7|84860||sn|17l|o
+L'Accroche-Coeur|mh||||84860||rz|17j|o
+La bastide des princes|mh||||84860||10x|165|o
+Mas de Mélusine|ap||||84860||v3|1dm|mo

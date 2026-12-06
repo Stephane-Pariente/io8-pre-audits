@@ -21,15 +21,15 @@ Quinta Da Sardinha|cc||6|Quinta da Sardinha, freguesia São Bras e São Lourenç
 Monte da Graça - Casa de campo|cc||5|Horta do Moinho do Porto, Ribeira do Cêto|7350-404|Caia, São Pedro E Alcáçova|1g0|1uo
 Monte do Forte|cc||5|Forte de Botas|7350-422|São Brás E São Lourenço|14q|1he
 Serra do Falcato|cc||3|Monte S. José, Serra do Falcato|7350-425|Assunção, Ajuda, Salvador E Santo Ildefonso|158|1rg
-Cantinho da Dona Sandrine|mh|||Rua do Picadinho 88|7350-491||12t|ed
-Hospedaria Angélica|ah||||||1g4|1wz
-Otelli Elvas|mh|||Avenida de Badajoz 11|7350-093||1d0|1su
-Quinta Lagarto Pintado|mh||||||1h1|25p
-Quinta Vale de Marmelos|mh||||||16i|1u3
-Residencial Carrascal|mh||||7350-000||1ct|1p2
-Residencial Luso Espanhola|ah||||||1fd|1sq
-SL Hotel Santa Luzia|h||||||1cj|1tf
-VarcheHotel|h|||Sítio Traço de Gravatos 1|7350-473||1aa|1ex
+Cantinho da Dona Sandrine|mh|||Rua do Picadinho 88|7350-491||12t|ed|o
+Hospedaria Angélica|ah||||||1g4|1wz|o
+Otelli Elvas|mh|||Avenida de Badajoz 11|7350-093||1d0|1su|o
+Quinta Lagarto Pintado|mh||||||1h1|25p|o
+Quinta Vale de Marmelos|mh||||||16i|1u3|o
+Residencial Carrascal|mh||||7350-000||1ct|1p2|o
+Residencial Luso Espanhola|ah||||||1fd|1sq|o
+SL Hotel Santa Luzia|h||||||1cj|1tf|o
+VarcheHotel|h|||Sítio Traço de Gravatos 1|7350-473||1aa|1ex|o
 Camping Piedade|cp|||Parque da Piedade  Estrada Nacional 4|7350-325|Assunção, Ajuda, Salvador E Santo Ildefonso|1c8|1p6|m
 Camping Puro Alentejo|cp|||Estrada Municipal 514, troço Barbacena-Monforte, Km 2,590|7350-431|União Das Freguesias De Barbacena E Vila Fernando|24n|l5|m
-Casa dos Paquetes - Turismo em espaço rural|ap|||Rua da Horta 40B|7350-491||13k|eo|m
+Casa dos Paquetes - Turismo em espaço rural|ap|||Rua da Horta 40B|7350-491||13k|eo|mo

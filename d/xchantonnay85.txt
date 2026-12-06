@@ -1,7 +1,7 @@
 @xchantonnay85|0|0|fr|Chantonnay
 Hôtel le Moulin Neuf|h|3|60|Promenade des pêcheurs|85110|||
-Le Logis des Chouans|h|||Rue Nationale 31|85110||a08x|-842
-Le Vincennes|h|||Rue Nationale 1|85110||a09j|-84a
-Manoir de Ponsay|h||||85110||a0a2|-7sf
-Le Relay de la Source|ch|||Rue de la Solissonnière 8|85110||a03d|-7m1|m
-Village de vacances|ch||||85110||a012|-891|m
+Le Logis des Chouans|h|||Rue Nationale 31|85110||a08x|-842|o
+Le Vincennes|h|||Rue Nationale 1|85110||a09j|-84a|o
+Manoir de Ponsay|h||||85110||a0a2|-7sf|o
+Le Relay de la Source|ch|||Rue de la Solissonnière 8|85110||a03d|-7m1|mo
+Village de vacances|ch||||85110||a012|-891|mo

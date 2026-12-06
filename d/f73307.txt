@@ -6,19 +6,19 @@ Résidence Odalys le Grand Panorama|rt|3|70|Le Chapiet|73450||1cn|1i0
 Résidence le Vermont|rt|3|44|ZAC des Islettes|73450||1cr|1hw
 Hôtel l'Aigle|h|2|40|Les Islettes|73450||1cr|1hw
 Hôtel les Carrettes|h|3|40|Les islettes|73450||1cr|1hw
-Résidence L’Olvera|h||20|Place de Roche Noire 70|73450||1bz|1j5
-AEC Vacances - Le Grand Fourchon|h||||73450||1ck|1ho
-Hôtel Intersoc Valmeinier 1800|h|||89|73450||1by|1i4
-La Lauza|h||||73450||1ft|1e6
-Le Caribou|h||||73450||1c5|1i7
-Le Chalet de l'Arméra|mh||||73450||1eb|1b9
-Le Saint-Bernard|h||||73450||1co|1hy
-Les Hauts de Valmeinier I|h||||73450||1bt|1iw
-Renne|h||||73450||1c1|1iv
-Village Vacances Les Angeliers|h|3|||73450||1fp|1e2
-Élan|h||||73450||1c1|1iq
-Chalet Les Garands|ap||||73450||1f3|1eb|m
-Les Lumieres des Neiges 1|ap||||73450||1bq|1iq|m
+Résidence L’Olvera|h||20|Place de Roche Noire 70|73450||1bz|1j5|o
+AEC Vacances - Le Grand Fourchon|h||||73450||1ck|1ho|o
+Hôtel Intersoc Valmeinier 1800|h|||89|73450||1by|1i4|o
+La Lauza|h||||73450||1ft|1e6|o
+Le Caribou|h||||73450||1c5|1i7|o
+Le Chalet de l'Arméra|mh||||73450||1eb|1b9|o
+Le Saint-Bernard|h||||73450||1co|1hy|o
+Les Hauts de Valmeinier I|h||||73450||1bt|1iw|o
+Renne|h||||73450||1c1|1iv|o
+Village Vacances Les Angeliers|h|3|||73450||1fp|1e2|o
+Élan|h||||73450||1c1|1iq|o
+Chalet Les Garands|ap||||73450||1f3|1eb|mo
+Les Lumieres des Neiges 1|ap||||73450||1bq|1iq|mo
 Village de Vacances Aec le Grand Fourchon|vv|3||Valmeinier 1800|73450||||m
 Village de Vacances Ceveo les Angeliers|vv|3||Le village|73450||||m
 Village de Vacances Neaclub la Lauza|vv|3||Chemin la Lauza|73450||||m

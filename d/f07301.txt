@@ -1,8 +1,8 @@
 @f07301|44.9|4.5|fr|Saint-Victor
-Au Creux du Blanzon|mh|4|||07410||1d6|1b8
-Auberge de Corsas|mh||||07410||1iv|1ir
-La Ferme de Saute Lièvre|mh||||07410||1fg|1fw
-La Principauté de Montpoulet|mh||||07410||1hp|1ek
-Le Philosophe|mh||||07410||1eb|1n3
-Maison d'hôtes (nom non renseigné)|mh||||07410||1kf|1bj|m
-Village Vacances|ch||||07410||1ml|1dd|m
+Au Creux du Blanzon|mh|4|||07410||1d6|1b8|o
+Auberge de Corsas|mh||||07410||1iv|1ir|o
+La Ferme de Saute Lièvre|mh||||07410||1fg|1fw|o
+La Principauté de Montpoulet|mh||||07410||1hp|1ek|o
+Le Philosophe|mh||||07410||1eb|1n3|o
+Maison d'hôtes (nom non renseigné)|mh||||07410||1kf|1bj|mo
+Village Vacances|ch||||07410||1ml|1dd|mo

@@ -43,26 +43,26 @@ Hôtel le Lion|h|3|29|16 place de jaude|63000||1d4|1ef
 Dav Hôtel Jaude|h|2|28|10 rue des Minimes|63000||1dh|1eb
 Hôtel Beaulieu|h|2|21|13 avenue des Paulines|63000||1ca|1hl
 Hôtel Restaurant les Commerçants|h|2|20|51 avenue de l'Union Soviétique|63100||1dx|1ju
-Kyriad Eco - Clermont Ferrand Estaing|h|2|128||63100||1f7|1mh
-Appart'City|h|||Boulevard Pasteur 46|63000||1c3|1da
-Artyster|h||||63000||1e4|1ed
-B&B Hôtel|h||||63100||1fv|1v2
-Belle inn|h|||Rond-Point de la Pardieu|63000||18l|1sn
-Campanile|h|||Avenue de la République 120|63100||1gh|1m3
-Campanile|h||||63000||1cm|1p7
-Eklo|h|||Rue Auger 6|63100||1eh|1l3
-Hôtel Le Saint-Joseph|h|2|||63000||1dp|1i0
-Hôtel Mercure|h||||63000||1co|1ei
-Hôtel Océania|h|4|||63000||1bq|1f1
-Hôtel Régina|h|2|||63000||1cr|1ds
-Hôtel Zurich|h||||63100||1e3|1k2
-Hôtel de Bordeaux|h||||63000||1d7|1c9
-Hôtel du Midi|h||||63100||1dq|1jh
-Ibis Styles|h||||63100||1dy|1jv
-Le Marmotel|h|||Boulevard Winston Churchill 18|63000||18s|1i6
-Les Privilodges Apparthôtel Carré de Jaude|h|3||Avenue Julien 7|63000||1cn|1eb
-Radisson|h||||63000||1b2|1ey
-Suite Novotel|h||||63100||1fh|1k5
-The Old Hotel Ravel|h|2|||63000||1dq|1i0
-Volcan Hôtel|h||||63000||1e4|1eb
-Casa Champgil|ch||||63000||1du|1ds|m
+Kyriad Eco - Clermont Ferrand Estaing|h|2|128||63100||1f7|1mh|o
+Appart'City|h|||Boulevard Pasteur 46|63000||1c3|1da|o
+Artyster|h||||63000||1e4|1ed|o
+B&B Hôtel|h||||63100||1fv|1v2|o
+Belle inn|h|||Rond-Point de la Pardieu|63000||18l|1sn|o
+Campanile|h|||Avenue de la République 120|63100||1gh|1m3|o
+Campanile|h||||63000||1cm|1p7|o
+Eklo|h|||Rue Auger 6|63100||1eh|1l3|o
+Hôtel Le Saint-Joseph|h|2|||63000||1dp|1i0|o
+Hôtel Mercure|h||||63000||1co|1ei|o
+Hôtel Océania|h|4|||63000||1bq|1f1|o
+Hôtel Régina|h|2|||63000||1cr|1ds|o
+Hôtel Zurich|h||||63100||1e3|1k2|o
+Hôtel de Bordeaux|h||||63000||1d7|1c9|o
+Hôtel du Midi|h||||63100||1dq|1jh|o
+Ibis Styles|h||||63100||1dy|1jv|o
+Le Marmotel|h|||Boulevard Winston Churchill 18|63000||18s|1i6|o
+Les Privilodges Apparthôtel Carré de Jaude|h|3||Avenue Julien 7|63000||1cn|1eb|o
+Radisson|h||||63000||1b2|1ey|o
+Suite Novotel|h||||63100||1fh|1k5|o
+The Old Hotel Ravel|h|2|||63000||1dq|1i0|o
+Volcan Hôtel|h||||63000||1e4|1eb|o
+Casa Champgil|ch||||63000||1du|1ds|mo

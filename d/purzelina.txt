@@ -1,10 +1,10 @@
 @purzelina|38.5|-28.3|pt|Urzelina
-Urzelina GuestHouse|mh||3|S. Mateus 6|9800-405||15i|1af
-A Quinta|h||||||1a4|10o
-Casa da Eira Velha, Fajã do Ouvidor|mh||||||1dc|1w1
-Casa de Lara|ah||||||sw|242
-Casa do Grotão|ah||||||se|26q
-Hotel Solmar|h|2|||||s6|281
-Pousada de Juventude de São Jorge|ah||||9850-027||t0|24r
-Intact Farm Resort|ch||||||15o|17t|m
-Quinta da Magnolia|ap||||9800-405||15k|19u|m
+Urzelina GuestHouse|mh||3|S. Mateus 6|9800-405||15i|1af|o
+A Quinta|h||||||1a4|10o|o
+Casa da Eira Velha, Fajã do Ouvidor|mh||||||1dc|1w1|o
+Casa de Lara|ah||||||sw|242|o
+Casa do Grotão|ah||||||se|26q|o
+Hotel Solmar|h|2|||||s6|281|o
+Pousada de Juventude de São Jorge|ah||||9850-027||t0|24r|o
+Intact Farm Resort|ch||||||15o|17t|mo
+Quinta da Magnolia|ap||||9800-405||15k|19u|mo

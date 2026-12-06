@@ -1,6 +1,6 @@
 @f80688|50.1|1.5|fr|Rue
-Caudron|h||||80120||1bp|1cm
+Caudron|h||||80120||1bp|1cm|o
 Camping de la Maye|cp|3||32 rue du moulin|80120||1cm|18y|m
 Camping des Oiseaux|cp|4||591 Chemin des oiseaux|80120||16f|1au|m
 Camping la Garenne de Moncourt|cp|4||Rue Siffait de Moncourt|80120||1ch|1cv|m
-Domaine de l'Ermitage|ch|||Route d'Abbeville 390|80120||18v|1i5|m
+Domaine de l'Ermitage|ch|||Route d'Abbeville 390|80120||18v|1i5|mo

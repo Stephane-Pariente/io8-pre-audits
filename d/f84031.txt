@@ -2,10 +2,10 @@
 Hôtel Safari|h|3|35|1060 avenue Jean-Henri Fabre|84200||14z|10b
 Hôtel du Forum|h|2|25|14 rue du forum|84200||16f|144
 Best Western Hôtel le Comtadin|h|3|18|65 boulevard Albin Durand|84200||16e|14l
-Hôtel La Lavande|h||||84200||17a|161
-L'univers|h|2||Place Aristide Briand 110|84200||168|14u
-Le coq hardi|h||||84200||16v|144
-Les Jardins de Marze|mh||||84200||16s|15g
-Maison Trévier|mh||||84200||171|15m
-Hôtel (nom non renseigné)|h||||84200||1bj|1bi|m
-Le Mas Saint-Gens Les Maisons de Vacances|ch|||Route de Saint-Didier 2950|84200||11j|1bc|m
+Hôtel La Lavande|h||||84200||17a|161|o
+L'univers|h|2||Place Aristide Briand 110|84200||168|14u|o
+Le coq hardi|h||||84200||16v|144|o
+Les Jardins de Marze|mh||||84200||16s|15g|o
+Maison Trévier|mh||||84200||171|15m|o
+Hôtel (nom non renseigné)|h||||84200||1bj|1bi|mo
+Le Mas Saint-Gens Les Maisons de Vacances|ch|||Route de Saint-Didier 2950|84200||11j|1bc|mo

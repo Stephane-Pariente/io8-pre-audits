@@ -10,21 +10,21 @@ Hôtel des Druides|h|3|31|6 rue de port maria|56170||1dx|1df
 Hôtel de la Mer|h|3|27|8 quai de houat|56170||1d0|1bw
 Hôtel Port Haliguen|h|2|21|10 place du Vieux Port|56170||1f7|1j1
 Hôtel Ker-Noyal|h|3|17|43 chemin des dunes|56170||1ds|1fm
-Chantal Brianne|mh|||Allée de l'Île Tiphanec 7|56170||1g0|1fb
-Hôtel Roch Priol|h||||56170||1ed|1h8
-Le vieux logis|mh||||56170||1i1|1e5
-Men-Er-Vro|h|||Rue de Port-Haliguen 22|56170||1ez|1ez
-Résidence Azur|h|||Boulevard du Goulvard|56170||1cn|1iy
-Résidence Piscine et Plage|mh||||56170||1f8|1i6
+Chantal Brianne|mh|||Allée de l'Île Tiphanec 7|56170||1g0|1fb|o
+Hôtel Roch Priol|h||||56170||1ed|1h8|o
+Le vieux logis|mh||||56170||1i1|1e5|o
+Men-Er-Vro|h|||Rue de Port-Haliguen 22|56170||1ez|1ez|o
+Résidence Azur|h|||Boulevard du Goulvard|56170||1cn|1iy|o
+Résidence Piscine et Plage|mh||||56170||1f8|1i6|o
 Camping Beauséjour|cp|2||13 Boulevard du Parco|56170||1js|1dq|m
 Camping Sauvage|cp|5||8 rue de la Vierge|56170||1jd|1dl|m
 Camping de Kerné|cp|2||Rue de Port Kerné|56170||1hk|198|m
 Camping du Conguel|cp|4||7 boulevard de la teignouse|56170||1d3|1lp|m
 Camping du Goviro|cp|2||Boulevard du Goviro|56170||1c9|1hm|m
 Camping les Joncs du Roch|cp|3||Rue de l'Aérodrome|56170||1e8|1hz|m
-CléVacances|ap|||Rue Victor Golvan 24|56170||1ew|1dp|m
+CléVacances|ap|||Rue Victor Golvan 24|56170||1ew|1dp|mo
 Flower Camping le Bois d'Amour|cp|4||87 rue saint Clément|56170||1cy|1ie|m
-Maison d'hôtes (nom non renseigné)|mh||||56170||1h6|1ay|m
-Villa Bikini|ap||||56170||1dv|1dh|m
+Maison d'hôtes (nom non renseigné)|mh||||56170||1h6|1ay|mo
+Villa Bikini|ap||||56170||1dv|1dh|mo
 Village Club Igesa Quiberon|vv|2||19 avenue des druides|56170||1gw|1f5|m
 Village de Vacances Ccgpf Ar March du|vv|2||Boulevard du Conguel|56170||1cb|1kh|m

@@ -1,9 +1,9 @@
 @f38205|45.0|5.4|fr|Lans-en-Vercors
 Hôtel du Col de l'Arc|h|3|22|14 Route de Saint Donat|38250||zg|1gh
 Hôtel Auberge de la Croix Perrin|h|2|15|3700 Route de la Croix Perrin|38250||104|18h
-La Crécia|mh|||Chemin des Cléments|38250||vu|1fo
-Château des Girards|ch|||Chemin de Fond Froide 274|38250||pt|1ej|m
-Gite Coté Vercors|ch|||Route des Égauds 1200|38250||18w|1jb|m
-Gîte Le Rucher|ch|||Route des Hérauds 60|38250||ro|1do|m
-Le lantier|ch||||38250||ze|1hm|m
-chaletlansenvercors|ch||||38250||zs|1en|m
+La Crécia|mh|||Chemin des Cléments|38250||vu|1fo|o
+Château des Girards|ch|||Chemin de Fond Froide 274|38250||pt|1ej|mo
+Gite Coté Vercors|ch|||Route des Égauds 1200|38250||18w|1jb|mo
+Gîte Le Rucher|ch|||Route des Hérauds 60|38250||ro|1do|mo
+Le lantier|ch||||38250||ze|1hm|mo
+chaletlansenvercors|ch||||38250||zs|1en|mo

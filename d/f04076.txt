@@ -1,6 +1,6 @@
 @f04076|43.8|6.6|fr|Entrevaux
-Auberge du Planet|h||||04320||15n|1mf
-La Sibérie|mh||||04320||162|229
-Le Vauban|h|||Place Louis Moreau 4|04320||15d|1mh
+Auberge du Planet|h||||04320||15n|1mf|o
+La Sibérie|mh||||04320||162|229|o
+Le Vauban|h|||Place Louis Moreau 4|04320||15d|1mh|o
 Camping du Brec|cp|3||Le Brec|04320||19h|1jg|m
-La Maiouneta du Plan d'Entrevaux|ap||||04320||18z|1eo|m
+La Maiouneta du Plan d'Entrevaux|ap||||04320||18z|1eo|mo

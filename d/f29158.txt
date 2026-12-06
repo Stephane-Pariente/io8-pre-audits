@@ -1,12 +1,12 @@
 @f29158|47.7|-4.5|fr|Penmarch
 Hôtel le Sterenn|h|3|17|432 rue de la Joie|29760||wq|zm
 Hôtel les Ondines|h|2|14|90 rue Pasteur|29760||v8|z6
-l'Océan|h||||29760||w6|yw
+l'Océan|h||||29760||w6|yw|o
 Camping Gcu Kérity|cp|1||Rue du port de Kérity|29760||rn|13r|m
 Camping Municipal de Toul Ar Ster|cp|2||Rue de Toul Ar Ster|29760||rv|19y|m
 Camping Village la Plage|cp|4||241 hent maner ar ster|29760||sx|1g7|m
 Camping de la Joie|cp|3||625 rue de la Joie|29760||wq|zm|m
 Camping le Grand Bleu|cp|3||Rue De L'École De Voile|29760||su|1a0|m
 Flower Campings Cap Finistère|cp|4||20 rue gouesnach névez|29760||wv|1gy|m
-Manoir de Kerbezec|ap|3||Rue du Manoir de Kerbezec 138|29760||rp|12l|m
-Villas Heol|ch||||29760||yb|141|m
+Manoir de Kerbezec|ap|3||Rue du Manoir de Kerbezec 138|29760||rp|12l|mo
+Villas Heol|ch||||29760||yb|141|mo

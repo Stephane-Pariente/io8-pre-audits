@@ -1,7 +1,7 @@
 @f68204|47.9|6.9|fr|Metzeral
 Hôtel aux Deux Clefs|h|3|19|12 rue de l'Altenhof|68380||vt|19v
 Hôtel le Soleil d'Or|h|2|14|3 place de la mairie|68380||vf|1bn
-Ferme Auberge Hinterberg|mh||||68380||wv|15x
-Centre de Vacances CE SNCF|ch||||68380||vk|1c4|m
-Gîte de Cléo|ch||||68380||u7|1bc|m
+Ferme Auberge Hinterberg|mh||||68380||wv|15x|o
+Centre de Vacances CE SNCF|ch||||68380||vk|1c4|mo
+Gîte de Cléo|ch||||68380||u7|1bc|mo
 Parc Résidentiel de Loisirs Auberge et Chalets de la Wormsa|pr|4||72 rue de l'Altenhof|68380||uu|16o|m

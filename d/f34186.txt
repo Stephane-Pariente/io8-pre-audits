@@ -1,7 +1,7 @@
 @f34186|43.5|3.1|fr|Octon
-La Calade|h||||34800||16z|1ka
-La Palombe|h||||34800||17p|1by
-Appartement touristique (nom non renseigné)|ap||||34800||18b|1pc|m
+La Calade|h||||34800||16z|1ka|o
+La Palombe|h||||34800||17p|1by|o
+Appartement touristique (nom non renseigné)|ap||||34800||18b|1pc|mo
 Camping le Village du Bosc|cp|2||5 Chemin de Ricazouls|34800||18i|1pa|m
-Gîte communal|ch||||34800||186|1p6|m
+Gîte communal|ch||||34800||186|1p6|mo
 Village de Vacances Country Kids|vv|4||Le Mas Pandit|34800||185|19f|m

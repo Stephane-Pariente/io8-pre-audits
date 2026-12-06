@@ -1,10 +1,10 @@
 @f39500|46.8|5.7|fr|Salins-les-Bains
 Grand Hôtel des Bains|h|3|29|2 place des Alliés|39110||12s|1dd
 Hôtel des Deux Forts|h|3|23|5 PLACE DU VIGNERON|39110||125|1dc
-La Scierie|mh||5|Hameau de Blégny 10|39110||101|1kp
-Appart Hôtel Charles Sander|ap||||39110||11q|1da
+La Scierie|mh||5|Hameau de Blégny 10|39110||101|1kp|o
+Appart Hôtel Charles Sander|ap||||39110||11q|1da|o
 Camping le Salins les Bains|cp|3||Rue de la Gare|39110||13f|1dr|m
-La Maison Salines|ap|||Rue de la République 8|39110||122|1d7|m
-La Tour Cicon|ch|||Rue des Barres 20|39110||13w|1dn|m
-Le Domaine des Capucins|ap||||39110||15r|1bj|m
-Lou Bé Co|ch||||39110||11a|1hy|m
+La Maison Salines|ap|||Rue de la République 8|39110||122|1d7|mo
+La Tour Cicon|ch|||Rue des Barres 20|39110||13w|1dn|mo
+Le Domaine des Capucins|ap||||39110||15r|1bj|mo
+Lou Bé Co|ch||||39110||11a|1hy|mo

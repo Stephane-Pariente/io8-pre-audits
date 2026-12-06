@@ -1,13 +1,13 @@
 @f44110|47.3|-1.7|fr|Nort-sur-Erdre
 Hôtel le Relais de la Grange|h|3|20|Rue d'Anjou|44390||11r|1ot
 Chateau de Montreuil|ac||8|CHATEAU DE MONTREUIL|44390||13e|1h4
-Gite de la Verrière|mh||||44390||155|1it
-Gîte d'étape|ah||||44390||19t|1ob
-Gîte d'étape|mh|||611|44390||yn|1c1
-Gîtes ruraux|mh||||44390||19p|1oc
-Le Bretagne|h|||Rue Aristide Briand 41|44390||12w|1j3
-Le Marais|mh|||Route d'Issé 1|44390||14c|1jp
-Le Relais de Vérone|mh||||44390||103|1c2
-gite d'étape|ah||||44390||x9|19k
+Gite de la Verrière|mh||||44390||155|1it|o
+Gîte d'étape|ah||||44390||19t|1ob|o
+Gîte d'étape|mh|||611|44390||yn|1c1|o
+Gîtes ruraux|mh||||44390||19p|1oc|o
+Le Bretagne|h|||Rue Aristide Briand 41|44390||12w|1j3|o
+Le Marais|mh|||Route d'Issé 1|44390||14c|1jp|o
+Le Relais de Vérone|mh||||44390||103|1c2|o
+gite d'étape|ah||||44390||x9|19k|o
 Camping Port Mulon|cp|3||RUE DES MARES NOIRES|44390||zi|1ju|m
-Écluse de la Tindière|ch||||44390||x9|19k|m
+Écluse de la Tindière|ch||||44390||x9|19k|mo

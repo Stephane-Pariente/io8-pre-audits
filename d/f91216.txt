@@ -1,5 +1,5 @@
 @f91216|48.5|2.2|fr|Épinay-sur-Orge
 Hôtel Campanile Épinay-Sur-Orge|h|3|58|Rue du grand vaux|91360||1c1|117
-Campanile|h||||91360||1d4|11r
-Hôtel|h||||91360||1d6|11r
-Première Classe|h|||Rue de Charaintru 1B|91360||1d8|11i
+Campanile|h||||91360||1d4|11r|o
+Hôtel|h||||91360||1d6|11r|o
+Première Classe|h|||Rue de Charaintru 1B|91360||1d8|11i|o

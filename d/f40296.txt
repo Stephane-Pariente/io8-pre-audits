@@ -2,10 +2,10 @@
 Hôtel 70 Hectares... & l'Océan|h|4|32|901 avenue du Belvédère|40510||1gz|1h9
 Hôtel la Côte d'Argent|h|2|7|1 Avenue du tuc dous brocs|40510||1gm|1ql
 Hôtel Villa de l'Étang Blanc|h|3|7|Route de l'Étang Blanc|40510||1jg|1ry
-Secret Wave Surfcamp|h||5||40510||1fl|1b8
-Belambra Club|h||||40510||1hn|19e
-Le Habre|mh||||40510||1gv|1v3
-Natural Surf House|mh||||40510||1my|1bl
+Secret Wave Surfcamp|h||5||40510||1fl|1b8|o
+Belambra Club|h||||40510||1hn|19e|o
+Le Habre|mh||||40510||1gv|1v3|o
+Natural Surf House|mh||||40510||1my|1bl|o
 Camping Village Naturéo|cp|5||Avenue des tucs|40510||1ip|1al|m
 Camping l'Étang Blanc|cp|3||Camping l'Etang Blanc|40510||1jg|1ry|m
 Camping les Deux Étangs|cp|4||1379 route de l'Étang Blanc|40510||1ju|1r7|m

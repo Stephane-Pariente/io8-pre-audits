@@ -6,7 +6,7 @@ Quinta da Palmeira|th||8|Quinta da Palmeira, Rua Principal 36|3305-050|União Da
 Vumba Agroturismo|ag||13|Rua da Teixugueira|3300-367|São Martinho Da Cortiça|1c5|dh
 B&W Hotel Rural|hr|4|10|Rua Augusto Pires Dias Ferrão|3300-318|Pombeiro Da Beira|yi|in
 Memórias da Comarca|cc||8|Rua Dr. António José Parente dos Santos|3300-104|Arganil|zo|151
-Quinta d'Alegria|mh||6||||1go|ue
+Quinta d'Alegria|mh||6||||1go|ue|o
 Quinta da Aldeia-Nova|ag||6|Rua da Quinta, n.º 257, Aldeia Nova|3300-303|Pombeiro Da Beira|y1|j0
 Casa Da Tiagusta|cc||5|Rua Comissão de Melhoramentos de Sequeiros|3300-000|Arganil|tq|14f
 Campus Natura|cc||5|68 Rua de Baixo - Alqueve|3300-252|Folques|11u|1ng
@@ -19,14 +19,14 @@ Casa do Avô|cc||4|Casal Novo|3300-221|União Das Freguesias De Cepos E Teixeira
 Casa do Forno|cc||4|Casal Novo|3300-221|União Das Freguesias De Cepos E Teixeira|h7|1z2
 inXisto Lodges|cc||3|C.M.1354 Malhada, Chãs de Égua|6285-012|Piódão|11m|32a
 Casa do Rosmaninho|cc||2|Lugar dos Pardieiros - Benfeita|3305-038|Benfeita|yx|227
-Adcasinha|mh|||Rua Manuel Luz Trinidad|3300-121||mp|1bz
-Alojamento e Restaurante Pardieiros|ah||||||yu|22n
-Casa Traca|mh||||||ws|1cz
-Casa do Avô|mh||||||102|2w3
-Fonte d'Amandos|mh|||Rua Doutor Veiga Simões 4|3300-032||wj|14f
-Onze Stek|mh||||||1a1|i4
-Casa Estaro|ap||3|Rua da Liga dos Melhoramentos|3305-010||1d3|26r|m
-Casa da Alfazema|ap||||||19t|2g5|m
+Adcasinha|mh|||Rua Manuel Luz Trinidad|3300-121||mp|1bz|o
+Alojamento e Restaurante Pardieiros|ah||||||yu|22n|o
+Casa Traca|mh||||||ws|1cz|o
+Casa do Avô|mh||||||102|2w3|o
+Fonte d'Amandos|mh|||Rua Doutor Veiga Simões 4|3300-032||wj|14f|o
+Onze Stek|mh||||||1a1|i4|o
+Casa Estaro|ap||3|Rua da Liga dos Melhoramentos|3305-010||1d3|26r|mo
+Casa da Alfazema|ap||||||19t|2g5|mo
 Parque de Campismo da Bica|cp|||Rua Dr. Vasco Campos|3305-259|Pomares|1b3|2bt|m
 Parque de Campismo de Coja|cp|||Prego do Soito|3305-096|União Das Freguesias De Côja E Barril De Alva|1af|1kw|m
 Parque de campismo Municipal de Arganil|cp|3||Largo Professor José Dias Coimbra, Nº 70|3300-432|Sarzedo|135|10u|m

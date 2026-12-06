@@ -1,11 +1,11 @@
 @f22198|48.6|-3.7|fr|Pleumeur-Bodou
 Golf Hôtel de Saint Samson|h|3|50|16 route du Golf|22560||1kv|1dx
 Auberge Centre du Baly|ac||26|12 rue de Molène|22560||1it|wa
-Chambre d'hôtes Le Penty|mh||||22560||1fb|1ag
-La Radôme|mh||||22560||1en|1dn
+Chambre d'hôtes Le Penty|mh||||22560||1fb|1ag|o
+La Radôme|mh||||22560||1en|1dn|o
 Camping Gcu Landrellec|cp|1||24 Rue Roscane Landrellec|22560||1mr|19w|m
 Camping Liberté Landrellec|cp|4||3 chemin des Douaniers|22560||1mf|189|m
 Camping Municipal de Landrellec|cp|2||2 KARRHENT BRINGWILLER|22560||1ol|193|m
 Camping Municipal le Dourlin de l'Île-grande|cp|2||RUE DE TOUL AR STANG|22560||1ja|wm|m
 Parc Residentiel de Loisirs Village de Gîtes Stereden|pr|3||Route du Radôme|22560||1ek|1ci|m
-Village de Gîtes Stereden|ch|||Chemin des Antennes|22560||1gb|1eb|m
+Village de Gîtes Stereden|ch|||Chemin des Antennes|22560||1gb|1eb|mo

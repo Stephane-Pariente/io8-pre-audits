@@ -1,8 +1,8 @@
 @f29091|48.5|-4.6|fr|Kerlouan
-Moulin du Couffon|mh||5||29890||11x|1ka
-Gîte de Meneham|ah||||29890||1ac|1re
+Moulin du Couffon|mh||5||29890||11x|1ka|o
+Gîte de Meneham|ah||||29890||1ac|1re|o
 Camping Municipal de Rudoloc|cp|1||Rudoloc|29890||16y|1t9|m
 Camping Neiz Vran|cp|1||Pointe De Neiz-Vran|29890||15t|1bq|m
 Camping Plage de Meneham|cp|2||Lieu-dit Lestonquet|29890||1af|1uy|m
-Gîte de Kerlouan|ch||||29890||10c|1p8|m
-Le Penty|ch|||Rue du Commandant Toul 4B|29890||14c|1sw|m
+Gîte de Kerlouan|ch||||29890||10c|1p8|mo
+Le Penty|ch|||Rue du Commandant Toul 4B|29890||14c|1sw|mo

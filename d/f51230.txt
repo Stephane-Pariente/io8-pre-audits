@@ -9,9 +9,9 @@ Hôtel Margaux|h|4|27|7 rue des Minimes|51200||143|17m
 Hôtel la Villa Eugène|h|5|15|84 avenue de Champagne|51200||12w|1ce
 Hôtel Jean Moët|h|4|12|7 RUE JEAN MOëT|51200||140|17s
 Hôtel le Clos Raymi|h|3|7|3 rue Joseph de Venoge|51200||12y|18l
-Bb Hospitality|h||3|Rue Jean Chandon Moet 5|51200||13i|17w
-Chez Camille|mh|||Rue Frédéric Plomb 31|51200||11k|16b
-La Cloche|h|2||Place Pierre Mendès France 3|51200||14b|17w
-La villa St Pierre|h||||51200||12u|16f
-Le Colbert|h|||Rue Édouard Vaillant 50|51200||155|1bv
+Bb Hospitality|h||3|Rue Jean Chandon Moet 5|51200||13i|17w|o
+Chez Camille|mh|||Rue Frédéric Plomb 31|51200||11k|16b|o
+La Cloche|h|2||Place Pierre Mendès France 3|51200||14b|17w|o
+La villa St Pierre|h||||51200||12u|16f|o
+Le Colbert|h|||Rue Édouard Vaillant 50|51200||155|1bv|o
 Camping d'Épernay|cp|3||Allées de Cumières|51200||17p|15z|m

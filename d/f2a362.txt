@@ -16,21 +16,21 @@ Hôtel Villa Maier|h|5|8|8 DOM ARINELLA CARAMONTINO|20124|||
 Résidence Terre d'Arasu|rt|5|8|PUNTA D'ARASU - CIRINDINU|20144||171|192
 Auberge Collective Alba Azura|ac||7|Alzeto|20144|||
 Hotel Villa Padulaccia|h|4|7|Domaine Arinella|20144|||
-Gîtes de SCHENA|mh||||20144||17s|15s
-Isula di i Corsi|mh||||20144||1hb|1g2
-Le Golfe|h||||20144||1eq|1cv
-Le Mouflon d'Or|h||||20124||1vm|-8s
-Residence Mare Sole|mh||||20144||1cp|1a6
-U Fuconu|h||||20144||21c|-7c
-U Peasolu|h|4|||20144||1fq|1ag
+Gîtes de SCHENA|mh||||20144||17s|15s|o
+Isula di i Corsi|mh||||20144||1hb|1g2|o
+Le Golfe|h||||20144||1eq|1cv|o
+Le Mouflon d'Or|h||||20124||1vm|-8s|o
+Residence Mare Sole|mh||||20144||1cp|1a6|o
+U Fuconu|h||||20144||21c|-7c|o
+U Peasolu|h|4|||20144||1fq|1ag|o
 Camping Bavella Vista|cp|2||Route de Quenza|20124||||m
 Camping California|cp|4||Capu di fora|20144||1ab|1e0|m
 Camping Santa Lucia|cp|3||Lieu-dit Mulindinu|20144||||m
 Camping la Riviere|cp|1||Route de Quenza, Panicali|20124||||m
-Casa Lia & Aby's home|ap||||20124||1zw|-6s|m
-Chalet (nom non renseigné)|ch||||20144||1iu|1gg|m
-Chalet (nom non renseigné)|ch||||20144||1gt|1cb|m
-Le Pré aux Biches|ch||||20124||1y8|-b7|m
-Maison d'hôtes (nom non renseigné)|mh||||20144||1lb|1db|m
-Villa Casa Livio|ch||||20144||1ek|19h|m
-chiar'di luna|ap|4|||20144||160|14c|m
+Casa Lia & Aby's home|ap||||20124||1zw|-6s|mo
+Chalet (nom non renseigné)|ch||||20144||1iu|1gg|mo
+Chalet (nom non renseigné)|ch||||20144||1gt|1cb|mo
+Le Pré aux Biches|ch||||20124||1y8|-b7|mo
+Maison d'hôtes (nom non renseigné)|mh||||20144||1lb|1db|mo
+Villa Casa Livio|ch||||20144||1ek|19h|mo
+chiar'di luna|ap|4|||20144||160|14c|mo

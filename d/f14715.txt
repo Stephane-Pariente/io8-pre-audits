@@ -13,5 +13,5 @@ Hôtel les Embruns|h|3|22|22 place Foch|14360||1a7|1du
 Hôtel le Trouville|h|2|15|1 Rue de Thiers|14360||1av|1ed
 Hôtel la Maison de la Plage|h|2|10|30 rue de la plage|14360||1al|1dt
 Hôtel Saint James|h|3|9|16 rue de la Plage|14360||1ag|1dr
-Hôtel Le Reynita|h||||14360||1ah|1dy
-Maison Kalbot|ap||4|Rue du Manoir 6b|14360||18n|1gm|m
+Hôtel Le Reynita|h||||14360||1ah|1dy|o
+Maison Kalbot|ap||4|Rue du Manoir 6b|14360||18n|1gm|mo

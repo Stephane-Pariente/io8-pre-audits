@@ -1,6 +1,6 @@
 @f14024|49.2|-0.2|fr|Auberville
 Résidence le Domaine de la Corniche|rt|3|93|560 ROUTE DE LA CORNICHE|14640||tx|19d
-Ma Campagne|h|||Avenue Brigade Piron|14640||tn|1bw
+Ma Campagne|h|||Avenue Brigade Piron|14640||tn|1bw|o
 Camping les Ammonites|cp|4||700 route de la Corniche|14640||u1|18v|m
-Village EDF|ch||||14640||v7|1am|m
+Village EDF|ch||||14640||v7|1am|mo
 Village de Vacances Ccas les Vaches Noires|vv|3||Chemin de l'Eglise Notre Dame d'Auberville|14640||ui|1an|m

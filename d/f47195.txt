@@ -1,12 +1,12 @@
 @f47195|44.0|0.2|fr|Nérac
 Résidence Goélia Aquaresort|rt|3|89|1 rue bero bisto|47600||12i|140
 Hôtel Henri IV|h|3|17|4 place du général leclerc|47600||11q|124
-Auberge du Pont Vieux|h|||Rue Séderie 19|47600||11y|13g
-La Tour de Brazalem|mh||||47600||11y|12z
-Les Terrasses du Petit Nérac|h||||47600||11u|13f
-Moulin de Bapaumes|mh||||47600||151|11s
-Pehillo|mh|||Route de Pehillo 1388|47600||t8|11h
-Barathon|ch|||Chemin du Surès 149|47600||uo|15y|m
-Le Buc|ch||||47600||18x|1be|m
-Les Gîtes de la Garenne|ap|||Rue de Nazareth 98|47600||y8|146|m
-Studio Faire|ap|||Avenue Georges Clemenceau 58|47600||10y|150|m
+Auberge du Pont Vieux|h|||Rue Séderie 19|47600||11y|13g|o
+La Tour de Brazalem|mh||||47600||11y|12z|o
+Les Terrasses du Petit Nérac|h||||47600||11u|13f|o
+Moulin de Bapaumes|mh||||47600||151|11s|o
+Pehillo|mh|||Route de Pehillo 1388|47600||t8|11h|o
+Barathon|ch|||Chemin du Surès 149|47600||uo|15y|mo
+Le Buc|ch||||47600||18x|1be|mo
+Les Gîtes de la Garenne|ap|||Rue de Nazareth 98|47600||y8|146|mo
+Studio Faire|ap|||Avenue Georges Clemenceau 58|47600||10y|150|mo

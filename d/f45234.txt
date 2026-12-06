@@ -23,24 +23,24 @@ Hôtel de l'Abeille|h|3|24|64 rue d'Alsace Lorraine|45000||1l5|1kz
 Hôtel Saint Martin|h|3|21|52 boulevard Alexandre Martin|45000||1l9|1m0
 Hôtel d’Orléans|h|3|19|6 Rue Adolphe Crespin|45100|||
 Hôtel le Bannier|h|2|16|13 rue du faubourg bannier|45100|||
-Auberge de Jeunesse d'Orléans et CRJS|ah||60|Rue Winston Churchill 2|45100||xs|1si
-Séjours & Affaires|h||50|Place du 6 Juin 1944 11|45000||1kp|1od
-Maison de charme|mh||5|Rue de Vaucouleurs 28|45100||1gj|1kc
-Maison cosy au bord de Loire|mh||3|Quai des Augustins 26|45100||1i2|1lp
-La Gabare|mh||2||45000||1j1|1lr
-Villa Nautile|mh||2||45000||1jt|1sn
-Chambre d'Hôtes Clévacances|mh||||45100||1hr|1ks
-Comfort Hotel|h|||Rue Anthelme Brillat-Savarin|45100||1cy|1mg
-Hôtel Saint-Roch|h||||45100||1e1|1mj
-Hôtel de Paris|h||||45000||1m0|1js
-Hôtel du Sauvage|h|||Rue de Bourgogne 71|45000||1jq|1nu
-Hôtel le Tramway|h||||45000||1ll|1kl
-Ibis Hôtel|h|3|||45000||1lx|1kl
-L'Archange|h|2||Boulevard de Verdun 1|45000||1lc|1kt
-Les Trois Maillets|mh||||45000||1j6|1kl
-Orléans|h|||Rue de Pithiviers 45100|45100||130|1uu
-Orléans Youth Hostel|ah|||Rue Croix Pêchée 3|45000||1jm|1pr
-Gîte Vaudour|ap||4||45000||1j1|1ll|m
-Flo & Seba|ap||||45000||1jn|1ms|m
-Jardin d'Alexandre|ap||||45000||1l1|1m0|m
-Severine|ap||||45100||1f4|1ig|m
+Auberge de Jeunesse d'Orléans et CRJS|ah||60|Rue Winston Churchill 2|45100||xs|1si|o
+Séjours & Affaires|h||50|Place du 6 Juin 1944 11|45000||1kp|1od|o
+Maison de charme|mh||5|Rue de Vaucouleurs 28|45100||1gj|1kc|o
+Maison cosy au bord de Loire|mh||3|Quai des Augustins 26|45100||1i2|1lp|o
+La Gabare|mh||2||45000||1j1|1lr|o
+Villa Nautile|mh||2||45000||1jt|1sn|o
+Chambre d'Hôtes Clévacances|mh||||45100||1hr|1ks|o
+Comfort Hotel|h|||Rue Anthelme Brillat-Savarin|45100||1cy|1mg|o
+Hôtel Saint-Roch|h||||45100||1e1|1mj|o
+Hôtel de Paris|h||||45000||1m0|1js|o
+Hôtel du Sauvage|h|||Rue de Bourgogne 71|45000||1jq|1nu|o
+Hôtel le Tramway|h||||45000||1ll|1kl|o
+Ibis Hôtel|h|3|||45000||1lx|1kl|o
+L'Archange|h|2||Boulevard de Verdun 1|45000||1lc|1kt|o
+Les Trois Maillets|mh||||45000||1j6|1kl|o
+Orléans|h|||Rue de Pithiviers 45100|45100||130|1uu|o
+Orléans Youth Hostel|ah|||Rue Croix Pêchée 3|45000||1jm|1pr|o
+Gîte Vaudour|ap||4||45000||1j1|1ll|mo
+Flo & Seba|ap||||45000||1jn|1ms|mo
+Jardin d'Alexandre|ap||||45000||1l1|1m0|mo
+Severine|ap||||45100||1f4|1ig|mo

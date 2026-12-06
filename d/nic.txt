@@ -156,65 +156,65 @@ Nice Garden Hôtel|h|3|9|11 Rue du Congrès|06000||1iv|210
 Hôtel Villa Victorine|h|2|8|11 RUE DU DOCTEUR émile roux|06200||1cw|1qn
 Hôtel Victor Hugo Nice|h|2|7|59 Boulevard Victor Hugo|06000||1iy|1zn
 Hôtel Villa les Cygnes|h|3|6|6 avenue Château de la Tour|06000||1i9|1x7
-Hyatt Regency|h|5|341||06200||1i7|212
-La Villa Léonie|h||14|Avenue Gustavin 1|06300||1il|28p
-Albert Ier|h|4|||06000||1ie|22t
-Ammi|h||||06000||1iz|22j
-Baccarat|h||||06000||1kw|21i
-Belle Meunière|h|3||Avenue Durante 21|06000||1kk|20u
-Bristol|h|3|||06000||1kq|21b
-Chez Brigitte Guesthouse|mh||||06000||1lc|21l
-Club Inn|h||||06000||1ig|219
-Evelia|h|1|||06000||1k2|1ze
-Greet|h|2|||06200||1ba|1ps
-H33 Hôtel|h|2|||06000||1jo|237
-H64el|h||||06000||1l0|21q
-Hôtel Azur|h|||Promenade des Anglais 311|06200||1dv|1rx
-Hôtel Carlone|h|||Boulevard François Grosso 2|06000||1i2|1y3
-Hôtel Carnot|h|2||Boulevard Carnot 8|06300||1j1|27v
-Hôtel Cronstadt|h|3|||06000||1i3|1zh
-Hôtel Floride|h|2|||06000||1n0|23i
-Hôtel Isidore|h|||Avenue Auguste Vérola 27|06200||1mh|1hl
-Hôtel Liberty|h||||06000||1jb|1zy
-Hôtel Lorrain|h|2|||06000||1j9|244
-Hôtel Ozz by HappyCulture|ah||||06000||1km|21c
-Hôtel de la mer|h||||06000||1ih|235
-Hôtel du Midi|h|3|||06000||1kn|214
-Ibis|h|3|||06000||1ky|226
-Interlaken|h|1||Rue de Belgique 19|06000||1kp|20y
-L'Anis Étoilé|h|||Ancien Chemin de la Lanterne 50|06200||1dt|1qa
-Le Floreva|h||||06000||1ix|1yc
-Le Royal|h|3|||06200||1i8|20s
-Le Soleia|h|4|||06000||1j6|20a
-Les Collinettes|mh||||06000||1im|1wn
-Lyonnais|h||||06000||1kb|21s
-Maison Asteria|h||||06000||1kj|215
-Meublé Alp'Azur|h||||06100||1mz|20x
-Meyerbeer|ah||||06000||1ij|20e
-Nemea|h|4|||06200||1bd|1pv
-Nice Etoile|h|2||Rue Biscarra 14|06000||1kd|22s
-Novotel|h||||06000||1lr|26e
-Palais Niçois|h||||06000||1iu|1xg
-Pastoral|h|||Rue Assalit 27|06000||1l2|21v
-Petit Louvre|h|||Rue Emma et Philippe Tiranty 10 bis|06000||1kh|22e
-Residhome Apparthotel|h|||Promenade des Anglais 455|06200||1as|1n8
-Share Inn|h||||06000||1it|220
-Slo Hostel Nice|ah|||Rue de Paris 20|06000||1kx|22a
-Splendid Hotel|h||||06200||1k8|1rk
-Stay In The Heart Of Nice|mh||||06000||1ja|240
-Twenty Business Flats - Résidence Hôtelière|h||||06300||1m5|297
-Twenty Campus|h||||06100||1nq|20y
-Villa La Laurentine|mh||||06300||1pp|2e2
-Villa Saint-Exupéry|ah||||06000||1j7|232
-Villa Saint-Exupéry|ah|||Avenue Gravier 22|06100||1r6|209
-Villa Saint-Hubert|h|2||Rue Michel Ange 26|06100||1n1|20k
-West End|h|4|||06200||1i4|204
-Westminster|h|4|||06200||1i6|20f
-Yelo|h||||06200||1h2|1w1
-easyHotel|h|2||Rue Barberis 38|06300||1kp|27i
-Alange|ch||||06000||1ig|1xr|m
-Chez Stan|ap||||06300||1ic|23t|m
-Chez Tante Jeanne|ap|||Chemin du Petit Pessicart 67|06100||1p8|1us|m
-Hôtel (nom non renseigné)|h||||06000||1k3|20v|m
-Lido|ap||||06000||1i8|1zn|m
-Odalys city - Palais Rossini|ap||||06000||1jq|1z4|m
+Hyatt Regency|h|5|341||06200||1i7|212|o
+La Villa Léonie|h||14|Avenue Gustavin 1|06300||1il|28p|o
+Albert Ier|h|4|||06000||1ie|22t|o
+Ammi|h||||06000||1iz|22j|o
+Baccarat|h||||06000||1kw|21i|o
+Belle Meunière|h|3||Avenue Durante 21|06000||1kk|20u|o
+Bristol|h|3|||06000||1kq|21b|o
+Chez Brigitte Guesthouse|mh||||06000||1lc|21l|o
+Club Inn|h||||06000||1ig|219|o
+Evelia|h|1|||06000||1k2|1ze|o
+Greet|h|2|||06200||1ba|1ps|o
+H33 Hôtel|h|2|||06000||1jo|237|o
+H64el|h||||06000||1l0|21q|o
+Hôtel Azur|h|||Promenade des Anglais 311|06200||1dv|1rx|o
+Hôtel Carlone|h|||Boulevard François Grosso 2|06000||1i2|1y3|o
+Hôtel Carnot|h|2||Boulevard Carnot 8|06300||1j1|27v|o
+Hôtel Cronstadt|h|3|||06000||1i3|1zh|o
+Hôtel Floride|h|2|||06000||1n0|23i|o
+Hôtel Isidore|h|||Avenue Auguste Vérola 27|06200||1mh|1hl|o
+Hôtel Liberty|h||||06000||1jb|1zy|o
+Hôtel Lorrain|h|2|||06000||1j9|244|o
+Hôtel Ozz by HappyCulture|ah||||06000||1km|21c|o
+Hôtel de la mer|h||||06000||1ih|235|o
+Hôtel du Midi|h|3|||06000||1kn|214|o
+Ibis|h|3|||06000||1ky|226|o
+Interlaken|h|1||Rue de Belgique 19|06000||1kp|20y|o
+L'Anis Étoilé|h|||Ancien Chemin de la Lanterne 50|06200||1dt|1qa|o
+Le Floreva|h||||06000||1ix|1yc|o
+Le Royal|h|3|||06200||1i8|20s|o
+Le Soleia|h|4|||06000||1j6|20a|o
+Les Collinettes|mh||||06000||1im|1wn|o
+Lyonnais|h||||06000||1kb|21s|o
+Maison Asteria|h||||06000||1kj|215|o
+Meublé Alp'Azur|h||||06100||1mz|20x|o
+Meyerbeer|ah||||06000||1ij|20e|o
+Nemea|h|4|||06200||1bd|1pv|o
+Nice Etoile|h|2||Rue Biscarra 14|06000||1kd|22s|o
+Novotel|h||||06000||1lr|26e|o
+Palais Niçois|h||||06000||1iu|1xg|o
+Pastoral|h|||Rue Assalit 27|06000||1l2|21v|o
+Petit Louvre|h|||Rue Emma et Philippe Tiranty 10 bis|06000||1kh|22e|o
+Residhome Apparthotel|h|||Promenade des Anglais 455|06200||1as|1n8|o
+Share Inn|h||||06000||1it|220|o
+Slo Hostel Nice|ah|||Rue de Paris 20|06000||1kx|22a|o
+Splendid Hotel|h||||06200||1k8|1rk|o
+Stay In The Heart Of Nice|mh||||06000||1ja|240|o
+Twenty Business Flats - Résidence Hôtelière|h||||06300||1m5|297|o
+Twenty Campus|h||||06100||1nq|20y|o
+Villa La Laurentine|mh||||06300||1pp|2e2|o
+Villa Saint-Exupéry|ah||||06000||1j7|232|o
+Villa Saint-Exupéry|ah|||Avenue Gravier 22|06100||1r6|209|o
+Villa Saint-Hubert|h|2||Rue Michel Ange 26|06100||1n1|20k|o
+West End|h|4|||06200||1i4|204|o
+Westminster|h|4|||06200||1i6|20f|o
+Yelo|h||||06200||1h2|1w1|o
+easyHotel|h|2||Rue Barberis 38|06300||1kp|27i|o
+Alange|ch||||06000||1ig|1xr|mo
+Chez Stan|ap||||06300||1ic|23t|mo
+Chez Tante Jeanne|ap|||Chemin du Petit Pessicart 67|06100||1p8|1us|mo
+Hôtel (nom non renseigné)|h||||06000||1k3|20v|mo
+Lido|ap||||06000||1i8|1zn|mo
+Odalys city - Palais Rossini|ap||||06000||1jq|1z4|mo

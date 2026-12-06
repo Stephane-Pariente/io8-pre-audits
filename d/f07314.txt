@@ -1,7 +1,7 @@
 @f07314|44.7|4.5|fr|Silhac
-La Maison d'Ardèche|mh||4||07240||17m|xp
-Les Figuiers|mh||3||07240||1db|zm
-Châtaigne au Coeur|mh||1||07240||1c7|yf
-Gite Silhac|mh||||07240||1ex|105
-Le Regain de la Mure|mh||||07240||1cv|s3
-Pray d'Aunay|mh||||07240||1f0|xs
+La Maison d'Ardèche|mh||4||07240||17m|xp|o
+Les Figuiers|mh||3||07240||1db|zm|o
+Châtaigne au Coeur|mh||1||07240||1c7|yf|o
+Gite Silhac|mh||||07240||1ex|105|o
+Le Regain de la Mure|mh||||07240||1cv|s3|o
+Pray d'Aunay|mh||||07240||1f0|xs|o

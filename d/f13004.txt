@@ -33,57 +33,57 @@ Hôtel Longo Maï|h|2|15|10 route de l'Abrivado|13200||yg|1l9
 Hôtel Present|h|3|13|5 place voltaire|13200||25r|10j
 Hôtel Constantin|h|2|12|59 boulevard de Craponne|13200|||
 L'hotel Particulier|h|5|10|4 rue de la Monnaie|13200||24p|yj
-Hôtel Les Cabanettes|h||29|D572N 13200|13200||21n|-9y
-Le Nord-Pinus|h||26||13200||251|za
-Maison Fragonard|mh||6|Impasse Favorin|13200||250|ze
-Mas l'Oustal|mh||4|Route de Fontvieille 384|13280||1z5|1nz
-L'Aubergine Rouge|mh||3|Rue Waldeck Rousseau 23|13200||24n|xr
-Gite de la Tour|mh||2|Rue Lazare Hoche 24|13200||244|12u
-Appartés|mh|||Rue des Carmes|13200||24o|za
-Auberge de Jeunesse|ah||||13200||238|105
-Auberge des Plaines|h||||13200||1vu|j0
-Auberge du Mas de la Fenière|h|3||Route de la Crau 3037|13200||1ya|1g8
-Best Western|h|||Rue Émile Fassin 1|13200||249|zm
-Chambre d'hôtes|mh||||13200||25d|107
-Chez Mag et Chris|mh||||13200||21x|1ni
-Hôtel Arlatan|h|4||Rue du Sauvage 20|13200||25e|zc
-Hôtel Le Voltaire|h|3||Place Voltaire 1|13200||25s|10h
-Hôtel le Relais de Poste|h|||Rue Molière 2|13200||24k|z2
-La Maison du Pélerin et du voyageur|ah|||Place du Docteur Pomme 26|13200||24v|10b
-Le Flamant Rose|h|2||Rue des Peupliers Blancs 184|13200||1ms|-6q
-Le Mas de la Roseraie|h|2|||13200||21h|173
-Mas Petit Prince|mh||||13200||1nk|qh
-Mas de la Chapelle|h|4|||13200||2hn|116
-Mas du Prieur|h||||13200||1y7|18o
-Première Classe|h|||Rue des Fourches|13200||20z|12c
-Résidence Les Carmes|mh|||Rue des Carmes|13200||24n|z8
-balladins|h||||13200||2au|13i
-Le Chateau de Méjanes|ap||7||13123||1b6|v|m
-Gîte du mas Ballot|ap||3|Route de Fontvieille 26|13280||1xr|1ok|m
-La Maison du Bayle|ap||3||13123||1be|1r|m
-Les Roulottes|ap||3||13123||1b5|12|m
-La Vieille Ecole|ap||2||13123||1b7|15|m
-Le Clos des Amandiers|ap||2||13123||1ax|j|m
-La Maison d'Antoinette|ap||1||13123||1b5|s|m
-Appartement touristique (nom non renseigné)|ap|||Avenue Louis Vissac 514|13200||200|wi|m
+Hôtel Les Cabanettes|h||29|D572N 13200|13200||21n|-9y|o
+Le Nord-Pinus|h||26||13200||251|za|o
+Maison Fragonard|mh||6|Impasse Favorin|13200||250|ze|o
+Mas l'Oustal|mh||4|Route de Fontvieille 384|13280||1z5|1nz|o
+L'Aubergine Rouge|mh||3|Rue Waldeck Rousseau 23|13200||24n|xr|o
+Gite de la Tour|mh||2|Rue Lazare Hoche 24|13200||244|12u|o
+Appartés|mh|||Rue des Carmes|13200||24o|za|o
+Auberge de Jeunesse|ah||||13200||238|105|o
+Auberge des Plaines|h||||13200||1vu|j0|o
+Auberge du Mas de la Fenière|h|3||Route de la Crau 3037|13200||1ya|1g8|o
+Best Western|h|||Rue Émile Fassin 1|13200||249|zm|o
+Chambre d'hôtes|mh||||13200||25d|107|o
+Chez Mag et Chris|mh||||13200||21x|1ni|o
+Hôtel Arlatan|h|4||Rue du Sauvage 20|13200||25e|zc|o
+Hôtel Le Voltaire|h|3||Place Voltaire 1|13200||25s|10h|o
+Hôtel le Relais de Poste|h|||Rue Molière 2|13200||24k|z2|o
+La Maison du Pélerin et du voyageur|ah|||Place du Docteur Pomme 26|13200||24v|10b|o
+Le Flamant Rose|h|2||Rue des Peupliers Blancs 184|13200||1ms|-6q|o
+Le Mas de la Roseraie|h|2|||13200||21h|173|o
+Mas Petit Prince|mh||||13200||1nk|qh|o
+Mas de la Chapelle|h|4|||13200||2hn|116|o
+Mas du Prieur|h||||13200||1y7|18o|o
+Première Classe|h|||Rue des Fourches|13200||20z|12c|o
+Résidence Les Carmes|mh|||Rue des Carmes|13200||24n|z8|o
+balladins|h||||13200||2au|13i|o
+Le Chateau de Méjanes|ap||7||13123||1b6|v|mo
+Gîte du mas Ballot|ap||3|Route de Fontvieille 26|13280||1xr|1ok|mo
+La Maison du Bayle|ap||3||13123||1be|1r|mo
+Les Roulottes|ap||3||13123||1b5|12|mo
+La Vieille Ecole|ap||2||13123||1b7|15|mo
+Le Clos des Amandiers|ap||2||13123||1ax|j|mo
+La Maison d'Antoinette|ap||1||13123||1b5|s|mo
+Appartement touristique (nom non renseigné)|ap|||Avenue Louis Vissac 514|13200||200|wi|mo
 Camping City|cp|3||67 route de Crau|13200||22y|144|m
 Camping Crin Blanc|cp|3||706 RD 37 petite route du vaccarès|13123||20s|-7b|m
 Camping le Gardian|cp|2||Route départementale 453|13280||1s3|1wu|m
 Camping les Manades|cp|3||4585  ROUTE DE LA CRAU|13280||1vw|1p7|m
 Camping l’Arlésienne|cp|3||145 draille marseillaise, Pont de Crau|13200||203|16u|m
-Chalet (nom non renseigné)|ch||||13280||1vc|1r9|m
-Chalet (nom non renseigné)|ch||||13280||1vh|1rb|m
-Chalet (nom non renseigné)|ch||||13280||1v1|1ra|m
-Chalet (nom non renseigné)|ch||||13280||1uw|1re|m
-Chalet (nom non renseigné)|ch||||13280||1uy|1r5|m
-Cuit Cuit|ap|||Rue du Docteur Fanton 2|13200||25b|zf|m
-Gîtes du Salin de Badon|ch||||13200||mg|14s|m
-La Chambre du Jardin|ap||||13123||1b8|w|m
-La petite maison camarguaise|ap||||13104||1fc|1zf|m
-Maison Arles|ch|||Rue Ancien Moulin a Tabac 41|13200||25f|11z|m
-Maison d'hôtes (nom non renseigné)|mh||||13280||1ur|1ze|m
-Maison de campagne|ch||||13200||1yv|1dd|m
-Mas des Figuiers|ch|||Voie Communale de la Batelle 212|13200||1zg|13x|m
+Chalet (nom non renseigné)|ch||||13280||1vc|1r9|mo
+Chalet (nom non renseigné)|ch||||13280||1vh|1rb|mo
+Chalet (nom non renseigné)|ch||||13280||1v1|1ra|mo
+Chalet (nom non renseigné)|ch||||13280||1uw|1re|mo
+Chalet (nom non renseigné)|ch||||13280||1uy|1r5|mo
+Cuit Cuit|ap|||Rue du Docteur Fanton 2|13200||25b|zf|mo
+Gîtes du Salin de Badon|ch||||13200||mg|14s|mo
+La Chambre du Jardin|ap||||13123||1b8|w|mo
+La petite maison camarguaise|ap||||13104||1fc|1zf|mo
+Maison Arles|ch|||Rue Ancien Moulin a Tabac 41|13200||25f|11z|mo
+Maison d'hôtes (nom non renseigné)|mh||||13280||1ur|1ze|mo
+Maison de campagne|ch||||13200||1yv|1dd|mo
+Mas des Figuiers|ch|||Voie Communale de la Batelle 212|13200||1zg|13x|mo
 Parc Résidentiel de Loisirs la Sauvagère|pr|1||55 chemin de Boussicaud|13280||1zg|1h4|m
-Résidence de vacances Fontenelle|ap|||Chemin de Fontenelle 128|13280||1v8|1rc|m
-Sonia Appart|ch|||Rue Saint-Estève 2|13200||24w|ym|m
+Résidence de vacances Fontenelle|ap|||Chemin de Fontenelle 128|13280||1v8|1rc|mo
+Sonia Appart|ch|||Rue Saint-Estève 2|13200||24w|ym|mo

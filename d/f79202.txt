@@ -2,13 +2,13 @@
 Hôtel Saint-Jacques|h|3|45|13 avenue du 114ème Régiment d'Infanterie|79200||147|15j
 Hôtel Restaurant au Relais des Lilas|h|3|40|197 avenue Aristide Briand|79200||14u|1ea
 Hôtel Restaurant Alysa|h|3|13|15 rue Sadi Carnot|79200||14b|17z
-Hôtel La Meilleraye|h||7|93|79200||15d|16c
-La Cressonnière|mh||2|Place du Vauvert 10|79200||15e|15m
-M. et Mme Giboury|mh||2|Place du Vauvert 10|79200||15e|15m
-Auberge de La Boucholière|ah||||79200||168|1hi
-Hôtel Le Castille|h|2||6|79200||148|15o
-Hôtel Restaurant du Nord|h|2||Avenue du Général de Gaulle 86|79200||154|185
-M. et Mme Russeil|h|||57|79200||14o|189
-Mme Caillaud (Gîtes de France (3 épis))|mh|||51|79200||14r|15e
-Mme David|mh|1||4|79200||15t|16t
-gîte Saint-Nicolas|mh|||Rue de la Vau Saint-Jacques 73|79200||15q|15o
+Hôtel La Meilleraye|h||7|93|79200||15d|16c|o
+La Cressonnière|mh||2|Place du Vauvert 10|79200||15e|15m|o
+M. et Mme Giboury|mh||2|Place du Vauvert 10|79200||15e|15m|o
+Auberge de La Boucholière|ah||||79200||168|1hi|o
+Hôtel Le Castille|h|2||6|79200||148|15o|o
+Hôtel Restaurant du Nord|h|2||Avenue du Général de Gaulle 86|79200||154|185|o
+M. et Mme Russeil|h|||57|79200||14o|189|o
+Mme Caillaud (Gîtes de France (3 épis))|mh|||51|79200||14r|15e|o
+Mme David|mh|1||4|79200||15t|16t|o
+gîte Saint-Nicolas|mh|||Rue de la Vau Saint-Jacques 73|79200||15q|15o|o

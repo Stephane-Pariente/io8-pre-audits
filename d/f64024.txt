@@ -10,15 +10,15 @@ Brindos Lac et Château|h|5|39|1 allée du Château|64600||19c|1aq
 Résidence Villa Clara|rt|4|23|149 Boulevard des Plages|64600||1op|1cw
 Hôtel Bistrot Fine|h|2|10|46 avenue Montbrun|64600||1kl|1ii
 Auberge Nami House|ac||4|14 rue de Tartillon|64600||1hm|1am
-Hôtel Arguia|h||||64600||1me|1c8
-Hôtel Résidence Anglet Biarritz Parme|h|||Route de Maignon 28|64600||1cy|1ia
-Matsya Hostel|h||||64600||1mj|1ji
-Résidence Mer et Golf|h||||64600||1hs|174
-Spot Sleeping|ah||||64600||1ig|18x
+Hôtel Arguia|h||||64600||1me|1c8|o
+Hôtel Résidence Anglet Biarritz Parme|h|||Route de Maignon 28|64600||1cy|1ia|o
+Matsya Hostel|h||||64600||1mj|1ji|o
+Résidence Mer et Golf|h||||64600||1hs|174|o
+Spot Sleeping|ah||||64600||1ig|18x|o
 Camping Eden Villages Bela Basque|cp|4||2 allée Etchécopar|64600||19o|1am|m
-Chalet (nom non renseigné)|ch||||64600||1f1|1h6|m
-Maison d'hôtes (nom non renseigné)|mh|||Allée des Loriots 3|64600||1h2|19e|m
-Odalys Les Villas d'Anadara|ap|||Allée du Cout|64600||1j9|1ak|m
+Chalet (nom non renseigné)|ch||||64600||1f1|1h6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Allée des Loriots 3|64600||1h2|19e|mo
+Odalys Les Villas d'Anadara|ap|||Allée du Cout|64600||1j9|1ak|mo
 Village Vacances Ccas Anglet|vv|2||16-18 rue de Bouney|64600||1j3|19e|m
 Village de Vacances Azureva Anglet|vv|2||48 Promenade des Sables|64600||1jz|1a9|m
 Village de Vacances Belambra Clubs Chambre d'Amour|vv|4||2 Promenade des Sources|64600||1io|17i|m

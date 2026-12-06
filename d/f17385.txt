@@ -7,10 +7,10 @@ Hôtel de la Plage|h|3|22|51 boulevard du Capitaine Leclerc|17310||x7|193
 Hôtel Face aux Flots|h|3|22|24 rue du four|17310||ww|19u
 Atlantic Hôtel|h|3|19|11 rue de la Sablière|17310||125|139
 Hôtel la Coursive|h|1|9|8 rue du port, la Cotinière|17310||we|1bc
-Au Calme des Figuiers|mh||||17310||13x|1ed
-L'écailler|h|3|||17310||w5|1bv
-La Fauche Prère|h|2|||17310||yj|17e
-Les Sarments|mh||||17310||16g|196
+Au Calme des Figuiers|mh||||17310||13x|1ed|o
+L'écailler|h|3|||17310||w5|1bv|o
+La Fauche Prère|h|2|||17310||yj|17e|o
+Les Sarments|mh||||17310||16g|196|o
 Camping Aqua 3 Masses|cp|3||31 route du Bon Temps|17310||wu|1lq|m
 Camping l'Orée des Bois|cp|3||Le Marais Doux|17310||155|1jl|m
 Camping la Doucelière|cp|3||Le marais doux|17310||155|1jl|m
@@ -24,7 +24,7 @@ Camping les Flots-Atlantique|cp|2||Rue de renclos de la Perroche|17310||tt|1h5|m
 Camping les Flots-Atlantique Village 2|cp|2||18 rue du Renclos de la Perroche|17310||s7|1it|m
 Camping les Pins|cp|2||101 Avenue des Pins|17310||y7|180|m
 Camping les Tamaris|cp|3||72 avenue des Pins|17310||xe|193|m
-Chalet (nom non renseigné)|ch||||17310||12e|13k|m
-La Flottille|ch|2|||17310||ww|1am|m
+Chalet (nom non renseigné)|ch||||17310||12e|13k|mo
+La Flottille|ch|2|||17310||ww|1am|mo
 Village de Vacances Caes du Cnrs la Vieille Perrotine|vv|1||140 route des Allards|17310||16e|1xa|m
 Village de Vacances du Centre de la Martière|vv|3||La Martière|17310||16k|155|m

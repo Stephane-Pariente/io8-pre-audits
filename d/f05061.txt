@@ -9,16 +9,16 @@ Mon Hôtel à Gap|h|3|30|4 place Frédéric Euzières|05000||17g|1d5
 Hôtel Avantici Gap|h|3|28|5 chemin des matins calmes|05000||133|17s
 Hôtel Restaurant les Olivades|h|3|19|10 route de la garde|05000||191|11v
 Hôtel le Michelet|h|2|11|4 Avenue De La Gare|05000||19f|1fo
-Centre Oxygénation|h|2|||05000||1pi|1f5
-Gaphotel|h|3|||05000||19r|1hb
-Gîte du Piolit|mh||||05000||1ig|1q2
-Havvah Hôtel|h|||Avenue de Provence 1|05000||14n|19e
-Hôtel F1.COM|h||||05000||1a9|1jw
-Hôtel Ma Chaumière|h||||05000||107|14u
-Hôtellerie Les Olivades|h|3|||05000||188|140
-La Canadienne|h|||Rue Mauzan 9|05000||1bb|1f9
+Centre Oxygénation|h|2|||05000||1pi|1f5|o
+Gaphotel|h|3|||05000||19r|1hb|o
+Gîte du Piolit|mh||||05000||1ig|1q2|o
+Havvah Hôtel|h|||Avenue de Provence 1|05000||14n|19e|o
+Hôtel F1.COM|h||||05000||1a9|1jw|o
+Hôtel Ma Chaumière|h||||05000||107|14u|o
+Hôtellerie Les Olivades|h|3|||05000||188|140|o
+La Canadienne|h|||Rue Mauzan 9|05000||1bb|1f9|o
 Camping & Résidence le Napoléon|cp|3||Route du Col Bayard|05000||||m
-Chez PyrieCat|ap||||05000||14t|1ah|m
-Gîte de Chauvet|ch||||05000||1kv|1eg|m
-Hôtel (nom non renseigné)|h||||05000||18p|1dh|m
-Lumi-N-Sens|ch|||Chemin des Rouvres 8|05000||18r|144|m
+Chez PyrieCat|ap||||05000||14t|1ah|mo
+Gîte de Chauvet|ch||||05000||1kv|1eg|mo
+Hôtel (nom non renseigné)|h||||05000||18p|1dh|mo
+Lumi-N-Sens|ch|||Chemin des Rouvres 8|05000||18r|144|mo

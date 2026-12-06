@@ -10,13 +10,13 @@ Brit Hotel Essentiel Cahors Nord|h|2|29|764 Côte des Ormeaux REGOURS SUD|46000|
 Hôtel Terminus|h|3|22|5 avenue Charles de Freycinet|46000||15t|119
 Hôtel le Coin des Halles|h|2|17|30 place Saint Maurice|46000||14o|13h
 Hôtel Jean Xxii|h|2|9|2 Rue Edmond Albe|46000||164|12z
-Gite d'étape Le Relais des Jacobins|mh||||46000||15g|14t
-Gîte Saint Laurent|mh|||Rue Saint-Laurent 15|46000||13u|140
-Hôtel Chartreuse|h||||46000||12x|12x
-La Maison des Pèlerins|ah||||46000||12d|150
-Papillon vert|ah||||46000||14m|13w
+Gite d'étape Le Relais des Jacobins|mh||||46000||15g|14t|o
+Gîte Saint Laurent|mh|||Rue Saint-Laurent 15|46000||13u|140|o
+Hôtel Chartreuse|h||||46000||12x|12x|o
+La Maison des Pèlerins|ah||||46000||12d|150|o
+Papillon vert|ah||||46000||14m|13w|o
 Camping Rivière de Cabessut|cp|3||1180 rue de la Rivière|46000||17p|13p|m
-Gîte de l'archipel|ch||||46000||16n|142|m
-Gîte de la Tulipe|ch||||46000||16v|129|m
-La Donzelle|ap|||Rue Donzelle 26|46000||14e|148|m
-Maison d'hôtes (nom non renseigné)|mh||||46000||12l|13p|m
+Gîte de l'archipel|ch||||46000||16n|142|mo
+Gîte de la Tulipe|ch||||46000||16v|129|mo
+La Donzelle|ap|||Rue Donzelle 26|46000||14e|148|mo
+Maison d'hôtes (nom non renseigné)|mh||||46000||12l|13p|mo

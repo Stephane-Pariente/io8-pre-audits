@@ -1,24 +1,24 @@
 @pcalheta|32.6|-17.4|pt|Calheta
-Atrio|mh|4|22|Caminho dos Moinhos 218|9370-247||14o|1mf
-The Rum Inn|mh||7|Rua de Trás 4|9370-135||xz|1pp
-Villa Murphy|mh||3||||12g|1lg
-Casa Casimiro|mh||||||13p|1ir
-Casa Zappa|mh||||||xm|1r3
-Casa d'avó Zeza|mh|||Vereda da Igreja 1|9370-413||12a|1gc
-Cecília House|mh|||Vareda das pedras 12|9370||12i|1g6
-Lucky Lemons - Boutique Houses Madeira|mh|||Caminho do Lombo Atouguia 209|9370-753||yz|1u6
-Maktub Guest House|ah||||||12i|1gb
-Nelson's Houses|mh|||Vereda do Miradouro 4, 8, 9|9370-173||xo|1qf
-Palheiros do Serrado|mh|||Caminho da Ribeira Funda 161|||13n|1km
-Savoy Calheta Beach|h|||Vila da Calheta|9370||x5|1qu
-Socalco Nature Calheta|h||||||y6|1pl
-Vivenda Paraíso|ah||||||yx|1tx
-Atlantic Flow House|ap||3|Estrada Regional 222 391|9370-055||xk|1v7|m
-Appartement touristique (nom non renseigné)|ap||||||130|1i2|m
-Casa Beirão|ap||||||130|1i6|m
-Casa Boal|ap||||||132|1i5|m
-Casa Poncha|ap||||||12z|1i7|m
-Casa Sidra|ap||||||131|1i3|m
-Maison d'hôtes (nom non renseigné)|mh||||||wk|1s6|m
-Pension Refugio Do Doutor|ap|||Rua de Sao-Joao 114|||xl|1qz|m
-The Hideaway Madeira Private Cottage|ch|||Caminho da Levadinha 2|9370-634||12r|1i4|m
+Atrio|mh|4|22|Caminho dos Moinhos 218|9370-247||14o|1mf|o
+The Rum Inn|mh||7|Rua de Trás 4|9370-135||xz|1pp|o
+Villa Murphy|mh||3||||12g|1lg|o
+Casa Casimiro|mh||||||13p|1ir|o
+Casa Zappa|mh||||||xm|1r3|o
+Casa d'avó Zeza|mh|||Vereda da Igreja 1|9370-413||12a|1gc|o
+Cecília House|mh|||Vareda das pedras 12|9370||12i|1g6|o
+Lucky Lemons - Boutique Houses Madeira|mh|||Caminho do Lombo Atouguia 209|9370-753||yz|1u6|o
+Maktub Guest House|ah||||||12i|1gb|o
+Nelson's Houses|mh|||Vereda do Miradouro 4, 8, 9|9370-173||xo|1qf|o
+Palheiros do Serrado|mh|||Caminho da Ribeira Funda 161|||13n|1km|o
+Savoy Calheta Beach|h|||Vila da Calheta|9370||x5|1qu|o
+Socalco Nature Calheta|h||||||y6|1pl|o
+Vivenda Paraíso|ah||||||yx|1tx|o
+Atlantic Flow House|ap||3|Estrada Regional 222 391|9370-055||xk|1v7|mo
+Appartement touristique (nom non renseigné)|ap||||||130|1i2|mo
+Casa Beirão|ap||||||130|1i6|mo
+Casa Boal|ap||||||132|1i5|mo
+Casa Poncha|ap||||||12z|1i7|mo
+Casa Sidra|ap||||||131|1i3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wk|1s6|mo
+Pension Refugio Do Doutor|ap|||Rua de Sao-Joao 114|||xl|1qz|mo
+The Hideaway Madeira Private Cottage|ch|||Caminho da Levadinha 2|9370-634||12r|1i4|mo

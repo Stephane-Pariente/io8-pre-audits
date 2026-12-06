@@ -46,43 +46,43 @@ Hôtel Émeraude|h|3|12|11 avenue Saramartel|06160||1a3|1oh
 Hôtel la Baie Dorée|h|4|11|579 Boulevard De La Garoupe|06160||17g|1t8
 Auberge Bohobos Crewhouse|ac||8|1 avenue Saint Roch|06600||1ev|1px
 Hôtel la Jabotte|h|2|6|13 AVENUE MAX MAUREY|06160|||
-Hôtel AC Ambassadeurs|h|5|225|Chemin des Sables 50,52|06160||1at|1o8
-Hôtel Résidences Les Strélizias|h|3|69|Rue Pierre Commanay|06160||1by|1li
-Hôtel Impérial Garoupe|h|5|35|Boulevard de la Garoupe 770|06160||16x|1st
-Hôtel Pierre Loti|h||16|Rue Pierre Loti 29|06160||1ck|1k3
-Crew Grapevine Seaside|ah||7|Rue du Bas Castelet 25|06600||1ds|1qs
-Crew Grapevine Portside|ah||6||06600||1em|1r4
-B&B Hôtels|h|3||Boulevard Raymond Poincaré 95|06160||1c3|1jq
-Backpackers House Antibes|ah|||Rue des Casemates 22|06600||1er|1r3
-Castel Garoupe Axa|h|3|||06160||16i|1sh
-Eden Hotel|h|3||Avenue Louis Gallet 16|06160||1b4|1mb
-Garden Beach Hotel|h|||Boulevard Edouard Baudoin 13|06160||1ai|1nd
-Hapimag|ah||||06600||1by|1p3
-Hôtel Astor|h||||06160||1c4|1nc
-Hôtel Cécile|h|3||Rue Jonnard 8 bis|06160||1b7|1mb
-Hôtel La Villa Juan Beach|h|3||Rue de l'Oratoire 5|06160||1aj|1o7
-Hôtel Le Colbert|h|3|||06160||1bl|1lm
-Hôtel Marineland|h||||06600||1nl|1r1
-Hôtel Savoy|h|||Boulevard Edouard Baudoin 14|06160||1aq|1n1
-Hôtel du Nord|h||||06160||1c8|1g6
-Irin|h||||06600||1eh|1qq
-L'air du temps|mh||||06160||1dd|1f3
-L'orangeraie du Cap d'Antibes|h||||06160||16p|1sh
-La Marjolaine|h|2||Avenue Docteur Fabre 15|06160||1b7|1n7
-Le Bellagio|mh||||06160||1b3|1ni
-Le Caméo|h||||06600||1ed|1qk
-Parisiana Hotel|h|1||Avenue de l'Esterel 16|06160||1bb|1m7
-Résidence Aragon|h||||06160||1c3|1n6
-Résidence Graziella|h||||06160||1b4|1mo
-Unique Boutique Hotel Antibes Juan-les-Pins|h||||06160||1aq|1no
-Vogue|h||||06160||18q|1tq
-3 Pieces, Vue mer, Sea View on top floor|ap|||Avenue Amiral Courbet 35|06160||1b1|1lz|m
-Appartement touristique (nom non renseigné)|ap||||06600||1gi|1hr|m
+Hôtel AC Ambassadeurs|h|5|225|Chemin des Sables 50,52|06160||1at|1o8|o
+Hôtel Résidences Les Strélizias|h|3|69|Rue Pierre Commanay|06160||1by|1li|o
+Hôtel Impérial Garoupe|h|5|35|Boulevard de la Garoupe 770|06160||16x|1st|o
+Hôtel Pierre Loti|h||16|Rue Pierre Loti 29|06160||1ck|1k3|o
+Crew Grapevine Seaside|ah||7|Rue du Bas Castelet 25|06600||1ds|1qs|o
+Crew Grapevine Portside|ah||6||06600||1em|1r4|o
+B&B Hôtels|h|3||Boulevard Raymond Poincaré 95|06160||1c3|1jq|o
+Backpackers House Antibes|ah|||Rue des Casemates 22|06600||1er|1r3|o
+Castel Garoupe Axa|h|3|||06160||16i|1sh|o
+Eden Hotel|h|3||Avenue Louis Gallet 16|06160||1b4|1mb|o
+Garden Beach Hotel|h|||Boulevard Edouard Baudoin 13|06160||1ai|1nd|o
+Hapimag|ah||||06600||1by|1p3|o
+Hôtel Astor|h||||06160||1c4|1nc|o
+Hôtel Cécile|h|3||Rue Jonnard 8 bis|06160||1b7|1mb|o
+Hôtel La Villa Juan Beach|h|3||Rue de l'Oratoire 5|06160||1aj|1o7|o
+Hôtel Le Colbert|h|3|||06160||1bl|1lm|o
+Hôtel Marineland|h||||06600||1nl|1r1|o
+Hôtel Savoy|h|||Boulevard Edouard Baudoin 14|06160||1aq|1n1|o
+Hôtel du Nord|h||||06160||1c8|1g6|o
+Irin|h||||06600||1eh|1qq|o
+L'air du temps|mh||||06160||1dd|1f3|o
+L'orangeraie du Cap d'Antibes|h||||06160||16p|1sh|o
+La Marjolaine|h|2||Avenue Docteur Fabre 15|06160||1b7|1n7|o
+Le Bellagio|mh||||06160||1b3|1ni|o
+Le Caméo|h||||06600||1ed|1qk|o
+Parisiana Hotel|h|1||Avenue de l'Esterel 16|06160||1bb|1m7|o
+Résidence Aragon|h||||06160||1c3|1n6|o
+Résidence Graziella|h||||06160||1b4|1mo|o
+Unique Boutique Hotel Antibes Juan-les-Pins|h||||06160||1aq|1no|o
+Vogue|h||||06160||18q|1tq|o
+3 Pieces, Vue mer, Sea View on top floor|ap|||Avenue Amiral Courbet 35|06160||1b1|1lz|mo
+Appartement touristique (nom non renseigné)|ap||||06600||1gi|1hr|mo
 Camping Caravaning les Embruns|cp|3||63 route de Biot|06600||1n0|1qo|m
 Camping Douce France|cp|3||244 avenue du Pylone|06600||1mu|1pz|m
 Camping du Pylône|cp|2||189 avenue du pylône|06600||1ms|1q4|m
 Camping le Rossignol|cp|3||2074 avenue Jean Michard Pelissier|06160||||m
-Chalet (nom non renseigné)|ch||||06160||1ap|1tn|m
-Charmant Studio Vieil Antibes|ap||||06600||1du|1qt|m
-Odalys-Vacances Les Pins Bleus|ap||||06160||1bz|1gt|m
-Résidence Mandara Beach|ap|3||Vieux Chemin de la Colle 25|06600||1cg|1kf|m
+Chalet (nom non renseigné)|ch||||06160||1ap|1tn|mo
+Charmant Studio Vieil Antibes|ap||||06600||1du|1qt|mo
+Odalys-Vacances Les Pins Bleus|ap||||06160||1bz|1gt|mo
+Résidence Mandara Beach|ap|3||Vieux Chemin de la Colle 25|06600||1cg|1kf|mo

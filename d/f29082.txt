@@ -1,8 +1,8 @@
 @f29082|48.6|-4.2|fr|Île-de-Batz
 Hôtel les Herbes Folles|h|1|10|Le débarcadère|29253||13i|1hd
-Auberge de Jeunesse|ah||||29253||13p|1ip
-Grand Hotel Morvan Restaurant|h||||29253||147|1fq
-Ostal Batz|ah|||Créach ar Bolloc’h|29253||13i|1ks
-Ty Va Zadou|mh||||29253||141|1h1
-Gîte Île de Batz|ap||3||29253||13w|1h4|m
-Gîte La Grande Maison|ch||||29253||15r|1gk|m
+Auberge de Jeunesse|ah||||29253||13p|1ip|o
+Grand Hotel Morvan Restaurant|h||||29253||147|1fq|o
+Ostal Batz|ah|||Créach ar Bolloc’h|29253||13i|1ks|o
+Ty Va Zadou|mh||||29253||141|1h1|o
+Gîte Île de Batz|ap||3||29253||13w|1h4|mo
+Gîte La Grande Maison|ch||||29253||15r|1gk|mo

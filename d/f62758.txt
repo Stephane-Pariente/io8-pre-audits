@@ -1,6 +1,6 @@
 @f62758|50.6|1.5|fr|Saint-Martin-Boulogne
 B&B Hôtel Boulogne-Sur-Mer|h|2|71|23 rue de la Plaine|62280||yy|13n
-B&B Hôtel|h|||Rue de la Plaine Saint-Martin 23|62280||yy|13i
-Formule 1|h|||Rue Pierre Martin|62280||10h|1c9
-La Saint-Martinoise|mh|||Rue de Wicardenne 53|62280||104|yo
-Première Classe|h|||Rue de la Plaine Saint-Martin 11|62280||z2|142
+B&B Hôtel|h|||Rue de la Plaine Saint-Martin 23|62280||yy|13i|o
+Formule 1|h|||Rue Pierre Martin|62280||10h|1c9|o
+La Saint-Martinoise|mh|||Rue de Wicardenne 53|62280||104|yo|o
+Première Classe|h|||Rue de la Plaine Saint-Martin 11|62280||z2|142|o

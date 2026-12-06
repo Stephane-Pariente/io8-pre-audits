@@ -2,9 +2,9 @@
 Hôtel la Table de Gustave|h|3|28|11 rue Jacques Gervais|25290||sr|161
 Hôtel de France|h|3|23|51/53 Rue Pierre Vernier|25290||td|154
 Hôtel de la Vallee|h|2|15|39 avenue Wilson|25290||tn|13h
-Gîte d'Etape|ah||||25290||ry|zd
-Les Tanneries|mh|||Ruelle des Tanneries 3|25290||tk|142
+Gîte d'Etape|ah||||25290||ry|zd|o
+Les Tanneries|mh|||Ruelle des Tanneries 3|25290||tk|142|o
 Camping Domaine la Roche d'Ully|cp|4||5 allée de la Tour de Peilz|25290||rz|18l|m
 Camping le Chanet|cp|3||9 chemin du Chanet|25290||tg|1ah|m
-Le Jardin de Gustave|ch||||25290||sh|17b|m
-Maison d'hôtes (nom non renseigné)|mh||||25290||t0|16h|m
+Le Jardin de Gustave|ch||||25290||sh|17b|mo
+Maison d'hôtes (nom non renseigné)|mh||||25290||t0|16h|mo

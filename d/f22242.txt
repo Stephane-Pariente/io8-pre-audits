@@ -1,9 +1,9 @@
 @f22242|48.5|-2.6|fr|Plurien
 Hôtel le Bon Cap|h|2|11|10 rue de Montangué|22240||z0|1i3
-Chambres d hotes Gite|mh|||La Nonne|22240||10u|1ia
-Hôtel Manoir de La Salle|h|||La Salle|22240||z0|1gw
-Hôtel du Commerce|h|||Rue Montangue|22240||z2|1ie
-Le Haut Crehen|mh||||22240||zl|1e9
-Manoir des Cognets|mh|||Les Cognets|22240||zi|1f9
+Chambres d hotes Gite|mh|||La Nonne|22240||10u|1ia|o
+Hôtel Manoir de La Salle|h|||La Salle|22240||z0|1gw|o
+Hôtel du Commerce|h|||Rue Montangue|22240||z2|1ie|o
+Le Haut Crehen|mh||||22240||zl|1e9|o
+Manoir des Cognets|mh|||Les Cognets|22240||zi|1f9|o
 Camping Entre Deux Caps|cp|2||Rue du Honchet|22240||yd|1j5|m
 Camping les Salines|cp|2||11 rue de l'Islet|22240||10n|1ft|m

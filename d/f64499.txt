@@ -2,9 +2,9 @@
 Hôtel du Parc|h|3|50|Boulevard Saint-Guily|64270||1by|1bg
 Résidence les Cottages du Saleys|rt|3|39|15 chemin Labarthe|64270||1c5|1f6
 Résidence les Pavillons du Rooy|rt|3|29|3 avenue Gabriel Graner|64270||1bx|1b9
-Hôtel Hélios|h||||64270||1c4|1fe
-La Demeure Saint-Martin|h||||64270||1ab|1dp
-Le Lodge|h|3|||64270||1cb|1fo
-Le Petit Béarn|h||||64270||1a6|1cd
+Hôtel Hélios|h||||64270||1c4|1fe|o
+La Demeure Saint-Martin|h||||64270||1ab|1dp|o
+Le Lodge|h|3|||64270||1cb|1fo|o
+Le Petit Béarn|h||||64270||1a6|1cd|o
 Camping des Salines|cp|3||Route de Bayonne|64270||1cj|13t|m
 Camping le Domaine d'Esperbasque|cp|2||Chemin de Lagisquet|64270||16g|1dt|m

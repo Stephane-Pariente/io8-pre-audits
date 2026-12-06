@@ -1,6 +1,6 @@
 @f58003|47.1|4.0|fr|Alligny-en-Morvan
 Hôtel Auberge du Morvan The Little Pub Ranch Los Mosqueros|h|2|6|Le Bourg|58230||vf|1bn
-Auberge du Morvan|h|2|7||58230||ru|1d7
-Les Bruyères|mh|3|6||58230||rr|1d8
-Domaine de la Chaux|ch||||58230||yk|12j|m
-La Ferme des Prés|ch||||58230||11z|1e1|m
+Auberge du Morvan|h|2|7||58230||ru|1d7|o
+Les Bruyères|mh|3|6||58230||rr|1d8|o
+Domaine de la Chaux|ch||||58230||yk|12j|mo
+La Ferme des Prés|ch||||58230||11z|1e1|mo

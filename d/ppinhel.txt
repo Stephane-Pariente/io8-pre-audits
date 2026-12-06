@@ -3,7 +3,7 @@ Brasão Dourado Turismo|th||21|Rua Silva Gouveia, n.32|6400-445|Pinhel|1cs|12k
 Casa da Trincheira, Turismo de Habitação|th||8|Rua 1º de maio nº 20|6400-311|Pinhel|1c9|11j
 Casa da Praça|th||6|Praça Sacadura Cabral, 5|6400-444|Pinhel|1cn|120
 Casa da Roda, Turismo de Habitação|th||5|Rua dos Tiros, n.º 7|6400-510|Pinhel|1cz|12l
-Cravo's Heritage House|mh||9|Rua Guerra Junqueiro 13|6400-381||1cl|11s
+Cravo's Heritage House|mh||9|Rua Guerra Junqueiro 13|6400-381||1cl|11s|o
 Encostas do Côa|cc||8|Largo da Igreja - Quinta Nova|6400-552|Pinhel|1jg|13v
 Juízo Country Houses|cc||8|Vale do Côa, Rua de São Lourenço nº2, Juízo|6400-145|Vale Do Côa|22y|b1
 Cidadelhe Rupestre - Turismo Rural|cc||7|Rua Direita|6400-191|Vale Do Côa|2gd|oa
@@ -14,9 +14,9 @@ Villa Lamegal|ag||5|Lamegal|6400-232|Lamegal|i0|xg
 Casa dos Nichos|cc||4|Rua Cimo do Povo, Vendada , Lameiras, Pinhel|6400-242|Lameiras|n1|p9
 Planalto Dourado|ag||3|Largo dos Saraivas, n.º 2|6400-212|Freixedas|pq|a3
 Casa Dos Moinhos de Aveia|cc||2|Moinhos de aveia - freixedas - pinhel|6400-212|Alverca Da Beira/Bouça Cova|sa|-6
-Guest House Alecrim e Rosmaninho|mh||||||1bg|102
-Residencia Falcão|mh||||||1c1|105
-Residencial Skylab|mh||||||1cu|12p
-Centro Rewilding|ap||||||1c7|1d7|m
-Chalet (nom non renseigné)|ch||||||i6|w9|m
+Guest House Alecrim e Rosmaninho|mh||||||1bg|102|o
+Residencia Falcão|mh||||||1c1|105|o
+Residencial Skylab|mh||||||1cu|12p|o
+Centro Rewilding|ap||||||1c7|1d7|mo
+Chalet (nom non renseigné)|ch||||||i6|w9|mo
 Encostas do Côa|cp|||Lugar da Buqueira|6400-552|Pinhel|1jk|13t|m

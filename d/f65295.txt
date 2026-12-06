@@ -4,13 +4,13 @@ Résidence Balcon de l'Yse|rt|3|74|2 Rue des astes|65120||1an|1jv
 Hôtel Ardiden|h|2|26|20 avenue de l'impératrice eugénie|65120||19x|1g8
 Hôtel Panoramic et des Bains|h|3|17|30 avenue Impératrice Eugénie|65120||19n|1gd
 Hôtel les Templiers|h|3|9|6 Place de la Comporte|65120||1br|1io
-Le Chili|h||||65120||18w|1h5
-Orika|h|||6|65120||1bs|1io
+Le Chili|h||||65120||18w|1h5|o
+Orika|h|||6|65120||1bs|1io|o
 Camping Toy|cp|2||17 place du 8 mai|65120||1c4|1iy|m
 Camping les Cascades|cp|3||Rue sainte-barbe|65120||1be|1ir|m
-Les Balcons de l'Yse|ch||||65120||1at|1k0|m
-Résidence Eterle Village|ch||||65120||1aw|1gn|m
-Résidence Le clos Saint-Clément|ch||||65120||1bc|1i0|m
-Résidence Pyrénées Zénith|ch||||65120||1b8|1j5|m
-Résidence de l'Yse|ch||||65120||1b9|1hc|m
+Les Balcons de l'Yse|ch||||65120||1at|1k0|mo
+Résidence Eterle Village|ch||||65120||1aw|1gn|mo
+Résidence Le clos Saint-Clément|ch||||65120||1bc|1i0|mo
+Résidence Pyrénées Zénith|ch||||65120||1b8|1j5|mo
+Résidence de l'Yse|ch||||65120||1b9|1hc|mo
 Village de Vacances Cévéo de Luz|vv|3||42 Rue de la Lanne|65120||1ct|1ft|m

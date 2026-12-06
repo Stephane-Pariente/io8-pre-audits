@@ -1,8 +1,8 @@
 @f09285|42.7|0.9|fr|Seix
-Auberge Des Deux Rivières|h|||Pont de la Taulé|09140||10o|2aw
-Auberge L'Escaleta|h|||Place de l'Allée 16|09140||19b|2bt
-La Souleille des Lannes|h||||09140||1cc|28i
+Auberge Des Deux Rivières|h|||Pont de la Taulé|09140||10o|2aw|o
+Auberge L'Escaleta|h|||Place de l'Allée 16|09140||19b|2bt|o
+La Souleille des Lannes|h||||09140||1cc|28i|o
 Camping au Songe du Valier|cp|2||Campagne d'en haut|09140||1bv|2cn|m
 Camping le Haut Salat|cp|3||Route de Soueix|09140||1bt|2db|m
-Gîte d'Esbintz|ch||||09140||16m|1w9|m
-Gîte forestier de Bethmale|ch||||09140||18x|1f3|m
+Gîte d'Esbintz|ch||||09140||16m|1w9|mo
+Gîte forestier de Bethmale|ch||||09140||18x|1f3|mo

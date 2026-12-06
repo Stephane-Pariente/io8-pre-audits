@@ -20,35 +20,35 @@ Hotel Quasar|h|2|21|Rua Silva Brinco, 79/91|4465-266|São Mamede De Infesta|1fj|
 Hotel Senhor de Matosinhos|h|2|16|Rua do Godinho, 634|4450-147|Matosinhos|1ex|1n3
 Hotel Leça da Palmeira|h|2|11|Rua Dr. Albano Sá Lima Nº222|4450-602|Leça Da Palmeira|1he|1kc
 O Valentim Hotel|h|3|10|Rua Gago Coutinho, 11|4450-142|Matosinhos|1f0|1kv
-SimplyLounge Matosinhos|mh||4||||1h5|1q4
-Perafita Yellow House - EcoHost|mh||1|Travessa das Devesas 20|4455-452||1r7|1mb
-Albergue São Tiago de Labruge|ah|||Rua 25 de Abril 36|||25e|1eh
-Albergue de Peregrinos da Senhora da Hora|mh|||Rua de Vasco Santana 264|||1gb|1xj
-Casa da Praia Guest House|mh|||Avenida da Liberdade 439|||24r|1d6
-Casa do Tio|h||||||1e8|1nk
-Del Rei|h||||||1e6|1mh
-Fishtail Seahouse|ah|||Rua do Godinho 224|4450-019||1eh|1lv
-Hospedaria São Roque|mh||||||1ft|1m2
-Hostel das Flores|ah||||||1gc|1y4
-Hotel Smiling Places|h|||Avenida da Liberdade 467|4485-301||24q|1d4
-Hotel Spa Miramaia|h|||Rua de Santana|||1ne|27d
-Leão de Ouro|mh||||||1fi|1l3
-Motel Flamingo|mo||||||1ow|1l0
-MyTrip Porto|h||||||1e6|1mr
-O Valentil Hotel|h||||||1f1|1kv
-Pensão Central|mh||||||1er|1mc
-S. Francisco|mh||||||1dz|1mj
-FamilyHub - EcoHost|ap||3|Rua da Barranha 566|4560-253||1fy|1th|m
-OceanBreeze Matosinhos - EcoHost|ap||2|Rua Roberto Ivens 985|4450-256||1do|1mb|m
-70's Wood House|ch|||Rua da Amieira 417|||1p6|282|m
-Appartement touristique (nom non renseigné)|ap||||||1e9|1lo|m
-Appartement touristique (nom non renseigné)|ap||||||1f8|1ld|m
-Appartement touristique (nom non renseigné)|ap||||||1ff|1kr|m
-Brito Capelo 183|ap||||||1fl|1li|m
-Casa Reitsch|ap|||Rua Tomaz Ribeiro 234|4450-294||1ec|1m0|m
-Casa Scandic Slow Being|ap||||||1fa|1ln|m
-Green Cottage Porto|ap||||||1bj|1rq|m
-Harbour Inn|ap|||Rua do Godinho 15|4450-148||1e9|1l8|m
-O Sardinhas|ap||||||1fo|1lf|m
-Ocean Porto|ap||||||1ek|1mf|m
+SimplyLounge Matosinhos|mh||4||||1h5|1q4|o
+Perafita Yellow House - EcoHost|mh||1|Travessa das Devesas 20|4455-452||1r7|1mb|o
+Albergue São Tiago de Labruge|ah|||Rua 25 de Abril 36|||25e|1eh|o
+Albergue de Peregrinos da Senhora da Hora|mh|||Rua de Vasco Santana 264|||1gb|1xj|o
+Casa da Praia Guest House|mh|||Avenida da Liberdade 439|||24r|1d6|o
+Casa do Tio|h||||||1e8|1nk|o
+Del Rei|h||||||1e6|1mh|o
+Fishtail Seahouse|ah|||Rua do Godinho 224|4450-019||1eh|1lv|o
+Hospedaria São Roque|mh||||||1ft|1m2|o
+Hostel das Flores|ah||||||1gc|1y4|o
+Hotel Smiling Places|h|||Avenida da Liberdade 467|4485-301||24q|1d4|o
+Hotel Spa Miramaia|h|||Rua de Santana|||1ne|27d|o
+Leão de Ouro|mh||||||1fi|1l3|o
+Motel Flamingo|mo||||||1ow|1l0|o
+MyTrip Porto|h||||||1e6|1mr|o
+O Valentil Hotel|h||||||1f1|1kv|o
+Pensão Central|mh||||||1er|1mc|o
+S. Francisco|mh||||||1dz|1mj|o
+FamilyHub - EcoHost|ap||3|Rua da Barranha 566|4560-253||1fy|1th|mo
+OceanBreeze Matosinhos - EcoHost|ap||2|Rua Roberto Ivens 985|4450-256||1do|1mb|mo
+70's Wood House|ch|||Rua da Amieira 417|||1p6|282|mo
+Appartement touristique (nom non renseigné)|ap||||||1e9|1lo|mo
+Appartement touristique (nom non renseigné)|ap||||||1f8|1ld|mo
+Appartement touristique (nom non renseigné)|ap||||||1ff|1kr|mo
+Brito Capelo 183|ap||||||1fl|1li|mo
+Casa Reitsch|ap|||Rua Tomaz Ribeiro 234|4450-294||1ec|1m0|mo
+Casa Scandic Slow Being|ap||||||1fa|1ln|mo
+Green Cottage Porto|ap||||||1bj|1rq|mo
+Harbour Inn|ap|||Rua do Godinho 15|4450-148||1e9|1l8|mo
+O Sardinhas|ap||||||1fo|1lf|mo
+Ocean Porto|ap||||||1ek|1mf|mo
 Parque de Campismo e Caravanismo Orbitur Angeiras|cp|3||Rua de Angeiras - Angeiras|4455-039|Lavra|22o|1dx|m

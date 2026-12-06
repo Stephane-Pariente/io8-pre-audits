@@ -1,7 +1,7 @@
 @f33108|44.7|-0.2|fr|Castillon-la-Bataille
-Hôtel|mh||||33350||17f|188
-Le Phénix|h||||33350||16q|17q
-Restaurant|h||||33350||16f|17d
+Hôtel|mh||||33350||17f|188|o
+Le Phénix|h||||33350||16q|17q|o
+Restaurant|h||||33350||16f|17d|o
 Camping le Domaine de Castillon|cp|1||2 promenade Aurel Dubourdieu|33350||16n|1a2|m
-Les gîtes|ap|||Place Maréchal de Turenne, 25|33350||16q|1a1|m
-Maison d'hôtes (nom non renseigné)|mh||||33350||1as|1ah|m
+Les gîtes|ap|||Place Maréchal de Turenne, 25|33350||16q|1a1|mo
+Maison d'hôtes (nom non renseigné)|mh||||33350||1as|1ah|mo

@@ -1,9 +1,9 @@
 @f50496|48.6|-1.7|fr|Saint-Jean-le-Thomas
-Château Les Hauts Mont-Saint-Michel|h||||50530||10k|1dy
-Hôtel Restaurant des Bains|h||||50530||108|1dz
-L'Étoile de la Mer|ah||||50530||10f|1fo
-La Villa Margot|h||||50530||10g|1dt
+Château Les Hauts Mont-Saint-Michel|h||||50530||10k|1dy|o
+Hôtel Restaurant des Bains|h||||50530||108|1dz|o
+L'Étoile de la Mer|ah||||50530||10f|1fo|o
+La Villa Margot|h||||50530||10g|1dt|o
 Camping Municipal de la Baie|cp|2||Plage Pignochet|50530||y8|1cr|m
-La Bertichère|ch||||50530||10l|1c1|m
-La Feuilleraie|ch||||50530||10q|1da|m
-Villa Juliette|ch||||50530||105|1cs|m
+La Bertichère|ch||||50530||10l|1c1|mo
+La Feuilleraie|ch||||50530||10q|1da|mo
+Villa Juliette|ch||||50530||105|1cs|mo

@@ -1,7 +1,7 @@
 @f07156|44.5|4.1|fr|Meyras
-Auberge Les Grillons|h|||Rue du Consul Dominius|07380||1dt|1ac
+Auberge Les Grillons|h|||Rue du Consul Dominius|07380||1dt|1ac|o
 Camping Domaine de la Plage|cp|5||2435 route de Neyrac les Bains|07380||1cc|18i|m
 Camping le Barutel|cp|3||25 rue des Magnaneries|07380||1bl|1as|m
 Camping le Ventadour|cp|3||213 route du Puy en Velay|07380||1au|1ew|m
-Domaine du Plot De Meyras|ch|||Le Plot 260|07380||1gl|1b0|m
-La Tina|ap|||Rue de la Vigerie 25|07380||1ea|1ac|m
+Domaine du Plot De Meyras|ch|||Le Plot 260|07380||1gl|1b0|mo
+La Tina|ap|||Rue de la Vigerie 25|07380||1ea|1ac|mo

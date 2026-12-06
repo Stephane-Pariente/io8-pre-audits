@@ -1,8 +1,8 @@
 @f50523|49.3|-1.5|fr|Sainte-Mère-Église
 Hôtel le Sainte Mère|h|3|41|8 rue de Richedoux|50480||st|1ft
 Hôtel du 6 Juin|h|1|9|11 RUE DES CLARONS|50480||ui|1fj
-Auberge Le John Steele|h||||50480||uc|1el
-Gîtes de l'Église|h|||Rue Général Koening 15|50480||u9|1eu
+Auberge Le John Steele|h||||50480||uc|1el|o
+Gîtes de l'Église|h|||Rue Général Koening 15|50480||u9|1eu|o
 Camping Sainte-Mère-Église|cp|2||6 rue 505 ème Airborne|50480||||m
 Camping des Îles|cp|2||1 avenue de la plage|50480||1cb|1yz|m
 Camping le Cormoran|cp|5||2 le Cormoran|50480||1aa|21k|m

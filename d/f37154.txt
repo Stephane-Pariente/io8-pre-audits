@@ -1,6 +1,6 @@
 @f37154|47.1|0.5|fr|Montbazon
 Hôtel Château d'Artigny|h|5|56|92 rue de monts|37250||1eq|1ep
-Hôtel Pic Epeiche|h||||37250||1do|1mc
-Le Grand Moulin|mh||||37250||1fg|1nv
-Logis du Lièvre d'OR|h||||37250||1h8|1q6
+Hôtel Pic Epeiche|h||||37250||1do|1mc|o
+Le Grand Moulin|mh||||37250||1fg|1nv|o
+Logis du Lièvre d'OR|h||||37250||1h8|1q6|o
 Camping la Vallée de l'Indre|cp|4||Parc de la Grange Rouge|37250||1h1|1oe|m

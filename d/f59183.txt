@@ -12,16 +12,16 @@ Le Cargo Hotel|h|4|49|37 rue Raymond Poincaré|59140||11l|1e1
 Hôtel Borel|h|4|48|6 rue l'Hermitte|59140||130|1ct
 Hôtel les Jardins|h|2|24|24 rue nationale|59140||112|1dd
 Hôtel Merveilleux Malo les Bains|h|4|19|77/79 Digue de Mer|59240||15x|1j4
-namaste-dunkerque|mh||4|Rue Eugène Dumez 79|59240||12g|1h0
-Café-Hôtel de l'Univers|h||||59240||157|1k6
-Dunke Hotel|h|||Rue de Séchelles 2|59140||10v|1dr
-Formule 1|h||||59430||y0|123
-Hôtel Le Bretagne|h|||Place de la Gare 4|59140||106|1b5
-Hôtel Restaurant Hirondelle|h|2|||59240||14v|1hv
-Hôtel de la Plage|h|||Avenue du Casino 19|59240||151|1gp
-L'Event|h|||Rue de la Digue 3|59240||15c|1ft
-Le Transat Bleu|h||||59240||15d|1ft
-Welcome|h|3||Rue du Président Poincaré 37|59140||11l|1e1
+namaste-dunkerque|mh||4|Rue Eugène Dumez 79|59240||12g|1h0|o
+Café-Hôtel de l'Univers|h||||59240||157|1k6|o
+Dunke Hotel|h|||Rue de Séchelles 2|59140||10v|1dr|o
+Formule 1|h||||59430||y0|123|o
+Hôtel Le Bretagne|h|||Place de la Gare 4|59140||106|1b5|o
+Hôtel Restaurant Hirondelle|h|2|||59240||14v|1hv|o
+Hôtel de la Plage|h|||Avenue du Casino 19|59240||151|1gp|o
+L'Event|h|||Rue de la Digue 3|59240||15c|1ft|o
+Le Transat Bleu|h||||59240||15d|1ft|o
+Welcome|h|3||Rue du Président Poincaré 37|59140||11l|1e1|o
 Camping Municipal de la Licorne|cp|3||1005 boulevard de l'Europe|59140||||m
-Le Cottage Social des Flandres|ch|||Place de la République 1|59140||10v|1cs|m
-Villa Artiz|ap||||59240||14t|1ib|m
+Le Cottage Social des Flandres|ch|||Place de la République 1|59140||10v|1cs|mo
+Villa Artiz|ap||||59240||14t|1ib|mo

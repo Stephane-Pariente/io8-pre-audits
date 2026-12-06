@@ -59,35 +59,35 @@ Hôtel d'Aragon|h|3|12|10 rue Baudin|34000||1lw|1ej
 Hôtel St-Roch Montpellier Centre|h|3|11|14 rue Jules Ferry|34000||1kt|1dy
 Hotel la Maison Soleil|h|4|10|14 rue Alexis Alquié|34000||1k3|1e2
 Hôtel Nova|h|2|9|8 Rue Richelieu|34000||1li|1de
-Campanile|h||80|Rue Pagézy 11|34000||1ks|1dq
-B&b Hôtel|h|||Rue de la Vieille Poste 1211|34000||1oa|1mm
-Brit Hotel|h||||34090||1vw|13k
-Casa de Brigitte et Renoit|mh||||34090||1uk|14i
-Chambre d'hôte|mh||||34080||1tf|zj
-Chambres d'hôtes Couette et café|mh||||34090||1ri|144
-Clos de l'Herminier|h||||34070||1h3|164
-Domaine de Lafeuillade|h||||34000||1lv|1kd
-Hospitalet St Charles|h|||Rue Auguste Broussonnet 241|34000||1o1|1bk
-Hôtel Abbeliss|h|2|||34000||1la|1f9
-Hôtel Cosmos|h||||34000||1ld|1c4
-Hôtel Europa|h||||34000||1lg|1e0
-Hôtel Kalliste|h|||Rue Boussairolles 14|34000||1lp|1ec
-Hôtel Majestic|h||||34000||1lm|1d6
-Hôtel Marriott Courtyard|h||||34070||1jf|1im
-Hôtel de Montcalm|h||||34000||1m7|1cu
-Hôtel de Paris|h|2|||34000||1lg|1ej
-Hôtel l'Acapulco|h|2||Rue Auguste Broussonnet 445|34090||1o8|1ay
-Ida|mh|||Rue Saint-Firmin 15 bis|34000||1mg|1cr
-JOST Hotel Montpellier Centre Saint-Roch|ah|||Rue Isabelle Eberhardt 50|34000||1jy|1d7
-Le Saint-Eloi|h|||Avenue du Professeur Grasset 27|34000||1q8|1ag
-Les 4 étoiles|h||||34000||1mh|19i
-Les Acacias|h|2|||34090||1or|1bf
-Les Alizés|h|2||Rue Jules Ferry 14|34000||1ku|1dy
-Les Myrtes|h||||34070||1jr|1ab
-MAJE Hostel|ah|||Rue de la République 4|34000||1l7|1dc
-Radisson Blu Hotel|h|4|||34000||1n4|1f4
-Résidence étudiante Studéa Montpellier Millénaire|h|||Avenue du Mondial 98 1050|34000||1kg|1n4
-Villa Bellagio - Parc Euromédecine|h|3|||34090||1va|143
-Adagio Acces Montpellier Centre|ap|3|102|Avenue du Petit Train 40|34000||1k1|1hb|m
-Emmanuel Place|ap||||34000||1l0|1d1|m
-Miranove|ap||||34070||1jn|1id|m
+Campanile|h||80|Rue Pagézy 11|34000||1ks|1dq|o
+B&b Hôtel|h|||Rue de la Vieille Poste 1211|34000||1oa|1mm|o
+Brit Hotel|h||||34090||1vw|13k|o
+Casa de Brigitte et Renoit|mh||||34090||1uk|14i|o
+Chambre d'hôte|mh||||34080||1tf|zj|o
+Chambres d'hôtes Couette et café|mh||||34090||1ri|144|o
+Clos de l'Herminier|h||||34070||1h3|164|o
+Domaine de Lafeuillade|h||||34000||1lv|1kd|o
+Hospitalet St Charles|h|||Rue Auguste Broussonnet 241|34000||1o1|1bk|o
+Hôtel Abbeliss|h|2|||34000||1la|1f9|o
+Hôtel Cosmos|h||||34000||1ld|1c4|o
+Hôtel Europa|h||||34000||1lg|1e0|o
+Hôtel Kalliste|h|||Rue Boussairolles 14|34000||1lp|1ec|o
+Hôtel Majestic|h||||34000||1lm|1d6|o
+Hôtel Marriott Courtyard|h||||34070||1jf|1im|o
+Hôtel de Montcalm|h||||34000||1m7|1cu|o
+Hôtel de Paris|h|2|||34000||1lg|1ej|o
+Hôtel l'Acapulco|h|2||Rue Auguste Broussonnet 445|34090||1o8|1ay|o
+Ida|mh|||Rue Saint-Firmin 15 bis|34000||1mg|1cr|o
+JOST Hotel Montpellier Centre Saint-Roch|ah|||Rue Isabelle Eberhardt 50|34000||1jy|1d7|o
+Le Saint-Eloi|h|||Avenue du Professeur Grasset 27|34000||1q8|1ag|o
+Les 4 étoiles|h||||34000||1mh|19i|o
+Les Acacias|h|2|||34090||1or|1bf|o
+Les Alizés|h|2||Rue Jules Ferry 14|34000||1ku|1dy|o
+Les Myrtes|h||||34070||1jr|1ab|o
+MAJE Hostel|ah|||Rue de la République 4|34000||1l7|1dc|o
+Radisson Blu Hotel|h|4|||34000||1n4|1f4|o
+Résidence étudiante Studéa Montpellier Millénaire|h|||Avenue du Mondial 98 1050|34000||1kg|1n4|o
+Villa Bellagio - Parc Euromédecine|h|3|||34090||1va|143|o
+Adagio Acces Montpellier Centre|ap|3|102|Avenue du Petit Train 40|34000||1k1|1hb|mo
+Emmanuel Place|ap||||34000||1l0|1d1|mo
+Miranove|ap||||34070||1jn|1id|mo

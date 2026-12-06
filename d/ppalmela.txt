@@ -8,16 +8,16 @@ Aldeamento Turístico de Palmela|al|3|49|Rua Manuel Carromeu|2965-515|União Das
 Quinta do Louro|cc||8|Quinta do Louro|2950-492|Quinta Do Anjo|18m|1bo
 Quinta da Escudeira|cc||5|Vale de Barris|2950-055|Palmela|157|1bn
 Biovilla|ag||4|Herdade do Pinhal Bastos, Vale dos Barris|2950-055|Palmela|12p|187
-Adega Hostel Cem Cantos da Serra|ah||||||19m|17s
-Casa da Atalaia|h|4|||||1al|1iz
-Enjoy Arrábida Natural Park|mh||||||14f|1ak
-Lux Inn|h||||||1ak|198
-Montado Hotel & Golf Resort|h||||||1b3|2ah
-Quinta do Moinho da Páscoa|mh||||||14f|1bs
-Quinta do Vento|mh||||||159|1dh
-Recanto Tropical|mh|||Rua 1º de Maio 49|||1mu|1bb
-Retiro dos Batudes|mh||||||1jn|1kj
-Sonho de Paula|mh||||||1o8|1ok
+Adega Hostel Cem Cantos da Serra|ah||||||19m|17s|o
+Casa da Atalaia|h|4|||||1al|1iz|o
+Enjoy Arrábida Natural Park|mh||||||14f|1ak|o
+Lux Inn|h||||||1ak|198|o
+Montado Hotel & Golf Resort|h||||||1b3|2ah|o
+Quinta do Moinho da Páscoa|mh||||||14f|1bs|o
+Quinta do Vento|mh||||||159|1dh|o
+Recanto Tropical|mh|||Rua 1º de Maio 49|||1mu|1bb|o
+Retiro dos Batudes|mh||||||1jn|1kj|o
+Sonho de Paula|mh||||||1o8|1ok|o
 Lagus Campo e Aventura|cp|3||Estrada Nacional 379-2 km 7.5 Olhos de água|2950-571|Quinta Do Anjo|1oh|13q|m
 Parque Ecológico Campismo e Caravanismo "Vasco da Gama"|cp|3||Rua Lagoa Brazida,  Salgueirinha, Pinhal Novo|2955-075|Pinhal Novo|1wz|1ja|m
-airlines|ap||||||1yr|1d3|m
+airlines|ap||||||1yr|1d3|mo

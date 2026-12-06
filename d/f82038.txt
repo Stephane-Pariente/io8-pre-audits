@@ -1,68 +1,68 @@
 @f82038|44.1|1.6|fr|Caylus
 Hôtel Renaissance|h|2|8|31 Avenue Du Père Huc|82160||11w|1bf
-Domaine de Monplaisir|mh||3|Route de Montauban 606|82160||106|19p
-Le petit coin de charme|mh||3|Avenue du 8 Mai 1945 14|82160||11h|1by
-The Noah and Emily Rooms|mh||2|Chemin de Pérard 137|82160||137|wf
-Anna Karénine|mh||1|Route de Montauban 606|82160||105|19q
-La Dame aux Camélias|mh||1|Route de Montauban 606|82160||102|19j
-Natura Zôme|mh||1|Chemin de Rouchelou 2040|82160||yj|x1
-Bleu du Quercy|mh||||82160||13j|t9
-Domaine La Rose|mh||||82160||y9|1d0
-La Coste du Milieu|mh|||Avenue du Général Delestraint 14|82160||12c|1ca
-La Poujade|mh|||Route de Mouloyre 2219|82160||16e|1is
-Le Four à Pain|mh||||82160||12m|1sd
-Le terrier de renard|mh||||82160||13q|xh
-Les quatre toits|mh|||Chemin de Lafrau 85|82160||u9|1jw
-Maison des Vignes|mh||||82160||12a|1da
-Mas Les étoiles|mh||||82160||16j|1n0
-Village Bord de Ciel|h|||Chemin de l'escapade 115|82160||11x|1dx
-La Maison Blanche|ch||6|Route de Roussergues 839|82160||150|1ky|m
-Ancien presbytère des Espiémonts|ch||5|Route des Espiémonts 2884|82160||19h|144|m
-Du levant au couchant|ch||5|Chemin de Cabèque 5|82160||127|19f|m
-Le Sériol|ch||5|Route de Roussergues 1160|82160||15q|1lm|m
-Chalet (nom non renseigné)|ch||4|Route de Roussergues 266|82160||14g|1j7|m
-Chalet (nom non renseigné)|ch||4||82160||x0|1o4|m
-L'ensoleillée|ch||4|Chemin de Cabèque 1|82160||12b|19g|m
-Mas Coumbel|ch||4|Route de Puylaroque 4380|82160||16h|wa|m
-Alexandre Dumas|ch||3|Route de Montauban 606|82160||101|19r|m
-Chalet (nom non renseigné)|ch||3|Rue Droite 21 bis|82160||11s|1bl|m
-Charles Baudelaire|ch||3|Route de Montauban 606|82160||101|19s|m
-Le Balcon de Caylus|ch||3|Chemin du Paradis 130|82160||123|1b8|m
-Les nuits tranquilles|ch||3|Zone Artisanale de Chirou 9|82160||10y|183|m
-Mas de duges|ch||3|Chemin du Cloup de Rouel 45|82160||101|1ur|m
-Presqu'au paradis|ch||3|Chemin de Labro 120|82160||12e|1an|m
-Stendhal|ch||3|Route de Montauban 606|82160||108|19q|m
-Cottage La Salle|ch||2|Place de La Salle 6|82160||140|xc|m
-Honoré de Balzac|ch||2|Route de Montauban 606|82160||109|19q|m
-La Cascade|ch||2|Route du Rocher de Saint-Pierre 420|82160||15z|1cq|m
-La Petite Maison du Quercy|ch||2|Route de Jonty 495|82160||150|s3|m
-La maison du lavoir|ch||2|Place de la Bascule 2|82160||11z|1c8|m
-Près du lac|ch||2|Avenue du 8 Mai 1945 43|82160||11c|1bv|m
-Chalet (nom non renseigné)|ch||1|Route de Mondésir 178|82160||16i|1cn|m
-Chez Stella|ch||1|Rue du Trou 6|82160||11s|1c6|m
-La Longère Bleue|ch||1|Chemin de Rouchelou 318|82160||yc|12n|m
-Le Petit Nid|ch||1|Mas de Molinier 301|82160||z7|1w9|m
-Le Pigeonnier de Ricou|ch||1|Route de Saint-Symphorien 3887|82160||11f|t2|m
-Les Anges|ch||1|Chemin de Fournet 450|82160||15d|1aj|m
-Les Cyprès|ch||1|Route de Mouloyre 1686|82160||15u|1h3|m
-Tiny House à la Petite Ferme de Pierre|ch||1|Chemin du Camp de Labat 137|82160||xr|1uv|m
+Domaine de Monplaisir|mh||3|Route de Montauban 606|82160||106|19p|o
+Le petit coin de charme|mh||3|Avenue du 8 Mai 1945 14|82160||11h|1by|o
+The Noah and Emily Rooms|mh||2|Chemin de Pérard 137|82160||137|wf|o
+Anna Karénine|mh||1|Route de Montauban 606|82160||105|19q|o
+La Dame aux Camélias|mh||1|Route de Montauban 606|82160||102|19j|o
+Natura Zôme|mh||1|Chemin de Rouchelou 2040|82160||yj|x1|o
+Bleu du Quercy|mh||||82160||13j|t9|o
+Domaine La Rose|mh||||82160||y9|1d0|o
+La Coste du Milieu|mh|||Avenue du Général Delestraint 14|82160||12c|1ca|o
+La Poujade|mh|||Route de Mouloyre 2219|82160||16e|1is|o
+Le Four à Pain|mh||||82160||12m|1sd|o
+Le terrier de renard|mh||||82160||13q|xh|o
+Les quatre toits|mh|||Chemin de Lafrau 85|82160||u9|1jw|o
+Maison des Vignes|mh||||82160||12a|1da|o
+Mas Les étoiles|mh||||82160||16j|1n0|o
+Village Bord de Ciel|h|||Chemin de l'escapade 115|82160||11x|1dx|o
+La Maison Blanche|ch||6|Route de Roussergues 839|82160||150|1ky|mo
+Ancien presbytère des Espiémonts|ch||5|Route des Espiémonts 2884|82160||19h|144|mo
+Du levant au couchant|ch||5|Chemin de Cabèque 5|82160||127|19f|mo
+Le Sériol|ch||5|Route de Roussergues 1160|82160||15q|1lm|mo
+Chalet (nom non renseigné)|ch||4|Route de Roussergues 266|82160||14g|1j7|mo
+Chalet (nom non renseigné)|ch||4||82160||x0|1o4|mo
+L'ensoleillée|ch||4|Chemin de Cabèque 1|82160||12b|19g|mo
+Mas Coumbel|ch||4|Route de Puylaroque 4380|82160||16h|wa|mo
+Alexandre Dumas|ch||3|Route de Montauban 606|82160||101|19r|mo
+Chalet (nom non renseigné)|ch||3|Rue Droite 21 bis|82160||11s|1bl|mo
+Charles Baudelaire|ch||3|Route de Montauban 606|82160||101|19s|mo
+Le Balcon de Caylus|ch||3|Chemin du Paradis 130|82160||123|1b8|mo
+Les nuits tranquilles|ch||3|Zone Artisanale de Chirou 9|82160||10y|183|mo
+Mas de duges|ch||3|Chemin du Cloup de Rouel 45|82160||101|1ur|mo
+Presqu'au paradis|ch||3|Chemin de Labro 120|82160||12e|1an|mo
+Stendhal|ch||3|Route de Montauban 606|82160||108|19q|mo
+Cottage La Salle|ch||2|Place de La Salle 6|82160||140|xc|mo
+Honoré de Balzac|ch||2|Route de Montauban 606|82160||109|19q|mo
+La Cascade|ch||2|Route du Rocher de Saint-Pierre 420|82160||15z|1cq|mo
+La Petite Maison du Quercy|ch||2|Route de Jonty 495|82160||150|s3|mo
+La maison du lavoir|ch||2|Place de la Bascule 2|82160||11z|1c8|mo
+Près du lac|ch||2|Avenue du 8 Mai 1945 43|82160||11c|1bv|mo
+Chalet (nom non renseigné)|ch||1|Route de Mondésir 178|82160||16i|1cn|mo
+Chez Stella|ch||1|Rue du Trou 6|82160||11s|1c6|mo
+La Longère Bleue|ch||1|Chemin de Rouchelou 318|82160||yc|12n|mo
+Le Petit Nid|ch||1|Mas de Molinier 301|82160||z7|1w9|mo
+Le Pigeonnier de Ricou|ch||1|Route de Saint-Symphorien 3887|82160||11f|t2|mo
+Les Anges|ch||1|Chemin de Fournet 450|82160||15d|1aj|mo
+Les Cyprès|ch||1|Route de Mouloyre 1686|82160||15u|1h3|mo
+Tiny House à la Petite Ferme de Pierre|ch||1|Chemin du Camp de Labat 137|82160||xr|1uv|mo
 Camping de la Bonnette|cp|3||672 Route de la Bonnette|82160||119|1cs|m
-Canto Perdigal|ch||||82160||u7|1lh|m
-East Gite|ch|||Chemin de Pérard 137|82160||138|wf|m
-Grands sapins|ch||||82160||u6|yh|m
-Gîte Las Couxos|ch||||82160||yz|18o|m
-La Vivienne|ch|||Chemin de Pérard 137|82160||136|wg|m
-La demeure d'écu de chêne|ch|||Côte de Saint-Martin 1531|82160||11z|1h9|m
-La maison de Bilbon|ch|||Côte de Saint-Martin 1531|82160||11z|1h8|m
-Le Mas de Laché|ch||||82160||12j|1sh|m
-Le Néflier|ch|||Route de Caudesaygues 3742|82160||rs|1nj|m
-Le cerisier|ch|||Route de Caudesaygues 3742|82160||rt|1nk|m
-Le pigeonnier de Félines|ch||||82160||16i|1mq|m
-Les Fontanelles|ch|||Chemin de Pérard 43|82160||13l|x6|m
-Les charmilles|ch|||Route de Félines 242|82160||16f|1lx|m
-Les papillons du Quercy|ch||||82160||18w|ny|m
-Les trousses|ch||||82160||119|1ie|m
-Maison au Barthas 1|ch|||Impasse de Labarthe 1|82160||10q|1as|m
-Maison d'hôtes (nom non renseigné)|mh||||82160||u1|1kq|m
-Tente safari|ch|||Chemin de Lafrau 85|82160||ub|1k2|m
-Tiny home|ch|||Chemin de Lafrau 85|82160||u8|1k0|m
+Canto Perdigal|ch||||82160||u7|1lh|mo
+East Gite|ch|||Chemin de Pérard 137|82160||138|wf|mo
+Grands sapins|ch||||82160||u6|yh|mo
+Gîte Las Couxos|ch||||82160||yz|18o|mo
+La Vivienne|ch|||Chemin de Pérard 137|82160||136|wg|mo
+La demeure d'écu de chêne|ch|||Côte de Saint-Martin 1531|82160||11z|1h9|mo
+La maison de Bilbon|ch|||Côte de Saint-Martin 1531|82160||11z|1h8|mo
+Le Mas de Laché|ch||||82160||12j|1sh|mo
+Le Néflier|ch|||Route de Caudesaygues 3742|82160||rs|1nj|mo
+Le cerisier|ch|||Route de Caudesaygues 3742|82160||rt|1nk|mo
+Le pigeonnier de Félines|ch||||82160||16i|1mq|mo
+Les Fontanelles|ch|||Chemin de Pérard 43|82160||13l|x6|mo
+Les charmilles|ch|||Route de Félines 242|82160||16f|1lx|mo
+Les papillons du Quercy|ch||||82160||18w|ny|mo
+Les trousses|ch||||82160||119|1ie|mo
+Maison au Barthas 1|ch|||Impasse de Labarthe 1|82160||10q|1as|mo
+Maison d'hôtes (nom non renseigné)|mh||||82160||u1|1kq|mo
+Tente safari|ch|||Chemin de Lafrau 85|82160||ub|1k2|mo
+Tiny home|ch|||Chemin de Lafrau 85|82160||u8|1k0|mo

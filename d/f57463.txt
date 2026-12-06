@@ -24,25 +24,25 @@ Hôtel l'Escurial|h|3|36|18 rue Pasteur|57000||1m1|1bq
 Hôtel de la Cathédrale|h|3|30|25 place de Chambre|57000||1p9|1cd
 Auberge la Brasserie|ac||28|1 rue Leclerc de Hauteclocque|57000||1me|1bc
 Hôtel du Centre|h|2|16|14 rue dupont des loges|57000||1o5|1d2
-Ibis Budget Metz Technopôle|h|2|82|Rue des Dinandiers 3|57070||1ma|1rr
-Ibis Styles|h|3|72||57000||1mo|1cy
-HotelF1 Metz Actipole|h||71|13|57070||1nx|1xv
-Hôtel du Théâtre|h|3|66||57000||1pj|1bf
-Auberge de Jeunesse Metz - Plage|ah||64||57000||1r8|1c6
-Residence Odalys Metz Manufacture|h||30||57000||1qe|1bn
-Coq N' Roll|h||||57000||1qd|19t
-Foyer Sainte-Constance|ah||||57000||1jy|1d6
-Foyer-Logement Les Sablons|ah|||Rue du Lavoir 1|57000||1is|1ci
-Hôtel Cecil Metz Gare|h|3||Rue Pasteur 14|57000||1m4|1bx
-L'Escale|h||||57050||1v9|1c3
-Le Ch'ti|h||||57050||1vq|19n
-Résidence Orfea Metz|h||||57000||1lc|1cf
-AirB&B - L’Appartement des Rôches|ap||1||57000||1pa|1c9|m
-Appart' Weekly Quartier Impérial Gare|ap||||57000||1mp|1cj|m
-Appartement touristique (nom non renseigné)|ap||||57000||1kf|1c9|m
-B&B|ap||||57000||1lb|1db|m
+Ibis Budget Metz Technopôle|h|2|82|Rue des Dinandiers 3|57070||1ma|1rr|o
+Ibis Styles|h|3|72||57000||1mo|1cy|o
+HotelF1 Metz Actipole|h||71|13|57070||1nx|1xv|o
+Hôtel du Théâtre|h|3|66||57000||1pj|1bf|o
+Auberge de Jeunesse Metz - Plage|ah||64||57000||1r8|1c6|o
+Residence Odalys Metz Manufacture|h||30||57000||1qe|1bn|o
+Coq N' Roll|h||||57000||1qd|19t|o
+Foyer Sainte-Constance|ah||||57000||1jy|1d6|o
+Foyer-Logement Les Sablons|ah|||Rue du Lavoir 1|57000||1is|1ci|o
+Hôtel Cecil Metz Gare|h|3||Rue Pasteur 14|57000||1m4|1bx|o
+L'Escale|h||||57050||1v9|1c3|o
+Le Ch'ti|h||||57050||1vq|19n|o
+Résidence Orfea Metz|h||||57000||1lc|1cf|o
+AirB&B - L’Appartement des Rôches|ap||1||57000||1pa|1c9|mo
+Appart' Weekly Quartier Impérial Gare|ap||||57000||1mp|1cj|mo
+Appartement touristique (nom non renseigné)|ap||||57000||1kf|1c9|mo
+B&B|ap||||57000||1lb|1db|mo
 Camping Municipal de Metz|cp|3||Allée de Metz Plage|57000||1pw|1ar|m
-L'Appart des Tanneurs|ap||||57000||1os|1e2|m
-Le Flow|ch||||57000||1o2|1cr|m
-Les Jardins du Golf|ap|||Rue de Grigy 150|57070||1il|1pz|m
-Résidence l'Étape|ap||||57000||1p3|1b6|m
+L'Appart des Tanneurs|ap||||57000||1os|1e2|mo
+Le Flow|ch||||57000||1o2|1cr|mo
+Les Jardins du Golf|ap|||Rue de Grigy 150|57070||1il|1pz|mo
+Résidence l'Étape|ap||||57000||1p3|1b6|mo

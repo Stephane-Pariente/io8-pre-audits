@@ -24,14 +24,14 @@ Hôtel le Marignan le Havre Centre Gare|h|3|26|211/213 BOULEVARD DE STRASBOURG|7
 Hotel Richelieu|h|2|19|132 RUE DE PARIS|76600||1gg|1lo
 Hôtel Oscar|h|2|13|106 rue Voltaire|76600||1gq|1lk
 Hôtel Lilybloom|h|4|10|6 RUE GUSTAVE LENNIER|76600||1ga|1lv
-Mercure|h|4|99|Chaussée Georges Pompidou|76600||1gv|1oa
-Adagio Access Aparthotel|h|3||Rue de l'Aviateur Guérin 66|76600||1g6|1sf
-B&B Hotel Le Havre Centre|h|||Cours de la République 126|76600||1j2|1rk
-Hôtel Parisien|h|||Cours de la République 1|76600||1hg|1q4
-Ibis Styles|h|3||Rue de Paris 121|76600||1gc|1ll
-Inter-Hotel Terminus|h||||76600||1hp|1qb
-Jost|h|||Rue Bonnivet 42|76600||1hu|1pw
-Nomad Hotel|h|||Rue Magellan 5|76600||1hq|1qo
-Sans détour|h||||76600||1hf|1nz
-Smart Appart Le Havre|h|||Cours de la République 97|76600||1il|1r0
-The people|ap||||76600||1hp|1ry|m
+Mercure|h|4|99|Chaussée Georges Pompidou|76600||1gv|1oa|o
+Adagio Access Aparthotel|h|3||Rue de l'Aviateur Guérin 66|76600||1g6|1sf|o
+B&B Hotel Le Havre Centre|h|||Cours de la République 126|76600||1j2|1rk|o
+Hôtel Parisien|h|||Cours de la République 1|76600||1hg|1q4|o
+Ibis Styles|h|3||Rue de Paris 121|76600||1gc|1ll|o
+Inter-Hotel Terminus|h||||76600||1hp|1qb|o
+Jost|h|||Rue Bonnivet 42|76600||1hu|1pw|o
+Nomad Hotel|h|||Rue Magellan 5|76600||1hq|1qo|o
+Sans détour|h||||76600||1hf|1nz|o
+Smart Appart Le Havre|h|||Cours de la République 97|76600||1il|1r0|o
+The people|ap||||76600||1hp|1ry|mo

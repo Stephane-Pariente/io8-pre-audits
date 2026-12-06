@@ -6,11 +6,11 @@ Hôtel les Îles de Clovis|h|3|100|Le Puy du Fou|85590||1hd|19r
 Hôtel le Grand Siècle|h|4|96|Grand Parc du Puy du Fou|85590||1f0|1ic
 Hameau des Epesses|h|2|66|D11 route des Herbiers|85590||1ez|1gy
 Hôtel Omnubo Collection|h|3|40|1 rue des Rochettes|85590||1cd|1h4
-La Citadelle|h||||85590||1g6|1dz
-La Crémaillère|h||||85590||1f2|1jm
-La Villa Gallo-Romaine|h|3|||85590||1g0|1cy
-Le Logis de Lescure|h||||85590||1g0|1ck
-Le Petit Bignon - Famille Charrier|mh|||Le Petit Bignon|85590||1ge|176
+La Citadelle|h||||85590||1g6|1dz|o
+La Crémaillère|h||||85590||1f2|1jm|o
+La Villa Gallo-Romaine|h|3|||85590||1g0|1cy|o
+Le Logis de Lescure|h||||85590||1g0|1ck|o
+Le Petit Bignon - Famille Charrier|mh|||Le Petit Bignon|85590||1ge|176|o
 Camping la Bretèche|cp|4||Base de Loisirs|85590||||m
-Les hameaux des Epesses|ap|||Route des Herbiers|85290||1ee|1fk|m
+Les hameaux des Epesses|ap|||Route des Herbiers|85290||1ee|1fk|mo
 Prl le Domaine Melusine|pr|4||70 rue du Puy du Fou|85590||1fh|1ge|m

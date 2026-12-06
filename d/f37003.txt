@@ -17,18 +17,18 @@ Hôtel au Charme Rabelaisien|h|4|10|25 rue Rabelais|37400||1mh|1f0
 Hôtel Lanex|h|3|9|4 rue Voltaire|37400||1mv|1ee
 Hôtel le Pavillon des Lys|h|4|9|9 rue d'Orange|37400||1mv|1f6
 Hôtel la Bonne Étape|h|2|7|962 quai des violettes|37400||1qc|1ma
-éthic étapes Ile d'Or|h||30||37400||1nv|1en
-Le Manoir Les Minimes|h|4|15|Quai Charles Guinot 34|37400||1nq|1g6
-Auberge Marcheroux|mh||||37400||1db|1oh
-La Grange Amboise|mh||||37400||1mj|1eq
-La Grille Dorée|mh|||Avenue de la Grille Dorée 606|37400||1jf|18v
-Le Clos des Alouettes|mh|||Rue du Commandant Tulasne|37400||1jy|1d4
-Le Manoir Saint-Thomas|h|4||1|37400||1mg|1fw
-Leonardo & Vinci Cottages|h|||Avenue Léonard de Vinci 9|37400||1m9|1g5
-Manoir Du Parc|mh|||Avenue Léonard de Vinci 8|37400||1m5|1g2
-Mona Lisa Smile|ah|||Rue Victor Hugo 43|37400||1mz|1gi
-Domaine du Val d'Amboise|ap||225|Route de Civray de Touraine 115|37400||1h9|1lg|m
-Au Petit Troglo|ch||||37400||1n0|1gk|m
+éthic étapes Ile d'Or|h||30||37400||1nv|1en|o
+Le Manoir Les Minimes|h|4|15|Quai Charles Guinot 34|37400||1nq|1g6|o
+Auberge Marcheroux|mh||||37400||1db|1oh|o
+La Grange Amboise|mh||||37400||1mj|1eq|o
+La Grille Dorée|mh|||Avenue de la Grille Dorée 606|37400||1jf|18v|o
+Le Clos des Alouettes|mh|||Rue du Commandant Tulasne|37400||1jy|1d4|o
+Le Manoir Saint-Thomas|h|4||1|37400||1mg|1fw|o
+Leonardo & Vinci Cottages|h|||Avenue Léonard de Vinci 9|37400||1m9|1g5|o
+Manoir Du Parc|mh|||Avenue Léonard de Vinci 8|37400||1m5|1g2|o
+Mona Lisa Smile|ah|||Rue Victor Hugo 43|37400||1mz|1gi|o
+Domaine du Val d'Amboise|ap||225|Route de Civray de Touraine 115|37400||1h9|1lg|mo
+Au Petit Troglo|ch||||37400||1n0|1gk|mo
 Camping de l'Ile d'Or|cp|2||4 allée des Mariniers|37400||1oe|1fr|m
-Le rocher|ch|||37 rue Victor Hugo37400, AMBOISE|37400||1mz|1gl|m
+Le rocher|ch|||37 rue Victor Hugo37400, AMBOISE|37400||1mz|1gl|mo
 Village de Vacances Vvf Club Intense les Châteaux de la Loire|vv|3||1 rue Rouget de Lisle|37400||1ni|1ht|m

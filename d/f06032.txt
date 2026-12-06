@@ -3,6 +3,6 @@ Riviera Marriott Hôtel la Porte de Monaco|h|4|186|Port de Cap d'Ail|06320||yr|1
 Résidence Cap Winston|rt|4|32|Port de Cap d'Ail|06320||yr|1na
 Hôtel Miramar|h|3|24|126 avenue du 3 Septembre|06320||y5|1ic
 Hôtel Normandy|h|1|16|6 allée des orangers|06320||y2|1ib
-Edmond's Hôtel|h|||Avenue du 3 Septembre 87|06320||y8|1il
-Hôtel de Monaco|h|3||Avenue Pierre Weck 1|06320||xw|1ih
-Marriott Hotel Riviera Monaco|h|4||Port de Cap d'Ail|06320||z5|1np
+Edmond's Hôtel|h|||Avenue du 3 Septembre 87|06320||y8|1il|o
+Hôtel de Monaco|h|3||Avenue Pierre Weck 1|06320||xw|1ih|o
+Marriott Hotel Riviera Monaco|h|4||Port de Cap d'Ail|06320||z5|1np|o

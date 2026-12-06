@@ -4,7 +4,7 @@ Résidence Residhome Paris Evry|rt|4|149|1 rue Ambroise Croizat|91000||yr|z8
 Hôtel ibis Styles Évry Cathédrale|h|3|110|52 boulevard des Coquibus|91000||yo|zz
 Résidence Montempô Evry|rt|1|93|16 cours Blaise Pascal|91000||zh|109
 Hôtel ibis Évry-Courcouronnes|h|3|90|1 avenue du Lac|91080||x9|xn
-Novotel Evry Courcouronnes|h|4|217|Rue de la Mare Neuve 3|91080||wb|ye
-Class'Eco|h||||91000||xt|159
-Goélia|h||||91080||109|yi
-Marquise Barbot|mh|||Avenue de Beauvoir 7|91000||zo|17z
+Novotel Evry Courcouronnes|h|4|217|Rue de la Mare Neuve 3|91080||wb|ye|o
+Class'Eco|h||||91000||xt|159|o
+Goélia|h||||91080||109|yi|o
+Marquise Barbot|mh|||Avenue de Beauvoir 7|91000||zo|17z|o

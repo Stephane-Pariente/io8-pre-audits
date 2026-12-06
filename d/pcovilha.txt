@@ -39,14 +39,14 @@ Unhais Valley|cc||4|Bairro da Pedreira, 9|6215-678|Unhais Da Serra|19j|1cd
 Lugar nas Estrelas|cc||3|Rua da Barroca N.18|6200-637|Peso|r8|1v0
 Casa d' Avó Hortense|cc||1|Travessa da Rua Direita nº 2|6215-122|Cortes Do Meio|16i|1mb
 Quinta Do Pé Longo|cc||1|Quinta do Pé Longo - R. Cabeço,11|6215-132|Cortes Do Meio|16u|1o0
-Al|ah||||||180|1de
-B&B Hotel|h|||Alameda Pêro da Covilhã|||1am|2a6
-Casa do Castelo|mh|||Rua do Castelo 16|||1e8|29l
-Centro de Lazer da Quinta de Santa Iria|ah||||||1mg|2t4
-Pousada da Juventude Penhas da Saúde|ah|3||EN 339|6200||1mk|1xa
-SportHotel|h||||||1f5|29r
-Casinha da Céu|ap||||||175|1p1|m
-Hôtel (nom non renseigné)|h||||||1lf|1xh|m
+Al|ah||||||180|1de|o
+B&B Hotel|h|||Alameda Pêro da Covilhã|||1am|2a6|o
+Casa do Castelo|mh|||Rua do Castelo 16|||1e8|29l|o
+Centro de Lazer da Quinta de Santa Iria|ah||||||1mg|2t4|o
+Pousada da Juventude Penhas da Saúde|ah|3||EN 339|6200||1mk|1xa|o
+SportHotel|h||||||1f5|29r|o
+Casinha da Céu|ap||||||175|1p1|mo
+Hôtel (nom non renseigné)|h||||||1lf|1xh|mo
 Parque de Campismo Tortosendo|cp|3||Estrada Nacional 18|6200-788|Ferro|11w|2eu|m
 Parque de Campismo do Pião|cp|||Estrada Nacional 339 - Acesso Covilhã - Serra da Estrela|6200-000|União Das Freguesias De Covilhã E Canhoso|1g3|23h|m
-University Researchers Residence|ap||||||1c7|299|m
+University Researchers Residence|ap||||||1c7|299|mo

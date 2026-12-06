@@ -24,7 +24,7 @@ Casa Do Cavacadouro|cc||8|RUA DE CAVACADOURO, N.º 189|4840-999|Moimenta|1pb|1kf
 Casa de Emaús|cc||7|Lugar de Emaús, 85|4840-060|União Das Freguesias De Chorense E Monte|1lz|1hb
 Casas de Turismo Rural Peixoto|cc||7|Lugar de Sá, nº 42 - Souto|4840-130|Souto|1ir|18b
 Encosta Da Torre|cc||7|CASTANHEIRA|4840-090|Gondoriz|1uh|1mk
-Galicia Guesthouse|h||7|Lugar dos Bairros 67|4845||1gj|2j1
+Galicia Guesthouse|h||7|Lugar dos Bairros 67|4845||1gj|2j1|o
 Quinta do Avô|cc||7|Outeiro|4840-120|Ribeira|1ib|1a8
 Olival do Outeiro Gerês|cc||6|Rua das Oliveiras, 1|4845-012|Rio Caldo|1a1|2e3
 Casa do Afonso|ag||5|Lugar de Brufe nº 2|4840-020|União Das Freguesias De Cibões E Brufe|21n|20f
@@ -51,42 +51,42 @@ Quinta da Mó|cc||2|Lugar de Passos N. 65|4840-130|Souto|1i1|18i
 Refúgio do Abade|cc||2|Lugar da Refonteira, 46|4840-100|Gondoriz|1sw|1k6
 Villas do Agrinho - Curral|cc||2|Rua nº 1 - CCI 106 - Assento|4845-040|Valdosende|173|27o
 GERÊS TER - Casa da Cuca|cc||1|Campo do Gerês|4840-030|Campo Do Gerês|201|2bs
-Abrigo da Geira|mh||||||203|2bm
-Albergaria Stop|mh|||Rua de São João 915|4840-030||1zl|2d2
-Alojamento Local Aconchego do Lar|mh||||||1ec|2ea
-Alojamento Local Casa Cabo Rua|mh||||||1d7|2np
-Brown House|mh||||||1hz|29e
-Casa de Beiral|mh|||Rua de Beiral 298|4845-021||18j|2c9
-Casa de Casarelhos|mh|||Rua da Escola 360|4850-122||1cd|2ll
-Casa de Hóspedes Miragolfe|mh||||||1qu|2lq
-Casa de Turismo - Vale das Mós|mh||||||1xi|21s
-Casa dos Gatinhos|mh|||400|||203|2bm
-Ha|h|3|||||1r0|2ln
-HI Gerês – Pousada da Juventude|ah|||Rua da Pousada|4840-030||1yb|2ag
-Hotel do Parque|h||||||1rl|2lt
-Lakeview Gêres|mh|||Rua de Cerdeira|||1zy|2d9
-Lamegos GuestHouse|mh|||16|4840-090||1tv|1o6
-Lua de Mel|mh||||||1ns|1fi
-Olival Póvoa de Varzim|mh||||||1a4|2e8
-Pala dos Mouros|mh||||||1ih|28v
-Pensão Baltasar|h||||||1rz|2ly
-Pensão Residencial Rio Homem|h|||Avenida Doutor Paulo Marcelino|4840-100||1oq|1hi
-Pensão da Ponte|h||||||1rp|2lq
-Pensão do Rio|h||||||1nr|2kf
-Quinta de Avioso|mh||||||1bp|2fq
-Residencial Bela Vista|h||||||1o5|2k9
-Residencial Flor de Moçambique|h||||||1r4|2lc
-Residencial Horizonte do Gerês|h||||||1qw|2l7
-Residencial Príncipe|h||||||1r9|2lh
-Residencial Ribeiro|mh||||||1qn|2lc
-Residencial Serrana|h||||||1o8|2l1
-São Miguel do Gerês|h|||Rua de Arnaçó 43|4845-063||1qt|2l6
-eco Salvador|h||||||1dq|2ie
-Casa L. Faria|ch||2|Rua da Escola 462|4850-122||1cq|2lr|m
-Apartamentos Serra Do Gerês|ap|||Rua de Cerdeira|||20k|2dp|m
-Atlantico|ap||||||1pf|2l9|m
-Casa D. Célia|ch||||||21j|20d|m
-Casa Lumi|ch||||||1hu|17g|m
+Abrigo da Geira|mh||||||203|2bm|o
+Albergaria Stop|mh|||Rua de São João 915|4840-030||1zl|2d2|o
+Alojamento Local Aconchego do Lar|mh||||||1ec|2ea|o
+Alojamento Local Casa Cabo Rua|mh||||||1d7|2np|o
+Brown House|mh||||||1hz|29e|o
+Casa de Beiral|mh|||Rua de Beiral 298|4845-021||18j|2c9|o
+Casa de Casarelhos|mh|||Rua da Escola 360|4850-122||1cd|2ll|o
+Casa de Hóspedes Miragolfe|mh||||||1qu|2lq|o
+Casa de Turismo - Vale das Mós|mh||||||1xi|21s|o
+Casa dos Gatinhos|mh|||400|||203|2bm|o
+Ha|h|3|||||1r0|2ln|o
+HI Gerês – Pousada da Juventude|ah|||Rua da Pousada|4840-030||1yb|2ag|o
+Hotel do Parque|h||||||1rl|2lt|o
+Lakeview Gêres|mh|||Rua de Cerdeira|||1zy|2d9|o
+Lamegos GuestHouse|mh|||16|4840-090||1tv|1o6|o
+Lua de Mel|mh||||||1ns|1fi|o
+Olival Póvoa de Varzim|mh||||||1a4|2e8|o
+Pala dos Mouros|mh||||||1ih|28v|o
+Pensão Baltasar|h||||||1rz|2ly|o
+Pensão Residencial Rio Homem|h|||Avenida Doutor Paulo Marcelino|4840-100||1oq|1hi|o
+Pensão da Ponte|h||||||1rp|2lq|o
+Pensão do Rio|h||||||1nr|2kf|o
+Quinta de Avioso|mh||||||1bp|2fq|o
+Residencial Bela Vista|h||||||1o5|2k9|o
+Residencial Flor de Moçambique|h||||||1r4|2lc|o
+Residencial Horizonte do Gerês|h||||||1qw|2l7|o
+Residencial Príncipe|h||||||1r9|2lh|o
+Residencial Ribeiro|mh||||||1qn|2lc|o
+Residencial Serrana|h||||||1o8|2l1|o
+São Miguel do Gerês|h|||Rua de Arnaçó 43|4845-063||1qt|2l6|o
+eco Salvador|h||||||1dq|2ie|o
+Casa L. Faria|ch||2|Rua da Escola 462|4850-122||1cq|2lr|mo
+Apartamentos Serra Do Gerês|ap|||Rua de Cerdeira|||20k|2dp|mo
+Atlantico|ap||||||1pf|2l9|mo
+Casa D. Célia|ch||||||21j|20d|mo
+Casa Lumi|ch||||||1hu|17g|mo
 Ermida Gerês Camping|cp|||Lugar da Ermida nº 295|4845-072|Vilar Da Veiga|1jq|2vc|m
 Gerês Wood Valley|cp|||Rua do Moinho, 68|4845-027|Rio Caldo|1bu|2dv|m
 Parque de Campismo - Vale dos Moinhos|cp|||Rua do Caminho Velho, nº 475 - (Lugar de Pereiró)|4845-076|Vilar Da Veiga|1ll|2ju|m

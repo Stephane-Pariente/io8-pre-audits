@@ -8,10 +8,10 @@ Hôtel Christ'el|h|3|30|15 boulevard alexandre clair|43000||122|1ej
 Appart'hôtel des Capucins|h|3|28|29 rue des Capucins|43000||13l|1dm
 Hôtel Restaurant le Bilboquet|h|2|24|52 rue du Faubourg Saint-Jean|43000||14e|1gx
 Dyke Hôtel|h|2|15|37, boulevard Maréchal Fayolle|43000||13l|1g3
-Auberge de jeunesse|ah|||Rue Jules Vallès 9|43000||149|1fz
-Gite Relais du Pélerin Saint-Jacques|ah|||Rue Cardinal de Polignac 28|43000||14c|1fp
-Grand séminaire|ah|||Rue Saint Georges|43000||14m|1fq
-Gîte Accueil Saint-François|ah|||Rue Saint-Mayol 6|43000||14p|1fa
-L'Auberge des Tables|mh|||Rue des Tables 17|43000||14g|1ev
-Le Jardin du Dolaizon|mh|||Avenue des Belges 12|43000||14s|1ht
-Logis du Cagaïre|mh|||Rue Chênebouterie 6|43000||13w|1es
+Auberge de jeunesse|ah|||Rue Jules Vallès 9|43000||149|1fz|o
+Gite Relais du Pélerin Saint-Jacques|ah|||Rue Cardinal de Polignac 28|43000||14c|1fp|o
+Grand séminaire|ah|||Rue Saint Georges|43000||14m|1fq|o
+Gîte Accueil Saint-François|ah|||Rue Saint-Mayol 6|43000||14p|1fa|o
+L'Auberge des Tables|mh|||Rue des Tables 17|43000||14g|1ev|o
+Le Jardin du Dolaizon|mh|||Avenue des Belges 12|43000||14s|1ht|o
+Logis du Cagaïre|mh|||Rue Chênebouterie 6|43000||13w|1es|o

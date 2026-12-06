@@ -9,15 +9,15 @@ Varzinn Hotel|h|3|43|Rua José Morneiro, 100|4490-100|Aver-O-Mar|1ig|11c
 Hotel Contriz|h|2|36|Rua da Estela, 2843|4570-229|Estela|20r|15s
 Hotel Torre Mar|h|3|31|Rua Gomes de Amorim, 2121|4490-091|Aver-O-Mar|1jr|10v
 Hotel Avenida|h|2|22|AV. MOUZINHO DE ALBUQUERQUE Nº.54|4490-409|Póvoa De Varzim|1ed|11i
-Aguçadora Guest House|ah|||Rua dos Guizos 120|4495054||1po|x3
-Albergue De Aguçadoura|ah|||Rua da Praia 186|4495-031||1rl|we
-Albergue São José de Ribamar|ah|||Avenida Mouzinho de Albuquerque 32|||1e9|115
-Avô Velino|mh||||||1ge|116
-Casa Fragosa|mh|||Avenida dos Pescadores 640|4490-013||1i9|xz
-Sardines and Friends Hostel|ah|||Rua da Ponte 4|4490-523||1dn|127
-Siglas & Runas II|mh|||Avenida Mouzinho de Albuquerque 72|4490-409||1eg|11o
-Tivoli Estela Golf and Lodges|h||||||20y|zj
-Avenida dos banhos apartment|ap||4|Avenida dos Banhos 1040|4490-407||1fh|zn|m
-Bluesea apartment rent|ap||3|Avenida dos Banhos 1040|||1ff|zo|m
-Alojamento Local|ap|||76|||1dv|11h|m
+Aguçadora Guest House|ah|||Rua dos Guizos 120|4495054||1po|x3|o
+Albergue De Aguçadoura|ah|||Rua da Praia 186|4495-031||1rl|we|o
+Albergue São José de Ribamar|ah|||Avenida Mouzinho de Albuquerque 32|||1e9|115|o
+Avô Velino|mh||||||1ge|116|o
+Casa Fragosa|mh|||Avenida dos Pescadores 640|4490-013||1i9|xz|o
+Sardines and Friends Hostel|ah|||Rua da Ponte 4|4490-523||1dn|127|o
+Siglas & Runas II|mh|||Avenida Mouzinho de Albuquerque 72|4490-409||1eg|11o|o
+Tivoli Estela Golf and Lodges|h||||||20y|zj|o
+Avenida dos banhos apartment|ap||4|Avenida dos Banhos 1040|4490-407||1fh|zn|mo
+Bluesea apartment rent|ap||3|Avenida dos Banhos 1040|||1ff|zo|mo
+Alojamento Local|ap|||76|||1dv|11h|mo
 Parque de Campismo e Caravanismo Rio Alto|cp|4||EN 13, km 13 - Lugar do Rio Alto - Estela|4570-275|Estela|20t|zi|m

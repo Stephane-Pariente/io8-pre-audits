@@ -18,14 +18,14 @@ Hôtel Come Inn|h|2|44|13 rue Albin HALLER|86000||1mf|12m
 Hôtel The Originals City Poitiers Continental|h|2|40|2 boulevard Solférino|86000||1eg|119
 Hôtel Mac Bed|h|1|29|34 rue des Entrepreneurs|86000||1oc|14i
 Hôtel Central|h|3|20|35 place du Maréchal Leclerc|86000||1dz|12v
-Clos des Moulins|mh||4|Rue des Quatre Roues 177|86000||1g1|16i
-Astral|h|2|||86000||1ej|119
-Auberge de Jeunesse|ah|||Allée Roger Tagault 1|86000||19v|uw
-Barhotel|h|3|||86000||1ax|1bz
-Class hôtel|h||||86000||1lv|12z
-Green hôtels Poitiers|h|3|||86000||1d4|1bw
-Le Régina|h|2|||86000||1ek|119
-Le Terminus|h||||86000||1eg|114
-Le plat d'Argent|h|2|||86000||1e9|12w
-Les cours du Clain|h|||Chemin de la Grotte à Calvin 117|86000||194|y4
-Villa Emma|mh||||86000||1i9|12q
+Clos des Moulins|mh||4|Rue des Quatre Roues 177|86000||1g1|16i|o
+Astral|h|2|||86000||1ej|119|o
+Auberge de Jeunesse|ah|||Allée Roger Tagault 1|86000||19v|uw|o
+Barhotel|h|3|||86000||1ax|1bz|o
+Class hôtel|h||||86000||1lv|12z|o
+Green hôtels Poitiers|h|3|||86000||1d4|1bw|o
+Le Régina|h|2|||86000||1ek|119|o
+Le Terminus|h||||86000||1eg|114|o
+Le plat d'Argent|h|2|||86000||1e9|12w|o
+Les cours du Clain|h|||Chemin de la Grotte à Calvin 117|86000||194|y4|o
+Villa Emma|mh||||86000||1i9|12q|o

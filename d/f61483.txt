@@ -11,20 +11,20 @@ Hôtel Bois Joli|h|3|20|12 avenue Philippe du Rozier|61140||18c|1f8
 Hôtel les Camélias|h|2|20|6 avenue du château de couterne|61140||15i|1eq
 Hôtel Restaurant Ô Gayot|h|3|16|2 Avenue de La Ferté-Macé|61140||17o|1fy
 Hôtel Bellevue|h|2|9|22 avenue du docteur Joly|61140||15v|1do
-Hôtel de la Potinière du Lac|h||12|Avenue de L'Hippodrome 3|61140||17q|1fc
-Brit Hotel|h||||61140||15m|1cx
-Gite de la Veschere|mh|||Allée de la Veschere 9|61140||13n|1al
-Gîte d'étape|mh||||61600||1bg|1bx
-Hôtel Pension Célina|mh||||61140||14x|1c9
-Hôtel de la Terrasse|h||||61140||17p|1fo
-Hôtel des Thermes|h||||61140||16p|1f0
-L'Auberge fleurie|h||||61140||165|1ck
-Le Christol|h||||61140||17e|1fx
-Le Clairmont|mh||||61140||14o|1cp
-Le Clos Joli|h||||61140||14s|1ca
-Les Bougainvillées - Meublés|mh||||61140||16a|1eo
-Les Hirondelles|mh||||61140||15t|1dn
-Manoir de la Prise Tarot|mh||||61140||16t|1ch
-Villa Matignon|mh||||61140||166|1hd
+Hôtel de la Potinière du Lac|h||12|Avenue de L'Hippodrome 3|61140||17q|1fc|o
+Brit Hotel|h||||61140||15m|1cx|o
+Gite de la Veschere|mh|||Allée de la Veschere 9|61140||13n|1al|o
+Gîte d'étape|mh||||61600||1bg|1bx|o
+Hôtel Pension Célina|mh||||61140||14x|1c9|o
+Hôtel de la Terrasse|h||||61140||17p|1fo|o
+Hôtel des Thermes|h||||61140||16p|1f0|o
+L'Auberge fleurie|h||||61140||165|1ck|o
+Le Christol|h||||61140||17e|1fx|o
+Le Clairmont|mh||||61140||14o|1cp|o
+Le Clos Joli|h||||61140||14s|1ca|o
+Les Bougainvillées - Meublés|mh||||61140||16a|1eo|o
+Les Hirondelles|mh||||61140||15t|1dn|o
+Manoir de la Prise Tarot|mh||||61140||16t|1ch|o
+Villa Matignon|mh||||61140||166|1hd|o
 Camping de la Vée|cp|3||5 rue du Président Coty|61140||15e|1eb|m
-Chalet (nom non renseigné)|ch||||61140||16s|1a3|m
+Chalet (nom non renseigné)|ch||||61140||16s|1a3|mo

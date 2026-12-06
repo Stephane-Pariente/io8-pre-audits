@@ -1,7 +1,7 @@
 @f31451|43.3|1.9|fr|Revel
 Hôtellerie du Lac|h|2|24|22 avenue Pierre Paul Riquet|31250||12r|xb
 Hôtel Restaurant du Midi|h|3|16|34 boulevard Gambetta|31250||18f|td
-Domaine de Montcausson|ah||||31250||zc|go
+Domaine de Montcausson|ah||||31250||zc|go|o
 Camping le Moulin du Roy|cp|3||Chemin de la pergue|31250||16v|w3|m
-Château Thuries|ch|||Chemin de Thuries, Revel, 31250, FRANCE|31250||11z|ft|m
-Relais des 4 vents|ch|||Avenue de la Plage 15|31250||135|zb|m
+Château Thuries|ch|||Chemin de Thuries, Revel, 31250, FRANCE|31250||11z|ft|mo
+Relais des 4 vents|ch|||Avenue de la Plage 15|31250||135|zb|mo

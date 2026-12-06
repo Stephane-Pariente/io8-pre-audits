@@ -1,10 +1,10 @@
 @pnordeste|37.7|-25.3|pt|Nordeste
-Casa da Azinhaga (AL)|mh|||Azinhaga 4|9630-149||112|16p
-Casa da Lareira (AL)|mh|||Estrada Regional 6|9630-161||11k|165
-Casa da Madrinha (AL)|mh|||Estrada Regional 6|9630-161||11j|166
-Casa da Ponte (AL)|mh|||Rua do Parque 4|9630-163||10z|16j
-Casa da Roseira (AL)|mh|||Rua Nova 6|9630-160||10u|163
-Casa do Caseiro|mh|||Quinta das Queimadas|||wi|157
-Casa do Chá|mh|||Quinta das Queimadas|||wj|157
-Casa do Parque (AL)|mh|||Rua do Parque 2A|9630-163||111|16j
-Casa do Cinzeiro|ch|||Travessa do Cinzeiro 11|9630-188||uh|173|m
+Casa da Azinhaga (AL)|mh|||Azinhaga 4|9630-149||112|16p|o
+Casa da Lareira (AL)|mh|||Estrada Regional 6|9630-161||11k|165|o
+Casa da Madrinha (AL)|mh|||Estrada Regional 6|9630-161||11j|166|o
+Casa da Ponte (AL)|mh|||Rua do Parque 4|9630-163||10z|16j|o
+Casa da Roseira (AL)|mh|||Rua Nova 6|9630-160||10u|163|o
+Casa do Caseiro|mh|||Quinta das Queimadas|||wi|157|o
+Casa do Chá|mh|||Quinta das Queimadas|||wj|157|o
+Casa do Parque (AL)|mh|||Rua do Parque 2A|9630-163||111|16j|o
+Casa do Cinzeiro|ch|||Travessa do Cinzeiro 11|9630-188||uh|173|mo

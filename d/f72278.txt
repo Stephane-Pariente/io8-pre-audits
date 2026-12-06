@@ -1,8 +1,8 @@
 @f72278|47.9|-0.4|fr|Saint-Denis-d'Orques
-Le Croissant|h||4|Avenue de la Libération 40|72350||zv|zi
-Ferme de la Coudraie|ch||||72350||100|14s|m
-Ferme de la Poterie|ch||||72350||10g|165|m
-Grand Gite des Faucheries|ch|||8|72350||16n|z1|m
-Gîte de Valifer|ch||||72350||10c|17s|m
-La Ferme des Orques|ch||||72350||11o|zo|m
-gîte de la Tournerie|ch||||72350||11e|19v|m
+Le Croissant|h||4|Avenue de la Libération 40|72350||zv|zi|o
+Ferme de la Coudraie|ch||||72350||100|14s|mo
+Ferme de la Poterie|ch||||72350||10g|165|mo
+Grand Gite des Faucheries|ch|||8|72350||16n|z1|mo
+Gîte de Valifer|ch||||72350||10c|17s|mo
+La Ferme des Orques|ch||||72350||11o|zo|mo
+gîte de la Tournerie|ch||||72350||11e|19v|mo

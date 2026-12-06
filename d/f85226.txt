@@ -1,9 +1,9 @@
 @f85226|46.5|-2.1|fr|Saint-Hilaire-de-Riez
 Hôtel Restaurant Vent d’Éden|h|3|75|40 avenue des mésanges|85270||1tw|ux
 Hôtel la Corniche|h|3|30|117 Avenue de la corniche|85270||1j4|zl
-Hotel Vent d'Eden|h|||Rue des Mésanges 40|85270||1ty|us
-Hôtel Frédéric|h|||Rue des Estivants 12|85270||1ma|xj
-La Forêt|h||||85270||1no|yw
+Hotel Vent d'Eden|h|||Rue des Mésanges 40|85270||1ty|us|o
+Hôtel Frédéric|h|||Rue des Estivants 12|85270||1ma|xj|o
+La Forêt|h||||85270||1no|yw|o
 Camping Demoiselles Plage|cp|4||100 avenue des becs|85270||229|g2|m
 Camping Domaine des Salins|cp|4||43 chemin du Quart du Matelot|85270||211|ko|m
 Camping Kabana Village|cp|4||7 chemin des Hommeaux|85270||219|13g|m
@@ -40,7 +40,7 @@ Camping les Vallées|cp|2||79 chemin des Vallées|85270||1sc|1gh|m
 Camping les Écureuils|cp|4||100 avenue de la Pège|85270||1vy|p4|m
 Clicochic le Petit Bec|vv|2||57 avenue des Becs|85270||20j|k8|m
 Domaine le Saint Hilaire|cp|2||RUE DES MARTINETS|85270||1ve|ub|m
-Les Petites Borderies|ch||||85270||20r|14a|m
+Les Petites Borderies|ch||||85270||20r|14a|mo
 Village Vacances le Hameau de l'Océan|vv|4||20 chemin de la Parée Préneau|85270||1u1|wi|m
 Village de Vacances Atlantique Vacances|vv|4||Chemin de la Conge|85270||1w0|rt|m
 Village de Vacances Ulvf la Grande Dune|vv|3||59 avenue de la pège|85270||1uw|r1|m

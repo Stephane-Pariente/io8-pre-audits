@@ -12,10 +12,10 @@ Hôtel Restaurant Saint-Régis|h|4|35|22 boulevard de la République|71100||1f2|
 Hôtel Saint Jean|h|2|25|24 quai gambetta|71100||1dt|16d
 Hôtel de la Colombière|h|2|15|7 AVENUE BOUCICAUT|71100||1ey|14n
 Hôtel à la Villa Boucicaut|h|3|15|33 BIS AVENUE BOUCICAUT|71100||1f9|145
-ibis Styles|h|3|88|Avenue de l'Europe|77100||1jj|10s
-Auberge du Champ Fleuri|h||||71100||1gw|10l
-Hôtel Saint-Hubert|h|3|||71100||1fg|174
-Hôtel de la Thalie|h|3|||71100||1ja|11k
-Hôtel des Jacobines|h|1|||71100||1fa|17b
-Le Régent|h||||71100||1ey|172
-Hôtel (nom non renseigné)|h||||71100||1dw|184|m
+ibis Styles|h|3|88|Avenue de l'Europe|77100||1jj|10s|o
+Auberge du Champ Fleuri|h||||71100||1gw|10l|o
+Hôtel Saint-Hubert|h|3|||71100||1fg|174|o
+Hôtel de la Thalie|h|3|||71100||1ja|11k|o
+Hôtel des Jacobines|h|1|||71100||1fa|17b|o
+Le Régent|h||||71100||1ey|172|o
+Hôtel (nom non renseigné)|h||||71100||1dw|184|mo

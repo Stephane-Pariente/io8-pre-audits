@@ -2,14 +2,14 @@
 Résidence Corselia Perla d'Isula|rt|1|111|Les Marines de Bravone|20230||s4|15e
 Résidence Sognu Di Mare|rt|1|70|Marine de Bravone|20230||s4|15e
 Les Hauts du Maquis By Terres de France|rt|3|25|Suale Majo|20230|||
-Goelia perla d isula|h|||Marina de bravonne|20230||rp|172
-Relais de Bravone|h||||20230||rk|16n
+Goelia perla d isula|h|||Marina de bravonne|20230||rp|172|o
+Relais de Bravone|h||||20230||rk|16n|o
 Camping Bagheera|cp|4||Bravone|20230||wi|u9|m
 Camping Corsica Natura|cp|2||Corsicana village|20230||||m
-Dahlia|ch||||20230||qx|175|m
-Gites de Bravone|ch|||Lieu-dit Praticcioli|20230||pw|10s|m
-Les Jardins de la Mer|ch||||20230||qz|16z|m
-Résidence Marine De Bravone|ch||||20230||ry|176|m
-San Carlu|ch||||20230||xr|162|m
-Sognu di Mare|ch|3|||20230||rn|16x|m
+Dahlia|ch||||20230||qx|175|mo
+Gites de Bravone|ch|||Lieu-dit Praticcioli|20230||pw|10s|mo
+Les Jardins de la Mer|ch||||20230||qz|16z|mo
+Résidence Marine De Bravone|ch||||20230||ry|176|mo
+San Carlu|ch||||20230||xr|162|mo
+Sognu di Mare|ch|3|||20230||rn|16x|mo
 Village de Vacances Bagheera|vv|4||Domaine de Bagheera|20230||w7|166|m

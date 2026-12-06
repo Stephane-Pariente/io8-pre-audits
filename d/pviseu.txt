@@ -30,30 +30,30 @@ Quinta de São Francisco Houses|cc||4|Quinta de São Francisco, Lourosa de Cima 
 Casa do Abade|cc||3|Travessa da Fonte, nº 6|3505-236|Cota|2ad|25u
 Quinta de Reis|cc||3|Oliveira de Barreiros|3500-892|São João De Lourosa|rg|1cf
 Quinta do Morango|ag||3|Quinta do Morango|3505-366|Fragosela|vf|1ud
-Albergue Centro de Actividades Escutas de Viriato (CAEV)|ah||||||17t|1k9
-Albergue de Almargem|ah||||||21e|1kn
-Albergue de Peregrinhos|ah||||||2fz|1sx
-Antiga Casa da Burra|mh|||Rua da Bica 13|3500-117||1bu|1iy
-Apartamentos "O Fado"|mh||||||188|1ge
-Be My Guest|h|||30|||17l|1ei
-Be My Guest|h||||||17j|1g7
-BeMyGuest by Besolution|mh||||||17z|1fv
-Casa da Rua da Paz|mh||||||17n|1g1
-Garden Place Alojamento|mh|||Avenida da Bélgica|||1b3|1er
-Hotel Charme e Alegria|h|||Rua da Vitória 25|||17i|1fx
-Hotel Solar dos Pais|h||||||191|1gr
-Pensão Residêncial Dom Duarte|mh||||||16u|1fj
-Pensão do Rossio|mh||||||17v|1fv
-Pousada de Juventude|ah|||Rua Cônsul Aristides Sousa Mendes|3500-021||18l|1ia
-Ryokan|h||||||186|1gn
-Victoria|mh||||||17s|1g6
-Welcome inn Viseu|h||||||17v|1fw
-Casa da Avó|ap||||||193|1lf|m
-House Near Fontelo|ap||||||16z|1ji|m
-Hôtel (nom non renseigné)|h||||||1ob|22l|m
-Maison d'hôtes (nom non renseigné)|mh|||9/2|||1h2|1g4|m
-Quinta das Regueiras|ap||||||1g4|26j|m
-Torre Medieval|ap||||||182|1g8|m
-Vigia'S Guest House|ap||||||18o|1gt|m
-Viseu Guest Inn|ap||||||176|1j0|m
-Vishostel|ap||||||185|1g7|m
+Albergue Centro de Actividades Escutas de Viriato (CAEV)|ah||||||17t|1k9|o
+Albergue de Almargem|ah||||||21e|1kn|o
+Albergue de Peregrinhos|ah||||||2fz|1sx|o
+Antiga Casa da Burra|mh|||Rua da Bica 13|3500-117||1bu|1iy|o
+Apartamentos "O Fado"|mh||||||188|1ge|o
+Be My Guest|h|||30|||17l|1ei|o
+Be My Guest|h||||||17j|1g7|o
+BeMyGuest by Besolution|mh||||||17z|1fv|o
+Casa da Rua da Paz|mh||||||17n|1g1|o
+Garden Place Alojamento|mh|||Avenida da Bélgica|||1b3|1er|o
+Hotel Charme e Alegria|h|||Rua da Vitória 25|||17i|1fx|o
+Hotel Solar dos Pais|h||||||191|1gr|o
+Pensão Residêncial Dom Duarte|mh||||||16u|1fj|o
+Pensão do Rossio|mh||||||17v|1fv|o
+Pousada de Juventude|ah|||Rua Cônsul Aristides Sousa Mendes|3500-021||18l|1ia|o
+Ryokan|h||||||186|1gn|o
+Victoria|mh||||||17s|1g6|o
+Welcome inn Viseu|h||||||17v|1fw|o
+Casa da Avó|ap||||||193|1lf|mo
+House Near Fontelo|ap||||||16z|1ji|mo
+Hôtel (nom non renseigné)|h||||||1ob|22l|mo
+Maison d'hôtes (nom non renseigné)|mh|||9/2|||1h2|1g4|mo
+Quinta das Regueiras|ap||||||1g4|26j|mo
+Torre Medieval|ap||||||182|1g8|mo
+Vigia'S Guest House|ap||||||18o|1gt|mo
+Viseu Guest Inn|ap||||||176|1j0|mo
+Vishostel|ap||||||185|1g7|mo

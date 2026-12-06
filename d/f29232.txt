@@ -17,18 +17,18 @@ Hôtel de la Gare Quimper|h|3|26|17 ter avenue de la Gare|29000||1hw|1ll
 Hôtel Ginkgo|h|4|20|1 rue du chanoine moreau|29000||1g6|1g2
 Hôtel Gradlon|h|3|20|30 rue de Brest|29000||1iv|1jo
 Hôtel le Manoir des Indes|h|4|13|1 allée de Prad ar C'hras|29000||1km|142
-La Maison du capitaine Lala Saul|mh||5|Rue de Concarneau 27|29000||1hk|1mi
-Maison Fouillen|mh||1||29000||1gq|1gc
-B&B Hôtel|h|||Route de Bénodet 131|29000||1dk|1kr
-Hôtel TGV|h|||Rue de Concarneau 4|29000||1hu|1lt
-La Gentilhommière|mh|||Rue Saint-Nicolas 1|29000||1in|1i3
-Le Derby|h||||29000||1hv|1lq
-Le Logis du Stang|mh|||Allée de Stang-Youen 41|29000||1cy|1xe
-Manoir de Lanroz|mh|||Chemin de Lanroz 282|29000||15g|1hg
-Première Classe|h|||Allée Louis Jouvet 2|29000||1e1|1q5
-Résidence Orfea Quimper|h|||Impasse de l'Odet 52|29000||1i5|1mi
-Ty Locmaria|mh|||Allée du Banellou 1|29000||1g3|1g4
+La Maison du capitaine Lala Saul|mh||5|Rue de Concarneau 27|29000||1hk|1mi|o
+Maison Fouillen|mh||1||29000||1gq|1gc|o
+B&B Hôtel|h|||Route de Bénodet 131|29000||1dk|1kr|o
+Hôtel TGV|h|||Rue de Concarneau 4|29000||1hu|1lt|o
+La Gentilhommière|mh|||Rue Saint-Nicolas 1|29000||1in|1i3|o
+Le Derby|h||||29000||1hv|1lq|o
+Le Logis du Stang|mh|||Allée de Stang-Youen 41|29000||1cy|1xe|o
+Manoir de Lanroz|mh|||Chemin de Lanroz 282|29000||15g|1hg|o
+Première Classe|h|||Allée Louis Jouvet 2|29000||1e1|1q5|o
+Résidence Orfea Quimper|h|||Impasse de l'Odet 52|29000||1i5|1mi|o
+Ty Locmaria|mh|||Allée du Banellou 1|29000||1g3|1g4|o
 Camping l'Orangerie de Lanniron|cp|5||83 allée de Lanniron|29000||1dp|1gl|m
-Hôtel (nom non renseigné)|h||||29000||1ga|1fz|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue Charles Gounod 30|29000||1jl|1ly|m
-Maison d'hôtes (nom non renseigné)|mh||||29000||1aa|1u4|m
+Hôtel (nom non renseigné)|h||||29000||1ga|1fz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue Charles Gounod 30|29000||1jl|1ly|mo
+Maison d'hôtes (nom non renseigné)|mh||||29000||1aa|1u4|mo

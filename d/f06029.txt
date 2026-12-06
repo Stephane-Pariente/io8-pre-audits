@@ -100,27 +100,27 @@ Hôtel le Mistral|h|3|10|13 Rue des Belges|06400||166|1ow
 Hôtel Chalet de l'Isère|h|3|8|42 avenue de Grasse|06400||16z|1my
 Hôtel Lutétia|h|2|8|6 rue Michel-Ange|06400||175|1o0
 Hôtel Couleurs du Sud|h|3|7|5 Rue Jean Dollfus|06400||15m|1lr
-Villa Alang Alang|h||8|Avenue de l'Esterel 7-29|06400||181|1vg
-7Art|h||||06400||16p|1o8
-Appart'Hotel Odalys Les Félibriges|ap|||Rue Georges Clemenceau 93-93|06400||15q|1lp
-Arcotel|h|2|||06400||16l|1p8
-Atlantis|h|2|||06400||16g|1oz
-B&B Hôtels|h|||Avenue des Arlucs 14|06150||159|197
-Balladins|h||||06150||163|17e
-Campanile|h|3|||06400||15e|178
-Hôtel Regina|h||||06400||15j|1ro
-Hôtel des Allées|h|3||Rue Émile Negrin 6|06400||16c|1nn
-Hôtel du Nord|h||||06400||16o|1p2
-Les Agapantes|h|||Avenue Maurice Chevalier 108|06150||192|18u
-Madame Thubert|mh|||Allée Cécil Park 17|06400||199|1mm
-Oxford|h|3|||06400||19n|1pk
-Pierre & Vacances Cannes Verrerie|h|||Rue de la Verrerie 6|06150||156|1dq
-The Claremont|h|||Rue Hoche 3|06400||16k|1ow
-Venue C|mh||||06400||16l|1ox
-Villa Botanica|h|||Rue Jean Jaurès 58|06400||16n|1qc
-Villa Livia|h|2||Avenue Font de Veyre 12|06150||16d|1ge
+Villa Alang Alang|h||8|Avenue de l'Esterel 7-29|06400||181|1vg|o
+7Art|h||||06400||16p|1o8|o
+Appart'Hotel Odalys Les Félibriges|ap|||Rue Georges Clemenceau 93-93|06400||15q|1lp|o
+Arcotel|h|2|||06400||16l|1p8|o
+Atlantis|h|2|||06400||16g|1oz|o
+B&B Hôtels|h|||Avenue des Arlucs 14|06150||159|197|o
+Balladins|h||||06150||163|17e|o
+Campanile|h|3|||06400||15e|178|o
+Hôtel Regina|h||||06400||15j|1ro|o
+Hôtel des Allées|h|3||Rue Émile Negrin 6|06400||16c|1nn|o
+Hôtel du Nord|h||||06400||16o|1p2|o
+Les Agapantes|h|||Avenue Maurice Chevalier 108|06150||192|18u|o
+Madame Thubert|mh|||Allée Cécil Park 17|06400||199|1mm|o
+Oxford|h|3|||06400||19n|1pk|o
+Pierre & Vacances Cannes Verrerie|h|||Rue de la Verrerie 6|06150||156|1dq|o
+The Claremont|h|||Rue Hoche 3|06400||16k|1ow|o
+Venue C|mh||||06400||16l|1ox|o
+Villa Botanica|h|||Rue Jean Jaurès 58|06400||16n|1qc|o
+Villa Livia|h|2||Avenue Font de Veyre 12|06150||16d|1ge|o
 Camping Parc Bellevue|cp|4||67 avenue Maurice Chevalier|06150||189|18q|m
-Kimi Résidence|ap||||06400||19y|1pr|m
-Résidence Vélès Plage|ap|||Avenue du Docteur Raymond Picaud 68|06150||15p|1ha|m
-SeaYouSoon Inn Cannes|ap|||Rue de la Pompe 7|06400||16d|1o7|m
-Villa Mauvarre|ap||||06400||18m|1wq|m
+Kimi Résidence|ap||||06400||19y|1pr|mo
+Résidence Vélès Plage|ap|||Avenue du Docteur Raymond Picaud 68|06150||15p|1ha|mo
+SeaYouSoon Inn Cannes|ap|||Rue de la Pompe 7|06400||16d|1o7|mo
+Villa Mauvarre|ap||||06400||18m|1wq|mo

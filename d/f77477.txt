@@ -1,6 +1,6 @@
 @f77477|48.2|2.5|fr|Ury
 Hôtel Novotel Fontainebleau Ury|h|4|126|152 chemin de Melun|77760||153|tp
-L'Escale Bellifontaine|mh||||77760||13y|t3
-Le Clos de l'Église|mh||||77760||13p|rh
-Les Glycines|mh||||77760||13y|sp
-L'îlot au Bonheur|ch||||77760||13n|re|m
+L'Escale Bellifontaine|mh||||77760||13y|t3|o
+Le Clos de l'Église|mh||||77760||13p|rh|o
+Les Glycines|mh||||77760||13y|sp|o
+L'îlot au Bonheur|ch||||77760||13n|re|mo

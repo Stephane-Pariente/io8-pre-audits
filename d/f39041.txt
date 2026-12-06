@@ -1,17 +1,17 @@
 @f39041|46.5|5.5|fr|Baume-les-Messieurs
-La Grange à Nicolas|mh||5|Rue Saint-Jean 5|39570||1n7|11o
-Le Dortoir des Moines|mh||2|Abbaye Saint-Pierre de Baume-les-Messieurs|39570||1lr|159
-Gîte Lechat|mh||||39210||1m6|14p
-Gîte du Fond de la Vallée|mh|||Rue de la Croix du Poy 13|39570||1mt|11y
-La DaniMod|mh|||Rue en Villeneuve 2|39570||1lh|152
-Mandrillon Jean-Louis|mh|||Rue Saint-Jean 12|39210||1n4|123
-Chez Denise|ch||2|Rue Saint-Jean 2|39210||1n3|129|m
-A Villeneuve|ch|||Rue en Villeneuve 5|39210||1lb|156|m
-Daniel Chamberland|ch|||Rue Saint-Jean 1|39210||1n3|124|m
-Domaine du Lynx|ch|||Place de la Toupe 2|39210||1n2|120|m
-Gîte Presbytère Saint-Jean|ch|||Rue Saint-Jean 12|39210||1n5|120|m
-Gîte de la Peyrouse|ch|||Chemin des Ligneux 6|39210||1nz|111|m
-Gîte des 3 vallées|ch|||Rue de La Peyrouse 6|39210||1nx|11j|m
-Gîte des Grottes|ch|||Rue des moulins 16|39210||1ku|14n|m
-Gîte du Belvédère Calonne de Sappel|ch|||Rue de Calonne 14|39210||1ip|12d|m
-Gîte du Pont|ch|||Rue Morétin 2|39210||1lt|14n|m
+La Grange à Nicolas|mh||5|Rue Saint-Jean 5|39570||1n7|11o|o
+Le Dortoir des Moines|mh||2|Abbaye Saint-Pierre de Baume-les-Messieurs|39570||1lr|159|o
+Gîte Lechat|mh||||39210||1m6|14p|o
+Gîte du Fond de la Vallée|mh|||Rue de la Croix du Poy 13|39570||1mt|11y|o
+La DaniMod|mh|||Rue en Villeneuve 2|39570||1lh|152|o
+Mandrillon Jean-Louis|mh|||Rue Saint-Jean 12|39210||1n4|123|o
+Chez Denise|ch||2|Rue Saint-Jean 2|39210||1n3|129|mo
+A Villeneuve|ch|||Rue en Villeneuve 5|39210||1lb|156|mo
+Daniel Chamberland|ch|||Rue Saint-Jean 1|39210||1n3|124|mo
+Domaine du Lynx|ch|||Place de la Toupe 2|39210||1n2|120|mo
+Gîte Presbytère Saint-Jean|ch|||Rue Saint-Jean 12|39210||1n5|120|mo
+Gîte de la Peyrouse|ch|||Chemin des Ligneux 6|39210||1nz|111|mo
+Gîte des 3 vallées|ch|||Rue de La Peyrouse 6|39210||1nx|11j|mo
+Gîte des Grottes|ch|||Rue des moulins 16|39210||1ku|14n|mo
+Gîte du Belvédère Calonne de Sappel|ch|||Rue de Calonne 14|39210||1ip|12d|mo
+Gîte du Pont|ch|||Rue Morétin 2|39210||1lt|14n|mo

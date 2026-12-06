@@ -25,16 +25,16 @@ Hôtel Chalet Alpage|h|3|10|1872 route du col de la Croix Fry|74220||1e5|ye
 Hôtel U'fredy|h|2|10|2878 route de l'étale|74220||1ey|11c
 Hôtel le Vieux Chalet|h|4|7|309 route du Crêt du merle|74220||1k5|zp
 Hôtel les Chalets de la Serraz|h|4|7|3862 route du Col des Aravis|74220||1er|12s
-Hôtel Prestige Odalys Le Chamoix|h|3|39||74220||1lc|119
-L'Etale|h|||Route du Col des Aravis 359|74220||1l8|zp
-Le Crêt du Loup|h|||Route du Col des Aravis 522|74220||1l6|105
-Le Soladret - La Clusaz - Vue extraordinaire sur les Aravis - 4 étoiles|ap||1|Route de Plattuy 1503|74220||1mj|12q|m
-Chalet Cattin|ap||||74220||1l2|y6|m
-Chalet Cosyneige|ch||||74220||1hd|yb|m
-L'Alpette|ch|||Route des Confins 183|74220||1l5|10x|m
-Les 4 vents|ch||||74220||1dr|15l|m
-Location de meublés entre particuliers|ap||||74220||1l7|z6|m
+Hôtel Prestige Odalys Le Chamoix|h|3|39||74220||1lc|119|o
+L'Etale|h|||Route du Col des Aravis 359|74220||1l8|zp|o
+Le Crêt du Loup|h|||Route du Col des Aravis 522|74220||1l6|105|o
+Le Soladret - La Clusaz - Vue extraordinaire sur les Aravis - 4 étoiles|ap||1|Route de Plattuy 1503|74220||1mj|12q|mo
+Chalet Cattin|ap||||74220||1l2|y6|mo
+Chalet Cosyneige|ch||||74220||1hd|yb|mo
+L'Alpette|ch|||Route des Confins 183|74220||1l5|10x|mo
+Les 4 vents|ch||||74220||1dr|15l|mo
+Location de meublés entre particuliers|ap||||74220||1l7|z6|mo
 Mme Isabelle Dhaussy|cp|4||1800 route des confins|74220||1m6|168|m
-Patagonia|ch||||74220||1lk|152|m
+Patagonia|ch||||74220||1lk|152|mo
 Village de Vacances Azureva la Clusaz les Confins|vv|2||3739 route des Confins|74220||1nj|1au|m
 Village de Vacances Chalet Sunset|vv|2||96 route des Fiaux|74220||1iv|zl|m

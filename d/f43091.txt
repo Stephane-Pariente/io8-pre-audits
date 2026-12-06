@@ -1,18 +1,18 @@
 @f43091|44.8|4.0|fr|Les Estables
 Hôtel la Découverte|h|3|20|Route des Boutières|43150||su|17s
-La Maison Forestière - Gîte d'étape|mh||4|Route de Peccata|43150||vp|1am
-Gîte Des Petits Bonheurs|mh||||43150||w5|vj
-L'Escale des Tribus|mh||||43150||ta|17r
-La Bartette|mh||||43150||wq|vi
-Le Chalet d’Ambre|ah||||43150||sz|16v
-Les Chalets du Mézenc|h||||43150||tq|17p
-Gîte Belle Vue|ch||||43150||t9|16c|m
-Gîte L'Amour est dans le Pré|ch||||43150||o6|zo|m
-Gîte Le Pied des Pistes|ch||||43150||t8|17c|m
-Gîte des Pierriers|ch||||43150||th|178|m
-Gîte du Pradel|ch||||43150||sa|174|m
-Gîte la Porte du Chardonnet|ch|||Route du Gerbier de Jonc|43150||sk|16v|m
-Gîte Épicéas et Digitales|ch||||43150||ou|pe|m
-Gîtes La Traverse|ch||||43150||sx|16o|m
-La Pastorale|ch||||43150||t0|16g|m
-VVF Villages Les Sources de la Loire|ap||||43150||t1|17z|m
+La Maison Forestière - Gîte d'étape|mh||4|Route de Peccata|43150||vp|1am|o
+Gîte Des Petits Bonheurs|mh||||43150||w5|vj|o
+L'Escale des Tribus|mh||||43150||ta|17r|o
+La Bartette|mh||||43150||wq|vi|o
+Le Chalet d’Ambre|ah||||43150||sz|16v|o
+Les Chalets du Mézenc|h||||43150||tq|17p|o
+Gîte Belle Vue|ch||||43150||t9|16c|mo
+Gîte L'Amour est dans le Pré|ch||||43150||o6|zo|mo
+Gîte Le Pied des Pistes|ch||||43150||t8|17c|mo
+Gîte des Pierriers|ch||||43150||th|178|mo
+Gîte du Pradel|ch||||43150||sa|174|mo
+Gîte la Porte du Chardonnet|ch|||Route du Gerbier de Jonc|43150||sk|16v|mo
+Gîte Épicéas et Digitales|ch||||43150||ou|pe|mo
+Gîtes La Traverse|ch||||43150||sx|16o|mo
+La Pastorale|ch||||43150||t0|16g|mo
+VVF Villages Les Sources de la Loire|ap||||43150||t1|17z|mo

@@ -11,10 +11,10 @@ Hôtel Restaurant Martinez|h|3|25|2 rue Maurice Clavel|34540||13b|1da
 Azur Hôtel|h|2|19|2 avenue du port|34540||13c|1dv
 Hôtel du Golfe|h|2|11|7 Avenue de Montpellier|34540||13g|1dt
 Le Central Hôtel Bar Restaurant|h|2|10|1 avenue des Thermes Romains|34540||13e|1ds
-Best Western Hôtel des Thermes|h|3|43|Rue du Lamparo|34540||12e|1d5
-Villa Balāo - Gay Guesthouse|mh||3|Avenue des Hespérides 1220|34540||16j|1e9
-Belambra Clubs "Les Rives de Thau"|h||||34540||12j|1c4
-Les Gîtes de la Pinède|mh|||Avenue de la Pinède 2|34540||14h|1fm
+Best Western Hôtel des Thermes|h|3|43|Rue du Lamparo|34540||12e|1d5|o
+Villa Balāo - Gay Guesthouse|mh||3|Avenue des Hespérides 1220|34540||16j|1e9|o
+Belambra Clubs "Les Rives de Thau"|h||||34540||12j|1c4|o
+Les Gîtes de la Pinède|mh|||Avenue de la Pinède 2|34540||14h|1fm|o
 Camping Chemin des Bains|cp|2||Avenue de Montpellier|34540||13q|1dz|m
 Camping Municipal Pech d'Ay|cp|2||Avenue du port|34540||136|1e9|m
 Camping des Vignes|cp|3||1 chemin des Vignes|34540||16m|1g9|m

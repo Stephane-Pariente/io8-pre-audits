@@ -31,20 +31,20 @@ Résidenza Leca Colonna|rt|4|14|3 bis boulevard Fred Scamaroni|20000||vy|1qx
 Hôtel le Week End|h|4|12|Route des Sanguinaires|20000||u1|18a
 Hôtel du Palais|h|2|7|5 AVENUE BEVERINI|20000||z5|1tp
 Hôtel Villa Martini|h|4|4|44 COURS LUCIEN BONAPARTE|20000||ve|1ph
-Castel Vecchio|h||||20090||114|1ur
-Conti 1855|h|||Cours Grandval 26|20000||wu|1se
-Dolce Vita|h||||20000||ua|12i
-Eden Roc|h||||20000||u8|11t
-Holliday Inn Express|h|||Boulevard Louis Campi, Residence la Palmeraie|20090||14a|1z9
-Hôtel Cala di Sole|h|3|||20000||ti|1as
-Hôtel Impérial|h|3|||20000||vh|1r1
-Hôtel La Parata|h||||20000||ta|zr
-La Pinède|h||||20000||uh|1g8
-Les Mouettes|h|||Cours Lucien Bonaparte 9|20000||ul|1pj
-Mercure|h||||20000||10b|1ug
-Pension Morelli|h||||20000||xd|1tk
-Résidence MADEMOISELLE JOSEPHINE|mo|||Rue du Conventionnel Chiappe 24|20000||wp|1ty
-Sun Beach Hôtel|h||||20000||uk|1lx
-Aurélie|ap||1|Boulevard Madame Mère 19|20000||w1|1q8|m
+Castel Vecchio|h||||20090||114|1ur|o
+Conti 1855|h|||Cours Grandval 26|20000||wu|1se|o
+Dolce Vita|h||||20000||ua|12i|o
+Eden Roc|h||||20000||u8|11t|o
+Holliday Inn Express|h|||Boulevard Louis Campi, Residence la Palmeraie|20090||14a|1z9|o
+Hôtel Cala di Sole|h|3|||20000||ti|1as|o
+Hôtel Impérial|h|3|||20000||vh|1r1|o
+Hôtel La Parata|h||||20000||ta|zr|o
+La Pinède|h||||20000||uh|1g8|o
+Les Mouettes|h|||Cours Lucien Bonaparte 9|20000||ul|1pj|o
+Mercure|h||||20000||10b|1ug|o
+Pension Morelli|h||||20000||xd|1tk|o
+Résidence MADEMOISELLE JOSEPHINE|mo|||Rue du Conventionnel Chiappe 24|20000||wp|1ty|o
+Sun Beach Hôtel|h||||20000||uk|1lx|o
+Aurélie|ap||1|Boulevard Madame Mère 19|20000||w1|1q8|mo
 Camping les Mimosas|cp|2||Route d'Alata|20090||||m
-Maison d'hôtes (nom non renseigné)|mh|||Avenue du Docteur Noël Franchini 23|20090||13f|1z5|m
+Maison d'hôtes (nom non renseigné)|mh|||Avenue du Docteur Noël Franchini 23|20090||13f|1z5|mo

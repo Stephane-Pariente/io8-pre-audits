@@ -22,12 +22,12 @@ Hôtel de la Gare|h|2|12|10 place jean jaures|50100||13m|1ac
 Hôtel de la Renaissance|h|2|12|4 rue de l'église|50100||12c|1fk
 Hôtel le Tiburon|h|3|9|131 RUE DU VAL DE SAIRE|50100||12g|1gq
 Hôtel Napoléon|h|2|9|14 place de la république|50100||13i|1cm
-Hôtel Les Quais|h||15||50120||114|1d9
-Cercle Chantereyne|h|||Rue de l'Abbaye|50115||147|1ah
-Hôtel F1 Cherbourg|h||||50110||127|1q7
-La Renaissance|h|2||Rue de l'Église 4|50100||13f|1dc
-Le Grand Hôtel|h||||50100||131|1dg
-Moderna|h|3||Rue de la Marine 28|50100||136|1df
-Les Lilas|ch||3|Rue du Val de Saire 163|50100||12m|1ha|m
+Hôtel Les Quais|h||15||50120||114|1d9|o
+Cercle Chantereyne|h|||Rue de l'Abbaye|50115||147|1ah|o
+Hôtel F1 Cherbourg|h||||50110||127|1q7|o
+La Renaissance|h|2||Rue de l'Église 4|50100||13f|1dc|o
+Le Grand Hôtel|h||||50100||131|1dg|o
+Moderna|h|3||Rue de la Marine 28|50100||136|1df|o
+Les Lilas|ch||3|Rue du Val de Saire 163|50100||12m|1ha|mo
 Camping Cotentin les Cottages de Collignon|cp|4||Rue des Dauphins|50100||13a|1d7|m
 Camping de Collignon|cp|3||Rue des Algues|50110||16s|1tb|m

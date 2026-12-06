@@ -1,13 +1,13 @@
 @f49331|47.5|-1.0|fr|Segré-en-Anjou Bleu
 Hôtel ibis Styles Segré|h|3|48|Rue Gustave Eiffel|49500||1iv|116
-Relais de Misengrain|h||29||49520||1or|a3
-Le Manoir de la Vieille Douve|mh||4|Route du Tremblay 6|49520||1dh|7u
-Palais L'Encant|mh||4||49500||1fl|zr
-Gîte de la cour des Landes|mh||||49500||1qm|yc
-La Cour|h||||49500||1dt|la
-La Grange du Plessis|mh|3|||49500||1kj|y6
-Manoir de la Pigeonnerie|mh||||49500||1l2|1zm
+Relais de Misengrain|h||29||49520||1or|a3|o
+Le Manoir de la Vieille Douve|mh||4|Route du Tremblay 6|49520||1dh|7u|o
+Palais L'Encant|mh||4||49500||1fl|zr|o
+Gîte de la cour des Landes|mh||||49500||1qm|yc|o
+La Cour|h||||49500||1dt|la|o
+La Grange du Plessis|mh|3|||49500||1kj|y6|o
+Manoir de la Pigeonnerie|mh||||49500||1l2|1zm|o
 Camping la Riviere de Segre en Anjou-Bleu-Nyoiseau|cp|2||330 chemin du camping|49500||1n3|p6|m
-Chalet (nom non renseigné)|ch|||Route de la Gatelière 17|49520||1ns|cg|m
-Gîte de la Devansaye|ch|||La Devansaye|49500||173|15p|m
-Gîte de la Petite Devansaye|ch|||La Petite Devancaye|49500||16u|16t|m
+Chalet (nom non renseigné)|ch|||Route de la Gatelière 17|49520||1ns|cg|mo
+Gîte de la Devansaye|ch|||La Devansaye|49500||173|15p|mo
+Gîte de la Petite Devansaye|ch|||La Petite Devancaye|49500||16u|16t|mo

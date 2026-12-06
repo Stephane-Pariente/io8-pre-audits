@@ -28,11 +28,11 @@ Hôtel Astrid Caen Centre  Ville|h|2|13|39 rue de Bernières|14000||1ep|138
 Hôtel la Fontaine Caen Centre|h|2|13|26 rue de la Fontaine|14000||1ei|127
 Hôtel Saint Etienne Caen|h|1|10|2 rue de l'Académie|14000||1f0|zr
 Hôtel la Particulière|h|4|8|12 rue des Cordeliers|14000||1fa|112
-Sure Hotel|h|3|71|Rue Karl Probst 9|14000||1jq|ut
-The People|ah||60||14000||1ek|167
-Campanile|h|3|47||14000||1d4|152
-La Consigne|h|2|10||14000||1cv|16f
-Hôtel Saint-Jean|h||||14000||1e4|13q
-Hôtel de Bernieres|h||||14000||1er|136
-Les Estudines|h||||14000||1h1|155
-Smartappart|ap||||14000||1e9|11y|m
+Sure Hotel|h|3|71|Rue Karl Probst 9|14000||1jq|ut|o
+The People|ah||60||14000||1ek|167|o
+Campanile|h|3|47||14000||1d4|152|o
+La Consigne|h|2|10||14000||1cv|16f|o
+Hôtel Saint-Jean|h||||14000||1e4|13q|o
+Hôtel de Bernieres|h||||14000||1er|136|o
+Les Estudines|h||||14000||1h1|155|o
+Smartappart|ap||||14000||1e9|11y|mo

@@ -14,7 +14,7 @@ Casa da Manjedoura|cc||4|Rua de Santiago, nº 7 Alfaites|6320-081|Alfaiates|1gt|
 Casa do Manego|cc||4|Rua do Fundo, Largo da Costeira|6320-242|Quadrazais|yb|1jh
 Casa Alchaiat|cc||3|Rua Direita nº 116|6320-081|Alfaiates|1hc|27g
 Casa da Lagariça|cc||3|Calçada de Santo Antão n.º 13|6320-536|Sortelha|106|-31
-Refúgio no Campo|mh||3|Quinta Vale Furtados|6320-261||1rz|1bs
+Refúgio no Campo|mh||3|Quinta Vale Furtados|6320-261||1rz|1bs|o
 Casa Gaveto|cc||2|Travessa de Aljubarrota, s/n|6320-410|União Das Freguesias Do Sabugal E Aldeia De Santo António|15y|tj
 Casa Qta do Perelhao|cc||2|Casaqtadoperelhao@gmail.com|6320-317|Rapoula Do Côa|1nd|15j
 Casa Santa Isabel|cc||2|Largo Santa Maria de Fátima, n.º1|6320-328|União Das Freguesias Do Sabugal E Aldeia De Santo António|164|tj
@@ -27,8 +27,8 @@ Sweet Côa|cc||2|Rua Dom Diniz|6320-364|União Das Freguesias Do Sabugal E Aldei
 Casa D.Dinis|cc||1|Rua Santo Condestável S/N|6320-444|União Das Freguesias Do Sabugal E Aldeia De Santo António|161|ts
 Casa do Triste|cc||1|Largo Santo Condestável, n.º7|6320-445|União Das Freguesias Do Sabugal E Aldeia De Santo António|161|ts
 Palheiro do Castelo II - Estúdio|cc||1|Largo de Alcanizes, 3|6320-327|União Das Freguesias Do Sabugal E Aldeia De Santo António|15y|te
-Hospedaria Robalo|mh||||||15u|uw
-Hotel Pelicano|h||||||1hi|23g
-Sol Rio|h|||Avenida Infante Dom Henrique|||163|sz
-Solar Rubina|mh||||||12k|-li
+Hospedaria Robalo|mh||||||15u|uw|o
+Hotel Pelicano|h||||||1hi|23g|o
+Sol Rio|h|||Avenida Infante Dom Henrique|||163|sz|o
+Solar Rubina|mh||||||12k|-li|o
 Parque de Lazer e Autocaravanismo - Parque dos Templários de Vila do Touro|cp|||Rua do Campo de Futebol|6320-592|Vila Do Touro|1mu|qa|m

@@ -1,12 +1,12 @@
 @f05101|44.7|6.3|fr|Vallouise-Pelvoux
 Hôtel Restaurant les Vallois|h|2|17|Rière pont|05290||14m|1gv
-Auberge st Antoine|h||||05290||1az|1fw
-B&B La Borella Casa Conti|mh||||05290||10c|1mb
-Chalet Hôtel d'Ailefroide|h|2|||05290||1fz|14n
-Chez Pierrot|mh||||05290||14f|1gu
-Gite de la Blanche|ah|||Route de Pelvoux 1820|05340||18w|1h1
-Hotel edelweiss la petite auberge|h||||05290||14e|1gv
-Le Clot Saint-Joseph|h||||05340||181|1h9
-Les clouzis|mh||||05290||1fy|150
+Auberge st Antoine|h||||05290||1az|1fw|o
+B&B La Borella Casa Conti|mh||||05290||10c|1mb|o
+Chalet Hôtel d'Ailefroide|h|2|||05290||1fz|14n|o
+Chez Pierrot|mh||||05290||14f|1gu|o
+Gite de la Blanche|ah|||Route de Pelvoux 1820|05340||18w|1h1|o
+Hotel edelweiss la petite auberge|h||||05290||14e|1gv|o
+Le Clot Saint-Joseph|h||||05340||181|1h9|o
+Les clouzis|mh||||05290||1fy|150|o
 Camping Huttopia Vallouise|cp|3||Chemin des Chambonnettes|05290||148|1gg|m
-Chalet au fil de l'Onde|ch||||05290||12o|1gc|m
+Chalet au fil de l'Onde|ch||||05290||12o|1gc|mo

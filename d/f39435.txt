@@ -1,18 +1,18 @@
 @f39435|46.4|5.5|fr|Pont-de-Poitte
 Hôtel Restaurant de l'Ain|h|2|8|18 place de la Fontaine|39130||1fy|1i9
-Hôtel de l'Ain|h||7||39130||1fk|1j4
-Appartement touristique (nom non renseigné)|ap||2|Route d'Orgelet 21|39130||1f8|1ig|m
-Appartement touristique (nom non renseigné)|ap||2|Route de la Saisse 15|39130||1ei|1hw|m
-Chalet (nom non renseigné)|ch||2||39130||1f2|1jk|m
-Chalet (nom non renseigné)|ch||2||39130||1eh|1jx|m
-Appartement touristique (nom non renseigné)|ap||||39130||1dw|1ig|m
-Appartement touristique (nom non renseigné)|ap||||39130||1dy|1h2|m
+Hôtel de l'Ain|h||7||39130||1fk|1j4|o
+Appartement touristique (nom non renseigné)|ap||2|Route d'Orgelet 21|39130||1f8|1ig|mo
+Appartement touristique (nom non renseigné)|ap||2|Route de la Saisse 15|39130||1ei|1hw|mo
+Chalet (nom non renseigné)|ch||2||39130||1f2|1jk|mo
+Chalet (nom non renseigné)|ch||2||39130||1eh|1jx|mo
+Appartement touristique (nom non renseigné)|ap||||39130||1dw|1ig|mo
+Appartement touristique (nom non renseigné)|ap||||39130||1dy|1h2|mo
 Camping des Pêcheurs|cp|3||9 CHEMIN DE LA PLAGE|39130||1g2|1ii|m
-Chalet (nom non renseigné)|ch||||39130||1cq|1h6|m
-Chalet bleu|ch||||39130||1ex|1j9|m
-Gîte de Pêche|ch||||39130||1f7|1im|m
-La Saisse|ch||||39130||1ea|1hx|m
-Le Tacot|ch|||64|39130||1fq|1ib|m
-Les Gîtes de la Saisse|ap||||39130||1dy|1k3|m
-Les Marmites|ch||||39130||1eb|1hx|m
-RVvacances Jura|ap||||39130||1du|1ii|m
+Chalet (nom non renseigné)|ch||||39130||1cq|1h6|mo
+Chalet bleu|ch||||39130||1ex|1j9|mo
+Gîte de Pêche|ch||||39130||1f7|1im|mo
+La Saisse|ch||||39130||1ea|1hx|mo
+Le Tacot|ch|||64|39130||1fq|1ib|mo
+Les Gîtes de la Saisse|ap||||39130||1dy|1k3|mo
+Les Marmites|ch||||39130||1eb|1hx|mo
+RVvacances Jura|ap||||39130||1du|1ii|mo

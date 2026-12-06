@@ -10,16 +10,16 @@ Hôtel & Spa Ancre Marine|h|3|20|87a Route de l'Herbaudière|85330||1m6|120
 Hôtel la Chaize|h|3|20|23 avenue de la victoire|85330||1le|19y
 Hôtel les Prateaux|h|3|20|8 Allée du tambourin|85330||1mh|1d2
 Hôtel Villa Arthus Bertrand|h|4|18|9 allée de Chaillot|85330||1lb|1ax
-Centre de l’Estran|ah||20|Rue de la Giraudière 8|85330||1q8|161
-Bord à Bord|h|2||Rue de la Linière 6|85330||1q5|sj
-Esperanza|h|2||Rue du Grand-Four 10 A|85330||1k2|185
-L'Île Ô Château|h|||Rue des Douves 11|85330||1jp|17o
-Les Chandeliers|h|||Avenue Joseph Pineau 96|85330||1l5|18w
-The Corner|mh|||Rue du Général Leclerc 2|85330||1jy|16f
+Centre de l’Estran|ah||20|Rue de la Giraudière 8|85330||1q8|161|o
+Bord à Bord|h|2||Rue de la Linière 6|85330||1q5|sj|o
+Esperanza|h|2||Rue du Grand-Four 10 A|85330||1k2|185|o
+L'Île Ô Château|h|||Rue des Douves 11|85330||1jp|17o|o
+Les Chandeliers|h|||Avenue Joseph Pineau 96|85330||1l5|18w|o
+The Corner|mh|||Rue du Général Leclerc 2|85330||1jy|16f|o
 Camping Huttopia Noirmoutier|cp|3||23 allée des sableaux|85330||1ir|1du|m
 Camping Municipal Clair Matin|cp|2||Rue Des Sableaux|85330||1k0|1bg|m
 Camping Municipal de la Pointe|cp|2||Route De La Pointe De L'Herbaudière|85330||1ly|12b|m
 Camping des Roussières|cp|3||Rue des Grandes Roussières|85330||1n4|175|m
-La Brise|ch|||Rue de la Giraudière 14|85330||1qe|15r|m
+La Brise|ch|||Rue de la Giraudière 14|85330||1qe|15r|mo
 Village de Vacances Koat Ar Mor|vv|3||11 allée des sableaux|85330||1lf|1df|m
 Vvf les Sableaux|vv|4||105 impasse de l'Ouche l'Ormeau|85330||1jf|1cp|m

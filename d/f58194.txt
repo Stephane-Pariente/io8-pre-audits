@@ -11,14 +11,14 @@ Hôtel Clos Sainte-Marie|h|3|17|25 rue du Petit Mouësse|58000||1gn|1b0
 Hôtel Beausejour|h|1|16|5 bis rue Saint Gildard|58000||1h5|15u
 Hôtel de Verdun|h|2|16|4 rue de Lourdes|58000||1h7|17k
 Hôtel au Relais Nivernais|h|3|14|85 faubourg du grand mouësse|58000||1gp|1ds
-Café Vélo|mh||3|Place Mossé 7-8|58000||1fg|17n
-Brit Hôtel|h||||58000||1g1|162
-Côté Parc Côté Jardin|mh|||Rue Jeanne d'Arc 24|58000||1h0|16g
-Hotel Thermidor|h||||58000||1g9|163
-Hôtel La Folie|h||||58000||1c6|10i
-Hôtellerie de Sainte-Bernadette|h||||58000||1hi|166
-La Chasseigne|mh||||58000||1gz|19u
-Le Cadran des Chauvelles|mh||||58000||1j2|17s
+Café Vélo|mh||3|Place Mossé 7-8|58000||1fg|17n|o
+Brit Hôtel|h||||58000||1g1|162|o
+Côté Parc Côté Jardin|mh|||Rue Jeanne d'Arc 24|58000||1h0|16g|o
+Hotel Thermidor|h||||58000||1g9|163|o
+Hôtel La Folie|h||||58000||1c6|10i|o
+Hôtellerie de Sainte-Bernadette|h||||58000||1hi|166|o
+La Chasseigne|mh||||58000||1gz|19u|o
+Le Cadran des Chauvelles|mh||||58000||1j2|17s|o
 Camping de Nevers|cp|3||Rue de la Jonction|58000||1ei|197|m
-Gîte Saint-Michel|ch||||58000||1hj|15u|m
-Maison d'hôtes (nom non renseigné)|mh||||58000||1ho|19p|m
+Gîte Saint-Michel|ch||||58000||1hj|15u|mo
+Maison d'hôtes (nom non renseigné)|mh||||58000||1ho|19p|mo

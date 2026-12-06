@@ -19,7 +19,7 @@ Monte Xisto Hotel Rural|hr|4|10|Herdade do Juncalinho, CP 3018|7540-610|Vale De 
 Casas da Moagem|cc||9|Rua 1º de Maio 42|7540-415|São Domingos|8d|2sk
 Herdade do Guerreiro|cc||9|Vale Coelho do Pocinho, Lugar de Cercal do Alentejo|7555-011|Cercal|-np|1ma
 Ponte Pedra|cc||9|Turismo Rural Ponte Pedra, Ponte Pedra de Cima caixa1300|7500-018|Santo André|1f8|17f
-Solar do Alentejo|h||9||||-rk|1r8
+Solar do Alentejo|h||9||||-rk|1r8|o
 Cerca Velha Turismo|cc||8|Cercal do Alentejo|7555-259|Cercal|-qx|1pr
 Moinhos do Paneiro|cc||8|Lugar de Vale Seco caixa Postal 3241|7540-068|Cercal|14|1nm
 Monte da Ameira|cc||8|Monte da Ameira, CP 4010, Roncão|7540-515|São Francisco Da Serra|1a8|26f
@@ -67,15 +67,15 @@ Monte da Isabel|cc||2|Vale Juncal - Vale das Éguas|7540-650|Vale De Água|-35|2
 Monte do Sobreiro|cc||2|Herdade da Figueira|7555-000|Cercal|-wz|2ae
 Casa de Campo Sossego|cc||1|Garrocheirinha de Baixo|7540-650|Vale De Água|-2a|21k
 Montadinho (Casa Antiga)|cc||1|Montadinho|7540-300|União Das Freguesias De Santiago Do Cacém, Santa Cruz E São Bartolomeu Da Serra|xc|28h
-Casazul M&B|h|||Rua da Parreira 9|7555-119||-rf|1r3
-Herdade da Daroeira|h||||||2w|4ex
-Hotel Al Tarik|h|||Rua da Aberta ao Mar|7500-016||1n7|v3
-Monte das Silveirinhas|mh||||||-nn|287
-Os Dois Galos|h|||1º de Maio|||1b5|177
-Páteo dos Lobos|mh|||Rua de São Tiago|7540-194||vq|1ke
-Residencial Os Fernandos|mh|||Rua Professor Egas Moniz 6|7540-204||wp|1lg
+Casazul M&B|h|||Rua da Parreira 9|7555-119||-rf|1r3|o
+Herdade da Daroeira|h||||||2w|4ex|o
+Hotel Al Tarik|h|||Rua da Aberta ao Mar|7500-016||1n7|v3|o
+Monte das Silveirinhas|mh||||||-nn|287|o
+Os Dois Galos|h|||1º de Maio|||1b5|177|o
+Páteo dos Lobos|mh|||Rua de São Tiago|7540-194||vq|1ke|o
+Residencial Os Fernandos|mh|||Rua Professor Egas Moniz 6|7540-204||wp|1lg|o
 Braveparadise Unipessoal Lda|cp|||Monte das Silveiras|7540-011|Abela|lw|2bg|m
-Hôtel (nom non renseigné)|h||||||3g|1nt|m
-Maison d'hôtes (nom non renseigné)|mh||||||-t8|1s0|m
+Hôtel (nom non renseigné)|h||||||3g|1nt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||-t8|1s0|mo
 Monte Naturista o Barão|cp|||Foros do Barão - ccis 1121|7540-022|Abela|wm|378|m
 Parque de Campismo de Santo André|cp|||Parque de Campismo Lagoa de Santo André SANTO ANDRÉ|7500-024|Santo André|1lv|vd|m

@@ -1,11 +1,11 @@
 @f44187|47.0|-2.2|fr|Saint-Père-en-Retz
-Manoir de l'Estunière|mh||1||44320||1rc|1b9
-Chambres d’hôtes L’Argoat|mh|||Route de la Raterie 1|44320||1li|11a
-Domaine de la Pinelais|mh||||44320||1z0|146
-Gîte Paysan de la Ferme de Sans Souci|mh||||44320||1ho|1h0
-Gîtes des Templiers|mh||||44320||1hm|1h6
-L'Abri'Côtier|mh||||44320||1lk|ty
-Le Grand Hôtel|h||||44320||1ln|177
-Maison d’Hotes|mh||||44320||1xd|14w
+Manoir de l'Estunière|mh||1||44320||1rc|1b9|o
+Chambres d’hôtes L’Argoat|mh|||Route de la Raterie 1|44320||1li|11a|o
+Domaine de la Pinelais|mh||||44320||1z0|146|o
+Gîte Paysan de la Ferme de Sans Souci|mh||||44320||1ho|1h0|o
+Gîtes des Templiers|mh||||44320||1hm|1h6|o
+L'Abri'Côtier|mh||||44320||1lk|ty|o
+Le Grand Hôtel|h||||44320||1ln|177|o
+Maison d’Hotes|mh||||44320||1xd|14w|o
 Camping du Grand Fay|cp|3||Rue du grand fay|44320||1km|195|m
-Gîte de la Fontaine|ch||||44320||200|177|m
+Gîte de la Fontaine|ch||||44320||200|177|mo

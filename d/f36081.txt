@@ -1,9 +1,9 @@
 @f36081|46.4|1.4|fr|Gargilesse-Dampierre
-Auberge Hôtel des Artistes|h||8||36190||vl|1ip
-Domaine Le Haut Verger|mh|1|6||36190||vl|1fy
-Gîte de la Ferme du Château|ah||6||36190||v9|1ii
-Hôtel Restaurant George Sand|h||4||36190||vg|1ij
-Gîte Léon|ap||4||36190||vm|1is|m
-La Maison aux Volets Verts|ap||2||36190||vh|1ip|m
+Auberge Hôtel des Artistes|h||8||36190||vl|1ip|o
+Domaine Le Haut Verger|mh|1|6||36190||vl|1fy|o
+Gîte de la Ferme du Château|ah||6||36190||v9|1ii|o
+Hôtel Restaurant George Sand|h||4||36190||vg|1ij|o
+Gîte Léon|ap||4||36190||vm|1is|mo
+La Maison aux Volets Verts|ap||2||36190||vh|1ip|mo
 Camping la Chaumerette|cp|2||La Chaumerette|36190||tv|1ep|m
-Gîte de La Chaumerette|ap||||36190||tx|1ez|m
+Gîte de La Chaumerette|ap||||36190||tx|1ez|mo

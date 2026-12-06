@@ -5,24 +5,24 @@ Residence Mgm Akoya|rt|5|41|Lieu dit l'Epervière|73260||1fa|190
 Résidence Mgm Anitéa|rt|5|40|L'Eperviere|73260||1cs|178
 Hotel Mgm Akoya|h|4|26|Lieu dit l'Epervière|73260||1fa|190
 Hôtel l'Oxygene|h|3|9|La charmette|73260||1bb|179
-CLR Hotels|ap||82||73260||17n|151
-Hôtel du bourg|h||52|Route de creve tete 400|73260||18u|13u
-Club Med Valmorel|h||||73260||17d|149
-Hotel Chalet du Crey|h|||Route du Crey 390|73260||1ag|151
-Maeva Planchamp|mh||||73260||18b|137
-Résidence Anitéa|h|||Lieu-dit l'Epervière|73260||18y|13e
-Villages Clubs du Soleil|h||||73260||18m|12u
-Digital|ap||||73260||19c|12m|m
-Doronic|ap||||73260||19h|12k|m
-Fontaine 1 et 2|ap||||73260||19c|12r|m
-La Bûche|ap||||73260||18u|12q|m
-La Camarine|ap||||73260||19f|130|m
-La Sapinière|ap||||73260||18l|12p|m
-La Souche|ap||||73260||18q|12u|m
-Le Bourgeon|ap||||73260||18w|12r|m
-Les Jardins d'Hiver|ap||||73260||18d|139|m
-Les Teppes|ap||||73260||18v|136|m
-Lumi|ap||||73260||1ar|16l|m
-Pierre Blanche|ch||||73260||1e7|1ac|m
-Résidence Akoya|ap||||73260||18z|13u|m
+CLR Hotels|ap||82||73260||17n|151|o
+Hôtel du bourg|h||52|Route de creve tete 400|73260||18u|13u|o
+Club Med Valmorel|h||||73260||17d|149|o
+Hotel Chalet du Crey|h|||Route du Crey 390|73260||1ag|151|o
+Maeva Planchamp|mh||||73260||18b|137|o
+Résidence Anitéa|h|||Lieu-dit l'Epervière|73260||18y|13e|o
+Villages Clubs du Soleil|h||||73260||18m|12u|o
+Digital|ap||||73260||19c|12m|mo
+Doronic|ap||||73260||19h|12k|mo
+Fontaine 1 et 2|ap||||73260||19c|12r|mo
+La Bûche|ap||||73260||18u|12q|mo
+La Camarine|ap||||73260||19f|130|mo
+La Sapinière|ap||||73260||18l|12p|mo
+La Souche|ap||||73260||18q|12u|mo
+Le Bourgeon|ap||||73260||18w|12r|mo
+Les Jardins d'Hiver|ap||||73260||18d|139|mo
+Les Teppes|ap||||73260||18v|136|mo
+Lumi|ap||||73260||1ar|16l|mo
+Pierre Blanche|ch||||73260||1e7|1ac|mo
+Résidence Akoya|ap||||73260||18z|13u|mo
 Village de Vacances Club Med Valmorel|vv|4||Bois de la croix|73260||1en|18q|m

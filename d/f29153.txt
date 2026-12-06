@@ -1,9 +1,9 @@
 @f29153|47.7|-3.9|fr|Névez
 Hôtel du Port et de l'Aven|h|2|30|30 rue de l'Aven Port-Manech|29920||w7|uw
 Hôtel le Manoir Dalmore|h|4|10|7 corniche de Pouldon|29920||tg|188
-Ar Men Du|h||||29920||op|rt
-Chambres d'hôtes Ty Annick|ah||||29920||qa|130
-Hôtel de l'Aven|h||||29920||s6|17t
+Ar Men Du|h||||29920||op|rt|o
+Chambres d'hôtes Ty Annick|ah||||29920||qa|130|o
+Hôtel de l'Aven|h||||29920||s6|17t|o
 Camping Côté Ô Port Manec'h|cp|4||8 kergouliou|29920||t4|16x|m
 Camping de Keraeren|cp|2||Lieu-dit Keraeren|29920||ti|15h|m
 Camping de l'Océan|cp|3||15 Impasse des Mouettes Keroren-Raguénès|29920||qc|s9|m
@@ -12,6 +12,6 @@ Camping du Vieux Verger   Ty-Noul|cp|3||20 Keroren Raguénez|29920||qt|sb|m
 Camping le Raguenes Plage|cp|4||19 rue des îles|29920||pz|rf|m
 Camping les 2 Fontaines|cp|4||Feunteun Vihan|29920||rj|u8|m
 Camping les Genêts|cp|2||Route de Saint-Philibert|29920||wx|t9|m
-Les pieds dans l eau|ap|||Port de Kerdruc|29920||xg|16p|m
-Terr'aven|ch|||Lieu-dit Kerambeuz 4|29920||za|z7|m
+Les pieds dans l eau|ap|||Port de Kerdruc|29920||xg|16p|mo
+Terr'aven|ch|||Lieu-dit Kerambeuz 4|29920||za|z7|mo
 Village Club Miléade de Port Manech|vv|3||Rue Beg Ar Vechen|29920||rc|17j|m

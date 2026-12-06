@@ -1,12 +1,12 @@
 @f79049|46.7|-0.6|fr|Bressuire
 Hôtel The Originals City Bressiure Plume|h|3|44|4 espace Bocapole|79300||15x|yv
 Hôtel de la Boule d'Or|h|2|20|15 Place Émile Zola|79300||12d|tr
-Logis de Riparfonds|mh||3|Route de Riparfond 36 bis|79300||14u|12e
-Brit Hotel|h||||79300||15y|yw
-Hôtel des 3 Marchands|h|2|||79300||13r|nx
-Résidence LesTrois Pigeons|mh||||79300||12w|sm
-Chalet (nom non renseigné)|ch||||79300||1e2|1ov|m
-Chalet (nom non renseigné)|ch||||79300||1e4|1op|m
-Chalet (nom non renseigné)|ch||||79300||1au|1m7|m
-Hôtel (nom non renseigné)|h||||79300||129|sl|m
-Maison d'hôtes (nom non renseigné)|mh||||79300||195|q0|m
+Logis de Riparfonds|mh||3|Route de Riparfond 36 bis|79300||14u|12e|o
+Brit Hotel|h||||79300||15y|yw|o
+Hôtel des 3 Marchands|h|2|||79300||13r|nx|o
+Résidence LesTrois Pigeons|mh||||79300||12w|sm|o
+Chalet (nom non renseigné)|ch||||79300||1e2|1ov|mo
+Chalet (nom non renseigné)|ch||||79300||1e4|1op|mo
+Chalet (nom non renseigné)|ch||||79300||1au|1m7|mo
+Hôtel (nom non renseigné)|h||||79300||129|sl|mo
+Maison d'hôtes (nom non renseigné)|mh||||79300||195|q0|mo

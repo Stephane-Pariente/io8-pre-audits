@@ -1,10 +1,10 @@
 @f67324|48.8|7.5|fr|Niederbronn-les-Bains
 Le Grand Hôtel Filippo|h|4|59|14/16 avenue Foch|67110||157|14t
 Hôtel Restaurant Muller|h|3|46|16 avenue de la Libération|67110||16a|11k
-Hôtel Majestic|h||51||67110||15y|13u
-Au Coq Blanc|h|||Rue du Général de Gaulle 14|67110||15s|146
-Hôtel du Parc|h||||67110||16a|12o
-Le Bristol|h||||67110||163|13p
-Villa Le Riesack|mh||||67110||19u|19d
+Hôtel Majestic|h||51||67110||15y|13u|o
+Au Coq Blanc|h|||Rue du Général de Gaulle 14|67110||15s|146|o
+Hôtel du Parc|h||||67110||16a|12o|o
+Le Bristol|h||||67110||163|13p|o
+Villa Le Riesack|mh||||67110||19u|19d|o
 Camping le Domaine du Heidenkopf|cp|3||Route de la Lisière|67110||191|14g|m
-Maison d'hôtes (nom non renseigné)|mh||||67110||15s|14s|m
+Maison d'hôtes (nom non renseigné)|mh||||67110||15s|14s|mo

@@ -1,10 +1,10 @@
 @f24091|44.6|1.1|fr|Cénac-et-Saint-Julien
 Château de Maraval|h|4|8|357 route de Gourdon|24250||1bq|y2
-Les Ventoulines - Village Vacance|h|4|25||24250||1f8|z4
-La Touille|mh||||24250||1jy|sk
-La Traverse "Chez les filles"|h||||24250||1jy|ss
+Les Ventoulines - Village Vacance|h|4|25||24250||1f8|z4|o
+La Touille|mh||||24250||1jy|sk|o
+La Traverse "Chez les filles"|h||||24250||1jy|ss|o
 Camping le Pech de Caumont|cp|3||Lieu-Dit Pech De Caumont|24250||1ig|tu|m
-Chalet n°1 (PMR)|ch||||24250||1f5|z0|m
-Chalet n°10|ch||||24250||1fa|z9|m
-Chalet n°11|ch||||24250||1f5|z8|m
-Chalet n°19|ch||||24250||1f9|z4|m
+Chalet n°1 (PMR)|ch||||24250||1f5|z0|mo
+Chalet n°10|ch||||24250||1fa|z9|mo
+Chalet n°11|ch||||24250||1f5|z8|mo
+Chalet n°19|ch||||24250||1f9|z4|mo

@@ -15,33 +15,33 @@ Hôtel Beau Site|h|2|17|17 rue des Déportés|63240||1c1|1mr
 Hôtel le P'tit Cham|h|2|16|6 route du Sancy|63240||16k|1nr
 Hôtel le Régis|h|2|15|10 avenue Georges Clémenceau|63240||1bs|1ms
 Hôtel Auberge du Lac de Guéry|h|3|7|Lac de Guéry|63240||1gu|1je
-Artense|ah||||63240||1by|1ls
-Auberge des Mancelles|h||||63240||17p|1na
-Chez Andréa|mh||||63240||1do|1m1
-Hôtel Gran Carlina|h||||63240||1bh|1m7
-Hôtel Helvetia|h||||63240||1ba|1mq
-Hôtel Les Myosotis|h||||63240||1bg|1mr
-Hôtel Thermalia|h||||63240||1cd|1ma
-Hôtel des Monts d'Auvergne|h||||63240||1c6|1mi
-La Marmotte du Sancy|mh||||63240||1gb|1hv
-Le Grand Volcan|ah||||63240||149|1o2
-Les Charmettes|h|2|||63240||1bi|1mz
-Les Garçonnières Du Sancy|mh||||63240||1bn|1mm
-Les Hautes Pierres|ah||||63240||1db|1kg
-Résidence Hôtel La Feuillée|mh||||63240||1b8|1mp
-Résidence Hôtelière Le Wilson|h||||63240||1d2|1lr
-Villa Mirabeau|mh||||63240||1cq|1le
-Villa Val Rose|mh||||63240||1dd|1m5
-Bardon-Perry|ap||||63240||1d0|1m9|m
+Artense|ah||||63240||1by|1ls|o
+Auberge des Mancelles|h||||63240||17p|1na|o
+Chez Andréa|mh||||63240||1do|1m1|o
+Hôtel Gran Carlina|h||||63240||1bh|1m7|o
+Hôtel Helvetia|h||||63240||1ba|1mq|o
+Hôtel Les Myosotis|h||||63240||1bg|1mr|o
+Hôtel Thermalia|h||||63240||1cd|1ma|o
+Hôtel des Monts d'Auvergne|h||||63240||1c6|1mi|o
+La Marmotte du Sancy|mh||||63240||1gb|1hv|o
+Le Grand Volcan|ah||||63240||149|1o2|o
+Les Charmettes|h|2|||63240||1bi|1mz|o
+Les Garçonnières Du Sancy|mh||||63240||1bn|1mm|o
+Les Hautes Pierres|ah||||63240||1db|1kg|o
+Résidence Hôtel La Feuillée|mh||||63240||1b8|1mp|o
+Résidence Hôtelière Le Wilson|h||||63240||1d2|1lr|o
+Villa Mirabeau|mh||||63240||1cq|1le|o
+Villa Val Rose|mh||||63240||1dd|1m5|o
+Bardon-Perry|ap||||63240||1d0|1m9|mo
 Camping l'Esquiladou|cp|3||Route Des Cascades|63240||1f6|1kg|m
 Camping la Plage Verte|cp|3||Route de La tour d'auvergne|63240||1dd|1hd|m
 Camping le Domaine de la Grande Cascade|cp|2||Route de Besse|63240||1as|1nh|m
 Camping les Crouzets|cp|1||4 Avenue Des Crouzets|63240||1da|1km|m
-L'eau vive|ch||||63240||1ea|1l6|m
-La maison des familles|ap||||63240||1da|1lx|m
-Le Relais Charraud|ap||||63240||1g6|1k4|m
-Les Burons du Mont-Dore 1|ch||||63240||1fj|1pf|m
-Résidence La Montille|ch||||63240||1au|1n5|m
-Villa Giat|ap||||63240||1bv|1mj|m
-Villa Jean Julien|ap||||63240||1dg|1lw|m
+L'eau vive|ch||||63240||1ea|1l6|mo
+La maison des familles|ap||||63240||1da|1lx|mo
+Le Relais Charraud|ap||||63240||1g6|1k4|mo
+Les Burons du Mont-Dore 1|ch||||63240||1fj|1pf|mo
+Résidence La Montille|ch||||63240||1au|1n5|mo
+Villa Giat|ap||||63240||1bv|1mj|mo
+Villa Jean Julien|ap||||63240||1dg|1lw|mo
 Village de Vacances de la Prade Haute|vv|3||Route du Sancy|63240||16j|1nv|m

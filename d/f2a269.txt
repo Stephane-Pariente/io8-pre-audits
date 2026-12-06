@@ -5,13 +5,13 @@ Résidence Mare E Monte|rt|3|39|Lieu-Dit Paniccia|20145||1ga|1j7
 Hôtel de la Solenzara|h|3|35|Quartier Du Palais|20145|||
 Hôtel la Caravelle|h|3|14|Route Nationale 198|20145||1lk|1j9
 Hôtel les 3 Terrasses|h|3|14|Rue Principale|20145|||
-Auberge de Cannedda|h||||20145||1ki|1hl
-Domaine de Solenzara|h||||20145||1zy|1j5
-Hôtel La Caravelle|h|2|||20145||200|1iq
-Orsoni|h||||20145||1zd|1jd
+Auberge de Cannedda|h||||20145||1ki|1hl|o
+Domaine de Solenzara|h||||20145||1zy|1j5|o
+Hôtel La Caravelle|h|2|||20145||200|1iq|o
+Orsoni|h||||20145||1zd|1jd|o
 Camping U Ponte Grossu|cp|3||Route de bavella|20145||1xu|186|m
-Chalet (nom non renseigné)|ch||||20145||1vj|13v|m
-Chalet (nom non renseigné)|ch||||20145||1vh|140|m
-Faouzina Village|ap||||20145||1d7|1ib|m
-Maison d'hôtes (nom non renseigné)|mh||||20145||1zo|1k2|m
+Chalet (nom non renseigné)|ch||||20145||1vj|13v|mo
+Chalet (nom non renseigné)|ch||||20145||1vh|140|mo
+Faouzina Village|ap||||20145||1d7|1ib|mo
+Maison d'hôtes (nom non renseigné)|mh||||20145||1zo|1k2|mo
 Prl Sole Di Sari|pr|4||Route de bavella|20145||1xu|186|m

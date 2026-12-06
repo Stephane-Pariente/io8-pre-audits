@@ -2,6 +2,6 @@
 Hôtel de France|h|3|31|5 Cours du Docteur Joseph Rambaud|09100||v9|ui
 Hôtel Rocade|h|2|22|18 IMPASSE LAVOISIER|09100||yb|zm
 Hôtel le Roi Gourmand|h|2|19|21 rue Pierre Semard|09100||w8|x2
-Hôtel de la paix|h|||Place Albert Tournier 4|09100||ww|v2
-Première Classe|h||||09100||so|10a
+Hôtel de la paix|h|||Place Albert Tournier 4|09100||ww|v2|o
+Première Classe|h||||09100||so|10a|o
 Camping Portes d'Ariège|cp|3||Route d'Escosse|09100||102|rh|m

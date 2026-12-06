@@ -3,16 +3,16 @@ Résidence le Hameau du Rocher Blanc|rt|4|89|832 rue du Centre|05330||11k|1fe
 Grand Hôtel Serre Chevalier|h|4|66|Place du téléphérique|05330||10u|1gf
 Residence Goelia l'Adret|rt|4|48|Allée des Petits Plans|05330||11v|1fc
 Hôtel Plein Sud|h|3|39|Rue de l'eyrette|05330||11b|1h3
-Chalet Hôtel de Serre-Ratier|h||||05330||ym|1bp
-Chalet Les Abeilles|h||||05330||10c|1gh
-Grand Hôtel & Spa Nuxe|h|4|||05330||115|1g4
-Hôtel La Balme Alphand|h||||05330||11p|1fp
-La Ricelle|mh||||05330||121|1i8
-Le Bois des Coqs|h||||05330||11s|1g3
-Le Passe Montagne|mh|||Rue du Centre 19|05330||10o|1gp
-Le Prorel|h|||Rue du Centre 397|05330||10q|1gi
-Les Peyronilles|h||||05330||11z|1g7
-Chalet Grand Pré|ch||||05330||xs|1nb|m
-Chalet Mattange|ch|||Impasse du Remasse 6|05330||10r|1gs|m
-Le Hameau du Clos|ch||||05330||xq|1nf|m
+Chalet Hôtel de Serre-Ratier|h||||05330||ym|1bp|o
+Chalet Les Abeilles|h||||05330||10c|1gh|o
+Grand Hôtel & Spa Nuxe|h|4|||05330||115|1g4|o
+Hôtel La Balme Alphand|h||||05330||11p|1fp|o
+La Ricelle|mh||||05330||121|1i8|o
+Le Bois des Coqs|h||||05330||11s|1g3|o
+Le Passe Montagne|mh|||Rue du Centre 19|05330||10o|1gp|o
+Le Prorel|h|||Rue du Centre 397|05330||10q|1gi|o
+Les Peyronilles|h||||05330||11z|1g7|o
+Chalet Grand Pré|ch||||05330||xs|1nb|mo
+Chalet Mattange|ch|||Impasse du Remasse 6|05330||10r|1gs|mo
+Le Hameau du Clos|ch||||05330||xq|1nf|mo
 Village de Vacances pour Tous International les 4 Saisons|vv|3||Route de Grenoble|05330||yg|1mk|m

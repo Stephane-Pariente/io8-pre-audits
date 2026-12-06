@@ -9,14 +9,14 @@ Hôtel Saléa|h|3|29|ZA Les Gentelleries|44210||uy|1rn
 Hôtel Particulier le Rocher des Marais|h|2|25|13 rue des sablons|44210||vg|19y
 Résidence Saint Joseph|rt|3|22|Chemin des Nöelles|44210||s7|1s8
 Hôtel Beau Soleil|h|3|17|70 quai leray|44210||vv|1ig
-Golden Tulip Pornic Suites|h|4|87||44210||xp|1nu
-La Rêverie|mh||4||44210||x4|1f1
-Le Clos de la Fontaine aux Bretons|mh||||44210||ta|1tt
-Les Tables de La Fontaine|h|||Rue des Noelles|44210||si|1ro
+Golden Tulip Pornic Suites|h|4|87||44210||xp|1nu|o
+La Rêverie|mh||4||44210||x4|1f1|o
+Le Clos de la Fontaine aux Bretons|mh||||44210||ta|1tt|o
+Les Tables de La Fontaine|h|||Rue des Noelles|44210||si|1ro|o
 Camping du Golf|cp|3||40 rue de la renaissance|44210||x1|1b5|m
 Camping la Boutinardière|cp|4||23 rue de la Plage de la Boutinardière|44210||r3|1wt|m
 Camping la Chênaie|cp|4||36 Rue Du Patisseau|44210||wz|1rh|m
 Camping le Domaine de la Madrague|cp|4||Chemin de la Madrague|44210||w8|150|m
 Camping le Port Chéri|cp|3||Rue du Petit Bois|44210||x1|1q4|m
 Camping les Bleuets|cp|2||8 les bleuets|44210||135|1ay|m
-Maison d'hôtes (nom non renseigné)|mh||||44210||t4|1qm|m
+Maison d'hôtes (nom non renseigné)|mh||||44210||t4|1qm|mo

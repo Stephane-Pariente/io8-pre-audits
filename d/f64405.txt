@@ -1,6 +1,6 @@
 @f64405|43.2|-0.4|fr|Morlaàs
 Hôtel l'Amandier|h|3|20|6 Place de la Hourquie|64160||133|11i
 Hôtel Bourgneuf|h|2|12|3 rue du Bourgneuf, Rue de la bastide|64160||152|12e
-Chez Curon|h|||Place de la Hourquie|64160||13i|11o
-Hôtel de France|h|||Place Sainte-Foy 15|64160||14e|11z
+Chez Curon|h|||Place de la Hourquie|64160||13i|11o|o
+Hôtel de France|h|||Place Sainte-Foy 15|64160||14e|11z|o
 Camping Municipal de Morlaàs|cp|2||Rue de la bastide|64160||15a|12a|m

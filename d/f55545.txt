@@ -7,18 +7,18 @@ Hôtel Orchidées|h|3|40|Rue Robert Schuman, Zone Industrielle De Tavannes|55100
 Hôtel la Cloche d'Or|h|2|12|10 place saint-paul|55100||19b|1f9
 Hôtel de Montaulbain|h|3|10|4 rue de la Vieille Prison|55100||18f|1f3
 Savy Hôtel|h|3|8|2 rue des frères Boulhaut|55100||19c|1fo
-Logis Hôtel Les Orchidées|h|3|40|Rue Robert Schuman|55100||19v|1p0
-Auberge de jeunesse|h||30|Avenue Garibaldi 9|55100||19q|1eu
-Hôtel Saint-Paul|h|2|24|Rue du Général Sarrail 12|55100||19f|1fd
-La Dragée Hôte|mh||5|Rue Jacques Brel 16|55100||17y|1jd
-Chez Thomas et John|mh||3|Les Gros Degrés 10|55100||18c|1ez
-La Maison Mirabeau|mh||3|Avenue de Troyon 15|55100||18i|1hv
-Villa Chantal|mh||2|Avenue du Général Boichut 9|55100||178|1b5
-Chambres d'hôtes des 3 Rois|mh|||Cour des Trois Rois 9|55100||19q|1ip
-hotelF1|h|1||Avenue de Metz 50|55100||159|1jj
-Gîte La Magdeleine|ch||4|Impasse de la Magdeleine|55100||18p|1es|m
-Gîte Le Lousi'Anne|ch|3|2|Impasse de Louisiane 5|55100||14m|1j0|m
-Gîte Le Temple Verdun|ch||2|Rue Victor Schleiter 21|55100||17v|1f9|m
-Gîte Madiba|ch|4|2|Rond-Point du Maréchal de Lattre de Tassigny 1|55100||18t|1gn|m
-Appartement de la Cour des Rois|ch|1||Cour des Trois Rois 1|55100||19m|1ie|m
-Le Fifties|ap|||Rue de la Charronière 9|55100||1a6|1gw|m
+Logis Hôtel Les Orchidées|h|3|40|Rue Robert Schuman|55100||19v|1p0|o
+Auberge de jeunesse|h||30|Avenue Garibaldi 9|55100||19q|1eu|o
+Hôtel Saint-Paul|h|2|24|Rue du Général Sarrail 12|55100||19f|1fd|o
+La Dragée Hôte|mh||5|Rue Jacques Brel 16|55100||17y|1jd|o
+Chez Thomas et John|mh||3|Les Gros Degrés 10|55100||18c|1ez|o
+La Maison Mirabeau|mh||3|Avenue de Troyon 15|55100||18i|1hv|o
+Villa Chantal|mh||2|Avenue du Général Boichut 9|55100||178|1b5|o
+Chambres d'hôtes des 3 Rois|mh|||Cour des Trois Rois 9|55100||19q|1ip|o
+hotelF1|h|1||Avenue de Metz 50|55100||159|1jj|o
+Gîte La Magdeleine|ch||4|Impasse de la Magdeleine|55100||18p|1es|mo
+Gîte Le Lousi'Anne|ch|3|2|Impasse de Louisiane 5|55100||14m|1j0|mo
+Gîte Le Temple Verdun|ch||2|Rue Victor Schleiter 21|55100||17v|1f9|mo
+Gîte Madiba|ch|4|2|Rond-Point du Maréchal de Lattre de Tassigny 1|55100||18t|1gn|mo
+Appartement de la Cour des Rois|ch|1||Cour des Trois Rois 1|55100||19m|1ie|mo
+Le Fifties|ap|||Rue de la Charronière 9|55100||1a6|1gw|mo

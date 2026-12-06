@@ -1,7 +1,7 @@
 @pcapelas|37.7|-25.8|pt|Capelas
-Hotel Solar Do Conde|h|3|||||105|xr
-Vale do Navio Hotel e Apartamentos Turísticos|h|||Rua do Navio 47|9545-140||101|z9
-Vila Rosário|mh|||Rua do Rosário 32|9545-142||10b|wz
-Whalesbay Apartments|h|||Canada do Terreiro|9545-520||10j|11p
-Blue House Azores|ch||||||13b|up|m
-Vila Emigrante|ch||||||11n|su|m
+Hotel Solar Do Conde|h|3|||||105|xr|o
+Vale do Navio Hotel e Apartamentos Turísticos|h|||Rua do Navio 47|9545-140||101|z9|o
+Vila Rosário|mh|||Rua do Rosário 32|9545-142||10b|wz|o
+Whalesbay Apartments|h|||Canada do Terreiro|9545-520||10j|11p|o
+Blue House Azores|ch||||||13b|up|mo
+Vila Emigrante|ch||||||11n|su|mo

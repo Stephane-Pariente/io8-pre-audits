@@ -1,7 +1,7 @@
 @f40002|43.4|-0.9|fr|Amou
 Hôtel le Commerce|h|2|13|2 place de la poste|40330||1hh|169
-Chambre d'hôtes Ranch Bignaou|mh||1|Chemin d'Andriou 612|40330||1e3|144
-Au feu de bois|h|||Avenue des Pyrénées 20|40330||1gn|164
-La Cabane de Mourique|ch|||Route de Bonnegarde 387|40330||1g5|19d|m
-Maison Mirailh|ap|||Rue du Mirailh 67|40330||1ht|16d|m
+Chambre d'hôtes Ranch Bignaou|mh||1|Chemin d'Andriou 612|40330||1e3|144|o
+Au feu de bois|h|||Avenue des Pyrénées 20|40330||1gn|164|o
+La Cabane de Mourique|ch|||Route de Bonnegarde 387|40330||1g5|19d|mo
+Maison Mirailh|ap|||Rue du Mirailh 67|40330||1ht|16d|mo
 Prl Domaine de Chabrague|pr|3||240 chemin de Chabrague|40330||1lt|1ep|m

@@ -1,6 +1,6 @@
 @f94002|48.7|2.3|fr|Alfortville
 Hôtel Huatian Chinagora|h|4|187|1 place du Confluent France-Chine|94140||w8|uw
-Hôtel Embarek|h|||Rue de Seine 43|94140||um|w9
-Hôtel Nag-Won|h|||Rue Véron 63|94140||v4|vq
-Résidence de tourisme|h|2|||94140||lo|wl
-Hôtel (nom non renseigné)|h||||94140||v3|wa|m
+Hôtel Embarek|h|||Rue de Seine 43|94140||um|w9|o
+Hôtel Nag-Won|h|||Rue Véron 63|94140||v4|vq|o
+Résidence de tourisme|h|2|||94140||lo|wl|o
+Hôtel (nom non renseigné)|h||||94140||v3|wa|mo

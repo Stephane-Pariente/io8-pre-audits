@@ -14,29 +14,29 @@ Hôtel Coeur des Neiges|h|3|15|64 chemin du Vieux Pont|74170||1hg|1mg
 Hôtel la Féline Blanche|h|3|10|138 rue du Mont Blanc|74170||1hq|1mt
 Hôtel Restaurant la Ferme de Cupelin|h|4|9|198 route du Château|74190|||
 Hôtel les Dômes de Miage|h|1|7|161 Route des contamines|74170||1cb|1p4
-Hôtel Le Prarion|h||||74170||1f9|1y3
-L'Arc en Ciel|mh||||74170||1h8|1kq
-La Chaumiere|h||||74170||1kx|1k0
-La Ferme de Cupelin|h|||198|74170||1gq|1jg
-La Maison du Vernay|mh|||Route de la Mollaz 164|74170||1h2|1nt
-Plan B|h||||74170||1kv|1k9
-Refuge de Porcherey|mh||||74170||13f|1le
-Résidence Le Grand Panorama|h|4||Avenue du Mont d'Arbois 950|74170||1gt|1lw
-Résidence Orfea St Gervais|h|||Rue du Stade|74190||1ls|1js
-Armancette - Les Chalets|ch||||74170||170|1no|m
-Chalet (nom non renseigné)|ch||||74170||15c|1pz|m
-Chalet (nom non renseigné)|ch||||74170||15r|1qc|m
-Chalet de Véroce|ch||||74170||19l|1ny|m
-Chalet le Mont Rosset|ch||||74170||1el|1es|m
-Chez l'Anier|ch||||74170||169|1pv|m
-Hôtel (nom non renseigné)|h|||Route de Tresse 269|74170||14k|1sx|m
-L'assekrem|ch|||Chemin de Porcherey 1059|74170||162|1lh|m
-Le Chalet rigolo|ch||||74170||15v|1qe|m
-Le Covanet|ch||||74170||16w|1pw|m
-Le Nant Blanchet|ch|||Route de Saint-Nicolas de Véroce 3509|74170||17p|1pm|m
-Le Télémark|ch||||74170||15t|1q1|m
-Le Volassay|ch||||74170||16m|1q0|m
-Les Costaz|ch|||1075|74170||19q|1nx|m
-Les Marmites|ch||||74170||15e|1py|m
-Mont Joye|ch||||74170||15z|1q2|m
-Studio Les Tétras by Interhome|ap||||74170||1c9|1h3|m
+Hôtel Le Prarion|h||||74170||1f9|1y3|o
+L'Arc en Ciel|mh||||74170||1h8|1kq|o
+La Chaumiere|h||||74170||1kx|1k0|o
+La Ferme de Cupelin|h|||198|74170||1gq|1jg|o
+La Maison du Vernay|mh|||Route de la Mollaz 164|74170||1h2|1nt|o
+Plan B|h||||74170||1kv|1k9|o
+Refuge de Porcherey|mh||||74170||13f|1le|o
+Résidence Le Grand Panorama|h|4||Avenue du Mont d'Arbois 950|74170||1gt|1lw|o
+Résidence Orfea St Gervais|h|||Rue du Stade|74190||1ls|1js|o
+Armancette - Les Chalets|ch||||74170||170|1no|mo
+Chalet (nom non renseigné)|ch||||74170||15c|1pz|mo
+Chalet (nom non renseigné)|ch||||74170||15r|1qc|mo
+Chalet de Véroce|ch||||74170||19l|1ny|mo
+Chalet le Mont Rosset|ch||||74170||1el|1es|mo
+Chez l'Anier|ch||||74170||169|1pv|mo
+Hôtel (nom non renseigné)|h|||Route de Tresse 269|74170||14k|1sx|mo
+L'assekrem|ch|||Chemin de Porcherey 1059|74170||162|1lh|mo
+Le Chalet rigolo|ch||||74170||15v|1qe|mo
+Le Covanet|ch||||74170||16w|1pw|mo
+Le Nant Blanchet|ch|||Route de Saint-Nicolas de Véroce 3509|74170||17p|1pm|mo
+Le Télémark|ch||||74170||15t|1q1|mo
+Le Volassay|ch||||74170||16m|1q0|mo
+Les Costaz|ch|||1075|74170||19q|1nx|mo
+Les Marmites|ch||||74170||15e|1py|mo
+Mont Joye|ch||||74170||15z|1q2|mo
+Studio Les Tétras by Interhome|ap||||74170||1c9|1h3|mo

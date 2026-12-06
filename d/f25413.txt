@@ -1,9 +1,9 @@
 @f25413|46.5|6.0|fr|Mouthe
-La Chaumière|mh||3||25240||1lq|1gt
-Chalet De la Source|mh||||25240||1lh|1m1
-Chez Liadet|mh||||25240||1ea|1fs
-Gîte Etape La Randonnée|ah||||25240||1n8|1i0
-Clarines|ch||||25240||1no|1gd|m
-La Loge|ch||||25240||1e5|1g1|m
-Le Toupin|ch||||25240||1e6|1g7|m
-Les Édelweiss|ch||||25240||1e6|1g4|m
+La Chaumière|mh||3||25240||1lq|1gt|o
+Chalet De la Source|mh||||25240||1lh|1m1|o
+Chez Liadet|mh||||25240||1ea|1fs|o
+Gîte Etape La Randonnée|ah||||25240||1n8|1i0|o
+Clarines|ch||||25240||1no|1gd|mo
+La Loge|ch||||25240||1e5|1g1|mo
+Le Toupin|ch||||25240||1e6|1g7|mo
+Les Édelweiss|ch||||25240||1e6|1g4|mo

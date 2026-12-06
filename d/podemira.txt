@@ -62,7 +62,7 @@ Vida Pura Portugal|cc||6|Lugar Moinho das Canas|7630-592|São Teotónio|x8|16q
 Barradinha de Algoceira|cc||5|Barradinha de Algoceira-São Salvador E Santa Maria|7630-013|São Salvador E Santa Maria|2ch|1p4
 Herdade da Amieira|ag||5|Caixa postal 6869 - Monte Sobreiro|7630-572|São Teotónio|1r3|1zz
 Herdade do Almarjão|ag||5|Herdade do Almarjão - Monte|7630-303|Colos|3lj|30y
-Lua Nua - Boutique Hotel|mh||5|Seladas de Cima|7630-578||1b2|1w4
+Lua Nua - Boutique Hotel|mh||5|Seladas de Cima|7630-578||1b2|1w4|o
 Monte Novo da Cruz|cc||5|Monte Novo da Cruz-Pederneiras Caixa Postal 5227C|7630-587|São Teotónio|1ix|1f3
 Monte West Coast|ag||5|Moinho da Aboboreira s/n São Miguel|7630-592|São Teotónio|yh|15g
 Monte de Torquines|cc||5|Torquines de Cima|7665-814|Sabóia|12n|32k
@@ -88,72 +88,72 @@ TER Monte do Grude|cc||3|TER Monte do Grude, Choca dos Vales|7630-590|São Teot�
 Alquimia|cc||2|Rua de Odemira, 56|7630-476|São Luís|367|1sp
 Cerro da Vinha|cc||2|Brejo Redondo, Brejão|7630-569|São Teotónio|19s|11i
 Figueirinha Ecoturismo|cc||2|Herdade da Figueirinha dos Condados|7630-384|Relíquias|3ao|2nl
-A Casinha da Tita|h|||Rua Sol Nascente 124|||1qx|vy
-Alentejo Surf Camp|ah|||Foros do Freixial|7645-012||3el|10k
-Almograve Beach Hostel|ah|||Rua do Brejo Longo 8|7630-017||2q9|t1
-Alojamento Local Boavistense|ah||||||257|1sy
-Alojamento Sudoeste|h||||||1qm|vr
-Aul Alentejo|mh|||Rua Almada Negreiros 30|7645-231||3b2|xm
-Azul|ah|||Rua Nossa Senhora do Mar 12|7630-786||1qz|vg
-Azula|mh||||||3f0|283
-Breathe In|mh|||Rua Nossa Senhora do Mar 62|||1r2|wb
-Casa Custódia|mh|||Rua de Nossa Senhora do Mar 2|7630-786||1qy|vp
-Casa Da Vila|mh|||Rua Sarmento Beires 17|||39w|ww
-Casa Viva|mh|||Largo Brito Pais|7630-133||2ax|1zd
-Casa da Ceiceira|mh||||||1de|w4
-Casa da Dina|mh||||||26n|1e3
-Casa da Praia|ah|||Avenida do Mar 19|7630-785||1qn|vu
-Casa da Umbria|mh|||Travessa da Umbria 1|7630-182||2a8|1zr
-Casazul|mh||||||3ei|10a
-Hakuna Matata Hostel|ah|||Rua Doutor Jaures|||1q4|vo
-Herdade Amália Rodrigues|mh||||7630-569||1eg|to
-Hike & Surf Lodge|ah||||||3aa|x0
-Hostel Nature|ah|||Rua 25 de Abril 9|||1qi|vq
-Hotel Casa-Amarela|h|||Rua don Luís de Castro e Almeida 5|7645-317||3an|wx
-I Ka Hale|mh||||||3vd|12n
-MUTE Hostel Milfontes|ah|||Rua dos Carris 9|7645-242||39w|x7
-Mil Reis|mh||||||39t|wu
-Moinho da Asneira|h||||||3bo|14j
-Monte Papa Léguas|h||||||1rr|12h
-Monte do Zeca|mh||||||276|xx
-Monte dos Pinheiros|mh||||7630-578||19y|1ty
-Nomad Guest House|mh|||Rua de São Sebastião 24|||3ab|x0
-Ondazul|mh||||||1qr|w1
-Orada Velha|h||||||1rj|1o1
-Pirata Hostel Milfontes|ah||||7645-011||3ax|w0
-Pousada de Juventude de Almograve|ah||||||2q7|u2
-Quinta do Barranco da Estrada|mh||||||1si|3j2
-Raminhos Guest House|mh||||||3b4|x9
-Residencial Idalio|h|||Rua Engenheiro Arantes de Oliveira|||2b0|1zo
-Residencial Rita|h|||Estrada da Circunvalação|7630-130||2b3|1z8
-Rosa dos Ventos|mh||||||1qx|vi
-Rufúgio do Almograve|mh|||Rua do Carriço 5|||2q1|tg
-Sol Dourado|mh||||||1qp|vp
-Sunset Beach House|mh||||||1qd|vm
-Tamera Guest House|mh||||||38m|2xz
-A Casinha da Avó|ap||||||1q1|vl|m
-Al Mar Guesthouse|ap||||||380|1tc|m
-Apartamentos A Canga|ap|||Estrada do Canal lote 7|7645-247||3at|vx|m
-Apartamentos Vila Nova|ap|||Rua Custódio Brás Pacheco 57|7645-281||3as|xr|m
-Appartement touristique (nom non renseigné)|ap||||||1ci|2ua|m
-Appartement touristique (nom non renseigné)|ap||||||2cd|1lg|m
-Appartement touristique (nom non renseigné)|ap|3|||7630-908||1ad|1as|m
-Areias de Milfontes|ch||||||3a6|w3|m
-Atlantico|ap||||||39x|vv|m
+A Casinha da Tita|h|||Rua Sol Nascente 124|||1qx|vy|o
+Alentejo Surf Camp|ah|||Foros do Freixial|7645-012||3el|10k|o
+Almograve Beach Hostel|ah|||Rua do Brejo Longo 8|7630-017||2q9|t1|o
+Alojamento Local Boavistense|ah||||||257|1sy|o
+Alojamento Sudoeste|h||||||1qm|vr|o
+Aul Alentejo|mh|||Rua Almada Negreiros 30|7645-231||3b2|xm|o
+Azul|ah|||Rua Nossa Senhora do Mar 12|7630-786||1qz|vg|o
+Azula|mh||||||3f0|283|o
+Breathe In|mh|||Rua Nossa Senhora do Mar 62|||1r2|wb|o
+Casa Custódia|mh|||Rua de Nossa Senhora do Mar 2|7630-786||1qy|vp|o
+Casa Da Vila|mh|||Rua Sarmento Beires 17|||39w|ww|o
+Casa Viva|mh|||Largo Brito Pais|7630-133||2ax|1zd|o
+Casa da Ceiceira|mh||||||1de|w4|o
+Casa da Dina|mh||||||26n|1e3|o
+Casa da Praia|ah|||Avenida do Mar 19|7630-785||1qn|vu|o
+Casa da Umbria|mh|||Travessa da Umbria 1|7630-182||2a8|1zr|o
+Casazul|mh||||||3ei|10a|o
+Hakuna Matata Hostel|ah|||Rua Doutor Jaures|||1q4|vo|o
+Herdade Amália Rodrigues|mh||||7630-569||1eg|to|o
+Hike & Surf Lodge|ah||||||3aa|x0|o
+Hostel Nature|ah|||Rua 25 de Abril 9|||1qi|vq|o
+Hotel Casa-Amarela|h|||Rua don Luís de Castro e Almeida 5|7645-317||3an|wx|o
+I Ka Hale|mh||||||3vd|12n|o
+MUTE Hostel Milfontes|ah|||Rua dos Carris 9|7645-242||39w|x7|o
+Mil Reis|mh||||||39t|wu|o
+Moinho da Asneira|h||||||3bo|14j|o
+Monte Papa Léguas|h||||||1rr|12h|o
+Monte do Zeca|mh||||||276|xx|o
+Monte dos Pinheiros|mh||||7630-578||19y|1ty|o
+Nomad Guest House|mh|||Rua de São Sebastião 24|||3ab|x0|o
+Ondazul|mh||||||1qr|w1|o
+Orada Velha|h||||||1rj|1o1|o
+Pirata Hostel Milfontes|ah||||7645-011||3ax|w0|o
+Pousada de Juventude de Almograve|ah||||||2q7|u2|o
+Quinta do Barranco da Estrada|mh||||||1si|3j2|o
+Raminhos Guest House|mh||||||3b4|x9|o
+Residencial Idalio|h|||Rua Engenheiro Arantes de Oliveira|||2b0|1zo|o
+Residencial Rita|h|||Estrada da Circunvalação|7630-130||2b3|1z8|o
+Rosa dos Ventos|mh||||||1qx|vi|o
+Rufúgio do Almograve|mh|||Rua do Carriço 5|||2q1|tg|o
+Sol Dourado|mh||||||1qp|vp|o
+Sunset Beach House|mh||||||1qd|vm|o
+Tamera Guest House|mh||||||38m|2xz|o
+A Casinha da Avó|ap||||||1q1|vl|mo
+Al Mar Guesthouse|ap||||||380|1tc|mo
+Apartamentos A Canga|ap|||Estrada do Canal lote 7|7645-247||3at|vx|mo
+Apartamentos Vila Nova|ap|||Rua Custódio Brás Pacheco 57|7645-281||3as|xr|mo
+Appartement touristique (nom non renseigné)|ap||||||1ci|2ua|mo
+Appartement touristique (nom non renseigné)|ap||||||2cd|1lg|mo
+Appartement touristique (nom non renseigné)|ap|3|||7630-908||1ad|1as|mo
+Areias de Milfontes|ch||||||3a6|w3|mo
+Atlantico|ap||||||39x|vv|mo
 Camping Milfontes|cp|3||Estrada das Pousadas S/N|7645-300|Vila Nova De Milfontes|3bz|ww|m
 Camping Villla Park Zambujeira|cp|3||Camping Villa Park Zambujeira|7630-740|São Teotónio|1qb|yc|m
-Casa Augusta|ap|||Rua do Poço Novo 5|||3a8|w2|m
-Chalet (nom non renseigné)|ch||||||2nk|1jp|m
-Chalet (nom non renseigné)|ch||||||1o8|3rn|m
-Espargal|ch||||||2cv|1we|m
-Hôtel (nom non renseigné)|h||||7630-435||38r|18b|m
-Maison d'hôtes (nom non renseigné)|mh|||Rua Sao Sebastiao 24|7645-314||3ah|wl|m
-Maison d'hôtes (nom non renseigné)|mh||||||253|1jd|m
-Maison d'hôtes (nom non renseigné)|mh||||||21g|y9|m
+Casa Augusta|ap|||Rua do Poço Novo 5|||3a8|w2|mo
+Chalet (nom non renseigné)|ch||||||2nk|1jp|mo
+Chalet (nom non renseigné)|ch||||||1o8|3rn|mo
+Espargal|ch||||||2cv|1we|mo
+Hôtel (nom non renseigné)|h||||7630-435||38r|18b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rua Sao Sebastiao 24|7645-314||3ah|wl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||253|1jd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21g|y9|mo
 Monte Carvalhal da Rocha|cp|4||Monte Carvalhal da Rocha|7630-569|São Teotónio|1i7|vi|m
-Monte da Bela Vista|ch||||||1ar|1c8|m
+Monte da Bela Vista|ch||||||1ar|1c8|mo
 Parque de Campismo Campiférias|cp|||Parque de Campismo Campiferias|7645-213|Vila Nova De Milfontes|3bf|w8|m
 Parque de Campismo São Miguel|cp|4||Parque de Campismo Sao Miguel, Sao Miguel|7630-592|São Teotónio|126|14o|m
 Parque de Campismo e Caravanismo Orbitur Sitava Milfontes|cp|4||Brejo da Zimbreira - Vila Nova de Milfontes|7645-017|Vila Nova De Milfontes|3ow|uy|m
-Quintal Alentejano|ap||||||26o|1fw|m
-holiday studio ‘Monte dos Quarteirões’|ch||||||12r|163|m
+Quintal Alentejano|ap||||||26o|1fw|mo
+holiday studio ‘Monte dos Quarteirões’|ch||||||12r|163|mo

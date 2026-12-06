@@ -1,5 +1,5 @@
 @f68383|48.0|7.2|fr|Zellenberg
 Hôtel Restaurant au Riesling|h|3|36|5 route du vin|68340||1br|xs
 Hôtel le Schlossberg|h|3|9|59 A rue de la Fontaine|68340||1ao|x2
-Chambre d'Hôtes Au nid de cigogne|mh||||68340||1av|xe
-Gite de France|ch||||68340||1ai|x2|m
+Chambre d'Hôtes Au nid de cigogne|mh||||68340||1av|xe|o
+Gite de France|ch||||68340||1ai|x2|mo

@@ -1,7 +1,7 @@
 @f17347|45.8|-0.7|fr|Saint-Jean-d'Angély
 Hôtel Restaurant de la Place|h|2|10|45 rue rose|17400||144|1ee
-Le Relais d'Angély|mh||3|Place du Petit Champ 3|17400||14e|1dk
-L'orangerie du Général|mh|||Rue des Bouchers 42|17400||136|1dx
-Le Hangar|mh||||17400||13a|1ey
+Le Relais d'Angély|mh||3|Place du Petit Champ 3|17400||14e|1dk|o
+L'orangerie du Général|mh|||Rue des Bouchers 42|17400||136|1dx|o
+Le Hangar|mh||||17400||13a|1ey|o
 Camping Val de Boutonne|cp|3||56 quai de bernouët|17400||15d|19d|m
-Villa Sans Gêne|ch||||17400||13m|1eg|m
+Villa Sans Gêne|ch||||17400||13m|1eg|mo

@@ -1,6 +1,6 @@
 @f66210|42.5|2.6|fr|Thuir
 Hôtel Cortie|h|2|12|3 rue Jean-Jacques Rousseau|66300||113|17f
-Casa 9 Mas Petit|h||||66300||12o|z9
-Domaine de la Fauvelle|h|||Avenue Fauvelle 60|66300||109|13v
-Chateau Lauriga|ap|||Route du Soler|66300||166|1io|m
-Domaine de Montcalm|ap||||66300||16n|15a|m
+Casa 9 Mas Petit|h||||66300||12o|z9|o
+Domaine de la Fauvelle|h|||Avenue Fauvelle 60|66300||109|13v|o
+Chateau Lauriga|ap|||Route du Soler|66300||166|1io|mo
+Domaine de Montcalm|ap||||66300||16n|15a|mo

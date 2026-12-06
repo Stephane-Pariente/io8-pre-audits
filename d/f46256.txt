@@ -1,8 +1,8 @@
 @f46256|44.3|1.5|fr|Saint-Cirq-Lapopie
-Auberge du Sombral|h||8|Place Sombral|46330||19p|1aw
-Gîte d'étape communal de la Fourdonne|mh||5||46330||19o|1b1
-A La Source|mh||||46330||1bo|16h
-Maison Lapopie|mh||||46330||19n|1bc
+Auberge du Sombral|h||8|Place Sombral|46330||19p|1aw|o
+Gîte d'étape communal de la Fourdonne|mh||5||46330||19o|1b1|o
+A La Source|mh||||46330||1bo|16h|o
+Maison Lapopie|mh||||46330||19n|1bc|o
 Camping de la Plage|cp|4||Porte roques|46330||1ar|1ef|m
 Camping de la Truffière|cp|3||Lieu dit Pradines|46330||159|1c2|m
-Le Gîte du Tourneur|ch||||46330||19p|1bu|m
+Le Gîte du Tourneur|ch||||46330||19p|1bu|mo

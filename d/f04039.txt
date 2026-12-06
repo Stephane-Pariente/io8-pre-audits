@@ -3,16 +3,16 @@ Nouvel Hôtel du Commerce|h|3|31|Place Marcel Sauvaire|04120||14p|vf
 Hôtel du Levant|h|2|26|5 place Marcel Sauvaire|04120||14q|ve
 Hôtel Ma Petite Auberge|h|2|15|8 Boulevard de la République|04120||14k|v9
 Hôtel du Roc|h|2|10|3 place de l'Eglise|04120||14q|vj
-Auberge Bon Accueil|h|||Place Marcel-Sauvaire 5|04120||14q|ve
-BNB Castellane|mh|||La Cébière 23|04120||16o|uc
-Destination Ailleurs|mh|||Quartier Latinaud Eoulx|04120||ti|14v
-Gîte de la Baume|mh||||04120||1h7|s2
-Gîte les Framboiseilles|mh||||04120||13g|11w
-La Forge|h|||Rue du Lieutenant Blondeau 3|04120||14r|vo
-La Meisoun|mh|||Rue de l'Architecte Féraud 1|04120||14s|vd
-Le Verdon|h||||04120||14h|vk
-Les Canyons du Verdon|h||||04120||15g|u7
-Mas Du Verdon|mh|||Quartier d'Angles|04120||14b|zt
+Auberge Bon Accueil|h|||Place Marcel-Sauvaire 5|04120||14q|ve|o
+BNB Castellane|mh|||La Cébière 23|04120||16o|uc|o
+Destination Ailleurs|mh|||Quartier Latinaud Eoulx|04120||ti|14v|o
+Gîte de la Baume|mh||||04120||1h7|s2|o
+Gîte les Framboiseilles|mh||||04120||13g|11w|o
+La Forge|h|||Rue du Lieutenant Blondeau 3|04120||14r|vo|o
+La Meisoun|mh|||Rue de l'Architecte Féraud 1|04120||14s|vd|o
+Le Verdon|h||||04120||14h|vk|o
+Les Canyons du Verdon|h||||04120||15g|u7|o
+Mas Du Verdon|mh|||Quartier d'Angles|04120||14b|zt|o
 Camping Calme et Nature|cp|3||Hameau de la Colle|04120||12g|p8|m
 Camping Castillon de Provence|cp|3||La Grande Terre|04120||1gk|v0|m
 Camping Domaine du Verdon|cp|5||Départementale 952|04120||||m
@@ -25,5 +25,5 @@ Camping la Ferme de Castellane|cp|3||Quartier La Lagne|04120||13n|129|m
 Camping le Domaine Chasteuil-Provence|cp|3||Route des Gorges du Verdon|04120||132|p7|m
 Camping les Lavandes|cp|2||Route des Gorges du Verdon|04120||132|p7|m
 Camping les Sirènes|cp|1||Col des Lèques|04120||||m
-Les studios de la Lagne|ap||||04120||13a|134|m
-Petra Castellana|ch||||04120||131|12d|m
+Les studios de la Lagne|ap||||04120||13a|134|mo
+Petra Castellana|ch||||04120||131|12d|mo

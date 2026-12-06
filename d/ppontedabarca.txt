@@ -61,12 +61,12 @@ Germil House|cc||1|Rua do Agrinho|4980-330|União Das Freguesias De Entre Ambos-
 Kika House|cc||1|Lugar de Parada do Lindoso|4980-453|Lindoso|214|2y9
 Kiko House|cc||1|Parada - Lindoso|4980-453|Lindoso|216|2y9
 Lugar da Mota|cc||1|Rua da Mota 334|4980-234|União Das Freguesias De Crasto, Ruivos E Grovelas|1e2|1c7
-Casa das Estrelas|mh||||||1lj|1fr
-Hospedaria Adorável Fortuna|h||||||1mn|1xa
-Magalhães Hostel|ah||||||1la|1f2
-Péd'Rios|mh|||Rua Principal 116|||1fc|2km
-Residencial San Fernando|ah||||||1ka|1fg
-Casa do Charco|ap||||||20n|2xu|m
-Moinho das Cavadas|ch||||||1ix|1f2|m
+Casa das Estrelas|mh||||||1lj|1fr|o
+Hospedaria Adorável Fortuna|h||||||1mn|1xa|o
+Magalhães Hostel|ah||||||1la|1f2|o
+Péd'Rios|mh|||Rua Principal 116|||1fc|2km|o
+Residencial San Fernando|ah||||||1ka|1fg|o
+Casa do Charco|ap||||||20n|2xu|mo
+Moinho das Cavadas|ch||||||1ix|1f2|mo
 Na-Be|cp|||Rua de Souto 150|4980-258|União Das Freguesias De Crasto, Ruivos E Grovelas|1c2|189|m
 Parque de Campismo de Entre Ambos-os-Rios|cp|||Lugar da Igreja|4980-312|União Das Freguesias De Entre Ambos-Os-Rios, Ermida E Germil|1qe|26c|m

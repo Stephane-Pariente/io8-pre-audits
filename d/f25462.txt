@@ -5,9 +5,9 @@ Hôtel ibis Budget Pontarlier|h|2|49|29 rue Denis Papin|25300||uo|11q
 Hôtel Campanile Pontarlier|h|3|46|4 rue Donnet Zedel|25300||u2|10y
 Auberge Hi Pontarlier|ac||23|21, rue Marpaud|25300||sl|16k
 Hôtel Saint-Pierre|h|3|15|3 place saint-pierre|25300||ta|15y
-Chambre d'hôtes Anne et Pierre Jouille|mh||||25300||sr|17z
-Gîte La Cahute|mh||||25300||rx|14j
-La Maison d’à Côté|mh||||25300||sm|17p
-Ô Rives du Doubs|ap||2||25300||vp|14m|m
+Chambre d'hôtes Anne et Pierre Jouille|mh||||25300||sr|17z|o
+Gîte La Cahute|mh||||25300||rx|14j|o
+La Maison d’à Côté|mh||||25300||sm|17p|o
+Ô Rives du Doubs|ap||2||25300||vp|14m|mo
 Camping le Larmont|cp|3||7 rue Edwige Feuillère|25300||ry|1cj|m
-Lynx|ap||||25300||uu|18i|m
+Lynx|ap||||25300||uu|18i|mo

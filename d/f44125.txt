@@ -1,9 +1,9 @@
 @f44125|47.2|-2.7|fr|Piriac-sur-Mer
 Hôtel de la Poste|h|2|11|26 rue de la plage|44420||1du|16k
-Hôtel Ker Lehn|h|||Place du Lehn 2|44420||1e3|162
-Hôtel du Port de Piriac|h||||44420||1e8|16x
-Mon Calme Apart' Hotel|h||||44420||1c3|16f
-Stravo Spiti|ap||3|Route de Méliniac 5ter|44420||1ae|1lw|m
+Hôtel Ker Lehn|h|||Place du Lehn 2|44420||1e3|162|o
+Hôtel du Port de Piriac|h||||44420||1e8|16x|o
+Mon Calme Apart' Hotel|h||||44420||1c3|16f|o
+Stravo Spiti|ap||3|Route de Méliniac 5ter|44420||1ae|1lw|mo
 Camping Armor Héol|cp|5||Le Polohan|44420||1ba|150|m
 Camping Bontempo Village Bretagne|cp|4||247 route de Mesquer|44420||1dl|1ay|m
 Camping Naturiste le Clos Marot|cp|2||Route du Marault|44420||1cw|1i6|m

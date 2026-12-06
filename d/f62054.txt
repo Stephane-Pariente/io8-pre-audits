@@ -1,11 +1,11 @@
 @f62054|50.7|1.5|fr|Audinghen
 Hôtel l'Entre-mers|h|2|9|200 route du musée|62179||14j|t6
 Hôtel l'Asterie|h|2|6|98 grand place|62179|||
-Hôtel - Restaurant L’Astérie|h|||Grande place 98|62179||167|vb
-Le Hamel gite|mh||||62179||17e|zh
-Pavillon Bel Air|mh||||62179||19u|oz
+Hôtel - Restaurant L’Astérie|h|||Grande place 98|62179||167|vb|o
+Le Hamel gite|mh||||62179||17e|zh|o
+Pavillon Bel Air|mh||||62179||19u|oz|o
 Camping Municipal du Musée|cp|2||Route du Musée|62179||144|s5|m
-La Clef des Champs|ap|||Rue Principale 6|62179||16p|vk|m
-Les Migrateurs|ch|||Route du Cap 760|62179||19j|p6|m
-Les gites de Warincthun|ch||||62179||15n|12f|m
-Maison d'hôtes (nom non renseigné)|mh|||40|62179||171|ph|m
+La Clef des Champs|ap|||Rue Principale 6|62179||16p|vk|mo
+Les Migrateurs|ch|||Route du Cap 760|62179||19j|p6|mo
+Les gites de Warincthun|ch||||62179||15n|12f|mo
+Maison d'hôtes (nom non renseigné)|mh|||40|62179||171|ph|mo

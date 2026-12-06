@@ -1,6 +1,6 @@
 @f17075|45.8|-1.0|fr|Cabariot
-La Clé du Puy|mh||2|Rue Hugues de Taulnay 20|17430||10h|118
-Le Chalet|h||||17430||z6|143
-Gîte Marjolaine|ch||||17430||154|17p|m
-Gîte à Babord|ch||||17430||wm|149|m
-Le Clos du Vignaud|ch||||17430||yi|14p|m
+La Clé du Puy|mh||2|Rue Hugues de Taulnay 20|17430||10h|118|o
+Le Chalet|h||||17430||z6|143|o
+Gîte Marjolaine|ch||||17430||154|17p|mo
+Gîte à Babord|ch||||17430||wm|149|mo
+Le Clos du Vignaud|ch||||17430||yi|14p|mo

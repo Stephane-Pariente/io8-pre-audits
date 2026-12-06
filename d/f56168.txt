@@ -1,20 +1,20 @@
 @f56168|47.4|-3.3|fr|Plouharnel
 Hôtel Carnac Lodge|h|3|20|Kerhueno|56340||1gu|1j5
 Hôtel l'Hippocampe|h|3|20|Route de Carnac|56340||1ib|1hx
-Eliane Dreano|mh|||Rue de la baie 2|56340||1ip|1g5
-Gîte du Téno Bras|mh||||56340||1ig|1gz
-Hôtel des Voyageurs|h|||Rue de la Gare 43|56340||1kl|1eg
-L'Auberge des Dunes|ah||||56340||191|19j
-La Villa Mane Lann|h||||56340||1g6|1l4
+Eliane Dreano|mh|||Rue de la baie 2|56340||1ip|1g5|o
+Gîte du Téno Bras|mh||||56340||1ig|1gz|o
+Hôtel des Voyageurs|h|||Rue de la Gare 43|56340||1kl|1eg|o
+L'Auberge des Dunes|ah||||56340||191|19j|o
+La Villa Mane Lann|h||||56340||1g6|1l4|o
 Camping Municipal les Sables Blancs|cp|2||Route de Quiberon|56340||1it|1ce|m
 Camping de Kersily|cp|4||Lieu-dit Sainte Barbe|56340||1l3|1b9|m
 Camping de Loperhet|cp|3||Loperhet|56340||1mh|1c9|m
 Camping les Bruyères de Carnac|cp|4||Lieu-Dit Kerogile|56340||||m
 Camping les Goelands|cp|2||LIEU-DIT KERBACHIQUE|56340||1ho|1kj|m
-Chalet (nom non renseigné)|ch||||56340||1lo|19o|m
-Chalet (nom non renseigné)|ch||||56340||1p0|1j3|m
-Gîte Anne-Marie & Michel|ch||||56340||1o4|1k7|m
-La Maison Porh En Iliz|ch||||56340||1i9|1ev|m
-Le grain de swell|ch||||56340||1iy|1e6|m
-Maison d'hôtes (nom non renseigné)|mh||||56340||1k9|1e9|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue Ty Derias 21|56340||1ir|1fo|m
+Chalet (nom non renseigné)|ch||||56340||1lo|19o|mo
+Chalet (nom non renseigné)|ch||||56340||1p0|1j3|mo
+Gîte Anne-Marie & Michel|ch||||56340||1o4|1k7|mo
+La Maison Porh En Iliz|ch||||56340||1i9|1ev|mo
+Le grain de swell|ch||||56340||1iy|1e6|mo
+Maison d'hôtes (nom non renseigné)|mh||||56340||1k9|1e9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue Ty Derias 21|56340||1ir|1fo|mo

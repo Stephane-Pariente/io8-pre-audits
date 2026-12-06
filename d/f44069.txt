@@ -3,17 +3,17 @@ Hôtel Éco Nuit|h|3|70|1 rue du Milan Noir|44350||12d|1d9
 Best Western Hôtel de la Cité|h|3|60|2 place Dolgellau|44350||yy|1ew
 Hôtel des Quatre Saisons|h|2|16|12 boulevard de l'Abreuvoir|44350||103|1b9
 Hôtel des Remp'arts|h|2|8|14 Boulevard du nord|44350||zn|1c3
-Eurocéan|h|2||Place de Kerhillier 7|44350||z9|1ff
-La Guérandière|mh||||44350||zx|1bd
-La Maison Bizienne|mh||||44350||zd|1a4
-Le P'tit Bouz|mh|||Route de la Gruche 2|44350||1ag|1o9
-Le Roc Maria|h||||44350||zf|1bf
-Le petit Château|h|||Rue de la Courte Baille 18|44350||qj|1a0
-Les Copains d'Amour|h||||44350||zm|1c3
-Les Sœurs Grises|mh||||44350||zr|1bh
+Eurocéan|h|2||Place de Kerhillier 7|44350||z9|1ff|o
+La Guérandière|mh||||44350||zx|1bd|o
+La Maison Bizienne|mh||||44350||zd|1a4|o
+Le P'tit Bouz|mh|||Route de la Gruche 2|44350||1ag|1o9|o
+Le Roc Maria|h||||44350||zf|1bf|o
+Le petit Château|h|||Rue de la Courte Baille 18|44350||qj|1a0|o
+Les Copains d'Amour|h||||44350||zm|1c3|o
+Les Sœurs Grises|mh||||44350||zr|1bh|o
 Camping de l'Etang du Pays Blanc|cp|4||47 rue des chênes|44350||14t|1zf|m
 Camping la Fontaine|cp|3||Route de Saint Molf|44350||16w|1ak|m
 Camping le Domaine de Bréhadour|cp|4||Route de Bréhadour|44350||13s|1fd|m
 Camping le Domaine de Lévéno|cp|4||Route de Sandun|44350||1b2|1qk|m
 Camping le Panorama|cp|3||41 route de la Turballe|44350||12v|zf|m
-Chalet (nom non renseigné)|ch||||44350||z0|1az|m
+Chalet (nom non renseigné)|ch||||44350||z0|1az|mo

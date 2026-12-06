@@ -2,8 +2,8 @@
 Hotel Chamois d'Or|h|3|29|HAMEAU DE CASTERINO|06430||1hw|ug
 Hôtel le Prieuré|h|2|27|Rue jean médecin|06430||1go|1i1
 Auberge Val Castérino|h|2|10|Hameau de Castérino|06430||1hw|ug
-Auberge Sainte-Marie-Madeleine|mh||||06430||1jg|td
-Chamois d'Or|h||||06430||1is|to
-Gîte Les Carlines|mh||||06430||1ep|1hg
-Hôtel du Centre|h|2||Place de la République 12|06430||1g3|1hr
-Le Prieuré|h||||06430||180|1fw
+Auberge Sainte-Marie-Madeleine|mh||||06430||1jg|td|o
+Chamois d'Or|h||||06430||1is|to|o
+Gîte Les Carlines|mh||||06430||1ep|1hg|o
+Hôtel du Centre|h|2||Place de la République 12|06430||1g3|1hr|o
+Le Prieuré|h||||06430||180|1fw|o

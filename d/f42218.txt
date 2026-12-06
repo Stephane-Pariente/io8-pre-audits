@@ -21,13 +21,13 @@ Hôtel Austria|h|3|30|21 place Massenet|42000||1a9|1dg
 Hôtel le National|h|2|23|3 rue Cugnot|42000||13h|1j2
 Hôtel Continental|h|1|22|10 rue François Gillet|42000||12c|1gw
 Hôtel Quai 33|h|3|16|33 Av. Denfert  Rochereau|42000||13l|1j7
-Maison Forge|h|4|42||42100||xc|1li
-B&B Hôtel|h|2||Rue Marc Charras 17|42100||142|1qc
-Gîte de Grangent|mh||||42230||17b|gq
-La Fortance|mh||||42100||ls|20r
-La Maison Rouge|ah|||Rue Marcel Thibaud 7|42000||14j|1g7
-Pavillon du Lac|mh||||42230||15a|fo
-Splendid Hotel|h||||42000||11n|1fp
-Gîte Les Hauts de Fontmora|ch||||42100||rd|1zw|m
-Le Parc 42|ap||||42100||x4|1o1|m
-Sovalfi|ap||||42000||113|1hg|m
+Maison Forge|h|4|42||42100||xc|1li|o
+B&B Hôtel|h|2||Rue Marc Charras 17|42100||142|1qc|o
+Gîte de Grangent|mh||||42230||17b|gq|o
+La Fortance|mh||||42100||ls|20r|o
+La Maison Rouge|ah|||Rue Marcel Thibaud 7|42000||14j|1g7|o
+Pavillon du Lac|mh||||42230||15a|fo|o
+Splendid Hotel|h||||42000||11n|1fp|o
+Gîte Les Hauts de Fontmora|ch||||42100||rd|1zw|mo
+Le Parc 42|ap||||42100||x4|1o1|mo
+Sovalfi|ap||||42000||113|1hg|mo

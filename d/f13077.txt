@@ -1,6 +1,6 @@
 @f13077|43.3|4.8|fr|Port-de-Bouc
 Hôtel B&B Martigues Port-De-Bouc|h|3|71|Port de Renaissance|13110||t0|1ex
 Hôtel les Aiguades|h|2|59|1 rue Gabriel Péri|13110||t0|1dv
-B&B Hôtel|h|2|||13110||t5|1f6
-La Poste|h|||Rue Gambetta 12|13110||tl|1fh
+B&B Hôtel|h|2|||13110||t5|1f6|o
+La Poste|h|||Rue Gambetta 12|13110||tl|1fh|o
 Camping Bottai|cp|3||Avenue frederic mistral|13110||vl|1ch|m

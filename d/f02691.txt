@@ -7,9 +7,9 @@ Hôtel le Florence|h|3|46|42 rue Emile Zola|02100||14k|1fa
 Hôtel Restaurant Campanile Saint-Quentin|h|3|42|ZAC de la Vallée|02100|||
 Hôtel les Coulisses du Thêatre|h|3|32|8 rue de la comédie|02100||14l|1fr
 Hôtel le Picardy|h|4|24|06 rue Dachery|02100||13k|1hs
-Auberge de jeunesse de Saint-Quentin|ah||||02100||174|1m9
-Campanile|h|||Rue Charles Naudin|02100||172|18g
-Hôtel des Canonniers|h||||02100||149|1fq
-Première Classe|h||||02100||170|18b
+Auberge de jeunesse de Saint-Quentin|ah||||02100||174|1m9|o
+Campanile|h|||Rue Charles Naudin|02100||172|18g|o
+Hôtel des Canonniers|h||||02100||149|1fq|o
+Première Classe|h||||02100||170|18b|o
 Camping Munipal de Saint-Quentin|cp|1||89 Boulevard Jean Bouin|02100||170|1mg|m
-La Filature|ch|||Rue Arthur Gibert 12|02100||14t|1f3|m
+La Filature|ch|||Rue Arthur Gibert 12|02100||14t|1f3|mo

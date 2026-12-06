@@ -3,16 +3,16 @@ Exe Praia Golfe|h|4|133|Rua Seis Edifício Hotel Praia Golfe|4500-357|Espinho|uf
 Monte Lírio Hotel|h|4|44|Rua dos Limites 550 Anta|4500-069|Anta|vx|19l
 Hotel M|h|2|43|Avenida 8 nº 812 e nº 826|4500-207|Espinho|tg|175
 Hotel Apartamento Solverde|ha|4|1|Rua 21, 77|4500-267|Espinho|u0|172
-Watermark Surf House|ah||5|Rua 29 71|4500-207||ta|171
-A&z|mh|||Rua 2 1351|||s7|16r
-Alameda Guest House|mh|||Avenida 8 1110|||ss|175
-Hotel Nova Residencial Espinho|h|||Rua 19 326|||u6|17z
-Hotel The Twenty Two|h||||||u9|18s
-MyCasa - Guest House|mh||||||t7|16w
-Pousada da Juventude Espinho|ah||||||r6|1d5
-Surf House|mh|||Avenida 8 1156|||so|174
-Why Not Guest House|mh|||Avenida 8 1038|4500-207||sz|175
-myHouse - Guest House|mh|||Rua 2 871|||td|16t
-Maison d'hôtes (nom non renseigné)|mh||||||ss|16y|m
-Maison d'hôtes (nom non renseigné)|mh|||Rua 2 635|||tz|16u|m
+Watermark Surf House|ah||5|Rua 29 71|4500-207||ta|171|o
+A&z|mh|||Rua 2 1351|||s7|16r|o
+Alameda Guest House|mh|||Avenida 8 1110|||ss|175|o
+Hotel Nova Residencial Espinho|h|||Rua 19 326|||u6|17z|o
+Hotel The Twenty Two|h||||||u9|18s|o
+MyCasa - Guest House|mh||||||t7|16w|o
+Pousada da Juventude Espinho|ah||||||r6|1d5|o
+Surf House|mh|||Avenida 8 1156|||so|174|o
+Why Not Guest House|mh|||Avenida 8 1038|4500-207||sz|175|o
+myHouse - Guest House|mh|||Rua 2 871|||td|16t|o
+Maison d'hôtes (nom non renseigné)|mh||||||ss|16y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rua 2 635|||tz|16u|mo
 Parque Municipal de Campismo de Espinho|cp|3||Rua Nova da Praia|4500-085|Espinho|vh|19b|m

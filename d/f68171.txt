@@ -1,8 +1,8 @@
 @f68171|47.8|6.8|fr|Kruth
-Auberge de France|h||||68820||yy|1at
-Auberge du Lac|h||||68820||16p|18j
-Ferme Auberge du Felsach|mh|||Lieu dit le Felsach|68470||zg|z1
-Les Arts Verts|mh||||68820||10m|19v
+Auberge de France|h||||68820||yy|1at|o
+Auberge du Lac|h||||68820||16p|18j|o
+Ferme Auberge du Felsach|mh|||Lieu dit le Felsach|68470||zg|z1|o
+Les Arts Verts|mh||||68820||10m|19v|o
 Camping le Schlossberg|cp|3||19 rue du Bourbach|68820||13s|16e|m
-Hôtel (nom non renseigné)|h||||68820||yy|15u|m
-Villa Werschmatt|ap||||68820||x9|14q|m
+Hôtel (nom non renseigné)|h||||68820||yy|15u|mo
+Villa Werschmatt|ap||||68820||x9|14q|mo

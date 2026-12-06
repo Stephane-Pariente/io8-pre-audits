@@ -5,9 +5,9 @@ Hôtel Restaurant l'Estacade|h|3|14|4 QUAI DU LENIGO|44490||1iv|1fg
 Hôtel de l'Ocean|h|4|10|Place du Général de Gaulle|44490||1fc|1fu
 Hôtel le Fort de l'Ocean|h|4|9|LA POINTE DU CROISIC|44490|||
 Hôtel Restaurant au Fin Gourmet|h|2|9|1 place du Pilori|44490||1hu|1gi
-Résidence Orfea Le Croisic|h|||Chemin du Pré du Pas 11|44490||1fx|1id
-Résidence Pierre et Vacances Saint-Goustan|h||||44490||1jt|1d9
-Appartement touristique (nom non renseigné)|ap|||Rue de la Briquerie 1|44490||1jd|1ea|m
+Résidence Orfea Le Croisic|h|||Chemin du Pré du Pas 11|44490||1fx|1id|o
+Résidence Pierre et Vacances Saint-Goustan|h||||44490||1jt|1d9|o
+Appartement touristique (nom non renseigné)|ap|||Rue de la Briquerie 1|44490||1jd|1ea|mo
 Camping de l'Océan|cp|5||Route de la Maison Rouge|44490||1j0|19l|m
 Camping de la Côte Sauvage|cp|3||46 avenue de la Pierre Longue|44490||1go|18q|m
 Camping du Paradis|cp|2||Chemin de Turballo|44490||1in|198|m

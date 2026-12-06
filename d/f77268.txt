@@ -5,7 +5,7 @@ Hôtel Magic Circus Paris II|h|4|396|20 avenue de la Fosse des Pressoirs|77700||
 Hôtel Explorers|h|3|390|50 avenue de la fosse des pressoirs|77700||1cy|tc
 Hôtel Campanile Val de France|h|3|300|10 Avenue De la fosse des pressoirs|77700||1bb|u8
 Hôtel Crowne Plaza Paris Marne la Vallée|h|4|250|40 allée de la Mare Houleuse|77700||177|u1
-Grand Magic Hotel|h||396|Avenue de la Fosse des Pressoirs 20|77703||1bs|u2
-B&B Hôtel Val de France|h|||Avenue de la Fosse des Pressoirs 60|77700||1d6|uj
-Hôtel Adagio Access Marne-la-Vallée Magny Le Hongre|h|||Rue de la Clé des Champs 5|77700||1aj|wb
-Radisson Blu Golf Hotel|h|||Allée de La Mare Houleuse 40|77700||171|u1
+Grand Magic Hotel|h||396|Avenue de la Fosse des Pressoirs 20|77703||1bs|u2|o
+B&B Hôtel Val de France|h|||Avenue de la Fosse des Pressoirs 60|77700||1d6|uj|o
+Hôtel Adagio Access Marne-la-Vallée Magny Le Hongre|h|||Rue de la Clé des Champs 5|77700||1aj|wb|o
+Radisson Blu Golf Hotel|h|||Allée de La Mare Houleuse 40|77700||171|u1|o

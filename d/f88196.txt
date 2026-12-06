@@ -18,34 +18,34 @@ Hôtel le Lido|h|2|14|138 Chemin du Tour du Lac|88400||1aj|12t
 Hôtel les Sapins|h|2|14|6 rue du 152ème Régiment d'Infanterie|88400|||
 Auberge au Bord du Lac|h|2|12|166 chemin du tour du lac|88400||1b3|12i
 Résidence Tilleul Plaza|rt|3|12|1 Rue des Vosges|88400||1ar|1cc
-L'Escapade Géromoise|mh||3|Chemin des Bas Rupts 51|88400||15w|1bx
-Ancienne École du Phény|ah||||88400||15u|128
-Auberge de Grouvelin|h||||88400||13f|1n0
-Auberge de la Poulcière|h|3||Chemin du Bouchot 10|88400||13r|1bd
-Chalet Miel|mh|||Chemin des Ménestrels 137b|88400||1ey|1f7
-Chambre d'Hôtes La Véranda|mh|||58|88400||19p|1d9
-Hôtel Gérard d'Alsace|h|3||14|88400||1aa|1aw
-Hôtel Restaurant Au Gai Relais|h|1|||88400||1dh|1e3
-Hôtel Restaurant Chalet au Bord du lac|h|1||Route d'Épinal 207|88400||1bn|12o
-Hôtel Restaurant au P'tits Boulas|h|1||Place du Tilleul|88400||1at|1cg
-Hôtel Restaurant de la Poste|h|1||Boulevard Kelsch 15|88400||1bs|1cl
-Hôtel de Paris|h|2||Rue François Mitterrand 13|88400||1bi|1c5
-Hôtel la Marmotte|h|2|||88400||1bc|1di
-Le Chalet de Warren|mh|||Rue de la Plage 20|88400||1bx|1a9
-Résidence les Chalets de la Vologne|h|||52|88400||1hg|1fm
-Transhumances|mh|||Route de La Bresse 420|88400||zw|1ax
-La Charbonnière|ch|5|4|1|88400||14v|1a7|m
+L'Escapade Géromoise|mh||3|Chemin des Bas Rupts 51|88400||15w|1bx|o
+Ancienne École du Phény|ah||||88400||15u|128|o
+Auberge de Grouvelin|h||||88400||13f|1n0|o
+Auberge de la Poulcière|h|3||Chemin du Bouchot 10|88400||13r|1bd|o
+Chalet Miel|mh|||Chemin des Ménestrels 137b|88400||1ey|1f7|o
+Chambre d'Hôtes La Véranda|mh|||58|88400||19p|1d9|o
+Hôtel Gérard d'Alsace|h|3||14|88400||1aa|1aw|o
+Hôtel Restaurant Au Gai Relais|h|1|||88400||1dh|1e3|o
+Hôtel Restaurant Chalet au Bord du lac|h|1||Route d'Épinal 207|88400||1bn|12o|o
+Hôtel Restaurant au P'tits Boulas|h|1||Place du Tilleul|88400||1at|1cg|o
+Hôtel Restaurant de la Poste|h|1||Boulevard Kelsch 15|88400||1bs|1cl|o
+Hôtel de Paris|h|2||Rue François Mitterrand 13|88400||1bi|1c5|o
+Hôtel la Marmotte|h|2|||88400||1bc|1di|o
+Le Chalet de Warren|mh|||Rue de la Plage 20|88400||1bx|1a9|o
+Résidence les Chalets de la Vologne|h|||52|88400||1hg|1fm|o
+Transhumances|mh|||Route de La Bresse 420|88400||zw|1ax|o
+La Charbonnière|ch|5|4|1|88400||14v|1a7|mo
 Camping de Ramberchamp|cp|2||21 chemin du tour du lac|88400||19p|16n|m
 Camping les Granges Bas|cp|3||116 Chemin des Granges Bas|88400||1b1|to|m
 Camping les Myrtilles|cp|1||102 Chemin des bas rupts|88400||15k|1bg|m
-Chalet (nom non renseigné)|ch|||Chemin de la Goutte du Chat 4|88400||17z|16g|m
-Chalet (nom non renseigné)|ch||||88400||1eo|1jr|m
-Chalet Atlas|ch|||Chemin de la Rayée 118|88400||187|1ew|m
-Chalet chamois|ch|||Chemin de la Rayée 129|88400||18i|1eu|m
-Chalet des Épinettes|ch|||Chemin des Épinettes 127|88400||1er|1ew|m
-Gîte du Belvédère|ch|||Chemin du Belvédère|88400||1aj|1di|m
-Gîtes & Chalets Pima|ch||||88400||1e3|1eo|m
-Le boro|ch|||52|88400||17g|10f|m
-Les SPAtules|ap|||Chemin des Bas Rupts 53|88400||15u|1bu|m
+Chalet (nom non renseigné)|ch|||Chemin de la Goutte du Chat 4|88400||17z|16g|mo
+Chalet (nom non renseigné)|ch||||88400||1eo|1jr|mo
+Chalet Atlas|ch|||Chemin de la Rayée 118|88400||187|1ew|mo
+Chalet chamois|ch|||Chemin de la Rayée 129|88400||18i|1eu|mo
+Chalet des Épinettes|ch|||Chemin des Épinettes 127|88400||1er|1ew|mo
+Gîte du Belvédère|ch|||Chemin du Belvédère|88400||1aj|1di|mo
+Gîtes & Chalets Pima|ch||||88400||1e3|1eo|mo
+Le boro|ch|||52|88400||17g|10f|mo
+Les SPAtules|ap|||Chemin des Bas Rupts 53|88400||15u|1bu|mo
 Village de Vacances Epaf la Fechenotte|vv|3||84 chemin de la pépinière|88400||1d1|18q|m
 Village de Vacances le Herbau|vv|3||136 chemin de la pépinière|88400||1d8|19z|m

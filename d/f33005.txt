@@ -2,15 +2,15 @@
 Hôtel l'Océane Andernos|h|2|55|Avenue Franck Cazenave|33510||113|1mz
 Hôtel le 25|h|3|25|25 rue Sacchetti|33510||14r|1mg
 L'anderenis Boutique Hôtel|h|4|14|9 boulevard de la Plage|33510||139|1j1
-Centre de Mer PEP|mo||||33510||170|1qb
-Colonie EDF|mo||||33510||15z|1p9
-Hôtel L'Île aux oiseaux|h||||33510||10u|1p6
-Hôtel de la Côte d'Argent|h|||Boulevard de la République 180|33510||134|1kq
-Hôtel résidence Océane|h||||33510||10h|1md
-Villa Teranga|h|||Avenue Thiers 20|33510||137|1kw
+Centre de Mer PEP|mo||||33510||170|1qb|o
+Colonie EDF|mo||||33510||15z|1p9|o
+Hôtel L'Île aux oiseaux|h||||33510||10u|1p6|o
+Hôtel de la Côte d'Argent|h|||Boulevard de la République 180|33510||134|1kq|o
+Hôtel résidence Océane|h||||33510||10h|1md|o
+Villa Teranga|h|||Avenue Thiers 20|33510||137|1kw|o
 Camping Fontaine-Vieille|cp|4||4 boulevard du Colonel Wurtz|33510||z2|1ow|m
 Camping Pleine Forêt|cp|3||173 avenue de Bordeaux|33510||17t|1r2|m
 Camping les Arbousiers|cp|3||134 avenue de Bordeaux|33510||17v|1r9|m
-Chalet (nom non renseigné)|ch||||33510||11x|1l6|m
-Chalet (nom non renseigné)|ch||||33510||12t|1p7|m
-Maison d'hôtes (nom non renseigné)|mh||||33510||11v|1ot|m
+Chalet (nom non renseigné)|ch||||33510||11x|1l6|mo
+Chalet (nom non renseigné)|ch||||33510||12t|1p7|mo
+Maison d'hôtes (nom non renseigné)|mh||||33510||11v|1ot|mo

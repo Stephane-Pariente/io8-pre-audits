@@ -1,7 +1,7 @@
 @f47078|44.1|0.1|fr|Damazan
 The Originals City Hôtel de la Confluence|h|3|48|1 avenue de la Confluence|47160||1h8|1ax
-Inter-Hotel Confluence|h|||Avenue de la Confluence 62|47160||1fv|1b2
-Le Domaine de Balous|mh||||47160||1ee|1c5
-Gîte du Pêcheur|ch|2|||47160||1ee|1lb|m
-Le Clos Joli|ch||||47160||1gr|1cz|m
-Ma Chaumière|ch|3|||47160||1lc|1d0|m
+Inter-Hotel Confluence|h|||Avenue de la Confluence 62|47160||1fv|1b2|o
+Le Domaine de Balous|mh||||47160||1ee|1c5|o
+Gîte du Pêcheur|ch|2|||47160||1ee|1lb|mo
+Le Clos Joli|ch||||47160||1gr|1cz|mo
+Ma Chaumière|ch|3|||47160||1lc|1d0|mo

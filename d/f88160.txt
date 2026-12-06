@@ -6,8 +6,8 @@ Hôtel ibis Epinal Centre|h|3|60|21 QUAI MARECHAL DE CONTADES|88000||1d9|15c
 Best Western Hôtel & Spa la Fayette|h|4|58|3 rue Bazaine|88000||1iu|19r
 Hôtel Kyriad Direct  Épinal|h|2|43|54 route de Jeuxey|88000||1i9|1a8
 Hôtel de la Basilique|h|2|20|5 Rue des Halles|88000||1cl|15w
-Quick Palace Épinal|h|2|32|Allée des Rapailles 20|88000||1f9|1ca
-City Break|ap||||88000||1br|15m|m
-CityBreak|ap||||88000||1cw|13u|m
-Gites de France|ap||||88000||1cl|16c|m
-La Chèvrerie|ap||||88000||1d3|12y|m
+Quick Palace Épinal|h|2|32|Allée des Rapailles 20|88000||1f9|1ca|o
+City Break|ap||||88000||1br|15m|mo
+CityBreak|ap||||88000||1cw|13u|mo
+Gites de France|ap||||88000||1cl|16c|mo
+La Chèvrerie|ap||||88000||1d3|12y|mo

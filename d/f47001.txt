@@ -8,10 +8,10 @@ Hôtel Campanile Agen|h|3|50|ZAC d'Agen Sud|47000|||
 Hôtel Serra|h|4|50|2 AVENUE DU GENERAL DE GAULLE|47000||1k8|v5
 Hôtel Première Classe Agen|h|1|48|Rue Bellile|47000||1f6|w7
 Hôtel Château des Jacobins|h|3|12|1 ter place des Jacobins|47000||1kj|vj
-B&B Hôtel|h||||47000||1fh|w2
-Campanile|h||||47000||1f8|vw
-Hôtel des Iles|h|||25 Rue Baudin|47000||1kr|um
-Logis de France|h|||42 Rue Lamouroux|47000||1jj|vw
-Appartement touristique (nom non renseigné)|ap|||Rue Fumadelles 20|47000||1l5|zl|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue du Duc d'Orléans 207|47000||1m2|u6|m
-Résidence Columba|ap|||Rue Semailles 229|47000||1g1|yr|m
+B&B Hôtel|h||||47000||1fh|w2|o
+Campanile|h||||47000||1f8|vw|o
+Hôtel des Iles|h|||25 Rue Baudin|47000||1kr|um|o
+Logis de France|h|||42 Rue Lamouroux|47000||1jj|vw|o
+Appartement touristique (nom non renseigné)|ap|||Rue Fumadelles 20|47000||1l5|zl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue du Duc d'Orléans 207|47000||1m2|u6|mo
+Résidence Columba|ap|||Rue Semailles 229|47000||1g1|yr|mo

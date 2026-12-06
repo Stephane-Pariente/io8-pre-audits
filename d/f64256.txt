@@ -3,8 +3,8 @@ Hotel Berria|h|4|19|68 rue Francis Jammes|64240||1fm|1i8
 Hôtel Argia|h|3|19|32 rue Jean Lissar|64240||1f0|1hn
 Hôtel Restaurant le Relais des Tilleuls|h|2|15|10 rue Pierre Broussain|64240||1f1|1ia
 Hôtel les Tilleuls|h|2|10|1 place de Verdun|64240||1f2|1i1
-Chilbendea|h||||64240||1gb|1lv
-Gîte de M. et Mme Luberriaga Jean-Marie|h||||64240||1gp|1lg
-Cabane d'Annie|ch||||64240||19e|1fe|m
-Le poulailler|ch||||64240||19c|1fd|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue de Navarre|64240||1fv|1ig|m
+Chilbendea|h||||64240||1gb|1lv|o
+Gîte de M. et Mme Luberriaga Jean-Marie|h||||64240||1gp|1lg|o
+Cabane d'Annie|ch||||64240||19e|1fe|mo
+Le poulailler|ch||||64240||19c|1fd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue de Navarre|64240||1fv|1ig|mo

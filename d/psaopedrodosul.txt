@@ -15,7 +15,7 @@ Quinta de Canhões|th||5|Lugar de Canhões-Varzea|3660-685|União Das Freguesias
 Hotel Rural Villa do Banho|hr|3|16|Largo Dr. António José de Almeida - Termas de S. Pedro do Sul|3660-692|União Das Freguesias De São Pedro Do Sul, Várzea E Baiões|12s|1lk
 Quinta do Pedreno|hr|3|14|Freixo de Serrazes|3660-606|Serrazes|16g|1d5
 Quinta do Pendão|ag||9|Rua do Brasil, 2|3660-259|União Das Freguesias De Santa Cruz Da Trapa E São Cristóvão De Lafões|1bt|18a
-Ínsua Hostel|ah||8||||186|1vi
+Ínsua Hostel|ah||8||||186|1vi|o
 Casa da Avó|cc||6|Rua Principal do Pisão nº 62|3660-067|União Das Freguesias De Carvalhais E Candal|1h0|1ct
 Casa da Mota|ag||6|Lugar da Mota-Carvalhais-S.Pedro da Sul|3660-062|União Das Freguesias De Carvalhais E Candal|1jk|1j0
 The Fox House|cc||6|Rua Solar de Beirós, Nº150|3660-601|Serrazes|13b|1gy
@@ -26,14 +26,14 @@ Casa Tavares|cc||3|Travessa dos Massadouros|3660-055|União Das Freguesias De Ca
 Casa de Campo|cc||3|Pisão|3660-061|União Das Freguesias De Santa Cruz Da Trapa E São Cristóvão De Lafões|1ji|1b7
 Casa Avô José Maria|ag||2|Calçada do Aido, nº 6|3660-042|União Das Freguesias De Carvalhais E Candal|1yi|xy
 Casa da Quelha|ag||2|Caminho da Igreja, nº 4|3660-042|União Das Freguesias De Carvalhais E Candal|1yl|y5
-Alojamento Thermal Romano|mh||||||12n|1lc
-Hot Water Guest House|h||||||12o|1lf
-Loureiro B&B|mh||||||12r|1le
-Pensão Avenida|mh||||||12o|1ly
-Pensão David|mh||||||132|1li
-Pousada da Juventude|ah||||||12f|1ly
-Residencial Nunes Pinto|h||||||12j|1ls
-Casa do Rio Contença|ap||||||1c5|1e6|m
-Quinta da Né|ap||||||187|jt|m
+Alojamento Thermal Romano|mh||||||12n|1lc|o
+Hot Water Guest House|h||||||12o|1lf|o
+Loureiro B&B|mh||||||12r|1le|o
+Pensão Avenida|mh||||||12o|1ly|o
+Pensão David|mh||||||132|1li|o
+Pousada da Juventude|ah||||||12f|1ly|o
+Residencial Nunes Pinto|h||||||12j|1ls|o
+Casa do Rio Contença|ap||||||1c5|1e6|mo
+Quinta da Né|ap||||||187|jt|mo
 Retiro da Fraguinha|cp|3||Lugar da Fraguinha s/n|3660-043|União Das Freguesias De Carvalhais E Candal|1st|13c|m
 Vizinhos do Sol|cp|||Caminho do Chainho|3660-673|Valadares|178|sf|m

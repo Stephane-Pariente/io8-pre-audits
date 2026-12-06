@@ -21,17 +21,17 @@ Hôtel la Villa|h|3|14|122 avenue du croiseur léger le malin|83120||138|1e4
 Hôtel la Vierge Noire|h|3|11|4 avenue des Pins|83120||ws|19r
 Hôtel Castellamar|h|3|10|8 Avenus Georges Pompidou|83120||u3|10g
 Hôtel les Tourelles|h|3|10|5 boulevard des cistes|83120||ub|13t
-B&B Hôtels|h||||83120||zi|u8
-Hôtel Les Santolines|h|3|||83120||t1|zg
-Hôtel Martinengo|h||||83120||sv|z8
-Hôtel Royal Bon Repos|h|3|||83120||tt|13e
-La Casa Mia|h||||83120||13d|1dv
-Le Mas Saint-Donat|mh||||83120||1f6|oq
-Thalassa|h||||83120||s9|y8
-Univac Le Capet|h||||83120||v2|zs
+B&B Hôtels|h||||83120||zi|u8|o
+Hôtel Les Santolines|h|3|||83120||t1|zg|o
+Hôtel Martinengo|h||||83120||sv|z8|o
+Hôtel Royal Bon Repos|h|3|||83120||tt|13e|o
+La Casa Mia|h||||83120||13d|1dv|o
+Le Mas Saint-Donat|mh||||83120||1f6|oq|o
+Thalassa|h||||83120||s9|y8|o
+Univac Le Capet|h||||83120||v2|zs|o
 Camping la Beaumette|cp|3||142 Route du Plan de la Tour|83120||yu|y0|m
-Hôtel (nom non renseigné)|h||||83120||100|1af|m
-Lagrange Vacances - Port Marine|ap||||83120||u3|10m|m
-Maison d'hôtes (nom non renseigné)|mh||||83120||tw|14n|m
-Villa Paradou|ap|||Montée de la Grande Croisette 7|83120||rd|yl|m
+Hôtel (nom non renseigné)|h||||83120||100|1af|mo
+Lagrange Vacances - Port Marine|ap||||83120||u3|10m|mo
+Maison d'hôtes (nom non renseigné)|mh||||83120||tw|14n|mo
+Villa Paradou|ap|||Montée de la Grande Croisette 7|83120||rd|yl|mo
 Village de Vacances Vtf - Vvf le Golf de Saint-Tropez|vv|3||64 chemin de la Vierge Noire|83120||xp|195|m

@@ -1,6 +1,6 @@
 @f63397|45.5|2.5|fr|Saint-Sauves-d'Auvergne
 Hôtel de la Poste|h|3|8|Place du Portique|63950||tl|1g6
-Hôtel de la gare|h||||63950||wv|1l7
-Chalet (nom non renseigné)|ch||||63950||te|1gk|m
-Domaine de Lavaux|ch||||63950||wf|1ha|m
+Hôtel de la gare|h||||63950||wv|1l7|o
+Chalet (nom non renseigné)|ch||||63950||te|1gk|mo
+Domaine de Lavaux|ch||||63950||wf|1ha|mo
 Village de Vacances Vtf le Domaine des Puys|vv|3||Guérinot|63950||yl|1hg|m

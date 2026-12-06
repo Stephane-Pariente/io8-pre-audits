@@ -2,9 +2,9 @@
 Hôtel ibis Styles Villeneuve-Sur-Lot|h|3|48|ZAC Brignols|47300||12n|1ou
 Hôtel Mercure Villeneuve sur Lot Moulin de Madame|h|4|30|Route de Casseneuil|47300||z4|1jk
 Hôtel des Remparts|h|2|9|1 rue Étienne Marcel|47300||u6|1kl
-Moulin de Madame|h|4|30||47300||y9|1jl
-Ibis|h||||47300||tv|1vi
-L'Épicurien|h||||47300||sa|1kb
-La Résidence|h||||47300||se|1kf
-Le Glacier|h||||47300||u2|1ld
-Le Terminus|h||||47300||se|1k8
+Moulin de Madame|h|4|30||47300||y9|1jl|o
+Ibis|h||||47300||tv|1vi|o
+L'Épicurien|h||||47300||sa|1kb|o
+La Résidence|h||||47300||se|1kf|o
+Le Glacier|h||||47300||u2|1ld|o
+Le Terminus|h||||47300||se|1k8|o

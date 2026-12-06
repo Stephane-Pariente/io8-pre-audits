@@ -3,5 +3,5 @@ Résidence Miranove|rt|4|118|455 Avenue du professeur Etienne Antonelli|34130|||
 Hôtel F1 Montpellier Est Vendargues|h|1|78|34 Avenue Des Romarins|34130||15n|1d3
 The Originals Montpellier Est Ecoparc|h|3|61|68 rue du Basilic|34130||15e|1ct
 Hôtel B&B Montpellier Vendargues|h|2|48|155 rue du fenouil|34130||168|1d9
-hotelF1|h|1|79|Avenue des Romarins 34|34130||15p|1d4
-B&B Hôtel|h|2|50|Rue du Fenouil 155|34130||167|1d3
+hotelF1|h|1|79|Avenue des Romarins 34|34130||15p|1d4|o
+B&B Hôtel|h|2|50|Rue du Fenouil 155|34130||167|1d3|o

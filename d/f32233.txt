@@ -1,7 +1,7 @@
 @f32233|43.4|0.0|fr|Marciac
 Hôtel les Comtes de Pardiac|h|3|25|28 place de l'Hôtel de Ville|32230||ye|18w
-Chambres d'hôtes - Le Havre de Paix|mh||||32230||yg|17j
-Le Grenier Saint-Jean|mh||||32230||yg|197
+Chambres d'hôtes - Le Havre de Paix|mh||||32230||yg|17j|o
+Le Grenier Saint-Jean|mh||||32230||yg|197|o
 Camping de Boués|cp|1||Camping De Boués|32230||||m
 Camping du Lac|cp|3||Lieu-dit Bezine|32230||11h|19y|m
-Hameau du Lac|ap|||Allée Gérard Toulouse 201|32230||10j|17s|m
+Hameau du Lac|ap|||Allée Gérard Toulouse 201|32230||10j|17s|mo

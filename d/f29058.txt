@@ -4,15 +4,15 @@ Résidence Goélia le Domaine des Glénan|rt|3|45|41 rue des Glénan|29170||18u|
 Hôtel de la Pointe de Mousterlin|h|3|43|108 route de la Pointe de Mousterlin|29170||157|188
 Hôtel Belle Vue|h|3|17|Le Cap-Coz|29170||1gl|1lo
 Hôtel de la Pointe du Cap Coz|h|4|14|153 avenue de la Pointe du Cap Coz|29170||1go|1pk
-Hôtel Belle Vue|h||||29170||1ez|1ma
-Hôtel de la Cale|h||||29170||18m|1nh
-Hôtel-Relais du Henvez|h||||29170||1ck|13n
-L'Orée du Bois|h||||29170||1ic|1gt
-Le Logis de Mousterlin|mh||||29170||14l|18t
-Le Roudou|h|||Hent Roudou 34|29170||1jl|1ek
-Le Sextant|ah||||29170||6f|1ix
-Penty de Kerneing|mh||||29170||18p|15x
-Résidence Cap Azur|h||||29170||1ga|1od
+Hôtel Belle Vue|h||||29170||1ez|1ma|o
+Hôtel de la Cale|h||||29170||18m|1nh|o
+Hôtel-Relais du Henvez|h||||29170||1ck|13n|o
+L'Orée du Bois|h||||29170||1ic|1gt|o
+Le Logis de Mousterlin|mh||||29170||14l|18t|o
+Le Roudou|h|||Hent Roudou 34|29170||1jl|1ek|o
+Le Sextant|ah||||29170||6f|1ix|o
+Penty de Kerneing|mh||||29170||18p|15x|o
+Résidence Cap Azur|h||||29170||1ga|1od|o
 Camping Bot-Conan Lodge|cp|3||Lantecoste-Bihan|29170||1bg|1nc|m
 Camping Grand Large|cp|4||48 route du grand large|29170||15a|19b|m
 Camping Kerscolper|cp|3||2 Hent Kerscolper|29170||1e6|1ls|m
@@ -26,11 +26,11 @@ Camping de la Roche Percée|cp|4||30 Hent Kerveltrec|29170||1at|1lt|m
 Camping le Kervastard|cp|3||56 chemin de Kervastard|29170||18i|1mo|m
 Camping les Mimosas|cp|3||104 descente du Cap Coz|29170||1h9|1kj|m
 Ccas Fouesnant|cp|2||Roue de la pointe de mousterlin|29170||16u|18b|m
-Centre de vacances CCAS Mousterlin-Fouesnant|ch||||29170||189|171|m
-Chalet (nom non renseigné)|ch||||29170||17k|1kq|m
-Chalet (nom non renseigné)|ch||||29170||17f|1ko|m
+Centre de vacances CCAS Mousterlin-Fouesnant|ch||||29170||189|171|mo
+Chalet (nom non renseigné)|ch||||29170||17k|1kq|mo
+Chalet (nom non renseigné)|ch||||29170||17f|1ko|mo
 Flower Exploitation Camping  le Vorlen|cp|4||BEG MEIL|29170||1cc|1k9|m
-Hôtel (nom non renseigné)|h||||29170||14v|17z|m
-Maison d'hôtes (nom non renseigné)|mh||||29170||1gu|1q2|m
+Hôtel (nom non renseigné)|h||||29170||14v|17z|mo
+Maison d'hôtes (nom non renseigné)|mh||||29170||1gu|1q2|mo
 Village de Vacances Club du Soleil Beg Meil|vv|3||Hent Ty Nod Beg Meil|29170||17k|1hi|m
-Village vacances CI ORTF|ch||||29170||17g|1ki|m
+Village vacances CI ORTF|ch||||29170||17g|1ki|mo

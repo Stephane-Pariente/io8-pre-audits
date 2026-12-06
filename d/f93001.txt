@@ -2,13 +2,13 @@
 Hôtel ibis Budget Paris Aubervilliers|h|2|257|53-61 rue de la Commune de Paris|93300||ug|1dt
 Easyhotel Paris Nord Aubervilliers|h|2|180|35 rue des Gardinoux|93300||tk|1a7
 Break & Home Campus Condorcet - Maison des Chercheurs|rt|2|80|4 RUE DES FILLETTES|93300||tu|1a3
-Au Rendez Vous des Camioneurs|h|||Rue de la Haie Coq 17|93300||un|1c3
-B&b Hôtel|h|3|||93300||s5|1gi
-Couto Gaia|h||||93300||t7|1hq
-Easy hôtel|h|||35|93300||ti|1a9
-L'Oiseau Bleu|h||||93300||w4|1eg
-La Planète Bleue|h||||93300||t5|1gy
-Le café du marché|h||||93300||vr|1dt
-Modern hôtel|h||||93300||ve|1ib
-Hôtel (nom non renseigné)|h||||93300||sy|1gz|m
-Hôtel (nom non renseigné)|h||||93300||xa|1dh|m
+Au Rendez Vous des Camioneurs|h|||Rue de la Haie Coq 17|93300||un|1c3|o
+B&b Hôtel|h|3|||93300||s5|1gi|o
+Couto Gaia|h||||93300||t7|1hq|o
+Easy hôtel|h|||35|93300||ti|1a9|o
+L'Oiseau Bleu|h||||93300||w4|1eg|o
+La Planète Bleue|h||||93300||t5|1gy|o
+Le café du marché|h||||93300||vr|1dt|o
+Modern hôtel|h||||93300||ve|1ib|o
+Hôtel (nom non renseigné)|h||||93300||sy|1gz|mo
+Hôtel (nom non renseigné)|h||||93300||xa|1dh|mo

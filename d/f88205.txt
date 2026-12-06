@@ -1,7 +1,7 @@
 @f88205|47.8|6.4|fr|Girmont-Val-d'Ajol
 Hotel Restaurant la Vigotte|h|2|17|131 lieu dit La Vigotte|88340||19y|1h8
-Chalet de la Combeauté|h||||88340||16u|18h
-Chambres d'hôtes le Sauceley|mh|2|||88340||145|12l
-Au Moulin Picard|ch|||Le Moulin Picard 42|88340||170|1cs|m
-Chalet (nom non renseigné)|ch||||88340||16y|1cf|m
-Gîte de l'Auberge de la Ferme Saint-Vallier|ch|||Route de Clairegoutte 30|88340||15j|16p|m
+Chalet de la Combeauté|h||||88340||16u|18h|o
+Chambres d'hôtes le Sauceley|mh|2|||88340||145|12l|o
+Au Moulin Picard|ch|||Le Moulin Picard 42|88340||170|1cs|mo
+Chalet (nom non renseigné)|ch||||88340||16y|1cf|mo
+Gîte de l'Auberge de la Ferme Saint-Vallier|ch|||Route de Clairegoutte 30|88340||15j|16p|mo

@@ -39,16 +39,16 @@ Hôtel des Remparts|h|4|12|48 rue Thiers|21200||y9|13b
 Hôtel des Tonneliers|h|3|10|46 rue Thiers|21200||y8|13a
 Hôtel Villa Fleurie|h|3|10|19 rue Colbert|21200||z2|14q
 Hotel les Vents d'Anges|h|4|5|Rue du Lieutenant Dupuis|21200||wt|145
-Le Clos de l'Aigue|h||4|Rue Sylvestre Chauvelot 4|21200||zm|11t
-Hôtel Le Foch|h|||24|21200||z3|11l
-Ibis Budget|h|||Rue du Moulin Noizé|21200||ty|159
-La Maison des Bressandes|mh||||21200||12o|xf
-La Petite Fugue|h||||21200||yj|13i
-Le 5|mh||||21200||xp|12z
-Le Gîte des Remparts|mh|||Rempart de l'Hôtel-Dieu 3|21200||xz|11e
-Les Chambres de l'imprimerie|mh||||21200||yr|14k
-Octroie Saint-Jacques|mh|||Boulevard Saint-Jacques 2|21200||xl|12a
+Le Clos de l'Aigue|h||4|Rue Sylvestre Chauvelot 4|21200||zm|11t|o
+Hôtel Le Foch|h|||24|21200||z3|11l|o
+Ibis Budget|h|||Rue du Moulin Noizé|21200||ty|159|o
+La Maison des Bressandes|mh||||21200||12o|xf|o
+La Petite Fugue|h||||21200||yj|13i|o
+Le 5|mh||||21200||xp|12z|o
+Le Gîte des Remparts|mh|||Rempart de l'Hôtel-Dieu 3|21200||xz|11e|o
+Les Chambres de l'imprimerie|mh||||21200||yr|14k|o
+Octroie Saint-Jacques|mh|||Boulevard Saint-Jacques 2|21200||xl|12a|o
 Camping Municipal les Cent Vignes|cp|4||10 rue Auguste du Bois|21200||10w|12n|m
-Hôtel (nom non renseigné)|h||||21200||ug|13t|m
-Le Cèpe de Beaune|ap||||21200||12q|vj|m
-Les Crus Colbert|ch||||21200||yz|14o|m
+Hôtel (nom non renseigné)|h||||21200||ug|13t|mo
+Le Cèpe de Beaune|ap||||21200||12q|vj|mo
+Les Crus Colbert|ch||||21200||yz|14o|mo

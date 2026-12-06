@@ -1,11 +1,11 @@
 @f22147|48.1|-2.5|fr|Merdrignac
 Auberge de la Hardouinais|h|3|16|Le Bourg|22230||12k|163
-Ar Duen|h||16||22230||114|yj
-Le Madeleine|h||||22230||pz|nk
+Ar Duen|h||16||22230||114|yj|o
+Le Madeleine|h||||22230||pz|nk|o
 Camping Val de Landrouët|cp|3||14 rue du Gouede|22230||rb|nh|m
-Chalet (nom non renseigné)|ch||||22230||r8|nm|m
-Chalet (nom non renseigné)|ch||||22230||r5|np|m
-Chalet (nom non renseigné)|ch||||22230||r5|nv|m
-Chalet (nom non renseigné)|ch||||22230||r1|nz|m
-Chalet (nom non renseigné)|ch||||22230||qy|nr|m
+Chalet (nom non renseigné)|ch||||22230||r8|nm|mo
+Chalet (nom non renseigné)|ch||||22230||r5|np|mo
+Chalet (nom non renseigné)|ch||||22230||r5|nv|mo
+Chalet (nom non renseigné)|ch||||22230||r1|nz|mo
+Chalet (nom non renseigné)|ch||||22230||qy|nr|mo
 Village Vacances le Val de Landrouët|vv|3||14 rue du gouède|22230||rb|nh|m

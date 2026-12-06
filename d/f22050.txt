@@ -7,26 +7,26 @@ Hôtel le d'Avaugour|h|3|24|1 place du Champ Clos|22100||16a|174
 Hôtel Marguerite|h|3|18|29 place Duguesclin|22100||167|175
 Hôtel de la Porte Saint-Malo|h|3|17|35 rue Saint-Malo|22100||17w|17p
 Hôtel Océan Dinan|h|2|11|9 place du 11 novembre 1918|22100||17g|14p
-Le Challonge|h|3|18||22100||167|175
-Au Refuge|h||14||22100||17g|14q
-Hôtel Restaurant de France|h|2|14||22100||17g|14t
-Hôtel de la Tour de l'horloge|h|2|10||22100||16m|17b
-La Duchesse Anne|h|1|9||22100||15y|17h
-Mille Saveurs|h|2|5|91|22100||16a|12u
-Villa Emeraude Maison d'hôtes|mh||3|Rue du Clos Rouxel 7|22100||126|169
-Le 27 Boutique B&B|mh||2||22100||166|175
-Auberge du Guinefort|h||||22100||139|zn
-Belle Assise|mh||||22100||17g|15l
-Café Hôtel du Théâtre|h||||22100||16e|17l
-Ker Familh|mh||||22100||18o|16g
-La Maison Pavie|mh||||22100||16l|17w
-La Villa Côté Cour|mh||||22100||16x|154
-Le Logis du Jerzual|mh||||22100||17i|18f
-Le Poisson ivre|mh||||22100||17r|190
-Les Rempart du Jerzual|mh||||22100||17a|189
-Léhontine|mh||||22100||13h|18i
-Maison La Tour|mh|||Rue Comte de la Garaye 32|22100||17i|171
-Résidence La Tourelle|mh||||22100||16u|17q
+Le Challonge|h|3|18||22100||167|175|o
+Au Refuge|h||14||22100||17g|14q|o
+Hôtel Restaurant de France|h|2|14||22100||17g|14t|o
+Hôtel de la Tour de l'horloge|h|2|10||22100||16m|17b|o
+La Duchesse Anne|h|1|9||22100||15y|17h|o
+Mille Saveurs|h|2|5|91|22100||16a|12u|o
+Villa Emeraude Maison d'hôtes|mh||3|Rue du Clos Rouxel 7|22100||126|169|o
+Le 27 Boutique B&B|mh||2||22100||166|175|o
+Auberge du Guinefort|h||||22100||139|zn|o
+Belle Assise|mh||||22100||17g|15l|o
+Café Hôtel du Théâtre|h||||22100||16e|17l|o
+Ker Familh|mh||||22100||18o|16g|o
+La Maison Pavie|mh||||22100||16l|17w|o
+La Villa Côté Cour|mh||||22100||16x|154|o
+Le Logis du Jerzual|mh||||22100||17i|18f|o
+Le Poisson ivre|mh||||22100||17r|190|o
+Les Rempart du Jerzual|mh||||22100||17a|189|o
+Léhontine|mh||||22100||13h|18i|o
+Maison La Tour|mh|||Rue Comte de la Garaye 32|22100||17i|171|o
+Résidence La Tourelle|mh||||22100||16u|17q|o
 Camping Municipal Châteaubriand|cp|2||103 rue Châteaubriand|22100||14w|16s|m
-Côtes d'Armor - Gîtes de France|ch||||22100||16w|17p|m
-Maison d'hôtes (nom non renseigné)|mh||||22100||174|11b|m
+Côtes d'Armor - Gîtes de France|ch||||22100||16w|17p|mo
+Maison d'hôtes (nom non renseigné)|mh||||22100||174|11b|mo

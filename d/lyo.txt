@@ -128,55 +128,55 @@ Hôtel le Boulevardier|h|2|14|5 rue de la fromagerie|69001|a1|19u|115
 Hôtel du Dauphin|h|2|13|9 rue Victor Hugo|69002|a2|17b|10f
 Académie Hôtel|h|4|12|6 rue Lainerie|69005|a5|19x|zj
 Hôtel Lyon Mon Amour|h|1|9|34 rue Albert Falsan|69009|a9|1ko|119
-Staycity|h||154|Rue Camille Roy 40|69007|a7|14f|15m
-The People Lyon Hostel|ah||45|Montée des Carmélites 10|69001|a1|1bo|ze
-Maison Léon Bérard|h||22|Rue des Artisans 5|69008|a8|124|1f9
-Auberge de Jeunesse Lyon Centre|ah||20||69005|a5|187|yi
-Félix Dort|mh||5||69003|a3|16m|17h
-Relais de Montchat|mh||3||69003|a3|157|1ew
-Alter'Hostel|ah||||69009|a9|1bh|uz
-Appart'City|h|4|||69003|a3|16g|18g
-Appart'hôtel Odalys Confluence|h||||69002|a2|146|xg
-Apparthotel|h||||69007|a7|16j|148
-Boscolo Grand Hôtel|h|4||Quai Jules Courmont 11|69002|a2|18o|124
-Centre international de Séjour de Lyon|h||||69008|a8|103|1am
-Gîte la mignonne|h||||69009|a9|1ix|z6
-Ho36|ah||||69007|a7|16h|13h
-Ho36 opéra|h||||69001|a1|1aq|10y
-Hotel Le Geneve|h||||69002|a2|14r|zp
-Hôtel Ampère|h||||69002|a2|16d|zx
-Hôtel Chromatics|h|3|||69002|a2|146|yy
-Hôtel Iris|h||||69001|a1|1ab|124
-Hôtel Le Laennec|h||||69008|a8|12i|1e5
-Hôtel Le Saint-Pierre des Terreaux|h||||69001|a1|1a9|10w
-Hôtel Meininger Centre Berthelot|h||||69007|a7|14k|124
-Hôtel Orsi|h||||69006|a6|1b3|15f
-Hôtel Saint-Michel|h||||69007|a7|15s|14z
-Hôtel d'Ainay|h|1|||69002|a2|16j|zy
-Hôtel de Bretagne|h|1|||69002|a2|19h|112
-Hôtel des Facultés|h|1|||69007|a7|15d|12v
-Hôtel du Nord|h||||69003|a3|14d|1bv
-Hôtel du Tourisme|h||||69009|a9|1cg|u4
-Inter-Hotel de la Loire|h||||69002|a2|15t|z0
-L'Enghien|h||||69002|a2|164|z0
-La Tour Rose|h||||69005|a5|197|z8
-La Tour-Lyon|mh||||69005|a5|19u|ze
-Le Florence|h||||69003|a3|13y|1dm
-Le Flâneur|ah|||Rue Sébastien Gryphe 56|69007|a7|161|13n
-Le Gourguillon|mh||||69005|a5|17u|y4
-Le Jardin de Beauvoir|mh||||69005|a5|17e|wy
-Le Lys Bleu|h||||69002|a2|161|10b
-Lyo Hôtel|h||||69002|a2|15n|103
-Modern' Hôtel|h|2|||69002|a2|19j|118
-Nemea|h||||69003|a3|17u|17s
-Neptune|h||||69003|a3|178|142
-Peniche l oiseau bleu|mh|||Quai Rambaud 11|69002|a2|15a|x3
-Résidence Orfea|h|||Rue du Bélier 13|69002|a2|154|zp
-Résidence Ôtelia - Gestetud|h||||69007|a7|135|16z
-Slo Hostel Lyon Les Pentes|ah|||Rue Alsace Lorraine 21|69001|a1|1be|120
-Slo Hostel Lyon Saxe|ah||||69003|a3|177|14h
-Séjours & Affaires Apparthotel|h||||69003|a3|187|166
-Villa 216|mh||||69003|a3|174|1c5
-Yasi Hostel|h||||69003|a3|183|1am
-Appartement des subsistances|ap||||69001|a1|1ap|x3|m
-Appartement touristique (nom non renseigné)|ap||||69005|a5|17k|yk|m
+Staycity|h||154|Rue Camille Roy 40|69007|a7|14f|15m|o
+The People Lyon Hostel|ah||45|Montée des Carmélites 10|69001|a1|1bo|ze|o
+Maison Léon Bérard|h||22|Rue des Artisans 5|69008|a8|124|1f9|o
+Auberge de Jeunesse Lyon Centre|ah||20||69005|a5|187|yi|o
+Félix Dort|mh||5||69003|a3|16m|17h|o
+Relais de Montchat|mh||3||69003|a3|157|1ew|o
+Alter'Hostel|ah||||69009|a9|1bh|uz|o
+Appart'City|h|4|||69003|a3|16g|18g|o
+Appart'hôtel Odalys Confluence|h||||69002|a2|146|xg|o
+Apparthotel|h||||69007|a7|16j|148|o
+Boscolo Grand Hôtel|h|4||Quai Jules Courmont 11|69002|a2|18o|124|o
+Centre international de Séjour de Lyon|h||||69008|a8|103|1am|o
+Gîte la mignonne|h||||69009|a9|1ix|z6|o
+Ho36|ah||||69007|a7|16h|13h|o
+Ho36 opéra|h||||69001|a1|1aq|10y|o
+Hotel Le Geneve|h||||69002|a2|14r|zp|o
+Hôtel Ampère|h||||69002|a2|16d|zx|o
+Hôtel Chromatics|h|3|||69002|a2|146|yy|o
+Hôtel Iris|h||||69001|a1|1ab|124|o
+Hôtel Le Laennec|h||||69008|a8|12i|1e5|o
+Hôtel Le Saint-Pierre des Terreaux|h||||69001|a1|1a9|10w|o
+Hôtel Meininger Centre Berthelot|h||||69007|a7|14k|124|o
+Hôtel Orsi|h||||69006|a6|1b3|15f|o
+Hôtel Saint-Michel|h||||69007|a7|15s|14z|o
+Hôtel d'Ainay|h|1|||69002|a2|16j|zy|o
+Hôtel de Bretagne|h|1|||69002|a2|19h|112|o
+Hôtel des Facultés|h|1|||69007|a7|15d|12v|o
+Hôtel du Nord|h||||69003|a3|14d|1bv|o
+Hôtel du Tourisme|h||||69009|a9|1cg|u4|o
+Inter-Hotel de la Loire|h||||69002|a2|15t|z0|o
+L'Enghien|h||||69002|a2|164|z0|o
+La Tour Rose|h||||69005|a5|197|z8|o
+La Tour-Lyon|mh||||69005|a5|19u|ze|o
+Le Florence|h||||69003|a3|13y|1dm|o
+Le Flâneur|ah|||Rue Sébastien Gryphe 56|69007|a7|161|13n|o
+Le Gourguillon|mh||||69005|a5|17u|y4|o
+Le Jardin de Beauvoir|mh||||69005|a5|17e|wy|o
+Le Lys Bleu|h||||69002|a2|161|10b|o
+Lyo Hôtel|h||||69002|a2|15n|103|o
+Modern' Hôtel|h|2|||69002|a2|19j|118|o
+Nemea|h||||69003|a3|17u|17s|o
+Neptune|h||||69003|a3|178|142|o
+Peniche l oiseau bleu|mh|||Quai Rambaud 11|69002|a2|15a|x3|o
+Résidence Orfea|h|||Rue du Bélier 13|69002|a2|154|zp|o
+Résidence Ôtelia - Gestetud|h||||69007|a7|135|16z|o
+Slo Hostel Lyon Les Pentes|ah|||Rue Alsace Lorraine 21|69001|a1|1be|120|o
+Slo Hostel Lyon Saxe|ah||||69003|a3|177|14h|o
+Séjours & Affaires Apparthotel|h||||69003|a3|187|166|o
+Villa 216|mh||||69003|a3|174|1c5|o
+Yasi Hostel|h||||69003|a3|183|1am|o
+Appartement des subsistances|ap||||69001|a1|1ap|x3|mo
+Appartement touristique (nom non renseigné)|ap||||69005|a5|17k|yk|mo

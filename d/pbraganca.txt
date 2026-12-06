@@ -38,7 +38,7 @@ Casa do Lúpulo|cc||5|Rua José Fulgêncio Gonçalves|5300-553|Gimonde|2c2|1ji
 Complexo D. MariAntonia|cc||5|Largo da Estação nº 18|5300-861|Santa Comba De Rossas|19t|jl
 Igualhabitat - Turismo Rural Acessível|cc||5|Rua da Veiga n.º 51|5300-791|Rabal|2u2|145
 Moinho da Ponte Velha|cc||5|Lugar da Ponte Velha, caminho de S. Lazaro|5300-350|União Das Freguesias De Sé, Santa Maria E Meixedo|2f5|19v
-Quinta da Rica-Fé Agroturismo|mh||5|Quinta da Rica-Fé|5300-245||2hi|12x
+Quinta da Rica-Fé Agroturismo|mh||5|Quinta da Rica-Fé|5300-245||2hi|12x|o
 Apimonte - Casa Do Pascoal|cc||4|RUA DÁ CRUZ, N.º 6|5300-525|Espinhosela|32t|gg
 Abrigo IV Montesinho|cc||4|Rua da Igreja nº 3|5300-542|França|3dp|11d
 Casa de Campo de Vila Franca|cc||4|Largo do Prado, n.º 5|5300-883|Sendas|ut|cg
@@ -75,13 +75,13 @@ Casa das Três Irmãs|cc||1|Rua da Petisqueira, nº 68 Palácios|5300-873|União
 Casa do Arado|cc||1|Bairro de Cima nº 21|5300-822|União Das Freguesias De Aveleda E Rio De Onor|375|2jz
 O Palheirinho - Turismo rural|cc||1|Rua da Caleja, nº 4|5300-855|São Pedro De Sarracenos|21h|14c
 O Pombal|cc||1|Rua de Santa Comba 74|5300-861|Santa Comba De Rossas|1am|kb
-Albergue Bragança|ah|||Rua Rainha Dona Maria II 232|||2ce|15i
-Albergue Quintanilha|ah||||||1xn|2j8
-Casa da Barriada|mh|||Rua da Barriada 6|5300-561||2pc|a6
-Casa dos Infantes|mh|||Rua Rainha Dona Amélia 146|5300-025||2ca|15l
-Casa dos Marrões|h||||||32v|gm
-Casinha Pequenina|mh||||||3e5|26q
-HI Bragança - Pousada da Juventude|ah||||||2co|112
+Albergue Bragança|ah|||Rua Rainha Dona Maria II 232|||2ce|15i|o
+Albergue Quintanilha|ah||||||1xn|2j8|o
+Casa da Barriada|mh|||Rua da Barriada 6|5300-561||2pc|a6|o
+Casa dos Infantes|mh|||Rua Rainha Dona Amélia 146|5300-025||2ca|15l|o
+Casa dos Marrões|h||||||32v|gm|o
+Casinha Pequenina|mh||||||3e5|26q|o
+HI Bragança - Pousada da Juventude|ah||||||2co|112|o
 Cepo Verde, Campismo, Caravanismo e Bungalows|cp|3||Lugar da Vinha do Santo|5300-561|Gondesende|2o1|ay|m
 Glamping Hills|cp|3||Rua da Barreira, n.º 14|5300-861|Santa Comba De Rossas|1av|l2|m
 Montesinho Eco-Resort|cp|||Quinta das Covas|5300-552|Gimonde|2ap|1li|m

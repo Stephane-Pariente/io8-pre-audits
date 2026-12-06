@@ -1,54 +1,54 @@
 @phortamatriz|38.4|-28.8|pt|Horta (Matriz)
-Apartamentos Kósmos|mh||18|Avenida 25 de Abril|9900-144||12c|1ci
-Horta Garden|mh||8|Rua Serpa Pinto 38|9900-095||12q|1ck
-Largo do Bispo Boutique Hostel|ah||7|Largo do Bispo Dom Alexandre 3|9900-102||12x|1cw
-Manta Ray Lodge|mh||7|Rua Médico Avelar 14|9900-117||125|1bp
-Alice's House|mh||3|Rua Ministro Ávila 1A|9900-160||13f|1am
-Casa das Floreiras|mh||2|Travessa de São Francisco 3|9900-124||11i|1bw
-A Casa do Lado|mh|||Rua Dom Pedro IV 23|9900-111||12m|1cd
-Estrela do Atlântico|mh|||Ladeira de Santo António 25|9900-135||13a|1bm
-Hotel Horta|h|4||Rua Marcelino Lima|9900-122||11p|1bf
-Residência Neves|mh|||Rua do Commendador Macedo 7|9900-119||127|1bo
-The Book Boutique Hotel|h|5||Largo do Bispo Dom Alexandre|9900-102||135|1cy
-São Pedro Apartamentos|ap||10|Rua de São Pedro 2|9900-131||12o|1bx|m
-Apartamento Jardim d'Arriaga|ap||6|Rua Monsenhor José de Freitas Fortuna|9900-125||11h|1bq|m
-Terraço do Doutor|ap||6|Travessa de São Francisco 1|9900-124||11h|1bw|m
-Casa da Matriz|ch||5|Rua Commendador Macedo 9|9900-119||128|1bn|m
-Hommage|ap||5|Rua Dom Pedro IV 20|9900-111||12n|1c9|m
-Apartamentos Garrett|ap||4|Rua Almeida Garrett 5|9900-075||136|1d3|m
-Ladomar|ap||4|Largo Duque de Ávila e Bolama 6|9900-141||120|1ca|m
-A Casa da Maria|ch||3|Rua de São João 55|9900-129||136|1cc|m
-AL Vista Alegre|ap||3|Rua da Vista Alegre 1B|9900-071||13i|1bg|m
-Alojamento Fernandes|ap||3|Rua Conselheiro Medeiros 42|9900-144||11l|1c2|m
-Apartamento Pestana|ap||3|Rua Conselheiro Medeiros 42|9900-144||11l|1c1|m
-Casa Medeiros|ap||3|Rua Advogado Graça 26|9900-140||135|1br|m
-Dutra's House|ch||3|Rua Doutor Manuel Inácio de Sousa 18|9900-152||11k|19k|m
-Moradia na Canada das Dutras|ch||3|Rua Francisca Cordélia de Sousa 4|9900-153||11z|1a4|m
-Oceanus|ap||3|Rua da Vista Alegre 7|9900-071||13h|1bi|m
-Repouso do Milhafre|ap||3|Rua António Duarte 15|9900-037||11k|1a3|m
-Suites Avenue|ap||3|Rua Serpa Pinto 7|9900-095||12a|1ch|m
-Vila Odette|ap||3|Rua Ilha do Pico 5|9900-157||11f|1as|m
-Alojamento Quadros|ap||2|Rua Conselheiro Medeiros 42|9900-144||11k|1c1|m
-Azores Haven Hill|ch||2|Rua Ilha do Pico 7|9900-157||11q|1ao|m
-Casa do Relógio|ch||2|Travessa do Mirante 4|9900-108||13g|1cf|m
-Casinha Branca|ch||2|Estrada 5 de Outubro 6|9900-093||140|1ar|m
-Chalet (nom non renseigné)|ch||2|Travessa do Monturo 9|9900-100||131|1d1|m
-Chez Manuel|ch||2|Rua Visconde Sant'Anna 34|9900-118||126|1bb|m
-Cimo das Dutras|ap||2|Canada das Dutras 40|9900-148||12m|18h|m
-Costa do Moinho|ch||2|Rua do Moinho 13|9900-152||11p|18y|m
-Garden View Apartment|ap||2|Rua Serpa Pinto 47|9900-095||12v|1cs|m
-Home 4 You, In Faial|ap||2|Canada das Dutras 31|9900-148||12g|18c|m
-Mountain View|ap||2|Rua da Vista Alegre 7|9900-071||13g|1bf|m
-Quinta Peixinho|ap||2|Canada das Dutras 1A|9900-148||11v|1at|m
-Vista do Canal Apartment Plus|ap||2|Rua Rogério Gonçalves 3|9900-146||12d|19z|m
-Ana's Nest|ch||1|Rua Visconde Sant'Anna 7|9900-118||127|1bg|m
-Casa Mar do Triângulo|ch||1|Canada das Dutras 17|9900-148||12f|18y|m
-Faial Inn|ch||1|Rua de Jesus 19|9900-128||11z|1bm|m
-Horta Skyline|ap||1|Travessa do Carmo 11|9900-130||12g|1bo|m
-O Almirante|ap||1|Alameda do Barão de Roches 34|9900-104||139|1cp|m
-O Pequeno Ninho|ch||1|Beco do Saco 4|9900-101||134|1d1|m
-Ocean Spirit Room|ch||1|Rua de Jesus 12|9900-128||11t|1bs|m
-V4|ap||1|Rua Doutor Mello e Simas 4|9900-127||11m|1bq|m
-Apartamentos Casa da Travessa|ap|||Travessa do Poiso Novo 1|9900-098||12v|1cu|m
-Apartamentos Turísticos Verde Mar|ap|4||Rua Doutor Mello e Simas 10|9900-127||11n|1bh|m
-Paula's House|ap||||||11t|1c6|m
+Apartamentos Kósmos|mh||18|Avenida 25 de Abril|9900-144||12c|1ci|o
+Horta Garden|mh||8|Rua Serpa Pinto 38|9900-095||12q|1ck|o
+Largo do Bispo Boutique Hostel|ah||7|Largo do Bispo Dom Alexandre 3|9900-102||12x|1cw|o
+Manta Ray Lodge|mh||7|Rua Médico Avelar 14|9900-117||125|1bp|o
+Alice's House|mh||3|Rua Ministro Ávila 1A|9900-160||13f|1am|o
+Casa das Floreiras|mh||2|Travessa de São Francisco 3|9900-124||11i|1bw|o
+A Casa do Lado|mh|||Rua Dom Pedro IV 23|9900-111||12m|1cd|o
+Estrela do Atlântico|mh|||Ladeira de Santo António 25|9900-135||13a|1bm|o
+Hotel Horta|h|4||Rua Marcelino Lima|9900-122||11p|1bf|o
+Residência Neves|mh|||Rua do Commendador Macedo 7|9900-119||127|1bo|o
+The Book Boutique Hotel|h|5||Largo do Bispo Dom Alexandre|9900-102||135|1cy|o
+São Pedro Apartamentos|ap||10|Rua de São Pedro 2|9900-131||12o|1bx|mo
+Apartamento Jardim d'Arriaga|ap||6|Rua Monsenhor José de Freitas Fortuna|9900-125||11h|1bq|mo
+Terraço do Doutor|ap||6|Travessa de São Francisco 1|9900-124||11h|1bw|mo
+Casa da Matriz|ch||5|Rua Commendador Macedo 9|9900-119||128|1bn|mo
+Hommage|ap||5|Rua Dom Pedro IV 20|9900-111||12n|1c9|mo
+Apartamentos Garrett|ap||4|Rua Almeida Garrett 5|9900-075||136|1d3|mo
+Ladomar|ap||4|Largo Duque de Ávila e Bolama 6|9900-141||120|1ca|mo
+A Casa da Maria|ch||3|Rua de São João 55|9900-129||136|1cc|mo
+AL Vista Alegre|ap||3|Rua da Vista Alegre 1B|9900-071||13i|1bg|mo
+Alojamento Fernandes|ap||3|Rua Conselheiro Medeiros 42|9900-144||11l|1c2|mo
+Apartamento Pestana|ap||3|Rua Conselheiro Medeiros 42|9900-144||11l|1c1|mo
+Casa Medeiros|ap||3|Rua Advogado Graça 26|9900-140||135|1br|mo
+Dutra's House|ch||3|Rua Doutor Manuel Inácio de Sousa 18|9900-152||11k|19k|mo
+Moradia na Canada das Dutras|ch||3|Rua Francisca Cordélia de Sousa 4|9900-153||11z|1a4|mo
+Oceanus|ap||3|Rua da Vista Alegre 7|9900-071||13h|1bi|mo
+Repouso do Milhafre|ap||3|Rua António Duarte 15|9900-037||11k|1a3|mo
+Suites Avenue|ap||3|Rua Serpa Pinto 7|9900-095||12a|1ch|mo
+Vila Odette|ap||3|Rua Ilha do Pico 5|9900-157||11f|1as|mo
+Alojamento Quadros|ap||2|Rua Conselheiro Medeiros 42|9900-144||11k|1c1|mo
+Azores Haven Hill|ch||2|Rua Ilha do Pico 7|9900-157||11q|1ao|mo
+Casa do Relógio|ch||2|Travessa do Mirante 4|9900-108||13g|1cf|mo
+Casinha Branca|ch||2|Estrada 5 de Outubro 6|9900-093||140|1ar|mo
+Chalet (nom non renseigné)|ch||2|Travessa do Monturo 9|9900-100||131|1d1|mo
+Chez Manuel|ch||2|Rua Visconde Sant'Anna 34|9900-118||126|1bb|mo
+Cimo das Dutras|ap||2|Canada das Dutras 40|9900-148||12m|18h|mo
+Costa do Moinho|ch||2|Rua do Moinho 13|9900-152||11p|18y|mo
+Garden View Apartment|ap||2|Rua Serpa Pinto 47|9900-095||12v|1cs|mo
+Home 4 You, In Faial|ap||2|Canada das Dutras 31|9900-148||12g|18c|mo
+Mountain View|ap||2|Rua da Vista Alegre 7|9900-071||13g|1bf|mo
+Quinta Peixinho|ap||2|Canada das Dutras 1A|9900-148||11v|1at|mo
+Vista do Canal Apartment Plus|ap||2|Rua Rogério Gonçalves 3|9900-146||12d|19z|mo
+Ana's Nest|ch||1|Rua Visconde Sant'Anna 7|9900-118||127|1bg|mo
+Casa Mar do Triângulo|ch||1|Canada das Dutras 17|9900-148||12f|18y|mo
+Faial Inn|ch||1|Rua de Jesus 19|9900-128||11z|1bm|mo
+Horta Skyline|ap||1|Travessa do Carmo 11|9900-130||12g|1bo|mo
+O Almirante|ap||1|Alameda do Barão de Roches 34|9900-104||139|1cp|mo
+O Pequeno Ninho|ch||1|Beco do Saco 4|9900-101||134|1d1|mo
+Ocean Spirit Room|ch||1|Rua de Jesus 12|9900-128||11t|1bs|mo
+V4|ap||1|Rua Doutor Mello e Simas 4|9900-127||11m|1bq|mo
+Apartamentos Casa da Travessa|ap|||Travessa do Poiso Novo 1|9900-098||12v|1cu|mo
+Apartamentos Turísticos Verde Mar|ap|4||Rua Doutor Mello e Simas 10|9900-127||11n|1bh|mo
+Paula's House|ap||||||11t|1c6|mo

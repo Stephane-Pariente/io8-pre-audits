@@ -2,9 +2,9 @@
 Hôtel Sanotel|h|3|61|21 Quai de Sully|45500||1ed|zp
 Hôtel ibis Styles Gien|h|3|49|14 RUE DE LA BOSSERIE|45500||1lm|12h
 Hôtel du Rivage|h|2|19|1 quai de Nice|45500||1ep|124
-Brit Hôtel|h||60|Quai de Sully 21|45500||1ec|zp
-Axotel|h||||45500||1lk|12n
-Hôtel Anne de Beaujeu|h|2|||45500||1e5|100
-Hôtel de la Gare|h||||45500||1j8|11n
-La Grange|mh|||Avenue Président Wilson 27|45500||1h2|10c
-Les Dameraudes|mh|||Avenue Président Wilson 24|45500||1h6|10e
+Brit Hôtel|h||60|Quai de Sully 21|45500||1ec|zp|o
+Axotel|h||||45500||1lk|12n|o
+Hôtel Anne de Beaujeu|h|2|||45500||1e5|100|o
+Hôtel de la Gare|h||||45500||1j8|11n|o
+La Grange|mh|||Avenue Président Wilson 27|45500||1h2|10c|o
+Les Dameraudes|mh|||Avenue Président Wilson 24|45500||1h6|10e|o

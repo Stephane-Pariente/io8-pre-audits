@@ -1,6 +1,6 @@
 @f64006|42.8|-0.8|fr|Accous
 Hôtel le Permayou|h|2|8|Route Nationale 134|64490||1ah|1gw
-Carricart|mh||||64490||1cl|1j7
-L'Arrayade|mh||||64490||1c9|1jg
-Moulin Eygun|mh||||64490||xx|1ea
-Maison Despourrins|ch||8||64490||1cm|1j2|m
+Carricart|mh||||64490||1cl|1j7|o
+L'Arrayade|mh||||64490||1c9|1jg|o
+Moulin Eygun|mh||||64490||xx|1ea|o
+Maison Despourrins|ch||8||64490||1cm|1j2|mo

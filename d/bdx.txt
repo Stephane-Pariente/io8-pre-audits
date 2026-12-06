@@ -94,50 +94,50 @@ Hôtel des Voyageurs|h|2|11|3 bis avenue Thiers|33100||133|139
 Hôtel Cardinal|h|4|10|4 rue Elisée Reclus|33000||126|xj
 Hôtel des Quinconces|h|5|9|22 cours Marechal Foch|33000||14z|yp
 Hôtel Singulier Bordeaux|h|4|7|12 rue Toulouse Lautrec|33000||12x|x4
-MEININGER Hotel Bordeaux Gare Saint-Jean|h||173|Rue du Commerce 12|33800||za|154
-B&B Hôtel|h||126|Allée du Corail 7|33800||xn|14e
-Jost|h||98||33800||xq|139
-Hôtel Abadie|h|1|10||33800||y7|yo
-All Suites Appart Hotel Bordeaux Lac|h||||33300||1fv|13k
-All Suites Appart Hôtel|h|3||Cours Barbey 21|33800||zc|11w
-Appartements Cathédrale - Your Bordeaux Home|h|||Rue Monbazon 33|33000||12g|x2
-Au Cœur de Bordeaux|mh|||Rue Boulan 28|33000||12h|wz
-B&B|h||||33300||1aw|11l
-BDX Hôtel|h|||Rue Charles Domercq 12|33800||za|13r
-Bloom Hostel|ah|||Cours de la Somme 188|33800||y9|zg
-Campanile|h||||33800||zr|144
-Chez Camille|h|3||Cours de l'Argonne 48|33000||zs|z1
-Hampton Bordeaux-Centre Meriadeck|h|||Cours Maréchal Juin 118|33000||11b|v3
-Hostel 20|ah||||33300||16s|10i
-Hotentique Bordeaux|h|||Boulevard du Président Wilson 83|33200||134|rx
-Hôtel Alton|h||||33000||101|p9
-Hôtel Première Classe Bordeaux Lac|h|||Rue du Prof. Georges Jeanneney|33300||1fu|13t
-Hôtel Tour Intendance|h|||Rue de la Vieille Tour 14-16|33000||138|xg
-Hôtel de la Boétie|h|||Rue de la Boétie 4|33000||12q|xc
-Hôtel du Parc|h|||Rue de la Verrerie 10|33000||15l|yz
-L'Avant-Scène|h|||Rue Borie 36|33300||16u|10e
-L'Esprit Routier - Les 3 Cardinaux|h||||33300||1g0|15d
-L'Esprit des Chartrons|mh|||Rue Borie 17|33300||16s|10l
-LOLA Hôtel & Bar|h||||33000||11g|11h
-La Cour Carrée|h|||Rue de Lurbe 5|33000||13v|xc
-La Maison Fredon|mh|||Rue Porte de la Monnaie 5|33800||10x|12a
-La Maison Galiène|mh|||Rue Émile Fourcand 4|33000||14s|wr
-La Villa|h||||33800||zr|zf
-Les chambres de Marie|mh|||Rue Théodore Gardère 20|33000||z7|x0
-Les pénates bordelaises|mh|||62|33200||16t|sd
-Maison Emmanuelle Ajon|h||||33800||z2|137
-Maison Fernand|mh|||Rue des Herbes 8|33000||125|zj
-Maison du Pélerin|mh||||33000||12l|108
-Maucaillou|mh|||Place du Maucaillou 6|33800||10q|110
-Outsite Bordeaux|h|||Rue Kléber 52|33800||zm|104
-Residhotel Galerie Tatry|h|||Cours du Médoc|33300||19b|yy
-Résidence Orfea Bordeaux|h|||Allée Eugène Delacroix 25|33800||y0|14y
-Teneo Apparthotel|h||||33800||zm|12b
-Villa Victor Louis|mh|||Rue Rodrigues Péreire 42|33000||148|w1
-Whoo Bordeaux Bacalan|ah||||33300||19k|15e
-Zenitude Quality Aparthotel|h|||Rue Sainte-Anne 3|33800||yw|15t
-Appartement touristique (nom non renseigné)|ap||||33000||11x|10s|m
-Espaces temporaires d’insertion (ETI)|ch||||33300||1ia|137|m
-La Maison de Sebéa|ch|||Rue de Lalande 50|33000||10x|yq|m
-Maison d'hôtes (nom non renseigné)|mh||||33000||xw|r8|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue Guillaume Leblanc 156|33000||10k|t6|m
+MEININGER Hotel Bordeaux Gare Saint-Jean|h||173|Rue du Commerce 12|33800||za|154|o
+B&B Hôtel|h||126|Allée du Corail 7|33800||xn|14e|o
+Jost|h||98||33800||xq|139|o
+Hôtel Abadie|h|1|10||33800||y7|yo|o
+All Suites Appart Hotel Bordeaux Lac|h||||33300||1fv|13k|o
+All Suites Appart Hôtel|h|3||Cours Barbey 21|33800||zc|11w|o
+Appartements Cathédrale - Your Bordeaux Home|h|||Rue Monbazon 33|33000||12g|x2|o
+Au Cœur de Bordeaux|mh|||Rue Boulan 28|33000||12h|wz|o
+B&B|h||||33300||1aw|11l|o
+BDX Hôtel|h|||Rue Charles Domercq 12|33800||za|13r|o
+Bloom Hostel|ah|||Cours de la Somme 188|33800||y9|zg|o
+Campanile|h||||33800||zr|144|o
+Chez Camille|h|3||Cours de l'Argonne 48|33000||zs|z1|o
+Hampton Bordeaux-Centre Meriadeck|h|||Cours Maréchal Juin 118|33000||11b|v3|o
+Hostel 20|ah||||33300||16s|10i|o
+Hotentique Bordeaux|h|||Boulevard du Président Wilson 83|33200||134|rx|o
+Hôtel Alton|h||||33000||101|p9|o
+Hôtel Première Classe Bordeaux Lac|h|||Rue du Prof. Georges Jeanneney|33300||1fu|13t|o
+Hôtel Tour Intendance|h|||Rue de la Vieille Tour 14-16|33000||138|xg|o
+Hôtel de la Boétie|h|||Rue de la Boétie 4|33000||12q|xc|o
+Hôtel du Parc|h|||Rue de la Verrerie 10|33000||15l|yz|o
+L'Avant-Scène|h|||Rue Borie 36|33300||16u|10e|o
+L'Esprit Routier - Les 3 Cardinaux|h||||33300||1g0|15d|o
+L'Esprit des Chartrons|mh|||Rue Borie 17|33300||16s|10l|o
+LOLA Hôtel & Bar|h||||33000||11g|11h|o
+La Cour Carrée|h|||Rue de Lurbe 5|33000||13v|xc|o
+La Maison Fredon|mh|||Rue Porte de la Monnaie 5|33800||10x|12a|o
+La Maison Galiène|mh|||Rue Émile Fourcand 4|33000||14s|wr|o
+La Villa|h||||33800||zr|zf|o
+Les chambres de Marie|mh|||Rue Théodore Gardère 20|33000||z7|x0|o
+Les pénates bordelaises|mh|||62|33200||16t|sd|o
+Maison Emmanuelle Ajon|h||||33800||z2|137|o
+Maison Fernand|mh|||Rue des Herbes 8|33000||125|zj|o
+Maison du Pélerin|mh||||33000||12l|108|o
+Maucaillou|mh|||Place du Maucaillou 6|33800||10q|110|o
+Outsite Bordeaux|h|||Rue Kléber 52|33800||zm|104|o
+Residhotel Galerie Tatry|h|||Cours du Médoc|33300||19b|yy|o
+Résidence Orfea Bordeaux|h|||Allée Eugène Delacroix 25|33800||y0|14y|o
+Teneo Apparthotel|h||||33800||zm|12b|o
+Villa Victor Louis|mh|||Rue Rodrigues Péreire 42|33000||148|w1|o
+Whoo Bordeaux Bacalan|ah||||33300||19k|15e|o
+Zenitude Quality Aparthotel|h|||Rue Sainte-Anne 3|33800||yw|15t|o
+Appartement touristique (nom non renseigné)|ap||||33000||11x|10s|mo
+Espaces temporaires d’insertion (ETI)|ch||||33300||1ia|137|mo
+La Maison de Sebéa|ch|||Rue de Lalande 50|33000||10x|yq|mo
+Maison d'hôtes (nom non renseigné)|mh||||33000||xw|r8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue Guillaume Leblanc 156|33000||10k|t6|mo

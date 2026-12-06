@@ -41,17 +41,17 @@ Casa Olmia Residence|rt|3|10|Rue Albert 1er Prolongée|20260||1ak|17t
 Le Rateau Bavoir|rt|2|10|Avenue Christophe Colomb|20260|||
 Résidence Manureva|rt|3|8|Lieu-dit Amandulettu|20260||14b|188
 Hôtel Villa R|h|3|7|Avenue Napoléon|20260||1ao|16x
-Casa di Floumy|mh||3|Route de Pietramaggiore|20260||14z|181
-Apartments Bervily|h||||20260||181|16m
-Aria Marina|h||||20260||1a0|151
-Casa Vecchia|h||||20260||18h|16p
-Cheminot CCGPF|h||||20260||16y|1a4
-Hostellerie L'Abbaye|h|4|||20260||19h|16s
-Hôtel Regina|h||||20260||19q|16p
-La Balagne|h||||20260||17h|18o
-La Caravelle|h||||20260||18h|17o
-Relais international de la jeunesse U Carabellu|ah|||Rue Pietramaggiore|20260||13l|18t
-Auberge de jeunesse (nom non renseigné)|ah||||20260||13i|18l|m
+Casa di Floumy|mh||3|Route de Pietramaggiore|20260||14z|181|o
+Apartments Bervily|h||||20260||181|16m|o
+Aria Marina|h||||20260||1a0|151|o
+Casa Vecchia|h||||20260||18h|16p|o
+Cheminot CCGPF|h||||20260||16y|1a4|o
+Hostellerie L'Abbaye|h|4|||20260||19h|16s|o
+Hôtel Regina|h||||20260||19q|16p|o
+La Balagne|h||||20260||17h|18o|o
+La Caravelle|h||||20260||18h|17o|o
+Relais international de la jeunesse U Carabellu|ah|||Rue Pietramaggiore|20260||13l|18t|o
+Auberge de jeunesse (nom non renseigné)|ah||||20260||13i|18l|mo
 Camping Bella Vista|cp|3||Route de pietramaggiore|20260||14g|18c|m
 Camping Dolce Vita|cp|3||Ponte bambino, route nationale 197|20260||||m
 Camping International|cp|3||Avenue Christophe Colomb|20260||||m
@@ -60,10 +60,10 @@ Camping U Libecciu|cp|2||Route de Pietramaggiore|20260||14g|18c|m
 Camping la Clé des Champs|cp|2||Route de pietramaggiore|20260||14g|18c|m
 Camping la Pinède|cp|5||Route de la Pinède|20260||16n|1gq|m
 Camping les Castors|cp|4||Route de pietramaggiore|20260||14g|18c|m
-Campo di fiori|ch||||20260||17g|16u|m
-Feriendorf Zum störrischen Esel|ch|3|||20260||167|190|m
-Les Residences Pinea|ap||||20260||17p|18c|m
-Residences Casa Oleanda|ap||||20260||169|15t|m
+Campo di fiori|ch||||20260||17g|16u|mo
+Feriendorf Zum störrischen Esel|ch|3|||20260||167|190|mo
+Les Residences Pinea|ap||||20260||17p|18c|mo
+Residences Casa Oleanda|ap||||20260||169|15t|mo
 Village Club Mileade de Calvi|vv|3||Avenue christophe colomb|20260||||m
 Village Vacances Ccgpf Orizonte Novu|vv|2||Chemin de la Pinede|20260||17h|13s|m
-Villas Ronduli|ch||||20260||17a|16m|m
+Villas Ronduli|ch||||20260||17a|16m|mo

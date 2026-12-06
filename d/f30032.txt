@@ -1,8 +1,8 @@
 @f30032|43.6|4.4|fr|Beaucaire
 Hôtel les Vignes Blanches|h|3|57|67 avenue de farciennes|30300||1nc|1qe
 Domaine des Clos|h|4|9|911 chemin du mas de la tour|30300||1c1|18n
-B&B Mas Les Lecques|mh||||30300||16o|1mg
-Hôtel le Robinson|h|3||Chemin de Robinson 125 E|30300||1q5|1qv
-La Maison d'Olivier|mh||||30300||1m0|1vi
-Le Napoléon|h||||30300||1ll|1wr
-Les Doctrinaires|h||||30300||1lf|1uq
+B&B Mas Les Lecques|mh||||30300||16o|1mg|o
+Hôtel le Robinson|h|3||Chemin de Robinson 125 E|30300||1q5|1qv|o
+La Maison d'Olivier|mh||||30300||1m0|1vi|o
+Le Napoléon|h||||30300||1ll|1wr|o
+Les Doctrinaires|h||||30300||1lf|1uq|o

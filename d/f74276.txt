@@ -1,7 +1,7 @@
 @f74276|46.0|6.4|fr|Taninges
 Résidence les Mouflons 1500 et Mouflons II|rt|1|90|Le praz de lys|74440||13v|1nf
 Hôtel le Taconet|h|2|9|1024 CHEMIN DU PONTET|74440||122|1h9
-La Boissière|mh||||74440||t0|1j9
+La Boissière|mh||||74440||t0|1j9|o
 Camping les Thézières|cp|2||214 route du Stade|74440||rh|1g2|m
-Chalet (nom non renseigné)|ch||||74440||14f|1g1|m
-L'Alpage d'Heïdi|ch||||74440||wf|1q1|m
+Chalet (nom non renseigné)|ch||||74440||14f|1g1|mo
+L'Alpage d'Heïdi|ch||||74440||wf|1q1|mo

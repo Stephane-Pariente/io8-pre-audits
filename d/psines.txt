@@ -8,7 +8,7 @@ Búzio|h|3|36|Avª 25 de Abril 14|7520-107|Sines|1za|z6
 Hotel Dom Vasco|h|4|27|Rua do Parque, 13|7520-202|Sines|1zn|ym
 Hotel Veleiro|h|3|19|Rua Sacadura Cabral, nº 19|7520-239|Sines|1ys|10j
 Hotel Apartamento Porto Côvo|ha|3|6|Rua Vitalina da Silva Lote 1 e 2|7520-437|Porto Covo|15t|1n5
-Casa do Médico de São Rafael|h||20|Quinta de S. Rafael 36|7520-266||1yh|11v
+Casa do Médico de São Rafael|h||20|Quinta de S. Rafael 36|7520-266||1yh|11v|o
 Monte da Bemposta|cc||15|Bemposta - Porto Covo|7520-421|Porto Covo|z0|1nv
 Casa Calmar|cc||6|Varzeas de Cima, S/N|7520-437|Porto Covo|1dg|1sc
 Monte Cerro Porto Covo|cc||6|Monte do Cerro Porto Covo|7520-430|Porto Covo|zz|1vo
@@ -18,22 +18,22 @@ Refúgio da Praia|cc||6|Quinta do Vale Vistoso, Praia do Queimado - Porto Côvo|
 Cabeça da Cabra Casa de Campo|cc||5|Antiga Escola Primária da Cabeça da Cabra|7520-409|Porto Covo|z9|1z2
 Casas Buganvilia|cc||3|Bemposta, Porto Covo.|7520-437|Porto Covo|y7|1oi
 Courela do Salgueiro|cc||3|Estrada Nacional 120, Km 60|7555-301|Sines|1op|2bp
-Ahoy Porto Covo Hostel|ah||||||15u|1lg
-Allmar Hostel|ah||||||1yt|10q
-Alojamento Zé Inácio|mh||||||15x|1lc
-Apartamentos Abelha|mh||||||16u|1nz
-Apartamentos Capitão|mh||||||16t|1nv
-Calmaria Guest House|mh||||||16k|1ms
-MUTE Porto Covo|mh||||||167|1kz
-Origens Hostel|ah|||Rua Serpa Pinto 29|7520-241||1z1|10u
-Pensão Abelha|mh||||||15w|1lb
-Pensão Carvalho|mh|||Rua Gago Coutinho 13|||1z3|11d
-Pig Dog Surf Camp|ah||||||1nk|1nw
-Quartos Boa Esperança|mh||||||16b|1lq
-Monte Cabanas do Mar|ch||||||24r|143|m
+Ahoy Porto Covo Hostel|ah||||||15u|1lg|o
+Allmar Hostel|ah||||||1yt|10q|o
+Alojamento Zé Inácio|mh||||||15x|1lc|o
+Apartamentos Abelha|mh||||||16u|1nz|o
+Apartamentos Capitão|mh||||||16t|1nv|o
+Calmaria Guest House|mh||||||16k|1ms|o
+MUTE Porto Covo|mh||||||167|1kz|o
+Origens Hostel|ah|||Rua Serpa Pinto 29|7520-241||1z1|10u|o
+Pensão Abelha|mh||||||15w|1lb|o
+Pensão Carvalho|mh|||Rua Gago Coutinho 13|||1z3|11d|o
+Pig Dog Surf Camp|ah||||||1nk|1nw|o
+Quartos Boa Esperança|mh||||||16b|1lq|o
+Monte Cabanas do Mar|ch||||||24r|143|mo
 Parque de Campismo Costa do Vizir|cp|3||Monte Branco|7520-437|Porto Covo|17m|1nq|m
 Parque de Campismo Ilha do Pessegueiro|cp|3||Estrada da Ilha|7520-437|Porto Covo|13i|1oe|m
 Parque de Campismo São Torpes|cp|3||Estrada Nacional 120, Herdade de Morgavel|7520-075|Sines|1md|1l4|m
 Parque de Campismo de Porto Côvo|cp|3||Estrada Municipal 554|7520-437|Porto Covo|16c|1n5|m
-Pé na Areia|ap||||||15x|1lm|m
-Vale Seco Casinhas da Aldeia|ap||||||1os|2dr|m
+Pé na Areia|ap||||||15x|1lm|mo
+Vale Seco Casinhas da Aldeia|ap||||||1os|2dr|mo

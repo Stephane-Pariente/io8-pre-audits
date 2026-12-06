@@ -1,7 +1,7 @@
 @f13078|43.2|4.7|fr|Port-Saint-Louis-du-Rhône
 Hôtel Restaurant la Plage|h|3|10|Route de Napoléon|13230||1cy|yy
-Hôtel François|h|||Rue Joseph Gallas 1|13230||1ge|ut
-Hôtel de la Plage|h||||13230||1e2|vo
-Lou Cigalou|mh||||13230||1gt|vj
-Hôtel (nom non renseigné)|h||||13230||1ga|u5|m
+Hôtel François|h|||Rue Joseph Gallas 1|13230||1ge|ut|o
+Hôtel de la Plage|h||||13230||1e2|vo|o
+Lou Cigalou|mh||||13230||1gt|vj|o
+Hôtel (nom non renseigné)|h||||13230||1ga|u5|mo
 Les Lodges de Camargue - Natura Resort|pr|3||Route de Napoléon|13230||1cy|yy|m

@@ -8,20 +8,20 @@ Hôtel le Loup Blanc|h|3|29|Le Loup Blanc|04400||1b8|tb
 Hôtel le Cocon des Neiges|h|4|11|La Sapinière Pra Loup 1600|04400|||
 Hôtel le Prieure|h|4|9|Les Molanès|04400||18b|uq
 Auberge du Bachelard|h|2|7|Le Village|04400||17t|vn
-La Charlisa|mh||5||04400||191|wh
-La ferme du couvent|mh||||04400||17f|us
-Les Blancs|h|||1184|04400||17w|uk
-Loup Chalet|mh||||04400||1ba|rq
-Chanterelles|ap||||04400||18s|vs|m
-Chaudanes|ap||||04400||180|vi|m
-Christiana|ap||||04400||18m|vi|m
-Croix Haute|ap||||04400||18i|w2|m
-Ecrins|ap||||04400||18m|w3|m
-Grande Rochère|ap||||04400||18e|vy|m
-Hôtel (nom non renseigné)|h||||04400||x1|1hd|m
-Les Cordiers|ch||||04400||vd|1vt|m
-Marmottes Bleues|ap||||04400||192|vn|m
-Panda|ap||||04400||17a|ur|m
-Signal|ap||||04400||187|vk|m
-Torrent|ap||||04400||178|uj|m
-Tovière|ap||||04400||184|vg|m
+La Charlisa|mh||5||04400||191|wh|o
+La ferme du couvent|mh||||04400||17f|us|o
+Les Blancs|h|||1184|04400||17w|uk|o
+Loup Chalet|mh||||04400||1ba|rq|o
+Chanterelles|ap||||04400||18s|vs|mo
+Chaudanes|ap||||04400||180|vi|mo
+Christiana|ap||||04400||18m|vi|mo
+Croix Haute|ap||||04400||18i|w2|mo
+Ecrins|ap||||04400||18m|w3|mo
+Grande Rochère|ap||||04400||18e|vy|mo
+Hôtel (nom non renseigné)|h||||04400||x1|1hd|mo
+Les Cordiers|ch||||04400||vd|1vt|mo
+Marmottes Bleues|ap||||04400||192|vn|mo
+Panda|ap||||04400||17a|ur|mo
+Signal|ap||||04400||187|vk|mo
+Torrent|ap||||04400||178|uj|mo
+Tovière|ap||||04400||184|vg|mo

@@ -1,7 +1,7 @@
 @f80649|50.2|1.4|fr|Quend
 Hôtel les Augustines|h|3|15|18 route de la Plage Monchaux|80120||xf|1lh
 Hostellerie du Fiacre|h|3|11|6 rue des pommiers|80120||100|1i7
-Vieille Ecluse|mh||||80120||15g|1mk
+Vieille Ecluse|mh||||80120||15g|1mk|o
 Camping de la Motte|cp|4||46 Route de froise|80120||ue|1l1|m
 Camping des 2 Plages|cp|3||13/15 rue des Maisonnettes|80120||yb|1qd|m
 Camping des Roses|cp|4||7 rue des Floralies|80120||w2|1i0|m
@@ -10,6 +10,6 @@ Camping le Clos des Genêts|cp|2||Rue des pommiers|80120||zq|1gq|m
 Camping le Domaine de Diane|cp|5||2 avenue des Pins|80120||x5|1fb|m
 Camping le Domaine de la Dune Fleurie|cp|4||11 avenue des Pins|80120||wt|1es|m
 Camping les Vertes Feuilles|cp|4||25 route de la plage|80120||x4|1l8|m
-Domaine de Diane|ch|5|||80120||xr|1eg|m
-Eco-village de Belledune|ch||||80120||yp|16z|m
-l'étoile de mer|ap|||Avenue Adéodat Vasseur 31|80120||y4|16c|m
+Domaine de Diane|ch|5|||80120||xr|1eg|mo
+Eco-village de Belledune|ch||||80120||yp|16z|mo
+l'étoile de mer|ap|||Avenue Adéodat Vasseur 31|80120||y4|16c|mo

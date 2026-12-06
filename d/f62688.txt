@@ -1,9 +1,9 @@
 @f62688|50.3|1.5|fr|Rang-du-Fliers
 Best Western Hôtel le Sémaphore|h|3|47|142 chemin du petit bois|62180||w9|18k
 Hôtel l'Envie des Mets|h|2|10|15, route de Montreuil|62180||ws|156
-Le Pic-Vert Hotel garni|h||5|Rue des Blart 570|62180||wv|yp
-Chambres d'hôtes Les Mandalas|mh||2|Route de Merlimont 1165|62180||ys|112
-Mister Bed|h||||62180||vs|ts
+Le Pic-Vert Hotel garni|h||5|Rue des Blart 570|62180||wv|yp|o
+Chambres d'hôtes Les Mandalas|mh||2|Route de Merlimont 1165|62180||ys|112|o
+Mister Bed|h||||62180||vs|ts|o
 Camping Caravaning l'Orée du Bois|cp|4||Chemin blanc|62180||wo|w2|m
 Camping Caravaning le Paradis|cp|2||66 impasse du paradis|62180||vo|vu|m
 Camping Caravaning les Garennes & Domaine le Fliers|cp|4||Chemin Blanc|62180||wo|w2|m

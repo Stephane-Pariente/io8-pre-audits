@@ -1,8 +1,8 @@
 @f74215|45.7|6.4|fr|Praz-sur-Arly
 Hôtel la Griyotire|h|3|17|50 route de la Tonnaz|74120||12i|1bn
 Hôtel les Bernards|h|2|11|1711 route des grabilles|74120||zi|19n
-Le Mont Charvin|h||||74120||124|1bg
-Les Sapins|h||||74120||12g|1bs
+Le Mont Charvin|h||||74120||124|1bg|o
+Les Sapins|h||||74120||12g|1bs|o
 Camping les Prés d'Arly|cp|3||229 route des Thouvassières|74120||11t|1d6|m
 Village de Vacances Belambra Clubs l'Alisier|vv|3||476 route du val d'Arly|74120||11t|1a4|m
 Village de Vacances les Essertets|vv|3||665 route des Essertets|74120||11k|17v|m

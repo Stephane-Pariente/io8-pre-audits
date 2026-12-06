@@ -1,8 +1,8 @@
 @f80333|50.2|1.4|fr|Fort-Mahon-Plage
 Résidence Pierre & Vacances Belle Dune|rt|3|346|Promenade du marquenterre|80120||10h|19t
-Hôtel de la Terrasse|h||||80120||12k|15r
-La Hutterie|h||||80120||12v|19l
-Appartement touristique (nom non renseigné)|ap||||80120||12m|16d|m
+Hôtel de la Terrasse|h||||80120||12k|15r|o
+La Hutterie|h||||80120||12v|19l|o
+Appartement touristique (nom non renseigné)|ap||||80120||12m|16d|mo
 Camping Ech'bosqué|cp|2||630 rue de l'yser|80120||14e|1eq|m
 Camping Soleil|cp|2||179 route de berck|80120||132|1c5|m
 Camping l'Eden|cp|4||331 rue de l'yser|80120||143|1dp|m

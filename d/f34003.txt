@@ -31,12 +31,12 @@ Hôtel la Bergerie du Cap|h|3|12|4 Avenue de Cassiopée|34300||1ii|1nm
 Hôtel Araur|h|2|10|7 quai du commandant réveille|34300||1ni|1ag
 Hôtel Pirates World|h|5|10|CHEMIN DES DUNES|34300||1et|1cb
 Hôtel le Voilis|h|2|9|27 boulevard du Front de Mer|34300||1eu|15b
-Hôtel Le Languedoc|h||||34300||1lr|1dw
-L'Escale|h|||Place de la Republique 6|34300||1fe|14i
-La Chaumière|h||||34300||1mh|19k
-Le Domaine de Beaumont|mh||||34300||1wi|1eh
-Le Jardin d’Eden|h|||Boulevard des Matelots|34300||1i7|1rv
-Résidence Le Clôt|mh|||Quai Theophile Cornu 111|34300||1i0|14x
+Hôtel Le Languedoc|h||||34300||1lr|1dw|o
+L'Escale|h|||Place de la Republique 6|34300||1fe|14i|o
+La Chaumière|h||||34300||1mh|19k|o
+Le Domaine de Beaumont|mh||||34300||1wi|1eh|o
+Le Jardin d’Eden|h|||Boulevard des Matelots|34300||1i7|1rv|o
+Résidence Le Clôt|mh|||Quai Theophile Cornu 111|34300||1i0|14x|o
 Camping  la Pépinière|cp|3||3 route du Grau|34300||1ih|16b|m
 Camping Centre Naturiste Chm René Oltra|cp|4||1 rue des Néréïdes|34300||1iq|1r8|m
 Camping Mer et Soleil|cp|4||Chemin de Notre Dame à Saint Martin|34300||1gp|1al|m
@@ -63,10 +63,10 @@ Camping les Roches d'Agde|cp|3||31 chemin de notre dame a saint martin|34300||1g
 Camping les Sables Dorés|cp|2||Chemin des Dunes|34300||1et|1cb|m
 Camping les Sables d'Or|cp|4||21 chemin des Dunes|34300||1f1|1c5|m
 Camping les Sablettes|cp|4||55 Chemin De Baluffe|34300||1g9|198|m
-Hôtel (nom non renseigné)|h|||Rue Jean-Paul Poumayrac 7|34300||1cs|1en|m
-Naturleva SPA|ap||||34300||1iy|1qi|m
-Odalys Résidence Primavera|ap|||Avenue d'Outre-Mer 9|34300||1di|1gl|m
-Odalys Résidence de Prestige du Golf|ap||||34300||1di|1jz|m
-Pierre & Vacances Rochelongue|ch||||34300||1cv|1f2|m
+Hôtel (nom non renseigné)|h|||Rue Jean-Paul Poumayrac 7|34300||1cs|1en|mo
+Naturleva SPA|ap||||34300||1iy|1qi|mo
+Odalys Résidence Primavera|ap|||Avenue d'Outre-Mer 9|34300||1di|1gl|mo
+Odalys Résidence de Prestige du Golf|ap||||34300||1di|1jz|mo
+Pierre & Vacances Rochelongue|ch||||34300||1cv|1f2|mo
 Village Vtf le Domaine d'Agde|vv|3||20 Chemin Raymond Fages|34300||1ip|1ex|m
 Village de Vacances Azureva Cap d'Agde|vv|3||4 avenue de la Butte|34300||1i2|1od|m

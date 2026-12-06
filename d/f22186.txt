@@ -4,8 +4,8 @@ Hotel Georges|h|3|24|131, rue Clemenceau|22370||1gq|14w
 Auberge Centre Nautique Hébergement|ac||17|CNPVA|22370||1fb|19m
 Hôtel de France|h|2|14|4 rue pasteur|22370||1f8|195
 Hôtel de la Mer|h|3|13|63 rue Amiral Charner|22370||1fr|13g
-La Dérive|h||||22370||1fq|13h
-Motel Nuit et Jour|mo||||22370||1eq|144
-Au Clair De Lune|ap||3||22370||1cq|11i|m
+La Dérive|h||||22370||1fq|13h|o
+Motel Nuit et Jour|mo||||22370||1eq|144|o
+Au Clair De Lune|ap||3||22370||1cq|11i|mo
 Camping Sandaya Val Andre|cp|4||26 rue Jean Lebrun|22370||1gr|15h|m
 Camping du Minihy|cp|3||21 rue du minihy|22370||1en|153|m

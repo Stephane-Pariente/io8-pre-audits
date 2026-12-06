@@ -10,14 +10,14 @@ Hôtel le Metropole|h|3|25|51 rue thiers|62200||yh|1kz
 Hôtel Alexandra|h|2|18|93 rue Adolphe Thiers|62200||yu|1kj
 Hôtel de Londres|h|2|16|22 place de France|62200||y1|1kj
 Hôtel Opal'oriental|h|2|13|18 Bd pierre daunou|62200||wy|1mh
-Bed and Breakfast|mh||||62200||z5|1nj
-Hôtel Faidherbe|h|||Rue Faidherbe 10-12|62200||ye|1kd
-Hôtel des arts|h||||62200||zl|1j8
-La Bononia|mh|||Rue Jean Zay 1|62200||zz|1po
-La Boulonnaise|mh|||Rue d'Aumont 18|62200||yh|1nf
-La Volière|mh|||Rue Nationale 249|62200||xe|1nj
-Le Danieli|h|||Rue Nationale 51|62200||xx|1lo
-Le Mirador|h|2||Rue de la Lampe 2|62200||xr|1kh
-Home by Lucie|ch|||Rue Louis Duflos 109|62200||10y|1ni|m
-Meublé de tourisme|ap|3|||62200||103|1j1|m
-Résidence universitaire|ap|||Rue de la Pompe 48|62200||ze|1ki|m
+Bed and Breakfast|mh||||62200||z5|1nj|o
+Hôtel Faidherbe|h|||Rue Faidherbe 10-12|62200||ye|1kd|o
+Hôtel des arts|h||||62200||zl|1j8|o
+La Bononia|mh|||Rue Jean Zay 1|62200||zz|1po|o
+La Boulonnaise|mh|||Rue d'Aumont 18|62200||yh|1nf|o
+La Volière|mh|||Rue Nationale 249|62200||xe|1nj|o
+Le Danieli|h|||Rue Nationale 51|62200||xx|1lo|o
+Le Mirador|h|2||Rue de la Lampe 2|62200||xr|1kh|o
+Home by Lucie|ch|||Rue Louis Duflos 109|62200||10y|1ni|mo
+Meublé de tourisme|ap|3|||62200||103|1j1|mo
+Résidence universitaire|ap|||Rue de la Pompe 48|62200||ze|1ki|mo

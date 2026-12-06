@@ -19,7 +19,7 @@ Hôtel Luxor|h|2|39|24 rue ernest renan|92130||zt|1en
 Résidence Paris Yays Issy By Numa|rt|2|38|20 avenue bourgain|92130||xs|19x
 Best Western Hôtel Paris Porte de Versailles|h|3|35|11 bis avenue Jean Jaurès|92130||yb|1cj
 Hôtel Aero Issy|h|3|26|30 BOULEVARD DES FRERES VOISIN|92130||zi|1c3
-House|mh|||Rue Édouard Branly 7|92130||y3|1bh
-Hôtel Moderne|h||||92130||z1|1dh
-Parissy|mh||||92130||xd|15f
-Résidence Jugharta|mh|||Rue Édouard Naud 1|92130||xt|195
+House|mh|||Rue Édouard Branly 7|92130||y3|1bh|o
+Hôtel Moderne|h||||92130||z1|1dh|o
+Parissy|mh||||92130||xd|15f|o
+Résidence Jugharta|mh|||Rue Édouard Naud 1|92130||xt|195|o

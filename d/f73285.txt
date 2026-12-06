@@ -1,14 +1,14 @@
 @f73285|45.5|6.7|fr|Séez
 Hôtel le Malgovert|h|3|18|33 Rue Célestin Freppaz|73700||xw|s4
 Auberge Hi Séez|ac||17|La Verdache|73700|||
-Auberge Val Joli|h||||73700||z6|vd
-Auberge de jeunesse "Au coeur de la Haute Tarentaise"|ah|||La Verdache|73700||vb|xs
-Belvédère|h||||73700||z4|zh
-Gîtes et Chambres d'hôtes Molliebon|mh||||73700||xw|xd
-La Ferme d'Angèle|mh||||73700||xk|xa
-Le Chalet du Sanglier|mh|||Allée des Marais 2|73700||y8|nz
-Relais Des Villards|h|||Route du Petit Saint-Bernard 2376|73700||z9|v8
+Auberge Val Joli|h||||73700||z6|vd|o
+Auberge de jeunesse "Au coeur de la Haute Tarentaise"|ah|||La Verdache|73700||vb|xs|o
+Belvédère|h||||73700||z4|zh|o
+Gîtes et Chambres d'hôtes Molliebon|mh||||73700||xw|xd|o
+La Ferme d'Angèle|mh||||73700||xk|xa|o
+Le Chalet du Sanglier|mh|||Allée des Marais 2|73700||y8|nz|o
+Relais Des Villards|h|||Route du Petit Saint-Bernard 2376|73700||z9|v8|o
 Camping le Reclus|cp|3||Route de tignes|73700||||m
-La Gelinotte|ch|||Allée des Anémones 4|73700||xx|qo|m
-Les Chavonnes|ch|||Allée des Anémones 3|73700||y3|qg|m
-Maison d'hôtes (nom non renseigné)|mh|||Route de Val d'Isère 60|73700||xo|sb|m
+La Gelinotte|ch|||Allée des Anémones 4|73700||xx|qo|mo
+Les Chavonnes|ch|||Allée des Anémones 3|73700||y3|qg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route de Val d'Isère 60|73700||xo|sb|mo

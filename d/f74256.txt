@@ -3,10 +3,10 @@ Hôtel ibis Budget Sallanches Pays du Mont Blanc|h|2|74|2055 avenue de Genève|7
 Hôtel ibis Sallanches Porte du Mont Blanc|h|3|55|1643 avenue de Genève|74700||160|zx
 Hôtel ibis Styles Sallanches Pays du Mont Blanc|h|3|51|2115 avenue de Genève|74700||177|zz
 Hôtel Auberge de l'Orangerie|h|4|34|3 carrefour de la Charlotte|74700||10f|16u
-Hôtel du Mont-Blanc|h|2|||74700||11c|10j
-L'Eterlou 74|mh|||886|74700||11n|vw
-Aappart Sallanches|ap||||74700||12n|11m|m
+Hôtel du Mont-Blanc|h|2|||74700||11c|10j|o
+L'Eterlou 74|mh|||886|74700||11n|vw|o
+Aappart Sallanches|ap||||74700||12n|11m|mo
 Camping le Relais de la Vallée Blanche|cp|2||390 route de passy|74700||11t|14f|m
-Le Cerf Amoureux|ch|4||118|74700||vm|vm|m
-Les chalets de la Fley|ch||||74700||yf|108|m
-Maison d'hôtes (nom non renseigné)|mh||||74700||136|10u|m
+Le Cerf Amoureux|ch|4||118|74700||vm|vm|mo
+Les chalets de la Fley|ch||||74700||yf|108|mo
+Maison d'hôtes (nom non renseigné)|mh||||74700||136|10u|mo

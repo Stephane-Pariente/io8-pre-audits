@@ -1,20 +1,20 @@
 @f50041|49.5|-2.1|fr|La Hague
 Hôtel du Cap|h|2|12|63 rue de l'Église|50440||1mi|1am
 Hôtel Restaurant le Landemer|h|3|9|2 rue des Douanes|50460||1ch|2tu
-Le Moulinet|h||11||50440||1ab|1kq
-Auberge Backpacker La Buhôtellerie|ah|||La Buhôtellerie 3|50440||1iz|1gc
-Herqueville House|mh|||Rue de l'Église 1|50440||1bf|1pz
-Hôtel du Captel-Restaurant de la Hague|h||||50440||1mv|1at
-L'Erguillère|h||||50440||1n8|1ka
-La Fossardière|h|2|||50440||1j4|1s0
-La Roche du Marais|h|2|||50440||1kc|1pa
-Le Landemer|h|3||2|50440||1dg|2mf
-Les Ricochets|mh||||50440||1e6|289
-Les Vallées|mh|||18|50440||1k6|1rc
-Maison du chevalier de Rantot|mh|||Rue Alexandre Trauner 1|50440||1jo|1oo
-Sémaphore de Jardeheu|h||||50440||1oa|1x0
+Le Moulinet|h||11||50440||1ab|1kq|o
+Auberge Backpacker La Buhôtellerie|ah|||La Buhôtellerie 3|50440||1iz|1gc|o
+Herqueville House|mh|||Rue de l'Église 1|50440||1bf|1pz|o
+Hôtel du Captel-Restaurant de la Hague|h||||50440||1mv|1at|o
+L'Erguillère|h||||50440||1n8|1ka|o
+La Fossardière|h|2|||50440||1j4|1s0|o
+La Roche du Marais|h|2|||50440||1kc|1pa|o
+Le Landemer|h|3||2|50440||1dg|2mf|o
+Les Ricochets|mh||||50440||1e6|289|o
+Les Vallées|mh|||18|50440||1k6|1rc|o
+Maison du chevalier de Rantot|mh|||Rue Alexandre Trauner 1|50440||1jo|1oo|o
+Sémaphore de Jardeheu|h||||50440||1oa|1x0|o
 Camping du Hâble|cp|2||4 route de la Hague|50440||1l2|1zw|m
-Gîte le Hameau Samson|ch|||Hameau Samson rue Canurie 1|50440||198|2ds|m
-Maison d'hôtes (nom non renseigné)|mh||||50440||1kp|1z8|m
-Maison d'hôtes (nom non renseigné)|mh|||Chemin des queves 21|50440||vf|25s|m
-Maison d'hôtes (nom non renseigné)|mh||||50440||1mx|1be|m
+Gîte le Hameau Samson|ch|||Hameau Samson rue Canurie 1|50440||198|2ds|mo
+Maison d'hôtes (nom non renseigné)|mh||||50440||1kp|1z8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Chemin des queves 21|50440||vf|25s|mo
+Maison d'hôtes (nom non renseigné)|mh||||50440||1mx|1be|mo

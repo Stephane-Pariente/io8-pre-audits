@@ -1,15 +1,15 @@
 @plombadafazenda|37.7|-25.3|pt|Lomba da Fazenda
-A Casa do Zé|mh|||Rua do Caminho do Concelho 16|||148|14q
-Casa d'Alfaias (TER/CC)|mh|||Rua das Almas de Baixo 10|9630-120||15s|zm
-Casa da Araucária (AL)|mh|||Rua Vale do Paiva 37|9630-087||12n|13l
-Casa da Belavista (AL)|mh|||Rua do Cristiano 18A|9630-109||15q|11u
-Casa da Camélia (AL)|mh|||Rua da Fonte 5|9630-114||15d|10f
-Casa da Fazenda (AL)|mh|||Rua Dr. Manuel João da Silveira 15|9630-111||14r|10v
-Casa do Galante (AL)|mh|||Rua do Galante 3|9630-081||13i|14h
-Casa do Riacho (AL)|mh|||Estrada Regiona 8|9630-103||15n|10i
-Casa d’Eira (AL)|mh|||Estrada Regional 6|9630-103||15q|zl
-Casas da Chaminé|mh|||Rua da Courela 16|9630-088||12b|12t
-Casas do Frade - Casa da Bilha (TER/CC)|mh|||Rua do Teatro 17A|9630-086||12d|139
-Casas do Frade - Casa da Figueira (TER/CC)|mh|||Rua do Convento 3|9630-084||122|12u
-Casas do Vale - A Casa (TER/CC)|mh|||Estrada Regional 11|9630-103||15l|10h
-Um Cantinho de Sossego (AL)|mh|||Rua Francisco Duarte 7|9630-104||14p|115
+A Casa do Zé|mh|||Rua do Caminho do Concelho 16|||148|14q|o
+Casa d'Alfaias (TER/CC)|mh|||Rua das Almas de Baixo 10|9630-120||15s|zm|o
+Casa da Araucária (AL)|mh|||Rua Vale do Paiva 37|9630-087||12n|13l|o
+Casa da Belavista (AL)|mh|||Rua do Cristiano 18A|9630-109||15q|11u|o
+Casa da Camélia (AL)|mh|||Rua da Fonte 5|9630-114||15d|10f|o
+Casa da Fazenda (AL)|mh|||Rua Dr. Manuel João da Silveira 15|9630-111||14r|10v|o
+Casa do Galante (AL)|mh|||Rua do Galante 3|9630-081||13i|14h|o
+Casa do Riacho (AL)|mh|||Estrada Regiona 8|9630-103||15n|10i|o
+Casa d’Eira (AL)|mh|||Estrada Regional 6|9630-103||15q|zl|o
+Casas da Chaminé|mh|||Rua da Courela 16|9630-088||12b|12t|o
+Casas do Frade - Casa da Bilha (TER/CC)|mh|||Rua do Teatro 17A|9630-086||12d|139|o
+Casas do Frade - Casa da Figueira (TER/CC)|mh|||Rua do Convento 3|9630-084||122|12u|o
+Casas do Vale - A Casa (TER/CC)|mh|||Estrada Regional 11|9630-103||15l|10h|o
+Um Cantinho de Sossego (AL)|mh|||Rua Francisco Duarte 7|9630-104||14p|115|o

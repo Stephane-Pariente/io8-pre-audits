@@ -13,11 +13,11 @@ Hôtel au Valery|h|2|20|20 rue Denfert Rochereau|34200||1mg|1iz
 Hôtel Venezia|h|2|18|20 rue Corniche de Neuburg|34200||1hn|1cq
 Hôtel de la Plage|h|2|16|64 Route De La Corniche De Neuburg|34200||1hw|1a1
 Hôtel Regina|h|2|16|6 Boulevard Danielle Casanova|34200||1l7|1i0
-Auberge de Jeunesse|ah|||Rue Général Revest 7|34200||1ke|1go
-Bienvenue|h||||34200||1mj|1iv
-Chambre d'hote “le quartier haut”|mh||||34200||1il|1hy
-Georges Hostel & Café|ah||||34200||1l1|1id
-Les Tritons|h|||Boulevard Joliot Curie 8|34200||1if|1bv
+Auberge de Jeunesse|ah|||Rue Général Revest 7|34200||1ke|1go|o
+Bienvenue|h||||34200||1mj|1iv|o
+Chambre d'hote “le quartier haut”|mh||||34200||1il|1hy|o
+Georges Hostel & Café|ah||||34200||1l1|1id|o
+Les Tritons|h|||Boulevard Joliot Curie 8|34200||1if|1bv|o
 Camping le Castellas|cp|4||Route Nationale 112|34200||||m
-Maison d'hôtes (nom non renseigné)|mh||||34200||1lb|1e8|m
+Maison d'hôtes (nom non renseigné)|mh||||34200||1lb|1e8|mo
 Village de Vacances le Lazaret|vv|3||Rue du Pasteur Benoit|34200||1hz|1cr|m

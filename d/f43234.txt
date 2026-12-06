@@ -1,8 +1,8 @@
 @f43234|44.8|3.4|fr|Saugues
-Au bon moment|ah|||Rue des Prés 1|43170||188|158
-Gîte d'étape La Remise|mh||||43170||15e|1e5
-Gîte d'étape communal|ah||||43170||187|14d
-L'arc en ciel|mh|||Rue du Mont Mouchet 1|43360||17k|13h
-Les Tours Neuves|h|||Cours du Docteur Gervais 17|43170||18c|154
+Au bon moment|ah|||Rue des Prés 1|43170||188|158|o
+Gîte d'étape La Remise|mh||||43170||15e|1e5|o
+Gîte d'étape communal|ah||||43170||187|14d|o
+L'arc en ciel|mh|||Rue du Mont Mouchet 1|43360||17k|13h|o
+Les Tours Neuves|h|||Cours du Docteur Gervais 17|43170||18c|154|o
 Camping de la Base de Loisirs de la Seuge|cp|3||Avenue du Gévaudan|43170||18b|13j|m
-Maison d'hôtes (nom non renseigné)|mh||||43170||183|15j|m
+Maison d'hôtes (nom non renseigné)|mh||||43170||183|15j|mo

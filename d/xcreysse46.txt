@@ -1,10 +1,10 @@
 @xcreysse46|0|0|fr|Creysse
 Auberge de l'Île|h|3|16|Le bourg|46600|||
-L'Auberge de l'Isle|h||||46600||9mcg|cbo
-Cabane Lodge 2|ch||||46600||9mbn|cc4|m
+L'Auberge de l'Isle|h||||46600||9mcg|cbo|o
+Cabane Lodge 2|ch||||46600||9mbn|cc4|mo
 Camping du Port|cp|3||Le port|46600||9mbt|cbq|m
-Chalet (nom non renseigné)|ch||||46600||9mbn|cbx|m
-Chalet (nom non renseigné)|ch||||46600||9mbn|cc3|m
-Chalet (nom non renseigné)|ch||||46600||9mby|cc0|m
-Le Moulin|ch||||46600||9mek|c69|m
-Mini Lodge #1|ch||||46600||9mbq|cc0|m
+Chalet (nom non renseigné)|ch||||46600||9mbn|cbx|mo
+Chalet (nom non renseigné)|ch||||46600||9mbn|cc3|mo
+Chalet (nom non renseigné)|ch||||46600||9mby|cc0|mo
+Le Moulin|ch||||46600||9mek|c69|mo
+Mini Lodge #1|ch||||46600||9mbq|cc0|mo

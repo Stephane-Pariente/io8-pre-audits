@@ -4,9 +4,9 @@ Résidence Mmv les Terrasses d’Isola|rt|3|88|Centre Station|06420|||
 Sowell Résidences New Chastillon|rt|4|75|Bâtiment 71|06420|||
 Hôtel le Druos|h|3|39|Front de Neige|06420||1eu|18l
 Chalet Marano|h|4|25|La Clairière|06420|||
-Au café d'Isola|h|||Rue de la Liberté 2|06420||1fp|em
-Hôtel de France|h||||06420||1fr|eh
-Le Bristol|h||||06420||1g2|17x
-Le Chastillon|h||||06420||1fg|17v
-Le Diva|h||||06420||1f5|19o
-Pas Du Loup|h||||06420||1f5|18m
+Au café d'Isola|h|||Rue de la Liberté 2|06420||1fp|em|o
+Hôtel de France|h||||06420||1fr|eh|o
+Le Bristol|h||||06420||1g2|17x|o
+Le Chastillon|h||||06420||1fg|17v|o
+Le Diva|h||||06420||1f5|19o|o
+Pas Du Loup|h||||06420||1f5|18m|o

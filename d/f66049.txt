@@ -1,17 +1,17 @@
 @f66049|42.3|2.6|fr|Céret
 Hôtel le Ceretan|h|2|16|7 rue de la république|66400||1fo|14u
-L'Escalivade|mh||5||66400||1gl|14y
-Hôtel Vidal|h||||66400||1fg|159
-Hôtel des Arcades|h||||66400||1ff|15d
-La Châtaigneraie|mh||||66400||1ds|124
-La Re'Belle|mh||||66400||1fb|14z
-Poppy's|mh||||66400||1fe|15e
-Appartement touristique (nom non renseigné)|ap||||66400||1ed|12n|m
+L'Escalivade|mh||5||66400||1gl|14y|o
+Hôtel Vidal|h||||66400||1fg|159|o
+Hôtel des Arcades|h||||66400||1ff|15d|o
+La Châtaigneraie|mh||||66400||1ds|124|o
+La Re'Belle|mh||||66400||1fb|14z|o
+Poppy's|mh||||66400||1fe|15e|o
+Appartement touristique (nom non renseigné)|ap||||66400||1ed|12n|mo
 Camping Mas d'En Mas|cp|3||Allée du château d'Aubiry|66400||1mb|1aa|m
 Camping Saint Martin|cp|4||Route de Maureillas|66400||1gc|1cl|m
 Camping Saint-Georges|cp|3||Domaine Saint Georges|66400||||m
 Camping les Cerisiers|cp|3||Mas de la Toure|66400||1hg|19h|m
-Duplex 77|ch||||66400||1g5|14s|m
-La Ballne Aire Club|ap||||66400||1ef|12p|m
+Duplex 77|ch||||66400||1g5|14s|mo
+La Ballne Aire Club|ap||||66400||1ef|12p|mo
 Sarl Camping de Nogarede|cp|3||36 avenue d espagne|66400||1f7|183|m
-Villa Alosa|ch||||66400||1h5|12p|m
+Villa Alosa|ch||||66400||1h5|12p|mo

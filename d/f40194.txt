@@ -1,7 +1,7 @@
 @f40194|43.6|-1.0|fr|Montfort-en-Chalosse
 Hôtel aux Tauzins|h|3|16|547 route raphäel lonné|40380||uc|1d0
-Cabane Papyjotte|mh||1||40380||s4|13d
-Gîte "Les chemins de Berdis"|ch|||Chemin de Berdis 194|40380||u5|1am|m
-Gîte Pourtiou|ch||||40380||vw|16n|m
-Gîte de la Bastide|ch||||40380||ug|180|m
-Les écuries du château de Tauziet|ch||||40380||t6|1dm|m
+Cabane Papyjotte|mh||1||40380||s4|13d|o
+Gîte "Les chemins de Berdis"|ch|||Chemin de Berdis 194|40380||u5|1am|mo
+Gîte Pourtiou|ch||||40380||vw|16n|mo
+Gîte de la Bastide|ch||||40380||ug|180|mo
+Les écuries du château de Tauziet|ch||||40380||t6|1dm|mo

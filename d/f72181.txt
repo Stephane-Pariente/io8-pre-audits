@@ -24,27 +24,27 @@ Ashley Hôtel|h|3|31|27 Boulevard Robert Jarry|72000||1ii|1hh
 Hôtel le Charleston|h|3|31|18-20 rue Gastelier|72000||1ii|1i2
 Hôtel de la Pommeraie|h|3|23|314 rue de l'eventail|72000||1l0|1st
 Leclerc Hôtel|h|3|16|97 avenue du Général Leclerc|72000||1ii|1hp
-Hôtel de Rennes|h|2|24|Boulevard Robert Jarry 43|72000||1ig|1ht
-9Wagram|ah||||72000||1jn|1i9
-Apart'city|h|||Boulevard Robert Jarry 34|72000||1i7|1i0
-Aquatique Soleil|h|||Boulevard Anatole France 15|72000||1jt|1fv
-Artyster|h|2||Boulevard René Levasseur|72000||1kf|1iz
-B&B Hotel|h|||Quai Ledru Rollin|72000||1lk|1h9
-B&B Hotel|h|||Rue du Vert Galant 40|72000||1ko|1he
-Campanile Centre / gare Nord|h|3||Boulevard Robert Jarry 4|72000||1il|1gx
-Concordia Hotel|h|||Avenue du Général Leclerc 16|72100||1jp|1il
-Eklo Hotel|h||||72000||1oi|14c
-H24 Hôtel|h||||72100||19q|1pa
-Hôtel Normandie|h|||Avenue du Général Leclerc|72000||1ik|1hn
-Hôtel Première Classe|h||||72000||1nf|19z
-Hôtel Select|h||||72000||1j2|1hs
-Jour et Nuit|h||||72000||1ix|1hs
-Le Flore Habitat Jeunes|ah|||Rue Maupertuis 23|72000||1ko|1ld
-Le clos d'Hauteville|mh|||Rue d'Hauteville 2|72000||1kg|1k8
-Novotel|h||||72100||1gx|1s4
-Twenty Business Flats - Résidence Hôtelière|h||||72000||1nn|1ca
-Le Patio de Loiseau|ap||6|Rue Loiseau 3|72100||1h9|1ho|m
-Gotoor|ap|||86|72000||1iq|1ht|m
-La Maison Saint-Pierre|ap|||Rue des Chanoines 25|72000||1m9|1iw|m
-La Maison des Écrivains|ap|||Rue du Doyenné 8|72000||1ly|1j4|m
-Logis de la Contrescarpe|ch||||72000||1lo|1hy|m
+Hôtel de Rennes|h|2|24|Boulevard Robert Jarry 43|72000||1ig|1ht|o
+9Wagram|ah||||72000||1jn|1i9|o
+Apart'city|h|||Boulevard Robert Jarry 34|72000||1i7|1i0|o
+Aquatique Soleil|h|||Boulevard Anatole France 15|72000||1jt|1fv|o
+Artyster|h|2||Boulevard René Levasseur|72000||1kf|1iz|o
+B&B Hotel|h|||Quai Ledru Rollin|72000||1lk|1h9|o
+B&B Hotel|h|||Rue du Vert Galant 40|72000||1ko|1he|o
+Campanile Centre / gare Nord|h|3||Boulevard Robert Jarry 4|72000||1il|1gx|o
+Concordia Hotel|h|||Avenue du Général Leclerc 16|72100||1jp|1il|o
+Eklo Hotel|h||||72000||1oi|14c|o
+H24 Hôtel|h||||72100||19q|1pa|o
+Hôtel Normandie|h|||Avenue du Général Leclerc|72000||1ik|1hn|o
+Hôtel Première Classe|h||||72000||1nf|19z|o
+Hôtel Select|h||||72000||1j2|1hs|o
+Jour et Nuit|h||||72000||1ix|1hs|o
+Le Flore Habitat Jeunes|ah|||Rue Maupertuis 23|72000||1ko|1ld|o
+Le clos d'Hauteville|mh|||Rue d'Hauteville 2|72000||1kg|1k8|o
+Novotel|h||||72100||1gx|1s4|o
+Twenty Business Flats - Résidence Hôtelière|h||||72000||1nn|1ca|o
+Le Patio de Loiseau|ap||6|Rue Loiseau 3|72100||1h9|1ho|mo
+Gotoor|ap|||86|72000||1iq|1ht|mo
+La Maison Saint-Pierre|ap|||Rue des Chanoines 25|72000||1m9|1iw|mo
+La Maison des Écrivains|ap|||Rue du Doyenné 8|72000||1ly|1j4|mo
+Logis de la Contrescarpe|ch||||72000||1lo|1hy|mo

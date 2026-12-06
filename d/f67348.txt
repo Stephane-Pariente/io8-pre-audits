@@ -10,10 +10,10 @@ Résidence Oneloft|rt|3|22|2 Rue de Pully|67210||1ah|1gz
 Hotel Sainte Odile|h|2|20|9 RUE DU MARCHE|67210||18z|1f1
 Hôtel de la Cloche|h|3|20|90 Rue du Général Gouraud|67210||194|1ei
 Hôtel des Vosges|h|2|20|5 Place de la gare|67210||191|1gd
-Zum Schnogaloch|h|2|9||67210||199|1e0
-Appart Hôtel La Villa Bel-Air|h||6||67210||1aj|1cy
-Hôtel Le Pavillon 7|h|3|6|Rue Dietrich 7|67210||18w|1ej
-La Villa du Coteau|mh||||67210||19p|1fj
-VVF Village Vacances Famille Plaine d'Alsace Obernai Strasbourg|h||||67210||19x|1ao
-Hôtel (nom non renseigné)|h||||67210||11j|x2|m
+Zum Schnogaloch|h|2|9||67210||199|1e0|o
+Appart Hôtel La Villa Bel-Air|h||6||67210||1aj|1cy|o
+Hôtel Le Pavillon 7|h|3|6|Rue Dietrich 7|67210||18w|1ej|o
+La Villa du Coteau|mh||||67210||19p|1fj|o
+VVF Village Vacances Famille Plaine d'Alsace Obernai Strasbourg|h||||67210||19x|1ao|o
+Hôtel (nom non renseigné)|h||||67210||11j|x2|mo
 Vvf Villages Club Intense la Plaine d'Alsace à Obernai|vv|3||2 Rue de Berlin|67210||19r|1an|m

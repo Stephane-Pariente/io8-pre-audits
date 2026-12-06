@@ -10,10 +10,10 @@ Hôtel Restaurant le Vanillé|h|3|21|39 Promenade de la plage|06800||176|18l
 Hôtel Bleu Riviera|h|3|18|31 chemin de la minoterie|06800||16z|154
 Hôtel Brasilia|h|3|18|16 chemin des grands plans|06800||17h|15p
 Hôtel la Villa des Oliviers|h|3|15|13 RUE DES CAPUCINES|06800||179|18a
-Motel Ascot|mo||||06800||16s|17a
-Studiotel|mo||||06800||16d|168
+Motel Ascot|mo||||06800||16s|17a|o
+Studiotel|mo||||06800||16d|168|o
 Camping Green Park|cp|4||159 bis chemin du Vallon des Vaux|06800||1dn|17z|m
 Camping Val Fleuri|cp|3||139 vallon des Vaux|06800||1g1|178|m
 Camping la Rivière|cp|2||168 chemin des Salles|06800||1ie|13q|m
 Camping le Colombier|cp|3||35 chemin Sainte Colombe|06800||1bf|128|m
-Coralia Le Crystal|ch||||06800||19k|16e|m
+Coralia Le Crystal|ch||||06800||19k|16e|mo

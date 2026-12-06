@@ -1,10 +1,10 @@
 @f56116|47.4|-3.1|fr|Locmariaquer
 Hôtel la Voile|h|2|23|Place de l'Eglise|56740||1b7|172
 Hôtel le Relais de Kerpenhir|h|2|16|3 rue Henri Ezan|56740||189|195
-El Reve de Mer|mh||||56740||1en|12e
-L'Escale|h|||Place Dariorigum 1|56740||1b8|17f
-La Tykoumad|mh|||Impasse de la Ruche|56740||1ak|16d
-Le Neptune|h||||56740||1ah|192
+El Reve de Mer|mh||||56740||1en|12e|o
+L'Escale|h|||Place Dariorigum 1|56740||1b8|17f|o
+La Tykoumad|mh|||Impasse de la Ruche|56740||1ak|16d|o
+Le Neptune|h||||56740||1ah|192|o
 Camping Domaine de Kerpenhir|cp|2||2 rue Henri Ezan|56740||18c|192|m
 Camping Lann Brick|cp|3||18 Lieu-dit Lann Brick|56740||1dk|yw|m
 Camping Municipal la Falaise|cp|2||10 rue henri ezan|56740||17e|18i|m

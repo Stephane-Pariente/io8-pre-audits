@@ -2,10 +2,10 @@
 Brit Hotel Alencon|h|3|56|187 avenue du général Leclerc|61000||uu|1gs
 Hôtel ibis Alençon|h|3|52|13 place auguste poulet malassis|61000||10r|1gf
 Hôtel des Ducs|h|3|28|50 avenue Wilson|61000||117|1iv
-Hôtel de Normandie|h||||61000||11a|1iu
-Hôtel de Paris|h|||Rue Denis Papin 26|61000||116|1ix
-Le Chapeau Rouge|h||||61000||10l|1c9
-Le Hussard|h|||Place du Général de Gaulle 20|61000||116|1hy
+Hôtel de Normandie|h||||61000||11a|1iu|o
+Hôtel de Paris|h|||Rue Denis Papin 26|61000||116|1ix|o
+Le Chapeau Rouge|h||||61000||10l|1c9|o
+Le Hussard|h|||Place du Général de Gaulle 20|61000||116|1hy|o
 Camping de Guéramé|cp|1||65 rue de Guéramé|61000||yz|1c1|m
-L'Abricyclette|ch|||Rue des Châtelets 49|61000||12e|1ay|m
-Yoco Gîte|ap||||61000||113|1i1|m
+L'Abricyclette|ch|||Rue des Châtelets 49|61000||12e|1ay|mo
+Yoco Gîte|ap||||61000||113|1i1|mo

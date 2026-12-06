@@ -2,8 +2,8 @@
 Hôtel ibis Alès Centre-Ville|h|3|75|18 rue Edgar Quinet|30100||yd|1ek
 Hôtel Première Classe Alès|h|1|68|1577 chemin des sports|30100||u1|1hp
 Hôtel l'Escale d'Alès|h|2|50|5 Avenue André Malraux|30100||wh|1lk
-Campanile|h||||30100||zc|1dk
-Hôtel Durand|h|||Boulevard Anatole France 3|30100||zb|1fl
-Hôtel Le Riche|h||||30100||ze|1f5
-Hôtel Orly|h||||30100||yg|1du
-La Draille|h|||Avenue André Malraux 5|30100||we|1lk
+Campanile|h||||30100||zc|1dk|o
+Hôtel Durand|h|||Boulevard Anatole France 3|30100||zb|1fl|o
+Hôtel Le Riche|h||||30100||ze|1f5|o
+Hôtel Orly|h||||30100||yg|1du|o
+La Draille|h|||Avenue André Malraux 5|30100||we|1lk|o

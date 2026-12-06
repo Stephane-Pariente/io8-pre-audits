@@ -1,11 +1,11 @@
 @f67045|48.3|7.3|fr|Bischoffsheim
 Hôtel le Bischenberg|h|3|177|17 Rue Raiffeisen|67870||1dv|1cj
-Les Acacias|h||38|Rue des Acacias|67870||1fc|1n4
-Chez Liza|mh||1||67870||1fj|1hu
-Chez Denise et André Schnoering|mh||||67870||1fn|1hw
-Couvent du Bischenberg|mh||||67870||1ew|1du
-Gîte Lutz|mh||||67870||1g6|1gk
-Gîte Montillard|mh||||67870||1g9|1hu
-Gîte Scherer|mh||||67870||1g1|1hi
-Gîte Schweitzer|mh||||67870||1fy|1h3
-Gîte Fischer|ap||||67870||1gr|1jt|m
+Les Acacias|h||38|Rue des Acacias|67870||1fc|1n4|o
+Chez Liza|mh||1||67870||1fj|1hu|o
+Chez Denise et André Schnoering|mh||||67870||1fn|1hw|o
+Couvent du Bischenberg|mh||||67870||1ew|1du|o
+Gîte Lutz|mh||||67870||1g6|1gk|o
+Gîte Montillard|mh||||67870||1g9|1hu|o
+Gîte Scherer|mh||||67870||1g1|1hi|o
+Gîte Schweitzer|mh||||67870||1fy|1h3|o
+Gîte Fischer|ap||||67870||1gr|1jt|mo

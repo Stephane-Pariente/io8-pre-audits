@@ -1,15 +1,15 @@
 @f26086|44.6|5.4|fr|Châtillon-en-Diois
 Hôtel le Mont Barral|h|3|19|Hameau les Nonières|26410||127|16s
-Gîte|mh||||26410||q8|ms
-Gîte d'étape|mh||||26410||qq|nf
-Gîte des baumes de Baïn|mh||||26410||r3|mw
-La BERGERIE|mh||||26410||vz|105
-Le Château|mh||||26410||qd|ol
-Le Paons Du Jour|h|||Chemin de l'Abeurau|26410||p5|l5
-Le Sapin|mh||||26410||q4|pc
-Le Sareymond|mh||||26410||w6|107
+Gîte|mh||||26410||q8|ms|o
+Gîte d'étape|mh||||26410||qq|nf|o
+Gîte des baumes de Baïn|mh||||26410||r3|mw|o
+La BERGERIE|mh||||26410||vz|105|o
+Le Château|mh||||26410||qd|ol|o
+Le Paons Du Jour|h|||Chemin de l'Abeurau|26410||p5|l5|o
+Le Sapin|mh||||26410||q4|pc|o
+Le Sareymond|mh||||26410||w6|107|o
 Camping Gcu Châtillon-En-Diois|cp|1||30 chemin du Moulin|26410||pu|no|m
 Camping Municipal les Chaussières|cp|2||19 Chemin du Bez|26410||pw|o3|m
 Camping du Lac Bleu|cp|4||Quartier la Touche|26410||na|dy|m
-Le petit Paradis|ch||||26410||13n|102|m
+Le petit Paradis|ch||||26410||13n|102|mo
 Prl Valterra Lodges|pr|3||115 route de Die|26410||pl|li|m

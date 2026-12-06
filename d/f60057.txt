@@ -10,10 +10,10 @@ City Hôtel|h|3|61|3 rue Antonio de Hojas|60000||16a|1ir
 Hôtel ibis Styles Beauvais|h|3|60|21 avenue Montaigne|60000||uk|1mr
 Hôtel Kyriad Beauvais Sud|h|2|48|26 rue Gay Lussac|60000||u5|1mn
 Hôtel de la Cathédrale|h|3|12|11-13 rue Chambiges|60000||10m|1ex
-Au Nid du Thil|h|||Rue de Notre-Dame-du-Thil 65|60000||14b|1e0
-B&B Hôtel|h|||Rue de Saint-Ladre|60000||ty|1mc
-Chenal Hôtel|h|||Boulevard du Général de Gaulle 63|60000||z9|1gh
-Formule 1|h||||60000||un|1mv
-Foyer des jeunes travailleurs|ah||||60000||ya|1ee
-Hôtel Saint-Vincent|h|||Rue de Clermont 241|60000||109|1oj
-Hôtel du Cygne|h||||60000||10m|1f6
+Au Nid du Thil|h|||Rue de Notre-Dame-du-Thil 65|60000||14b|1e0|o
+B&B Hôtel|h|||Rue de Saint-Ladre|60000||ty|1mc|o
+Chenal Hôtel|h|||Boulevard du Général de Gaulle 63|60000||z9|1gh|o
+Formule 1|h||||60000||un|1mv|o
+Foyer des jeunes travailleurs|ah||||60000||ya|1ee|o
+Hôtel Saint-Vincent|h|||Rue de Clermont 241|60000||109|1oj|o
+Hôtel du Cygne|h||||60000||10m|1f6|o

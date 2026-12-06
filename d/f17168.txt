@@ -2,14 +2,14 @@
 Grand Hôtel des Bains|h|3|37|15 rue du Général Bruncher|17450||1fv|st
 Hôtel la Roseraie|h|2|18|2 rue éric tabarly|17450||1hs|s4
 Hôtel le Galet Bleu|h|2|11|20 rue du général BRUNCHER|17450||1ft|sv
-Le Bois Vert|mh||||17450||1gz|s4
-Les Portes du Pertuis|mh||||17450||1g4|zd
-Regard sur les Îles|mh||||17450||1el|x5
+Le Bois Vert|mh||||17450||1gz|s4|o
+Les Portes du Pertuis|mh||||17450||1g4|zd|o
+Regard sur les Îles|mh||||17450||1el|x5|o
 Camping Azureva Fouras|cp|3||Route de Soumard – BP 49|17450||1df|xk|m
 Camping de l’Espérance|cp|1||Route de l'espérance|17450||1cp|wq|m
 Camping le Cadoret|cp|3||Boulevard de Chaterny|17450||1hl|vb|m
-Chalet (nom non renseigné)|ch||||17450||1e7|xi|m
-Chalet (nom non renseigné)|ch||||17450||1ea|xm|m
-La Guillaumette|ch|||Rue de la Fée au Bois 6|17450||1gi|tw|m
-La salamandre|ch||||17450||1cl|wm|m
+Chalet (nom non renseigné)|ch||||17450||1e7|xi|mo
+Chalet (nom non renseigné)|ch||||17450||1ea|xm|mo
+La Guillaumette|ch|||Rue de la Fée au Bois 6|17450||1gi|tw|mo
+La salamandre|ch||||17450||1cl|wm|mo
 Village de Vacances Azureva Fouras|vv|3||9 route de Soumard|17450||1dl|x9|m

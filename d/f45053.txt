@@ -1,8 +1,8 @@
 @f45053|47.5|2.6|fr|Briare
 Hôtel le Cerf|h|3|22|22/24 Boulevard Buyser|45250||13b|11r
 Hôtel le Domaine des Roches|h|4|13|2 rue de la plaine|45250||14v|11s
-Au clos des hirondelles|h||||45250||12e|111
-Domaine de La Thiau|mh|||Route de Gien 109|45250||1aa|qq
-Hôtel du Centre|h||||45250||129|12t
+Au clos des hirondelles|h||||45250||12e|111|o
+Domaine de La Thiau|mh|||Route de Gien 109|45250||1aa|qq|o
+Hôtel du Centre|h||||45250||129|12t|o
 Camping le Martinet|cp|3||Val martinet|45250||130|zf|m
-Gite du Pont Canal|ch||||45250||10s|12k|m
+Gite du Pont Canal|ch||||45250||10s|12k|mo

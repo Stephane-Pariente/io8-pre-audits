@@ -6,11 +6,11 @@ L'incantu|rt|3|16|Résidence L'Incantu|20245|||
 Hôtel le Filosorma|h|3|14|Route du Bord de mer|20245||vu|1ap
 Résidence A Punta|rt|3|12|Lieu dit filippaghju|20245||un|15x
 Hôtel Restaurant l'Alivu|h|2|7|Route du bord de mer|20245||vu|1ap
-Hôtel Camparellu|h||9||20245||uw|14u
-A Martinella|mh||||20245||v9|140
-Fior di Macchia|mh||||20245||ux|15r
-Hôtel l'Alivu|h||||20245||v6|147
-U Filipaghju|mh||||20245||uv|15q
+Hôtel Camparellu|h||9||20245||uw|14u|o
+A Martinella|mh||||20245||v9|140|o
+Fior di Macchia|mh||||20245||ux|15r|o
+Hôtel l'Alivu|h||||20245||v6|147|o
+U Filipaghju|mh||||20245||uv|15q|o
 Camping Casadiluna|cp|3||Lieu-dit Vaitella|20245||vt|1j6|m
-I Mucchji|ap||||20245||um|14h|m
-Villa Primavera|ap||||20245||us|15v|m
+I Mucchji|ap||||20245||um|14h|mo
+Villa Primavera|ap||||20245||us|15v|mo

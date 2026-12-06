@@ -13,14 +13,14 @@ Hôtel Campanile Cholet|h|3|40|Parc de Carteron|49300||15b|1s2
 Hôtel l'Europe|h|2|21|15 place du 77ème régiment d'infanterie|49300||19z|1rn
 Résidence Appart Hôtel Cholet|rt|3|16|1 rue quebec|49300||15a|1rx
 Hotel le Cormier 9|h|2|15|2 rue Monge|49300||10t|1gr
-Coclico|h||8||49300||12n|21p
-B&B Hotel|h||||49300||1du|232
-Château de la Tremblaye|h||||49300||xh|1hf
-Hôtel La Godinière|ah||||49300||1ar|1il
-Ibis|h||||49300||13r|1jo
-Les Acacias|h||||49300||19y|1uf
-The Originals Access, Hôtel Cholet Gare|h|||Place du 77ᵉ Régiment d’Infanterie 11|49300||19w|1ro
-Chalet (nom non renseigné)|ch||||49300||11n|1z9|m
-Chalet (nom non renseigné)|ch||||49300||11q|1zc|m
-Chalet (nom non renseigné)|ch||||49300||11q|1z2|m
-Quality Suites Cholet|ap|||Rue de la Mutualité 75|49300||17h|1lp|m
+Coclico|h||8||49300||12n|21p|o
+B&B Hotel|h||||49300||1du|232|o
+Château de la Tremblaye|h||||49300||xh|1hf|o
+Hôtel La Godinière|ah||||49300||1ar|1il|o
+Ibis|h||||49300||13r|1jo|o
+Les Acacias|h||||49300||19y|1uf|o
+The Originals Access, Hôtel Cholet Gare|h|||Place du 77ᵉ Régiment d’Infanterie 11|49300||19w|1ro|o
+Chalet (nom non renseigné)|ch||||49300||11n|1z9|mo
+Chalet (nom non renseigné)|ch||||49300||11q|1zc|mo
+Chalet (nom non renseigné)|ch||||49300||11q|1z2|mo
+Quality Suites Cholet|ap|||Rue de la Mutualité 75|49300||17h|1lp|mo

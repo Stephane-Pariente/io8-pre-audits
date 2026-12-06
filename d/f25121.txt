@@ -1,16 +1,16 @@
 @f25121|46.5|6.0|fr|Chapelle-des-Bois
 Auberge la Maison du Montagnon|ac||24|6, chemin du grand tétras|25240||s7|vj
-La maison de la Combe des Cives|mh|||La combe des Cives|25240||yk|119
-Les Clochettes du Risoux|h|2||Place de l'Église 2|25240||r7|vm
-Les Myrtillons|mh|||22|25240||sb|vo
-Chalet (nom non renseigné)|ch||||25240||s1|vr|m
-Chalet (nom non renseigné)|ch||||25240||sk|vl|m
-Chalet (nom non renseigné)|ch||||25240||sj|vr|m
-Chalet des Anges|ch||||25240||ss|yi|m
-Gîtes David|ch||||25240||re|vl|m
-Le Grand Tétras|ch||||25240||s9|vm|m
-Les Campanelles|ap||||25240||se|ut|m
-Les Landrys|ch|||3|25240||rp|tc|m
-Les Sabots de Vénus|ch||||25240||si|vi|m
-Nordique Symbiose|ap||||25240||sg|vd|m
+La maison de la Combe des Cives|mh|||La combe des Cives|25240||yk|119|o
+Les Clochettes du Risoux|h|2||Place de l'Église 2|25240||r7|vm|o
+Les Myrtillons|mh|||22|25240||sb|vo|o
+Chalet (nom non renseigné)|ch||||25240||s1|vr|mo
+Chalet (nom non renseigné)|ch||||25240||sk|vl|mo
+Chalet (nom non renseigné)|ch||||25240||sj|vr|mo
+Chalet des Anges|ch||||25240||ss|yi|mo
+Gîtes David|ch||||25240||re|vl|mo
+Le Grand Tétras|ch||||25240||s9|vm|mo
+Les Campanelles|ap||||25240||se|ut|mo
+Les Landrys|ch|||3|25240||rp|tc|mo
+Les Sabots de Vénus|ch||||25240||si|vi|mo
+Nordique Symbiose|ap||||25240||sg|vd|mo
 Village Club Miléade de Chapelle des Bois|vv|3||2 Chemin du marais blanc|25240||sl|va|m

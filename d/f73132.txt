@@ -7,12 +7,12 @@ Hôtel le Calgary|h|3|41|73 rue Périots|73620||185|11x
 Residence les Armaillis|rt|4|21|242 rue  des prés|73620||17t|148
 Hôtel le Véry|h|2|14|541 avenue des Jeux Olympiques|73620||17g|139
 Hôtel Restaurant la Ferme du Chozal|h|4|12|361 Route des combes|73620||15m|1e6
-Chalet Nomad|mh||||73620||16t|1gf
-La Chaudane|mh||||73620||1c2|1tb
-Les chalets d'émeraude|h|||Route de la Traie|73620||16y|13r
-Chalet (nom non renseigné)|ch||||73620||15y|1fk|m
-Chalet (nom non renseigné)|ch|||59|73620||17r|13l|m
-Chalet de la Pat|ch||||73620||1cc|1v9|m
-Hôtel (nom non renseigné)|h||||73620||15n|1dw|m
-Le Glopet|ch||||73620||15o|1i4|m
-XXL Locations|ap|||31|73620||183|11s|m
+Chalet Nomad|mh||||73620||16t|1gf|o
+La Chaudane|mh||||73620||1c2|1tb|o
+Les chalets d'émeraude|h|||Route de la Traie|73620||16y|13r|o
+Chalet (nom non renseigné)|ch||||73620||15y|1fk|mo
+Chalet (nom non renseigné)|ch|||59|73620||17r|13l|mo
+Chalet de la Pat|ch||||73620||1cc|1v9|mo
+Hôtel (nom non renseigné)|h||||73620||15n|1dw|mo
+Le Glopet|ch||||73620||15o|1i4|mo
+XXL Locations|ap|||31|73620||183|11s|mo

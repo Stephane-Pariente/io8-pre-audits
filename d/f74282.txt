@@ -1,11 +1,11 @@
 @f74282|45.8|6.0|fr|Fillière
-Auberge des Glières|h|3|17|Chemin de l'Auberge 305|74570||19p|2io
-La Métralière|ah||15|Route des Glières 1596|74570||19m|2j9
-Domaine de la Sapinière|mh||8|Allée de la Sapinière 912T|74570||1ox|23j
-Chez Merlin|mh||4||74570||1b6|2lh
-Les Lanfian'nes|ah||3|Route du Plateau 862|74570||184|2h6
-Chez la Constance|ah||||74570||1d3|2oy
-Hôtel Auberge Camelia|h||||74570||1cn|1os
-Chalet Vauthey|ch||4|Route des Glières 948|74570||18e|2hd|m
-Gîte du Collet|ch||2|Chemin du Collet 51|74570||17h|2eh|m
-Le Ryokan|ch||||74570||1b7|v5|m
+Auberge des Glières|h|3|17|Chemin de l'Auberge 305|74570||19p|2io|o
+La Métralière|ah||15|Route des Glières 1596|74570||19m|2j9|o
+Domaine de la Sapinière|mh||8|Allée de la Sapinière 912T|74570||1ox|23j|o
+Chez Merlin|mh||4||74570||1b6|2lh|o
+Les Lanfian'nes|ah||3|Route du Plateau 862|74570||184|2h6|o
+Chez la Constance|ah||||74570||1d3|2oy|o
+Hôtel Auberge Camelia|h||||74570||1cn|1os|o
+Chalet Vauthey|ch||4|Route des Glières 948|74570||18e|2hd|mo
+Gîte du Collet|ch||2|Chemin du Collet 51|74570||17h|2eh|mo
+Le Ryokan|ch||||74570||1b7|v5|mo

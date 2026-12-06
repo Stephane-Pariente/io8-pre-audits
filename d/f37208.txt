@@ -1,9 +1,9 @@
 @f37208|47.2|0.6|fr|Saint-Avertin
 Hôtel B&B Tours Parc Expo Saint-Avertin|h|2|57|8 rue du Pont de l'Arche|37550||1bd|we
 Hôtel The Originals City Ambacia|h|3|38|22 rue de la Tuilerie|37550||1ai|wp
-Le Faisan|h|2|30||37550||1ag|ze
-P'tit Déj Hôtel|h|2|26||37550||1at|wt
-La Sorellerie|mh||3||37550||1aa|11c
-B&B Hôtel|h|||Rue du Pont-de-l'Arche 8|37550||1bb|wc
+Le Faisan|h|2|30||37550||1ag|ze|o
+P'tit Déj Hôtel|h|2|26||37550||1at|wt|o
+La Sorellerie|mh||3||37550||1aa|11c|o
+B&B Hôtel|h|||Rue du Pont-de-l'Arche 8|37550||1bb|wc|o
 Camping Tours Val de Loire|cp|4||61 rue de Rochepinard|37550||1be|y8|m
-Un Verger en Ville|ch||||37550||159|wd|m
+Un Verger en Ville|ch||||37550||159|wd|mo

@@ -12,7 +12,7 @@ Oliveiras Village Agroturismo|ag||9|Rua Joaquim Augusto F. Cardoso, nº 490|4600
 Vila Coura|ag||9|Rua Dona Eduarda Matos, nº 607|4600-789|Vila Caiz|z6|i2
 Agroturismo Quinta de Travancela|ag||7|Rua de Felgueiras, 15|4605-125|Mancelos|19m|8w
 Casa da Pedra|cc||7|Casa da Pedra, Lugar da Pedra|4600-801|Vila Chã Do Marão|1gv|1c9
-Casa do Fontão|mh||6|Rua Fernando Pessoa 149|4600-079||1c3|12s
+Casa do Fontão|mh||6|Rua Fernando Pessoa 149|4600-079||1c3|12s|o
 Rosa Mel Casas de Campo|cc||6|Rua da Eira Grande, 86|4600-552|Candemil|14b|1ow
 Alvarinho Villa|ag||5|Rua da Devesa Alta|4615-209|União Das Freguesias De Figueiró (Santiago E Santa Cristina)|1kj|cg
 Quinta dos Pinheirais|ag||5|Rua do Mosteiro nº 142|4605-457|Travanca|1e3|1l
@@ -24,18 +24,18 @@ Recanto de Passos|ag||4|Rua do Cabo, nº370|4600-594|Fregim|1iw|14t
 Casa de Infesta|cc||3|Rua de Fundo de Vila, 61|4600-741|Gouveia (São Simão)|10x|17i
 Casal de Aboadela|cc||3|Rua do Casal, 125|4600-500|União Das Freguesias De Aboadela, Sanche E Várzea|1em|1mj
 Quinta do Santinho|ag||1|Rua Divino Salvador nº 2097|4600-723|Salvador Do Monte|13b|uv
-Aldeia do Tâmega|h||||||15b|q0
-Casa da Costa Grande|mh|||CM1197 4 562, 4605-454|||1aw|4s
-Casa da Juventude|ah||||||1ag|xm
-Casa do Fontanário Stay|mh||||||1ax|x1
-Casa do Outeiro|mh||||||up|1s5
-Des Arts Hostel and Suites|ah||||||1aw|x8
-Hospedaria Principe|h||||||1an|yt
-Hospedaria Tâmega|h||||||1a8|zv
-Quinta da Azenha|h||||||w6|ki
-Quinta da Pousadela|mh||||||1il|1f3
-Casa dos Motas|ch||||||vs|1qw|m
-Hôtel (nom non renseigné)|h||||||1gf|10|m
-Hôtel (nom non renseigné)|h||||||1pk|m4|m
+Aldeia do Tâmega|h||||||15b|q0|o
+Casa da Costa Grande|mh|||CM1197 4 562, 4605-454|||1aw|4s|o
+Casa da Juventude|ah||||||1ag|xm|o
+Casa do Fontanário Stay|mh||||||1ax|x1|o
+Casa do Outeiro|mh||||||up|1s5|o
+Des Arts Hostel and Suites|ah||||||1aw|x8|o
+Hospedaria Principe|h||||||1an|yt|o
+Hospedaria Tâmega|h||||||1a8|zv|o
+Quinta da Azenha|h||||||w6|ki|o
+Quinta da Pousadela|mh||||||1il|1f3|o
+Casa dos Motas|ch||||||vs|1qw|mo
+Hôtel (nom non renseigné)|h||||||1gf|10|mo
+Hôtel (nom non renseigné)|h||||||1pk|m4|mo
 Parque de Campismo do Penedo da Rainha|cp|3||Rua Pedro Alvéolos, Gatão|4600-099|União Das Freguesias De Amarante (São Gonçalo), Madalena, Cepelos E Gatão|1e8|10d|m
-Quinta Encosta do Marão|ch||||||x2|1ou|m
+Quinta Encosta do Marão|ch||||||x2|1ou|mo

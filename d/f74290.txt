@@ -1,7 +1,7 @@
 @f74290|45.9|6.8|fr|Vallorcine
 Résidence Dormio Resort les Portes du Mont Blanc|rt|4|50|Lieu-dit Plan de l'Envers|74660||10k|10w
-L'Anatase|mh||||74660||11o|11d
-La Ferme des Cimes|mh|||Route du Col 1046|74660||z5|yi
-Le Buet|h||||74660||x7|x5
-The Guest House & Ski Lodge|mh|||Chalet Chaudet, Le Morzay|74660||zt|yv
-Chalet Skiroc|ch||||74660||wd|wy|m
+L'Anatase|mh||||74660||11o|11d|o
+La Ferme des Cimes|mh|||Route du Col 1046|74660||z5|yi|o
+Le Buet|h||||74660||x7|x5|o
+The Guest House & Ski Lodge|mh|||Chalet Chaudet, Le Morzay|74660||zt|yv|o
+Chalet Skiroc|ch||||74660||wd|wy|mo

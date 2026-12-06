@@ -2,12 +2,12 @@
 Hôtel la Sommellerie|h|3|16|2268 route de Roquemaure|84230||19i|1i6
 Hôtel Restaurant la Mère Germaine|h|4|12|3 RUE JOSEPH DUCOS|84230||17d|1sa
 Hostellerie du Château des Fines Roches|h|4|11|1901 route de Sorgues|84230||13y|1wx
-La Garbure|h||8||84230||17d|1sa
-Espace de l'Hers B&B|mh||4|Chemin de l'Hers|84230||16n|1iu
-Accueil cabanes des grands cépages|h||||84230||z5|1xc
-La Muscardine|mh||||84230||17s|1t2
-The Wine b&b "Chez la Sommelière"|mh||||84230||17u|1sx
-gîte Melchor Mage|mh||||84230||17x|1st
-Plan d'eau de La Lionne|ch||15|Chemin des Pompes 2217-2639|84700||z9|1wr|m
+La Garbure|h||8||84230||17d|1sa|o
+Espace de l'Hers B&B|mh||4|Chemin de l'Hers|84230||16n|1iu|o
+Accueil cabanes des grands cépages|h||||84230||z5|1xc|o
+La Muscardine|mh||||84230||17s|1t2|o
+The Wine b&b "Chez la Sommelière"|mh||||84230||17u|1sx|o
+gîte Melchor Mage|mh||||84230||17x|1st|o
+Plan d'eau de La Lionne|ch||15|Chemin des Pompes 2217-2639|84700||z9|1wr|mo
 Camping l'Art de Vivre|cp|3||960 Chemin de l'Islon Saint Luc|84230||13a|1qa|m
-Ferme de l'Arnesque|ap||||84230||1cm|1mk|m
+Ferme de l'Arnesque|ap||||84230||1cm|1mk|mo

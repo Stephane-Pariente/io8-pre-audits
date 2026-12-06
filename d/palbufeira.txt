@@ -136,7 +136,7 @@ Hotel Apartamento Forte do Vale|ha|5|6|Urbanização Vale Mangude, Lote 80A - Ru
 Hotel Brisa Sol|ha|4|6|Rua do Municipio, Lote 27|8200-161|Albufeira E Olhos De Água|1gz|1zl
 Hotel Apartamento Vila Galé Cerro Alagoa|ha|4|3|Rua do Munícipio, lote 26|8200-161|Albufeira E Olhos De Água|1gu|1z7
 Aldeamento Turistico Alfagar|al|3|226|Santa Eulália - Apartado 866|8200-269|Albufeira E Olhos De Água|1gn|28m
-Pine Cliffs Ocean Suites|h|5|215||||1hf|2hq
+Pine Cliffs Ocean Suites|h|5|215||||1hf|2hq|o
 Aldeamento Turístico Hapimag|al|3|213|Praia do Castelo|8200-385|Albufeira E Olhos De Água|1d0|1kx
 Aldeamento Turístico Quinta da Balaia|al|4|212|Quinta da Balaia|8200-594|Albufeira E Olhos De Água|1j4|26l
 Eden Villas & Apartments|al|4|198|Loteamento Quinta da Bolota, Lote 2, Vale de Sta. Maria|8200-080|Albufeira E Olhos De Água|1kb|1u4
@@ -153,77 +153,77 @@ Flor da Laranja A|cc||6|Estrada de Vale Carro Cx. P. 401-Z|8200-636|Albufeira E 
 Otília e Laranjeira|ag||4|Caminho do Monte Velho|8200-404|Albufeira E Olhos De Água|1m5|28u
 Quinta das Laranjeiras|cc||4|Caminho do Areeiro|8200-456|Paderne|2ee|28d
 montecortelhas|cc||3|Caminho do monte cx. postal 311t guia|8200-413|Guia|1su|1hg
-BnB Homes Property Management company. Villa for holidays with a pool. +351917282868|mh||1|R. da Vela Latina 25|8200-312||1ej|1ql
-BnB Homes Property Management. Apartments for rent. +351917282868|mh||1|Rua do Oceano 24|8200-163||1ge|1z5
-Adriana Beach Club Resort Hotel|h||||||1es|2q3
-Alfagar Cerro alpique 2|h|3|||||1hb|1xb
-Alfagar Village|h||||||1gy|28w
-Altaoura|h||||||1h3|227
-Apartotel Balaia Plaza|h||||||1hb|28i
-Apartotel Condomíno do Sol|h||||||1hc|28q
-Apts Elma|h|||Rua Columbano Bordalo Pinheiro|||1fr|21h
-Balaia Golf Village Resort|h||||||1hl|29b
-CS Palm Village|h||||||1hz|1e0
-CS Resorts Club|h|5|||||1gq|1df
-CS Salgados Grande Hotel|h||||||1ht|1dl
-CS Vila das Lagoas Holiday Apartments & Townhouses|h|5|||||1gt|1dq
-Casa Palhinha|mh||||||1ma|1tx
-Clube do Mónaco|h|3|||||1ge|1xv
-Dianamar|mh||||||1fe|1vo
-Galé Mar|h||||||1dx|1gv
-Lost & Found|h||||||1ga|1lg
-Peneco|mh||||||1g5|1wk
-Pousada Moinho do Pedro|h|||37.158333, -8.308333|||1zr|1h9
-Quinta do Miradouro|mh||||||1pp|1p1
-Residencia Bella Vista|mh||||||1ec|1p8
-Residencial Vila Bela|mh||||||1fi|1vb
-Salgados Dunas Suites|h|5|||||1g7|1dc
-Sereia Ponte|mh||||||1g1|1wn
-Valmangude Jardim|h||||||1h9|21w
-Vegas Residence|h|3|||||1gb|1x3
-Vila Catarina|h|||Estrada das Sesmarinas|8200-651 Albufeira||1ec|1pd
-Vila Channa|mh||||||1e9|1ob
-Vila Joya|mh||||||1e0|1fx
-Vila Olimpica|mh|||Estrada das Açoteias|8200-380||1j8|2iq
-Vilanova Resort|h|3|||||1ho|23x
-Villa Adele|h|||Vila Adele Road|||1jn|1ri
-Villa Alice|h||||||1qn|1ix
-Villa Estela|mh||||||1e1|1h6
-Villa Plus Neptuno Sol|mh||||||1h7|22r
-Villa Rafael|mh||||||1eg|1py
-Villa bonita|h||||||1g8|1py
-Vista das Ondas|h|||Caminho do Vale da Azinheira|8200-633||1i1|2dl
-Algarve apartment falésia|ap||2|Rua infante D.henrique 25|8200-909||1hc|2jw|m
-Apartment 724 - Casa da calma|ap||2|Balaia Golf Village 724|8200-594||1jc|29b|m
-Areias Da Gale|ap||1|Praceta do Barlavento 2ºDt|8200-424||1ex|1gg|m
-BnB Homes Property Management, t. 351917282868|ap||1|Rua José Ramos Pimenta Condominio Encosta Da Orada, Blooc "H"|8200-147||1gc|1u6|m
-BnB Homes Property Management, t. 351917282868|ap||1|Estrada das Acoteias|8200-378||1ia|2jg|m
-BnB Homes Property Management, t. 351917282868|ap||1|Largo de Camões 11|8200-062||1fo|1uz|m
-BnB Homes Property Management, t. 351917282868|ap||1|Avenida dos Descobrimentos|8200-260||1ic|247|m
-BnB Homes Property Management, t. 351917282868|ap||1|Colina do Sol 1|8200-188||1ib|1u2|m
-BnB Homes Property Management, t. 351917282868|ap||1|Urbanização Salgados Village 41|8200-424||1gb|1ek|m
-Al-Buheira Palace|ap||||||1fs|1vw|m
-Apartamentos Carruna|ap||||||1gv|25c|m
-Apartamentos Naturmar Bloco B|ap|||Beco dos Lopos 6|8200-642||1hc|2dw|m
-Appartement touristique (nom non renseigné)|ap||||||1e9|1pz|m
-Appartement touristique (nom non renseigné)|ap||||||1hi|247|m
-Casa Laranjinha|ap||||||1h2|2dy|m
-Casa Lisa|ap||||||1e9|1py|m
-Choromar|ap||||||1kf|256|m
+BnB Homes Property Management company. Villa for holidays with a pool. +351917282868|mh||1|R. da Vela Latina 25|8200-312||1ej|1ql|o
+BnB Homes Property Management. Apartments for rent. +351917282868|mh||1|Rua do Oceano 24|8200-163||1ge|1z5|o
+Adriana Beach Club Resort Hotel|h||||||1es|2q3|o
+Alfagar Cerro alpique 2|h|3|||||1hb|1xb|o
+Alfagar Village|h||||||1gy|28w|o
+Altaoura|h||||||1h3|227|o
+Apartotel Balaia Plaza|h||||||1hb|28i|o
+Apartotel Condomíno do Sol|h||||||1hc|28q|o
+Apts Elma|h|||Rua Columbano Bordalo Pinheiro|||1fr|21h|o
+Balaia Golf Village Resort|h||||||1hl|29b|o
+CS Palm Village|h||||||1hz|1e0|o
+CS Resorts Club|h|5|||||1gq|1df|o
+CS Salgados Grande Hotel|h||||||1ht|1dl|o
+CS Vila das Lagoas Holiday Apartments & Townhouses|h|5|||||1gt|1dq|o
+Casa Palhinha|mh||||||1ma|1tx|o
+Clube do Mónaco|h|3|||||1ge|1xv|o
+Dianamar|mh||||||1fe|1vo|o
+Galé Mar|h||||||1dx|1gv|o
+Lost & Found|h||||||1ga|1lg|o
+Peneco|mh||||||1g5|1wk|o
+Pousada Moinho do Pedro|h|||37.158333, -8.308333|||1zr|1h9|o
+Quinta do Miradouro|mh||||||1pp|1p1|o
+Residencia Bella Vista|mh||||||1ec|1p8|o
+Residencial Vila Bela|mh||||||1fi|1vb|o
+Salgados Dunas Suites|h|5|||||1g7|1dc|o
+Sereia Ponte|mh||||||1g1|1wn|o
+Valmangude Jardim|h||||||1h9|21w|o
+Vegas Residence|h|3|||||1gb|1x3|o
+Vila Catarina|h|||Estrada das Sesmarinas|8200-651 Albufeira||1ec|1pd|o
+Vila Channa|mh||||||1e9|1ob|o
+Vila Joya|mh||||||1e0|1fx|o
+Vila Olimpica|mh|||Estrada das Açoteias|8200-380||1j8|2iq|o
+Vilanova Resort|h|3|||||1ho|23x|o
+Villa Adele|h|||Vila Adele Road|||1jn|1ri|o
+Villa Alice|h||||||1qn|1ix|o
+Villa Estela|mh||||||1e1|1h6|o
+Villa Plus Neptuno Sol|mh||||||1h7|22r|o
+Villa Rafael|mh||||||1eg|1py|o
+Villa bonita|h||||||1g8|1py|o
+Vista das Ondas|h|||Caminho do Vale da Azinheira|8200-633||1i1|2dl|o
+Algarve apartment falésia|ap||2|Rua infante D.henrique 25|8200-909||1hc|2jw|mo
+Apartment 724 - Casa da calma|ap||2|Balaia Golf Village 724|8200-594||1jc|29b|mo
+Areias Da Gale|ap||1|Praceta do Barlavento 2ºDt|8200-424||1ex|1gg|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Rua José Ramos Pimenta Condominio Encosta Da Orada, Blooc "H"|8200-147||1gc|1u6|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Estrada das Acoteias|8200-378||1ia|2jg|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Largo de Camões 11|8200-062||1fo|1uz|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Avenida dos Descobrimentos|8200-260||1ic|247|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Colina do Sol 1|8200-188||1ib|1u2|mo
+BnB Homes Property Management, t. 351917282868|ap||1|Urbanização Salgados Village 41|8200-424||1gb|1ek|mo
+Al-Buheira Palace|ap||||||1fs|1vw|mo
+Apartamentos Carruna|ap||||||1gv|25c|mo
+Apartamentos Naturmar Bloco B|ap|||Beco dos Lopos 6|8200-642||1hc|2dw|mo
+Appartement touristique (nom non renseigné)|ap||||||1e9|1pz|mo
+Appartement touristique (nom non renseigné)|ap||||||1hi|247|mo
+Casa Laranjinha|ap||||||1h2|2dy|mo
+Casa Lisa|ap||||||1e9|1py|mo
+Choromar|ap||||||1kf|256|mo
 Holacamp Albufeira|cp|4||Estrada das Ferreiras|8200-555|Albufeira E Olhos De Água|1l7|1x4|m
-Hôtel (nom non renseigné)|h||||||1fw|23p|m
-Hôtel (nom non renseigné)|h||||||1g4|246|m
-Hôtel (nom non renseigné)|h||||||1fx|24a|m
-Hôtel (nom non renseigné)|h||||||1fw|23y|m
-Hôtel (nom non renseigné)|h||||||1ga|23p|m
-Hôtel (nom non renseigné)|h||||||1hh|24p|m
-Hôtel (nom non renseigné)|h||||||1hf|24k|m
-Hôtel (nom non renseigné)|h||||||1ha|22e|m
-Hôtel (nom non renseigné)|h||||||1jg|247|m
-LT Beach Apartment|ap|||Travessa Diogo 9|8200-162||1g3|1xi|m
-Mccaigs Holiday apartments|ap||||||1j1|2eh|m
-Monte dos Avós|ap||||||1l4|1f2|m
-Motel (nom non renseigné)|mo||||||1kd|2ko|m
-Son of a beach|ap||||||1gf|1wf|m
-Vale de Carros|ap||||||1ji|2ij|m
-Villa Plus Vila Papi|ch||||||1ha|234|m
+Hôtel (nom non renseigné)|h||||||1fw|23p|mo
+Hôtel (nom non renseigné)|h||||||1g4|246|mo
+Hôtel (nom non renseigné)|h||||||1fx|24a|mo
+Hôtel (nom non renseigné)|h||||||1fw|23y|mo
+Hôtel (nom non renseigné)|h||||||1ga|23p|mo
+Hôtel (nom non renseigné)|h||||||1hh|24p|mo
+Hôtel (nom non renseigné)|h||||||1hf|24k|mo
+Hôtel (nom non renseigné)|h||||||1ha|22e|mo
+Hôtel (nom non renseigné)|h||||||1jg|247|mo
+LT Beach Apartment|ap|||Travessa Diogo 9|8200-162||1g3|1xi|mo
+Mccaigs Holiday apartments|ap||||||1j1|2eh|mo
+Monte dos Avós|ap||||||1l4|1f2|mo
+Motel (nom non renseigné)|mo||||||1kd|2ko|mo
+Son of a beach|ap||||||1gf|1wf|mo
+Vale de Carros|ap||||||1ji|2ij|mo
+Villa Plus Vila Papi|ch||||||1ha|234|mo

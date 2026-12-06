@@ -16,14 +16,14 @@ L'hôtel Chartres|h|3|37|28 rue du Grand Faubourg|28000||13y|1el
 Hôtel Jehan de Beauce|h|4|35|1 place Pierre Semard|28000||150|1ej
 Hôtel des Poèmes de Chartres|h|3|29|5 Place Pierre Sémard|28000||151|1ei
 Hôtel du Boeuf Couronné|h|3|17|15 place Châtelet|28000||14q|1ey
-Maunoury Citybreak Maison d'hôtes|h||3|Rue du Docteur Maunoury 26|28000||13j|1es
-Auberge de jeunesse|ah||||28000||15s|1iq
-Campanile|h||||28000||14y|1es
-Centre Oecuménique et Artistique de Chartres|h|||Rue du Docteur Jacques de Fourmestraux 13|28000||157|1fi
-Hôtel Harvey|h|||Place Pierre Sémard 10|28000||15c|1ek
-Hôtel Métropole|h||||28000||16v|1g3
-Hôtellerie Saint-Yves|mh||||28000||153|1gn
-L'Hôtel|h|||Rue du Grand Faubourg 28|28000||141|1ej
-Le Chêne Fleuri|h||||28000||146|1i1
+Maunoury Citybreak Maison d'hôtes|h||3|Rue du Docteur Maunoury 26|28000||13j|1es|o
+Auberge de jeunesse|ah||||28000||15s|1iq|o
+Campanile|h||||28000||14y|1es|o
+Centre Oecuménique et Artistique de Chartres|h|||Rue du Docteur Jacques de Fourmestraux 13|28000||157|1fi|o
+Hôtel Harvey|h|||Place Pierre Sémard 10|28000||15c|1ek|o
+Hôtel Métropole|h||||28000||16v|1g3|o
+Hôtellerie Saint-Yves|mh||||28000||153|1gn|o
+L'Hôtel|h|||Rue du Grand Faubourg 28|28000||141|1ej|o
+Le Chêne Fleuri|h||||28000||146|1i1|o
 Camping de Chartres|cp|3||9 Rue Launay|28000||11b|1jb|m
-Les Conviv'hôtes|ch||||28000||14i|1hs|m
+Les Conviv'hôtes|ch||||28000||14i|1hs|mo

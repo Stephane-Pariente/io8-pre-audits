@@ -1,11 +1,11 @@
 @f68028|48.1|7.2|fr|Bergheim
 Résidence Odalys le Domaine des Rois|rt|3|74|12 faubourg Saint Pierre|68750||tm|174
 Hôtel la Cour du Bailli|h|3|36|57 grand rue|68750||te|18b
-Le Dom' Ange|h||||68750||t7|19e
-Le Manoir des Sens|mh||||68750||11h|tp
-s'Harzala|mh||||68750||t8|19x
-Au Pied des Vignes|ch|||Faubourg Saint-Pierre 34|68750||tz|15x|m
-Chalet (nom non renseigné)|ch||||68750||sd|1av|m
-Gite de France|ch||||68750||sl|1a5|m
-Gite de France|ch||||68750||tb|19s|m
-Gite de France|ch||||68750||tf|18c|m
+Le Dom' Ange|h||||68750||t7|19e|o
+Le Manoir des Sens|mh||||68750||11h|tp|o
+s'Harzala|mh||||68750||t8|19x|o
+Au Pied des Vignes|ch|||Faubourg Saint-Pierre 34|68750||tz|15x|mo
+Chalet (nom non renseigné)|ch||||68750||sd|1av|mo
+Gite de France|ch||||68750||sl|1a5|mo
+Gite de France|ch||||68750||tb|19s|mo
+Gite de France|ch||||68750||tf|18c|mo

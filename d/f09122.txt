@@ -4,8 +4,8 @@ Hôtel The Originals Access Foix|h|2|43|Lieu-dit le Couloumié|09000||1ha|vy
 Hôtel du Lac|h|3|35|Route de Toulouse|09000||1ia|w2
 Hôtel Restaurant Lons|h|3|24|6 Place Georges Dutilh|09000||1a1|u9
 Hôtel Pyrène|h|3|20|Rue Serge Denis|09000|||
-Auberge du Léo|h||||09000||19t|th
-Hôtel Eychenne|h||||09000||19q|ti
-Hôtel du Lac|h||||09000||1h6|vs
-L'Arche des Chapeliers|h||||09000||1a2|td
+Auberge du Léo|h||||09000||19t|th|o
+Hôtel Eychenne|h||||09000||19q|ti|o
+Hôtel du Lac|h||||09000||1h6|vs|o
+L'Arche des Chapeliers|h||||09000||1a2|td|o
 Camping du Lac|cp|4||Quartier Labarre|09000||||m

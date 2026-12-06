@@ -11,9 +11,9 @@ Hôtel de la Marne|h|2|28|4 avenue de la marne|65000||10l|1fe
 Hôtel le Nex2|h|2|22|4 avenue des Forges|65000||135|1ct
 Hôtel la Croix Blanche|h|2|21|8 rue despourrins|65000||111|1c3
 Hôtel de l'Avenue|h|2|20|78/80 avenue Bertrand Barrère|65000||12l|1bf
-Nex Hotel|h|3|55||65000||134|1cr
-Le Rexhotel|h|4|30||65000||10p|1c6
-Hôtel Henry IV|h|3|19||65000||11l|1bu
-Auberge de Jeunesse|h||||65000||16i|1c5
-Hotel de Police|h||||65000||111|1d1
-Hôtel Restaurant KYRIAD Tarbes - Bastillac|h||||65000||xu|13r
+Nex Hotel|h|3|55||65000||134|1cr|o
+Le Rexhotel|h|4|30||65000||10p|1c6|o
+Hôtel Henry IV|h|3|19||65000||11l|1bu|o
+Auberge de Jeunesse|h||||65000||16i|1c5|o
+Hotel de Police|h||||65000||111|1d1|o
+Hôtel Restaurant KYRIAD Tarbes - Bastillac|h||||65000||xu|13r|o

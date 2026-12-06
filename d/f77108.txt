@@ -4,6 +4,6 @@ Hôtel ibis Budget Marne-La-Vallée Chelles|h|2|100|9 rue de derrière la montag
 Hôtel Première Classe Chelles|h|1|57|EAE de la Tuilerie|77500||1hr|1lc
 Nature Hotel Campanile Chelles|h|3|54|38 Avenue du gendarme Castermant|77500||1de|1jy
 B&B Hotel Marne-La-Vallée Chelles|h|2|42|6 rue de l'Ormeteau|77500||1gn|1ht
-Hôtel Balladins|h|||Rue de l'Ormeteau 2|77500||1gh|1hi
-Hôtel Première Classe|h|||Rue de l'Ormeteau 4|77500||1gi|1hp
-Mondhotel Chelles|h|||Rue du Château Gaillard 1|77500||1ec|1jf
+Hôtel Balladins|h|||Rue de l'Ormeteau 2|77500||1gh|1hi|o
+Hôtel Première Classe|h|||Rue de l'Ormeteau 4|77500||1gi|1hp|o
+Mondhotel Chelles|h|||Rue du Château Gaillard 1|77500||1ec|1jf|o

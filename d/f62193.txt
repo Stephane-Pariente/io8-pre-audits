@@ -9,12 +9,12 @@ Cottage Hôtel|h|3|43|648 rue de tunis|62100||13r|124
 Metropol'hôtel|h|3|40|45 quai du Rhin|62100||16o|158
 Hôtel Meurice|h|3|39|5 rue Edmond Roche|62100||17o|163
 Breeze Hotel|h|3|35|23 PLACE D'ARMES|62100||18d|15h
-Le Cercle de Malines|mh||5|Rue Malines 12|62100||14c|172
-Campanile Calais|h||||62100||158|1da
-Centre Européen de Séjour|ah|||Rue du Maréchal de Lattre de Tassigny|62100||19f|13i
-HECO Calais Centre - Gare|h|||Quai du Danube 3|62100||16r|167
-Hôtel Particulier Richelieu|h||||62100||17i|15y
-Hôtel de la Plage|h|2|||62100||196|11l
-Hôtel du Golf|h||||62100||196|11f
-Le Citadel|h||||62100||17n|15l
+Le Cercle de Malines|mh||5|Rue Malines 12|62100||14c|172|o
+Campanile Calais|h||||62100||158|1da|o
+Centre Européen de Séjour|ah|||Rue du Maréchal de Lattre de Tassigny|62100||19f|13i|o
+HECO Calais Centre - Gare|h|||Quai du Danube 3|62100||16r|167|o
+Hôtel Particulier Richelieu|h||||62100||17i|15y|o
+Hôtel de la Plage|h|2|||62100||196|11l|o
+Hôtel du Golf|h||||62100||196|11f|o
+Le Citadel|h||||62100||17n|15l|o
 Camping Municipal le Grand Gravelot|cp|3||275 rue d'Asfeld|62100||17s|119|m

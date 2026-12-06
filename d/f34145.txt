@@ -3,11 +3,11 @@ Hôtel ibis Lunel Petite Camargue|h|3|83|200 rue zac petite Camargue|34400||1h1|
 Hôtel Kyriad Montpellier Est Lunel|h|3|72|177 avenue Louis Lumière|34400||1fd|15f
 Hôtel Restaurant Mon Auberge|h|3|28|Route nationale 113, pont de lunel|34400|||
 Hôtel les Mimosas|h|2|22|1784 avenue du vidourle|34400||1h4|18r
-Mon Auberge|h|3|28|Pont de Lunel|34400||1hm|19e
-Le Relais d’Angélique|mh||5|Rue des Cèpes 35|34400||1g9|xt
-Mas Saint-Ange|mh||5|Chemin de Peire Fiche 629|34400||17r|133
-Sacré Coeur de Ville|mh||2|Cours Gabriel Péri 47|34400||1cl|116
+Mon Auberge|h|3|28|Pont de Lunel|34400||1hm|19e|o
+Le Relais d’Angélique|mh||5|Rue des Cèpes 35|34400||1g9|xt|o
+Mas Saint-Ange|mh||5|Chemin de Peire Fiche 629|34400||17r|133|o
+Sacré Coeur de Ville|mh||2|Cours Gabriel Péri 47|34400||1cl|116|o
 Camping Bon Port|cp|4||383 Chemin du mas de Saint-Ange|34400||17j|138|m
 Camping du Pont de Lunel|cp|2||126 chemin des nouguiés|34400||1fu|16b|m
 Camping le Mas de l'Isle|cp|3||85 chemin du clapas|34400||1bo|151|m
-Les Palmiers|ap||||34400||1ip|12f|m
+Les Palmiers|ap||||34400||1ip|12f|mo

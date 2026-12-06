@@ -1,5 +1,5 @@
 @f01451|46.1|5.1|fr|Viriat
 B&B Hôtel Bourg-En-Bresse Viriat|h|2|79|1075 Route de Paris|01440||ya|tw
 Hôtel Campanile Bourg en Bresse Viriat|h|3|42|694 bis rue des vareys|01440||x8|tk
-Balladins|h||||01440||xr|te
-Campanile|h||||01440||xz|tc
+Balladins|h||||01440||xr|te|o
+Campanile|h||||01440||xz|tc|o

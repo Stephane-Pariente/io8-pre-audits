@@ -1,7 +1,7 @@
 @f09030|42.6|1.3|fr|Auzat
-Auberge du Montcalm|h|||Rue du Montcalm|09220||19n|1ee
-Gîte d'étape de Mounicou|ah||||09220||u1|15p
-Gîte Retrouvance Terre d'avenir|ch||5||09220||1km|wz|m
+Auberge du Montcalm|h|||Rue du Montcalm|09220||19n|1ee|o
+Gîte d'étape de Mounicou|ah||||09220||u1|15p|o
+Gîte Retrouvance Terre d'avenir|ch||5||09220||1km|wz|mo
 Camping la Vernière|cp|2||Village|09220||1bc|1bu|m
-Le Gîte du Rocher|ch|||Rue du Rocher 13|09220||1ad|1dc|m
+Le Gîte du Rocher|ch|||Rue du Rocher 13|09220||1ad|1dc|mo
 Village de Vacances de Marc|vv|3||Hameau de Marc|09220||z6|16z|m

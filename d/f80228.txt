@@ -3,12 +3,12 @@ Résidence Pierre & Vacances Premium la Plage|rt|4|79|1 rue du Phare|80550||w2|y
 Résidence Odalys les Villas de la Baie|rt|3|55|Route Départementale 4|80550||zd|12k
 Hôtel-Restaurant les Tourelles|h|3|35|2/4 rue Pierre Guerlain|80550|||
 Hôtel de la Baie de Somme|h|3|29|16 quai Courbet|80550||w0|zu
-Auberge de la Dune|h||||80550||1a6|y4
-Aux Trois Jean|h||||80550||ws|x6
-La Maison Bleue en Baie|mh||||80550||wc|yr
-Les Ecluses|mh||||80550||w6|zs
-Les Tourelles|h|3|||80550||vs|yi
-Villa des Sarcelles|mh||||80550||vr|zi
+Auberge de la Dune|h||||80550||1a6|y4|o
+Aux Trois Jean|h||||80550||ws|x6|o
+La Maison Bleue en Baie|mh||||80550||wc|yr|o
+Les Ecluses|mh||||80550||w6|zs|o
+Les Tourelles|h|3|||80550||vs|yi|o
+Villa des Sarcelles|mh||||80550||vr|zi|o
 Camping Gcu le Crotoy|cp|1||9 rue de la Bassée|80550||xx|wo|m
 Camping de la Baie de Somme|cp|4||6 avenue du Château d'eau|80550||x2|10p|m
 Camping de la Côte Picarde|cp|2||Route de Rue|80550||xl|10d|m

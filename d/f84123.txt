@@ -4,11 +4,11 @@ Hostellerie du Val de Sault|h|4|20|Ancien Chemin d'Aurel|84390||1jp|vj
 Hôtel le Nesk|h|3|18|3 rue Belle Vue|84390||1gy|tr
 Hôtel le Louvre|h|2|15|12 PLACE DU MARCHE|84390||1hb|u4
 Hôtel d'Albion|h|2|11|Avenue de l'Oratoire|84390||1hh|up
-Gîte d'étape|mh||||84390||1jv|sc
-Lavand'Inn|mh||||84390||1ha|u0
-Maison Leonard du Ventoux|h||||84390||1gz|u5
+Gîte d'étape|mh||||84390||1jv|sc|o
+Lavand'Inn|mh||||84390||1ha|u0|o
+Maison Leonard du Ventoux|h||||84390||1gz|u5|o
 Camping Provence Ventoux|cp|2||1584 route de saint trinit|84390||1kd|yo|m
-Chalet (nom non renseigné)|ch||||84390||10r|17v|m
-Chalet (nom non renseigné)|ch||||84390||14t|th|m
-Gite PilPoil|ch||||84390||1h0|u0|m
-La Maison d'Alice|ch|||Sault|84390||1h5|tt|m
+Chalet (nom non renseigné)|ch||||84390||10r|17v|mo
+Chalet (nom non renseigné)|ch||||84390||14t|th|mo
+Gite PilPoil|ch||||84390||1h0|u0|mo
+La Maison d'Alice|ch|||Sault|84390||1h5|tt|mo

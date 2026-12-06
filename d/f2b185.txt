@@ -1,7 +1,7 @@
 @f2b185|42.5|9.2|fr|Oletta
 Résidence Casa d'Orinaju|rt|1|40|Lieu-dit Orinaju|20232|||
 Hôtel la Dimora|h|4|17|Route de Saint-Florent|20232||1a2|vk
-Auberge Montana|h|||Route d’Oletta|20232||17c|xw
-Hôtel Sant'Andria|h||||20232||zt|173
-Noe|h||||20232||10z|16v
-Résidence Odalys Casa d'Orinaju|h||||20232||17v|y9
+Auberge Montana|h|||Route d’Oletta|20232||17c|xw|o
+Hôtel Sant'Andria|h||||20232||zt|173|o
+Noe|h||||20232||10z|16v|o
+Résidence Odalys Casa d'Orinaju|h||||20232||17v|y9|o

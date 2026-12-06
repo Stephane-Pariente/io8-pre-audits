@@ -1,6 +1,6 @@
 @f74269|45.8|5.7|fr|Seyssel
 Hôtel au Fil de l’Eau|h|2|9|3 quai du Rhône|74910||17u|113
-Gite Auberge de l'Edelweiss|ah||||74910||16g|16m
-Hôtel Beau Séjour|h||||74910||17t|113
-La Maison Michaud|mh||||74910||10v|12m
+Gite Auberge de l'Edelweiss|ah||||74910||16g|16m|o
+Hôtel Beau Séjour|h||||74910||17t|113|o
+La Maison Michaud|mh||||74910||10v|12m|o
 Camping du Haut-Rhône|cp|3||15 route de Genève|74910||198|11y|m

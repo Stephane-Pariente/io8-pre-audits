@@ -1,6 +1,6 @@
 @f14258|48.8|-0.4|fr|Falaise
 Hôtel ibis Falaise Coeur de Normandie|h|3|53|Rue des Frères Michaut|14700||td|1hj
-Hôtel de la Poste|h|2|||14700||qs|1km
+Hôtel de la Poste|h|2|||14700||qs|1km|o
 Camping Municipal du Château|cp|3||Rue du Val d'Ante|14700||qm|1i5|m
-Chambr'Appart|ap||||14700||qs|1jw|m
-Maison d'hôtes (nom non renseigné)|mh||||14700||ue|1j2|m
+Chambr'Appart|ap||||14700||qs|1jw|mo
+Maison d'hôtes (nom non renseigné)|mh||||14700||ue|1j2|mo

@@ -1,7 +1,7 @@
 @f64430|43.3|-0.9|fr|Orthez
 Hôtel Kyriad Orthez|h|3|24|Rue du Soulor|64300||1ep|14s
-Chez Christiane et Gérard Chambres d'hôtes|mh||3|Chemin de l'École 825|64300||1ht|p4
-Le Grand Houx|mh||||64300||1g7|zn
-Hôtel (nom non renseigné)|h||||64300||1fu|z6|m
-Hôtel (nom non renseigné)|h||||64300||1fs|10m|m
-Le Paradis Perdu|ch||||64300||1j3|1fj|m
+Chez Christiane et Gérard Chambres d'hôtes|mh||3|Chemin de l'École 825|64300||1ht|p4|o
+Le Grand Houx|mh||||64300||1g7|zn|o
+Hôtel (nom non renseigné)|h||||64300||1fu|z6|mo
+Hôtel (nom non renseigné)|h||||64300||1fs|10m|mo
+Le Paradis Perdu|ch||||64300||1j3|1fj|mo

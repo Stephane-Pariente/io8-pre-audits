@@ -1,5 +1,5 @@
 @f05146|44.5|5.6|fr|Saint-Julien-en-Beauchêne
 Hôtel Bermond|h|1|6|7 rue de Provence|05140||w8|um
-Les Alpins|h||||05140||wg|ua
-Village des Jeunes|ah||||05140||11d|fg
-Gite des Chabottes|ch||||05140||12h|1bq|m
+Les Alpins|h||||05140||wg|ua|o
+Village des Jeunes|ah||||05140||11d|fg|o
+Gite des Chabottes|ch||||05140||12h|1bq|mo

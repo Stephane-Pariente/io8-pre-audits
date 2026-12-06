@@ -7,10 +7,10 @@ Hôtel l'Albatros|h|4|21|Plage du soleil|17370||11h|1jj
 Hôtel le Coureau|h|2|12|88 rue de la République|17370||13m|1h3
 Hôtel le Nautile|h|3|10|21 allée des mimosas|17370||zv|1ix
 Hôtel les Pins|h|3|9|Place du maréchal leclerc|17370||zu|1j7
-Hôtel de la Paix|h||||17370||131|1hr
-L'Albatros|h||||17370||zn|1k2
-Les pins|h||||17370||12r|1hx
-Saint Tro'|h||||17370||13x|1gu
+Hôtel de la Paix|h||||17370||131|1hr|o
+L'Albatros|h||||17370||zn|1k2|o
+Les pins|h||||17370||12r|1hx|o
+Saint Tro'|h||||17370||13x|1gu|o
 Camping Flower Monplaisir|cp|4||8 rue des Bris|17370||11a|1fz|m
 Camping Huttopia Oléron les Pins|cp|3||11 avenue des Bris|17370||10g|1fo|m
 Camping St-Tro'park|cp|4||36 avenue des bris|17370||zx|1f3|m

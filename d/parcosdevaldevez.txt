@@ -48,7 +48,7 @@ Quinta do Cerqueiral|ag||4|Rua de Travassos S/N|4970-225|Oliveira|wb|2ba
 Quinta do Côto Moinho|cc||4|Lugar de Mondão - Freguesia de Gondoriz|4970-171|Gondoriz|1g9|27v
 Quinta dos Abrigueiros|ag||4|Jolda Madalena|4970-205|União Das Freguesias De Jolda (Madalena) E Rio Cabrão|sn|1jm
 Casa Da Teresina|cc||3|Igreja-Sistelo|4970-000|Sistelo|247|2im
-Cabana|mh||3||||1ba|26u
+Cabana|mh||3||||1ba|26u|o
 Cabreiro's Villa|cc||3|Rua de Lordelo|4970-100|Cabreiro|1vc|2k7
 Casa d' Avó Marcelina|cc||3|Valinha, cx 92|4970-205|União Das Freguesias De Jolda (Madalena) E Rio Cabrão|t3|1i4
 Casa da Bouça|cc||3|Barrozinha - Sabadim|4970-380|Sabadim|1l2|1xh
@@ -93,16 +93,16 @@ Casa do Grilo|cc||1|Lage - Soajo|4970-000|Soajo|1cd|3d0
 Casa do Sequeiro|cc||1|Casal do paço R de Agrelos nº 70|4970-500|União Das Freguesias De Padreiro (Salvador E Santa Cristina)|vb|1o7
 Casas de Selim - Casa Primitiva|cc||1|Caminho Central de Selim|4970-130|Couto|1ex|2er
 Moinho da Várzea|cc||1|Moinho da Várzea, Caminho das Veigas (EM 1304-5)|4970-312|Rio Frio|18n|1v8
-Ninho|mh||1||||1bb|26r
-Casa Dos Manels|mh||||||1m4|3fj
-Casa Encantadora|mh||||4970-388||1mr|1vs
-Residencia St. André|h||||||101|23h
-Residencial D. Isabel|h|3|||||144|26b
-Residencial Dom António|mo|3|||||13g|25w
-Residencial Tavares|mh||||||14j|265
-Casa Serra de Soajo|ap|||Quelha da Cale 10|||1ch|3d1|m
-Casas do Coto|ch||||||yj|2cn|m
-Chalet (nom non renseigné)|ch||||||10t|2zr|m
-Chalet (nom non renseigné)|ch|||6|||10x|2zs|m
+Ninho|mh||1||||1bb|26r|o
+Casa Dos Manels|mh||||||1m4|3fj|o
+Casa Encantadora|mh||||4970-388||1mr|1vs|o
+Residencia St. André|h||||||101|23h|o
+Residencial D. Isabel|h|3|||||144|26b|o
+Residencial Dom António|mo|3|||||13g|25w|o
+Residencial Tavares|mh||||||14j|265|o
+Casa Serra de Soajo|ap|||Quelha da Cale 10|||1ch|3d1|mo
+Casas do Coto|ch||||||yj|2cn|mo
+Chalet (nom non renseigné)|ch||||||10t|2zr|mo
+Chalet (nom non renseigné)|ch|||6|||10x|2zs|mo
 Parque de Campismo de Travanca|cp|||Lugar de Bouças Donas|4970-094|Cabana Maior|1jz|2z2|m
-Quinta do Castelo|ch|||Estrada da Caniça 201A|4970-130||1dc|29i|m
+Quinta do Castelo|ch|||Estrada da Caniça 201A|4970-130||1dc|29i|mo

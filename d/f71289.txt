@@ -1,6 +1,6 @@
 @f71289|46.2|4.3|fr|Matour
-Gîtes Grand'Roche et Saint-Cyr|mh||22|Place de l'Église|71520||tf|1e3
+Gîtes Grand'Roche et Saint-Cyr|mh||22|Place de l'Église|71520||tf|1e3|o
 Camping de Matour|cp|3||2 rue de la piscine|71520||t1|1dn|m
-Chalet 1|ch||||71520||st|1cz|m
-Chalet 5|ch||||71520||sq|1cz|m
-Chalet 8|ch||||71520||ss|1ct|m
+Chalet 1|ch||||71520||st|1cz|mo
+Chalet 5|ch||||71520||sq|1cz|mo
+Chalet 8|ch||||71520||ss|1ct|mo

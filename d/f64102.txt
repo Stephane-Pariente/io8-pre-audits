@@ -20,12 +20,12 @@ Hôtel Villa la Renaissance|h|4|15|12 chemin de la Jacquette|64100||1em|10m
 Hôtel les Arceaux|h|2|13|26 rue du Port Neuf|64100||1he|yh
 Hôtel le Port Neuf|h|2|6|44 rue Port Neuf|64100||1h9|yc
 Hotel Un Appart en Ville|h|3|3|12 Place Pasteur|64100||1h0|y5
-Appart Hotel Bellevue|ch|||Chemin du Moulin de Habas 40|64100||1l3|141
-B&B Hôtel|h|||Rue Melville-Lynch 29|64100||19p|sw
-City break Miradour|mh||||64100||1gn|xl
-Hostel 20|ah||||64100||1ia|10g
-Première Classe|h||||64100||1gx|153
-Péniche Djébelle|mh||||64100||1ig|z2
-Refuge Saint-Jacques|ah||||64100||1gj|yc
-Tempo Résidences|ap||||64100||1gm|xs|m
-Temporésidences - Amirauté Royale|ap||||64100||1hc|z9|m
+Appart Hotel Bellevue|ch|||Chemin du Moulin de Habas 40|64100||1l3|141|o
+B&B Hôtel|h|||Rue Melville-Lynch 29|64100||19p|sw|o
+City break Miradour|mh||||64100||1gn|xl|o
+Hostel 20|ah||||64100||1ia|10g|o
+Première Classe|h||||64100||1gx|153|o
+Péniche Djébelle|mh||||64100||1ig|z2|o
+Refuge Saint-Jacques|ah||||64100||1gj|yc|o
+Tempo Résidences|ap||||64100||1gm|xs|mo
+Temporésidences - Amirauté Royale|ap||||64100||1hc|z9|mo

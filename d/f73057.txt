@@ -14,10 +14,10 @@ Hôtel le Belvedere|h|3|28|2 RUE DU 8 MAI 1945|73570||15z|1b2
 Hôtel des Alpes|h|2|26|15 Rue du Docteur Mathieu|73570||160|1ae
 Hôtel l'Hermitage|h|3|26|32 rue Emile Machet|73570||167|1am
 Hôtel la Vanoise 1825|h|3|20|4 RUE EMILE MACHET|73570||164|1aw
-Hôtel Eurica|h|||39|73570||16g|19v
-Hôtel Le Bridois|h||||73570||16j|19j
-Hôtel les Sources|h|2|||73570||16a|1bo
-L’Atelier du Reve|h|1|||73570||16p|19g
+Hôtel Eurica|h|||39|73570||16g|19v|o
+Hôtel Le Bridois|h||||73570||16j|19j|o
+Hôtel les Sources|h|2|||73570||16a|1bo|o
+L’Atelier du Reve|h|1|||73570||16p|19g|o
 Camping Camplodge 3v|cp|2||32 Avenue du Comte Greyfié de Bellecombe|73570||169|19u|m
-La Rochetaillée|ap|2||Route des Fontaines 7|73570||177|18i|m
-Les Gourmets|ap|1|||73570||16p|19i|m
+La Rochetaillée|ap|2||Route des Fontaines 7|73570||177|18i|mo
+Les Gourmets|ap|1|||73570||16p|19i|mo

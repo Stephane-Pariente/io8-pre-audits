@@ -3,7 +3,7 @@ B&B Hôtel Paris Rosny-Sous-Bois|h|3|100|1 rue de Lisbonne|93110||1df|1cs
 Hôtel du Golf de Rosny-Sous-Bois|h|3|97|4 rue de Rome|93110||1d2|1cg
 Hôtel Première Classe Rosny-Sous-Bois|h|2|93|3 rue de Lisbonne|93110||1dk|1cs
 Brithotel Privilege Paris Est Rosny sous Bois|h|4|68|2 RUE DE LISBONNE|93110||1de|1ct
-The Original Paris Est Golf|h|4|97|Rue de Rome 4|93110||1cz|1ce
-B&B Hotel|h|3||Rue de Lisbonne 1|93110||1df|1cp
-Cheap Beds|h||||93110||1fr|1bm
-Maison d'hôtes (nom non renseigné)|mh||||93110||1bi|1gc|m
+The Original Paris Est Golf|h|4|97|Rue de Rome 4|93110||1cz|1ce|o
+B&B Hotel|h|3||Rue de Lisbonne 1|93110||1df|1cp|o
+Cheap Beds|h||||93110||1fr|1bm|o
+Maison d'hôtes (nom non renseigné)|mh||||93110||1bi|1gc|mo

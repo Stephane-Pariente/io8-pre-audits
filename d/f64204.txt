@@ -5,6 +5,6 @@ Hôtel la Boule de Neige|h|2|22|Lieu-dit Gourette|64440||1at|106
 Hôtel l'Amoulat|h|2|12|Route de l'Aubisque|64440||18b|1an
 Hôtel le Glacier|h|2|8|Route du Col d'Aubisque|64440||18b|1an
 Hôtel le Tremplin|h|1|6|Place Sarrière|64440||17t|1ae
-Le Chalet|h||||64440||17x|1ac
-Résidence Le Gourzy|ap||||64440||1c6|tq|m
+Le Chalet|h||||64440||17x|1ac|o
+Résidence Le Gourzy|ap||||64440||1c6|tq|mo
 Village de Vacances Belambra Clubs Lou Sarri|vv|3||Route du col de l'Aubisque|64440||18b|1an|m

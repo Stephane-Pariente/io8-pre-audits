@@ -8,11 +8,11 @@ Brit Hôtel la Bonne Étape|h|3|42|32 rue Hélène Boucher|27000||si|17c
 Hôtel de l'Orme|h|3|40|13 rue des lombards|27000||zp|15d
 Grand Hôtel de la Gare|h|2|29|61 boulevard Gambetta|27000||x4|161
 Hôtel de Normandie|h|3|23|37 Rue Édouard Feray|27000||zw|166
-Aurore Evrostel|h||60||27000||wf|1b9
-103|h||||27000||xi|1qw
-B&B Hôtel|h|||Rue Clément Ader 131|27000||vx|1e9
-Best Western|h|||Boulevard de Normandie 100|27000||y6|122
-Brit Hotel Évreux|h||||27000||s0|178
-Campanile|h||||27000||wa|1b3
-Première Classe|h||||27000||wb|1az
-Hôtel (nom non renseigné)|h||||27000||t8|148|m
+Aurore Evrostel|h||60||27000||wf|1b9|o
+103|h||||27000||xi|1qw|o
+B&B Hôtel|h|||Rue Clément Ader 131|27000||vx|1e9|o
+Best Western|h|||Boulevard de Normandie 100|27000||y6|122|o
+Brit Hotel Évreux|h||||27000||s0|178|o
+Campanile|h||||27000||wa|1b3|o
+Première Classe|h||||27000||wb|1az|o
+Hôtel (nom non renseigné)|h||||27000||t8|148|mo

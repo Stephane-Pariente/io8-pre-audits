@@ -2,10 +2,10 @@
 Hôtel Domaine de Rochebois|h|4|40|2 route du château de montfort|24200||123|140
 Hôtel Plaisance|h|3|40|Le Port|24200||z7|xi
 Hôtel la Treille|h|2|7|Le Port|24200||z7|xi
-Le Clos Roussillon|h|3|||24200||104|wf
-Le Peche de Malet|h||||24200||zl|164
-Maison Bleu|mh||||24200||101|tr
-Rochebois|h||||24200||10j|12p
+Le Clos Roussillon|h|3|||24200||104|wf|o
+Le Peche de Malet|h||||24200||zl|164|o
+Maison Bleu|mh||||24200||101|tr|o
+Rochebois|h||||24200||10j|12p|o
 Camping de Domaine Soleil Plage|cp|5||Route de la plage de Caudon|24200||100|159|m
 Camping la Bouysse|cp|3||Lieu-dit Caudon|24200||||m
 Camping la Sagne|cp|3||1084 route de Caudon|24200||z1|13q|m

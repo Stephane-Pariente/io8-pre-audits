@@ -1,6 +1,6 @@
 @f32160|43.5|0.9|fr|L'Isle-Jourdain
 Hôtel l'Échappée Belle|h|3|27|2 PLACE GAMBETTA|32600||vt|1en
-Maison de Save|mh|4|2||32600||vw|1e4
-Hostellerie du Lac|h||||32600||wc|1a3
-Le Pigeonnier de Guerre|mh|||Route de Ségoufielle 81|32600||wd|1lu
-Local d'Hébergement d'Urgence|mh||||32600||uy|1d8
+Maison de Save|mh|4|2||32600||vw|1e4|o
+Hostellerie du Lac|h||||32600||wc|1a3|o
+Le Pigeonnier de Guerre|mh|||Route de Ségoufielle 81|32600||wd|1lu|o
+Local d'Hébergement d'Urgence|mh||||32600||uy|1d8|o

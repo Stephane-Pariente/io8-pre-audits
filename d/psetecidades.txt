@@ -1,6 +1,6 @@
 @psetecidades|37.7|-26.0|pt|Sete Cidades
-Casa Grande|mh|||Rua 1|9555-201||17h|1mc
-Eco-Turismo|mh||||||190|1kl
-Appartement Ingwer, Floramar|ap|||Rua dos Cabrais 1|9555-014||xu|1cv|m
-Lake Cottage Panoramic View|ap|||Cerrado das Freiras|||18r|1pu|m
-Moinho das Feteiras|ap||||||tl|1iv|m
+Casa Grande|mh|||Rua 1|9555-201||17h|1mc|o
+Eco-Turismo|mh||||||190|1kl|o
+Appartement Ingwer, Floramar|ap|||Rua dos Cabrais 1|9555-014||xu|1cv|mo
+Lake Cottage Panoramic View|ap|||Cerrado das Freiras|||18r|1pu|mo
+Moinho das Feteiras|ap||||||tl|1iv|mo

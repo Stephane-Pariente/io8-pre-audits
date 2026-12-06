@@ -4,20 +4,20 @@ Hôtel le Chambard|h|5|33|9-13 rue du Général de Gaulle|68240||12m|1a0
 Hôtel l'Abbaye d'Alspach|h|3|31|2 rue du Maréchal Foch|68240||11x|1fj
 Hostellerie Schwendi|h|3|29|2 place Schwendi|68240||11u|1g5
 Hôtel Kle|h|4|22|10 rue du Père Kohlmann|68240||12i|197
-Les Loges du Capucin|mh||5|Rue du Général de Gaulle 60|68240||12m|18v
-Belle Promenade|h|3||Place Gouraud 5|68240||13c|187
-Chez Laurence|mh|||Rue du Général de Gaulle 115|68240||12x|18g
-Chez Roger Hassenforder|h|||Rue du Général de Gaulle 129|68240||132|18a
-Gîtes Du Stekala|mh||||68240||12u|18p
-L'Arbre Vert|h|||Rue Haute du Rempart 1|68240||135|189
-Sur le Pont de Kaysersberg|mh|||Rue du Général de Gaulle 99|68240||12t|18s
+Les Loges du Capucin|mh||5|Rue du Général de Gaulle 60|68240||12m|18v|o
+Belle Promenade|h|3||Place Gouraud 5|68240||13c|187|o
+Chez Laurence|mh|||Rue du Général de Gaulle 115|68240||12x|18g|o
+Chez Roger Hassenforder|h|||Rue du Général de Gaulle 129|68240||132|18a|o
+Gîtes Du Stekala|mh||||68240||12u|18p|o
+L'Arbre Vert|h|||Rue Haute du Rempart 1|68240||135|189|o
+Sur le Pont de Kaysersberg|mh|||Rue du Général de Gaulle 99|68240||12t|18s|o
 Camping Municipal de Kaysersberg|cp|4||Rue des Acacias|68240||15c|16j|m
-CleVacances|ch|||Faubourg des Pierres 9|68240||118|1k6|m
-CleVacances|ch|||Rue des Vosges 4|68240||11y|1ik|m
-Gite rural|ch||||68240||11g|1jc|m
-Gîte chez Mamie Schlop|ch|||Rue de l'Abbaye d'Alspach 21|68240||120|1fi|m
-Gîte de France|ch||||68240||11h|1jj|m
-Gîte du Bien Être|ap|||Rue des Forgerons 16|68240||135|18r|m
-Le Joyau de Kaysersberg|ch|||Rue Jérôme Gebwiller 7|68240||12z|185|m
-Les toits du tonnelier|ch|||Rue du Général de Gaulle 36|68240||12j|19a|m
+CleVacances|ch|||Faubourg des Pierres 9|68240||118|1k6|mo
+CleVacances|ch|||Rue des Vosges 4|68240||11y|1ik|mo
+Gite rural|ch||||68240||11g|1jc|mo
+Gîte chez Mamie Schlop|ch|||Rue de l'Abbaye d'Alspach 21|68240||120|1fi|mo
+Gîte de France|ch||||68240||11h|1jj|mo
+Gîte du Bien Être|ap|||Rue des Forgerons 16|68240||135|18r|mo
+Le Joyau de Kaysersberg|ch|||Rue Jérôme Gebwiller 7|68240||12z|185|mo
+Les toits du tonnelier|ch|||Rue du Général de Gaulle 36|68240||12j|19a|mo
 Village de Vacances Ccas-Kaysersberg|vv|1||3 rue rené Leguen|68240||14c|167|m

@@ -12,9 +12,9 @@ Hôtel le Mouton Blanc|h|3|21|Grande Rue|50170||11r|1gr
 Hôtel la Vieille Auberge|h|2|11|Grande Rue|50170||11r|1gr
 Hôtel du Guesclin|h|2|10|Grande rue|50170||11r|1gr
 Hôtel de la Croix Blanche|h|3|9|GRANDE RUE|50170||11r|1gr
-Hôtel - Restaurant Le Saint-Michel|h||6|Grande Rue|50170||11q|1gs
-Hôtellerie de la Sirène|h||||50170||11m|1gq
-La Maison Rouge|h||||50170||11l|1gl
-La Tête Noire|mh||||50170||11x|1gs
-Mercure Le Pré salé|h|4||Route du Mont Saint-Michel|50170||vr|1gj
+Hôtel - Restaurant Le Saint-Michel|h||6|Grande Rue|50170||11q|1gs|o
+Hôtellerie de la Sirène|h||||50170||11m|1gq|o
+La Maison Rouge|h||||50170||11l|1gl|o
+La Tête Noire|mh||||50170||11x|1gs|o
+Mercure Le Pré salé|h|4||Route du Mont Saint-Michel|50170||vr|1gj|o
 Camping du Mont-Saint-Michel|cp|1||Route du Mont Saint Michel|50170||wz|19o|m

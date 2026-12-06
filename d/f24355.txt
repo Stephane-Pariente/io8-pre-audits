@@ -2,7 +2,7 @@
 Hôtel le Perigord|h|4|40|Port de domme|24250||uu|1mi
 Hôtel la Belle Étoile|h|3|13|Le Bourg|24250||xq|1hq
 Hôtel la Ferme Fleurie|h|1|8|Lieu-dit Le Colombier|24250|||
-L'Auberge des Platanes|h|2|21||24250||yy|1es
-Le Clos des Elfes|mh||||24250||x0|1nb
+L'Auberge des Platanes|h|2|21||24250||yy|1es|o
+Le Clos des Elfes|mh||||24250||x0|1nb|o
 Camping Beau Rivage|cp|3||Le Gaillardou|24250||yz|1ex|m
 Camping la Butte|cp|4||Lieu-dit Gaillardou|24250||||m

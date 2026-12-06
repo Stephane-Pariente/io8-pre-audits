@@ -19,20 +19,20 @@ Hôtel Saint Pierre|h|4|14|8 rue haute Saint Pierre|49400||180|1qp
 Hôtel Alcyon|h|2|13|2 bis rue de Rouen|49400||1am|1s6
 Hôtel Chateau la Marquise|h|4|10|53 rue d'alsace|49400||188|1nc
 Hôtel Rive Gauche|h|2|9|1 place Kleber|49400||196|1pc
-Le Domaine du Golf|h|3|110|Route des Mortins|49400||1db|1c6
-Campanile|h|||Rond-Point de Bournan|49400||12d|1je
-Chambre 12|mh||||49400||1d9|1bm
-Château de Beaulieu|mh|||Route de Montsoreau 98|49400||155|1yd
-Château la Comtesse de Loire|h|||Rue d'Alsace 53|49400||185|1na
-Gîte d'Offard|ah|||Boulevard de Verden|49400||18i|1te
-Hostellerie Excalibur|h|||Rue de Rouen 49|49400||1b8|1ss
-La Bouère Salée|mh|||Rue Grange Couronne 80|49400||1cc|1s9
-La Croix de la Voulte|mh||||49400||1i8|1he
-La Seignière|mh||||49400||12y|24r
-Le Jarillais|mh||||49400||1i8|1l3
-Le Petit Hureau|mh||||49400||12x|25n
-Beaulieu La Source|ch|||Rue de Beaulieu 13|49400||14i|20b|m
+Le Domaine du Golf|h|3|110|Route des Mortins|49400||1db|1c6|o
+Campanile|h|||Rond-Point de Bournan|49400||12d|1je|o
+Chambre 12|mh||||49400||1d9|1bm|o
+Château de Beaulieu|mh|||Route de Montsoreau 98|49400||155|1yd|o
+Château la Comtesse de Loire|h|||Rue d'Alsace 53|49400||185|1na|o
+Gîte d'Offard|ah|||Boulevard de Verden|49400||18i|1te|o
+Hostellerie Excalibur|h|||Rue de Rouen 49|49400||1b8|1ss|o
+La Bouère Salée|mh|||Rue Grange Couronne 80|49400||1cc|1s9|o
+La Croix de la Voulte|mh||||49400||1i8|1he|o
+La Seignière|mh||||49400||12y|24r|o
+Le Jarillais|mh||||49400||1i8|1l3|o
+Le Petit Hureau|mh||||49400||12x|25n|o
+Beaulieu La Source|ch|||Rue de Beaulieu 13|49400||14i|20b|mo
 Camping Huttopia Saumur|cp|4||1 chemin Chantepie|49400||||m
 Flower Camping l'Île d'Offard|cp|4||Rue de Verden|49400||18y|1sm|m
-Gite Ami Chenin|ch|||Rue de Beaulieu 37|49400||14l|1zy|m
-Gîte Prieuré d'Aunis|ch||||49400||11d|205|m
+Gite Ami Chenin|ch|||Rue de Beaulieu 37|49400||14l|1zy|mo
+Gîte Prieuré d'Aunis|ch||||49400||11d|205|mo

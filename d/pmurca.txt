@@ -1,7 +1,7 @@
 @pmurca|41.2|-7.6|pt|Murça
 Monte S. Sebastião|ag||6|Quinta S. Sebatião - Murça|5090-125|Murça|1ka|13j
-Residencial Borges|h||||5090-143||1lr|1d4
-Residencial Miradouro|h||||5090||1kj|xp
-Residencial Vitorino|mh|||Rua Frei Dom Diogo de Murça 1|5090-135||1lg|14o
-Terra Quente|mh||||||1i2|17o
-Casa da Joana|ap||||||1lk|14f|m
+Residencial Borges|h||||5090-143||1lr|1d4|o
+Residencial Miradouro|h||||5090||1kj|xp|o
+Residencial Vitorino|mh|||Rua Frei Dom Diogo de Murça 1|5090-135||1lg|14o|o
+Terra Quente|mh||||||1i2|17o|o
+Casa da Joana|ap||||||1lk|14f|mo

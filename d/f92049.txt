@@ -7,9 +7,9 @@ B&B Hotel Paris Porte D Orleans|h|3|102|53-55 BOULEVARD ROMAIN ROLLND|92120||xg|
 Igesa Descartes|h|3|80|162 AVENUE HENRI GINOUX|92120||ut|wt
 Hôtel Arc Porte d'Orléans|h|3|45|11 rue Gabriel Peri|92120||wo|yj
 Hôtel Sixteen Paris Montrouge|h|4|34|16 place Jean Jaurès|92120||w8|us
-Adagio Aparthotel|h|4|133||92120||xd|uz
-Hôtel Le Victor Hugp|h||20|Rue Louis Rolland 52|92120||wi|xi
-Résidence Molière|h||9||92120||uy|vn
-Hôtel Paris Orléans|h||||92120||ux|z1
-Le Florus|h|||Rue Gabriel Péri 17|92120||wp|ya
-Le Verdun|h||||92120||uu|w8
+Adagio Aparthotel|h|4|133||92120||xd|uz|o
+Hôtel Le Victor Hugp|h||20|Rue Louis Rolland 52|92120||wi|xi|o
+Résidence Molière|h||9||92120||uy|vn|o
+Hôtel Paris Orléans|h||||92120||ux|z1|o
+Le Florus|h|||Rue Gabriel Péri 17|92120||wp|ya|o
+Le Verdun|h||||92120||uu|w8|o

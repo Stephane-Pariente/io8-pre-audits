@@ -20,28 +20,28 @@ Lazza Hotel|h|4|16|Travessa Nova nº 2|3080-152|São Julião Da Figueira Da Foz|
 Teimoso|h|2|14|Av. D. João II, nº70, Cabo Mondego, Buarcos|3080-229|Buarcos|1d3|sb
 Hotel Simões|h|1|12|Av.12 de Julho, 79 - Gala, S. Pedro|3090-739|São Pedro|yv|151
 Clube Vale de Leão|at|3|10|Rua da Floresta nº-11  VAIS Buarcos|3080-378|Buarcos|1fg|si
-Hotel Ibis|h|3|47|Rua da Liberdade 20|3080-168||15k|11l
+Hotel Ibis|h|3|47|Rua da Liberdade 20|3080-168||15k|11l|o
 Quinta d'Anta, Hotel Rural|hr|3|18|Rua Poeta João de Lemos, n.º 32|3090-466|Maiorca|1bc|1w2
 Casa da Vela|cc||4|Parque Florestal da Serra da Boa Viagem|3080-370|Quiaios|1hk|xn
-Aparthotel Sottomayor|h||||||18d|11m
-Areia da Foz|mh||||||15q|13d
-Casa Pinha|mh||||||1h1|wu
-Chet Odete|ah|||Rua Doutor Santos Rocha 60|||15t|13p
-Greenwave Hostel|ah||||||170|111
-Hostel 402|ah|||Rua Engenheiro Silva 40|3080-150||159|12a
-Hotel Mercure|h||||||160|114
-Hotel Tamargueira|h||||||1ad|wj
-La Casa de Lylou|h|||Estrada da Boavista|||qs|1ad
-Paintshop Hostel|ah|||9|||160|140
-Pensão al Bela Figueira|ah||||||15o|11b
-Puzzle Suites|mh||||||161|11n
-QH Hotels|h|||Urbanização Torricentro|3080-515||1p4|um
-Quinta das Rolas|h||||||1ps|19l
-Residencial Funchal|mh||||||193|zq
-UAU Hostel|ah|||2ª Tv. da Rua D. Afonso IV 12|3080-328||193|10l
-Vila Branca|mh|||Rua Vasco da Gama 53|||15n|15b
-We Surf House|h||||||1lh|si
-Chalet (nom non renseigné)|ch||||||183|17q|m
+Aparthotel Sottomayor|h||||||18d|11m|o
+Areia da Foz|mh||||||15q|13d|o
+Casa Pinha|mh||||||1h1|wu|o
+Chet Odete|ah|||Rua Doutor Santos Rocha 60|||15t|13p|o
+Greenwave Hostel|ah||||||170|111|o
+Hostel 402|ah|||Rua Engenheiro Silva 40|3080-150||159|12a|o
+Hotel Mercure|h||||||160|114|o
+Hotel Tamargueira|h||||||1ad|wj|o
+La Casa de Lylou|h|||Estrada da Boavista|||qs|1ad|o
+Paintshop Hostel|ah|||9|||160|140|o
+Pensão al Bela Figueira|ah||||||15o|11b|o
+Puzzle Suites|mh||||||161|11n|o
+QH Hotels|h|||Urbanização Torricentro|3080-515||1p4|um|o
+Quinta das Rolas|h||||||1ps|19l|o
+Residencial Funchal|mh||||||193|zq|o
+UAU Hostel|ah|||2ª Tv. da Rua D. Afonso IV 12|3080-328||193|10l|o
+Vila Branca|mh|||Rua Vasco da Gama 53|||15n|15b|o
+We Surf House|h||||||1lh|si|o
+Chalet (nom non renseigné)|ch||||||183|17q|mo
 Parque de Campismo Municipal|cp|3||Rotunda Eng. Coelho Jordão, Tavarede|3080-856|Tavarede|1a9|13f|m
 Parque de Campismo da Foz do Mondego|cp|||Rua do Cabedelo, 37 - Cabedelo|3090-661|São Pedro|13d|11u|m
 Parque de Campismo de Quiaios|cp|||Rua do Parque de Campismo de Quiaios s/n|3080-515|Quiaios|1p8|w7|m

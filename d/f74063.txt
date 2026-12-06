@@ -21,32 +21,32 @@ Hôtel Restaurant la Perdrix Blanche|h|3|10|4172 route de pré la joux|74390||10
 Hôtel Restaurant l'Edelweiss|h|2|9|398 Route de Thonon|74390||1bf|1up
 Hôtel Restaurant le Kandahar|h|3|8|1620 route de la dranse|74390||1at|1t0
 Hôtel le Renard|h|2|5|270 route de la Dranse|74390||17w|1rj
-Le Stella|h|3|40|Chemin de Villapeyron 53|74390||17l|1qk
-Les Rhododendrons|h|2|21|Route de Vonnes 139|74390||1a3|1v5
-Le Choucas|h|2|12|Route de Vonnes 303|74390||19p|1v6
-Les Armaillis|h||10|Route du Centre 166|74390||1am|1v1
-1861 Châtel Hostel|ah|||Route de Pré-la-Joux 1423|74390||15u|1mk
-Chalet l'Etringa|mh|||Route du Linga 476|74390||19e|1u9
-L'Ours Blanc|ah|||Route du Linga 364|74390||19m|1ug
-Le Mille|mh|||Route de Vonnes 1000|74390||17z|1up
-Le Nid Alpin|ah|||Route du Linga 477|74390||19a|1ub
-Le Panoramic|h|||Route du Linga 426|74390||19i|1ub
-Le Tremplin|h|||Route du Linga 529|74390||195|1u9
-Le Val Joli|ah|||Route de Thonon 671|74390||1by|1u4
-Alpenlake|ap|||Route de Vonnes 1025|74390||17x|1uw|m
+Le Stella|h|3|40|Chemin de Villapeyron 53|74390||17l|1qk|o
+Les Rhododendrons|h|2|21|Route de Vonnes 139|74390||1a3|1v5|o
+Le Choucas|h|2|12|Route de Vonnes 303|74390||19p|1v6|o
+Les Armaillis|h||10|Route du Centre 166|74390||1am|1v1|o
+1861 Châtel Hostel|ah|||Route de Pré-la-Joux 1423|74390||15u|1mk|o
+Chalet l'Etringa|mh|||Route du Linga 476|74390||19e|1u9|o
+L'Ours Blanc|ah|||Route du Linga 364|74390||19m|1ug|o
+Le Mille|mh|||Route de Vonnes 1000|74390||17z|1up|o
+Le Nid Alpin|ah|||Route du Linga 477|74390||19a|1ub|o
+Le Panoramic|h|||Route du Linga 426|74390||19i|1ub|o
+Le Tremplin|h|||Route du Linga 529|74390||195|1u9|o
+Le Val Joli|ah|||Route de Thonon 671|74390||1by|1u4|o
+Alpenlake|ap|||Route de Vonnes 1025|74390||17x|1uw|mo
 Camping l'Oustalet|cp|4||1428 route des Freinets|74390||17v|1rr|m
-Chalet (nom non renseigné)|ch||||74390||17h|1rr|m
-Chalet les loups|ch|||Route du Petit Châtel 797|74390||1cl|1ug|m
-L'Ortaz|ch|||Route de Pré-la-Joux 452|74390||171|1p1|m
-L'Orée du Lac|ch|||Route de Vonnes|74390||17z|1v9|m
-La Chaumières des Neiges B|ap||||74390||1ao|1ud|m
-La ferme du Mont Grange|ch|||Route de Pré-la-Joux 420|74390||173|1p9|m
-Le Belvedere|ch||||74390||1d0|1tf|m
-Le Lion d'Or|ap|||Route du Centre 142|74390||1ak|1v2|m
-Le Nid-Zut|ch||||74390||1dt|1t9|m
-Le P'tit Cornillon|ch|||Route du Linga 452|74390||171|1p5|m
-Les Biches|ap||||74390||1c4|1ul|m
-Les Fioles|ap|||Route de Vonnes|74390||178|1v1|m
-Les R'Bibes|ch|||Route de Vonnes 483|74390||198|1v2|m
-Les Rives du Lac|ap|||Route de Vonnes|74390||17h|1uv|m
+Chalet (nom non renseigné)|ch||||74390||17h|1rr|mo
+Chalet les loups|ch|||Route du Petit Châtel 797|74390||1cl|1ug|mo
+L'Ortaz|ch|||Route de Pré-la-Joux 452|74390||171|1p1|mo
+L'Orée du Lac|ch|||Route de Vonnes|74390||17z|1v9|mo
+La Chaumières des Neiges B|ap||||74390||1ao|1ud|mo
+La ferme du Mont Grange|ch|||Route de Pré-la-Joux 420|74390||173|1p9|mo
+Le Belvedere|ch||||74390||1d0|1tf|mo
+Le Lion d'Or|ap|||Route du Centre 142|74390||1ak|1v2|mo
+Le Nid-Zut|ch||||74390||1dt|1t9|mo
+Le P'tit Cornillon|ch|||Route du Linga 452|74390||171|1p5|mo
+Les Biches|ap||||74390||1c4|1ul|mo
+Les Fioles|ap|||Route de Vonnes|74390||178|1v1|mo
+Les R'Bibes|ch|||Route de Vonnes 483|74390||198|1v2|mo
+Les Rives du Lac|ap|||Route de Vonnes|74390||17h|1uv|mo
 Village de Vacances le Gîte Châtel|vv|2||835 route de thonon|74390||1cb|1tq|m

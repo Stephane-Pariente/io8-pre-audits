@@ -1,8 +1,8 @@
 @f77316|48.2|2.6|fr|Moret-Loing-et-Orvanne
-Hôtel F1 Moret Fontainebleau|h||72|Rue Simone Michel Lévy|77250||1ai|1ug
-Les Clés des Lys|mh||4|Rue du Peintre Sisley 14|77250||1bm|1py
-La Bélandre|mh|||Rue des Granges 21|77250||1c8|1oa
-La Mignole|mh|||Rue des Granges 20B|77250||1c7|1ob
-Les Berges du Loing|mh||||77250||118|1eo
-Toute Une Histoire|mh|||Rue des Rigolets 1b|77250||1g7|1gj
+Hôtel F1 Moret Fontainebleau|h||72|Rue Simone Michel Lévy|77250||1ai|1ug|o
+Les Clés des Lys|mh||4|Rue du Peintre Sisley 14|77250||1bm|1py|o
+La Bélandre|mh|||Rue des Granges 21|77250||1c8|1oa|o
+La Mignole|mh|||Rue des Granges 20B|77250||1c7|1ob|o
+Les Berges du Loing|mh||||77250||118|1eo|o
+Toute Une Histoire|mh|||Rue des Rigolets 1b|77250||1g7|1gj|o
 Camping le Lido|cp|3||11 Chemin du Passeur|77250||1em|1jo|m

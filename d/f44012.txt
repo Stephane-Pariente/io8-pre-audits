@@ -1,8 +1,8 @@
 @f44012|46.9|-2.2|fr|La Bernerie-en-Retz
 Hôtel le Domaine de la Gressiere|h|3|23|Rue de la Noue Fleurie|44760||1g8|19t
 Hôtel le Grand Large|h|3|13|17 Rue de la corderie|44760||1dr|18z
-Hôtel de Nantes|h||||44760||1ea|18z
-Appartement Bord de Plage|ap||3|Avenue de Noirmoutier 24|44760||1e4|18d|m
+Hôtel de Nantes|h||||44760||1ea|18z|o
+Appartement Bord de Plage|ap||3|Avenue de Noirmoutier 24|44760||1e4|18d|mo
 Camping la Goelette|cp|2||48 rue de la Sennetière|44760||1ba|1cu|m
 Camping le Clos du Moulin|cp|4||Le Moulin Neuf|44760||1em|1fc|m
 Camping le Poteau|cp|2||48 rue René Guy Cadou|44760||1fx|1bn|m

@@ -1,7 +1,7 @@
 @f2b207|42.3|9.4|fr|Penta-di-Casinca
 Hôtel San Pellegrino|h|3|92|Plage de San Pellegrino|20213||13t|12t
 Residence Petra Paolina|rt|3|14|Route royale|20213||15z|vs
-Hotel & Restaurant San Pellegrino|h|||Route de San Pellegrino|20213||14t|133
-Pavillonaire|h|3|||20213||14u|12e
+Hotel & Restaurant San Pellegrino|h|||Route de San Pellegrino|20213||14t|133|o
+Pavillonaire|h|3|||20213||14u|12e|o
 Camping Marina Di Casinca|cp|1||S.A MARINA DI CASINCA|20213||19y|10x|m
-Maison d'hôtes (nom non renseigné)|mh||||20213||142|rk|m
+Maison d'hôtes (nom non renseigné)|mh||||20213||142|rk|mo

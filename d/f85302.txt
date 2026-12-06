@@ -2,29 +2,29 @@
 Hôtel la Petite Auberge|h|2|43|Lieu-dit Bel Air|85500||102|v1
 Résidence le Relais du Château Boisniard|rt|3|26|Le Boisniard|85500||z8|133
 Hôtel le Château Boisniard|h|3|17|Le Boisniard|85500||z8|133
-Gîte Au fil des saisons|mh||7||85500||zr|16e
-Chambres d'hôtes de la Belle du Fou|mh||5|Rue François Nicolas 3|85500||xv|11h
-La Maison Madame|mh||5||85500||y9|13z
-Le Cerisier|mh||5||85130||zp|109
-Chambres d'hôtes La Loupiote|mh||3||85500||xy|11r
-Chambres d'hôtes d'Aurore|mh||3||85130||uq|153
-Gare de Chambretaud|mh||3||85500||vr|15k
-Gîte L'Atelier du Tailleur|mh||3||85500||xr|114
-Gîte La Seraphina|mh||2||85500||yj|10o
-Le Grenier de Sofy|mh||2||85500||xt|11i
-Chalet des Agapes|mh||||85500||yn|10b
-Chambres d'hôtes La Volière|mh||||85500||y6|12c
-Chambres d'hôtes et Gîte Le Hangar 85|mh||||85130||wn|176
-Gîte de la Mariée|mh||||85500||xy|10z
-Hôtel Les Archers|h||||85500||zz|v3
-La Valise sur le Muret|mh||||85500||yl|127
-Maison des Tilleuls|mh||||85500||yn|10c
-Maison d'hôtes (nom non renseigné)|mh||2||85500||tp|10r|m
-Maison d'hôtes (nom non renseigné)|mh||||85500||yc|zx|m
-Maison d'hôtes (nom non renseigné)|mh||||85500||ya|11k|m
-Maison d'hôtes (nom non renseigné)|mh||||85130||vp|15q|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue de la Garenne 4|85500||xq|11q|m
-Maison d'hôtes (nom non renseigné)|mh||||85500||y4|13n|m
-Maison d'hôtes (nom non renseigné)|mh||||85500||xm|10t|m
-Maison d'hôtes (nom non renseigné)|mh||||85130||ry|10b|m
-Maison d'hôtes (nom non renseigné)|mh||||85130||wt|to|m
+Gîte Au fil des saisons|mh||7||85500||zr|16e|o
+Chambres d'hôtes de la Belle du Fou|mh||5|Rue François Nicolas 3|85500||xv|11h|o
+La Maison Madame|mh||5||85500||y9|13z|o
+Le Cerisier|mh||5||85130||zp|109|o
+Chambres d'hôtes La Loupiote|mh||3||85500||xy|11r|o
+Chambres d'hôtes d'Aurore|mh||3||85130||uq|153|o
+Gare de Chambretaud|mh||3||85500||vr|15k|o
+Gîte L'Atelier du Tailleur|mh||3||85500||xr|114|o
+Gîte La Seraphina|mh||2||85500||yj|10o|o
+Le Grenier de Sofy|mh||2||85500||xt|11i|o
+Chalet des Agapes|mh||||85500||yn|10b|o
+Chambres d'hôtes La Volière|mh||||85500||y6|12c|o
+Chambres d'hôtes et Gîte Le Hangar 85|mh||||85130||wn|176|o
+Gîte de la Mariée|mh||||85500||xy|10z|o
+Hôtel Les Archers|h||||85500||zz|v3|o
+La Valise sur le Muret|mh||||85500||yl|127|o
+Maison des Tilleuls|mh||||85500||yn|10c|o
+Maison d'hôtes (nom non renseigné)|mh||2||85500||tp|10r|mo
+Maison d'hôtes (nom non renseigné)|mh||||85500||yc|zx|mo
+Maison d'hôtes (nom non renseigné)|mh||||85500||ya|11k|mo
+Maison d'hôtes (nom non renseigné)|mh||||85130||vp|15q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue de la Garenne 4|85500||xq|11q|mo
+Maison d'hôtes (nom non renseigné)|mh||||85500||y4|13n|mo
+Maison d'hôtes (nom non renseigné)|mh||||85500||xm|10t|mo
+Maison d'hôtes (nom non renseigné)|mh||||85130||ry|10b|mo
+Maison d'hôtes (nom non renseigné)|mh||||85130||wt|to|mo

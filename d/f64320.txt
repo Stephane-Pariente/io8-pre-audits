@@ -1,20 +1,20 @@
 @f64320|42.8|-0.6|fr|Laruns
 Hôtel d'Ossau|h|2|11|Place de la mairie|64440||1g9|1c9
-Hôtel du Pourtalet|h|3|10||64440||1v|1ea
-Auberge Bellevue|h||||64440||1h2|1cn
-Auberge L'Embaradère|h||||64440||1ga|1cy
-Chambres d'Hôtes L'Estibère|mh||||64440||od|1bw
-Gite Auberge la Caverne|h|||Rue des Eaux Chaudes|64440||167|189
-Hébergement associatif Béarn Pont de Camps|ah||||64440||h8|1m0
-Hôtel Restaurant Vignau|h||||64440||p7|1bo
-Appartement Germaine et Marie|ap|||Rue du Gléré de Pon 49|64440||1e8|1ej|m
+Hôtel du Pourtalet|h|3|10||64440||1v|1ea|o
+Auberge Bellevue|h||||64440||1h2|1cn|o
+Auberge L'Embaradère|h||||64440||1ga|1cy|o
+Chambres d'Hôtes L'Estibère|mh||||64440||od|1bw|o
+Gite Auberge la Caverne|h|||Rue des Eaux Chaudes|64440||167|189|o
+Hébergement associatif Béarn Pont de Camps|ah||||64440||h8|1m0|o
+Hôtel Restaurant Vignau|h||||64440||p7|1bo|o
+Appartement Germaine et Marie|ap|||Rue du Gléré de Pon 49|64440||1e8|1ej|mo
 Camping Ayguebere|cp|2||Rue ayguebere|64440||1h3|1d6|m
 Camping Pont Lauguère|cp|2||Rue de Lauguère|64440||||m
 Camping des Gaves|cp|4||Quartier Pon|64440||1en|1ea|m
 Camping du Pont Lauguère Annexe|cp|2||Rue d'Ayguebere|64440||1h3|1d6|m
 Camping du Valentin|cp|3||5 Vieille Route des Eaux-Bonnes|64440||1e3|1fo|m
-Casa Paulou|ch|||Rue du Bourg Neuf Claa 6|64440||1fz|1cj|m
-Chalet du Pic de l'Oie|ch|||Rue Barthèque 41|64440||1g8|1ak|m
-Gîte le Pic du Ger|ap|||Rue de Gerp 5|64440||1ex|1by|m
-Maison La Douane|ap||||64440||16b|18g|m
-Maison des Gardes|ch||||64440||ok|1bw|m
+Casa Paulou|ch|||Rue du Bourg Neuf Claa 6|64440||1fz|1cj|mo
+Chalet du Pic de l'Oie|ch|||Rue Barthèque 41|64440||1g8|1ak|mo
+Gîte le Pic du Ger|ap|||Rue de Gerp 5|64440||1ex|1by|mo
+Maison La Douane|ap||||64440||16b|18g|mo
+Maison des Gardes|ch||||64440||ok|1bw|mo

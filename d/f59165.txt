@@ -1,6 +1,6 @@
 @f59165|50.2|2.9|fr|Cuincy
 Hôtel B&B Douai Parc des Expos Cuincy|h|2|72|Rue Antoine Blondel|59553||1ea|17v
 Hôtel Campanile Lille Sud Douai Cuincy|h|3|50|Rue Maximilien Robespierre|59553||1f0|17s
-B&B Hôtel|h|||Rue Antoine Blondel|59553||1ec|17l
-Formule 1|h||||59553||1je|13x
-Première classe|h||||59553||1el|17b
+B&B Hôtel|h|||Rue Antoine Blondel|59553||1ec|17l|o
+Formule 1|h||||59553||1je|13x|o
+Première classe|h||||59553||1el|17b|o

@@ -17,15 +17,15 @@ Casa da Feteira|cc||4|Mata Nacional do Buçaco|3050-261|Luso|1ed|1qd
 Casa das Lapas|cc||2|Mata Nacional do Buçaco|3050-261|Luso|1dk|1r5
 Casa do Serpa|cc||2|Mata Nacional do Buçaco|3050-261|Luso|1e0|1re
 Casa das Ameias|cc||1|Mata Nacional do Buçaco|3050-261|Luso|1dy|1q7
-A Regional|ah||||||1fx|1ps
-Albergue de Peregrinos|ah|||Avenida da Restauração 30|3050-382||1h2|15o
-Inatel de Luso|h||||||1fj|1q9
-Palácio Hotel do Buçaco|h||||||1cv|1tb
-Pensão Astória|h||||||1fb|1pt
-Pensão Imperial|h|||Rua Emídio Navarro|3050||1eu|1q3
-Quinta das Orquídeas|mh||||||1j2|1c7
-Solar da Vacariça|h||||||1bu|1ha
-star|mh||||||y2|14u
-Hôtel (nom non renseigné)|h||||||1bz|x6|m
-Hôtel (nom non renseigné)|h||||||1gi|1nn|m
+A Regional|ah||||||1fx|1ps|o
+Albergue de Peregrinos|ah|||Avenida da Restauração 30|3050-382||1h2|15o|o
+Inatel de Luso|h||||||1fj|1q9|o
+Palácio Hotel do Buçaco|h||||||1cv|1tb|o
+Pensão Astória|h||||||1fb|1pt|o
+Pensão Imperial|h|||Rua Emídio Navarro|3050||1eu|1q3|o
+Quinta das Orquídeas|mh||||||1j2|1c7|o
+Solar da Vacariça|h||||||1bu|1ha|o
+star|mh||||||y2|14u|o
+Hôtel (nom non renseigné)|h||||||1bz|x6|mo
+Hôtel (nom non renseigné)|h||||||1gi|1nn|mo
 Parque de Campismo de Luso|cp|3||Q.ta de Vale do Jorge|3050-242|Luso|1ep|1nd|m

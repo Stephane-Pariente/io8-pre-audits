@@ -1,9 +1,9 @@
 @f67436|48.2|7.0|fr|Saulxures
-Hotel-Restaurant La Belle Vue|h||11|Rue Principale 36|67420||1hm|100
-Bluets et Brimbelles|mh|||Rue de l'Église 4|67420||1hb|108
-Chalet (nom non renseigné)|ch||||67420||1kx|11b|m
-Gîte "Les Bruyères"|ch|||Rue sur le Rein 1|67420||1hq|112|m
-L'opportunité|ch|||Rue du Long-Bas 21|67420||1gp|z5|m
-La Ferme de Manu|ch|||Rue de l'Église 8|67420||1ha|10d|m
-Le Clara|ch|||Rue de la costelle 25|67420||1i9|y5|m
-Le Gros Pommier|ch|||Rue du Gros Pommier 10|67420||1he|11e|m
+Hotel-Restaurant La Belle Vue|h||11|Rue Principale 36|67420||1hm|100|o
+Bluets et Brimbelles|mh|||Rue de l'Église 4|67420||1hb|108|o
+Chalet (nom non renseigné)|ch||||67420||1kx|11b|mo
+Gîte "Les Bruyères"|ch|||Rue sur le Rein 1|67420||1hq|112|mo
+L'opportunité|ch|||Rue du Long-Bas 21|67420||1gp|z5|mo
+La Ferme de Manu|ch|||Rue de l'Église 8|67420||1ha|10d|mo
+Le Clara|ch|||Rue de la costelle 25|67420||1i9|y5|mo
+Le Gros Pommier|ch|||Rue du Gros Pommier 10|67420||1he|11e|mo

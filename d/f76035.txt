@@ -1,7 +1,7 @@
 @f76035|49.6|1.6|fr|Aumale
-Hôtel de la Gare|h||||76390||1a1|179
-Le dauphin|h|2|||76390||1ad|17c
-Le mouton gras|mh||||76390||1bt|167
-Villa des Houx|h|3|||76390||1a5|16s
+Hôtel de la Gare|h||||76390||1a1|179|o
+Le dauphin|h|2|||76390||1ad|17c|o
+Le mouton gras|mh||||76390||1bt|167|o
+Villa des Houx|h|3|||76390||1a5|16s|o
 Camping le Grand Mail|cp|1||6 rue de l'hôtel de ville|76390||1as|169|m
-Gîte du Moulin|ch||||76390||1am|16s|m
+Gîte du Moulin|ch||||76390||1am|16s|mo

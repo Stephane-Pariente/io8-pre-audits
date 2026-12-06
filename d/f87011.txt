@@ -1,5 +1,5 @@
 @f87011|46.0|0.9|fr|Bellac
 Hôtel le Central|h|2|15|7 rue Denfert Rochereau|87300||xt|15m
-Hôtel de la Gare|h||||87300||yi|14k
-Hôtel du Parc|h|||Avenue de la Libération 2|87300||xu|16g
-Santat|h||||87300||xu|15n
+Hôtel de la Gare|h||||87300||yi|14k|o
+Hôtel du Parc|h|||Avenue de la Libération 2|87300||xu|16g|o
+Santat|h||||87300||xu|15n|o

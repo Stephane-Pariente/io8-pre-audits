@@ -1,8 +1,8 @@
 @f65017|42.6|0.0|fr|Aragnouet
 Hôtel des 4 Ours|h|3|51|Station de Piau Engaly|65170||1g1|1qv
 Résidence Azureva Piau-Engaly|rt|2|22|4 chemin l'Engaly|65170||1fj|17j
-Gîte Fouga|mh||||65170||1gf|1ts
-Vvf|h||||65170||1fe|17n
-l'Ecrin de Badet|h|4|||65170||1fj|17c
-Le 1850|ap|4|||65170||1f3|189|m
-Le Cristal de Piau|ap|4|||65170||1f9|17j|m
+Gîte Fouga|mh||||65170||1gf|1ts|o
+Vvf|h||||65170||1fe|17n|o
+l'Ecrin de Badet|h|4|||65170||1fj|17c|o
+Le 1850|ap|4|||65170||1f3|189|mo
+Le Cristal de Piau|ap|4|||65170||1f9|17j|mo

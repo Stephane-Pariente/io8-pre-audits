@@ -4,10 +4,10 @@ Résidence le Télémaque|rt|2|32|TARCO|20135||15n|1j1
 Résidence Stella Di Mare|rt|2|19|Lieu-dit Tarco|20135|||
 Résidence U Veniqui|rt|4|15|Favone|20135|||
 Hôtel A Cala|h|4|5|425 strada di conca|20135||1ax|1i6
-Gite d'Étape La Tonnelle|ah||||20135||110|129
-Résidence Diana|mh||||20135||165|1j6
-La Villa Capo Di Stelle|ap||5|Lotissement Capo Di Stelle|20135||wx|1jx|m
-A Rossa|ap||||20135||1by|1in|m
+Gite d'Étape La Tonnelle|ah||||20135||110|129|o
+Résidence Diana|mh||||20135||165|1j6|o
+La Villa Capo Di Stelle|ap||5|Lotissement Capo Di Stelle|20135||wx|1jx|mo
+A Rossa|ap||||20135||1by|1in|mo
 Camping Domaine Acqua E Sole|cp|4||Lieu-dit Piano|20135||||m
-E Caselle di Conca|ch||||20135||va|185|m
-Marina di Favone|ap||||20135||1bg|1iz|m
+E Caselle di Conca|ch||||20135||va|185|mo
+Marina di Favone|ap||||20135||1bg|1iz|mo

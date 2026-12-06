@@ -1,9 +1,9 @@
 @f35211|47.9|-2.3|fr|Paimpont
 Hôtel le Relais de Brocéliande|h|4|24|5 rue des forges|35380||x6|zy
-Gîte La Belle Étoile|mh||||35380||13y|1mf
-Gîte L’Orée|mh|||Rue du Roi Arthur|35380||xj|10t
-Le Manoir du Tertre|h||||35380||s8|wh
-Auberge de jeunesse (nom non renseigné)|ah||||35380||15q|sh|m
+Gîte La Belle Étoile|mh||||35380||13y|1mf|o
+Gîte L’Orée|mh|||Rue du Roi Arthur|35380||xj|10t|o
+Le Manoir du Tertre|h||||35380||s8|wh|o
+Auberge de jeunesse (nom non renseigné)|ah||||35380||15q|sh|mo
 Camping Municipal Paimpont Brocéliande|cp|2||2 rue chevalier Lancelot du Lac|35380||yj|zi|m
-Maison d'hôtes (nom non renseigné)|mh||||35380||n3|17y|m
-O Jardin en Brocéliande|ch||||35380||sd|c6|m
+Maison d'hôtes (nom non renseigné)|mh||||35380||n3|17y|mo
+O Jardin en Brocéliande|ch||||35380||sd|c6|mo

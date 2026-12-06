@@ -1,11 +1,11 @@
 @f07129|44.8|4.4|fr|Lamastre
 Hôtel des Négociants|h|2|17|14 place Rampon|07270||1fv|1er
-Gîte «La Charrette Fleurie»|mh||10|Chemin du Peyronnet 935|07270||1ht|1ct
-Au fil du Doux|mh||||07270||1g3|1cq
-Château d'Urbilhac|mh||||07270||1d1|1gn
-Hôtel Restaurant du Commerce|h|2|||07270||1ft|1el
-La Garde|mh||||07270||1dt|1lq
-Le Gouy|mh||||07270||1kl|17k
-Ô Doux Valoan!|mh||||07270||1gx|1ma
+Gîte «La Charrette Fleurie»|mh||10|Chemin du Peyronnet 935|07270||1ht|1ct|o
+Au fil du Doux|mh||||07270||1g3|1cq|o
+Château d'Urbilhac|mh||||07270||1d1|1gn|o
+Hôtel Restaurant du Commerce|h|2|||07270||1ft|1el|o
+La Garde|mh||||07270||1dt|1lq|o
+Le Gouy|mh||||07270||1kl|17k|o
+Ô Doux Valoan!|mh||||07270||1gx|1ma|o
 Camping de Retourtour|cp|4||1 rue de Retourtour|07270||1h9|19v|m
-Gîte de la Chirouze|ap||||07270||1eq|1hx|m
+Gîte de la Chirouze|ap||||07270||1eq|1hx|mo

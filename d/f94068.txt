@@ -2,8 +2,8 @@
 B&B Hôtel  Saint-Maur Creteil|h|3|75|1 boulevard de Créteil|94100||1jj|1br
 Hôtel Littré|h|2|24|1 bis avenue Littré|94210||1gf|1ia
 Hôtel le Chateau des Iles|h|3|11|85 quai Winston Churchill|94100||1lw|19d
-Hôtel Littré|h|2|||94100||1jr|1i0
-Le Grain Magique|h||||94210||1fn|1i7
-Le Moderne|h||||94100||1jo|1gb
-Saint-Alban|h|3|||94210||1gj|1mx
-Maison d'hôtes (nom non renseigné)|mh|||60|94000||1j7|1e6|m
+Hôtel Littré|h|2|||94100||1jr|1i0|o
+Le Grain Magique|h||||94210||1fn|1i7|o
+Le Moderne|h||||94100||1jo|1gb|o
+Saint-Alban|h|3|||94210||1gj|1mx|o
+Maison d'hôtes (nom non renseigné)|mh|||60|94000||1j7|1e6|mo

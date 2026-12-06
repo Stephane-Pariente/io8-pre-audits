@@ -7,5 +7,5 @@ B&B Hôtel Reims Tinqueux|h|3|66|1 avenue d'Afrique du Nord|51430||160|1d0
 Hôtel Campanile Reims Ouest Tinqueux|h|3|51|42 avenue sarah bernhardt|51430||15b|1dl
 Enzo Hôtels Reims Tinqueux|h|3|48|5 rue Louis Breguet|51430||17m|1ew
 Hôtel l'Assiette Champenoise|h|5|33|40 avenue Paul Vaillant Couturier|51430||150|1km
-hotelF1|h|1|79|Avenue d'AFN 16|51430||15v|1d0
-B&B Hotel|h|3||Avenue d'Afrique du Nord 1|51430||15z|1d4
+hotelF1|h|1|79|Avenue d'AFN 16|51430||15v|1d0|o
+B&B Hotel|h|3||Avenue d'Afrique du Nord 1|51430||15z|1d4|o

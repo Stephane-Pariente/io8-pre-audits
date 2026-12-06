@@ -1,7 +1,7 @@
 @f68040|47.7|6.9|fr|Bitschwiller-lès-Thann
-Ferme Auberge du Thannerhubel|mh||||68620||xt|10b
-Ferme-auberge du Gsang|mh|||Lieu-dit Gesang|68690||10a|ut
-Chambres d'Hôtes les COUKI'S|ch||||68620||z0|1cf|m
-Refuge du Ski Club Rossberg (SCR-Thann)|ch||||68620||y0|xb|m
-Scsm|ch||||68620||ya|vq|m
-Sattelhütte|ch||||68620||y1|sm|m
+Ferme Auberge du Thannerhubel|mh||||68620||xt|10b|o
+Ferme-auberge du Gsang|mh|||Lieu-dit Gesang|68690||10a|ut|o
+Chambres d'Hôtes les COUKI'S|ch||||68620||z0|1cf|mo
+Refuge du Ski Club Rossberg (SCR-Thann)|ch||||68620||y0|xb|mo
+Scsm|ch||||68620||ya|vq|mo
+Sattelhütte|ch||||68620||y1|sm|mo

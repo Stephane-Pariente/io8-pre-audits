@@ -6,12 +6,12 @@ Résidence des Grands Chênes|rt|3|59|1 rue de la source|57360||138|1to
 Hôtel Marso|h|3|50|Bois de Coulange|57360||zj|178
 Enzo Hotels Metz Amnéville By Kyriad Direct|h|3|46|Rue des thermes|57360||13f|1t1
 Résidence le Pin Sylvestre|rt|3|23|Rue de la source|57360||138|1to
-Résidence des Sources|rt|3|67|Bois de Coulanges|57360||12z|1ti
-Hôtel Diane|h||48||57360||13i|1to
-Hôtel St Eloi|h||45||57360||13h|1sy
-Hôtel Orion|h||||57360||137|1sx
-Chalet (nom non renseigné)|ch||||57360||126|1r2|m
-Chalet (nom non renseigné)|ch||||57360||122|1r1|m
-Chalet (nom non renseigné)|ch||||57360||11x|1r1|m
-Chalet (nom non renseigné)|ch||||57360||11t|1r1|m
+Résidence des Sources|rt|3|67|Bois de Coulanges|57360||12z|1ti|o
+Hôtel Diane|h||48||57360||13i|1to|o
+Hôtel St Eloi|h||45||57360||13h|1sy|o
+Hôtel Orion|h||||57360||137|1sx|o
+Chalet (nom non renseigné)|ch||||57360||126|1r2|mo
+Chalet (nom non renseigné)|ch||||57360||122|1r1|mo
+Chalet (nom non renseigné)|ch||||57360||11x|1r1|mo
+Chalet (nom non renseigné)|ch||||57360||11t|1r1|mo
 Les Chalets du Lac|pr|1||Lac du Bois de Coulange|57360||zj|178|m

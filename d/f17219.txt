@@ -1,8 +1,8 @@
 @f17219|45.7|-1.2|fr|Marennes-Hiers-Brouage
 Hôtel ibis Styles Marennes Oléron|h|3|40|20 rue des droits de l'homme|17320||yf|ui
-Le logis des Lauriers Roses|mh||5|Rue de la République 55|17320||xv|qn
-Brocante|mh||||17320||xx|qd
-Demeure du Port|mh||||17320||pb|l3
-GDF Logis du Canal|mh||||17320||wj|on
-Meublé Tourisme|mh||||17320||z6|oj
+Le logis des Lauriers Roses|mh||5|Rue de la République 55|17320||xv|qn|o
+Brocante|mh||||17320||xx|qd|o
+Demeure du Port|mh||||17320||pb|l3|o
+GDF Logis du Canal|mh||||17320||wj|on|o
+Meublé Tourisme|mh||||17320||z6|oj|o
 Slow Village Marennes Oléron|cp|4||9 Avenue Pierre Voyer|17320||x0|i9|m

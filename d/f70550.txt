@@ -1,5 +1,5 @@
 @f70550|47.5|6.0|fr|Vesoul
 Hôtel ibis Vesoul|h|3|42|Rue Jean-Georges Girard|70000||104|134
 Grand Hôtel du Nord|h|3|30|7, rue de l'Aigle Noir|70000||xx|16z
-Formule 1|h||||70000||10e|12n
-Hôtel de Lion|h|2||Place de la République 4|70000||y1|180
+Formule 1|h||||70000||10e|12n|o
+Hôtel de Lion|h|2||Place de la République 4|70000||y1|180|o

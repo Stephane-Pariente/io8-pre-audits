@@ -48,28 +48,28 @@ Résidence le Chamois Blanc|rt|2|11|247 AVENUE DE COURMAYEUR|74400||wn|1ai
 Hotel du Clocher|h|3|10|110 PASSAGE DE L'ANDROSACE|74400||yo|1as
 Hôtel l'Aiguille Verte|h|3|10|683 Rue Joseph Vallot|74400||zz|1bh
 Hôtel le Génépy|h|3|10|16 impasse du Génépy|74400||yo|1b3
-Alpenrose|ah|||Route des Pèlerins 1141|74400||v1|173
-Auberge La Boerne (gîte d'étape du GR du TMB)|mh||||74400||1i6|1r9
-Bigsky|h|4||Route de vers le Nant 59|74400||rj|zy
-Chalet 4 étoiles "La Tête aux Vents"|mh||||74400||1ep|1re
-Chalet Pierre Semard|h|||Chemin des Frasserands 400|74400||1hz|1ru
-Chalet Ski Station|ah||||74400||yd|19b
-Chamoniard Volant Hostel|ah|||Route de la Frasse 45|74400||zw|1e7
-Excelsior Chamonix Hôtel & Spa|h|4||Chemin de Saint-Roch 251|74400||16m|1jv
-Gare des Glaciers|ah||||74400||uy|16v
-Gite le Belvedere|ah||||74400||1dz|1q2
-Gite le nouveau Grassonnet|mh||||74400||1b8|1o9
-Gîte d'étape le Moulin|ah||||74400||1hr|1su
-Hameau de Bec Rouge|h||||74400||1j2|1tt
-Hermitage Paccard|h||||74400||yy|1ct
-Hôtel Eden|h||||74400||132|1ga
-Hôtel-Restaurant Les Randonneurs|h||||74400||1cz|1p9
-L'Olympique|h||||74400||1kk|1ws
-Le Whymper|mh|||Passage de l'Androsace 76|74400||yn|1av
-Les Balcons du Savoy|h|4|||74400||zo|1ak
-Les Ecrins de Soulane|h|||Avenue Ravanel le Rouge 73|74440||xf|1ab
-Refuge du Montenvers|h|||Chemin du Montenvers|74400||112|1oc
-Tella House|mh||||74400||yt|1cv
+Alpenrose|ah|||Route des Pèlerins 1141|74400||v1|173|o
+Auberge La Boerne (gîte d'étape du GR du TMB)|mh||||74400||1i6|1r9|o
+Bigsky|h|4||Route de vers le Nant 59|74400||rj|zy|o
+Chalet 4 étoiles "La Tête aux Vents"|mh||||74400||1ep|1re|o
+Chalet Pierre Semard|h|||Chemin des Frasserands 400|74400||1hz|1ru|o
+Chalet Ski Station|ah||||74400||yd|19b|o
+Chamoniard Volant Hostel|ah|||Route de la Frasse 45|74400||zw|1e7|o
+Excelsior Chamonix Hôtel & Spa|h|4||Chemin de Saint-Roch 251|74400||16m|1jv|o
+Gare des Glaciers|ah||||74400||uy|16v|o
+Gite le Belvedere|ah||||74400||1dz|1q2|o
+Gite le nouveau Grassonnet|mh||||74400||1b8|1o9|o
+Gîte d'étape le Moulin|ah||||74400||1hr|1su|o
+Hameau de Bec Rouge|h||||74400||1j2|1tt|o
+Hermitage Paccard|h||||74400||yy|1ct|o
+Hôtel Eden|h||||74400||132|1ga|o
+Hôtel-Restaurant Les Randonneurs|h||||74400||1cz|1p9|o
+L'Olympique|h||||74400||1kk|1ws|o
+Le Whymper|mh|||Passage de l'Androsace 76|74400||yn|1av|o
+Les Balcons du Savoy|h|4|||74400||zo|1ak|o
+Les Ecrins de Soulane|h|||Avenue Ravanel le Rouge 73|74440||xf|1ab|o
+Refuge du Montenvers|h|||Chemin du Montenvers|74400||112|1oc|o
+Tella House|mh||||74400||yt|1cv|o
 Camping Gcu Chamonix-Les-Bossons|cp|1||325 Route des Tissières|74400||ry|12v|m
 Camping de la Mer de Glace|cp|3||200 chemin de la Bagna|74400||12i|1h6|m
 Camping des Écureuils|cp|2||279 chemin des doux, LES BOSSONS|74400||td|122|m
@@ -79,13 +79,13 @@ Camping les Arolles|cp|2||281 Chemin du Cry|74400||vs|19w|m
 Camping les Cimes|cp|3||28 route des tissières|74400||sf|11z|m
 Camping les Marmottes|cp|3||140 chemin des Doux|74400||t6|11m|m
 Camping les Verneys|cp|2||180 route des tissières|74400||s7|12f|m
-Chalet Union|ch|||Chemin des Lupins 91|74400||va|18f|m
+Chalet Union|ch|||Chemin des Lupins 91|74400||va|18f|mo
 Frederic Trappier|cp|3||80 route des tissières|74400||sc|123|m
-Hôtel (nom non renseigné)|h|||Rue du Docteur Paccard 228|74400||xr|1ag|m
-Hôtel (nom non renseigné)|h||||74400||wd|1ao|m
-Les Jardins du Mont Blanc|ch||||74400||z8|1bk|m
-Maison d'hôtes (nom non renseigné)|mh|||Promenade des Crèmeries 789|74400||10z|1f1|m
+Hôtel (nom non renseigné)|h|||Rue du Docteur Paccard 228|74400||xr|1ag|mo
+Hôtel (nom non renseigné)|h||||74400||wd|1ao|mo
+Les Jardins du Mont Blanc|ch||||74400||z8|1bk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Promenade des Crèmeries 789|74400||10z|1f1|mo
 Village Club Mileade de Chamonix|vv|2||1336 Route des Lacs|74400||15o|1ja|m
 Village de Vacances Chalets des Aiguilles Odcv19|vv|3||213 chemin du Biollay|74400||ya|1dn|m
 Village de Vacances Vtf les Écontres|vv|3||139 ROUTE DES DRUS|74400||11t|1e1|m
-chalet des Bois|ch|||Clos de la Promacha|74400||13k|1hw|m
+chalet des Bois|ch|||Clos de la Promacha|74400||13k|1hw|mo

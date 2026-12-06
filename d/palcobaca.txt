@@ -10,7 +10,7 @@ Via Marinha|h|2|18|Rua da Cavadinha  1|2445-711|União Das Freguesias De Pataias
 Quinta da Cerca do Colégio|th||12|Rua Dr. Francisco Zagalo, nº 3|2460-041|União Das Freguesias De Alcobaça E Vestiaria|14u|2gv
 Challet Fonte Nova|th||8|Rua da Fonte Nova, nº 8|2460-046|União Das Freguesias De Alcobaça E Vestiaria|14x|2fp
 Vale d' Azenha Hotel Rural & Residences|hr|4|19|Rua da Barrada, 39, Cela Nova|2460-352|Cela|14m|20l
-The Hostel of Alcobaça - B&B|h|3|15|Rua Bernardino Lopes de Oliveira 5|2460-026||14s|2fx
+The Hostel of Alcobaça - B&B|h|3|15|Rua Bernardino Lopes de Oliveira 5|2460-026||14s|2fx|o
 Storytellers Palace|hr|4|11|Rua Capitão Jaime Pinto, nº.6|2460-638|São Martinho Do Porto|v5|19p
 Quinta da Padeira|cc||8|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1aq|2vz
 Casa do Melgaço, Turismo Rural|cc||6|Rua Principal nº19 Ramalhiça|2460-205|Alfeizerão|qq|1qz
@@ -20,18 +20,18 @@ Casa da Lenha|cc||2|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1at|2w0
 Casa da Olaria|cc||2|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1at|2vx
 Casa da Avó|cc||1|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1as|2w1
 Casa de Santo António|cc||1|Estrada Nacional 8, nº 19|2460-711|Aljubarrota|1ao|2w1
-Casa da Duna|mh||||||rs|15c
-Casa de Amor de Thays e Manu dois|h||||||uc|1tx
-Hotel Atlântica|h||||||vc|19o
-L'Escale au Portugal|mh|||Rua das Covas 38|2460-712||13p|2zb
-Pousada da Juventude de São Martinho do Porto|ah|||E. N. 8|2460||u4|1nc
-Quinta do Cidral|ah||||||16t|2ef
-Solar da Cerca do Mosteiro|h|||Rua Doutor Francisco Zagalo 3|2460-041||14u|2gv
-Villa Vida Nova Villa Rental with Heated Pool|mh|||Rua Bartolomeu Dias 30|2460-699||12e|1go
-Casa das Piriquitas|ch|||Luís de Camões 8|||16o|2bv|m
+Casa da Duna|mh||||||rs|15c|o
+Casa de Amor de Thays e Manu dois|h||||||uc|1tx|o
+Hotel Atlântica|h||||||vc|19o|o
+L'Escale au Portugal|mh|||Rua das Covas 38|2460-712||13p|2zb|o
+Pousada da Juventude de São Martinho do Porto|ah|||E. N. 8|2460||u4|1nc|o
+Quinta do Cidral|ah||||||16t|2ef|o
+Solar da Cerca do Mosteiro|h|||Rua Doutor Francisco Zagalo 3|2460-041||14u|2gv|o
+Villa Vida Nova Villa Rental with Heated Pool|mh|||Rua Bartolomeu Dias 30|2460-699||12e|1go|o
+Casa das Piriquitas|ch|||Luís de Camões 8|||16o|2bv|mo
 Land's Hause Bungalows|cp|3||Rua José Maria Custódio|2445-046|União Das Freguesias De Pataias E Martingança|2ag|2i5|m
-Master Villa|ch||||||10d|2n3|m
+Master Villa|ch||||||10d|2n3|mo
 Paque de Campismo Colina do Sol, Lda|cp|4||Rua Vasco da Gama - Serra dos Mangues|2460-697|São Martinho Do Porto|y4|1d6|m
 Parque de Campismo Baía Azul|cp|3||Rua Professor Eliseu, 2|2460-096|São Martinho Do Porto|sx|19u|m
 Silver Coast Glamping|cp|3||Rua Nova - Nº6 - Junqueira|2460-358|Cela|s7|1wv|m
-Vivenda Maria da Naware|ap||||||1re|2vm|m
+Vivenda Maria da Naware|ap||||||1re|2vm|mo

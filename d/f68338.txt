@@ -3,7 +3,7 @@ Hôtel des Deux Clefs|h|3|40|3 rue du conseil|68230||1g0|1df
 Hôtel Berceau du Vigneron|h|3|16|10 place TURENNE|68230||1fs|1de
 Hôtel les Portes de la Vallée|h|3|15|29 route Romaine|68230||1eo|1eg
 Auberge du Brand|h|2|8|8 grand'rue|68230||1fw|1d9
-Hôtel des Vosges|h||||68230||1fp|1de
-Villa Rosa|h||||68230||1ja|11a
+Hôtel des Vosges|h||||68230||1fp|1de|o
+Villa Rosa|h||||68230||1ja|11a|o
 Camping le Médiéval|cp|3||5 quai de la fecht|68230||1fj|1cu|m
-Square Inn|ch||||68230||1fu|1e4|m
+Square Inn|ch||||68230||1fu|1e4|mo

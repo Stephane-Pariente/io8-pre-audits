@@ -1,9 +1,9 @@
 @f29031|47.6|-3.7|fr|Clohars-Carnoët
 Hotel l'Orée des Plages|h|3|28|71 route de saint maudet|29360||1c4|17h
 Auberge Naeco le Pouldu|ac||22|2 RUE DU KEROU|29360||1b4|12l
-L'érable|mh||1||29360||1c1|q0
-Hôtel-Restaurant du Pouldu|h||||29360||1bh|1ar
-La Maison du Haut-Pouldu|ap||2|Les Demeures du Haut Pouldu 36|29360||1b8|14v|m
+L'érable|mh||1||29360||1c1|q0|o
+Hôtel-Restaurant du Pouldu|h||||29360||1bh|1ar|o
+La Maison du Haut-Pouldu|ap||2|Les Demeures du Haut Pouldu 36|29360||1b8|14v|mo
 Camping Croas An Ter|cp|2||Lieu-dit Quelvez|29360||1f1|17d|m
 Camping Sandaya le Kerou|cp|4||15 rue des ajoncs|29360||1b9|13c|m
 Camping de Kervoën|cp|3||12 Kervoën|29360||1cm|105|m

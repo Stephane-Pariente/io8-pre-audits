@@ -11,9 +11,9 @@ Résidence Cantu Di Mare|rt|4|14|Route de Porto Pollo|20113||1jj|17f
 Résidence la Plage|rt|4|14|ROUTE DE PORTO POLLO|20113||1jj|17f
 Hostellerie du Moulin des Oliviers|h|5|10|LES CANNES|20113||1hv|1mq
 Domaine Arcobiato|rt|5|8|Résidence Arco Plage|20113||1kn|115
-U Pianarellu|mh||5|Route des Moulins|20113||1j3|1uw
-Casa stella|mh||||20113||1q0|1pp
-U Santa maria|h||||20113||1o9|1op
+U Pianarellu|mh||5|Route des Moulins|20113||1j3|1uw|o
+Casa stella|mh||||20113||1q0|1pp|o
+U Santa maria|h||||20113||1o9|1op|o
 Camping Chez Antoine|cp|3||CAMPITELLO|20113||1h4|1g0|m
 Camping Colomba|cp|4||Route de Baracci|20113||1fk|1ql|m
 Camping Marina d'Aglio|cp|1||Aglio|20113||1im|1dx|m
@@ -21,5 +21,5 @@ Camping Ras l'Bol|cp|3||Route Départementale 157|20113||1jx|17o|m
 Camping Vigna Maggiore|cp|3||Route territoriale 40|20113||1ir|1md|m
 Camping l'Esplanade|cp|4||Départementale 157|20113||1jx|17o|m
 Camping le Libecciu|cp|3||Route de porto pollo|20113||1jj|17f|m
-Cantu di Mare|ap||||20113||1j5|15h|m
-Scodi Neri|ap||||20113||1iu|15e|m
+Cantu di Mare|ap||||20113||1j5|15h|mo
+Scodi Neri|ap||||20113||1iu|15e|mo

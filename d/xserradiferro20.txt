@@ -2,15 +2,15 @@
 Hôtel les Eucalyptus|h|3|32|Porto-pollo|20140|||
 Hôtel le Golfe|h|4|20|Lieu-Dit Igliastrolo Porto Pollo|20140|||
 Hôtel Auberge Kallisté|h|3|16|Porto Pollo|20140|||
-Casa Murina|h|3||Igliastrolo|20140||8xte|1vu6
-L'Escale|h||||20140||8xud|1vvn
+Casa Murina|h|3||Igliastrolo|20140||8xte|1vu6|o
+L'Escale|h||||20140||8xud|1vvn|o
 Camping Cyrnos|cp|2||Route de Porto Pollo|20140||||m
 Camping U Caseddu|cp|3||Porto Pollo|20140||||m
 Camping l'Oriente|cp|1||Porto Pollo|20140||||m
-Chalet (nom non renseigné)|ch||||20140||8y2p|1vlp|m
-Chalet (nom non renseigné)|ch||||20140||8xuo|1vw6|m
-I Casilari|ap||||20140||8xys|1w41|m
-Les Figuiers|ap||||20140||8xu4|1vuw|m
-Les Terrasses du Grand Large|ap||||20140||8xus|1vxi|m
-Résidence Capriona|ap||||20140||8xtr|1vuo|m
+Chalet (nom non renseigné)|ch||||20140||8y2p|1vlp|mo
+Chalet (nom non renseigné)|ch||||20140||8xuo|1vw6|mo
+I Casilari|ap||||20140||8xys|1w41|mo
+Les Figuiers|ap||||20140||8xu4|1vuw|mo
+Les Terrasses du Grand Large|ap||||20140||8xus|1vxi|mo
+Résidence Capriona|ap||||20140||8xtr|1vuo|mo
 Valinco Village|vv|2||Route de porto pollo|20140||||m

@@ -6,16 +6,16 @@ Château Bellevue|h|3|19|19 rue Joseph Cappin|32150||11f|yr
 Hostellerie de la Roseraie|h|2|18|2 rue de l'Abbé Escarnot|32150||16a|186
 Hôtel Aubergade|h|2|17|13 avenue des Thermes|32150||156|16p
 A l'Oustal|h|2|6|1 avenue des thermes|32150||14w|16b
-Belliette|mh||||32150||nr|1f6
-Résidence Henry IV|mh|||Rue du Vert Galant 4|32150||157|16l
-Résidence du Château de Bégué|h||||32150||129|12o
+Belliette|mh||||32150||nr|1f6|o
+Résidence Henry IV|mh|||Rue du Vert Galant 4|32150||157|16l|o
+Résidence du Château de Bégué|h||||32150||129|12o|o
 Camping Huttopia Lac de l’Uby|cp|4||Lac de L'uby|32150||12g|13m|m
-Gîte Au Mulé|ch||||32150||j6|1ch|m
-La Barraca|ap|||Avenue des Landes 631|32150||17w|19a|m
-Les Milles Feuilles|ap||||32150||17b|195|m
-Résidence Bernard Palissy|ap||||32150||16o|1as|m
-Résidence Les Lotus 1|ap||||32150||16n|19e|m
-Résidence Les Lotus 2|ap||||32150||16t|19q|m
-Résidence Les Palmiers|ap||||32150||16n|191|m
-Résidence Saskia|ap||||32150||16q|1a8|m
-Résidence du Soleil d'Oc|ap||||32150||16v|19j|m
+Gîte Au Mulé|ch||||32150||j6|1ch|mo
+La Barraca|ap|||Avenue des Landes 631|32150||17w|19a|mo
+Les Milles Feuilles|ap||||32150||17b|195|mo
+Résidence Bernard Palissy|ap||||32150||16o|1as|mo
+Résidence Les Lotus 1|ap||||32150||16n|19e|mo
+Résidence Les Lotus 2|ap||||32150||16t|19q|mo
+Résidence Les Palmiers|ap||||32150||16n|191|mo
+Résidence Saskia|ap||||32150||16q|1a8|mo
+Résidence du Soleil d'Oc|ap||||32150||16v|19j|mo

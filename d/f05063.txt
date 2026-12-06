@@ -2,31 +2,31 @@
 Hôtel Castillan|h|3|32|Route Départementale 1091|05320||13z|1ex
 Auberge Edelweiss|h|3|14|Le Village|05320|||
 Hôtel le Sérac|h|2|12|Le Grand Chemin|05320||14g|1l4
-La Fougagne|mh||1||05320||17n|1nz
-Chalet des Glaciers|mh||||05320||16o|1fd
-Gîte Le Camp de Base|mh||||05320||13u|1eu
-Gîte Le Rocher|ah|||D1091|05320||143|1jk
-Gîte Le vieux Guide|ah||||05320||14c|1lh
-Hôtel des Alpes|h||||05320||14c|1l6
-Jacotte|mh||||05320||16v|1fi
-L'Auberge Ensoleillée|mh||||05320||15m|1ik
-Le Castillan|h|2|||05320||14f|1kn
-Le Chalet Fleuri|h||||05320||17y|1nu
-Le Chalet de la Meije|mh||||05320||16i|1fi
-Le Chardon Bleu|mh||||05320||16x|1fj
-Le Fareuille|mh||||05320||16x|1fr
-Le Kairn-Jacquier|mh||||05320||16p|1fc
-Les Chalets de La Meije|h|||Le nouveau village|05320||14a|1ju
-Relais d'Emparis|h|1|||05320||16q|1ft
-Soldanelle|mh||||05320||16x|1f7
-La Lauzette|ch|3|2||05320||17s|1o4|m
-Le Meijet|ch|2|1||05320||17s|1np|m
+La Fougagne|mh||1||05320||17n|1nz|o
+Chalet des Glaciers|mh||||05320||16o|1fd|o
+Gîte Le Camp de Base|mh||||05320||13u|1eu|o
+Gîte Le Rocher|ah|||D1091|05320||143|1jk|o
+Gîte Le vieux Guide|ah||||05320||14c|1lh|o
+Hôtel des Alpes|h||||05320||14c|1l6|o
+Jacotte|mh||||05320||16v|1fi|o
+L'Auberge Ensoleillée|mh||||05320||15m|1ik|o
+Le Castillan|h|2|||05320||14f|1kn|o
+Le Chalet Fleuri|h||||05320||17y|1nu|o
+Le Chalet de la Meije|mh||||05320||16i|1fi|o
+Le Chardon Bleu|mh||||05320||16x|1fj|o
+Le Fareuille|mh||||05320||16x|1fr|o
+Le Kairn-Jacquier|mh||||05320||16p|1fc|o
+Les Chalets de La Meije|h|||Le nouveau village|05320||14a|1ju|o
+Relais d'Emparis|h|1|||05320||16q|1ft|o
+Soldanelle|mh||||05320||16x|1f7|o
+La Lauzette|ch|3|2||05320||17s|1o4|mo
+Le Meijet|ch|2|1||05320||17s|1np|mo
 Camping la Gravelotte|cp|2||Le Village|05320||||m
-Chalet (nom non renseigné)|ch||||05320||164|1kn|m
-La Gentiane|ch||||05320||17t|1no|m
-Le Dahut|ch||||05320||17z|1nw|m
-Le Taburlin|ch|2|||05320||17w|1nr|m
-Les Clarines|ch||||05320||15h|1id|m
-Maison Familiale La Romanche|ch||||05320||17r|1nv|m
-Maison d'hôtes (nom non renseigné)|mh||||05320||171|1f5|m
-Maison d'hôtes (nom non renseigné)|mh||||05320||16y|1fc|m
+Chalet (nom non renseigné)|ch||||05320||164|1kn|mo
+La Gentiane|ch||||05320||17t|1no|mo
+Le Dahut|ch||||05320||17z|1nw|mo
+Le Taburlin|ch|2|||05320||17w|1nr|mo
+Les Clarines|ch||||05320||15h|1id|mo
+Maison Familiale La Romanche|ch||||05320||17r|1nv|mo
+Maison d'hôtes (nom non renseigné)|mh||||05320||171|1f5|mo
+Maison d'hôtes (nom non renseigné)|mh||||05320||16y|1fc|mo

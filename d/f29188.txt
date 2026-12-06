@@ -1,10 +1,10 @@
 @f29188|48.5|-4.0|fr|Plougasnou
 Résidence Odalys Domaine des Roches Jaunes|rt|3|52|Route de Saint Samsom|29630||1fs|17w
-Au temps des voiles|h||||29630||1k6|1cn
-Le Chateau de Sable|h||||29630||1mu|1gr
-Résidence Odalys Domaine des Roches Jaunes|h||||29630||1gt|15d
+Au temps des voiles|h||||29630||1k6|1cn|o
+Le Chateau de Sable|h||||29630||1mu|1gr|o
+Résidence Odalys Domaine des Roches Jaunes|h||||29630||1gt|15d|o
 Camping Domaine de Mesquéau|cp|4||870 route de Mesquéau|29630||19s|1p8|m
 Camping Municipal de la Mer|cp|2||15 Rue Karreg An Ty Primel Trégastel|29630||1nj|1fc|m
 Camping de Kerven|cp|1||LE DIBEN|29630||1md|1b2|m
 Camping du Trégor|cp|2||130 route de Cosquerou|29630||1fh|1nq|m
-Maison d'exception sur Primel les pieds dans l'eau|ch||||29630||1ml|1h0|m
+Maison d'exception sur Primel les pieds dans l'eau|ch||||29630||1ml|1h0|mo

@@ -1,9 +1,9 @@
 @f26315|44.9|5.3|fr|Saint-Martin-en-Vercors
 Restaurant Hotel du Vercors|h|2|8|6 Place Du Tilleul|26420||xv|13o
-Hôtel des Grands Goulets|h||||26420||se|xv
-Residences Les Cigales|mh|||Place du Lavoir 7|26420||xs|13k
+Hôtel des Grands Goulets|h||||26420||se|xv|o
+Residences Les Cigales|mh|||Place du Lavoir 7|26420||xs|13k|o
 Camping la Porte Saint-Martin|cp|3||435 route de saint-julien|26420||yy|13y|m
-La Batteuse|ch||||26420||y6|16j|m
-La Fleur de Vie|ch||||26420||t4|161|m
-La Morandière|ap||||26420||yz|zw|m
-Le Fenil|ch||||26420||y4|16l|m
+La Batteuse|ch||||26420||y6|16j|mo
+La Fleur de Vie|ch||||26420||t4|161|mo
+La Morandière|ap||||26420||yz|zw|mo
+Le Fenil|ch||||26420||y4|16l|mo

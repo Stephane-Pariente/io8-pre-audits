@@ -1,4 +1,4 @@
 @f35075|48.2|-1.6|fr|Chauvigné
-La Maison Neuve|mh|||La Maison Neuve|35490||1d6|11p
-Le Grand Gîte|ch|||La Maison Neuve|35490||1d8|11u|m
-Les Granges|ch|||Les Granges|35490||18j|13a|m
+La Maison Neuve|mh|||La Maison Neuve|35490||1d6|11p|o
+Le Grand Gîte|ch|||La Maison Neuve|35490||1d8|11u|mo
+Les Granges|ch|||Les Granges|35490||18j|13a|mo

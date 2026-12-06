@@ -9,11 +9,11 @@ Europ Hôtel|h|3|22|20/22 Rue du petit sol|24100||17l|1f6
 Hôtel de France|h|3|20|18 place Gambetta|24100||16w|1en
 Hôtel Restaurant la Flambée|h|3|20|49 avenue Marceau Feyry|24100||1b3|1kr
 Hôtel l' Escale|h|2|11|19 AVENUE DU 108ème Régiment d'Infanterie|24100||17j|1gj
-La Grange de Victorine|mh||1|Chemin de la Briasse 1070|24100||1a1|1rq
-54 Route de Rosette|mh||||24100||1b9|1cq
-Campanile - Bergerac|h|||Route de Bordeaux|24100||11c|15r
-Jakmy|h||||24100||13c|19q
-La Grande Maison|mh||||24100||13d|1fn
-gite Ostal de pombonne|mo||||24100||1c3|1lt
+La Grange de Victorine|mh||1|Chemin de la Briasse 1070|24100||1a1|1rq|o
+54 Route de Rosette|mh||||24100||1b9|1cq|o
+Campanile - Bergerac|h|||Route de Bordeaux|24100||11c|15r|o
+Jakmy|h||||24100||13c|19q|o
+La Grande Maison|mh||||24100||13d|1fn|o
+gite Ostal de pombonne|mo||||24100||1c3|1lt|o
 Camping la Pelouse|cp|3||8 bis rue Jean-Jacques Rousseau|24100||15d|1d1|m
-La Girondine|ch|||Chemin des Galajoux 1661|24100||1f4|10u|m
+La Girondine|ch|||Chemin des Galajoux 1661|24100||1f4|10u|mo

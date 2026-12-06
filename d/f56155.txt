@@ -1,11 +1,11 @@
 @f56155|47.3|-2.6|fr|Pénestin
 Hôtel l'Ancre d'Or|h|2|7|55 rue de la plage|56760||1cc|vf
-Centre du Palandrin|ah||23||56760||15n|124
-Relais international de la jeunesse de la Mine d'Or|ah||||56760||1ce|v1
+Centre du Palandrin|ah||23||56760||15n|124|o
+Relais international de la jeunesse de la Mine d'Or|ah||||56760||1ce|v1|o
 Camping Loscolo|cp|4||56 Rte de Lanchalle|56760||16o|tp|m
 Camping de Kerlay|cp|2||Allée de kerlay|56760||15z|v4|m
 Camping des Îles|cp|5||La pointe du Bile|56760||13w|x3|m
 Camping le Domaine d'Inly|cp|5||Route de Couarne|56760||1bv|z0|m
 Camping le Kerfalher|cp|3||34 Allée du Bihen|56760||19l|wb|m
 Camping les Parcs|cp|3||Route de la Roche Bernard|56760||1en|18u|m
-Chalet (nom non renseigné)|ch||||56760||168|zs|m
+Chalet (nom non renseigné)|ch||||56760||168|zs|mo

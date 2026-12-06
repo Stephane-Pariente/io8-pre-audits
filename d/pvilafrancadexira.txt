@@ -1,9 +1,9 @@
 @pvilafrancadexira|38.8|-9.1|pt|Vila Franca de Xira
 Leziria Parque Hotel|h|4|103|Avenida Barranco de Cegos, nº 22|2600-214|Vila Franca De Xira|1ag|wu
-Bombeiros Voluntários de Alhandra|ah|||Rua Vasco da Gama 58|2600-529||yt|pq
-Hospedaria Maioral|ah|||Rua Alves Redol 11|2600-095||16z|us
-Hostel DP|ah|||Rua António Palha 2|2600-104||16m|u6
-Quinta de Santa Maria|h||||||1d3|97
-Vilatejo|ah|||Rua da Praia 2A|2600-223||172|vh
-Appartement touristique (nom non renseigné)|ap|||Rua da Cevadeira 5|||1hw|z3|m
+Bombeiros Voluntários de Alhandra|ah|||Rua Vasco da Gama 58|2600-529||yt|pq|o
+Hospedaria Maioral|ah|||Rua Alves Redol 11|2600-095||16z|us|o
+Hostel DP|ah|||Rua António Palha 2|2600-104||16m|u6|o
+Quinta de Santa Maria|h||||||1d3|97|o
+Vilatejo|ah|||Rua da Praia 2A|2600-223||172|vh|o
+Appartement touristique (nom non renseigné)|ap|||Rua da Cevadeira 5|||1hw|z3|mo
 Parque de Campismo Municipal de Vila Franca de Xira|cp|3||Rua Alfredo Keil|2600-219|Vila Franca De Xira|1a1|ve|m

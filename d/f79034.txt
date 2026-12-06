@@ -1,7 +1,7 @@
 @f79034|46.1|-0.7|fr|Bessines
 West Appart Hôtel|rt|2|17|140 Route de la Rochelle|79000||1h2|1hi
-Gite Communal|mh||||79000||1kb|1f3
-Le Moulin|mh|||Chemin du Moulin 62|79000||1j9|1dv
-Logis de Pierre Levée|mh||||79000||1hg|1ab
-REIX Hotel|h||||79000||1jj|1kk
-Relais Fasthôtel|h|||Rue Pierre Mendès-France|79000||1js|1km
+Gite Communal|mh||||79000||1kb|1f3|o
+Le Moulin|mh|||Chemin du Moulin 62|79000||1j9|1dv|o
+Logis de Pierre Levée|mh||||79000||1hg|1ab|o
+REIX Hotel|h||||79000||1jj|1kk|o
+Relais Fasthôtel|h|||Rue Pierre Mendès-France|79000||1js|1km|o

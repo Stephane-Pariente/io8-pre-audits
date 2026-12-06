@@ -1,10 +1,10 @@
 @f88372|48.3|6.7|fr|Raon-l'Étape
 Hôtel Relais Lorraine Alsace Père et Fils|h|3|10|31 rue Jules Ferry|88110||ts|143
-Le Jolis Bois|mh||4|Rue du Bois Joli Prolongée 77|88110||q8|zs
-Les Jardins d'Aïka|mh|||Avenue Faidherbe 37|88110||s3|130
-Motel (nom non renseigné)|mo||9|Rue Jean-Baptiste Demenge 13|88110||u2|151|m
-Chalet (nom non renseigné)|ch||||88110||qo|115|m
-Chalet (nom non renseigné)|ch||||88110||ql|110|m
-Gîte Beauregard|ch||||88110||qo|115|m
-Gîte Saint-Bernard|ch|||Rue du Joli Bois prolongée 51|88110||ql|110|m
-Les Gîtes du Château Robert|ch|||Rue du Joli Bois Prolongée 51|88110||qn|113|m
+Le Jolis Bois|mh||4|Rue du Bois Joli Prolongée 77|88110||q8|zs|o
+Les Jardins d'Aïka|mh|||Avenue Faidherbe 37|88110||s3|130|o
+Motel (nom non renseigné)|mo||9|Rue Jean-Baptiste Demenge 13|88110||u2|151|mo
+Chalet (nom non renseigné)|ch||||88110||qo|115|mo
+Chalet (nom non renseigné)|ch||||88110||ql|110|mo
+Gîte Beauregard|ch||||88110||qo|115|mo
+Gîte Saint-Bernard|ch|||Rue du Joli Bois prolongée 51|88110||ql|110|mo
+Les Gîtes du Château Robert|ch|||Rue du Joli Bois Prolongée 51|88110||qn|113|mo

@@ -1,6 +1,6 @@
 @f67362|48.1|7.2|fr|Orschwiller
 Hôtel au Fief du Château|h|3|8|20 grand rue|67600||13a|1em
-Auberge de Kirshberg|h||||67600||13d|1eb
-Domaine du Haut-Koenigsbourg|h|||Route du Haut Koenigsbourg|67600||14u|14r
-L’Orée du Château|h|||Route du Château du Haut-Koenigsbourg|67600||156|172
-Chalet (nom non renseigné)|ch||||67600||139|1eg|m
+Auberge de Kirshberg|h||||67600||13d|1eb|o
+Domaine du Haut-Koenigsbourg|h|||Route du Haut Koenigsbourg|67600||14u|14r|o
+L’Orée du Château|h|||Route du Château du Haut-Koenigsbourg|67600||156|172|o
+Chalet (nom non renseigné)|ch||||67600||139|1eg|mo

@@ -4,14 +4,14 @@ Hôtel les Amandiers|h|3|25|13 avenue de Nîmes|07300||18y|13j
 Hôtel Restaurant le Château|h|3|20|12 quai Marc Seguin|07300||1ap|115
 Hôtel de la Villeon|h|4|16|2 rue Davity|07300||1al|10b
 Hôtel la Chaumière|h|1|7|76 quai Farconnet|07300||1aw|107
-Tikazéla Escale|mh||7||07300||19x|oj
-Dream|mh||||07300||19a|13t
-La Bohème|h|2|||07300||19w|on
-Le Sud|mh||||07300||16v|13y
+Tikazéla Escale|mh||7||07300||19x|oj|o
+Dream|mh||||07300||19a|13t|o
+La Bohème|h|2|||07300||19w|on|o
+Le Sud|mh||||07300||16v|13y|o
 Camping Youpendi|cp|3||190 ROUTE DE LAMASTRE|07300||1a6|qn|m
 Camping le Manoir|cp|3||226 route de Lamastre|07300||19v|oo|m
 Camping le Rhône|cp|3||1 promenade Roche Defrance|07300||1bo|zg|m
 Camping les Foulons|cp|3||220 route de Lamastre|07300||19x|pd|m
 Camping les Sables|cp|3||218 route de Lamastre|07300||19r|ps|m
-Gîte Domaine de Meyras|ch||||07300||146|of|m
-Le Pied du Géant|ch|||Grande Rue 25|07300||1aj|10o|m
+Gîte Domaine de Meyras|ch||||07300||146|of|mo
+Le Pied du Géant|ch|||Grande Rue 25|07300||1aj|10o|mo

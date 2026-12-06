@@ -16,14 +16,14 @@ Hôtel Mas Valentine|h|4|13|Route de Noves|13210||1jd|17z
 Hôtel le Chalet Fleuri|h|3|12|15 Avenue Frédéric Mistral|13210||1hd|106
 Le Petit Hôtel|h|4|12|18 avenue fauconnet|13210||1gi|zj
 Auberge de Saint Remy|h|4|10|12 boulevard Mirabeau|13210||1gd|111
-Dortoirs|mh||||13210||1a5|1hm
-Hôtel de la Caume|h||||13210||1fs|184
-Le Sommeil des Fées|mh|||Rue du 8 Mai 1945 4|13210||1ga|10h
-Les Résidences de Métifiot|h|||Chemin de la Croix des Vertus|13210||1ef|12z
-Mas 9 Romanin|mh||||13210||1d9|1g3
-province holidays|h||||13210||1gf|10v
-La Bergerie Fifth Season|ap||7|Avenue Théodore Aubanel|13210||1jl|15t|m
-Mas des Fleurs|ap||6|Route de Cavaillon|13210||1fi|18c|m
+Dortoirs|mh||||13210||1a5|1hm|o
+Hôtel de la Caume|h||||13210||1fs|184|o
+Le Sommeil des Fées|mh|||Rue du 8 Mai 1945 4|13210||1ga|10h|o
+Les Résidences de Métifiot|h|||Chemin de la Croix des Vertus|13210||1ef|12z|o
+Mas 9 Romanin|mh||||13210||1d9|1g3|o
+province holidays|h||||13210||1gf|10v|o
+La Bergerie Fifth Season|ap||7|Avenue Théodore Aubanel|13210||1jl|15t|mo
+Mas des Fleurs|ap||6|Route de Cavaillon|13210||1fi|18c|mo
 Camping Mas de Nicolas|cp|4||Avenue plaisance du Touch|13210||1id|12m|m
 Camping Monplaisir|cp|4||435 Chemin monplaisir|13210||1ir|ym|m
 Camping Pegomas|cp|3||Chemin de Pegomas|13210||1gx|135|m

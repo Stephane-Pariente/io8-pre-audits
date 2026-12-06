@@ -52,11 +52,11 @@ Casa do Rancho|cc||1|Largo Dr. Luís Mendes Caldeira Nº1|6290-241|Paços Da Ser
 Mancha del negro|cc||1|Rua combatentes ultramar 5|6290-651|União Das Freguesias De Moimenta Da Serra E Vinhó|1id|1bm
 Quinta de Santa Guilha|cc||1|Santa Guilha|6290-327|Gouveia|1fk|1jr
 casa pelourinho|cc||1|Rua Dr. Aquiles Goncalves nº29|6290-121|União Das Freguesias De Melo E Nabais|1p5|21m
-Honey House|mh||||||1pq|23d
-Monteneve|h||||||1hu|1lm
-Quinta dos Gata|mh|||Ramal de Nabainhos|6290-123||1rl|1z1
-Quintal do Forno|h||||||179|175
-Residencial Senhora da Lomba|mo||||||1a6|w4
+Honey House|mh||||||1pq|23d|o
+Monteneve|h||||||1hu|1lm|o
+Quinta dos Gata|mh|||Ramal de Nabainhos|6290-123||1rl|1z1|o
+Quintal do Forno|h||||||179|175|o
+Residencial Senhora da Lomba|mo||||||1a6|w4|o
 Parque de Campismo do Curral do Negro|cp|3||Parque de Campismo Curral do Negro|6290-528|Gouveia|1gv|1r6|m
 Quinta das Cegonhas|cp|3||Quinta das Cegonhas|6290-122|União Das Freguesias De Melo E Nabais|1pd|1zr|m
-Quinta do Tapadao|ap||||||1y0|29z|m
+Quinta do Tapadao|ap||||||1y0|29z|mo

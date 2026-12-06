@@ -1,23 +1,23 @@
 @f29155|48.3|-5.2|fr|Ouessant
 Le Roch Ar Mor|h|3|15|Bourg de lampaul|29242||17g|sn
-Auberge de Jeunesse d'Ouessant|ah||||29242||187|so
-Centre d'étude du milieu d'Ouessant|ah||||29242||17l|lc
-Gîte des Ponts|mh||||29242||17t|r0
-Hôtel-restaurant de la Duchesse Anne|h||||29242||172|sk
-L'atelier de Mézareun|mh||||29242||17z|r8
-Le Fromveur|h|2|||29242||17o|sk
-Le Kéo|mh||||29242||17g|sv
-Prat Meur|mh||||29242||17h|t2
-Ti Kerlaouen|mh||||29242||195|12m
-Ty Mouliguen|mh||||29242||18u|ru
-Ty Tiegezh|mh||||29242||17x|t8
-Jardin Mamm Goz|ap|3|2|Le Bourg|29242||17e|sk|m
-Au Poisson d'Avril|ap||||29242||17i|sz|m
-Chalet (nom non renseigné)|ch||||29242||17u|r9|m
-Chalet (nom non renseigné)|ch||||29242||17l|s6|m
-Chalet (nom non renseigné)|ch||||29242||17y|r1|m
-Hôtel (nom non renseigné)|h||||29242||18b|mv|m
-Le gîte de Louise|ch||||29242||17z|r6|m
-Maison d'hôtes (nom non renseigné)|mh||||29242||17h|t9|m
-Maison d'hôtes (nom non renseigné)|mh||||29242||17w|qt|m
-Neige d'écume|ap||||29242||18i|uo|m
+Auberge de Jeunesse d'Ouessant|ah||||29242||187|so|o
+Centre d'étude du milieu d'Ouessant|ah||||29242||17l|lc|o
+Gîte des Ponts|mh||||29242||17t|r0|o
+Hôtel-restaurant de la Duchesse Anne|h||||29242||172|sk|o
+L'atelier de Mézareun|mh||||29242||17z|r8|o
+Le Fromveur|h|2|||29242||17o|sk|o
+Le Kéo|mh||||29242||17g|sv|o
+Prat Meur|mh||||29242||17h|t2|o
+Ti Kerlaouen|mh||||29242||195|12m|o
+Ty Mouliguen|mh||||29242||18u|ru|o
+Ty Tiegezh|mh||||29242||17x|t8|o
+Jardin Mamm Goz|ap|3|2|Le Bourg|29242||17e|sk|mo
+Au Poisson d'Avril|ap||||29242||17i|sz|mo
+Chalet (nom non renseigné)|ch||||29242||17u|r9|mo
+Chalet (nom non renseigné)|ch||||29242||17l|s6|mo
+Chalet (nom non renseigné)|ch||||29242||17y|r1|mo
+Hôtel (nom non renseigné)|h||||29242||18b|mv|mo
+Le gîte de Louise|ch||||29242||17z|r6|mo
+Maison d'hôtes (nom non renseigné)|mh||||29242||17h|t9|mo
+Maison d'hôtes (nom non renseigné)|mh||||29242||17w|qt|mo
+Neige d'écume|ap||||29242||18i|uo|mo

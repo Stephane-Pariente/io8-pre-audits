@@ -1,18 +1,18 @@
 @f82172|44.1|1.6|fr|Saint-Projet
-Hortensia|mh||2|Chemin de Bigorre 2222|82160||1pn|1rk
-La rose|mh||2|Chemin de Bigorre 2222|82160||1pm|1rk
-Château de la Reine Margot|mh||1|Rue des Horts 139|82160||1l4|1hy
-Mas de Bergi|mh||||82160||1mx|1oh
-La Grange de Cayla|ch||4|Chemin de Cayla 151|82160||1pw|1m1|m
-Mas de Gardou|ch||4|Chemin de Gardou 655|82160||1mb|17n|m
-Chalet (nom non renseigné)|ch||3|Chemin de Gardou 680|82160||1ma|17h|m
-Le Logis du Foirail|ch||2|Rue de l'Ancien Foirail 12|82160||1ks|1hd|m
-Les vignes|ch||2|Chemin de Bigorre 2222|82160||1pn|1ri|m
-Le Cabanon à Tonton|ch||1|Route des Tourettes 958|82160||1ix|1h8|m
-Aurora|ch|||Chemin de Cantegraille 780|82160||1jd|1j2|m
+Hortensia|mh||2|Chemin de Bigorre 2222|82160||1pn|1rk|o
+La rose|mh||2|Chemin de Bigorre 2222|82160||1pm|1rk|o
+Château de la Reine Margot|mh||1|Rue des Horts 139|82160||1l4|1hy|o
+Mas de Bergi|mh||||82160||1mx|1oh|o
+La Grange de Cayla|ch||4|Chemin de Cayla 151|82160||1pw|1m1|mo
+Mas de Gardou|ch||4|Chemin de Gardou 655|82160||1mb|17n|mo
+Chalet (nom non renseigné)|ch||3|Chemin de Gardou 680|82160||1ma|17h|mo
+Le Logis du Foirail|ch||2|Rue de l'Ancien Foirail 12|82160||1ks|1hd|mo
+Les vignes|ch||2|Chemin de Bigorre 2222|82160||1pn|1ri|mo
+Le Cabanon à Tonton|ch||1|Route des Tourettes 958|82160||1ix|1h8|mo
+Aurora|ch|||Chemin de Cantegraille 780|82160||1jd|1j2|mo
 Camping le Mérou|cp|3||Lieu-dit Le Mérou|82160||1j1|1et|m
-Quercy|ch|||Chemin de Cantegraille 780|82160||1jc|1j0|m
-Tente safari|ch|||Chemin de Bigorre 2222|82160||1ph|1rf|m
-Tente safari "L'écureuil"|ch|||Chemin de Cantegraille 780|82160||1jb|1je|m
-Tiny House|ch|||Chemin de Cantegraille 780|82160||1j7|1j0|m
-Tonneau "Le Barrel"|ch|||Chemin de Cantegraille 780|82160||1jh|1jb|m
+Quercy|ch|||Chemin de Cantegraille 780|82160||1jc|1j0|mo
+Tente safari|ch|||Chemin de Bigorre 2222|82160||1ph|1rf|mo
+Tente safari "L'écureuil"|ch|||Chemin de Cantegraille 780|82160||1jb|1je|mo
+Tiny House|ch|||Chemin de Cantegraille 780|82160||1j7|1j0|mo
+Tonneau "Le Barrel"|ch|||Chemin de Cantegraille 780|82160||1jh|1jb|mo

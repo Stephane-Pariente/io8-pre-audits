@@ -1,24 +1,24 @@
 @f40312|43.4|-1.6|fr|Tarnos
 Hôtel B&B Bayonne Tarnos|h|2|74|50 Boulevard Jacques Duclos|40220||zp|122
-Miradour|mh||2|Route d'Urt 31|40220||rd|1eo
-Cabanes Fuscia|mh|||Allée de Castagnet 6|40220||132|15c
-Chez Hélène|mh||||40220||12e|13p
-L'Oasis|mh||||40220||16a|122
-Les Chambres de Honzac|mh||||40220||uc|1do
-Arnaïz Lucien|ch||||40220||14p|xf|m
+Miradour|mh||2|Route d'Urt 31|40220||rd|1eo|o
+Cabanes Fuscia|mh|||Allée de Castagnet 6|40220||132|15c|o
+Chez Hélène|mh||||40220||12e|13p|o
+L'Oasis|mh||||40220||16a|122|o
+Les Chambres de Honzac|mh||||40220||uc|1do|o
+Arnaïz Lucien|ch||||40220||14p|xf|mo
 Camping Jobel|cp|3||83 rue de conseillé|40220||151|zc|m
-Chez Yvonne|ch||||40220||155|zb|m
-Deskants|ch||||40220||15w|z4|m
-Hourcq Jean Claude|ch||||40220||11c|14w|m
-L'Airial|ch||||40220||13a|14c|m
-Le Palmier|ch||||40220||16b|12b|m
-Maison Albizia|ch||||40220||14g|111|m
-Maison Izénik-gabé|ch||||40220||12b|167|m
-Maison L'herbeverte|ch||||40220||12d|131|m
-Maison La Tilhole|ch||||40220||12m|14y|m
-Maison Les Camélias|ch||||40220||16b|127|m
-Maison Les Hortensias|ch||||40220||168|12a|m
-Maison Mickaela|ch||||40220||13c|10j|m
-Maison Qu'at Bouly|ch||||40220||14n|10l|m
-Maison Saint-Pierre|ch||||40220||16m|10b|m
+Chez Yvonne|ch||||40220||155|zb|mo
+Deskants|ch||||40220||15w|z4|mo
+Hourcq Jean Claude|ch||||40220||11c|14w|mo
+L'Airial|ch||||40220||13a|14c|mo
+Le Palmier|ch||||40220||16b|12b|mo
+Maison Albizia|ch||||40220||14g|111|mo
+Maison Izénik-gabé|ch||||40220||12b|167|mo
+Maison L'herbeverte|ch||||40220||12d|131|mo
+Maison La Tilhole|ch||||40220||12m|14y|mo
+Maison Les Camélias|ch||||40220||16b|127|mo
+Maison Les Hortensias|ch||||40220||168|12a|mo
+Maison Mickaela|ch||||40220||13c|10j|mo
+Maison Qu'at Bouly|ch||||40220||14n|10l|mo
+Maison Saint-Pierre|ch||||40220||16m|10b|mo
 Village de Vacances la Foret des Landes|vv|2||91 av julian grimau|40220||17j|t7|m

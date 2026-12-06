@@ -46,23 +46,23 @@ Hotel Berthelot|h|2|12|8 rue Berthelot|37000||1i4|1g5
 Hôtel Vendôme|h|2|11|24 rue Roger Salengro|37200|||
 Hotel Tulty By Trianon|h|2|10|59 T RUE BLAISE PASCAL|37000||1fr|1i0
 Hôtel Colbert|h|2|9|78 rue Colbert|37000||1ig|1gy
-Le Grand Hôtel|h|3|103|Place du Général Leclerc 9|37000||1gr|1hf
-Campanile|h|3|75||37100||1py|1m8
-Chez Jacqueline|h|3|9||37000||1h6|1ht
-Hôtel du Cygne|h|3|7|Rue du Cygne 6|37100||1id|1h5
-La Maison Jules|mh||5||37000||1hb|1i6
-Les Portes de l'Orient|h||4||37000||1da|1f9
-Appart'City|h|3|||37200||1ai|1dr
-BestWestern Plus L'Artist Hôtel|h|3|||37000||1gq|1ik
-Central Parc|h|||Rue Claude Thion 1|37000||1f5|1fc
-Champoiseau|mh||||37000||1gn|1cy
-Hameau Saint-Michel|ah||||37000||1h9|1f7
-Hôtel Moderne|h|2|||37000||1h5|1gw
-La Héraudière|mh|||Rue Ronsard 60|37100||1o6|1ku
-Le Patio Saint-Éloi|mh||||37000||1gm|1cv
-Maison Familiale de Rougemont|ah||||37100||1lb|1oy
-Étape 84|ah|||Avenue de Grammont 84|37000||1ev|1hc
-Appotel|ap||||37000||1fw|1hc|m
-Clos de Puyraton|ch||||37100||1l1|1nx|m
-Gîte La Dépendance|ch||||37000||1h7|1jg|m
-Loge Gogaille - Corneille|ap||||37000||1hu|1gu|m
+Le Grand Hôtel|h|3|103|Place du Général Leclerc 9|37000||1gr|1hf|o
+Campanile|h|3|75||37100||1py|1m8|o
+Chez Jacqueline|h|3|9||37000||1h6|1ht|o
+Hôtel du Cygne|h|3|7|Rue du Cygne 6|37100||1id|1h5|o
+La Maison Jules|mh||5||37000||1hb|1i6|o
+Les Portes de l'Orient|h||4||37000||1da|1f9|o
+Appart'City|h|3|||37200||1ai|1dr|o
+BestWestern Plus L'Artist Hôtel|h|3|||37000||1gq|1ik|o
+Central Parc|h|||Rue Claude Thion 1|37000||1f5|1fc|o
+Champoiseau|mh||||37000||1gn|1cy|o
+Hameau Saint-Michel|ah||||37000||1h9|1f7|o
+Hôtel Moderne|h|2|||37000||1h5|1gw|o
+La Héraudière|mh|||Rue Ronsard 60|37100||1o6|1ku|o
+Le Patio Saint-Éloi|mh||||37000||1gm|1cv|o
+Maison Familiale de Rougemont|ah||||37100||1lb|1oy|o
+Étape 84|ah|||Avenue de Grammont 84|37000||1ev|1hc|o
+Appotel|ap||||37000||1fw|1hc|mo
+Clos de Puyraton|ch||||37100||1l1|1nx|mo
+Gîte La Dépendance|ch||||37000||1h7|1jg|mo
+Loge Gogaille - Corneille|ap||||37000||1hu|1gu|mo

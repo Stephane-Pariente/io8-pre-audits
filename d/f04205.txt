@@ -1,8 +1,8 @@
 @f04205|44.2|6.2|fr|Seyne
 Hôtel le Vieux Tilleul|h|2|18|Les auches|04140||13w|1ak
-Gîte de Rocheclose|mh||4||04140||xq|1i2
-La Chaumiere|h|||Grande Rue 67|04140||15v|17e
+Gîte de Rocheclose|mh||4||04140||xq|1i2|o
+La Chaumiere|h|||Grande Rue 67|04140||15v|17e|o
 Camping de la Blanche|cp|2||Route de Chardavon|04140||16h|104|m
 Camping les Prairies|cp|3||Chemin de Charcherie|04140||12j|180|m
-Gîte de Pompiéry|ch||||04140||1cp|1ad|m
-Gîte des Silves|ch|||Route des Silves 423|04140||16p|1e1|m
+Gîte de Pompiéry|ch||||04140||1cp|1ad|mo
+Gîte des Silves|ch|||Route des Silves 423|04140||16p|1e1|mo

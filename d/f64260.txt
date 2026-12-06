@@ -10,15 +10,15 @@ Hôtel Bellevue|h|2|16|36 boulevard du général leclerc|64700||1aq|zw
 Hôtel Bergeret Sport|h|3|14|4 rue des Clématites|64700||1bm|zi
 Hôtel Lafon|h|2|14|99 Boulevard de la mer|64700||1bv|x6
 Hôtel Uhainak|h|3|14|3 boulevard de la mer|64700||1cr|121
-Azureva Hendaye|h||||64700||1ca|13p
-Chambres d'hôtes Hor Dago|mh|||Erotacillo 1|64700||15f|y6
-Demain c'est loin|ah|||Rue de Santiago 29|64700||15z|xk
-Hôtel Bar de la Gare|h||||64700||16b|wy
-Hôtel Serge Blanco|h||||64700||1bk|vs
-La Palombe bleue|h||||64700||16e|wz
-Résidence Orfea Hendaye|h|||Boulevard du Général de Gaulle 62|64700||171|xl
-Santiago|h||||64700||163|xw
-Sokoburu|mh||||64700||1be|vv
+Azureva Hendaye|h||||64700||1ca|13p|o
+Chambres d'hôtes Hor Dago|mh|||Erotacillo 1|64700||15f|y6|o
+Demain c'est loin|ah|||Rue de Santiago 29|64700||15z|xk|o
+Hôtel Bar de la Gare|h||||64700||16b|wy|o
+Hôtel Serge Blanco|h||||64700||1bk|vs|o
+La Palombe bleue|h||||64700||16e|wz|o
+Résidence Orfea Hendaye|h|||Boulevard du Général de Gaulle 62|64700||171|xl|o
+Santiago|h||||64700||163|xw|o
+Sokoburu|mh||||64700||1be|vv|o
 Camping Abaya|cp|3||Chemin Escoubé-Fagady|64700||1c7|17n|m
 Camping Alturan|cp|3||Chemin de la côte|64700||1ca|122|m
 Camping Ametza|cp|4||156 Boulevard de l'Empereur|64700||1c0|13z|m
@@ -29,8 +29,8 @@ Camping Fondation Maison de la Gendarmerie Hendaye|cp|3||5 rue Ansoenia|64700||1
 Camping Gcu Hendaye|cp|1||Rue d'Armatonde|64700||1cr|14a|m
 Camping du Moulin|cp|2||Route de la Glacière|64700||1c9|15t|m
 Camping les Acacias|cp|3||2575 chemin de la Glacière|64700||1b9|16s|m
-Centre de vacances Haicabia CCE SNCF|ap||||64700||1du|19y|m
-Le Chistera|ch||||64700||1co|17q|m
+Centre de vacances Haicabia CCE SNCF|ap||||64700||1du|19y|mo
+Le Chistera|ch||||64700||1co|17q|mo
 Txoko Camping les 2 Jumeaux|cp|3||Route de la Corniche|64700||1ct|15f|m
 Village de Vacances Azureva Galbarreta|vv|3||175 boulevard de l'Empereur|64700||1c6|13w|m
 Village de Vacances Ccgpf Haïzabia|vv|2||Route de la Corniche|64700||1ct|15f|m

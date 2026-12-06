@@ -1,9 +1,9 @@
 @f05065|44.5|6.5|fr|Guillestre
 Hôtel le Catinat Fleuri|h|3|21|100 chemin d'Eygliers|05600||18z|15g
-Cap Verb|mh||32|Rue de Fontloube 25|05600||17p|167
-Auberge des Quatre Vents|ah||||05600||18c|12z
-La Combasse|mh||||05600||18p|17f
-Les Barnières|h|||Chemin des Barnières 187|05600||19q|14u
+Cap Verb|mh||32|Rue de Fontloube 25|05600||17p|167|o
+Auberge des Quatre Vents|ah||||05600||18c|12z|o
+La Combasse|mh||||05600||18p|17f|o
+Les Barnières|h|||Chemin des Barnières 187|05600||19q|14u|o
 Camping Parc le Villard|cp|4||Route des Campings|05600||17v|10i|m
 Camping Saint James les Pins|cp|3||Route des campings|05600||17v|10i|m
 Camping la Rochette|cp|3||Route des campings|05600||17v|10i|m

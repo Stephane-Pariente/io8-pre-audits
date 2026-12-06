@@ -38,19 +38,19 @@ Hôtel de l'Amphithéâtre|h|3|11|4 rue des Arènes|30000||11r|186
 Hôtel des Tuileries|h|3|11|22 rue Roussy|30900||102|17g
 Margaret Hotel Chouleur|h|5|10|6 rue Fresque|30000||122|17w
 Hôtel Mas de Boudan|h|4|4|351 chemin bas du mas de boudan|30900||zw|se
-Aparthotel Nîmes Centre|h||||30000||10t|1ao
-Auberge de l'Eau bouillie|h||||30900||16n|133
-Hotel Plazza|h||||30000||129|19i
-Hôtel Acanthe du Temple|h|2||Place du Château|30000||12l|197
-Hôtel Central|h|3||Place du Château 2|30000||12m|197
-Hôtel Formule 1|h||||30900||w5|13o
-Ibis Styles|h||||30000||10l|1ad
-Le Mas de Ponge|h||||30900||1ba|s9
-Le Pre Galoffre|h|3||Route de generac|30000||ok|16x
-Rougetomette|mh|||Rue des Marronniers 10|30000||104|1a5
-Résidence Orfea Nimes|h|||Rue Pierre Semard 97|30000||13g|1bz
-Twenty Business Flats - Résidence Hôtelière|h||||30000||10h|1aj
-Vertigo Hostel Rooftop|ah||||30000||110|1a8
-Mas de la Maleroubine|ap||3|Chemin du Pont des Îles 1264|30000||z8|1ib|m
+Aparthotel Nîmes Centre|h||||30000||10t|1ao|o
+Auberge de l'Eau bouillie|h||||30900||16n|133|o
+Hotel Plazza|h||||30000||129|19i|o
+Hôtel Acanthe du Temple|h|2||Place du Château|30000||12l|197|o
+Hôtel Central|h|3||Place du Château 2|30000||12m|197|o
+Hôtel Formule 1|h||||30900||w5|13o|o
+Ibis Styles|h||||30000||10l|1ad|o
+Le Mas de Ponge|h||||30900||1ba|s9|o
+Le Pre Galoffre|h|3||Route de generac|30000||ok|16x|o
+Rougetomette|mh|||Rue des Marronniers 10|30000||104|1a5|o
+Résidence Orfea Nimes|h|||Rue Pierre Semard 97|30000||13g|1bz|o
+Twenty Business Flats - Résidence Hôtelière|h||||30000||10h|1aj|o
+Vertigo Hostel Rooftop|ah||||30000||110|1a8|o
+Mas de la Maleroubine|ap||3|Chemin du Pont des Îles 1264|30000||z8|1ib|mo
 Camping Capfun la Bastide|cp|4||Route de Générac|30900||106|17v|m
-Hôtel (nom non renseigné)|h||||30000||12i|1au|m
+Hôtel (nom non renseigné)|h||||30000||12i|1au|mo

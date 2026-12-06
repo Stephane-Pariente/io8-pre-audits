@@ -1,12 +1,12 @@
 @f40187|43.7|-1.5|fr|Moliets-et-Maa
 Résidence Goelia les Terrasses de l'Océan|rt|3|73|Place de la Bastide|40660||157|vl
 Hôtel de l'Océan|h|3|16|Rue de la Balise|40660||16h|ux
-Souvenirs d'enfance|mh||2|Impasse de la Louvine 6|40660||197|14e
-Le Chill|h|||Avenue des Lacs 160|40660||14g|12u
-Bleu Océan|ap|||Rue de la Bastide|40660||15m|va|m
+Souvenirs d'enfance|mh||2|Impasse de la Louvine 6|40660||197|14e|o
+Le Chill|h|||Avenue des Lacs 160|40660||14g|12u|o
+Bleu Océan|ap|||Rue de la Bastide|40660||15m|va|mo
 Camping Capfun Land'island|cp|5||Rue des Templiers|40660||19d|14x|m
 Camping le Saint Martin|cp|5||2655 avenue de l'Océan|40660||16q|vm|m
-Chalet (nom non renseigné)|ch||||40660||17b|v8|m
-Chalet (nom non renseigné)|ch||||40660||16c|v2|m
+Chalet (nom non renseigné)|ch||||40660||17b|v8|mo
+Chalet (nom non renseigné)|ch||||40660||16c|v2|mo
 Village de Vacances Land'island|vv|3||1010 rue des Templiers|40660||19n|16i|m
 Vvf Villages Club Intense les Plages des Landes|vv|3||Rue chambrelent|40660||14m|zn|m

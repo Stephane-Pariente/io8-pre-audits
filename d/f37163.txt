@@ -1,7 +1,7 @@
 @f37163|47.3|0.8|fr|Nazelles-Négron
 Hôtel Château de Perreux|h|4|16|36 rue de Pocé|37530||11u|1ad
 Hôtel Château de la Huberdière|h|3|10|La huberdière|37530||14o|122
-Amboise Troglodyte|mh|||Rue Camille Breton 19b|37530||10t|16f
-Château de Nazelles|mh||||37530||10n|15o
-Le Petit Lussault|h||||37530||ub|14n
+Amboise Troglodyte|mh|||Rue Camille Breton 19b|37530||10t|16f|o
+Château de Nazelles|mh||||37530||10n|15o|o
+Le Petit Lussault|h||||37530||ub|14n|o
 Camping les Pâtis|cp|3||Rue Camille Breton|37530||10s|16m|m

@@ -1,7 +1,7 @@
 @f11206|42.9|2.1|fr|Limoux
 Grand Hôtel Moderne et Pigeon|h|3|13|1 place du Général Leclerc|11300||16m|wa
 Hôtel des Arcades|h|2|6|96 rue saint martin|11300||16q|wu
-B&B Domaine La Monèze Basse|mh|||Route de Malras 24|11300||197|p5
-Le Mauzac|h||||11300||18p|vp
-Le Monastère|h|||Rue de la Mairie 3|11300||164|x9
-ChezMathilde à Limoux|ch||1|Rue Maréchal Lyautey 7|11300||19y|y4|m
+B&B Domaine La Monèze Basse|mh|||Route de Malras 24|11300||197|p5|o
+Le Mauzac|h||||11300||18p|vp|o
+Le Monastère|h|||Rue de la Mairie 3|11300||164|x9|o
+ChezMathilde à Limoux|ch||1|Rue Maréchal Lyautey 7|11300||19y|y4|mo

@@ -44,32 +44,32 @@ Casa Cachada|cc||5|Rua do Campo, nº 19|4715-477|União Das Freguesias De Este (
 Quinta de Chousas|ag||5|Rua de Chousas, N.º8|4710-631|União Das Freguesias De Crespos E Pousada|1m3|1se
 Casa Da Ponte Do Porto|cc||4|Avenida Ponte do Porto n.º 47|4710-730|União Das Freguesias De Crespos E Pousada|1nq|1zi
 Casa do Paço de S. Mamede|cc||4|Rua do Paço, 59 - S. Mamede d'Este|4715-504|União Das Freguesias De Este (São Pedro E São Mamede)|1co|1z8
-Albergaria Nossa Senhora do Sameiro (Centro Apostólico)|h|3|||||12n|1s3
-Albergaria da Sé|mh|||Rua Dom Gonçalo Pereira 39-51|4700-032||15h|1bz
-Albergue de Peregrinos Casa da Roda|ah|||Rua de São João 3|4700-325||15p|1c8
-Alojamento Local|mh|||Avenida Imaculada Conceição 309|||148|1d2
-Bragatruthotel**|h||||||15q|1cy
-Braga Bells|mh||||||15m|1br
-Braga Historic Center Hostel|ah||||||15w|1bk
-Castelo do Bom Jesus|h||||||17v|1q3
-Collector's Hostel|ah|||Rua Francisco Sanches 42|||15s|1cj
-DiROMANE|mh|||Rua Dom António Bento Martins Júnior 161|4710-373||17s|1gd
-Grande Hotel|h||||||16m|1qt
-Hostel In Braga|ah||||||166|1b6
-Mãe D'Água|h||||||169|1qg
-Palatial Suites|h||||||yf|1ea
-Residencial Dona Sofia|h|3|||||15l|1cg
-Residencial Satélite|h||||||119|18c
-Residência Universitária Santa Tecla|ah||||||14e|1hh
-Solar do Areal|mh|||Rua Quinta de Passos Lote C|4710-426||19o|1gu
-Truthostel|ah|||Avenida da Liberdade 738|4710-249||15v|1dc
-Vila Gallé|h||||||15b|1d5
-Bear Home|ap||5|Rua Direita 92|4700-221||14e|1ae|m
-Antoinette|ap|||Praça Municipal 14|||15v|1bu|m
-Appartement touristique (nom non renseigné)|ap|||Avenida Doutor Porfírio da Silva 137|||14d|1fy|m
-Braga Center Apartments - São Vicente|ap|||Rua de São Vicente 86|||16z|1da|m
-Casa Roberto|ap|||Rua Andrade Corvo 66|||15p|1aq|m
-Casinhas do Ribeiro|ch||||||1gu|21q|m
-Chalet (nom non renseigné)|ch||||||15h|18k|m
-Fraião - lote 5|ap||||||11v|1ii|m
+Albergaria Nossa Senhora do Sameiro (Centro Apostólico)|h|3|||||12n|1s3|o
+Albergaria da Sé|mh|||Rua Dom Gonçalo Pereira 39-51|4700-032||15h|1bz|o
+Albergue de Peregrinos Casa da Roda|ah|||Rua de São João 3|4700-325||15p|1c8|o
+Alojamento Local|mh|||Avenida Imaculada Conceição 309|||148|1d2|o
+Bragatruthotel**|h||||||15q|1cy|o
+Braga Bells|mh||||||15m|1br|o
+Braga Historic Center Hostel|ah||||||15w|1bk|o
+Castelo do Bom Jesus|h||||||17v|1q3|o
+Collector's Hostel|ah|||Rua Francisco Sanches 42|||15s|1cj|o
+DiROMANE|mh|||Rua Dom António Bento Martins Júnior 161|4710-373||17s|1gd|o
+Grande Hotel|h||||||16m|1qt|o
+Hostel In Braga|ah||||||166|1b6|o
+Mãe D'Água|h||||||169|1qg|o
+Palatial Suites|h||||||yf|1ea|o
+Residencial Dona Sofia|h|3|||||15l|1cg|o
+Residencial Satélite|h||||||119|18c|o
+Residência Universitária Santa Tecla|ah||||||14e|1hh|o
+Solar do Areal|mh|||Rua Quinta de Passos Lote C|4710-426||19o|1gu|o
+Truthostel|ah|||Avenida da Liberdade 738|4710-249||15v|1dc|o
+Vila Gallé|h||||||15b|1d5|o
+Bear Home|ap||5|Rua Direita 92|4700-221||14e|1ae|mo
+Antoinette|ap|||Praça Municipal 14|||15v|1bu|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida Doutor Porfírio da Silva 137|||14d|1fy|mo
+Braga Center Apartments - São Vicente|ap|||Rua de São Vicente 86|||16z|1da|mo
+Casa Roberto|ap|||Rua Andrade Corvo 66|||15p|1aq|mo
+Casinhas do Ribeiro|ch||||||1gu|21q|mo
+Chalet (nom non renseigné)|ch||||||15h|18k|mo
+Fraião - lote 5|ap||||||11v|1ii|mo
 Parque Municipal de Campismo e Caravanismo de Braga - Camping Braga|cp|||Avenida Dr.º Viriato Amaral Nunes - S. José de S. Lázaro - Braga|4715-053|União Das Freguesias De Braga (São José De São Lázaro E São João Do Souto)|12k|1de|m

@@ -5,6 +5,6 @@ Residence Montempo Apparthotel Lyon Sud|rt|2|105|22 avenue Viviani|69200||yz|1a2
 Ace Hôtel Lyon Vénissieux Parc des Expositions|h|3|96|385 route de Vienne|69200||wb|172
 Hôtel F1 Venissieux|h|1|61|16 Boulevard Irène et Joliot Curie|69200||y2|1by
 Hôtel du Moulin à Vent|h|2|42|14 avenue du docteur georges lévy|69200||x5|17n
-Eklo|h|||Rue Simone Veil 2|69200||wa|1dv
-Le Rond-Point|h||||69200||s7|1h5
-hotelF1|h|1||Boulevard Irène Joliot-Curie 16|69200||y2|1br
+Eklo|h|||Rue Simone Veil 2|69200||wa|1dv|o
+Le Rond-Point|h||||69200||s7|1h5|o
+hotelF1|h|1||Boulevard Irène Joliot-Curie 16|69200||y2|1br|o

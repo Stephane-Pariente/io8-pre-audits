@@ -1,10 +1,10 @@
 @f43186|44.8|4.0|fr|Saint-Front
-Centre Gérard Chavaroche|mo||38||43550||1d2|13u
-Les Bastides du Mézenc|mh||||43550||116|19d
-Gîte La Louvêche|ch||||43550||153|19q|m
-Gîte Lou Faou|ch||||43550||180|y2|m
-L'Épi de Blé|ch||||43550||1fs|11m|m
-La Bâtisse|ch||||43550||1fr|11o|m
-La Mandra|ch||||43550||17t|13i|m
-La Redonde|ch||||43550||17q|13e|m
-Les Mille Fleurs|ch||||43550||1c5|13y|m
+Centre Gérard Chavaroche|mo||38||43550||1d2|13u|o
+Les Bastides du Mézenc|mh||||43550||116|19d|o
+Gîte La Louvêche|ch||||43550||153|19q|mo
+Gîte Lou Faou|ch||||43550||180|y2|mo
+L'Épi de Blé|ch||||43550||1fs|11m|mo
+La Bâtisse|ch||||43550||1fr|11o|mo
+La Mandra|ch||||43550||17t|13i|mo
+La Redonde|ch||||43550||17q|13e|mo
+Les Mille Fleurs|ch||||43550||1c5|13y|mo

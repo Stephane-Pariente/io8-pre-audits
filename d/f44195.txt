@@ -1,8 +1,8 @@
 @f44195|47.2|-2.1|fr|Savenay
 Hôtel B&B Nantes Savenay|h|2|58|Parc commercial de la Colleraye|44260|||
 Hôtel Restaurant Côté Lac|h|2|9|Route du Lac|44260||17v|1a0
-Auberge des 3 Trèfles|h||||44260||18f|16w
-Gite Les Frichequettes|mh||||44260||1ai|1g4
-Hôtel de la Gare|h|||Boulevard Branly 4|44260||185|15h
-Le chêne vert|h||||44260||18a|17f
+Auberge des 3 Trèfles|h||||44260||18f|16w|o
+Gite Les Frichequettes|mh||||44260||1ai|1g4|o
+Hôtel de la Gare|h|||Boulevard Branly 4|44260||185|15h|o
+Le chêne vert|h||||44260||18a|17f|o
 Camping du Lac de Savenay|cp|2||Route du lac|44260||17v|1a0|m

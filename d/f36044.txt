@@ -8,9 +8,9 @@ Hôtel le Boischaut|h|2|27|135 avenue de la Châtre|36000||1lb|1me
 Residence Appart'hôtel Saint-Denis|rt|3|25|Rue du 3ème Regiment d'Aviation de Chasse|36000|||
 Hôtel le Continental|h|2|18|1 rue cantrelle|36000||1lt|1hf
 Elysée Hôtel|h|3|16|2 rue de la République|36000||1mj|1h2
-Au Lys Blanc|mh||||36000||1ng|1id
-Hôtel Chez Maurice|h||||36000||1mu|1ll
-La maison de Montaboulin|h|||19|36000||1na|1id
-Location saisonnière - Chez Anthony|ap||1||36000||1mh|1hx|m
+Au Lys Blanc|mh||||36000||1ng|1id|o
+Hôtel Chez Maurice|h||||36000||1mu|1ll|o
+La maison de Montaboulin|h|||19|36000||1na|1id|o
+Location saisonnière - Chez Anthony|ap||1||36000||1mh|1hx|mo
 Camping le Rochat|cp|3||17 rue du rochat|36000||1q3|1ih|m
-Évasion|ap||||36000||1m2|1ee|m
+Évasion|ap||||36000||1m2|1ee|mo

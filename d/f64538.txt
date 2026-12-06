@@ -1,5 +1,5 @@
 @f64538|43.0|-1.4|fr|Uhart-Cize
-Le Refuge Orisson|ah||4|BP 12|64220||u8|18n
-Albergue La Coquille Napoleón|ah||2||64220||15r|17m
-Orrison|ah|||Route Napoléon|64220||u8|18n
+Le Refuge Orisson|ah||4|BP 12|64220||u8|18n|o
+Albergue La Coquille Napoleón|ah||2||64220||15r|17m|o
+Orrison|ah|||Route Napoléon|64220||u8|18n|o
 Camping Narbaitz|cp|3||Route de Bayonne|64220||1a4|177|m

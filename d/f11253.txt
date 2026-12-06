@@ -1,8 +1,8 @@
 @f11253|43.1|2.1|fr|Montolieu
-Maison Rives|mh||6|Rue Saint-Denis 2|11170||1ms|vz
-Apostrophe|mh||5|Rue des Pyrénées 12|11170||1lz|wm
-La Manufacture Royale|mh|||Impasse de la Manufacture 16|11170||1lv|wr
-Maison de Mallast|mh|||Rue Nationale 19|11170||1m8|vs
-La Maison du Textile|ap||3|Impasse de la Manufacture 2|11170||1lp|wm|m
-Au Fil de l'Eau|ch|||Route d'Alzonne 6|11170||1l5|w5|m
+Maison Rives|mh||6|Rue Saint-Denis 2|11170||1ms|vz|o
+Apostrophe|mh||5|Rue des Pyrénées 12|11170||1lz|wm|o
+La Manufacture Royale|mh|||Impasse de la Manufacture 16|11170||1lv|wr|o
+Maison de Mallast|mh|||Rue Nationale 19|11170||1m8|vs|o
+La Maison du Textile|ap||3|Impasse de la Manufacture 2|11170||1lp|wm|mo
+Au Fil de l'Eau|ch|||Route d'Alzonne 6|11170||1l5|w5|mo
 Camping de Montolieu|cp|3||775 route de Carcassonne|11170||1iy|xy|m

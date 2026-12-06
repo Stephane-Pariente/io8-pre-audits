@@ -59,39 +59,39 @@ Hôtel Maranatha Porto Vecchio|h|3|9|Route de Piccovaggia|20137|||
 Hôtel Palombaggia|h|3|9|Route de palombaggia|20137|||
 Résidence A Casa Di Santa Giulia|rt|4|8|Route d'Armentajo|20137|||
 Hôtel Ambassador Palombaggia|h|4|6|Route de Palombaggia|20137|||
-Roc Seven Porto-Vecchio|h||34|Avenue Georges Pompidou|20137||1i9|273
-B&B Les Jardines Du Santa Julia|mh||||20137||12t|21w
-Chez Anna et Christian|mh||||20137||1s5|1ys
-Corsica Hostel|ah|||Rue Maréchal Juin|20137||1ez|24h
-Cyrnea b&b Porto-vecchio|mh||||20137||1u6|1zo
-Hameau de Pietra Nera|mh||||20137||1rl|279
-Hotel Franca|h||||20137||1e1|24e
-Hôtel Holzer II|h|2|||20137||1gt|24w
-Hôtel Klima|h||||20137||1s9|2j2
-Hôtel Le Mistral|h|2|||20137||1gx|24p
-Hôtel Panorama|h|||Rue Jean Nicoli 12|20137||1gv|24t
-Hôtel U Palmu|h||||20137||1gd|26x
-Ibis Styles|h||||20137||1ll|25j
-La Cuve|mh||||20137||1g3|288
-Le Hameau de Palombaggia|mh||||20137||1a7|2l9
-Les Lièges de Palombaggia|mh||||20137||1ac|2jo
-Les Oliviers|h||||20137||1du|2kw
-Les Palmiers de Palombaggia|mh||||20137||1c9|2ku
-Les villas de Palombaggia|mh||||20137||140|28p
-Littariccia|h||||20137||1ay|2j0
-Marina Village|mh||||20137||1fw|273
-Résidence Cala Sultana|h||||20137||11a|24a
-Résidence Le Relax|h||||20137||1jv|25t
-Résidence Le Village Marin|mh|||Route de Piccovagia|20137||1h2|2dp
-Résidence Les Hauts de Santa Giulia|mh||||20137||12o|20g
-Résidence Moby Dick|h||||20137||z3|23h
-U Cantu Di i Cardellini Résidence de Vacances Porto Vecchio Corse|h||||20137||1f4|2de
-U Spitaghju|mh||||20137||1xr|1ho
-gîte|mh||||20137||1xm|1hu
-La maison du Prunellier|ap||6|Chemin du Prunellu|20137||1h9|22m|m
-Alivetu d'Oro|ch||||20137||15z|26p|m
-Altezza|ap|||Domaine U Scalegiu|20137||18d|2fg|m
-Appartement touristique (nom non renseigné)|ap||||20137||1h3|24w|m
+Roc Seven Porto-Vecchio|h||34|Avenue Georges Pompidou|20137||1i9|273|o
+B&B Les Jardines Du Santa Julia|mh||||20137||12t|21w|o
+Chez Anna et Christian|mh||||20137||1s5|1ys|o
+Corsica Hostel|ah|||Rue Maréchal Juin|20137||1ez|24h|o
+Cyrnea b&b Porto-vecchio|mh||||20137||1u6|1zo|o
+Hameau de Pietra Nera|mh||||20137||1rl|279|o
+Hotel Franca|h||||20137||1e1|24e|o
+Hôtel Holzer II|h|2|||20137||1gt|24w|o
+Hôtel Klima|h||||20137||1s9|2j2|o
+Hôtel Le Mistral|h|2|||20137||1gx|24p|o
+Hôtel Panorama|h|||Rue Jean Nicoli 12|20137||1gv|24t|o
+Hôtel U Palmu|h||||20137||1gd|26x|o
+Ibis Styles|h||||20137||1ll|25j|o
+La Cuve|mh||||20137||1g3|288|o
+Le Hameau de Palombaggia|mh||||20137||1a7|2l9|o
+Les Lièges de Palombaggia|mh||||20137||1ac|2jo|o
+Les Oliviers|h||||20137||1du|2kw|o
+Les Palmiers de Palombaggia|mh||||20137||1c9|2ku|o
+Les villas de Palombaggia|mh||||20137||140|28p|o
+Littariccia|h||||20137||1ay|2j0|o
+Marina Village|mh||||20137||1fw|273|o
+Résidence Cala Sultana|h||||20137||11a|24a|o
+Résidence Le Relax|h||||20137||1jv|25t|o
+Résidence Le Village Marin|mh|||Route de Piccovagia|20137||1h2|2dp|o
+Résidence Les Hauts de Santa Giulia|mh||||20137||12o|20g|o
+Résidence Moby Dick|h||||20137||z3|23h|o
+U Cantu Di i Cardellini Résidence de Vacances Porto Vecchio Corse|h||||20137||1f4|2de|o
+U Spitaghju|mh||||20137||1xr|1ho|o
+gîte|mh||||20137||1xm|1hu|o
+La maison du Prunellier|ap||6|Chemin du Prunellu|20137||1h9|22m|mo
+Alivetu d'Oro|ch||||20137||15z|26p|mo
+Altezza|ap|||Domaine U Scalegiu|20137||18d|2fg|mo
+Appartement touristique (nom non renseigné)|ap||||20137||1h3|24w|mo
 Camping A Matonara|cp|2||LES 4 CHEMINS|20137||||m
 Camping Arutoli|cp|3||Route de l'Ospedale|20137||||m
 Camping Bella Vista|cp|3||Route de Palombaggia|20137||||m
@@ -106,20 +106,20 @@ Camping la Chiappa|cp|3||Route de Pallombaggia|20137||||m
 Camping la Vetta|cp|4||La trinité|20137||1re|28u|m
 Camping les Jardins du Golfe|cp|3||Route de Palombaggia|20137||||m
 Camping les Îlots d'Or|cp|3||ROUTE DE MARINA DI FIORI|20137||||m
-Hôtel (nom non renseigné)|h||||20137||1i9|236|m
-Les Hameaux de Santa Giulia|ch||||20137||114|25o|m
-Les Lofts de Palombaggia|ch||||20137||1a3|2jg|m
-Les Sables de Santa Giulia|ch||||20137||118|24u|m
-Maison d'hôtes (nom non renseigné)|mh||||20137||1qo|2bh|m
+Hôtel (nom non renseigné)|h||||20137||1i9|236|mo
+Les Hameaux de Santa Giulia|ch||||20137||114|25o|mo
+Les Lofts de Palombaggia|ch||||20137||1a3|2jg|mo
+Les Sables de Santa Giulia|ch||||20137||118|24u|mo
+Maison d'hôtes (nom non renseigné)|mh||||20137||1qo|2bh|mo
 Parc Residentiel de Loisirs Campo Di Mare|pr|3||AVENUE DU GENERAL DE BOISSOUDY BP 53|20137||||m
-Résidence Affasciata Locations|ap||||20137||1re|2d3|m
-Résidence Cala di Sogno|ap|4|||20137||1rn|2dq|m
-Résidence I Littini|ap||||20137||159|232|m
-Résidence Vasca d'Oro|ch||||20137||15q|270|m
-Santa Giulia Palace|ch|4|||20137||11n|24o|m
-Stella d'Oro|ch||||20137||13u|25a|m
-U Lago Verde|ap|||Avenue Général de Boissoudy|20137||1lh|25w|m
-Villa Nitiola|ch|||Route de Palombaggia|20137||176|2f7|m
+Résidence Affasciata Locations|ap||||20137||1re|2d3|mo
+Résidence Cala di Sogno|ap|4|||20137||1rn|2dq|mo
+Résidence I Littini|ap||||20137||159|232|mo
+Résidence Vasca d'Oro|ch||||20137||15q|270|mo
+Santa Giulia Palace|ch|4|||20137||11n|24o|mo
+Stella d'Oro|ch||||20137||13u|25a|mo
+U Lago Verde|ap|||Avenue Général de Boissoudy|20137||1lh|25w|mo
+Villa Nitiola|ch|||Route de Palombaggia|20137||176|2f7|mo
 Village Vacances la Vetta Village|vv|4||HAMEAU DE LA TRINITÉ|20137||||m
 Village de Vacances la Chiappa|vv|2||Route de Palombaggia|20137||||m
-enAparté|ap|||Avenue Maréchal Leclerc|20137||1hl|25d|m
+enAparté|ap|||Avenue Maréchal Leclerc|20137||1hl|25d|mo

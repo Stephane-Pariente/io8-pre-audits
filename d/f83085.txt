@@ -1,8 +1,8 @@
 @f83085|43.3|6.4|fr|La Motte
 Résidence Saint Endréol|rt|4|114|Route de Bagnols-en-fôret|83920||1ia|19k
-Bocage Saint-Romain|mh||5|Route de Callas 2176|83920||1oa|17h
-Château des Demoiselles|mh||5|Route de Callas 2040|83920||1mp|1b2
-Château du Rouët|mh||||83920||1oz|1oy
-Les Domaines de Saint-Endréol - Golf and Spa Resort|h|3||Route de Bagnols en Forêt 4300|83920||1i4|1fk
-Mas du Péré|mh|||Chemin du Péré 280|83920||1il|112
-Les Lodges|ch|||Route de Trans|83920||1ik|yy|m
+Bocage Saint-Romain|mh||5|Route de Callas 2176|83920||1oa|17h|o
+Château des Demoiselles|mh||5|Route de Callas 2040|83920||1mp|1b2|o
+Château du Rouët|mh||||83920||1oz|1oy|o
+Les Domaines de Saint-Endréol - Golf and Spa Resort|h|3||Route de Bagnols en Forêt 4300|83920||1i4|1fk|o
+Mas du Péré|mh|||Chemin du Péré 280|83920||1il|112|o
+Les Lodges|ch|||Route de Trans|83920||1ik|yy|mo

@@ -1,10 +1,10 @@
 @f71221|46.6|4.6|fr|Givry
-Coté park & SPA|mh|||Rue Georges Clémenceau 18|71640||1f9|14u
-La Maison Jaune|mh|||Rue Georges Clémenceau 14|71640||1f3|14p
-La Petite Maison|mh||||71640||1d6|z0
-Le Clos des Langues|mh||||71640||1ca|11h
-Moulin Madame|mh|||Rue du Moulin Madame|71640||1f8|1ee
-Restaurant-Hôtel Le Raisin|h|||Rue de la République 32|71640||1es|13n
-Gîte rural La Planchette|ch||||71640||1bw|yz|m
-Le coeur de Givry|ch|||Rue de Simple Cour 2|71640||1e4|14i|m
-Maison d'hôtes (nom non renseigné)|mh||||71640||1cq|105|m
+Coté park & SPA|mh|||Rue Georges Clémenceau 18|71640||1f9|14u|o
+La Maison Jaune|mh|||Rue Georges Clémenceau 14|71640||1f3|14p|o
+La Petite Maison|mh||||71640||1d6|z0|o
+Le Clos des Langues|mh||||71640||1ca|11h|o
+Moulin Madame|mh|||Rue du Moulin Madame|71640||1f8|1ee|o
+Restaurant-Hôtel Le Raisin|h|||Rue de la République 32|71640||1es|13n|o
+Gîte rural La Planchette|ch||||71640||1bw|yz|mo
+Le coeur de Givry|ch|||Rue de Simple Cour 2|71640||1e4|14i|mo
+Maison d'hôtes (nom non renseigné)|mh||||71640||1cq|105|mo

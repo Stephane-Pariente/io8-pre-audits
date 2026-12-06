@@ -1,6 +1,6 @@
 @f48198|44.3|3.8|fr|Villefort
-Chez Fernand|h||||48800||12r|10n
-Gite d'etape Sédariès|ah||||48800||119|10h
-Hôtel Balme|h|2|||48800||12l|10t
+Chez Fernand|h||||48800||12r|10n|o
+Gite d'etape Sédariès|ah||||48800||119|10h|o
+Hôtel Balme|h|2|||48800||12l|10t|o
 Camping le Mas des Sédariès|cp|3||Rue des sédariès|48800||11j|10t|m
-Sur les rochers du lac|ap||||48800||13b|10h|m
+Sur les rochers du lac|ap||||48800||13b|10h|mo

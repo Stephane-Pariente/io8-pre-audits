@@ -1,5 +1,5 @@
 @f40293|43.5|-1.3|fr|Saubusse
 Hôtel Restaurant Saubusse Thermal|h|3|32|150 avenue des bains|40180||1fa|ve
-Bezincam|mh||||40180||172|t1
-Hôtel des Thermes|h||||40180||1f9|vg
-Gîte des Gabardiers|ch||||40180||17c|vi|m
+Bezincam|mh||||40180||172|t1|o
+Hôtel des Thermes|h||||40180||1f9|vg|o
+Gîte des Gabardiers|ch||||40180||17c|vi|mo

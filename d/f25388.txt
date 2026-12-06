@@ -6,6 +6,6 @@ Hôtel Kyriad Montbéliard Sochaux|h|3|66|34 avenue du Maréchal Joffre|25200||1
 Greet Hotel Montbeliard|h|3|62|Rue des frères Deckherr|25200||1jj|1o9
 Hôtel Bristol|h|3|48|2 rue de velotte|25200||1mf|1jg
 Hôtel la Balance|h|3|45|40 rue de Belfort|25200||1lu|1ja
-Hôtel de France|h|2|||25200||1kp|1kc
-La Rêverie|mh|||Rue Charles Goguel 11|25200||1li|1kn
-Résidence Portes du Jura|h||||25200||1hy|1k0
+Hôtel de France|h|2|||25200||1kp|1kc|o
+La Rêverie|mh|||Rue Charles Goguel 11|25200||1li|1kn|o
+Résidence Portes du Jura|h||||25200||1hy|1k0|o

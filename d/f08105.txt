@@ -5,14 +5,14 @@ Hôtel Couleurs Sud|h|3|46|3 place de la Gare|08000||1b2|ym
 Hôtel le Dormeur du Val|h|4|26|32 bis rue de la Gravière|08000||1b6|yu
 Hôtel le Pélican|h|3|20|42 avenue maréchal leclerc|08000||1af|y1
 Le César Hôtel|h|2|19|23 avenue du Maréchal Leclerc|08000||1ae|xq
-Café Hôtel le Palais|h|||Place de Nevers 1|08000||1ca|x1
-Charles suite|mh|||Rue du Moulin 63|08000||1cq|xu
-Côté Chambres|mh|||Rue du Moulin 33|08000||1ck|xq
-Enzo Hôtels|h|||Rue du Moulin le Blanc 4|08000||12b|ye
-Hôtel Campanile|h|||Route de La Francheville|08000||12f|yi
-Hôtel Premiere Classe Charleville-Mézières|h|||Route de La Francheville|08000||126|ya
-Hôtel de Paris|h|3||Avenue Georges Corneau 24|08000||1ak|y4
-La Grande-Ourse|h|||Rue Noël 8|08000||1cl|x7
-Le Clèves|h|3|||08000||1bh|yi
-Suites Mana|h|4|||08000||1c2|xo
+Café Hôtel le Palais|h|||Place de Nevers 1|08000||1ca|x1|o
+Charles suite|mh|||Rue du Moulin 63|08000||1cq|xu|o
+Côté Chambres|mh|||Rue du Moulin 33|08000||1ck|xq|o
+Enzo Hôtels|h|||Rue du Moulin le Blanc 4|08000||12b|ye|o
+Hôtel Campanile|h|||Route de La Francheville|08000||12f|yi|o
+Hôtel Premiere Classe Charleville-Mézières|h|||Route de La Francheville|08000||126|ya|o
+Hôtel de Paris|h|3||Avenue Georges Corneau 24|08000||1ak|y4|o
+La Grande-Ourse|h|||Rue Noël 8|08000||1cl|x7|o
+Le Clèves|h|3|||08000||1bh|yi|o
+Suites Mana|h|4|||08000||1c2|xo|o
 Camping du Mont Olympe|cp|4||174 RUE DU PAQUIS|08000||1e0|zv|m

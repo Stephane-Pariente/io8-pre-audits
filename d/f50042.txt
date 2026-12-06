@@ -3,9 +3,9 @@ Résidence Fleurdumont|rt|3|37|5 rue de Grandelle|50170||1ii|1in
 Hôtel Relais du Roy|h|3|27|8 route du Mont Saint-Michel|50170||1hu|1gd
 Hôtel Rose|h|2|9|5 route du mont saint michel|50170||1ir|1fz
 Hôtel Ermitage Mont-Saint-Michel|h|5|7|14 route du Mont-Saint-Michel|50170||1i0|1g8
-Ferme Saint-Joseph|mh||||50170||1mi|1f0
-Hôtel Restaurant Le Beauvoir|h||||50170||1iy|1fw
-La Bourdatière|mh|||Rue Maurice Desfeux 8|50170||1ir|1in
-Les Vieilles Digues|mh||||50170||1ko|1gh
+Ferme Saint-Joseph|mh||||50170||1mi|1f0|o
+Hôtel Restaurant Le Beauvoir|h||||50170||1iy|1fw|o
+La Bourdatière|mh|||Rue Maurice Desfeux 8|50170||1ir|1in|o
+Les Vieilles Digues|mh||||50170||1ko|1gh|o
 Camping les Pommiers du Mont Saint-Michel|cp|4||28 route du Mont Saint Michel|50170||1ih|1g4|m
-Résidence Beauvoir Le Mont-Saint-Michel|ap||||50170||1ix|1he|m
+Résidence Beauvoir Le Mont-Saint-Michel|ap||||50170||1ix|1he|mo

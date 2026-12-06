@@ -1,14 +1,14 @@
 @f73023|45.1|6.6|fr|Aussois
 Résidence Goélia les Flocons d'Argent|rt|3|173|15 route des Barrages|73500||10e|12s
-Alpina Lodge Vanoise|h|3||15|73500||zi|13h
-Fleurs et Neige|mh||||73500||zv|13t
-Fort Marie-Christine|ah||||73500||xq|11g
-La Roche du Croué|mh||||73500||zl|13d
-Les Mottets|h||||73500||zw|131
+Alpina Lodge Vanoise|h|3||15|73500||zi|13h|o
+Fleurs et Neige|mh||||73500||zv|13t|o
+Fort Marie-Christine|ah||||73500||xq|11g|o
+La Roche du Croué|mh||||73500||zl|13d|o
+Les Mottets|h||||73500||zw|131|o
 Camping Municipal de la Buidonnière|cp|3||Route de cottériat|73500||z5|13u|m
 Centre Paul Langevin – Caes du Cnrs|vv|3||Centre Paul Langevin|73500||||m
-Le Panoramic|ch||||73500||152|11f|m
-Les chalets de la Pyramide|ap||||73500||10h|136|m
-Maison d'hôtes (nom non renseigné)|mh||||73500||zd|13c|m
-Résidence La Combe|ch||||73500||zm|147|m
-Sétives|ap||||73500||10m|13e|m
+Le Panoramic|ch||||73500||152|11f|mo
+Les chalets de la Pyramide|ap||||73500||10h|136|mo
+Maison d'hôtes (nom non renseigné)|mh||||73500||zd|13c|mo
+Résidence La Combe|ch||||73500||zm|147|mo
+Sétives|ap||||73500||10m|13e|mo

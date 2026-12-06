@@ -1,18 +1,18 @@
 @f07304|44.2|4.2|fr|Salavas
 Résidence Odalys les Hauts de Salavas|rt|3|213|Route de Barjac|07150||1fo|1cp
 Hôtel des Sites|h|2|12|705 route de barjac|07150||1i4|1do
-Domaine de la Tour|h||||07150||1hw|1du
-Les Palettes|mh|||Route de Barjac 1225|07150||1h9|1di
+Domaine de la Tour|h||||07150||1hw|1du|o
+Les Palettes|mh|||Route de Barjac 1225|07150||1h9|1di|o
 Camping de l'Ardeche|cp|3||100 chemin de la Plage|07150||1iu|1ex|m
 Camping le Casque Roi|cp|3||Route Départementale 579|07150||||m
 Camping le Chauvieux|cp|3||40 chemin de la Plage|07150||1ir|1et|m
 Camping le Clapas|cp|3||280 chemin de la Vernède|07150||1hp|1i5|m
 Camping le Pequelet|cp|3||1745 route de Chassel|07150||1gy|1g2|m
 Camping les Blachas|cp|4||2590 route du Chassel|07150||1gd|1ko|m
-Domaine de la Cotille|ch|||Chemin de la Vernède 165|07150||1hk|1hq|m
+Domaine de la Cotille|ch|||Chemin de la Vernède 165|07150||1hk|1hq|mo
 Domaine des Blachas|vv|4||2590 route de Chassel|07150||1gd|1ko|m
 International Camping|cp|4||65 impasse la Plaine|07150||1iw|1es|m
-La rivière|ch||||07150||1hl|1ho|m
-Les Couréjoles|ch|||Rue Mathieu de Merle|07150||1hn|1eb|m
-Les gorges|ch||||07150||1hl|1ho|m
-Ô z'amis|ch||||07150||1hm|1ho|m
+La rivière|ch||||07150||1hl|1ho|mo
+Les Couréjoles|ch|||Rue Mathieu de Merle|07150||1hn|1eb|mo
+Les gorges|ch||||07150||1hl|1ho|mo
+Ô z'amis|ch||||07150||1hm|1ho|mo

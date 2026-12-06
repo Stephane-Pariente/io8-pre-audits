@@ -3,9 +3,9 @@ Résidence Goélia Village Club Marin|rt|3|208|30 rue Paul Trilles|11210||vq|15r
 Hôtel Méditerranée|h|3|29|358 boulevard du Front de Mer|11210||us|18r
 Hôtel du Port|h|1|10|44 quai du port|11210||ya|137
 Refuge Littoral de Sainte Lucie|ac||5|Chemin de sainte Lucie|11210||11q|15g
-Le Mazagan|h||||11210||v3|18x
-Refuge littoral Sainte-Lucie|ah||||11210||18s|11k
-Résidence Martins|mh|||Rue Jean Jaurès 134|11210||y5|13f
+Le Mazagan|h||||11210||v3|18x|o
+Refuge littoral Sainte-Lucie|ah||||11210||18s|11k|o
+Résidence Martins|mh|||Rue Jean Jaurès 134|11210||y5|13f|o
 Camping Cap du Roc|cp|4||1700 route de la palme|11210||r7|12z|m
 Camping Novela|cp|3||406 boulevard Francis Vals|11210||w7|14m|m
 Camping le Domaine de Côte Vermeille|cp|4||2400 chemin des Vignes|11210||s1|15c|m

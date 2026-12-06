@@ -10,8 +10,8 @@ Forme Hôtel Montpellier|h|3|40|185 rue Charles Lindbergh|34130||1gd|11a
 Hôtel le Carnon Restaurant Kazanis|h|2|15|9 place Cassan|34130||13t|1co
 Hotel le Gedeon|h|2|13|159 AVENUE GRASSION CIBRAND|34130||14n|1f4
 Hôtel Clair de Lune|h|2|8|5 place Cassan|34130||13s|1cl
-Ibis Budget Montpellier Aéroport|h|2|77|Avenue Jacqueline Auriol 121|34130||1e0|15l
-Château la Banquière|mh||5|Chemin de la Banquière|34130||1iu|14m
-Le Cheval Blanc|h||||34130||1o4|1mc
-Maison familiale Firmin Cabanis|ah||||34130||14u|1g1
-Résidence Skyline|ap||52|Avenue Jacqueline Auriol|34130||1dq|15e|m
+Ibis Budget Montpellier Aéroport|h|2|77|Avenue Jacqueline Auriol 121|34130||1e0|15l|o
+Château la Banquière|mh||5|Chemin de la Banquière|34130||1iu|14m|o
+Le Cheval Blanc|h||||34130||1o4|1mc|o
+Maison familiale Firmin Cabanis|ah||||34130||14u|1g1|o
+Résidence Skyline|ap||52|Avenue Jacqueline Auriol|34130||1dq|15e|mo

@@ -1,9 +1,9 @@
 @f73004|45.5|5.9|fr|Aillon-le-Jeune
 Auberge d'Aillon et d'Ailleurs|h|4|14|795 route de la Correrie|73340||uj|1m7
 Hôtel Restaurant du Soleil|h|2|10|93 route des Aillons|73340||xa|1e2
-Aster de Savoie|mh|||385|73340||wj|1e2
-Centre de Vacances "Les Nivéoles"|h||||73340||sq|1j5
-Chez Pognette|ch||||73340||wu|1ef|m
-Ferme de la Mense|ch||||73340||v8|1iz|m
-Gite des Sonnailles|ch||||73340||ww|1eb|m
-La Fruitière|ch||||73340||x4|1dz|m
+Aster de Savoie|mh|||385|73340||wj|1e2|o
+Centre de Vacances "Les Nivéoles"|h||||73340||sq|1j5|o
+Chez Pognette|ch||||73340||wu|1ef|mo
+Ferme de la Mense|ch||||73340||v8|1iz|mo
+Gite des Sonnailles|ch||||73340||ww|1eb|mo
+La Fruitière|ch||||73340||x4|1dz|mo

@@ -1,7 +1,7 @@
 @f36228|47.0|1.4|fr|Valençay
 Hôtel le Relais du Moulin|h|3|54|94 Rue Nationale|36600||180|1b2
-Chambre d'Hôtes|mh||||36600||190|18g
-Gîte Aux Portes du Château|mh||||36600||18a|19j
-Gîte rural|mh||||36600||18g|1a6
-Le Lion d'Or|h||||36600||18l|1aa
+Chambre d'Hôtes|mh||||36600||190|18g|o
+Gîte Aux Portes du Château|mh||||36600||18a|19j|o
+Gîte rural|mh||||36600||18g|1a6|o
+Le Lion d'Or|h||||36600||18l|1aa|o
 Camping les Chênes|cp|3||40 route de Loches|36600||17t|167|m

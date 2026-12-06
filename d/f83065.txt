@@ -7,9 +7,9 @@ Hôtel Capucines|h|4|24|341 allée du domaine du treizain|83580||193|tc
 Hôtel Restaurant le Mas de Chastelas|h|5|23|Quartier Bertaud|83580|||
 Hotel Villa Dune|h|4|19|CHEMIN BONAVENTURE|83990|||
 Hôtel la Bastide d'Antoine|h|4|18|Domaine du Treizain|83580||194|tj
-Hôtel Bello Visto|h|2||Place Deï Barri|83580||zo|nu
-Le Mas de Chastelas|h|5||Chemin du Chastelas 2|83580||18a|r9
+Hôtel Bello Visto|h|2||Place Deï Barri|83580||zo|nu|o
+Le Mas de Chastelas|h|5||Chemin du Chastelas 2|83580||18a|r9|o
 Camping Parc Montana|cp|4||370 Route du bourrian|83580||132|l3|m
 Camping le Domaine de Verdagne|cp|4||Chemin Du Moulin De Verdagne|83580||x9|l3|m
-La Bastide du Golfe|ap|||Avenue du Rivalet 6|83580||18x|st|m
-Maison Richard|ap|||Chemin de Carteyron|83580||10u|l5|m
+La Bastide du Golfe|ap|||Avenue du Rivalet 6|83580||18x|st|mo
+Maison Richard|ap|||Chemin de Carteyron|83580||10u|l5|mo

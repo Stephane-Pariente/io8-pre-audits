@@ -1,11 +1,11 @@
 @f07201|44.3|4.2|fr|Ruoms
 Hôtel Savel|h|3|16|38 rue des Brasseries|07120||177|124
 Hôtel le Plan B|h|3|9|Quartier la Chapoulière|07120||105|106
-Château de Chaussy|mh||||07120||14k|14e
-Mas Saint-Michel|mh||||07120||11k|10y
-Chalet (nom non renseigné)|ch||5||07120||10v|109|m
-Chalet (nom non renseigné)|ch||5||07120||10z|10a|m
-Chalet (nom non renseigné)|ch||5||07120||113|10c|m
+Château de Chaussy|mh||||07120||14k|14e|o
+Mas Saint-Michel|mh||||07120||11k|10y|o
+Chalet (nom non renseigné)|ch||5||07120||10v|109|mo
+Chalet (nom non renseigné)|ch||5||07120||10z|10a|mo
+Chalet (nom non renseigné)|ch||5||07120||113|10c|mo
 Camping Aluna Vacances|cp|5||Route de Lagorce|07120||15g|16l|m
 Camping Municipal de Ruoms|cp|1||9 allée du stade|07120||163|127|m
 Camping Site et Paysages le Petit Bois|cp|4||87 rue du Petit Bois|07120||18o|12e|m
@@ -14,4 +14,4 @@ Camping la Chapoulière|cp|4||La Chapoulière|07120||105|106|m
 Camping la Grand'terre|cp|4||64 chemin de la Grand'Terre|07120||zi|10r|m
 Camping le Carpenty|cp|3||Route de Grospierres|07120||108|11a|m
 Camping les Paillotes|cp|4||7 chemin Espédès|07120||19b|13q|m
-Maison d'hôtes (nom non renseigné)|mh||||07120||17o|11h|m
+Maison d'hôtes (nom non renseigné)|mh||||07120||17o|11h|mo

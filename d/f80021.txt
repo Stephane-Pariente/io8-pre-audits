@@ -19,15 +19,15 @@ Hôtel le Saint-Louis|h|3|24|24 rue des Otages|80000||1gq|1ka
 Hôtel Central Anzac|h|1|23|17 rue Alexandre Fatton|80000||1ha|1l8
 Hôtel le Prieuré|h|3|23|17-6 rue Porion|80000||1ht|1jq
 Hôtel Victor Hugo|h|2|10|2 rue de l'Oratoire|80000||1hp|1kt
-La Parenthèse Envoutée|h||4||80000||1gb|1mx
-Alsace Lorraine|h||||80000||1hp|1ma
-Apart'City Amiens Gare|h||||80000||1hx|1m6
-Appart'hôtel Odalys Blamont|h||||80000||1g6|1mn
-Hôtel Crystal|h|2|||80000||1hs|1hn
-Hôtel Spatial|h|||Rue Alexandre Fatton 15|80000||1hb|1l8
-Ibis Styles Amiens Cathédrale|h||||80000||1iq|1is
-Premiere Classe|h|2|||80080||1p3|1hd
-Puvis de Chavannes|h||||80000||1gy|1hw
-Résidence Orfea Amiens|h|||Rue Riolan 39|80000||1g8|1ps
-The Gem|h|||Rue le nôtre 46|80000||1gh|1hb
+La Parenthèse Envoutée|h||4||80000||1gb|1mx|o
+Alsace Lorraine|h||||80000||1hp|1ma|o
+Apart'City Amiens Gare|h||||80000||1hx|1m6|o
+Appart'hôtel Odalys Blamont|h||||80000||1g6|1mn|o
+Hôtel Crystal|h|2|||80000||1hs|1hn|o
+Hôtel Spatial|h|||Rue Alexandre Fatton 15|80000||1hb|1l8|o
+Ibis Styles Amiens Cathédrale|h||||80000||1iq|1is|o
+Premiere Classe|h|2|||80080||1p3|1hd|o
+Puvis de Chavannes|h||||80000||1gy|1hw|o
+Résidence Orfea Amiens|h|||Rue Riolan 39|80000||1g8|1ps|o
+The Gem|h|||Rue le nôtre 46|80000||1gh|1hb|o
 Camping des Cygnes|cp|3||111 Avenue des Cygnes|80080||1pa|18c|m

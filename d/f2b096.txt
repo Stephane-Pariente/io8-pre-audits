@@ -10,13 +10,13 @@ Hôtel Casa Di A Restonica|h|3|12|299 Faubourg Scaravaglie|20250||1ji|14z
 Hôtel Duc de Padoue|h|3|11|2 place du duc de padoue|20250||1lu|15w
 Hôtel Si Mea|h|3|10|3 Avenue du pont de l'Orta|20250||1na|16d
 Hôtel Restonica|h|3|7|Vallée de la Restonica|20250||1gj|10y
-Auberge Restonica|h|||Vallee de la Restonica|20250||1hm|13d
-Casa Petra|mh||||20250||1k8|19s
-motel Avigna|h||||20250||1oc|15f
+Auberge Restonica|h|||Vallee de la Restonica|20250||1hm|13d|o
+Casa Petra|mh||||20250||1k8|19s|o
+motel Avigna|h||||20250||1oc|15f|o
 Camping Alivi Di A Restonica|cp|3||3 Faubourg Saint Antoine|20250||1ji|15m|m
 Camping Chez Bartho|cp|2||Chemin de Baliri|20250||1kw|144|m
 Camping Restonica|cp|2||2 Faubourg Saint Antoine|20250||1jy|163|m
 Camping Santa Barbara|cp|2||Route Nationale 200|20250||||m
 Camping de Tuani|cp|2||Vallée de la restonica|20250||1gj|10y|m
-Gîte d’étape U Tavignanu|ch||||20250||1ks|13v|m
-Les jardins de Saint Pancrace|ap|||Route de Saint-Pancrace 126|20250||1nc|15h|m
+Gîte d’étape U Tavignanu|ch||||20250||1ks|13v|mo
+Les jardins de Saint Pancrace|ap|||Route de Saint-Pancrace 126|20250||1nc|15h|mo

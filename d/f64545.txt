@@ -5,16 +5,16 @@ Résidence Mer & Golf Fort Socoa|rt|3|57|QUARTIER UNTXIN|64122|||
 Château d'Urtubie|h|3|10|1 rue Bernard De Coral|64122||194|1jk
 Auberge Lukaina|h|3|7|1 rue clement laurencena|64122||192|1jk
 Hôtel Ôberge Maité|h|2|6|Place de la Mairie|64122||195|1ji
-Amama Baita|ah|||Etxail Borda Berri 883|64122||1ck|1cm
-Erreka Txikia|mh||||64122||19r|1hi
-Ithurri Ondoa|h||||64122||12g|1m1
-La Madalena|mh||||64122||15n|1rw
-Manttu Baïta|mh||||64122||10s|1uj
-Mendi Bichta|h||||64122||18r|1ji
-Mendi Bixta|mh||||64122||1au|1jc
-Trapéro Baita|ah||||64122||11t|1ui
-Zen Kuskua|mh||||64122||13z|1mg
-Résidence Pierre & Vacances Le Domaine de Bordaberry|ap||70|Route de la Corniche 5000|64122||1d1|1ba|m
+Amama Baita|ah|||Etxail Borda Berri 883|64122||1ck|1cm|o
+Erreka Txikia|mh||||64122||19r|1hi|o
+Ithurri Ondoa|h||||64122||12g|1m1|o
+La Madalena|mh||||64122||15n|1rw|o
+Manttu Baïta|mh||||64122||10s|1uj|o
+Mendi Bichta|h||||64122||18r|1ji|o
+Mendi Bixta|mh||||64122||1au|1jc|o
+Trapéro Baita|ah||||64122||11t|1ui|o
+Zen Kuskua|mh||||64122||13z|1mg|o
+Résidence Pierre & Vacances Le Domaine de Bordaberry|ap||70|Route de la Corniche 5000|64122||1d1|1ba|mo
 Camping Col d'Ibardin|cp|4||220 route d'Olhette|64122||157|1ss|m
 Camping Gcu Socoa|cp|1||63 Chemin d'Aminzenea|64122||1gd|1lo|m
 Camping Juantcho|cp|2||875 Route de la Corniche|64122||1hq|1lf|m
@@ -23,6 +23,6 @@ Camping Mendi Azpian|cp|3||Route du Col d'Ibardin|64122||141|1mi|m
 Camping Suhiberry|cp|4||1575 Route de Socoa|64122||1dx|1m3|m
 Camping Untxin Socoa|cp|2||135 chemin handia baita|64122||19u|1j4|m
 Camping de la Corniche|cp|4||Quartier Haicabia|64122||||m
-Maison d'hôtes (nom non renseigné)|mh||||64122||191|1jc|m
-Maison d'hôtes (nom non renseigné)|mh||||64122||13r|1r0|m
+Maison d'hôtes (nom non renseigné)|mh||||64122||191|1jc|mo
+Maison d'hôtes (nom non renseigné)|mh||||64122||13r|1r0|mo
 Vvf Villages Club Intense la Côte Basque|vv|3||6 rue Kattalin Aguirre Socoa|64122||1fq|1mp|m

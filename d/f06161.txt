@@ -8,11 +8,11 @@ Hôtel Bahia|h|3|48|23 boulevard Eric Tabarly|06270||12u|12z
 Hôtel Mercure Villeneuve-Loubet Plage|h|4|45|215 Boulevard Eric Tabarly|06270||12d|12v
 Hôtel le Perla Riviera|h|3|30|369 avenue de la colle|06270||1a6|y8
 Hôtel Villa Azur|h|4|24|1399 AVENUE DE LA BATTERIE OUEST|06270||11y|12n
-B&B Hôtels|h|||Avenue des Plans 700|06270||16f|z3
-B&b Hôtel|h|||Route Départementale 6007 1810|06270||112|10x
-Hostellerie du Loup|h||||06270||17c|xy
-Hôtel Syracuse|mo|3|||06270||12a|12z
-Perla Rivera|h|3||Avenue de la Colle 369|06270||1a2|xy
+B&B Hôtels|h|||Avenue des Plans 700|06270||16f|z3|o
+B&b Hôtel|h|||Route Départementale 6007 1810|06270||112|10x|o
+Hostellerie du Loup|h||||06270||17c|xy|o
+Hôtel Syracuse|mo|3|||06270||12a|12z|o
+Perla Rivera|h|3||Avenue de la Colle 369|06270||1a2|xy|o
 Camping Parc des Maurettes|cp|3||730 avenue du Docteur Julien Lefebvre|06270||10e|102|m
 Camping Parc du Cloteirol|cp|1||2809 route de Grasse|06270||17j|p0|m
 Camping de l'Hippodrome|cp|3||Quartier des Bouches du Loup|06270||17d|ym|m

@@ -1,12 +1,12 @@
 @f88470|47.9|6.5|fr|Le Tholy
-Hôtel Grande Cascade|h|2|30|Route du Col de Bonnefontaine 24|88530||1kb|1jb
-Boon Christine et Eric|mh|||Col de Bonnefontaine 12|88530||1i7|1pd
-Lalou|ap||2||88530||1fa|21a|m
-Lila|ap||2||88530||1f8|21b|m
-Appartement touristique (nom non renseigné)|ap||||88530||1fs|1zz|m
-Appartement touristique (nom non renseigné)|ap||||88530||1f7|1xy|m
+Hôtel Grande Cascade|h|2|30|Route du Col de Bonnefontaine 24|88530||1kb|1jb|o
+Boon Christine et Eric|mh|||Col de Bonnefontaine 12|88530||1i7|1pd|o
+Lalou|ap||2||88530||1fa|21a|mo
+Lila|ap||2||88530||1f8|21b|mo
+Appartement touristique (nom non renseigné)|ap||||88530||1fs|1zz|mo
+Appartement touristique (nom non renseigné)|ap||||88530||1f7|1xy|mo
 Camping Montagne des Vosges|cp|4||15 chemin de l'étang de Noirrupt|88530||1gk|1r8|m
-Chalet (nom non renseigné)|ch||||88530||190|1w8|m
-Gîte de la Voie lactée|ch||||88530||18r|1ws|m
-Le Petit-Tholy|ch||||88530||1hz|1zf|m
-Maison d'hôtes (nom non renseigné)|mh||||88530||1e6|232|m
+Chalet (nom non renseigné)|ch||||88530||190|1w8|mo
+Gîte de la Voie lactée|ch||||88530||18r|1ws|mo
+Le Petit-Tholy|ch||||88530||1hz|1zf|mo
+Maison d'hôtes (nom non renseigné)|mh||||88530||1e6|232|mo

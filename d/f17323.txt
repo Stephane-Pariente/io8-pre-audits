@@ -1,7 +1,7 @@
 @f17323|45.9|-1.5|fr|Saint-Denis-d'Oléron
 Résidence les Alizés|rt|1|56|652 rue des Seulières|17650||up|uv
-Les Dauphins|h||||17650||14q|ps
-Appartement touristique (nom non renseigné)|ap||||17650||12k|rg|m
+Les Dauphins|h||||17650||14q|ps|o
+Appartement touristique (nom non renseigné)|ap||||17650||12k|rg|mo
 Camping Barataud|cp|3||680 Rue Des Seulières|17650||up|ux|m
 Camping Cap Soleil|cp|4||150 boulevard de l'Océan|17650||yk|12p|m
 Camping Municipal de Saint-Denis d'Oléron (le Soubregeon)|cp|2||10 Boulevard d'Antioche|17650||12g|yt|m

@@ -3,10 +3,10 @@ Résidence Valfréjus|rt|3|101|820 rue du cheval blanc|73500||1br|16l
 Hôtel Valfréjus Vacances|h|2|84|120 Place des Bergers|73500||1c7|16f
 Hôtel le Commerce|h|3|18|20 place sommeiller|73500||1hw|186
 Hôtel le Perce Neige|h|2|18|14 Avenue Jean Jaurès|73500||1i5|18l
-Centre l'Albaron Croix-Rouge française|mh||||73500||1l2|1dw
-Gite d'etape Les Tavernes|ah||||73500||1ab|15m
-Hôtel de la Gare|h|||Avenue Jean Jaurès 2|73500||1hz|18d
-Les Chalets de Florence|h|3||Rue du Cheval Blanc 835|73500||1bu|16j
-Les bords de l'Arc|mh||||73500||1ho|17i
-Le Belvedere|ap|2|||73500||1cf|173|m
-Les Chalets du Thabor|ap||||73500||1bl|160|m
+Centre l'Albaron Croix-Rouge française|mh||||73500||1l2|1dw|o
+Gite d'etape Les Tavernes|ah||||73500||1ab|15m|o
+Hôtel de la Gare|h|||Avenue Jean Jaurès 2|73500||1hz|18d|o
+Les Chalets de Florence|h|3||Rue du Cheval Blanc 835|73500||1bu|16j|o
+Les bords de l'Arc|mh||||73500||1ho|17i|o
+Le Belvedere|ap|2|||73500||1cf|173|mo
+Les Chalets du Thabor|ap||||73500||1bl|160|mo

@@ -6,10 +6,10 @@ Résidence Suite-Home Porticcio|rt|4|61|Domaine de la Viva|20166||1ga|1kz
 Hôtel le Bella Vista|h|4|41|Lieu-dit Veta Casavone|20166||1l5|1nm
 Hôtel U Paradisu|h|3|30|413 boulevard Marie Jeanne Bozzi|20166||1fz|1iy
 Hôtel le Maquis|h|5|25|585 boulevard Marie Jeanne Bozzi|20166||1fz|1iy
-Auberge du Col Saint Georges|h||||20128||1dy|2kj
-Casa Giacometti|mh||||20128||19s|2ua
-Centre de Vacances CCAS MARINCA|h||||20166||1iu|1lc
-Marina di Capitello|h||||20166||1ke|1km
+Auberge du Col Saint Georges|h||||20128||1dy|2kj|o
+Casa Giacometti|mh||||20128||19s|2ua|o
+Centre de Vacances CCAS MARINCA|h||||20166||1iu|1lc|o
+Marina di Capitello|h||||20166||1ke|1km|o
 Camping Benista|cp|4||Boulevard Rive Sud|20166||1fz|1iy|m
 Camping Ccas Marinca|cp|1||Boulevard Marie-Jeanne BOZZi|20166||1fz|1iy|m
 Village de Vacances Ccas Marinca|vv|2||Boulevard Marie-Jeanne BOZZi|20166||1fz|1iy|m

@@ -4,32 +4,32 @@ Hôtel Auberge de la Baie|h|2|33|44 route de la Rive|50170||1my|1ns
 Best Western Hôtel Montgomery|h|3|31|13 rue Couesnon|50170||16h|1gc
 Hôtel la Baie Royale|h|3|12|37 RUE DE LA LIBERATION|50170||16r|1ip
 Hôtel Restaurant Eugenie|h|2|9|59 RUE COUESNON|50170||16k|1h3
-Au Jardin Saint-Michel|h||||50170||16t|1ip
-B&B La Rive|mh|||Route de la Rive 7|50170||1mg|1nx
-Chez Marilyn|mh||||50170||1k2|1r5
-Entre Mont et Merveille|h||||50170||16o|1g0
-Gite Saint-Michel|h||||50170||16s|1h3
-Gites Thecel|mh|||Route de la Rive 19|50170||1n6|1nj
-Hôtel Le XIV|h|||Rue du Docteur Tizon 14|50170||16h|1hp
-Hôtel de France|h||||50170||169|1hv
-L'Orée du Mont|h||||50170||172|1g3
-L'Âme du Gourmand|h||||50170||169|1g9
-L'Étape du Mont|ah||||50170||17i|1gg
-La Bagatelle|h||||50170||16r|1ib
-La Tour Brette|h||||50170||16k|1g2
-Le Grenier du Jardin|h||||50170||16r|1ij
-Le Lithana|h||||50170||16v|1jd
-Le Victor Hugo|h|||Rue Couesnon|50170||16j|1hb
-Mont B&B|h||||50170||169|1gu
-Vent des Grèves|mh||||50170||1nq|1m0
-Villa Mons|mh||||50170||16u|1h0
-Étoile des Grèves|mh||||50170||1nu|1m1
+Au Jardin Saint-Michel|h||||50170||16t|1ip|o
+B&B La Rive|mh|||Route de la Rive 7|50170||1mg|1nx|o
+Chez Marilyn|mh||||50170||1k2|1r5|o
+Entre Mont et Merveille|h||||50170||16o|1g0|o
+Gite Saint-Michel|h||||50170||16s|1h3|o
+Gites Thecel|mh|||Route de la Rive 19|50170||1n6|1nj|o
+Hôtel Le XIV|h|||Rue du Docteur Tizon 14|50170||16h|1hp|o
+Hôtel de France|h||||50170||169|1hv|o
+L'Orée du Mont|h||||50170||172|1g3|o
+L'Âme du Gourmand|h||||50170||169|1g9|o
+L'Étape du Mont|ah||||50170||17i|1gg|o
+La Bagatelle|h||||50170||16r|1ib|o
+La Tour Brette|h||||50170||16k|1g2|o
+Le Grenier du Jardin|h||||50170||16r|1ij|o
+Le Lithana|h||||50170||16v|1jd|o
+Le Victor Hugo|h|||Rue Couesnon|50170||16j|1hb|o
+Mont B&B|h||||50170||169|1gu|o
+Vent des Grèves|mh||||50170||1nq|1m0|o
+Villa Mons|mh||||50170||16u|1h0|o
+Étoile des Grèves|mh||||50170||1nu|1m1|o
 Camping Haliotis|cp|3||Chemin des soupirs|50170||179|1fr|m
-Gîte de la Martinerie|ap||||50170||191|1sg|m
-Gîte du Mont Saint-Michel|ch||||50170||1dz|1eu|m
-La Villa Saint-Martin|ch||||50170||1dq|1g2|m
-Le Coin des Hirondelles|ch||||50170||1kc|1qr|m
-Le Relais de Moidrey|ch||||50170||1d3|1fu|m
-Maison d'hôtes (nom non renseigné)|mh|||Route de la Rive 29|50170||1nm|1n0|m
-Maison d'hôtes (nom non renseigné)|mh||||50170||19f|1ht|m
-Prieuré du Mont St Michel|ch|||Rue du Prieuré Ardevon 2|50170||1k5|1qq|m
+Gîte de la Martinerie|ap||||50170||191|1sg|mo
+Gîte du Mont Saint-Michel|ch||||50170||1dz|1eu|mo
+La Villa Saint-Martin|ch||||50170||1dq|1g2|mo
+Le Coin des Hirondelles|ch||||50170||1kc|1qr|mo
+Le Relais de Moidrey|ch||||50170||1d3|1fu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route de la Rive 29|50170||1nm|1n0|mo
+Maison d'hôtes (nom non renseigné)|mh||||50170||19f|1ht|mo
+Prieuré du Mont St Michel|ch|||Rue du Prieuré Ardevon 2|50170||1k5|1qq|mo

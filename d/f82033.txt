@@ -1,9 +1,9 @@
 @f82033|43.9|1.0|fr|Castelsarrasin
 Hôtel Marceillac|h|3|12|54 rue de l'égalité|82100||12o|u3
-Absolu|h||||82100||129|th
-Chambre d' Hôtes de Dantous sud|mh|||Chemin des Dantous 1126|82100||zg|17c
-Félix|h|2|||82100||1d7|r4
-Gîte La Camera Bianca|mh|||Rue de l'Amitié|82100||12l|tb
-Gîte l' Oliu de l' Oustalet|mh||||82100||1c5|12d
-Domaine de l'ile|ch|||Route de Saint-Aignan 1206|82100||102|pn|m
-La Maison du Verger|ch|||2980|82100||1g6|14t|m
+Absolu|h||||82100||129|th|o
+Chambre d' Hôtes de Dantous sud|mh|||Chemin des Dantous 1126|82100||zg|17c|o
+Félix|h|2|||82100||1d7|r4|o
+Gîte La Camera Bianca|mh|||Rue de l'Amitié|82100||12l|tb|o
+Gîte l' Oliu de l' Oustalet|mh||||82100||1c5|12d|o
+Domaine de l'ile|ch|||Route de Saint-Aignan 1206|82100||102|pn|mo
+La Maison du Verger|ch|||2980|82100||1g6|14t|mo

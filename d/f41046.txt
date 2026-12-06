@@ -1,8 +1,8 @@
 @f41046|47.5|1.8|fr|Chaumont-sur-Tharonne
 Center Parcs Domaine des Hauts de Bruyères|rt|3|744|Domaine des Hauts de Bruyères|41600||th|ty
-Château d'Épilly|mh||||41600||lp|172
-La Drelas|mh||||41600||ld|jz
-La Gentil'Hommière|mh|||Rue des Prés 5|41600||ta|ss
-Le Petit Clos|mh|||Rue de la Folie 6|41600||uh|ta
-Hôtel (nom non renseigné)|h||||41600||uo|t6|m
-Maison d'hôtes (nom non renseigné)|mh|||Rue d'Orléans 6|41600||v0|te|m
+Château d'Épilly|mh||||41600||lp|172|o
+La Drelas|mh||||41600||ld|jz|o
+La Gentil'Hommière|mh|||Rue des Prés 5|41600||ta|ss|o
+Le Petit Clos|mh|||Rue de la Folie 6|41600||uh|ta|o
+Hôtel (nom non renseigné)|h||||41600||uo|t6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rue d'Orléans 6|41600||v0|te|mo

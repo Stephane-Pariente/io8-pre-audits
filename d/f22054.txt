@@ -2,7 +2,7 @@
 Hotel de la Plage|h|4|27|21 boulevard de la Mer|22430||114|114
 Hôtel Beauséjour|h|3|16|21 rue de la Corniche|22430||zo|10e
 Hôtel la Table de Jeanne|h|3|12|60 RUE DU PORT|22430||11v|zq
-Ty Paumé|mh|||Rue Saint-Michel 41|22430||12c|1a6
+Ty Paumé|mh|||Rue Saint-Michel 41|22430||12c|1a6|o
 Camping Bellevue|cp|4||Route de la libération|22430||pc|tw|m
 Camping Saint-Michel|cp|2||137 Rue Saint-Michel|22430||14s|1cl|m
 Camping Yelloh! Village Saint Pabu Plage|cp|5||50 route des Banches|22430||y1|19w|m
@@ -13,6 +13,6 @@ Camping la Vallée|cp|3||12 Impasse du coteau de saint Pabu|22430||sx|ui|m
 Camping le Domaine de la Ville Rogon|cp|1||Rue de la ville rogon|22430||yp|11s|m
 Camping le Vieux Moulin|cp|4||14, rue des Moulins|22430||12g|17x|m
 Camping les Roches|cp|3||Rue Pierre Vergos|22430||||m
-Le Portuais|ch||||22430||13n|12g|m
+Le Portuais|ch||||22430||13n|12g|mo
 Village Vacances Roz Armor|vv|4||La fosse Eyrand|22430||14w|1a1|m
-Village vacances Cap France Roz Armor|ap|||Rue de la Fosse Eyrand 47|22430||163|18q|m
+Village vacances Cap France Roz Armor|ap|||Rue de la Fosse Eyrand 47|22430||163|18q|mo

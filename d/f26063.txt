@@ -1,11 +1,11 @@
 @f26063|44.1|5.1|fr|Buis-les-Baronnies
 Hôtel sous l'Olivier|h|3|36|170 Chemin du menon|26170||1ds|1ed
 Hôtel les Arcades le Lion d'Or|h|3|15|7 place du Marché|26170||1cr|1cp
-Gîte d'étape Le Soustet|mh||||26170||1co|1c8
+Gîte d'étape Le Soustet|mh||||26170||1co|1c8|o
 Camping l'Orée de Provence|cp|3||Domaine le Romegas|26170||1jg|1be|m
 Camping la Fontaine d'Annibal|cp|3||Quai de Louvèze|26170||1eq|1ee|m
 Camping le Jalinier|cp|2||187-95 Avenue Guillaume de Plaisians|26170||1cg|1dg|m
 Camping les Ephélides|cp|3||Avenue de Rieuchaud|26170||1c9|1cs|m
-Lou Pitchot Maximénet|ch||||26170||1fe|16u|m
+Lou Pitchot Maximénet|ch||||26170||1fe|16u|mo
 Village de Vacances la Fontaine d'Annibal|vv|3||Quai de l'Ouvèze|26170||1eq|1ee|m
 Village de Vacances le Cloître des Dominicains|vv|2||Rue de la Cour du Roi Dauphin|26170||1cx|1cb|m

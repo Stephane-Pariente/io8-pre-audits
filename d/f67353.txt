@@ -1,10 +1,10 @@
 @f67353|48.9|7.5|fr|Obersteinbach
 Hôtel Alsace Village|h|2|11|49 rue principale|67510||11z|1ex
-Petit Arnsbourg|h||1||67510||11s|1gp
-Anthon|h|||Rue Principale 40|67510||11u|1g4
-Au Wachtfels|h||||67510||122|1ex
-Gîte d'étape|mh||||67510||11p|1gb
-Gîte du Schlossberg|mh||||67510||11t|1fo
-La Ferme du Heubuhl|mh||||67510||11s|1h7
-La Grange|mh||||67510||124|1en
-Chalet du Liestal|ch||||67510||12i|1c0|m
+Petit Arnsbourg|h||1||67510||11s|1gp|o
+Anthon|h|||Rue Principale 40|67510||11u|1g4|o
+Au Wachtfels|h||||67510||122|1ex|o
+Gîte d'étape|mh||||67510||11p|1gb|o
+Gîte du Schlossberg|mh||||67510||11t|1fo|o
+La Ferme du Heubuhl|mh||||67510||11s|1h7|o
+La Grange|mh||||67510||124|1en|o
+Chalet du Liestal|ch||||67510||12i|1c0|mo

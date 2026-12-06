@@ -17,80 +17,80 @@ Résidence Chalet le Refuge la Rosière|rt|4|11|La Rosière|73700|||
 Résidence le Diamant des Cimes|rt|4|9|Lieu-dit Les chavonnes|73700|||
 Residence le Planica|rt|3|8|170 Impasse Hauts de Manessier|73700||zs|14m
 Hôtel les Zi Suites du Schatzi|h|2|6|1077 route du Col du Petit-St-Bernard|73700||zy|14w
-Chalet L'Aiglon|h||||73700||yw|164
-Chalet Matsuzaka|h|||399|73700||yw|183
-I.L.Y. Hotels|h|||227|73700||yn|18p
-Le Miravidi|h|||528|73700||yw|19q
-Le Relais du Petit St Bernard|h||||73700||zz|152
-L'Esquirol|ap||8|Impasse de Manessier 242|73700||zp|14h|m
-Aiguille Rouge A|ap|||Rue de l'Averne|73700||z7|18t|m
-Belleface|ap||||73700||yy|169|m
-CGH Résidences & Spas - Résidence Boutique Le Lodge Hemera|ap|||Rue de l’École 39|73700||za|15h|m
+Chalet L'Aiglon|h||||73700||yw|164|o
+Chalet Matsuzaka|h|||399|73700||yw|183|o
+I.L.Y. Hotels|h|||227|73700||yn|18p|o
+Le Miravidi|h|||528|73700||yw|19q|o
+Le Relais du Petit St Bernard|h||||73700||zz|152|o
+L'Esquirol|ap||8|Impasse de Manessier 242|73700||zp|14h|mo
+Aiguille Rouge A|ap|||Rue de l'Averne|73700||z7|18t|mo
+Belleface|ap||||73700||yy|169|mo
+CGH Résidences & Spas - Résidence Boutique Le Lodge Hemera|ap|||Rue de l’École 39|73700||za|15h|mo
 Camping la Forêt|cp|2||La Rosière|73700||||m
-Chalet (nom non renseigné)|ch||||73700||yc|16o|m
-Chalet (nom non renseigné)|ch||||73700||y8|16r|m
-Chalet Anastasia|ap|||554|73700||z0|18n|m
-Chalet Esther|ap||||73700||yr|19e|m
-Chalet Grivola|ap|||310|73700||yw|18b|m
-Chalet L'Ours de La Rosiere|ap|||266|73700||yk|18w|m
-Chalet Oliver|ap||||73700||z0|16g|m
-Chalet de La Rosiere A|ap|||Impasse de Manessier 54|73700||zi|153|m
-Chalet l'Ecrin|ap|||Impasse de Manessier 235|73700||zm|14g|m
-Chalets des Eucherts|ap||||73700||yo|19k|m
-Chez Robert|ch|||682|73700||z2|1a6|m
-Dent du Géant D|ap|||Rue de l'Averne|73700||z1|18g|m
-Edelweiss E|ap|||Rue de l'Averne|73700||z3|18c|m
-Flocon F|ap|||Rue de l'Averne|73700||z4|187|m
-Génépi G|ap|||Rue de l'Averne|73700||z0|18b|m
-Horizon 1850|ap||||73700||zb|15a|m
-Hélianthe H|ap|||Rue de l'Averne|73700||yz|185|m
-L'Androsace|ap|||465|73700||yz|15e|m
-L'Arnica|ap|||Impasse de Manessier 188|73700||zo|14o|m
-L'Ourson|ap|||202|73700||zt|14f|m
-La Chanousia|ap||||73700||yx|16f|m
-La Ferme d'Elisa|ap|||200|73700||zu|14i|m
-La Lauzière|ap|||114|73700||yi|18f|m
-La Louie Blanche|ap||||73700||z6|15p|m
-La Troïka|ap||||73700||z7|15c|m
-Le Belvédère|ap|||Impasse de Manessier 107|73700||zg|14x|m
-Le Braconier|ap|||203|73700||zr|14e|m
-Le Bugatti|ap|||350|73700||yo|196|m
-Le Chalet Les Marmottons|ap||||73700||zb|16k|m
-Le Clapey|ap||||73700||zj|158|m
-Le Crystal|ap|||171|73700||zp|14m|m
-Le Grand Paradis|ap||||73700||z5|15z|m
-Le Hameau des Mélèzes|ap|||152|73700||zk|14n|m
-Le Lodzé|ap|||Impasse de Manessier 246|73700||zp|14f|m
-Le Lyskamm|ap|||156|73700||zl|14i|m
-Le Montana|ap|||719|73700||z5|1a9|m
-Le Refuge|ap|||276|73700||yv|18h|m
-Le Transalpin|ap|||446|73700||ys|19h|m
-Le Val Rosiere|ap|||61|73700||zm|14v|m
-Le Valaisan|ap||||73700||ze|15w|m
-Les Airelles|ap||||73700||yx|15w|m
-Les Alpages du Soleil|ap|||86|73700||yw|15g|m
-Les Arbousiers|ap|||Impasse de Manessier 218|73700||zo|14l|m
-Les Arolles|ap|||169|73700||ym|18j|m
-Les Balcons Chalet 1|ap|||Rue de l'Averne|73700||yv|18q|m
-Les Balcons Chalets 5|ap|||Rue de l'Averne|73700||yw|18z|m
-Les Balcons de Tarentaise (A)|ap||||73700||z9|14x|m
-Les Barillons|ap|||129|73700||zp|14s|m
-Les Bouquetins|ap||||73700||zh|164|m
-Les Campanules|ch|||147|73700||yl|18g|m
-Les Charmettes|ap|||567|73700||z1|14y|m
-Les Chavonnes|ap||||73700||z4|15g|m
-Les Clarines|ap||||73700||yu|16l|m
-Les Comognes|ch|||857|73700||zi|14a|m
-Les Grandes Alpes|ap|||108|73700||zs|14v|m
-Les Granges de La Rosière|ap||||73700||z2|166|m
-Les Hameau de Barthelemy|ap|||367|73700||yq|184|m
-Les Hauts de La Rosiere|ap|||84|73700||zp|150|m
-Les Niverolles|ap||||73700||zj|14q|m
-Les Perdrix|ap|||330|73700||yv|189|m
-Les Sapins|ap||||73700||z0|16d|m
-Les Terrasses|ap|||Impasse de Manessier 23|73700||zc|153|m
-Les Vertes Années|ap||||73700||z8|15k|m
-Montvalezan B|ap|||Rue de l'Averne|73700||z7|18o|m
-Papillon|ap|||750|73700||z1|18r|m
-Roc Noir C|ap|||Rue de l'Averne|73700||z7|18j|m
+Chalet (nom non renseigné)|ch||||73700||yc|16o|mo
+Chalet (nom non renseigné)|ch||||73700||y8|16r|mo
+Chalet Anastasia|ap|||554|73700||z0|18n|mo
+Chalet Esther|ap||||73700||yr|19e|mo
+Chalet Grivola|ap|||310|73700||yw|18b|mo
+Chalet L'Ours de La Rosiere|ap|||266|73700||yk|18w|mo
+Chalet Oliver|ap||||73700||z0|16g|mo
+Chalet de La Rosiere A|ap|||Impasse de Manessier 54|73700||zi|153|mo
+Chalet l'Ecrin|ap|||Impasse de Manessier 235|73700||zm|14g|mo
+Chalets des Eucherts|ap||||73700||yo|19k|mo
+Chez Robert|ch|||682|73700||z2|1a6|mo
+Dent du Géant D|ap|||Rue de l'Averne|73700||z1|18g|mo
+Edelweiss E|ap|||Rue de l'Averne|73700||z3|18c|mo
+Flocon F|ap|||Rue de l'Averne|73700||z4|187|mo
+Génépi G|ap|||Rue de l'Averne|73700||z0|18b|mo
+Horizon 1850|ap||||73700||zb|15a|mo
+Hélianthe H|ap|||Rue de l'Averne|73700||yz|185|mo
+L'Androsace|ap|||465|73700||yz|15e|mo
+L'Arnica|ap|||Impasse de Manessier 188|73700||zo|14o|mo
+L'Ourson|ap|||202|73700||zt|14f|mo
+La Chanousia|ap||||73700||yx|16f|mo
+La Ferme d'Elisa|ap|||200|73700||zu|14i|mo
+La Lauzière|ap|||114|73700||yi|18f|mo
+La Louie Blanche|ap||||73700||z6|15p|mo
+La Troïka|ap||||73700||z7|15c|mo
+Le Belvédère|ap|||Impasse de Manessier 107|73700||zg|14x|mo
+Le Braconier|ap|||203|73700||zr|14e|mo
+Le Bugatti|ap|||350|73700||yo|196|mo
+Le Chalet Les Marmottons|ap||||73700||zb|16k|mo
+Le Clapey|ap||||73700||zj|158|mo
+Le Crystal|ap|||171|73700||zp|14m|mo
+Le Grand Paradis|ap||||73700||z5|15z|mo
+Le Hameau des Mélèzes|ap|||152|73700||zk|14n|mo
+Le Lodzé|ap|||Impasse de Manessier 246|73700||zp|14f|mo
+Le Lyskamm|ap|||156|73700||zl|14i|mo
+Le Montana|ap|||719|73700||z5|1a9|mo
+Le Refuge|ap|||276|73700||yv|18h|mo
+Le Transalpin|ap|||446|73700||ys|19h|mo
+Le Val Rosiere|ap|||61|73700||zm|14v|mo
+Le Valaisan|ap||||73700||ze|15w|mo
+Les Airelles|ap||||73700||yx|15w|mo
+Les Alpages du Soleil|ap|||86|73700||yw|15g|mo
+Les Arbousiers|ap|||Impasse de Manessier 218|73700||zo|14l|mo
+Les Arolles|ap|||169|73700||ym|18j|mo
+Les Balcons Chalet 1|ap|||Rue de l'Averne|73700||yv|18q|mo
+Les Balcons Chalets 5|ap|||Rue de l'Averne|73700||yw|18z|mo
+Les Balcons de Tarentaise (A)|ap||||73700||z9|14x|mo
+Les Barillons|ap|||129|73700||zp|14s|mo
+Les Bouquetins|ap||||73700||zh|164|mo
+Les Campanules|ch|||147|73700||yl|18g|mo
+Les Charmettes|ap|||567|73700||z1|14y|mo
+Les Chavonnes|ap||||73700||z4|15g|mo
+Les Clarines|ap||||73700||yu|16l|mo
+Les Comognes|ch|||857|73700||zi|14a|mo
+Les Grandes Alpes|ap|||108|73700||zs|14v|mo
+Les Granges de La Rosière|ap||||73700||z2|166|mo
+Les Hameau de Barthelemy|ap|||367|73700||yq|184|mo
+Les Hauts de La Rosiere|ap|||84|73700||zp|150|mo
+Les Niverolles|ap||||73700||zj|14q|mo
+Les Perdrix|ap|||330|73700||yv|189|mo
+Les Sapins|ap||||73700||z0|16d|mo
+Les Terrasses|ap|||Impasse de Manessier 23|73700||zc|153|mo
+Les Vertes Années|ap||||73700||z8|15k|mo
+Montvalezan B|ap|||Rue de l'Averne|73700||z7|18o|mo
+Papillon|ap|||750|73700||z1|18r|mo
+Roc Noir C|ap|||Rue de l'Averne|73700||z7|18j|mo
 Village de Vacances Club Med la Rosière|vv|4||1400 route du Golf|73700||zz|17c|m

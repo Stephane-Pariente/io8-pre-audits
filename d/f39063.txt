@@ -1,10 +1,10 @@
 @f39063|46.5|5.7|fr|Bonlieu
 Hôtel les Alpages|h|3|8|1 Chemin de la Madone|39130||ru|183
-Au moulin des Fées|mh||5||39130||v2|1er
-La Poutre|h|||Grande Rue 25|39130||rx|170
+Au moulin des Fées|mh||5||39130||v2|1er|o
+La Poutre|h|||Grande Rue 25|39130||rx|170|o
 Camping de l'Abbaye|cp|3||2 route du lac|39130||qr|1bg|m
-Chalet (nom non renseigné)|ch||||39130||sf|16u|m
-Le Basivier|ch|||Chemin du Pré Basivier 1|39130||sa|16r|m
-Le Cabanon|ch|||Chemin du Pré Basivier 5|39130||si|16v|m
-Le Hérisson|ch|||Chemin du Pré Basivier|39130||sc|16r|m
-Le Lison|ch|||Chemin du Pré Basivier|39130||sg|16v|m
+Chalet (nom non renseigné)|ch||||39130||sf|16u|mo
+Le Basivier|ch|||Chemin du Pré Basivier 1|39130||sa|16r|mo
+Le Cabanon|ch|||Chemin du Pré Basivier 5|39130||si|16v|mo
+Le Hérisson|ch|||Chemin du Pré Basivier|39130||sc|16r|mo
+Le Lison|ch|||Chemin du Pré Basivier|39130||sg|16v|mo

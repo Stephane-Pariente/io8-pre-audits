@@ -10,94 +10,94 @@ Hôtel Bellevue|h|3|15|125 route du front de neige|74260||17z|1b4
 Résidence Chalet le Sabaudia|rt|4|12|440 route du front de neige|74260||17a|1ad
 Chalet Hôtel Aiguille Blanche|h|2|9|90 route de carry|74260||184|1bh
 Hôtel le Flocon d’Argent|h|3|9|4070 route des Chavannes|74260||15w|1g8
-Chalet-Hôtel Régina|h|2|30|Rue du Centre 534|74260||17t|1af
-Centre de Vacances Chalet Yaka|ah||14|Rue de la Forge 175|74260||181|1a6
-Chalet Saint-Martin|mh|||Route des Chavannes 1849|74260||18w|1e2
-Chez la Fine|mh|||Chemin au Daude 119|74260||152|16m
-Christiania|h|4||Route du Front de Neige 407|74260||17e|1ai
-Ferme des Rouzalets|mh|3|||74260||1ak|1bo
-La Fruitière des Perrières|h||||74260||156|171
-La Seigneurie|mh|||Route des Chavannes 184|74260||185|1c1
-Le Chinfrey|h|2|||74260||15h|17b
-Le Grand Chamois|ah||||74260||149|15u
-Le Petit Chamois|ah||||74260||146|15l
-Le vert Grillon|ah|||Chemin de la Combe 423|74260||14o|141
-Les Crettets|ah||||74260||193|1ak
-Les Plantagenêts|ah|||Route du Bouchet 1456|74260||17g|17d
-Berio|ch||5||74260||17m|19c|m
-Le Char|ch||5|Route des Platons 915|74260||166|140|m
-Alaska|ch||4|Route du Rocher 240|74260||17n|197|m
-Kavakia|ch||4|Route des Chavannes 1636|74260||18t|1ds|m
-Neko|ch||4|Route du Rocher 242|74260||17q|19a|m
-Le Grenier|ap||3||74260||17d|18v|m
-Maroussia C2|ap||3||74260||15l|1a4|m
-Les Vorosses|ch||2|Route des Metrallins 1115|74260||19x|1b6|m
-Bouquetin|ap||1||74260||19i|1bw|m
-Grizzly - Appartement 8|ap||1||74260||17g|1c0|m
-Mouflon|ap||1||74260||19i|1bx|m
-Tétras|ap||1||74260||19i|1bw|m
-Adelphine|ch|||Route de la Turche 338|74260||16f|1af|m
-Altitude Lodge|ch||||74260||15w|1g9|m
-Appartement touristique (nom non renseigné)|ap|||Route du Rocher 12|74260||17x|1a2|m
-Baquera|ch|||Route des Granges 198|74260||16k|182|m
-Beau Séjour|ap|||Route des Grandes Alpes 2258|74260||17z|1aj|m
-Blanchot|ap||||74260||19i|1bw|m
+Chalet-Hôtel Régina|h|2|30|Rue du Centre 534|74260||17t|1af|o
+Centre de Vacances Chalet Yaka|ah||14|Rue de la Forge 175|74260||181|1a6|o
+Chalet Saint-Martin|mh|||Route des Chavannes 1849|74260||18w|1e2|o
+Chez la Fine|mh|||Chemin au Daude 119|74260||152|16m|o
+Christiania|h|4||Route du Front de Neige 407|74260||17e|1ai|o
+Ferme des Rouzalets|mh|3|||74260||1ak|1bo|o
+La Fruitière des Perrières|h||||74260||156|171|o
+La Seigneurie|mh|||Route des Chavannes 184|74260||185|1c1|o
+Le Chinfrey|h|2|||74260||15h|17b|o
+Le Grand Chamois|ah||||74260||149|15u|o
+Le Petit Chamois|ah||||74260||146|15l|o
+Le vert Grillon|ah|||Chemin de la Combe 423|74260||14o|141|o
+Les Crettets|ah||||74260||193|1ak|o
+Les Plantagenêts|ah|||Route du Bouchet 1456|74260||17g|17d|o
+Berio|ch||5||74260||17m|19c|mo
+Le Char|ch||5|Route des Platons 915|74260||166|140|mo
+Alaska|ch||4|Route du Rocher 240|74260||17n|197|mo
+Kavakia|ch||4|Route des Chavannes 1636|74260||18t|1ds|mo
+Neko|ch||4|Route du Rocher 242|74260||17q|19a|mo
+Le Grenier|ap||3||74260||17d|18v|mo
+Maroussia C2|ap||3||74260||15l|1a4|mo
+Les Vorosses|ch||2|Route des Metrallins 1115|74260||19x|1b6|mo
+Bouquetin|ap||1||74260||19i|1bw|mo
+Grizzly - Appartement 8|ap||1||74260||17g|1c0|mo
+Mouflon|ap||1||74260||19i|1bx|mo
+Tétras|ap||1||74260||19i|1bw|mo
+Adelphine|ch|||Route de la Turche 338|74260||16f|1af|mo
+Altitude Lodge|ch||||74260||15w|1g9|mo
+Appartement touristique (nom non renseigné)|ap|||Route du Rocher 12|74260||17x|1a2|mo
+Baquera|ch|||Route des Granges 198|74260||16k|182|mo
+Beau Séjour|ap|||Route des Grandes Alpes 2258|74260||17z|1aj|mo
+Blanchot|ap||||74260||19i|1bw|mo
 Camping le Frêne|cp|3||695 route des platons|74260||15n|137|m
-Casa di Più|ch||||74260||18i|1a2|m
-Chalet (nom non renseigné)|ch|||Route des Platons 268|74260||162|154|m
-Chalet (nom non renseigné)|ch|||Route des Chavannes 645|74260||188|1ch|m
-Chalet (nom non renseigné)|ch|||Route du Rocher 747|74260||16r|17z|m
-Chalet Fitz Roy|ch|||Route des Metrallins 163|74260||18a|1ab|m
-Chalet Julienne|ch|||Chemin de Nabor 95|74260||194|1ec|m
-Chalet Les Quatre Frères|ch|||Route de la Turche 1071|74260||157|19k|m
-Chalet Louis|ch||||74260||18l|1ed|m
-Chalet Marjorie|ch|||Rue du Marais 71|74260||17h|19s|m
-Chalet Nou Nou|ch|||Route des Chavannes 1996|74260||18b|1ef|m
-Chalet de l'Atray|ch|||Route des Chavannes 1921|74260||18r|1e7|m
-Chardon|ch|||Route du Lac 609|74260||16a|1b2|m
-Duc de Savoie|ch|||Route des Chavannes 533|74260||185|1c7|m
-Eleanor Louise|ch|||Chemin du Chasselas 2 57|74260||18p|1dh|m
-Fleur des Alpes|ap|3||Route des Granges 443|74260||164|17f|m
-Hastings|ch|||Route des Chavannes 1771|74260||190|1e8|m
-Joux Verte|ch|||Chemin des Lanchettes 57|74260||184|1dv|m
-Kinabalu|ap|||Route des Metrallins 71|74260||18f|1ap|m
-Kouzya|ch|||Route de la Turche 393|74260||169|1ak|m
-L'Alpenrose|ch|||Route des Grandes Alpes 2077|74260||17n|19s|m
-L'Eau Vive|ap|||Route du Rocher 15|74260||17x|19u|m
-L'Orée du Bois|ap|||Route de la Turche 627|74260||15t|1an|m
-La Cachette|ch|||Route des Chavannes 416|74260||186|1c4|m
-La Combe aux Dames|ch|||Route des Chavannes 537|74260||18b|1ce|m
-La Cordée|ap|||Rue du Centre 755|74260||17a|1a1|m
-La Penote|ch|||Route des Metrallins 1248|74260||1a6|1bi|m
-La Rocaille|ap|||Route du Front de Neige 683|74260||16x|19q|m
-La Rose des Vents|ch|||Route des Chavannes 1576|74260||18q|1dq|m
-La Roseraie|ch|||Chemin des Lanchettes 131|74260||189|1dz|m
-La Villaz|ch|||Route du Bouchet 856|74260||170|17c|m
-Le Champ de la Lune|ch|||Route des Chavannes 1883|74260||18w|1e8|m
-Le Chardon|ch|||Route des Chavannes 702|74260||18a|1cq|m
-Le Clos Bernard|ap|||Chemin des Clos 70|74260||16p|192|m
-Le Clos Savoyard|ap|||Rue du Centre 1012|74260||172|196|m
-Le Saubaudia|ap|||Route du Front de Neige 440|74260||17d|1a9|m
-Le Victoria n°2|ap||||74260||174|19p|m
-Le Vieux Savoyard|ch|||Route des Chavannes 2208|74260||189|1eq|m
-Les Carres|ch|||Route des Chavannes 1538|74260||18k|1dq|m
-Les Marais|ap|||Route des Grandes Alpes 2115|74260||17o|19w|m
-Les Mûres|ch|||Route des Chavannes 1252|74260||182|1de|m
-Les Nesors|ap|||Chemin des Cornuts d'en Bas 224|74260||14u|154|m
-Les Nivéoles|ap|||Route des Grandes Alpes 2481|74260||18d|1aq|m
-Lunar|ch|||Route du Lac 615|74260||16g|1b4|m
-Lé Lapye|ch|||Route des Chavannes 1634|74260||18u|1dt|m
-Manhana|ch|||Route des Chavannes 1536|74260||18i|1dt|m
-Marmotte|ap||||74260||19i|1bw|m
-Mirage|ch|||Route des Chavannes 389|74260||187|1c9|m
-Nevada|ap||||74260||186|1au|m
-Panda|ch|||Chemin de Nabor 151|74260||199|1ed|m
-Passa-Franc|ap|||Route de la Turche 790|74260||15s|19q|m
-Plan Fert|ch|||Route des Chavannes 1369|74260||18a|1dn|m
-Samas|ch|||Chemin du Chasselas 2 53|74260||18o|1dg|m
-Samastra|ch||||74260||16v|14b|m
-Teleporte|ap|||Chemin des Clos 156|74260||16o|18u|m
-Uxello|ch|||Route des Chavannes 1885|74260||18u|1e8|m
-Val d'Or|ap|||Impasse de la Grange Neuve 42|74260||16z|1ak|m
-Virolet|ch|||Route des Grandes Alpes 1600|74260||16l|18m|m
-Wapiti|ch|||Route des Chavannes 1430|74260||18e|1dq|m
+Casa di Più|ch||||74260||18i|1a2|mo
+Chalet (nom non renseigné)|ch|||Route des Platons 268|74260||162|154|mo
+Chalet (nom non renseigné)|ch|||Route des Chavannes 645|74260||188|1ch|mo
+Chalet (nom non renseigné)|ch|||Route du Rocher 747|74260||16r|17z|mo
+Chalet Fitz Roy|ch|||Route des Metrallins 163|74260||18a|1ab|mo
+Chalet Julienne|ch|||Chemin de Nabor 95|74260||194|1ec|mo
+Chalet Les Quatre Frères|ch|||Route de la Turche 1071|74260||157|19k|mo
+Chalet Louis|ch||||74260||18l|1ed|mo
+Chalet Marjorie|ch|||Rue du Marais 71|74260||17h|19s|mo
+Chalet Nou Nou|ch|||Route des Chavannes 1996|74260||18b|1ef|mo
+Chalet de l'Atray|ch|||Route des Chavannes 1921|74260||18r|1e7|mo
+Chardon|ch|||Route du Lac 609|74260||16a|1b2|mo
+Duc de Savoie|ch|||Route des Chavannes 533|74260||185|1c7|mo
+Eleanor Louise|ch|||Chemin du Chasselas 2 57|74260||18p|1dh|mo
+Fleur des Alpes|ap|3||Route des Granges 443|74260||164|17f|mo
+Hastings|ch|||Route des Chavannes 1771|74260||190|1e8|mo
+Joux Verte|ch|||Chemin des Lanchettes 57|74260||184|1dv|mo
+Kinabalu|ap|||Route des Metrallins 71|74260||18f|1ap|mo
+Kouzya|ch|||Route de la Turche 393|74260||169|1ak|mo
+L'Alpenrose|ch|||Route des Grandes Alpes 2077|74260||17n|19s|mo
+L'Eau Vive|ap|||Route du Rocher 15|74260||17x|19u|mo
+L'Orée du Bois|ap|||Route de la Turche 627|74260||15t|1an|mo
+La Cachette|ch|||Route des Chavannes 416|74260||186|1c4|mo
+La Combe aux Dames|ch|||Route des Chavannes 537|74260||18b|1ce|mo
+La Cordée|ap|||Rue du Centre 755|74260||17a|1a1|mo
+La Penote|ch|||Route des Metrallins 1248|74260||1a6|1bi|mo
+La Rocaille|ap|||Route du Front de Neige 683|74260||16x|19q|mo
+La Rose des Vents|ch|||Route des Chavannes 1576|74260||18q|1dq|mo
+La Roseraie|ch|||Chemin des Lanchettes 131|74260||189|1dz|mo
+La Villaz|ch|||Route du Bouchet 856|74260||170|17c|mo
+Le Champ de la Lune|ch|||Route des Chavannes 1883|74260||18w|1e8|mo
+Le Chardon|ch|||Route des Chavannes 702|74260||18a|1cq|mo
+Le Clos Bernard|ap|||Chemin des Clos 70|74260||16p|192|mo
+Le Clos Savoyard|ap|||Rue du Centre 1012|74260||172|196|mo
+Le Saubaudia|ap|||Route du Front de Neige 440|74260||17d|1a9|mo
+Le Victoria n°2|ap||||74260||174|19p|mo
+Le Vieux Savoyard|ch|||Route des Chavannes 2208|74260||189|1eq|mo
+Les Carres|ch|||Route des Chavannes 1538|74260||18k|1dq|mo
+Les Marais|ap|||Route des Grandes Alpes 2115|74260||17o|19w|mo
+Les Mûres|ch|||Route des Chavannes 1252|74260||182|1de|mo
+Les Nesors|ap|||Chemin des Cornuts d'en Bas 224|74260||14u|154|mo
+Les Nivéoles|ap|||Route des Grandes Alpes 2481|74260||18d|1aq|mo
+Lunar|ch|||Route du Lac 615|74260||16g|1b4|mo
+Lé Lapye|ch|||Route des Chavannes 1634|74260||18u|1dt|mo
+Manhana|ch|||Route des Chavannes 1536|74260||18i|1dt|mo
+Marmotte|ap||||74260||19i|1bw|mo
+Mirage|ch|||Route des Chavannes 389|74260||187|1c9|mo
+Nevada|ap||||74260||186|1au|mo
+Panda|ch|||Chemin de Nabor 151|74260||199|1ed|mo
+Passa-Franc|ap|||Route de la Turche 790|74260||15s|19q|mo
+Plan Fert|ch|||Route des Chavannes 1369|74260||18a|1dn|mo
+Samas|ch|||Chemin du Chasselas 2 53|74260||18o|1dg|mo
+Samastra|ch||||74260||16v|14b|mo
+Teleporte|ap|||Chemin des Clos 156|74260||16o|18u|mo
+Uxello|ch|||Route des Chavannes 1885|74260||18u|1e8|mo
+Val d'Or|ap|||Impasse de la Grange Neuve 42|74260||16z|1ak|mo
+Virolet|ch|||Route des Grandes Alpes 1600|74260||16l|18m|mo
+Wapiti|ch|||Route des Chavannes 1430|74260||18e|1dq|mo

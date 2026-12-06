@@ -12,13 +12,13 @@ Hôtel Bellevue|h|2|18|Boulevard Sainte Barbe|29680||yn|zk
 Hôtel Chez Janie|h|3|15|5 rue Gambetta|29680||yt|wf
 Hôtel le Temps de Vivre|h|4|15|19 place Lacaze Duthiers|29680||za|vp
 Hôtel les Chardons Bleus|h|2|10|4 rue Amiral Réveillère|29680||z4|vz
-Gîte les Capucins|mh||||29680||xb|w6
-Hôtel "Le Gulf Stream"|h|||Rue de la Marquise de Kergariou 400|29680||x6|ug
-Hôtel du Centre|h||||29680||yt|wh
-La Brise|mh|||Rue Albert de Mun 57|29680||y4|vg
-Le Talabardon|h|||Place Lacaze Duthiers 27|29680||z7|vw
-Location saisonnière|mh||||29680||yg|vf
-Pension de famille de Kerioual|h|||Route du Laber|29680||ud|qh
-Thalasso & Spa|h|||Rue Victor Hugo|29680||y7|u2
+Gîte les Capucins|mh||||29680||xb|w6|o
+Hôtel "Le Gulf Stream"|h|||Rue de la Marquise de Kergariou 400|29680||x6|ug|o
+Hôtel du Centre|h||||29680||yt|wh|o
+La Brise|mh|||Rue Albert de Mun 57|29680||y4|vg|o
+Le Talabardon|h|||Place Lacaze Duthiers 27|29680||z7|vw|o
+Location saisonnière|mh||||29680||yg|vf|o
+Pension de famille de Kerioual|h|||Route du Laber|29680||ud|qh|o
+Thalasso & Spa|h|||Rue Victor Hugo|29680||y7|u2|o
 Camping Seasonova la Pointe de Roscoff|cp|3||Allée des chênes verts|29680||vt|pj|m
-Gîte de M. et Me Lirin|ch|||Rue de Créac'h Elies 161|29680||tn|wo|m
+Gîte de M. et Me Lirin|ch|||Rue de Créac'h Elies 161|29680||tn|wo|mo

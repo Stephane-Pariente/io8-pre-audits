@@ -1,10 +1,10 @@
 @f07115|44.3|4.2|fr|Labeaume
 Hôtel la Garenne|h|3|10|Place du Jumelage|07120||158|tn
-La Bambouseraie|mh||||07120||17b|10q
-Lou Quinsou|ah||||07120||17m|y3
+La Bambouseraie|mh||||07120||17b|10q|o
+Lou Quinsou|ah||||07120||17m|y3|o
 Camping de Peyroche|cp|3||179 CHEMIN DE FLOJAS|07120||15j|10n|m
 Camping la Plage de Peyroche|cp|1||197 chemin du Flojas, quartier Peyroche|07120||15j|10l|m
 Camping la Savane|cp|1||696 Chemin du Flojas|07120||14z|116|m
-La Plaine-itude|ch||||07120||1a6|t3|m
-Maison d'hôtes (nom non renseigné)|mh|4|||07120||188|y9|m
+La Plaine-itude|ch||||07120||1a6|t3|mo
+Maison d'hôtes (nom non renseigné)|mh|4|||07120||188|y9|mo
 Village de Vacances la Buissière|vv|3||2786 ROUTE DE LABEAUME|07120||175|100|m

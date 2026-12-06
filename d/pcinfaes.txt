@@ -14,7 +14,7 @@ Casa de Santa Bárbara (Cinfães)|ag||6|Rua Conselheiro Martins de Carvalho nº 
 Cerrado dos Outeirinhos|cc||6|Rua Major Monteiro Leite, n.º 64/66|4690-031|Cinfães|1co|2cg
 Quinta Alto do Rio|ag||6|Rua da Soalheira - Lugar de Souto do Rio|4690-902|Cinfães|1gh|2fv
 Quinta do Aido|cc||6|RUA DE PASSOS, 107|4690-649|Souselo|1av|19x
-A Padaria Farmhouse|h||5|Rua de São Cristóvão 2429|4690-538||1df|23q
+A Padaria Farmhouse|h||5|Rua de São Cristóvão 2429|4690-538||1df|23q|o
 Casa Rural da Costeira|cc||5|Calçada de Medados, 158|4690-055|Cinfães|1ep|2bv
 Douro Country House|ag||5|Quinta da Bouça, Rua do Souto do Rio, nº 2973|4690-870|Cinfães|1hd|2eq
 Douro Green|cc||5|Lugar da Castanheira|4690-649|Souselo|1db|1a6
@@ -30,12 +30,12 @@ Cenários D'Alvorada|ag||3|Quinta da Ilha, Caminho da Ilha,119  Valbom|4690-584|
 Quinta da Azenha|ag||3|Rua da Alagoa Nº 305 S. Marinha Nespereira Cinfães|4690-388|Nespereira|rt|1ts
 Quinta do Lodao|cc||3|Rua Lodao 942|4690-120|Espadanedo|1h8|1lm
 Casa de Campo de Enxidrô|cc||2|Lugar de Vila de Muros nº30, Vila de Muros|4690-767|Tendais|150|2lj
-A.S. Social de Nespereira|mh||||||tl|1nk
-Convento de Alpendurada|h||||||1eg|19x
-Pensão Varandas|h||||||1cf|2cz
-Quinta do Cadafaz|mh||||||r3|1qm
-Quinta da Ribeirinha - Douro River|ap||8|Rua do Lavadouro 1700|4625-237||1io|27p|m
-Casa de Ferreira|ch||||||1b6|23v|m
+A.S. Social de Nespereira|mh||||||tl|1nk|o
+Convento de Alpendurada|h||||||1eg|19x|o
+Pensão Varandas|h||||||1cf|2cz|o
+Quinta do Cadafaz|mh||||||r3|1qm|o
+Quinta da Ribeirinha - Douro River|ap||8|Rua do Lavadouro 1700|4625-237||1io|27p|mo
+Casa de Ferreira|ch||||||1b6|23v|mo
 Estradas Do Douro II|cp|||RUA DE TAROUQUELA Nº3380|4690-722|Tarouquela|1d8|1kt|m
-Ecocentro de Cinfães|ap||||||1fn|2ac|m
+Ecocentro de Cinfães|ap||||||1fn|2ac|mo
 Parque de Campismo de Mourilhe|cp|3||Lugar de Mourilhe|4690-550|São Cristóvão De Nogueira|1fi|25a|m

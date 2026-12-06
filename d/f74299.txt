@@ -1,7 +1,7 @@
 @f74299|45.7|6.0|fr|Veyrier-du-Lac
 Hôtel Villa Riva|h|2|31|12 rue de la tournette|74290||1ei|1dk
 Hôtel la Maison Bleue|h|5|11|13 vieille route des Pensières|74290||1gi|1bv
-Yoann Conte|h|5|11|Vieille Route des Pensières 13|74290||1gh|1bt
-Hôtel Le Mont Baron|h||||74290||1f4|1db
-Hôtel Restaurant La villa du lac|h|||Rue de la Tournette 12|74290||1eg|1do
-La Veyrolaine|mh||||74290||1aw|1f5
+Yoann Conte|h|5|11|Vieille Route des Pensières 13|74290||1gh|1bt|o
+Hôtel Le Mont Baron|h||||74290||1f4|1db|o
+Hôtel Restaurant La villa du lac|h|||Rue de la Tournette 12|74290||1eg|1do|o
+La Veyrolaine|mh||||74290||1aw|1f5|o

@@ -14,16 +14,16 @@ Hôtel les Galets|h|3|16|Promenade Vincetti|20217||1ft|1mg
 Residence Catalina|rt|4|14|Route de la Cathédrale|20217||1dx|1l8
 Hôtel Restaurant de l'Europe|h|2|12|1 PLACE DES PORTES|20217||1e4|1jz
 Résidence Saint Jean|rt|5|9|260 promenade dominique vincetti|20217||1fr|1mb
-Adonis Saint Florent|h||||20217||1c2|1lq
-Madame Mere|h||||20217||1eq|1l7
-Résidence San Roccu|h||||20217||1e6|1jz
-Sole e Mare|h||||20217||1g2|1n3
-U Liamone|h||||20217||1gf|1nv
-Villa|mh||||20217||1ge|1pc
-Villa Serena|mh|||Lot Fromentica 3|20217||1ao|1fv
-Acqua e terra|ch||||20217||1ee|1lz|m
+Adonis Saint Florent|h||||20217||1c2|1lq|o
+Madame Mere|h||||20217||1eq|1l7|o
+Résidence San Roccu|h||||20217||1e6|1jz|o
+Sole e Mare|h||||20217||1g2|1n3|o
+U Liamone|h||||20217||1gf|1nv|o
+Villa|mh||||20217||1ge|1pc|o
+Villa Serena|mh|||Lot Fromentica 3|20217||1ao|1fv|o
+Acqua e terra|ch||||20217||1ee|1lz|mo
 Camping Acqua-Dolce|cp|2||Route de la Roya|20217||1ce|1hb|m
 Camping Kalliste|cp|4||Route des plages|20217||1b2|1fw|m
 Camping U Pezzo|cp|2||Route de la Roya|20217||1ce|1hb|m
 Camping d'Olzo|cp|3||Lieu-dit Strutta|20217||||m
-Motel (nom non renseigné)|mo||||20217||1e8|1jr|m
+Motel (nom non renseigné)|mo||||20217||1e8|1jr|mo

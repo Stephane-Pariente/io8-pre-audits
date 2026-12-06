@@ -1,6 +1,6 @@
 @f45084|47.8|2.2|fr|Châtenoy
-Le Perchoir|ah||||45260||tc|1ll
-Maison forestière de Chenailles|mh|||Route de Saint-Martin d'Abbat|45260||u2|1h6
-Appartement touristique (nom non renseigné)|ap||||45260||x1|1ir|m
-Appartement touristique (nom non renseigné)|ap||||45260||wv|1ip|m
+Le Perchoir|ah||||45260||tc|1ll|o
+Maison forestière de Chenailles|mh|||Route de Saint-Martin d'Abbat|45260||u2|1h6|o
+Appartement touristique (nom non renseigné)|ap||||45260||x1|1ir|mo
+Appartement touristique (nom non renseigné)|ap||||45260||wv|1ip|mo
 Camping Val de Vie|cp|1||71 route de Sully|45260||t9|1hl|m

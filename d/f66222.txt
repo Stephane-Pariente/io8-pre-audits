@@ -1,12 +1,12 @@
 @f66222|42.4|2.2|fr|Vernet-les-Bains
 Hôtel du Portugal|h|3|60|Allée du parc|66820||143|1gn
 Hôtel les Sources|h|2|48|Allée du parc|66820||143|1gn
-Chambre D'Hôtes Les 2 Lions|h||||66820||151|1g6
-Hôtel Le Mas Fleuri|h||||66820||15p|1fl
-La Grange fleurie|mh||||66820||15q|1iu
-La Perle des Montagnes|mh|||4 Rue Mozart, , 66820 Vernet-les-Bains|66820||15l|1eu
-Princess|h||||66820||14t|1ge
-Résidence de Tourisme "Balcons du Canigou"|h||||66820||16r|1gg
+Chambre D'Hôtes Les 2 Lions|h||||66820||151|1g6|o
+Hôtel Le Mas Fleuri|h||||66820||15p|1fl|o
+La Grange fleurie|mh||||66820||15q|1iu|o
+La Perle des Montagnes|mh|||4 Rue Mozart, , 66820 Vernet-les-Bains|66820||15l|1eu|o
+Princess|h||||66820||14t|1ge|o
+Résidence de Tourisme "Balcons du Canigou"|h||||66820||16r|1gg|o
 Camping Del Bosc|cp|4||72 boulevard Clémenceau|66820||176|1fw|m
 Camping l'Eau Vive|cp|3||Avenue Saint Saturnin|66820||15v|1ea|m
 Camping les Cerisiers|cp|2||4 chemin de la Pena|66820||141|1fd|m

@@ -6,11 +6,11 @@ Hôtel Best Western Plus|h|4|60|9 allée Raymond Poincaré|57100||17i|19k
 Hôtel Mercure Thionville Centre|h|4|53|2 rue Georges Ditsch|57100||17p|1ao
 Hôtel du Parc|h|3|41|10 place de la République|57100||171|195
 Hôtel des Oliviers|h|2|26|1 rue du Four Banal|57100||17u|1a1
-Premiere Classe|h|2|122|Rue des Frères 29|57100||15b|171
-Hôtel Domaine de Volkrange|h|3|42|Rue du Donjon 50|57100||18g|os
-Auberge de jeunesse de Thionville|ah|||Place de la Gare 3|57100||175|1b3
-Best Western "Concorde"|h|3||Place du Luxembourg 6|57100||187|1b3
-Chalet Virginie Ritter|ah||||57100||1fg|io
-Fasthôtel|h|||Boucle du Val Marie|57100||185|11f
-Hôtel Foch|h|||Boulevard Foch 69|57100||18g|19g
-Tulip Inn Résidence|h||||57100||159|170
+Premiere Classe|h|2|122|Rue des Frères 29|57100||15b|171|o
+Hôtel Domaine de Volkrange|h|3|42|Rue du Donjon 50|57100||18g|os|o
+Auberge de jeunesse de Thionville|ah|||Place de la Gare 3|57100||175|1b3|o
+Best Western "Concorde"|h|3||Place du Luxembourg 6|57100||187|1b3|o
+Chalet Virginie Ritter|ah||||57100||1fg|io|o
+Fasthôtel|h|||Boucle du Val Marie|57100||185|11f|o
+Hôtel Foch|h|||Boulevard Foch 69|57100||18g|19g|o
+Tulip Inn Résidence|h||||57100||159|170|o

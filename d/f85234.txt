@@ -6,18 +6,18 @@ Hôtel la Cote Oceane|h|2|29|32 rue neuve|85160||1g0|zd
 Hôtel Restaurant l'Espadon|h|3|27|8 avenue de la Forêt|85160||1ex|112
 Hôtel Casita Del Mar|h|3|12|13 rue Pouvreau|85160||1ga|11c
 Hôtel l'Atlantique|h|2|7|42 place de la paix|85160||1gz|12a
-Villa Mignon|mh||3|Rue des Sports 9|86516||1fy|yw
-Auberge BonBeauJoli|ah||||85160||1nd|1bv
-Babord & Tribord|h|2||32|85160||1fz|ze
-La Pinède|h|1|||85160||1fx|19o
-Le Calypso|h|||20|85160||1de|14v
-Le Montois|h|2||79|85160||1hw|11k
-Le Narval|h||||85160||1d6|13x
-Le Richelieu|h|3|||85160||1cz|14b
-Les Dunes|h|2|||85160||1ds|12p
-Les Rôtisseurs Montois|h||||85160||1fj|106
-Ty Ann A Bel|h|||19|85160||1d3|13n
-weather|mh||||85160||1pa|1ab
+Villa Mignon|mh||3|Rue des Sports 9|86516||1fy|yw|o
+Auberge BonBeauJoli|ah||||85160||1nd|1bv|o
+Babord & Tribord|h|2||32|85160||1fz|ze|o
+La Pinède|h|1|||85160||1fx|19o|o
+Le Calypso|h|||20|85160||1de|14v|o
+Le Montois|h|2||79|85160||1hw|11k|o
+Le Narval|h||||85160||1d6|13x|o
+Le Richelieu|h|3|||85160||1cz|14b|o
+Les Dunes|h|2|||85160||1ds|12p|o
+Les Rôtisseurs Montois|h||||85160||1fj|106|o
+Ty Ann A Bel|h|||19|85160||1d3|13n|o
+weather|mh||||85160||1pa|1ab|o
 Camping Acapulco|cp|5||Avenue des épines|85160||18p|1hf|m
 Camping Bontempo la Yole|cp|4||13 chemin des Bosses Orouët|85160||17i|1hg|m
 Camping Clicochic les Tonnelles|cp|4||18 Route de la Tonnelle|85160||1mc|m7|m
@@ -56,5 +56,5 @@ Camping les Peupliers de la Rive|cp|3||70 chemin de la Rive|85160||1m6|nu|m
 Camping les Places Dorées|cp|5||248 route de Notre Dame de Monts|85160||1mb|p0|m
 Camping les Samaras|cp|3||53 chemin du champ de bataille|85160||174|1pg|m
 Camping les Sirènes|cp|4||71 avenue des Demoiselles|85160||1e0|146|m
-Résidence Pamplemousse|ap|||Avenue des Pays de la Loire|85160||1hp|u8|m
+Résidence Pamplemousse|ap|||Avenue des Pays de la Loire|85160||1hp|u8|mo
 Village Vacances la Rivière|vv|3||48 rue de la Chesselière|85160||1hh|160|m

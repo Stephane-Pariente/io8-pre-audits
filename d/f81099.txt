@@ -1,8 +1,8 @@
 @f81099|43.8|1.7|fr|Gaillac
 Hôtel Restaurant la Verrerie|h|3|14|1 rue de l'égalité|81600||st|1hl
 Hôtel l'Occitan|h|2|11|41 Avenue Georges Clémenceau|81600||tc|1i7
-Chambres d'Hotes Combettes|mh|||Place Saint-Michel 8|81600||r9|1ie
-Château de Tauziès|h|4||Route de Cordes 1850|81600||14h|1o9
-La Cour Verte|mh||||81600||s1|1ja
+Chambres d'Hotes Combettes|mh|||Place Saint-Michel 8|81600||r9|1ie|o
+Château de Tauziès|h|4||Route de Cordes 1850|81600||14h|1o9|o
+La Cour Verte|mh||||81600||s1|1ja|o
 Camping les Chalets de Gaillac|cp|3||9 AVENUE GUY NEMER|81600||||m
-Hôtel (nom non renseigné)|h||||81600||s8|1h5|m
+Hôtel (nom non renseigné)|h||||81600||s8|1h5|mo

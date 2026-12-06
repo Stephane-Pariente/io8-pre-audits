@@ -9,22 +9,22 @@ Hôtel Restaurant le Sapin Fleuri|h|3|22|Bourg d'oueil|31110||1hj|1gn
 Hôtel le Petit Train|h|2|18|11 Cours des Quinconces|31110||1f9|1if
 Hôtel des Deux Nations|h|2|17|5 Rue Victor Hugo|31110||1gs|1h2
 Hôtel Gasquet|h|2|16|3 allées d'Etigny|31110||1gu|1h9
-The Free Range Chalet|h||5|Avenue du Docteur Lambron 14|31110||1fh|1ix
-Castel De La Pique|h|3|||31110||1ex|1iq
-Hôtel De Paris|h||||31110||1fa|1if
-Hôtel François 1er|h||||31110||1gv|1ha
-Hôtel L'Olympic|h|2||Allée des Bains|31110||1fn|1iv
-Hôtel d'Aquitaine|h|||Cours des Quinconces 23|31110||1f3|1im
-Hôtel du Parc|h||||31110||1f1|1im
-Hôtel du Portillon|h||||31110||1fb|1ie
-La Petite Auberge|h|1||Rue Lamartine|31110||1gw|1hq
-La Tour de de Castel-Vielh|mh||||31110||1af|1ly
-Le Concorde|h|2|||31110||1go|1h7
-Le Domaine de Venasque|mh||||31110||15u|1mc
-Le Floréal|h|1|||31110||1gj|1ht
-Le Patio de Luchon|mh||||31110||1gx|1hc
-Majestic|h|3|||31110||1gq|1iw
+The Free Range Chalet|h||5|Avenue du Docteur Lambron 14|31110||1fh|1ix|o
+Castel De La Pique|h|3|||31110||1ex|1iq|o
+Hôtel De Paris|h||||31110||1fa|1if|o
+Hôtel François 1er|h||||31110||1gv|1ha|o
+Hôtel L'Olympic|h|2||Allée des Bains|31110||1fn|1iv|o
+Hôtel d'Aquitaine|h|||Cours des Quinconces 23|31110||1f3|1im|o
+Hôtel du Parc|h||||31110||1f1|1im|o
+Hôtel du Portillon|h||||31110||1fb|1ie|o
+La Petite Auberge|h|1||Rue Lamartine|31110||1gw|1hq|o
+La Tour de de Castel-Vielh|mh||||31110||1af|1ly|o
+Le Concorde|h|2|||31110||1go|1h7|o
+Le Domaine de Venasque|mh||||31110||15u|1mc|o
+Le Floréal|h|1|||31110||1gj|1ht|o
+Le Patio de Luchon|mh||||31110||1gx|1hc|o
+Majestic|h|3|||31110||1gq|1iw|o
 Camping Chantecler|cp|2||49 bis avenue de Vénasque|31110||1d3|1jt|m
 Camping au Fil de l'Oô|cp|3||37 avenue de Vénasque|31110||1de|1jk|m
-Les Jardins de Ramel|ap||||31110||1gs|1j8|m
-Royal Luchon|ap||||31110||1fh|1ib|m
+Les Jardins de Ramel|ap||||31110||1gs|1j8|mo
+Royal Luchon|ap||||31110||1fh|1ib|mo

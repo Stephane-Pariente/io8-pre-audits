@@ -5,8 +5,8 @@ Hôtel ibis Budget Bordeaux Lormont|h|2|74|43 Allée de l'oiseau de France|33310
 Hôtel B&B Bordeaux Lormont|h|2|69|Rue Pierre Mendès France|33310||1e0|1fc
 Kyriad Eco - Bordeaux Est Lormont|h|2|60|Allée l'Oiseau de France|33310||1eo|1gv
 Hôtel Kyriad les 4 Pavillons Bordeaux Lormont|h|3|43|1 avenue de Paris|33310||1aa|1fv
-Ibis Styles Bordeaux Lormont|h|3|82||33310||1bp|1hn
-hôtel Formule 1|h|1|80||33310||1en|1fg
-B&B Hôtel|h||||33310||1dw|1fm
-Première Classe|h||||33310||1ew|1gt
-Study Hotel|h|||Rue Louis Beydts 19|33310||1em|1d0
+Ibis Styles Bordeaux Lormont|h|3|82||33310||1bp|1hn|o
+hôtel Formule 1|h|1|80||33310||1en|1fg|o
+B&B Hôtel|h||||33310||1dw|1fm|o
+Première Classe|h||||33310||1ew|1gt|o
+Study Hotel|h|||Rue Louis Beydts 19|33310||1em|1d0|o

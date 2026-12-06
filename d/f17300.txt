@@ -45,29 +45,29 @@ Accostage Hôtel|h|2|15|6 avenue Coligny|17000||17i|1sy
 Hôtel de l'Océan|h|2|15|36 cours des Dames|17000||17n|1wb
 Un Hôtel en Ville|h|2|11|20 place du Maréchal FOCH|17000||17o|1vp
 Un Hôtel sur le Port|h|3|10|5 rue de la Fabrique|17000||17d|1xq
-Hôtel Première Classe|h||84|Rue de la Scierie 32|17033||14t|1wl
-Les Rosiers|h|3|25|Boulevard André Sautel 56|17000||1aj|21z
-Alizéa|h||||17000||18s|1qa
-Auberge de Jeunesse|ah||||17000||145|1u7
-B&B Hotel|h|3||Rue de la Scierie 49|17000||14w|1wp
-B&B Hôtel|h|2||Boulevard Joffre 140|17000||16x|1yz
-Central park|h|4|||17000||187|1ug
-Chambres d'hôtes Des Tours à La Rochelle|mh|||Rue de Provence 4|17028||17o|1q2
-Eden Ouest|mh||||17000||18s|1y7
-Entre hôtes|mh||||17000||18d|1vr
-Ibis Styles|h||||17000||17s|204
-La Belle Amarre|mh|||Rue de l'Escale 25|17000||183|1w0
-La marine|h||||17000||17w|1vk
-La résidence des Indes|mh||||17000||18e|1vr
-Masq Hôtel|h|4|||17000||171|1yu
-Pension chemin|h||||17000||19p|1wx
-Résidence-Club La Fayette|h|||Avenue de Bourgogne|17000||16y|1nu
-Trianon|h|||Rue de la Monnaie 6|17000||17f|1v4
-doud’s house|mh|||Rue Henri Rochefort 51|17000||17b|22f
-Appartement touristique (nom non renseigné)|ap||||17000||13z|1wg|m
-Appart’City Classic|ap|2|||17000||17x|1zy|m
+Hôtel Première Classe|h||84|Rue de la Scierie 32|17033||14t|1wl|o
+Les Rosiers|h|3|25|Boulevard André Sautel 56|17000||1aj|21z|o
+Alizéa|h||||17000||18s|1qa|o
+Auberge de Jeunesse|ah||||17000||145|1u7|o
+B&B Hotel|h|3||Rue de la Scierie 49|17000||14w|1wp|o
+B&B Hôtel|h|2||Boulevard Joffre 140|17000||16x|1yz|o
+Central park|h|4|||17000||187|1ug|o
+Chambres d'hôtes Des Tours à La Rochelle|mh|||Rue de Provence 4|17028||17o|1q2|o
+Eden Ouest|mh||||17000||18s|1y7|o
+Entre hôtes|mh||||17000||18d|1vr|o
+Ibis Styles|h||||17000||17s|204|o
+La Belle Amarre|mh|||Rue de l'Escale 25|17000||183|1w0|o
+La marine|h||||17000||17w|1vk|o
+La résidence des Indes|mh||||17000||18e|1vr|o
+Masq Hôtel|h|4|||17000||171|1yu|o
+Pension chemin|h||||17000||19p|1wx|o
+Résidence-Club La Fayette|h|||Avenue de Bourgogne|17000||16y|1nu|o
+Trianon|h|||Rue de la Monnaie 6|17000||17f|1v4|o
+doud’s house|mh|||Rue Henri Rochefort 51|17000||17b|22f|o
+Appartement touristique (nom non renseigné)|ap||||17000||13z|1wg|mo
+Appart’City Classic|ap|2|||17000||17x|1zy|mo
 Camping Municipal le Soleil|cp|2||Avenue Michel Crépeau|17000||164|1vt|m
-La Villa Dolce|ch|||Place de Verdun 18|17000||19b|1wg|m
-Maison d'hôtes (nom non renseigné)|mh||||17000||19x|21m|m
-Résidence H2O|ap|||Rue de la Désirée 24|17000||15k|1vv|m
+La Villa Dolce|ch|||Place de Verdun 18|17000||19b|1wg|mo
+Maison d'hôtes (nom non renseigné)|mh||||17000||19x|21m|mo
+Résidence H2O|ap|||Rue de la Désirée 24|17000||15k|1vv|mo
 Village de Vacances Club la Fayette|vv|1||Avenue de bourgogne|17000||17r|1o4|m

@@ -11,14 +11,14 @@ Hôtel Mercure Paris la Défense Grande Arche|h|4|97|17 esplanade Charles De Gau
 Hôtel Mercure Paris Nanterre|h|4|85|2 avenue Benoît Frachon|92000||1io|1ib
 Prime Hotel Campanile Nanterre|h|3|84|20/22 Avenue Pablo Picasso|92000||1gn|1p9
 Hôtel l'Amandier|h|3|60|14 avenue Pablo Picasso|92000||1hg|1n9
-Qualys Hotel|h|3|85|Avenue Benoît Frachon 2|92000||1in|1ib
-Hôtel Campanile Paris Ouest - Nanterre - La Défense|h|3|83|Avenue Pablo Picasso 20-22|92000||1hb|1ne
-Crous|ah||||92000||1l6|1n8
-Espacil|ah||||92000||1jc|1jv
-Estudines|ah||||92000||1k0|1o9
-Hôtel de Seine|h||||92000||1js|1g9
-L'Acacia|h||||92000||1fv|1m0
-L'Imprévu|h||||92000||1h3|1gd
-Le Modern'|h|||Rue Béranger 4|92000||1ie|1if
-Les Estudines|ah||||92000||1fe|1ig
-Résidence Chanzy|ah||||92000||1gc|1in
+Qualys Hotel|h|3|85|Avenue Benoît Frachon 2|92000||1in|1ib|o
+Hôtel Campanile Paris Ouest - Nanterre - La Défense|h|3|83|Avenue Pablo Picasso 20-22|92000||1hb|1ne|o
+Crous|ah||||92000||1l6|1n8|o
+Espacil|ah||||92000||1jc|1jv|o
+Estudines|ah||||92000||1k0|1o9|o
+Hôtel de Seine|h||||92000||1js|1g9|o
+L'Acacia|h||||92000||1fv|1m0|o
+L'Imprévu|h||||92000||1h3|1gd|o
+Le Modern'|h|||Rue Béranger 4|92000||1ie|1if|o
+Les Estudines|ah||||92000||1fe|1ig|o
+Résidence Chanzy|ah||||92000||1gc|1in|o

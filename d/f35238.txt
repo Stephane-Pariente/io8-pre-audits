@@ -35,24 +35,24 @@ Hôtel Garden|h|3|23|3 rue jean-marie duhamel|35000||1m1|1qy
 Hôtel le Magic Hall|h|3|19|17 rue de la Quintaine|35200||1ib|1xk
 Sezam Appart'hôtel Rennes|h|1|18|45 RUE JEAN MARIE DUHAMEL|35000||1l6|1rd
 Hôtel de la T.a.|h|2|16|20 boulevard de la tour d'auvergne|35000||1lg|1nt
-Appart'City Rennes Saint-Grégoire|h||124|Allée Marie Berhaut 5|35000||1sr|1oh
-Campanile|h|3|45|Rue Eugène Pottier 120|35000||1kf|1g6
-Campanile|h|3|45||35700||1po|22i
-Hostel20|ah||38|Canal Saint-Martin 10-12|35700||1pg|1ou
-Aparthotel Adagio Access Rennes Centre|h||||35000||1ol|1q2
-Appart' City Beauregard|h||||35000||1sa|1kr
-B&B Hôtel|h|||Rue de Châteaugiron 276|35000||1ha|234
-Hisséo|h|||Boulevard Solférino 45|35000||1kx|1t1
-Hôtel de la Tour d'Auvergne|h|2|||35000||1lf|1nt
-KastellRen|mh|||Chemin du Bois Harel 4|35200||1f7|1jl
-Le Lorient hôtel|h|2|||35000||1lu|1in
-Le Saint-Antoine|h|4||Avenue Jean Janvier 27|35000||1lf|1r3
-Les Chouettes|h||||35000||1m5|1rn
-Marnie & Mister H|mh||||35000||1mm|1ol
-Odalys Rennes Lorgeril|h|||Rue de Lorgeril 2|35000||1m5|1lb
-Séjours & Affaires Bretagne|h||||35000||1k5|1r8
-Séjours & Affaires Longs Champs|h|||Route de Fougères 316|35700||1sg|21z
-Le Binôme|ap||2|Rue du Noyer 6|35000||1iz|21k|m
+Appart'City Rennes Saint-Grégoire|h||124|Allée Marie Berhaut 5|35000||1sr|1oh|o
+Campanile|h|3|45|Rue Eugène Pottier 120|35000||1kf|1g6|o
+Campanile|h|3|45||35700||1po|22i|o
+Hostel20|ah||38|Canal Saint-Martin 10-12|35700||1pg|1ou|o
+Aparthotel Adagio Access Rennes Centre|h||||35000||1ol|1q2|o
+Appart' City Beauregard|h||||35000||1sa|1kr|o
+B&B Hôtel|h|||Rue de Châteaugiron 276|35000||1ha|234|o
+Hisséo|h|||Boulevard Solférino 45|35000||1kx|1t1|o
+Hôtel de la Tour d'Auvergne|h|2|||35000||1lf|1nt|o
+KastellRen|mh|||Chemin du Bois Harel 4|35200||1f7|1jl|o
+Le Lorient hôtel|h|2|||35000||1lu|1in|o
+Le Saint-Antoine|h|4||Avenue Jean Janvier 27|35000||1lf|1r3|o
+Les Chouettes|h||||35000||1m5|1rn|o
+Marnie & Mister H|mh||||35000||1mm|1ol|o
+Odalys Rennes Lorgeril|h|||Rue de Lorgeril 2|35000||1m5|1lb|o
+Séjours & Affaires Bretagne|h||||35000||1k5|1r8|o
+Séjours & Affaires Longs Champs|h|||Route de Fougères 316|35700||1sg|21z|o
+Le Binôme|ap||2|Rue du Noyer 6|35000||1iz|21k|mo
 Camping des Gayeulles|cp|3||Rue du Professeur Maurice Audin|35200||||m
-La Maison de Bertrand|ch|||Rue de Bertrand 8|35000||1nc|1ph|m
-LivinRennes|ap||||35000||1mu|1q9|m
+La Maison de Bertrand|ch|||Rue de Bertrand 8|35000||1nc|1ph|mo
+LivinRennes|ap||||35000||1mu|1q9|mo

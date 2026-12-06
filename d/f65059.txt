@@ -11,16 +11,16 @@ Domaine de Ramonjuan|h|3|14|Hameau de Lesponne|65200||1iv|zd
 Hotel Saint Vincent|h|1|14|31 Rue du Maréchal Foch|65200||21o|15r
 Hôtel le Bearn|h|1|8|22 Rue du Général de Gaulle|65200||224|16m
 Hôtel Ô Chiroulet|h|3|4|Nationale 127|65200||1jd|zq
-Villa Bonvouloir|h||22|Rue du Général de Gaulle 41|65200||22m|16t
-Auberge du Chiroulet|mh||4||65200||191|ou
-Azureva|h||||65200||v5|1d2
-Halte Jacquaire Accueil Notre-Dame|mh||||65200||221|14s
-Hôtel des Palmiers|h|||31|65200||223|156
-Hôtel l'Horloge|h||||65200||21d|159
-Hôtellerie des Laquets|h|4|||65200||11e|11u
-La Mandia|h||||65200||ud|1ap
-La paix|h||||65200||21q|159
+Villa Bonvouloir|h||22|Rue du Général de Gaulle 41|65200||22m|16t|o
+Auberge du Chiroulet|mh||4||65200||191|ou|o
+Azureva|h||||65200||v5|1d2|o
+Halte Jacquaire Accueil Notre-Dame|mh||||65200||221|14s|o
+Hôtel des Palmiers|h|||31|65200||223|156|o
+Hôtel l'Horloge|h||||65200||21d|159|o
+Hôtellerie des Laquets|h|4|||65200||11e|11u|o
+La Mandia|h||||65200||ud|1ap|o
+La paix|h||||65200||21q|159|o
 Camping le Mesnil|cp|1||6 rue des platanes|65200||266|17k|m
 Camping le Monlôo|cp|4||5 chemin monlôo|65200||26f|16f|m
 Camping les Fruitiers|cp|3||8 rue Pierre Latécoère|65200||23c|17e|m
-Hôtel (nom non renseigné)|h||||65200||21e|15t|m
+Hôtel (nom non renseigné)|h||||65200||21e|15t|mo

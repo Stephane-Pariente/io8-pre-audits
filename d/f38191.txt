@@ -18,19 +18,19 @@ Résidence l'Alpenrose|rt|4|27|150 Chemin de Fond Morelle|38750||1g2|1dm
 Hôtel Alp'azur|h|3|24|Route du Signal|38750||1hq|1a0
 Hôtel le Dôme|h|3|23|104 place du Cognet|38750|||
 Hôtel les Bruyères|h|3|16|27 place jean moulin|38750||1hq|1ao
-Les Horizons d'Huez|h|2|43|Rue des Passeaux 503|38750||1fr|1at
-Hôtel Chaumière|h||||38750||1gs|1a7
-Hôtel L'Eclose|h||||38750||1gx|1a1
-Hôtel L'Ourson|h||||38750||1gv|1a7
-Hôtel La Caribou|h||||38750||1h5|19m
-Hôtel Peer Gynt|h||||38750||1gt|1a4
-Hôtel l'Escapade|h||||38750||1gr|1af
-Hôtel Étendard|h||||38750||1h7|1a7
-Résidence les Gentianes|h||||38750||1gy|1bv
-Chalet Alpema|ch||||38750||1hb|1ab|m
-Chalet Renaud|ch|||Route de la Poste 83|38750||1h1|19o|m
-Les Balcons d'Huez|ap|||Impasse Fontaine de Corbeau 62|38750||1fv|1b1|m
-L’Écrin d’Huez|ch||||38750||1g7|1d6|m
+Les Horizons d'Huez|h|2|43|Rue des Passeaux 503|38750||1fr|1at|o
+Hôtel Chaumière|h||||38750||1gs|1a7|o
+Hôtel L'Eclose|h||||38750||1gx|1a1|o
+Hôtel L'Ourson|h||||38750||1gv|1a7|o
+Hôtel La Caribou|h||||38750||1h5|19m|o
+Hôtel Peer Gynt|h||||38750||1gt|1a4|o
+Hôtel l'Escapade|h||||38750||1gr|1af|o
+Hôtel Étendard|h||||38750||1h7|1a7|o
+Résidence les Gentianes|h||||38750||1gy|1bv|o
+Chalet Alpema|ch||||38750||1hb|1ab|mo
+Chalet Renaud|ch|||Route de la Poste 83|38750||1h1|19o|mo
+Les Balcons d'Huez|ap|||Impasse Fontaine de Corbeau 62|38750||1fv|1b1|mo
+L’Écrin d’Huez|ch||||38750||1g7|1d6|mo
 Village de Vacances Club Med Alpe d'Huez|vv|4||670 route de l'altiport|38750||1gn|1ee|m
 Village de Vacances Mmv les Bergers|vv|4||315 route de l'Altiport|38750||1gm|1dy|m
 Village de Vacances Vtf le Balcon de l'Alpe|vv|3||231 impasse des outaries|38750||1gc|1bv|m

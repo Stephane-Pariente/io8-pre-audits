@@ -3,36 +3,36 @@ Hôtel Restaurant Spa le Moulin de Moissac|h|3|36|1 promenade Sancert|82200||rt|
 Hôtel le Chapon Fin|h|3|24|3 place des Récollets|82200||so|1fn
 Hôtel l'Armateur|h|3|16|22 rue du Pont|82200||s1|1ep
 Hôtel des Crêtes de Pignols|h|2|12|1167 Côte de Pignols|82200||yy|1pv
-L'Arche de Moissac|mh||5|Rue Hippolyte Detours 1|82200||td|1g9
-L'Espagnette|mh||5|Chemin de l'Espagnette 270|82200||pm|16h
-La Maison Lydia|mh||4|2 bis|82200||se|1ey
-Colibri d'Espis|ah||3|2105|82200||14a|1mz
-Le Jardin Suspendu|mh||2|Boulevard Léon Cladel 25|82200||tm|1fk
-Bon Comino|ah|||Avenue du Chasselas 31|82200||uc|1ju
-Cap Mathaly|mh|||Route de Détours 2827|82200||11w|1a3
-Centre d'accueil de Moissac|ah|||Sente du Calvaire 5|82200||tk|1er
-Chambres d'Hôtes du Vignoble|mh|||Chemin du Vignoble 2490|82200||v5|1ay
-Chez Dan & Véro|mh|||Avenue du Languedoc 40|82200||qk|1fi
-Chez ma poule|mh|||Allées Marengo 17|82200||sz|1f0
-Gîte d'étape Aliénor|mh|||Rue Malaveille 25|82200||sy|1fr
-L'Ancien Carmel de Moissac|mh|||Sente du Calvaire 5|82200||tj|1er
-L'Auberge des Chemins|mh|||17|82200||s1|1er
-La Masion de Laujol|mh|||Route de Laujol 4721|82200||16b|1lx
-La Petite Lumière|mh|||Chemin du Calvaire 1183|82200||tc|1ef
-La Prévôté|mh||||82200||tc|1gn
-Le Lodge de la Madeleine|mh|||Chemin de Sèges à la Madeleine 543|82200||tk|14n
-Le Pont Napoléon|h|2|||82200||rt|1ep
-Les Étoiles|mh|||Rue Falhière 4|82200||sn|1f2
-Ultreïa|mh|||Avenue Pierre Chabrié 45|82200||sk|1dy
-Chalet (nom non renseigné)|ch||3|Boulevard Camille Delthil 83|82200||t9|1g3|m
-La Fuite en Égypte|ch||3|Rue Guileran 29|82200||td|1ft|m
+L'Arche de Moissac|mh||5|Rue Hippolyte Detours 1|82200||td|1g9|o
+L'Espagnette|mh||5|Chemin de l'Espagnette 270|82200||pm|16h|o
+La Maison Lydia|mh||4|2 bis|82200||se|1ey|o
+Colibri d'Espis|ah||3|2105|82200||14a|1mz|o
+Le Jardin Suspendu|mh||2|Boulevard Léon Cladel 25|82200||tm|1fk|o
+Bon Comino|ah|||Avenue du Chasselas 31|82200||uc|1ju|o
+Cap Mathaly|mh|||Route de Détours 2827|82200||11w|1a3|o
+Centre d'accueil de Moissac|ah|||Sente du Calvaire 5|82200||tk|1er|o
+Chambres d'Hôtes du Vignoble|mh|||Chemin du Vignoble 2490|82200||v5|1ay|o
+Chez Dan & Véro|mh|||Avenue du Languedoc 40|82200||qk|1fi|o
+Chez ma poule|mh|||Allées Marengo 17|82200||sz|1f0|o
+Gîte d'étape Aliénor|mh|||Rue Malaveille 25|82200||sy|1fr|o
+L'Ancien Carmel de Moissac|mh|||Sente du Calvaire 5|82200||tj|1er|o
+L'Auberge des Chemins|mh|||17|82200||s1|1er|o
+La Masion de Laujol|mh|||Route de Laujol 4721|82200||16b|1lx|o
+La Petite Lumière|mh|||Chemin du Calvaire 1183|82200||tc|1ef|o
+La Prévôté|mh||||82200||tc|1gn|o
+Le Lodge de la Madeleine|mh|||Chemin de Sèges à la Madeleine 543|82200||tk|14n|o
+Le Pont Napoléon|h|2|||82200||rt|1ep|o
+Les Étoiles|mh|||Rue Falhière 4|82200||sn|1f2|o
+Ultreïa|mh|||Avenue Pierre Chabrié 45|82200||sk|1dy|o
+Chalet (nom non renseigné)|ch||3|Boulevard Camille Delthil 83|82200||t9|1g3|mo
+La Fuite en Égypte|ch||3|Rue Guileran 29|82200||td|1ft|mo
 Camping Municipal le Moulin du Bidounet|cp|3||Saint Benoit|82200||qr|1f1|m
-L'escale du bonheur|ch|||33|82200||s9|1gk|m
-La Maisonnette de la Concorde|ap|||Impasse de la Concorde 2|82200||t5|1fq|m
-Le T2 moderne des palmiers|ap|||Place des Palmiers 35|82200||t4|1fs|m
-Maison d'hôtes (nom non renseigné)|mh|||Route de Détours 1658|82200||zi|1ax|m
-Maison d'hôtes (nom non renseigné)|mh|||1628|82200||108|1tr|m
-Maison d'hôtes (nom non renseigné)|mh|||Route des Vergers 1402|82200||st|1p7|m
-Maison d'hôtes (nom non renseigné)|mh|||Chemin du Calvaire 586|82200||tt|1cp|m
-Maison d'hôtes (nom non renseigné)|mh|||Allée des Abricotines 20|82200||za|183|m
-Maison d'hôtes (nom non renseigné)|mh|||Côte Saint-Michel 9|82200||tt|1fl|m
+L'escale du bonheur|ch|||33|82200||s9|1gk|mo
+La Maisonnette de la Concorde|ap|||Impasse de la Concorde 2|82200||t5|1fq|mo
+Le T2 moderne des palmiers|ap|||Place des Palmiers 35|82200||t4|1fs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route de Détours 1658|82200||zi|1ax|mo
+Maison d'hôtes (nom non renseigné)|mh|||1628|82200||108|1tr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route des Vergers 1402|82200||st|1p7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Chemin du Calvaire 586|82200||tt|1cp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Allée des Abricotines 20|82200||za|183|mo
+Maison d'hôtes (nom non renseigné)|mh|||Côte Saint-Michel 9|82200||tt|1fl|mo

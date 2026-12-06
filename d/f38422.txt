@@ -1,7 +1,7 @@
 @f38422|45.0|5.7|fr|Saint-Martin-d'Uriage
 Grand Hôtel Restaurant les Terrasses|h|4|39|60 Place déesse Hygie|38410||13n|103
 Hôtel les Mésanges|h|3|29|94 route des Mésanges|38410||11x|10u
-Maison Aribert|mh||5||38410||13e|10j
-Auberge Saint-Michel|h||||38410||15k|yp
-L'Auberge des Seiglières|h|||6000|38410||16x|1bf
+Maison Aribert|mh||5||38410||13e|10j|o
+Auberge Saint-Michel|h||||38410||15k|yp|o
+L'Auberge des Seiglières|h|||6000|38410||16x|1bf|o
 Camping du Buisson|cp|2||252 chemin des buissons|38410||17k|17v|m

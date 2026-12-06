@@ -3,10 +3,10 @@ Résidence Goelia les Rives de Club Saint Brice|rt|3|124|70 avenue de la libéra
 Hôtel le Grain de Sable|h|3|15|37 avenue de la libération|33740||19j|1a1
 Hôtel le Boiate|h|3|8|11 Boulevard de l'aerium|33740||17y|1ac
 Hôtel la Petite Auberge|h|2|6|21 bis avenue du port|33740||19t|19b
-La Marée|mh||1|39|33740||1bo|17v
-Castet|ah||||33740||1bg|197
-Hôtel le Colibri|h|||59|33740||1ci|180
-Le Saint-Éloi|h||||33740||17y|1ac
+La Marée|mh||1|39|33740||1bo|17v|o
+Castet|ah||||33740||1bg|197|o
+Hôtel le Colibri|h|||59|33740||1ci|180|o
+Le Saint-Éloi|h||||33740||17y|1ac|o
 Camping Ccas la Lagune|cp|2||1 avenue du Goéland|33740||197|179|m
 Camping Pasteur|cp|3||1 Rue du pilote|33740||190|198|m
 Camping la Canadienne|cp|4||82 rue du Général de Gaulle|33740||1dj|17m|m

@@ -6,10 +6,10 @@ Résidence Odalys Rochebrune les Cimes|rt|4|50|Rue du Forest|05170||1ji|103
 Hôtel les Catrems|h|2|22|Rue des soleils|05170||1i2|wt
 Hôtel le Montagnou|h|2|16|Rue des soleils|05170||1i2|wt
 Hôtel de la Gravière|h|3|13|Base de loisirs d'orcières|05170||1fy|xw
-Auberge de la Gravière|h||||05170||1e5|x0
-Gîte du Bois de l'Ours|mh||||05170||1gy|vo
-Hôtel Les Gardettes|h|||Route des Baniols|05170||1id|xa
-le relais de merlette|h|||Route d'Orcières 6928|05170||1h6|y3
-Gîte de Chauffarel|ch|||Route Vieille 2375|05170||1eh|pt|m
-Odalys - Rochebrune Les Cimes|ap||||05170||1j1|z8|m
+Auberge de la Gravière|h||||05170||1e5|x0|o
+Gîte du Bois de l'Ours|mh||||05170||1gy|vo|o
+Hôtel Les Gardettes|h|||Route des Baniols|05170||1id|xa|o
+le relais de merlette|h|||Route d'Orcières 6928|05170||1h6|y3|o
+Gîte de Chauffarel|ch|||Route Vieille 2375|05170||1eh|pt|mo
+Odalys - Rochebrune Les Cimes|ap||||05170||1j1|z8|mo
 Village de Vacances Club du Soleil Orcières Merlette 1850|vv|3||Route des chardons bleus|05170||1i7|ys|m

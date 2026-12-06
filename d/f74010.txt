@@ -47,22 +47,22 @@ Hôtel du Château|h|1|15|16 Rampe du Château|74000||1iy|1qj
 Hôtel le Bel Abri|h|3|12|5 Avenue de Chavoires|74940||1l2|1zy
 Hôtel le Clos des Sens|h|5|11|13 rue Jean Mermoz|74940||1oj|1vx
 Hôtel l'Auberge la Ferme de Ferrieres|h|1|8|800 Route des Burnets|74370||21j|1ee
-Hôtel La Mama|h|3|68|Avenue de France 69|74000||1ot|1sd
-Annecy Hostel|ah||||74000||1ht|1oh
-Auberge de Jeunesse|ah|||Route du Semnoz 4|74000||1h6|1sw
-Café-Hotel du pont de Brogny|h|||Route de la Roche 661|74370||1sw|1rh
-Comfort Aparthôtel|h|||Rue du Champ de la Taillée 16|74600||1gw|1lr
-Ferme de Vergloz|mh|||Route de Vergloz 46|74600||1b8|1hq
-Holiday Inn|h||||74000||1j3|1oo
-Hôtel Central|h||||74000||1js|1qg
-Hôtel de Paris|h|2|||74000||1km|1oh
-Hôtel de Savoie|h|2|||74000||1j8|1rd
-Ibis Budget Annecy|h|||Route de Nanfray 19|74960||1hs|1g0
-Lofts & Lakes|h|4|||74000||1j0|1r9
+Hôtel La Mama|h|3|68|Avenue de France 69|74000||1ot|1sd|o
+Annecy Hostel|ah||||74000||1ht|1oh|o
+Auberge de Jeunesse|ah|||Route du Semnoz 4|74000||1h6|1sw|o
+Café-Hotel du pont de Brogny|h|||Route de la Roche 661|74370||1sw|1rh|o
+Comfort Aparthôtel|h|||Rue du Champ de la Taillée 16|74600||1gw|1lr|o
+Ferme de Vergloz|mh|||Route de Vergloz 46|74600||1b8|1hq|o
+Holiday Inn|h||||74000||1j3|1oo|o
+Hôtel Central|h||||74000||1js|1qg|o
+Hôtel de Paris|h|2|||74000||1km|1oh|o
+Hôtel de Savoie|h|2|||74000||1j8|1rd|o
+Ibis Budget Annecy|h|||Route de Nanfray 19|74960||1hs|1g0|o
+Lofts & Lakes|h|4|||74000||1j0|1r9|o
 Camping Municipal le Belvédère|cp|3||8 route du Semnoz|74000||1gz|1sj|m
-Centre Jean XXIII|ch|||Chemin du Bray 10|74940||1or|1y1|m
-Hôtel (nom non renseigné)|h||||74600||1gl|1l9|m
-La Feuillette|ap|||Côte Perrière 21|74000||1il|1rc|m
-Le Kube|ap||||74000||1ic|1q5|m
-Les Villas des Trésoms|ch||||74000||1gm|1u2|m
-Séjours & Affaires Pont Neuf|ap||||74960||1is|1mj|m
+Centre Jean XXIII|ch|||Chemin du Bray 10|74940||1or|1y1|mo
+Hôtel (nom non renseigné)|h||||74600||1gl|1l9|mo
+La Feuillette|ap|||Côte Perrière 21|74000||1il|1rc|mo
+Le Kube|ap||||74000||1ic|1q5|mo
+Les Villas des Trésoms|ch||||74000||1gm|1u2|mo
+Séjours & Affaires Pont Neuf|ap||||74960||1is|1mj|mo

@@ -3,9 +3,9 @@ Résidence Odalys le Lotus Blanc|rt|3|124|Avenue du Paquebot des Sables|66420||1
 Goelia Residence le Grand Bleu|rt|3|89|Avenue de la grande plage|66420||1ta|12y
 Relax'otel|h|3|49|Rue de Thalassa|66420||1uk|125
 Hôtel de la Plage|h|2|28|9 Boulevard du golfe de lion|66420||1g3|126
-Gite O bout de l'île|mh||||66420||1py|z1
-La Casa Blanca|h||||66420||1fj|129
-Les Régates|h|||Boulevard du Golfe Lion 51|66420||1gz|128
+Gite O bout de l'île|mh||||66420||1py|z1|o
+La Casa Blanca|h||||66420||1fj|129|o
+Les Régates|h|||Boulevard du Golfe Lion 51|66420||1gz|128|o
 California Camping Oasis|cp|4||Route de saint laurent|66420||1d7|z1|m
 Camping Club les Tamaris|cp|5||Route de Saint Laurent|66420||1d7|z1|m
 Camping Las Bousigues|cp|4||Avenue des corbières|66420||1ft|10d|m
@@ -17,6 +17,6 @@ Camping le Floride et l'Embouchure|cp|5||Route de Saint-Laurent|66420||1d7|z1|m
 Camping le Pré Catalan|cp|5||Route de Saint Laurent|66420||1d7|z1|m
 Camping le Sable d'Or|cp|2||Rue des palombes|66420||1pn|114|m
 Camping le Soleil Bleu|cp|4||Mas de la tourre|66420||1qc|11k|m
-Les Miramars|ap||||66420||1k8|12c|m
-Maison d'hôtes (nom non renseigné)|mh||||66420||1fa|11r|m
+Les Miramars|ap||||66420||1k8|12c|mo
+Maison d'hôtes (nom non renseigné)|mh||||66420||1fa|11r|mo
 Village Club Miléade de Port Barcarès|vv|3||Rue Francoise Dolto|66420||1lm|111|m

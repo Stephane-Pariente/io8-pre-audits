@@ -1,29 +1,29 @@
 @f82137|44.1|1.7|fr|Parisot
-Le Couvent de Neuviale|mh||5||82160||1cu|1ep
-Le Petit Belvert|mh||3|Chemin de Pech Lamoure 79|82160||1a5|1a0
-La rivière|mh||||82160||1b3|155
-Chalet (nom non renseigné)|ch||5|Chemin de Viguéris 76|82160||167|17h|m
-Le Mas de Cazes|ch||5|Chemin du Mas de Cazes 61|82160||163|148|m
-L'Aurodeï|ch||4|Route de Causseviel 938|82160||18j|1l4|m
-La Maison Vieille|ch||4|Chemin de Ventaujols 78|82160||1ch|1aj|m
-Chalet (nom non renseigné)|ch||3|Passage de l'Apothicaire 8|82160||19d|17h|m
-Gite du Mas de Martel|ch||3|Chemin du Mas de Martel 1177|82160||1d5|1af|m
-Le Mas de Carrié|ch||3|Chemin du Mas de Carrié 815|82160||1ej|1fr|m
-Le Pigeonnier Ocarlax de Pech Bernou|ch||3|Chemin de la Forge 20|82160||1db|1gy|m
-Quercy de la Pierre|ch||3|78|82160||1cg|1af|m
-Ancien moulin en bord de rivière|ch||2|Route des Moulins 2071|82160||14d|180|m
-L'Atelier|ch||2|78|82160||1ck|1ai|m
-La Devezette à Médéric|ch||2|Route du Cuzoul 1625|82160||17x|1dh|m
-Le Petit Chalet|ch||1|Chemin du Mas de Cazes 61|82160||163|147|m
-Loft Le G'Art-Âge|ch||1|Rue de la Mairie 3|82160||19y|17q|m
-Petite Pause en Campagne|ch||1|Route d'Albi 2272|82160||169|176|m
-Béatrice|ch||||82160||16x|173|m
-Coutillard|ch||||82160||172|178|m
-L'Oustal de Moreau|ch||||82160||13t|11o|m
-La Bergerie du Causse|ch||||82160||13t|11j|m
-Musique|ch||||82160||1bc|13f|m
-Nature|ch||||82160||1bd|137|m
-Rosanne|ch||||82160||16w|17c|m
-The Cabin|ch||||82160||176|171|m
-Zen|ch||||82160||1bc|13c|m
-Zeta|ch||||82160||16y|17h|m
+Le Couvent de Neuviale|mh||5||82160||1cu|1ep|o
+Le Petit Belvert|mh||3|Chemin de Pech Lamoure 79|82160||1a5|1a0|o
+La rivière|mh||||82160||1b3|155|o
+Chalet (nom non renseigné)|ch||5|Chemin de Viguéris 76|82160||167|17h|mo
+Le Mas de Cazes|ch||5|Chemin du Mas de Cazes 61|82160||163|148|mo
+L'Aurodeï|ch||4|Route de Causseviel 938|82160||18j|1l4|mo
+La Maison Vieille|ch||4|Chemin de Ventaujols 78|82160||1ch|1aj|mo
+Chalet (nom non renseigné)|ch||3|Passage de l'Apothicaire 8|82160||19d|17h|mo
+Gite du Mas de Martel|ch||3|Chemin du Mas de Martel 1177|82160||1d5|1af|mo
+Le Mas de Carrié|ch||3|Chemin du Mas de Carrié 815|82160||1ej|1fr|mo
+Le Pigeonnier Ocarlax de Pech Bernou|ch||3|Chemin de la Forge 20|82160||1db|1gy|mo
+Quercy de la Pierre|ch||3|78|82160||1cg|1af|mo
+Ancien moulin en bord de rivière|ch||2|Route des Moulins 2071|82160||14d|180|mo
+L'Atelier|ch||2|78|82160||1ck|1ai|mo
+La Devezette à Médéric|ch||2|Route du Cuzoul 1625|82160||17x|1dh|mo
+Le Petit Chalet|ch||1|Chemin du Mas de Cazes 61|82160||163|147|mo
+Loft Le G'Art-Âge|ch||1|Rue de la Mairie 3|82160||19y|17q|mo
+Petite Pause en Campagne|ch||1|Route d'Albi 2272|82160||169|176|mo
+Béatrice|ch||||82160||16x|173|mo
+Coutillard|ch||||82160||172|178|mo
+L'Oustal de Moreau|ch||||82160||13t|11o|mo
+La Bergerie du Causse|ch||||82160||13t|11j|mo
+Musique|ch||||82160||1bc|13f|mo
+Nature|ch||||82160||1bd|137|mo
+Rosanne|ch||||82160||16w|17c|mo
+The Cabin|ch||||82160||176|171|mo
+Zen|ch||||82160||1bc|13c|mo
+Zeta|ch||||82160||16y|17h|mo

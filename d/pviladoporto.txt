@@ -1,15 +1,15 @@
 @pviladoporto|36.8|-25.3|pt|Vila do Porto
-Charming Blue|h|4|15|Rua Teófilo Braga 31|9580-535||15x|17i
-Casa de São Pedro|ah||||||1dv|1dj
-Hotel Colombo|h|4||Cruz Teixeira|9580-471||1av|1a2
-Hotel Praia de Lobos|h|3||Travessa do Mercado|9580-525||178|17t
-Hotel Santa Maria|h|4||Rua da Horta|9580-421||1cf|13t
-Pousada da Juventude de Santa Maria|ah|1|||||14v|16l
-Praia Olga do sol vas|mh||||||16f|1ix
-Casa Malbusca|ap||2||||14h|1rc|m
-Apartamentos Mar e Sol|ap|||Praia Formosa S/N|9580-030||15x|1ku|m
-Casa Marquesa|ap||||||1it|1pt|m
-Casa da Fajãzinha|ch||||||1hc|1v8|m
-Casa da Roca de Cima|ap||||||1lj|1n8|m
-Quinta de São José|ap|||São José|||1c7|1ck|m
-Quinta do Monte Santo|ap||||||1lf|1my|m
+Charming Blue|h|4|15|Rua Teófilo Braga 31|9580-535||15x|17i|o
+Casa de São Pedro|ah||||||1dv|1dj|o
+Hotel Colombo|h|4||Cruz Teixeira|9580-471||1av|1a2|o
+Hotel Praia de Lobos|h|3||Travessa do Mercado|9580-525||178|17t|o
+Hotel Santa Maria|h|4||Rua da Horta|9580-421||1cf|13t|o
+Pousada da Juventude de Santa Maria|ah|1|||||14v|16l|o
+Praia Olga do sol vas|mh||||||16f|1ix|o
+Casa Malbusca|ap||2||||14h|1rc|mo
+Apartamentos Mar e Sol|ap|||Praia Formosa S/N|9580-030||15x|1ku|mo
+Casa Marquesa|ap||||||1it|1pt|mo
+Casa da Fajãzinha|ch||||||1hc|1v8|mo
+Casa da Roca de Cima|ap||||||1lj|1n8|mo
+Quinta de São José|ap|||São José|||1c7|1ck|mo
+Quinta do Monte Santo|ap||||||1lf|1my|mo

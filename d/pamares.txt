@@ -7,7 +7,7 @@ Hotel  Peninsular|h|1|17|AV.AFONSO MANUEL PEREIRA DE AZEVEDO, 357|4720-249|Uniã
 Eirado Hotel|h|3|10|Avenida Afonso Manuel 626|4720-249|União Das Freguesias De Caldelas, Sequeiros E Paranhos|1ap|yg
 Solar da Salvadoura|th||10|Avenida de Santiago, n.º 478|4720-498|Goães|17l|1ee
 Solar das Bouças|th||6|Rua do Castro, nº 1415|4720-614|União Das Freguesias De Ferreiros, Prozelo E Besteiros|wl|w3
-Pensão Continental Machado|mh||30|Rua José António Gonçalves|4720-249||1as|z4
+Pensão Continental Machado|mh||30|Rua José António Gonçalves|4720-249||1as|z4|o
 Quinta do Burgo|ag||15|Rua dos Burgos, nº 475|4720-612|União Das Freguesias De Ferreiros, Prozelo E Besteiros|wd|159
 Casa Lata  Agro - Turismo|ag||14|Avenida de Barriomau, nº 158 - Carrazêdo|4720-282|Carrazedo|11v|va
 Quinta Vale do Homem, Limitada|cc||14|Rua de Valbom, nº 198, Rendufe, Amares|4720-628|Rendufe|109|o6
@@ -38,16 +38,16 @@ Casa de Campo do Telhado|cc||2|Travessa do Outeiro, 42|4720-245|União Das Fregu
 Casa do Garrafas|ag||2|Avª de Barriomau, nº158|4720-282|Carrazedo|11o|va
 Recantos na Portela - Casa do Linho|cc||2|Rua de Santo António, 157|4720-500|Goães|16y|1ev
 Recantos na Portela - Casa dos Cereais|cc||1|Rua de Santo António, 157|4720-500|Goães|16y|1ey
-Albergaria ABBA|ah|||Avenida de Águas Santas 320|4830-004||wh|1cn
-Casa do Carvalhal - Agro Turismo|h||||||wh|t3
-Hotel Abadia|h||||||1cq|1vg
-O Refúgio do MIF|mh|||10|4840-110||1fe|1sp
-Pensão Corredoura|mh||||||1ab|xw
-Pensão Parque|mh||||||1aw|106
-Pensão Residencial Ana Maria|h||||||1ar|zg
-Pensão Universal|h||||||1an|yd
-Pinheiro manso|mh||||||10h|14g
-Santa Casa da Misericórdia|ah||||||zv|11s
-Casa dos Peliteiros|ch||3||||1cm|1y8|m
-Casa Al Campo|ch|||Rua do Beiroco 119|||196|z0|m
-Casa dos Machados|ch|||Av. Afonso Manuel|4720-249||1av|z5|m
+Albergaria ABBA|ah|||Avenida de Águas Santas 320|4830-004||wh|1cn|o
+Casa do Carvalhal - Agro Turismo|h||||||wh|t3|o
+Hotel Abadia|h||||||1cq|1vg|o
+O Refúgio do MIF|mh|||10|4840-110||1fe|1sp|o
+Pensão Corredoura|mh||||||1ab|xw|o
+Pensão Parque|mh||||||1aw|106|o
+Pensão Residencial Ana Maria|h||||||1ar|zg|o
+Pensão Universal|h||||||1an|yd|o
+Pinheiro manso|mh||||||10h|14g|o
+Santa Casa da Misericórdia|ah||||||zv|11s|o
+Casa dos Peliteiros|ch||3||||1cm|1y8|mo
+Casa Al Campo|ch|||Rua do Beiroco 119|||196|z0|mo
+Casa dos Machados|ch|||Av. Afonso Manuel|4720-249||1av|z5|mo

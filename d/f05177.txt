@@ -10,63 +10,63 @@ Hôtel Alpage et Spa|h|3|17|Village de SAINTE-MARIE|05560||1i1|1gr
 Hôtel le Lièvre Blanc|h|2|15|Rue Dominique|05560||1i3|1gk
 Hôtel les Lorès|h|2|10|Les Rochas|05560|||
 Hôtel Névalhaia le Chalet|h|4|5|Vallon de FontBonne|05560||1af|1fs
-16 / 150|h|4|||05560||1ie|1gi
-Gîte-Auberge la Mourée|mh||||05560||1ma|1g5
-La Mayt|h|||Rue de la Rochette 73|05560||1he|1gn
-La Vieille Auberge|h|||Grand-Rue 265|05560||1i3|1gt
-Le Caribou|h||||05560||1ao|1f9
-Le Chal'heureux|h||||05560||1c3|1a0
-Le Monte Pente|h|||Cours François Bénard 7|05560||1hn|1gq
-Le Panestrel|h||||05560||1az|1er
-Les Carlines|h|||Rue Jean Commère|05560||1ct|1eu
-Pra Ste Marie Odalys|h||||05560||1io|1gn
-Refuge Napoléon|h|||Route du col de Vars 1425|05560||17l|1ih
-Chalet Le Peynier|ch||||05560||1d8|1eo|m
-Chalet d'en Oh|ap|||Rue de la Chanalette 14|05560||1k1|1hr|m
-Chalet des Écrins|ch||||05560||1cb|1es|m
-Chalets Hosszu|ch|||Impasse du Goutail 8|05560||1jp|1hq|m
-Chantelevent|ch|||Impasse du Goutail 2|05560||1ju|1hr|m
-Croc Blanc|ch||||05560||1cq|1eg|m
-Farigoule|ch||||05560||1kk|1hw|m
-L'Escapade|ap|||Rue du Queyron 190|05560||1ho|1h4|m
-L'Hostellerie|ap||||05560||1i2|1h4|m
-L'Oratoire|ap||||05560||1jj|1ij|m
-L'augusta|ap||||05560||1m2|1ge|m
-La Cavale|ch||||05560||1ck|1dy|m
-La Chanalette|ap||||05560||1mt|1g6|m
-La Clavette|ap||||05560||1mb|1g9|m
-La Coulette|ch||||05560||1kh|1hu|m
-La Marmotte|ch||||05560||1bn|1f3|m
-Le Bal des Neiges|ch||||05560||1bg|1ey|m
-Le Bois Noir|ch||||05560||1da|1ep|m
-Le Clos|ch||||05560||1cp|1dm|m
-Le Coup de Sabre|ap||||05560||1ke|1hz|m
-Le Cuzco|ap|||Cours François Bénard 761|05560||1j0|1ha|m
-Le Dahu|ch||||05560||1co|1eh|m
-Le Forest|ch||||05560||1lz|1g6|m
-Le Grand Queyras|ap|||Cours François Bénard 1183|05560||1jz|1hl|m
-Le Katia|ch||||05560||1cs|1dm|m
-Le Pain de Sucre|ch||||05560||1cs|1ej|m
-Le Parpaillon|ch||||05560||1cx|1e3|m
-Le Queyron|ap|||Cours François Bénard 185|05560||1hm|1hb|m
-Le Tamia|ch||||05560||1cl|1dg|m
-Le Val Bel|ch||||05560||1bg|1f3|m
-Les Bruyères|ap||||05560||1mg|1g6|m
-Les Chabrières|ch||||05560||1cl|1e6|m
-Les Cinq Soleils|ch||||05560||1cv|1e3|m
-Les Crêtes|ap||||05560||1kh|1i4|m
-Les Heureux|ch||||05560||1ce|1e2|m
-Les Sagnes|ap||||05560||1if|1gm|m
-Les Six Copains|ch||||05560||1cn|1el|m
-Les Trois Flocons|ch||||05560||1bg|1fg|m
-Les Trois Mazots|ap|||Rue du Queyron 142|05560||1hs|1h2|m
-Les Verseaux Enneigés|ch||||05560||1ci|1do|m
-Légendes d'Automne 1|ch|||Cours François Bénard 1024|05560||1ji|1hn|m
-Peyre Folle|ch||||05560||1cl|1dy|m
-Plein Soleil|ch||||05560||1cg|1dz|m
-Rupicapra|ap||||05560||1hw|1gw|m
-Tom Pouce|ch||||05560||1bi|1fc|m
-U. Coulombu|ch||||05560||1be|1f1|m
-Valjefre|ch||||05560||1cl|1ek|m
+16 / 150|h|4|||05560||1ie|1gi|o
+Gîte-Auberge la Mourée|mh||||05560||1ma|1g5|o
+La Mayt|h|||Rue de la Rochette 73|05560||1he|1gn|o
+La Vieille Auberge|h|||Grand-Rue 265|05560||1i3|1gt|o
+Le Caribou|h||||05560||1ao|1f9|o
+Le Chal'heureux|h||||05560||1c3|1a0|o
+Le Monte Pente|h|||Cours François Bénard 7|05560||1hn|1gq|o
+Le Panestrel|h||||05560||1az|1er|o
+Les Carlines|h|||Rue Jean Commère|05560||1ct|1eu|o
+Pra Ste Marie Odalys|h||||05560||1io|1gn|o
+Refuge Napoléon|h|||Route du col de Vars 1425|05560||17l|1ih|o
+Chalet Le Peynier|ch||||05560||1d8|1eo|mo
+Chalet d'en Oh|ap|||Rue de la Chanalette 14|05560||1k1|1hr|mo
+Chalet des Écrins|ch||||05560||1cb|1es|mo
+Chalets Hosszu|ch|||Impasse du Goutail 8|05560||1jp|1hq|mo
+Chantelevent|ch|||Impasse du Goutail 2|05560||1ju|1hr|mo
+Croc Blanc|ch||||05560||1cq|1eg|mo
+Farigoule|ch||||05560||1kk|1hw|mo
+L'Escapade|ap|||Rue du Queyron 190|05560||1ho|1h4|mo
+L'Hostellerie|ap||||05560||1i2|1h4|mo
+L'Oratoire|ap||||05560||1jj|1ij|mo
+L'augusta|ap||||05560||1m2|1ge|mo
+La Cavale|ch||||05560||1ck|1dy|mo
+La Chanalette|ap||||05560||1mt|1g6|mo
+La Clavette|ap||||05560||1mb|1g9|mo
+La Coulette|ch||||05560||1kh|1hu|mo
+La Marmotte|ch||||05560||1bn|1f3|mo
+Le Bal des Neiges|ch||||05560||1bg|1ey|mo
+Le Bois Noir|ch||||05560||1da|1ep|mo
+Le Clos|ch||||05560||1cp|1dm|mo
+Le Coup de Sabre|ap||||05560||1ke|1hz|mo
+Le Cuzco|ap|||Cours François Bénard 761|05560||1j0|1ha|mo
+Le Dahu|ch||||05560||1co|1eh|mo
+Le Forest|ch||||05560||1lz|1g6|mo
+Le Grand Queyras|ap|||Cours François Bénard 1183|05560||1jz|1hl|mo
+Le Katia|ch||||05560||1cs|1dm|mo
+Le Pain de Sucre|ch||||05560||1cs|1ej|mo
+Le Parpaillon|ch||||05560||1cx|1e3|mo
+Le Queyron|ap|||Cours François Bénard 185|05560||1hm|1hb|mo
+Le Tamia|ch||||05560||1cl|1dg|mo
+Le Val Bel|ch||||05560||1bg|1f3|mo
+Les Bruyères|ap||||05560||1mg|1g6|mo
+Les Chabrières|ch||||05560||1cl|1e6|mo
+Les Cinq Soleils|ch||||05560||1cv|1e3|mo
+Les Crêtes|ap||||05560||1kh|1i4|mo
+Les Heureux|ch||||05560||1ce|1e2|mo
+Les Sagnes|ap||||05560||1if|1gm|mo
+Les Six Copains|ch||||05560||1cn|1el|mo
+Les Trois Flocons|ch||||05560||1bg|1fg|mo
+Les Trois Mazots|ap|||Rue du Queyron 142|05560||1hs|1h2|mo
+Les Verseaux Enneigés|ch||||05560||1ci|1do|mo
+Légendes d'Automne 1|ch|||Cours François Bénard 1024|05560||1ji|1hn|mo
+Peyre Folle|ch||||05560||1cl|1dy|mo
+Plein Soleil|ch||||05560||1cg|1dz|mo
+Rupicapra|ap||||05560||1hw|1gw|mo
+Tom Pouce|ch||||05560||1bi|1fc|mo
+U. Coulombu|ch||||05560||1be|1f1|mo
+Valjefre|ch||||05560||1cl|1ek|mo
 Village de Vacances Club du Soleil Vars|vv|3||Le Caribou|05560||||m
-refuge de Valbelle|ch||||05560||1h1|10t|m
+refuge de Valbelle|ch||||05560||1h1|10t|mo

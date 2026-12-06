@@ -1,6 +1,6 @@
 @f34064|43.7|3.2|fr|Le Caylar
 Hôtel du Rocher|h|2|30|130 route de millau|34520||1b8|vs
-Le Barry du Grand Chemin|mh|||Faubourg Saint-Martin 88|34520||19e|wh
+Le Barry du Grand Chemin|mh|||Faubourg Saint-Martin 88|34520||19e|wh|o
 Camping les 4 Templiers|cp|3||Route de Millau, D609|34520||1b8|vr|m
-Chalet (nom non renseigné)|ch||||34520||197|x4|m
-Co'Gite|ch|||Lotissement Les Rocailles|34520||19t|w5|m
+Chalet (nom non renseigné)|ch||||34520||197|x4|mo
+Co'Gite|ch|||Lotissement Les Rocailles|34520||19t|w5|mo

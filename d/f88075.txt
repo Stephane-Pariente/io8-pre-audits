@@ -11,56 +11,56 @@ Hôtel la Demeure des Deux Trésors|h|3|12|2 Rue De La Résistance|88250||1le|1d
 Hôtel le Couchetat|h|3|11|21 route de la basse des feignes|88250||1ki|156
 Hôtel Restaurant Home des Hautes Vosges|h|2|9|6 Chemin du Pré des Gouttes|88250||1nn|1w9
 Sarl la Cabane du Breuil|h|4|4|27 chemin du breuil|88250||1kv|1aj
-Auberge du Brabant|h|3|19||88250||1g7|1b5
-Auberge Hôtel Restaurant Le Pied du Hohneck|h||10|Route des Crêtes 1|88250||1th|2dn
-Chalet de La Moselotte|h|2|7||88250||1kb|1ls
-Auberge des Jonquilles|h||6|Chemin de la Retelère 4|88250||1s1|1ld
-Auberge des Hauts Viaux|h||5|Route de Lispach 53|88250||1wv|1tq
-Ferme Auberge Breitzhousen|mh||||88250||1qm|2a7
-Hôtel restaurant Le Chalet des Roches|h|||Rue des Noisettes 10|88250||1kw|1e4
-Influences|h|||Rue de l'Église 5|88250||1kq|1ce
-Le Chalet d'Artimont|mh||||88250||1tl|214
-La Ferme de ma Grand Mère|ch|4|10||88250||1ke|1ld|m
-Appartement touristique (nom non renseigné)|ap||5|Route du Brabant 71|88250||1g7|1bd|m
-Gîte : Ti-Marmaille|ch||3||88250||1k6|1lz|m
-Le Gîte de la Chèvrerie du Brabant|ch||3||88250||1hf|1c2|m
-La Baraque du Don Suisse|ch||2||88250||1jd|1o5|m
-Cabane du Pêcheur|ch||||88250||1jg|1o2|m
+Auberge du Brabant|h|3|19||88250||1g7|1b5|o
+Auberge Hôtel Restaurant Le Pied du Hohneck|h||10|Route des Crêtes 1|88250||1th|2dn|o
+Chalet de La Moselotte|h|2|7||88250||1kb|1ls|o
+Auberge des Jonquilles|h||6|Chemin de la Retelère 4|88250||1s1|1ld|o
+Auberge des Hauts Viaux|h||5|Route de Lispach 53|88250||1wv|1tq|o
+Ferme Auberge Breitzhousen|mh||||88250||1qm|2a7|o
+Hôtel restaurant Le Chalet des Roches|h|||Rue des Noisettes 10|88250||1kw|1e4|o
+Influences|h|||Rue de l'Église 5|88250||1kq|1ce|o
+Le Chalet d'Artimont|mh||||88250||1tl|214|o
+La Ferme de ma Grand Mère|ch|4|10||88250||1ke|1ld|mo
+Appartement touristique (nom non renseigné)|ap||5|Route du Brabant 71|88250||1g7|1bd|mo
+Gîte : Ti-Marmaille|ch||3||88250||1k6|1lz|mo
+Le Gîte de la Chèvrerie du Brabant|ch||3||88250||1hf|1c2|mo
+La Baraque du Don Suisse|ch||2||88250||1jd|1o5|mo
+Cabane du Pêcheur|ch||||88250||1jg|1o2|mo
 Camping Domaine du Haut des Bluches|cp|3||5 route des planches|88250||1j9|1ok|m
 Camping de Belle Hutte|cp|4||1 bis vouillé de belle hutte|88250||1tr|22l|m
-Chalet (nom non renseigné)|ch||||88250||1qw|1fd|m
-Chalet (nom non renseigné)|ch||||88250||1jv|1ek|m
-Chalet (nom non renseigné)|ch||||88250||1ie|1im|m
-Chalet (nom non renseigné)|ch||||88250||1lb|14s|m
-Chalet (nom non renseigné)|ch||||88250||1kd|152|m
-Chalet (nom non renseigné)|ch||||88250||1t4|20q|m
-Chalet (nom non renseigné)|ch||||88250||1su|209|m
-Chalet (nom non renseigné)|ch||||88250||1l6|14y|m
-Chalet (nom non renseigné)|ch||||88250||1jv|133|m
-Chalet (nom non renseigné)|ch||||88250||1so|20b|m
-Chalet (nom non renseigné)|ch||||88250||1sr|20g|m
-Chalet (nom non renseigné)|ch||||88250||1sz|20i|m
-Chalet (nom non renseigné)|ch||||88250||1t2|20l|m
-Chalet (nom non renseigné)|ch||||88250||1t8|20v|m
-Chalet du Rêve d'Icare|ch||||88250||1k5|1m1|m
-Gîte Arnould|ch|||Chemin Marcel Mauffrey 1|88250||1lh|1uq|m
-Gîtes & Châlets Pima|ch|||Traverse de la Roche 21 bis|88250||1ng|1de|m
-Gîtes de Moyenmont|ch||||88250||1mf|1i1|m
-L'Escargot Géant;Accueil Hébergements Insolites|ch||||88250||1jb|1o6|m
-La Fuste du Trappeur|ch||||88250||1j9|1nt|m
-La Maison du Hobbit|ch||||88250||1j9|1nw|m
-La Tribu Perchée|ch||||88250||1je|1nu|m
-Le Chîtelet|ch||||88250||1ts|225|m
-Le Coin de Paradis|ch||||88250||1o1|1e6|m
-Le Couarôge|ap|||Route de Vologne 83|88250||1pl|1xv|m
-Le Grand Tétras|ch||||88250||1iw|19z|m
-Le Rouge Feigne|ch||||88250||1qs|1nb|m
-Les Tannes|ch||||88250||1m0|16x|m
-Les chantenées|ch||||88250||1pr|1il|m
+Chalet (nom non renseigné)|ch||||88250||1qw|1fd|mo
+Chalet (nom non renseigné)|ch||||88250||1jv|1ek|mo
+Chalet (nom non renseigné)|ch||||88250||1ie|1im|mo
+Chalet (nom non renseigné)|ch||||88250||1lb|14s|mo
+Chalet (nom non renseigné)|ch||||88250||1kd|152|mo
+Chalet (nom non renseigné)|ch||||88250||1t4|20q|mo
+Chalet (nom non renseigné)|ch||||88250||1su|209|mo
+Chalet (nom non renseigné)|ch||||88250||1l6|14y|mo
+Chalet (nom non renseigné)|ch||||88250||1jv|133|mo
+Chalet (nom non renseigné)|ch||||88250||1so|20b|mo
+Chalet (nom non renseigné)|ch||||88250||1sr|20g|mo
+Chalet (nom non renseigné)|ch||||88250||1sz|20i|mo
+Chalet (nom non renseigné)|ch||||88250||1t2|20l|mo
+Chalet (nom non renseigné)|ch||||88250||1t8|20v|mo
+Chalet du Rêve d'Icare|ch||||88250||1k5|1m1|mo
+Gîte Arnould|ch|||Chemin Marcel Mauffrey 1|88250||1lh|1uq|mo
+Gîtes & Châlets Pima|ch|||Traverse de la Roche 21 bis|88250||1ng|1de|mo
+Gîtes de Moyenmont|ch||||88250||1mf|1i1|mo
+L'Escargot Géant;Accueil Hébergements Insolites|ch||||88250||1jb|1o6|mo
+La Fuste du Trappeur|ch||||88250||1j9|1nt|mo
+La Maison du Hobbit|ch||||88250||1j9|1nw|mo
+La Tribu Perchée|ch||||88250||1je|1nu|mo
+Le Chîtelet|ch||||88250||1ts|225|mo
+Le Coin de Paradis|ch||||88250||1o1|1e6|mo
+Le Couarôge|ap|||Route de Vologne 83|88250||1pl|1xv|mo
+Le Grand Tétras|ch||||88250||1iw|19z|mo
+Le Rouge Feigne|ch||||88250||1qs|1nb|mo
+Les Tannes|ch||||88250||1m0|16x|mo
+Les chantenées|ch||||88250||1pr|1il|mo
 Prl la Clairière aux Cabanes|pr|3||76 RUE DU HOHNECK|88250||1kb|1ls|m
-Refuge Improbable|ch||||88250||1jb|1nq|m
-Rêve de Gosses|ch||||88250||1jj|1nm|m
-Shm|ch||||88250||1us|2cy|m
-Un Amour de Chalet|ch||||88250||1j9|1o0|m
-Vieille Ferme Du Brabant|ch||||88250||1h9|1bz|m
+Refuge Improbable|ch||||88250||1jb|1nq|mo
+Rêve de Gosses|ch||||88250||1jj|1nm|mo
+Shm|ch||||88250||1us|2cy|mo
+Un Amour de Chalet|ch||||88250||1j9|1o0|mo
+Vieille Ferme Du Brabant|ch||||88250||1h9|1bz|mo
 Village  de Vacances Odcvl Pont du Metty|vv|3||21 rue de la Courbe|88250||1tm|1qk|m

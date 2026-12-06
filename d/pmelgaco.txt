@@ -7,7 +7,7 @@ Hotel Boavista II|h|3|22|Peso-Paderne|4960-235|Paderne|1l1|vh
 Hotel Miracastro|h|3|14|Lugar da Vila - Vila de Castro Laboreiro|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|zh|1ug
 Solar do Castelo|th||6|Rua de Baixo nº 11 e nº 27|4960-514|União Das Freguesias De Vila E Roussas|1nc|12w
 Quinta da Calçada|th||3|São Julião|4960-614|União Das Freguesias De Vila E Roussas|1o3|147
-Pousada da Juventude de Melgaço|ah||18||4960-326||1pk|zg
+Pousada da Juventude de Melgaço|ah||18||4960-326||1pk|zg|o
 Hotel Storytellers Valley|hr|4|13|Paderne|4960-267|Paderne|1kx|uy
 Casa Fonte do Laboreiro|cc||6|Vila- Castro Laboreiro|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|zz|1uy
 Melgaço Alvarinho Houses|ag||5|Lugar de Pinheiro|4960-254|Paderne|1fr|xt
@@ -72,8 +72,8 @@ Casa do Pedro|cc||1|Cainheiras|4960-032|União Das Freguesias De Castro Laboreir
 Casa do Piorno|cc||1|Branda da Aveleira|4960-160|Gave|py|x5
 Moinho do Poço Verde|cc||1|Vila - Castro Laboreiro|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|126|1vk
 Moinho do Poço Verde - Moinho de Cacau|cc||1|Vila - Castro Laboreiro|4960-061|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|126|1vk
-Aldeia de Pontes|mh||||||oe|1tm
-Boasvista 1|h||||||1kw|vf
-Casa das Cortes|mh||||||1ii|12b
+Aldeia de Pontes|mh||||||oe|1tm|o
+Boasvista 1|h||||||1kw|vf|o
+Casa das Cortes|mh||||||1ii|12b|o
 Parque de Campismo e Caravanismo das Termas do Peso|cp|||Lugar do Peso|4960-256|União Das Freguesias De Prado E Remoães|1l2|wy|m
 Parque de Campismo e Caravanismo de Lamas de Mouro|cp|||LU de Porto Ribeiro|4960-170|União Das Freguesias De Castro Laboreiro E Lamas De Mouro|11o|1ko|m

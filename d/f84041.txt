@@ -1,8 +1,8 @@
 @f84041|44.0|5.0|fr|Crillon-le-Brave
 Hôtel Crillon le Brave|h|5|34|Place de l'église|84410||wx|13x
-Maison de Crillon|h|5|36|Chemin de Bedoin 2|84410||w9|14d
-Le Chat Sur Le Toit|mh|||Chemin de Saint-Pierre à Crillon 205|84410||so|13w
-Pont De Crillon|mh|||Chemin de Saint-Pierre à Crillon 99|84410||sv|147
-La Villa Le-Brave|ch||||84410||x4|13l|m
-Le Cyprès|ch||||84410||xl|13l|m
-Mas Fanny|ch||||84410||xb|13g|m
+Maison de Crillon|h|5|36|Chemin de Bedoin 2|84410||w9|14d|o
+Le Chat Sur Le Toit|mh|||Chemin de Saint-Pierre à Crillon 205|84410||so|13w|o
+Pont De Crillon|mh|||Chemin de Saint-Pierre à Crillon 99|84410||sv|147|o
+La Villa Le-Brave|ch||||84410||x4|13l|mo
+Le Cyprès|ch||||84410||xl|13l|mo
+Mas Fanny|ch||||84410||xb|13g|mo

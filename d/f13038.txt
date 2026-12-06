@@ -3,10 +3,10 @@ Hôtel Belesso|h|3|38|36 avenue des Baux|13990||zt|wp
 Best Western Hôtel Val Majour|h|3|32|22 Avenue d'Arles|13990||y1|s9
 Chalvidal Audrey|h|4|23|118 avenue Frédéric Mistral|13990||z3|t1
 Hostellerie de la Tour|h|2|10|3 RUE DES PLUMELETS|13990||z4|se
-Auberge des Balastres|h||||13990||10u|tn
-Hôtel st Victor|h||||13990||w4|r5
-La Maison de Fontvieille|mh||||13990||z9|uj
-La Regalido|h||||13990||ze|uh
+Auberge des Balastres|h||||13990||10u|tn|o
+Hôtel st Victor|h||||13990||w4|r5|o
+La Maison de Fontvieille|mh||||13990||z9|uj|o
+La Regalido|h||||13990||ze|uh|o
 Camping Huttopia Fontvieille|cp|3||Rue Michelet|13990||zd|wp|m
-Chalet Mas Saint-Paul|ch|||Chemin du Patîs 100|13990||zj|rp|m
-Le Clos|ap||||13990||ya|un|m
+Chalet Mas Saint-Paul|ch|||Chemin du Patîs 100|13990||zj|rp|mo
+Le Clos|ap||||13990||ya|un|mo

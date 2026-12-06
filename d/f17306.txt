@@ -19,17 +19,17 @@ Hôtel The Originals Access Corinna Royan|h|2|14|5 rue des Amazones|17200||xy|19
 Hôtel Rêve de Sable|h|3|11|10 place du Maréchal Foch|17200||y7|1df
 Hôtel Emilie|h|1|8|23 avenue Emilie|17200||zd|15g
 Seakub Hôtel|h|3|8|6 place Foch|17200||y8|1df
-Apparthôtel N°3|h||||17200||yp|1bs
-Farandole|h|1|||17200||x5|1ey
-Hôtel Aunis-Saintonge|h|2||Rue Gambetta 14|17200||yc|1be
-Hôtel Beau Rivage|h|2|||17200||xe|1a0
-Hôtel Cordouan - Thalazur|h|4||Allée des Rochers 6|17200||wv|185
-Hôtel Foncillon|h|3|||17200||xd|1a6
-Hôtel de la Plage|h|2|||17200||y8|1bd
+Apparthôtel N°3|h||||17200||yp|1bs|o
+Farandole|h|1|||17200||x5|1ey|o
+Hôtel Aunis-Saintonge|h|2||Rue Gambetta 14|17200||yc|1be|o
+Hôtel Beau Rivage|h|2|||17200||xe|1a0|o
+Hôtel Cordouan - Thalazur|h|4||Allée des Rochers 6|17200||wv|185|o
+Hôtel Foncillon|h|3|||17200||xd|1a6|o
+Hôtel de la Plage|h|2|||17200||y8|1bd|o
 Camping Campéole Clairefontaine|cp|4||Rue du colonel Lachaud|17200||105|15l|m
 Camping Chant des Oiseaux|cp|3||19 rue des sansonnets|17200||14p|1bm|m
 Camping l'Orée des Bois|cp|2||9 rue des sansonnets|17200||14d|1c9|m
 Camping le Royan|cp|4||10 rue des bleuets|17200||145|17v|m
 Camping les Chevrefeuilles|cp|4||11 allée de chèvrefeuilles|17200||16u|1e1|m
 Capfun Camping les Coquelicots|cp|4||7 rue des Coquelicots|17200||14h|19n|m
-Hôtel (nom non renseigné)|h|2||Avenue du Maréchal Leclerc|17200||xy|1dv|m
+Hôtel (nom non renseigné)|h|2||Avenue du Maréchal Leclerc|17200||xy|1dv|mo

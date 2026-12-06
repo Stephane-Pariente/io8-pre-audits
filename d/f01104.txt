@@ -1,7 +1,7 @@
 @f01104|46.0|5.7|fr|Chézery-Forens
-Hôtel restaurant du Commerce - Blanc|h||||01410||1po|1a5
-La Biolaz|mh||||01200||1e4|159
-Le Relais des Moines|mh|||Rue de la Fromagerie|01410||1pk|1a7
+Hôtel restaurant du Commerce - Blanc|h||||01410||1po|1a5|o
+La Biolaz|mh||||01200||1e4|159|o
+Le Relais des Moines|mh|||Rue de la Fromagerie|01410||1pk|1a7|o
 Camping le Valserine|cp|4||Route de Confort|01410||1l4|18z|m
-Gîte Le Tilleret|ch||||01410||1t8|1d0|m
-Le petit Mannet|ch||||01410||1sm|16v|m
+Gîte Le Tilleret|ch||||01410||1t8|1d0|mo
+Le petit Mannet|ch||||01410||1sm|16v|mo

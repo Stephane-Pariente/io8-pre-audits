@@ -7,7 +7,7 @@ Hôtel le Domaine de Saint-Palais|h|3|15|50 rue du logis|17420||161|1hh
 Hôtel Villa Cordouan|h|2|12|133 avenue de la Grande Côte|17420||15b|1f7
 Hôtel les Flots|h|2|8|44-46 avenue de la Grande Côte|17420||14v|1kc
 Hôtel Hemen|h|4|3|3 rue des bains|17420||13h|1n3
-Hôtel Régina|h||||17420||13i|1n4
+Hôtel Régina|h||||17420||13i|1n4|o
 Camping Puits de l'Auture|cp|4||151 avenue de la grande Côte|17420||15j|1el|m
 Camping Tahiti|cp|3||27 rue des Palombes|17420||168|1ed|m
 Camping Yukadi Village le Logis|cp|4||22 rue des palombes|17420||166|1h2|m
@@ -20,5 +20,5 @@ Camping le Domaine de Bernezac|cp|3||2 avenue de Bernezac|17420||13m|1q2|m
 Camping le Repos|cp|2||25 rue des palombes|17420||166|1ea|m
 Camping les Ormeaux|cp|3||22 avenue des Peupliers|17420||14m|1q2|m
 Camping les Pins|cp|4||4 rue des Fougères|17420||17r|1rv|m
-HomeExchange|ap||||17420||13y|1o0|m
-Maison d'hôtes (nom non renseigné)|mh||||17420||16d|1qw|m
+HomeExchange|ap||||17420||13y|1o0|mo
+Maison d'hôtes (nom non renseigné)|mh||||17420||16d|1qw|mo

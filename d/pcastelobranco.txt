@@ -5,8 +5,8 @@ Hotel Terminal|h|2|36|Rua do Terminal, nº4|6000-198|Castelo Branco|tx|1gl
 Hotel Império do Rei|h|2|18|Rua dos Prazeres, n.º 20|6000-209|Castelo Branco|yy|1m8
 Casa 3 - Lugares de Castraleuca|ha|2|12|Avenida General Humberto Delgado, nº 3|6000-081|Castelo Branco|yq|1nh
 Hotel Campo do Rosmaninho|h|4|9|Estrada Nacional 240, Km 7 - Escalos de Baixo|6005-150|Escalos De Baixo|1d5|2i3
-Guest House Esplanada|h||11|Rua Doutor Antonio dos Santos Amaral 11|||wn|1k8
-Belo Campo|mh||7|Rua do Jogo 65|9900-330||-937|-4i58
+Guest House Esplanada|h||11|Rua Doutor Antonio dos Santos Amaral 11|||wn|1k8|o
+Belo Campo|mh||7|Rua do Jogo 65|9900-330||-937|-4i58|o
 Solar de Alcains - Hotelaria e Turismo Rural, L.da|cc||7|Quinta de S. Pedro - Alcains Gare|6005-063|Alcains|1p5|20r
 Couto dos Pardinhos|ag||6|Couto dos Pardinhos|6000-580|Monforte Da Beira|g9|3nc
 Monte das Ferrarias|ag||6|Monte das Ferrarias|6000-580|Monforte Da Beira|1c|39j
@@ -17,14 +17,14 @@ Casa D'Aldeia|cc||4|Rua Velha nºs 10 e 12|6000-580|Monforte Da Beira|b2|342
 Casa do Balcão Turismo em Espaço Rural (TER) Casa de Campo|cc||4|Rua do Fundo, 36 Póvoa de Rio de Moinhos|6000-610|União Das Freguesias De Póvoa De Rio De Moinhos E Cafede|1v0|1ia
 Casas do Regato|cc||4|Herdade do Regato - Rua Batista, Nº 9|6000-610|União Das Freguesias De Póvoa De Rio De Moinhos E Cafede|1u8|1hs
 Leiturismo|cc||4|Rua da Ladeira, nº 5, Sobral do Campo|6000-730|Sobral Do Campo|2an|11l
-Quinta da Maria|mh||3|Extremo 5|9900-333||-92x|-4i1z
-Hostel O Morro|ah|||Lugar do Rosto Alto 308|9900-323||-8x0|-4ieb
-Pousada da Juventude|ah|||Rua Doutor Francisco José Palmeiro|6000-230||xp|1iw
-Quinta da Meia Eira|mh|||Rua dos Inocentes 1|9900-323||-92s|-4i9l
-Quinta das Bunganvílias|mh||||9900-330||-937|-4i4a
-Residencial Horta d' Alva|h|||Rua Engenheiro Frederico Ulrich 40|6000-223||xs|1nu
-Quinta do Araçal|ap||3|Rua da Carreira 96|9900-323||-938|-4i6y|m
-Cantinho da Ribeira|ch||2|Rua da Ribeira Grande 47|9900-331||-931|-4i42|m
-Casa Vista do Morro|ch||1|Calço da Cruz 240|9900-323||-8zd|-4id3|m
-Casa 92|ap|||Avenida General Humberto Delgado 92|6000-081||ye|1m8|m
+Quinta da Maria|mh||3|Extremo 5|9900-333||-92x|-4i1z|o
+Hostel O Morro|ah|||Lugar do Rosto Alto 308|9900-323||-8x0|-4ieb|o
+Pousada da Juventude|ah|||Rua Doutor Francisco José Palmeiro|6000-230||xp|1iw|o
+Quinta da Meia Eira|mh|||Rua dos Inocentes 1|9900-323||-92s|-4i9l|o
+Quinta das Bunganvílias|mh||||9900-330||-937|-4i4a|o
+Residencial Horta d' Alva|h|||Rua Engenheiro Frederico Ulrich 40|6000-223||xs|1nu|o
+Quinta do Araçal|ap||3|Rua da Carreira 96|9900-323||-938|-4i6y|mo
+Cantinho da Ribeira|ch||2|Rua da Ribeira Grande 47|9900-331||-931|-4i42|mo
+Casa Vista do Morro|ch||1|Calço da Cruz 240|9900-323||-8zd|-4id3|mo
+Casa 92|ap|||Avenida General Humberto Delgado 92|6000-081||ye|1m8|mo
 Parque de Campismo de Castelo Branco|cp|3||Estrada Nacional 18|6000-113|Castelo Branco|17v|1l1|m

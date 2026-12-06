@@ -20,24 +20,24 @@ Hôtel la Pagézie|h|3|11|Route de Temniac|24200||1la|xv
 Hôtel la Maison des Peyrat|h|3|10|270 chemin Marcel Deviers|24200||1gx|yw
 Hôtel le Madrigal|h|2|9|50 avenue de Selves|24200||1ia|vr
 Hôtel le Petit Manoir|h|4|9|3 passage Emmanuel Payen|24200||1gu|w7
-La Pivoine|mh||1|Rue Montaigne 1|24200||1gj|wi
-Hôtel Meysset|h||||24200||1jq|sn
-Hôtel altica Sarlat|h|2||24|24200||1ct|v5
-Inter-Hotel Albizia|h|2|||24200||1ro|t2
-La Casa Baccata|mh|||Rue André Breton 222|24200||1g3|tw
-La Lanterne Chambre d’hôtes|h|||9|24200||1gk|wq
-La Madelaine|h||||24200||1h6|vy
-Le Casse Noix|mh||||24200||1ff|vi
-Les bories in thé city|mh||||24200||1fq|wb
-M.C Caminade|mh|||Coste Vert|24200||1aj|16v
-Sarlat|h|3||10|24200||1fk|103
-Villa des consuls|h|||3|24200||1gt|w2
+La Pivoine|mh||1|Rue Montaigne 1|24200||1gj|wi|o
+Hôtel Meysset|h||||24200||1jq|sn|o
+Hôtel altica Sarlat|h|2||24|24200||1ct|v5|o
+Inter-Hotel Albizia|h|2|||24200||1ro|t2|o
+La Casa Baccata|mh|||Rue André Breton 222|24200||1g3|tw|o
+La Lanterne Chambre d’hôtes|h|||9|24200||1gk|wq|o
+La Madelaine|h||||24200||1h6|vy|o
+Le Casse Noix|mh||||24200||1ff|vi|o
+Les bories in thé city|mh||||24200||1fq|wb|o
+M.C Caminade|mh|||Coste Vert|24200||1aj|16v|o
+Sarlat|h|3||10|24200||1fk|103|o
+Villa des consuls|h|||3|24200||1gt|w2|o
 Camping Domaine de Loisirs le Montant|cp|4||Le Montant|24200||1hx|yj|m
 Camping Huttopia Sarlat|cp|4||Route de la croix d'Allon|24200||1ii|zo|m
 Camping le Caminel|cp|3||Route de Caminel|24200||1o7|yr|m
 Camping les Acacias|cp|3||8 rue Louis De Champagne|24200||17s|123|m
-Le Ferme d'Olivia|ch||||24200||1lw|s4|m
-Loft Montaigne|ap|||1|24200||1gk|wp|m
+Le Ferme d'Olivia|ch||||24200||1lw|s4|mo
+Loft Montaigne|ap|||1|24200||1gk|wp|mo
 Prl les Chalets d'Argentouleau|pr|3||2 route d'Argentouleau|24200||1ix|ss|m
 Prl les Chalets du Perigord|pr|3||150 allée de la Chenaie|24200||1ei|zo|m
-Sarlat Catalina|ap|||Rue d'Albusse 1|24200||1gp|wp|m
+Sarlat Catalina|ap|||Rue d'Albusse 1|24200||1gp|wp|mo

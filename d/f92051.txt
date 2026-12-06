@@ -6,6 +6,6 @@ Hôtel Charlemagne|h|3|37|1 rue Charcot|92200||1fa|182
 Hôtel 37 Bis|h|4|34|37 bis avenue du Roule|92200||1ej|1dt
 Hôtel Neuilly Park|h|3|30|23 rue Madeleine Michelis|92200||1ej|1d3
 Hôtel le 5 Particulier|h|4|29|5 rue Paul Déroulède|92200||1du|1cm
-Crowne Plaza Paris - Neuilly|h||||92200||1gv|1d7
-Hôtel du Château|h||||92200||1fq|18q
-Le Jardin de Neuilly|h||||92200||1dv|1cl
+Crowne Plaza Paris - Neuilly|h||||92200||1gv|1d7|o
+Hôtel du Château|h||||92200||1fq|18q|o
+Le Jardin de Neuilly|h||||92200||1dv|1cl|o

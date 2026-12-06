@@ -8,47 +8,47 @@ Hôtel Restaurant Edelweiss|h|2|19|7  boulevard Latapie Flurin|65110||1gn|1f1
 Hôtel du Lion d'Or|h|3|17|12 rue Richelieu|65110||1gk|1fz
 Hôtel le Pas de l'Ours|h|2|15|21 rue de la raillère|65110||1fq|1fz
 Hôtel le Bois Joli|h|3|14|1 place du Maréchal Foch|65110||1ge|1fn
-Le Clot de la Hount B&B|mh||2|Le Cerbillona|65110||1j3|1hy
-Gîte Beau Soleil|ah||||65110||1fw|1g6
-Hôtellerie Pont d'Espagne|h|||Quartier Pont d'Espagne|65110||160|18f
-Hôtellerie de la Fruitière|h||||65110||16f|1jz
-La Balaguère|mh||||65110||1kl|1ib
-Les Ruisseaux - Chambres d’hôtes|mh|||Route de Pierrefitte 53|65110||1vs|1n6
-Quin Te Va|h|2|||65110||1fq|1fz
-Aux quatre Vents|ap||||65110||1gi|1fe|m
+Le Clot de la Hount B&B|mh||2|Le Cerbillona|65110||1j3|1hy|o
+Gîte Beau Soleil|ah||||65110||1fw|1g6|o
+Hôtellerie Pont d'Espagne|h|||Quartier Pont d'Espagne|65110||160|18f|o
+Hôtellerie de la Fruitière|h||||65110||16f|1jz|o
+La Balaguère|mh||||65110||1kl|1ib|o
+Les Ruisseaux - Chambres d’hôtes|mh|||Route de Pierrefitte 53|65110||1vs|1n6|o
+Quin Te Va|h|2|||65110||1fq|1fz|o
+Aux quatre Vents|ap||||65110||1gi|1fe|mo
 Camping Cabaliros|cp|3||93 avenue du Mamelon Vert|65110||1ka|1h9|m
 Camping le Gr 10|cp|3||Quartier Concé|65110||1oc|1ld|m
 Camping le Péguère|cp|3||31 route de Pierrefitte|65110||1kb|1hx|m
 Camping les Gleres|cp|3||19 route de pierrefitte|65110||1i0|1g2|m
-Chalet (nom non renseigné)|ch|||Route du Cambasque|65110||1ha|1da|m
-Galitzine|ap||||65110||1ge|1ey|m
-L'Azun|ap||||65110||1gb|1fy|m
-Le Chalet 1900|ap||||65110||1gu|1ez|m
-Le Litarou|ap||||65110||1gr|1fl|m
-Les Agudes|ap||||65110||1gb|1fy|m
-Les Airelles|ap||||65110||1gk|1f5|m
-Les Ambassadeurs|ap|||Rue Richelieu 11|65110||1gh|1fw|m
-Les Chalets de Peyrelance|ap||||65110||1i5|1h2|m
-Les Lilas|ap||||65110||1gj|1fa|m
-Résidence Astoria|ap||||65110||1ge|1ff|m
-Résidence Denise Bernet|ap||||65110||1gr|1fb|m
-Résidence Excelsior|ap||||65110||1gi|1fh|m
-Résidence Iberia|ap||||65110||1gf|1fz|m
-Résidence L'Impérial|ap||||65110||1gi|1f6|m
-Résidence Le Bordeaux|ap|||Rue Richelieu 23|65110||1gp|1fw|m
-Résidence Le Monne|ap||||65110||1gj|1f6|m
-Résidence Le grand Duc|ap||||65110||1gr|1ex|m
-Résidence Les 3 Pics|ap||||65110||1go|1fp|m
-Résidence Melba|ap||||65110||1gj|1fp|m
-Résidence Mouré|ap||||65110||1gp|1fc|m
-Résidence Mozart|ap||||65110||1gi|1ez|m
-Résidence Pereira|ap|||Rue Richelieu 21|65110||1gn|1fx|m
-Résidence Régina|ap|||Avenue du Mamelon vert 3|65110||1gc|1ff|m
-Résidence Sainte Cécile|ap||||65110||1gl|1f5|m
-Résidence St Jean|ap||||65110||1gm|1f9|m
-Résidence Victor Hugo|ap|||Avenue du Général Leclerc 14|65110||1gp|1fq|m
-Résidence des Thermes|ap||||65110||1g8|1fy|m
-Résidence le Lisey|ap|3|||65110||1hz|1hb|m
-Résidence les Chalets d'Estive|ap||||65110||1ic|1h8|m
-Villa Eugénie|ap||||65110||1gh|1f0|m
+Chalet (nom non renseigné)|ch|||Route du Cambasque|65110||1ha|1da|mo
+Galitzine|ap||||65110||1ge|1ey|mo
+L'Azun|ap||||65110||1gb|1fy|mo
+Le Chalet 1900|ap||||65110||1gu|1ez|mo
+Le Litarou|ap||||65110||1gr|1fl|mo
+Les Agudes|ap||||65110||1gb|1fy|mo
+Les Airelles|ap||||65110||1gk|1f5|mo
+Les Ambassadeurs|ap|||Rue Richelieu 11|65110||1gh|1fw|mo
+Les Chalets de Peyrelance|ap||||65110||1i5|1h2|mo
+Les Lilas|ap||||65110||1gj|1fa|mo
+Résidence Astoria|ap||||65110||1ge|1ff|mo
+Résidence Denise Bernet|ap||||65110||1gr|1fb|mo
+Résidence Excelsior|ap||||65110||1gi|1fh|mo
+Résidence Iberia|ap||||65110||1gf|1fz|mo
+Résidence L'Impérial|ap||||65110||1gi|1f6|mo
+Résidence Le Bordeaux|ap|||Rue Richelieu 23|65110||1gp|1fw|mo
+Résidence Le Monne|ap||||65110||1gj|1f6|mo
+Résidence Le grand Duc|ap||||65110||1gr|1ex|mo
+Résidence Les 3 Pics|ap||||65110||1go|1fp|mo
+Résidence Melba|ap||||65110||1gj|1fp|mo
+Résidence Mouré|ap||||65110||1gp|1fc|mo
+Résidence Mozart|ap||||65110||1gi|1ez|mo
+Résidence Pereira|ap|||Rue Richelieu 21|65110||1gn|1fx|mo
+Résidence Régina|ap|||Avenue du Mamelon vert 3|65110||1gc|1ff|mo
+Résidence Sainte Cécile|ap||||65110||1gl|1f5|mo
+Résidence St Jean|ap||||65110||1gm|1f9|mo
+Résidence Victor Hugo|ap|||Avenue du Général Leclerc 14|65110||1gp|1fq|mo
+Résidence des Thermes|ap||||65110||1g8|1fy|mo
+Résidence le Lisey|ap|3|||65110||1hz|1hb|mo
+Résidence les Chalets d'Estive|ap||||65110||1ic|1h8|mo
+Villa Eugénie|ap||||65110||1gh|1f0|mo
 Village de Vacances le Domaine de Pyrène les Marronniers|vv|3||49 avenue du mamelon vert|65110||1i7|1f1|m

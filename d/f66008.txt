@@ -23,12 +23,12 @@ Auberge du Bon Vivant|h|2|10|1 route de la Mer|66700||15n|10n
 Hôtel les Charmettes|h|3|10|30 avenue du tech|66700||17c|13l
 Hôtel Oasis le Racou|h|1|9|20 avenue torre d'en sorra|66700||127|16y
 Hôtel le Méditerranée Argelès|h|2|8|Chemin du pas de las baques|66700||1c9|yy
-Hôtel & Spa Les Mouettes|h||||66700||114|18x
-Plage des Pins|h||||66700||17n|14l
-Villa Côte Vermeille|mh||||66700||10o|16h
-Villa les sirènes|h|2|||66700||17u|13x
-l'Hostalet|h||||66700||14v|y2
-Hôtel (nom non renseigné)|h|3|49||66700||19r|v4|m
+Hôtel & Spa Les Mouettes|h||||66700||114|18x|o
+Plage des Pins|h||||66700||17n|14l|o
+Villa Côte Vermeille|mh||||66700||10o|16h|o
+Villa les sirènes|h|2|||66700||17u|13x|o
+l'Hostalet|h||||66700||14v|y2|o
+Hôtel (nom non renseigné)|h|3|49||66700||19r|v4|mo
 Camping Al Sol|cp|5||Route de Taxo d'Amont|66700||1d4|pj|m
 Camping Argelès Vacances|cp|4||Chemin de Néguebous|66700||18e|x1|m
 Camping Beauséjour|cp|4||Avenue du tech|66700||17q|13e|m
@@ -75,14 +75,14 @@ Camping les Peupliers|cp|3||Avenue du Général de Gaulle|66700||15u|14b|m
 Camping les Pingouins|cp|3||Chemin de la salanque|66700||1ab|10j|m
 Camping les Pins|cp|4||Avenue du Tech|66700||17q|13e|m
 Camping Équinoxe|cp|3||Route du littoral|66700||1bk|12i|m
-Gite Wanakaset|ch||||66700||y0|s8|m
-Gîte du Roua|ch||||66700||11w|re|m
-L'Orangeraie|ap||||66700||13m|wo|m
-Les Pierres de la Massane|ap||||66700||133|s8|m
-Mas Paret|ap||||66700||10y|oq|m
-Mon Faré|ch||||66700||12o|11h|m
+Gite Wanakaset|ch||||66700||y0|s8|mo
+Gîte du Roua|ch||||66700||11w|re|mo
+L'Orangeraie|ap||||66700||13m|wo|mo
+Les Pierres de la Massane|ap||||66700||133|s8|mo
+Mas Paret|ap||||66700||10y|oq|mo
+Mon Faré|ch||||66700||12o|11h|mo
 Parc Résidentiel de Loisirs le Bois Fleuri|pr|5||Route de Sorède|66700||13k|u9|m
 Prl le Méditerranée Argelès|pr|5||Chemin du pas de las baques|66700||1c9|yy|m
-Villa Capricorne|ap||||66700||118|1br|m
+Villa Capricorne|ap||||66700||118|1br|mo
 Village de Vacances Azureva Argelès-Sur-Mer|vv|2||Chemin de Valmy|66700||111|105|m
 Village de Vacances Fondation Maison de la Gendarmerie Argelès-Sur-Mer|vv|2||Route de Collioure|66700||131|11m|m

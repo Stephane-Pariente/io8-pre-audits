@@ -1,9 +1,9 @@
 @f29236|47.7|-3.8|fr|Riec-sur-Bélon
 Hôtel de Keristinec|h|3|18|Lieu-dit Kéristinec|29340||z7|103
 Hôtel le Ty Ru Sas|h|2|12|10, rue François Cadoret|29340||13q|to
-Domaine de Kerstinec|h|3|18|Route de Moëllan|29940||zc|10b
-Chambre d'hôtes les 3 Kois|h|||Chemin de Sainte-Marguerite 1|29340||17o|k1
+Domaine de Kerstinec|h|3|18|Route de Moëllan|29940||zc|10b|o
+Chambre d'hôtes les 3 Kois|h|||Chemin de Sainte-Marguerite 1|29340||17o|k1|o
 Camping Château de Bélon|cp|2||Port de bélon|29340||||m
-Gîte de Boutrec|ch||||29340||y2|i8|m
-Gîte de Questélan - La Maison Bleue|ch|||2|29340||vm|ni|m
+Gîte de Boutrec|ch||||29340||y2|i8|mo
+Gîte de Questélan - La Maison Bleue|ch|||2|29340||vm|ni|mo
 Village de Vacances Vtf Ker Belen|vv|3||Lanneguy|29340||y2|uo|m

@@ -1,7 +1,7 @@
 @f30028|44.0|4.5|fr|Bagnols-sur-Cèze
 Hotel de la Bourse Bagnols sur Ceze|h|3|8|4 Rue André Sautel|30200||192|y6
-Résidence des Oliviers|h||69|Chemin de Bourdilhan 650|30200||167|xf
-Hôtel Bar des Sports|h||12|Rue du Chien 1|30200||19s|x4
-Château du Val de Cèze|h|||Rue Léon Fontaine 69|30200||18b|10i
+Résidence des Oliviers|h||69|Chemin de Bourdilhan 650|30200||167|xf|o
+Hôtel Bar des Sports|h||12|Rue du Chien 1|30200||19s|x4|o
+Château du Val de Cèze|h|||Rue Léon Fontaine 69|30200||18b|10i|o
 Camping la Coquille|cp|3||Route de Carmignan|30200||1cb|10p|m
 Camping les Genêts d'Or|cp|4||1840 chemin de Carmignan|30200||1c8|122|m

@@ -1,5 +1,5 @@
 @f38359|45.0|5.1|fr|Saint Antoine l'Abbaye
 Hôtel les Tanins|h|2|7|411 rue du commandant Hector Garaud|38160||1cg|wb
-Chambres d'hôtes l'Antonin|h||||38160||1cf|wg
-Chez Camille|h||||38160||1cg|wb
-La Miellerie|h||||38160||1cw|w0
+Chambres d'hôtes l'Antonin|h||||38160||1cf|wg|o
+Chez Camille|h||||38160||1cg|wb|o
+La Miellerie|h||||38160||1cw|w0|o

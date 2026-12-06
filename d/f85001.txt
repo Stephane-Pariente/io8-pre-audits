@@ -1,6 +1,6 @@
 @f85001|46.2|-1.5|fr|L'Aiguillon-la-Presqu'île
-Hôtel du Port|h||||85460||11u|1fl
-Le Grand Large|h|||Avenue de l'Ingénieur Guiet 47|85460||11e|1aj
+Hôtel du Port|h||||85460||11u|1fl|o
+Le Grand Large|h|||Avenue de l'Ingénieur Guiet 47|85460||11e|1aj|o
 Camping Grand R|cp|4||132 route de la Tranche-sur-Mer|85460||130|18r|m
 Camping la Baie|cp|4||Boulevard du Communal|85460||10b|1jq|m
 Camping la Pinède|cp|3||100 route de la Pointe d'Arçay|85460||yk|1f5|m
@@ -11,5 +11,5 @@ Camping le Pré des Sables|cp|3||Rue Jean Racine|85460||12g|1gy|m
 Camping les Flots Bleus|cp|4||Avenue des Chardons|85460||yr|1eh|m
 Camping les Tulipes|cp|2||173 route de la Tranche|85460||13x|16y|m
 Camping les Violettes|cp|4||Route de la Tranche|85460||12n|19d|m
-Hôtel (nom non renseigné)|h||||85460||10s|1bi|m
+Hôtel (nom non renseigné)|h||||85460||10s|1bi|mo
 Village de Vacances Domaine de la Presqu'ile|vv|4||146 route de la pointe d'Arcay|85460||xj|1g6|m

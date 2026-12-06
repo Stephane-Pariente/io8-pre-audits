@@ -1,10 +1,10 @@
 @f22353|48.7|-3.7|fr|Trégastel
 Résidence Belambra Clubs le Castel Sainte-Anne|rt|3|81|Rue des Calculots|22730||101|1fl
 Park Hôtel Belle-Vue|h|3|31|20 RUE DES CALCULOTS|22730||zw|1ff
-Hôtel de la Mer et de la Plage|h||||22730||10v|1fd
-Le Beau Séjour|h||||22730||10y|1fg
+Hôtel de la Mer et de la Plage|h||||22730||10v|1fd|o
+Le Beau Séjour|h||||22730||10y|1fg|o
 Camping Tourony|cp|3||105 rue du Poul-Palud|22730||yv|1ly|m
 Camping les Ajoncs d'Or|cp|3||Route des traouiero|22730||wi|1l3|m
-Scorfel Lodge|ap||||22730||vw|1lf|m
-The Black House|ch||||22730||wg|1jk|m
-À L'Accostage|ch||||22730||ww|1jl|m
+Scorfel Lodge|ap||||22730||vw|1lf|mo
+The Black House|ch||||22730||wg|1jk|mo
+À L'Accostage|ch||||22730||ww|1jl|mo

@@ -1,7 +1,7 @@
 @f40181|43.7|-1.5|fr|Messanges
 Résidence de Messanges Arts et Vie|rt|3|100|20 route de la Vallée|40660||va|wo
 Hôtel la Maison de la Prade|h|3|16|16 avenue de l'Océan|40660||wm|wf
-La Grange aux Pierres|mh||3||40660||sf|yb
+La Grange aux Pierres|mh||3||40660||sf|yb|o
 Camping Albret|cp|3||375 route de la Plage Sud|40660||qu|t4|m
 Camping Albret Plage|cp|3||100 chemin du Junca|40660||qu|rl|m
 Camping Lou Pignada|cp|5||Route d'Azur|40660||qn|1df|m
@@ -11,7 +11,7 @@ Camping le Domaine de la Marina|cp|4||Route de la Plage Sud|40660||r2|sa|m
 Camping le Moussaillon|cp|3||6 route des Lacs|40660||v1|xq|m
 Camping le Vieux Port|cp|5||Route de la Plage Sud|40660||r2|sa|m
 Camping les Acacias|cp|3||101 chemin du Houdin|40660||rc|yi|m
-Domaine de la Prade|ap|3||Route de la Côte d'Argent|40660||105|zx|m
-Hacienda Messanges|ch|||Chemin de la Gravière 20|40660||101|106|m
-Le Tuc lodge|ap|||Chemni de camentron 781|40660||si|yj|m
-Village Nature et Océan|ap|||Route de la Vallée 2|40660||vu|wk|m
+Domaine de la Prade|ap|3||Route de la Côte d'Argent|40660||105|zx|mo
+Hacienda Messanges|ch|||Chemin de la Gravière 20|40660||101|106|mo
+Le Tuc lodge|ap|||Chemni de camentron 781|40660||si|yj|mo
+Village Nature et Océan|ap|||Route de la Vallée 2|40660||vu|wk|mo

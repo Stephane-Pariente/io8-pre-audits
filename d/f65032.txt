@@ -1,13 +1,13 @@
 @f65032|42.8|-0.4|fr|Arrens-Marsous
 Résidence les Chalets d'Arrens Avva|rt|3|19|28 Route d'Azun|65400||17q|1go
-Maison Sempé|mh||5|Rue du Marque-Dessus 3|65400||19y|1iy
-Gîte-auberge Camélat|ah||||65400||179|1fi
-Le chalet du Soulor|ah||||65400||18w|14q
+Maison Sempé|mh||5|Rue du Marque-Dessus 3|65400||19y|1iy|o
+Gîte-auberge Camélat|ah||||65400||179|1fi|o
+Le chalet du Soulor|ah||||65400||18w|14q|o
 Camping Gcu Arrens|cp|1||17 rue du Mauhourat|65400||17l|1fq|m
 Camping Mialanne|cp|3||63 Route du Val d'Azun|65400||18d|1hp|m
 Camping le Gerrit|cp|3||3 rue du bourg|65400||19q|1jp|m
-Chalet (nom non renseigné)|ch|||Route du col du Soulor 53|65400||1a4|1eu|m
-Gîte Mézou|ch|||Chemin des Artigaux 12|65400||1ba|1d8|m
-Les Alberts|ch||||65400||13w|1dx|m
-Les Estives d'Arrens|ch||||65400||17u|1gq|m
-gite du hoo|ch||||65400||17f|1f5|m
+Chalet (nom non renseigné)|ch|||Route du col du Soulor 53|65400||1a4|1eu|mo
+Gîte Mézou|ch|||Chemin des Artigaux 12|65400||1ba|1d8|mo
+Les Alberts|ch||||65400||13w|1dx|mo
+Les Estives d'Arrens|ch||||65400||17u|1gq|mo
+gite du hoo|ch||||65400||17f|1f5|mo

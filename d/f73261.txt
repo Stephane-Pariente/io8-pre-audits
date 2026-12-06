@@ -1,10 +1,10 @@
 @f73261|45.1|6.3|fr|Saint-Michel-de-Maurienne
 Hôtel le Marintan|h|3|21|1 rue de la provalière|73140||yi|1cb
 Hotel le Savoy|h|3|18|25 rue du général férrié|73140||wd|1c3
-Auberge du randonneur|h||||73140||19f|199
-Château du Vigny|mh||||73140||yt|19w
-Hôtel Bar Varcin|h||||73140||wt|1bk
-Hôtel du Galibier|h|2|||73140||xj|182
+Auberge du randonneur|h||||73140||19f|199|o
+Château du Vigny|mh||||73140||yt|19w|o
+Hôtel Bar Varcin|h||||73140||wt|1bk|o
+Hôtel du Galibier|h|2|||73140||xj|182|o
 Camping le Marintan|cp|2||1 rue de la provalière|73140||yi|1cb|m
-La Maison du Galibier|ch|||Route du Télégraphe 19|73140||vh|1br|m
-Lë Shantoné|ap||||73140||15w|1c1|m
+La Maison du Galibier|ch|||Route du Télégraphe 19|73140||vh|1br|mo
+Lë Shantoné|ap||||73140||15w|1c1|mo

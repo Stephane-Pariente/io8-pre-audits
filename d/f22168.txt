@@ -21,17 +21,17 @@ Hôtel des Rochers|h|3|16|70 chemin de la Pointe|22700||105|v2
 Hôtel Hermitage|h|2|11|20 rue des frères Le Montréer|22700||vn|16v
 Hôtel du Parc|h|3|10|174 rue Saint Guirec|22700||10l|vw
 Hôtel Restaurant le Suroit|h|3|7|81 rue ernest renan|22700||sk|17i
-Hôtel du Port|h||||22700||sn|17h
-La Maison de Marie|mh||||22700||xd|yo
-Le Survoit|h||||22700||sj|17h
-Mer & Landes|mh|||Chemin de Kernon|22700||vg|10f
-Pierre & Vacances|h||||22700||w6|12j
+Hôtel du Port|h||||22700||sn|17h|o
+La Maison de Marie|mh||||22700||xd|yo|o
+Le Survoit|h||||22700||sj|17h|o
+Mer & Landes|mh|||Chemin de Kernon|22700||vg|10f|o
+Pierre & Vacances|h||||22700||w6|12j|o
 Camping Sandaya le Ranolien|cp|5||Chemin du Skevel|22700||11m|wk|m
 Camping Village Perrosien|cp|4||26 rue de Toul Al Lann|22700||ti|11f|m
 Camping du Domaine de Trestraou|cp|3||89 avenue du Casino|22700||vo|12r|m
-Hôtel (nom non renseigné)|h||||22700||w4|132|m
-La Villa Orkagna|ch||||22700||x4|10a|m
-Maison d'hôtes (nom non renseigné)|mh|||Route de Randreus|22700||yj|v6|m
-Villa Gulf Stream|ap||||22700||wc|16i|m
+Hôtel (nom non renseigné)|h||||22700||w4|132|mo
+La Villa Orkagna|ch||||22700||x4|10a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route de Randreus|22700||yj|v6|mo
+Villa Gulf Stream|ap||||22700||wc|16i|mo
 West Camping|cp|3||105 rue Gabriel Vicaire|22700||y7|wx|m
-perros guirec 2023|ap||||22700||tt|15s|m
+perros guirec 2023|ap||||22700||tt|15s|mo

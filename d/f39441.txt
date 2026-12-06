@@ -1,9 +1,9 @@
 @f39441|46.3|5.9|fr|Prémanon
-La Ferme Plume|mh||3||39220||19z|xg
-La Grenotte|mh|||Chemin de Bacon 476|39220||18e|18j
-Chalet (nom non renseigné)|ch|2|1||39220||183|101|m
+La Ferme Plume|mh||3||39220||19z|xg|o
+La Grenotte|mh|||Chemin de Bacon 476|39220||18e|18j|o
+Chalet (nom non renseigné)|ch|2|1||39220||183|101|mo
 Camping Gcu Prémanon|cp|1||180 route des Pessettes|39220||197|11t|m
-Gîte VVF Les Rousses - Prémanon|ch||||39220||19b|x2|m
+Gîte VVF Les Rousses - Prémanon|ch||||39220||19b|x2|mo
 Village de Vacances Centre Prémonval|vv|1||440 Chemin Bec de Peroseys|39220||1ao|z5|m
 Village de Vacances Epaf Prémanon|vv|3||393 rue de la Sambine|39220||18i|10m|m
 Vvf Villages Club Intense Jura les Rousses|vv|3||780 Chemin des Maquisards|39220||19c|xk|m

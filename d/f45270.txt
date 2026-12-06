@@ -1,6 +1,6 @@
 @f45270|47.7|2.2|fr|Saint-Benoît-sur-Loire
 Hôtel du Labrador|h|3|24|7 Place de l'Abbaye|45730||uj|t1
-Ferme de la Borde|mh||5||45730||tq|113
-La Madeleine|h|||Rue Orléanaise 65|45730||un|ti
-Le Gîte des Bords de Loire|ch|4|2|Route des Prouteaux 9|45730||po|ul|m
+Ferme de la Borde|mh||5||45730||tq|113|o
+La Madeleine|h|||Rue Orléanaise 65|45730||un|ti|o
+Le Gîte des Bords de Loire|ch|4|2|Route des Prouteaux 9|45730||po|ul|mo
 Camping le Port|cp|2||Rue du port|45730||un|rd|m

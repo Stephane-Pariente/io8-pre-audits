@@ -4,11 +4,11 @@ Hôtel Villa Camille|h|4|42|11 avenue Pierre Fabre|66650||1e1|113
 Hôtel le Catalan|h|3|35|1 rue du balcon de la Méditerranée|66650||1di|12q
 Hôtel des Elmes|h|4|33|Plage des Elmes|66650||1ew|z3
 Solhôtel|h|3|23|Cap D'Oune|66650|||
-Clos Saint-André|mh||3||66650||1du|za
-Banyuls-sur-Mer|h||||66650||1ej|zg
-Côté Thalasso|h|||Avenue Jean Rède 2|66650||1dk|137
-Hôtel Casa Dina|h||||66650||1eg|zl
-Le Manoir|h|2|||66650||1ep|zc
-Les Pêcheurs|h||||66650||1e4|10o
+Clos Saint-André|mh||3||66650||1du|za|o
+Banyuls-sur-Mer|h||||66650||1ej|zg|o
+Côté Thalasso|h|||Avenue Jean Rède 2|66650||1dk|137|o
+Hôtel Casa Dina|h||||66650||1eg|zl|o
+Le Manoir|h|2|||66650||1ep|zc|o
+Les Pêcheurs|h||||66650||1e4|10o|o
 Camping Municipal la Pinède|cp|3||Avenue Guy Malé|66650||1cu|y1|m
-La Grande Voile|ap||||66650||1dz|11o|m
+La Grande Voile|ap||||66650||1dz|11o|mo

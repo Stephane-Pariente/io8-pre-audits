@@ -1,5 +1,5 @@
 @f01174|46.1|5.6|fr|Giron
-Le Relais Nordique|h||||01130||z0|1ch
-Appartement Terrasse|ap||||01130||101|1d0|m
-Chalet Le Jura|ch||||01130||tp|1c3|m
-Maison Sous Le Grand Golet|ap||||01130||103|1d5|m
+Le Relais Nordique|h||||01130||z0|1ch|o
+Appartement Terrasse|ap||||01130||101|1d0|mo
+Chalet Le Jura|ch||||01130||tp|1c3|mo
+Maison Sous Le Grand Golet|ap||||01130||103|1d5|mo

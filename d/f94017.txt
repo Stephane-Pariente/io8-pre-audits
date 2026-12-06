@@ -1,8 +1,8 @@
 @f94017|48.7|2.4|fr|Champigny-sur-Marne
 Hôtel B&B Champigny-Sur-Marne|h|3|84|307 avenue du Général De Gaulle|94500||zf|xb
-B&B Hotel|h|||Avenue du Général de Gaulle 307|94500||ze|x1
-Balladins|h||||94500||vd|zs
-Comfort Hotel Champigny-sur-Marne|h|||143|94500||xl|100
-Hôtel résidence du Tremblay|h||||94500||y8|q8
-Appartement touristique (nom non renseigné)|ap||||94500||ww|vu|m
+B&B Hotel|h|||Avenue du Général de Gaulle 307|94500||ze|x1|o
+Balladins|h||||94500||vd|zs|o
+Comfort Hotel Champigny-sur-Marne|h|||143|94500||xl|100|o
+Hôtel résidence du Tremblay|h||||94500||y8|q8|o
+Appartement touristique (nom non renseigné)|ap||||94500||ww|vu|mo
 Camping Paris Est|cp|4||110 boulevard des Alliés|94500||zf|ms|m

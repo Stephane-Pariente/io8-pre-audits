@@ -15,35 +15,35 @@ Hôtel les Pasteliers|h|2|19|3 rue Honoré de Balzac|81000||yv|166
 Hôtel du Parc|h|2|18|3 avenue du Parc|81000||y6|14b
 Hôtel Alchimy|h|4|10|10/12 Place du Palais|81000||z6|14e
 Hôtel le Rochegude|h|2|8|41 Avenue du Maréchal Foch|81000||xd|13t
-Hôtel Chiffre|h|3|38|Rue Séré de Rivières 50|81000||z9|15m
-Le Terminus d'Alby|h|2|16|Avenue Maréchal Joffre 33|81000||xy|12p
-Kassiopée Bed & Spa|mh||5|Chemin des Issards 21|81000||10a|yi
-L'Autre Rives|mh||5|Rue de Cantepau 60|81000||11r|15p
-La Maison de Julia|mh||4|Rue du Capitaine Julia 28|81000||11n|12n
-Château du Gô|mh||3|Chemin du Gô|81000||15s|18y
-Agranat|mh||2|Rue Castelginest 39|81000||yc|14n
-Clos d’Albi|mh||2|Chemin des Fargues 21|81000||10b|x8
-La Lilas des Fargues|mh||2|Chemin des Fargues 150|81000||zq|wa
-La chambre d’Eleonore|mh||1|Avenue Dembourg 91|81000||12i|13k
-Apparts-hôtel-Albi|ap|||Avenue Gambetta 64|81000||xg|14i
-Chambre d'hôtes Albi - L'Embellie|mh|||Place Jean Jaurès 14|81000||yn|14s
-Chambres d’hôtes La Mascrabiere BED & SPA|mh|||Route de Cordes|81000||178|vf
-Gîte Fabul'House Albi|mh|||Avenue du Maréchal Foch 61|81000||xc|13i
-Hôtel Classe 'Eco|h|||Rue Général Berthier 21|81000||142|18i
-La Tour Sainte Cecile|mh|||Rue Sainte-Cécile 14|81000||zg|13z
-Le Rez de Jardin Albi - Maison d'hôtes|mh|||Boulevard de Strasbourg 6|81000||114|14s
-Les cordées liées|ah|||Place Edmond Canet 20|81000||y8|140
-AirBnB|ap|||Rue de la Rachoune 94|81000||wg|16r|m
-Albi Rive Droite|ch|||Avenue Albert Thomas 51-53|81000||12c|14x|m
-Appart’in Albi|ch|||Rue de la Croix Blanche 28|81000||zi|13p|m
-Bric et Ô|ch|||Rue d'Engueysse 8|81000||105|143|m
+Hôtel Chiffre|h|3|38|Rue Séré de Rivières 50|81000||z9|15m|o
+Le Terminus d'Alby|h|2|16|Avenue Maréchal Joffre 33|81000||xy|12p|o
+Kassiopée Bed & Spa|mh||5|Chemin des Issards 21|81000||10a|yi|o
+L'Autre Rives|mh||5|Rue de Cantepau 60|81000||11r|15p|o
+La Maison de Julia|mh||4|Rue du Capitaine Julia 28|81000||11n|12n|o
+Château du Gô|mh||3|Chemin du Gô|81000||15s|18y|o
+Agranat|mh||2|Rue Castelginest 39|81000||yc|14n|o
+Clos d’Albi|mh||2|Chemin des Fargues 21|81000||10b|x8|o
+La Lilas des Fargues|mh||2|Chemin des Fargues 150|81000||zq|wa|o
+La chambre d’Eleonore|mh||1|Avenue Dembourg 91|81000||12i|13k|o
+Apparts-hôtel-Albi|ap|||Avenue Gambetta 64|81000||xg|14i|o
+Chambre d'hôtes Albi - L'Embellie|mh|||Place Jean Jaurès 14|81000||yn|14s|o
+Chambres d’hôtes La Mascrabiere BED & SPA|mh|||Route de Cordes|81000||178|vf|o
+Gîte Fabul'House Albi|mh|||Avenue du Maréchal Foch 61|81000||xc|13i|o
+Hôtel Classe 'Eco|h|||Rue Général Berthier 21|81000||142|18i|o
+La Tour Sainte Cecile|mh|||Rue Sainte-Cécile 14|81000||zg|13z|o
+Le Rez de Jardin Albi - Maison d'hôtes|mh|||Boulevard de Strasbourg 6|81000||114|14s|o
+Les cordées liées|ah|||Place Edmond Canet 20|81000||y8|140|o
+AirBnB|ap|||Rue de la Rachoune 94|81000||wg|16r|mo
+Albi Rive Droite|ch|||Avenue Albert Thomas 51-53|81000||12c|14x|mo
+Appart’in Albi|ch|||Rue de la Croix Blanche 28|81000||zi|13p|mo
+Bric et Ô|ch|||Rue d'Engueysse 8|81000||105|143|mo
 Camping Albirondack Park Lodge & Spa|cp|4||31 allée de la Piscine|81000||11c|19j|m
-Cathédrale, appart Ambre|ch|||Rue Puech Bérenguier 1|81000||zc|13z|m
-Gîte Mirabelle|ch|||Rue de Rudel 92 bis|81000||yk|xg|m
-Gîte des Cordeliers|ch|||Rue Pasteur 28|81000||xm|13n|m
-Gîtes de France Tarn|ch|||Rue des Agriculteurs 96|81000||y0|1bf|m
-Le Clos de Rudel|ch|||Chemin de Rudel 214|81000||xt|u0|m
-L’appartement du Cloître|ch|||Cloître Saint-Salvi 9|81000||zg|146|m
-Meublés et Gîtes Albi|ch|||Rue des Catherinettes 2|81000||zr|14d|m
-Meublés et Gïte|ch|||Place du Foirail du Castelviel 37|81000||z2|11u|m
-Numero A|ch|||Rue Saint-Antoine 11|81000||z1|15d|m
+Cathédrale, appart Ambre|ch|||Rue Puech Bérenguier 1|81000||zc|13z|mo
+Gîte Mirabelle|ch|||Rue de Rudel 92 bis|81000||yk|xg|mo
+Gîte des Cordeliers|ch|||Rue Pasteur 28|81000||xm|13n|mo
+Gîtes de France Tarn|ch|||Rue des Agriculteurs 96|81000||y0|1bf|mo
+Le Clos de Rudel|ch|||Chemin de Rudel 214|81000||xt|u0|mo
+L’appartement du Cloître|ch|||Cloître Saint-Salvi 9|81000||zg|146|mo
+Meublés et Gîtes Albi|ch|||Rue des Catherinettes 2|81000||zr|14d|mo
+Meublés et Gïte|ch|||Place du Foirail du Castelviel 37|81000||z2|11u|mo
+Numero A|ch|||Rue Saint-Antoine 11|81000||z1|15d|mo

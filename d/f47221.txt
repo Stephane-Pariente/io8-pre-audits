@@ -1,11 +1,11 @@
 @f47221|43.9|0.0|fr|Réaup-Lisse
-Domaine du Grué|mh|3|||47170||1op|1sl
-La Maison des Landes|mh|3|||47170||1hk|1h4
+Domaine du Grué|mh|3|||47170||1op|1sl|o
+La Maison des Landes|mh|3|||47170||1hk|1h4|o
 Camping du Lac de Lislebonne|cp|2||3224 route de Mézin|47170||1bx|1nv|m
-Domaine de Sainte-Catherine|ch||||47170||1q1|24z|m
-Domaine des Arcades|ch||||47170||1mz|1sq|m
-Gîte de Cap Lisse|ch|3|||47170||1or|1nk|m
-Gîte à l'Orée des bois|ch||||47170||1op|1yg|m
-La Gare de Réaup|ch|2|||47170||1he|1f1|m
-La Résinière|ch|3|||47170||1np|1p8|m
-Le Presbytère du Bourraillon|ch|3|||47170||1lg|1us|m
+Domaine de Sainte-Catherine|ch||||47170||1q1|24z|mo
+Domaine des Arcades|ch||||47170||1mz|1sq|mo
+Gîte de Cap Lisse|ch|3|||47170||1or|1nk|mo
+Gîte à l'Orée des bois|ch||||47170||1op|1yg|mo
+La Gare de Réaup|ch|2|||47170||1he|1f1|mo
+La Résinière|ch|3|||47170||1np|1p8|mo
+Le Presbytère du Bourraillon|ch|3|||47170||1lg|1us|mo

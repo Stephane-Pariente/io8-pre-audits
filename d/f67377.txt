@@ -1,13 +1,13 @@
 @f67377|48.3|7.0|fr|Plaine
 Hôtel Restaurant Julien & Spa|h|2|74|750 route de strasbourg|67130||yb|1f2
-Chez Odette|mh||||67420||v3|zg
-Gîte Moser|mh||||67420||vj|14c
-Gîte rural Oudin|mh||||67420||vs|13j
-Hôtel Chez Julien|h|2||Rue Principale 750|67130||ya|1fa
-Les Genévriers|mh|||Chemin des Genévriers 451|67420||xs|144
-Nutchel Forest Village Alsace|h|||Route de Salm 724|67420||zi|16p
-Au Cœur du Pin Sylvestre|ch|||Chemin d'Allemont 116|67420||vv|131|m
+Chez Odette|mh||||67420||v3|zg|o
+Gîte Moser|mh||||67420||vj|14c|o
+Gîte rural Oudin|mh||||67420||vs|13j|o
+Hôtel Chez Julien|h|2||Rue Principale 750|67130||ya|1fa|o
+Les Genévriers|mh|||Chemin des Genévriers 451|67420||xs|144|o
+Nutchel Forest Village Alsace|h|||Route de Salm 724|67420||zi|16p|o
+Au Cœur du Pin Sylvestre|ch|||Chemin d'Allemont 116|67420||vv|131|mo
 Camping Nutchel France|cp|1||Route de Salm, 724|67420||y9|15y|m
-Domaine de Siane|ch|||Route de la Ronsenière 647|67420||yl|18b|m
-Maison d'hôtes (nom non renseigné)|mh|||Route de la Falle|67420||xi|xr|m
-Une Fuste en Alsace...|ch|||Route de Salm 200|67420||ya|161|m
+Domaine de Siane|ch|||Route de la Ronsenière 647|67420||yl|18b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Route de la Falle|67420||xi|xr|mo
+Une Fuste en Alsace...|ch|||Route de Salm 200|67420||ya|161|mo

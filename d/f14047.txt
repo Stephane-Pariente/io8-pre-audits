@@ -15,7 +15,7 @@ Hotel Belle Normandy|h|4|20|1 rue des cordeliers|14400||1ci|1he
 Hôtel Château de Bellefontaine|h|4|20|49 rue de Bellefontaine|14400||1ax|1ms
 Hôtel le Saint-Patrice|h|2|15|30 rue Saint-Patrice|14400||1dy|1gl
 Le Declic|h|2|14|20 rue Alain Chartier|14400||1dt|1hl
-Hôtel Tardif Noble Guesthouse|h||5||14400||1cg|1j0
-Hôtel de la Gare|h||||14400||1ba|1k8
-Villa Augustine|h|5|||14400||1ct|1jh
+Hôtel Tardif Noble Guesthouse|h||5||14400||1cg|1j0|o
+Hôtel de la Gare|h||||14400||1ba|1k8|o
+Villa Augustine|h|5|||14400||1ct|1jh|o
 Camping Municipal des Bords de l'Aure|cp|3||Boulevard Eindhoven|14400||1ez|1h7|m

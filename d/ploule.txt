@@ -53,10 +53,10 @@ Quinta dos Amigos|at|3|18|Sítio das Escanxinas|8135-016|Almancil|1em|1x2
 Hotel Quinta Jacintina|h|4|11|Urbanização Quinta Jacintina, Lotes 32 e 33, Garrão de Cima, Almancil|8135-025|Almancil|188|1z4
 Hotel Apartamento do Golf|ha|3|5|Alto do Golfe - Vilamoura|8125-507|Quarteira|1ks|1ev
 Hotel Apartamento Vila Galé Ampalius|ha|4|1|Alameda Praia da Marina|8125-408|Quarteira|1c4|1ep
-Anantara Vilamoura Algarve Resort|h||280||||1kg|17v
+Anantara Vilamoura Algarve Resort|h||280||||1kg|17v|o
 Vilar do Golf|al|4|181|Rua de Nisa, Quinta do Lago|8135-162|Almancil|13x|262
 Martinhal Quinta (Monte da Quinta Club)|al|4|178|Rua do Tejo, lote AL10 nº5 - Quinta do Lago|8135-162|Almancil|131|285
-Viceroy at Ombria Algarve|h||151|Rua da Ombria 9|8100-396||28w|27v
+Viceroy at Ombria Algarve|h||151|Rua da Ombria 9|8100-396||28w|27v|o
 Dunas Douradas Beach Club - Aldeamento Turístico|al|5|140|Dunas Douradas, Sítio do Garrão, Almancil|8135-170|Almancil|14k|1vi
 Four Seasons Fairways|al|4|123|Av. André Jordan|8135-024|Almancil|13s|27v
 Four Seasons Country Club|al|4|97|Av. Andre Jordan - Quinta do Lago - Almancil|8135-024|Almancil|15n|26b
@@ -70,7 +70,7 @@ L'Auberge Casa do Monte|cc||11|Casa do Monte Rua da Estibeira Benfarras|8100-068
 Casa de Campo " Casa Viva"|cc||10|PARREIRA E LADEIRA|8100-070|Boliqueime|20m|1aj
 Cantinho da Serra|cc||9|Cortelha - Salir - Loulé - Algarve|8100-170|Salir|2qd|2no
 Casa Porta Azul|cc||9|Casa Porta Azul, Abelheira, Boliqueime|8100-070|Boliqueime|1sx|13b
-Granvila|mh||8|Rua da Abelheira|8125-173||1b7|1mm
+Granvila|mh||8|Rua da Abelheira|8125-173||1b7|1mm|o
 Quinta Monte da Rocha|cc||8|Estrada das Vendas Novas nº 40|8100-399|Tôr|2bo|22u
 Quinta Rosa Amarela|cc||7|Cabeça de Aguia CP656|8100-070|Boliqueime|1w4|163
 Welcome Wisdom|cc||7|Rua Andrezes n.º43, Monte das Figueiras de baixo - Tôr|8100-382|Tôr|2az|230
@@ -81,49 +81,49 @@ Casa Belaventura|cc||5|Casa Belaventura, Campina de Boliqueime|8100-073|Boliquei
 Casa da Tita|cc||5|Rua Nave de Baixo, nº 28, Caixa Postal 106 S - Nave do Barão|8100-188|Salir|2hi|1s9
 Casa do Moinho do Zambujal|cc||5|Estrada dos Moinhos nº44|8100-078|Boliqueime|1yg|126
 Monte Bi- Renda, Lda|cc||5|Estrada do Torrejão - S. Clemente|8100-260|Loulé (São Clemente)|1nz|246
-QV Norrgren B&B|mh||5|Ruas das Quintas|8100-315||1wh|1t8
+QV Norrgren B&B|mh||5|Ruas das Quintas|8100-315||1wh|1t8|o
 Quinta Lobisomem|cc||5|Vale Lobisomem, Corrego da Gondra|8135-171|Almancil|14g|28o
 Quinta da Cebola Vermelha, Turismo Rural, Lda|cc||5|CAMPINA DE BOLIQUEIME|8100-073|Boliqueime|1vw|182
 Vila da Lua|cc||5|Sítio de Parreira e Ladeira, Boliqueime|8100-062|Boliqueime|20n|1ag
-A Tia Bia|h||||8100-159||2mj|2ss
-Algarve Wheelchair Holidays|h||||||1t0|11v
-Almancil Hostel|ah||||||1fk|1zk
-Almeixar Guest Hotel|h||||||1ht|1zx
-Almeixar guest House|h|||Avenida 5 de Outubro 312|8135-103||1fw|22t
-Apartmento A Floresta do José|h|||Encosta do Lobo|||1c7|1xo
-Bennetts Bedrooms|mh||||||1nz|1e5
-Casa Mocho Branco|mh||||||1zd|1ku
-Casa da Mãe|h||||||2ov|1zo
-Casa dos Teixeiras|mh||||||1bk|1hd
-Correo Hostel|h|||Avenida José da costa Almeida 68|||1tw|265
-Dunas Douradas|h||||||149|1wg
-Guest House RSA|mh||||||1ha|20i
-Lagunamar|h|||Urbanização Ancão Village|8125||13g|22i
-Loulé Inn Algarve|h|||Avenida José da Costa Mealha 110|||1tr|26h
-Monte dos Avos|h||||||2cg|2e2
-Mourastock (Hotel Hilton)|h||||||1hn|1g7
-Oasis Hotel Vilamoura|h|||Caminho do Lago|8125-423||1hv|1cf
-Quinta do Coração|mh||||||2pn|2d6
-Quinta dos Avos|h||||||1us|13i
-Quinta dos Rochas|mh||||||1d2|1ti
-Vale dos Pinheiros|h||||||13s|238
-Vila Belinha|mh||||||1bz|1pr
-Villa Marques|ah|||Caminho dos Golfes|||1kr|1g1
-Casalot & Casa Ana Almancil|ap||2|Rua do Farol 19|8135-027||1fs|2b3|m
-Monte de Almeijoafras|ap||1|Monte de Almeijoafras|8200-450||235|vg|m
-Appartement touristique (nom non renseigné)|ap||||||1l3|1f6|m
-Appartement touristique (nom non renseigné)|ap||||||1l7|1f3|m
-Appartement touristique (nom non renseigné)|ap||||||1l7|1ex|m
-Bambus House Holidays Rental|ap|||Rua do Carteiro 3|||1cw|1mk|m
-Cadeiras 4all|ap||||||1us|28j|m
-Dunas Douradas Algarve|ap||||||14v|1yi|m
-Figueiral Villas|ap||||||1d8|20m|m
-Hôtel (nom non renseigné)|h||||||1c3|1g8|m
-Hôtel (nom non renseigné)|h||||||1av|21n|m
-Hôtel (nom non renseigné)|h||||||1c0|1g7|m
-Hôtel (nom non renseigné)|h||||||1c2|1fy|m
-Hôtel (nom non renseigné)|h||||||1c5|1g3|m
-Quinta da Calma|ch||||||1d9|287|m
-Villa 33|ap||||||1ag|1qh|m
-Villa 46|ap||||||1ae|1q4|m
-Villa Moinho|ch||||||1p2|u7|m
+A Tia Bia|h||||8100-159||2mj|2ss|o
+Algarve Wheelchair Holidays|h||||||1t0|11v|o
+Almancil Hostel|ah||||||1fk|1zk|o
+Almeixar Guest Hotel|h||||||1ht|1zx|o
+Almeixar guest House|h|||Avenida 5 de Outubro 312|8135-103||1fw|22t|o
+Apartmento A Floresta do José|h|||Encosta do Lobo|||1c7|1xo|o
+Bennetts Bedrooms|mh||||||1nz|1e5|o
+Casa Mocho Branco|mh||||||1zd|1ku|o
+Casa da Mãe|h||||||2ov|1zo|o
+Casa dos Teixeiras|mh||||||1bk|1hd|o
+Correo Hostel|h|||Avenida José da costa Almeida 68|||1tw|265|o
+Dunas Douradas|h||||||149|1wg|o
+Guest House RSA|mh||||||1ha|20i|o
+Lagunamar|h|||Urbanização Ancão Village|8125||13g|22i|o
+Loulé Inn Algarve|h|||Avenida José da Costa Mealha 110|||1tr|26h|o
+Monte dos Avos|h||||||2cg|2e2|o
+Mourastock (Hotel Hilton)|h||||||1hn|1g7|o
+Oasis Hotel Vilamoura|h|||Caminho do Lago|8125-423||1hv|1cf|o
+Quinta do Coração|mh||||||2pn|2d6|o
+Quinta dos Avos|h||||||1us|13i|o
+Quinta dos Rochas|mh||||||1d2|1ti|o
+Vale dos Pinheiros|h||||||13s|238|o
+Vila Belinha|mh||||||1bz|1pr|o
+Villa Marques|ah|||Caminho dos Golfes|||1kr|1g1|o
+Casalot & Casa Ana Almancil|ap||2|Rua do Farol 19|8135-027||1fs|2b3|mo
+Monte de Almeijoafras|ap||1|Monte de Almeijoafras|8200-450||235|vg|mo
+Appartement touristique (nom non renseigné)|ap||||||1l3|1f6|mo
+Appartement touristique (nom non renseigné)|ap||||||1l7|1f3|mo
+Appartement touristique (nom non renseigné)|ap||||||1l7|1ex|mo
+Bambus House Holidays Rental|ap|||Rua do Carteiro 3|||1cw|1mk|mo
+Cadeiras 4all|ap||||||1us|28j|mo
+Dunas Douradas Algarve|ap||||||14v|1yi|mo
+Figueiral Villas|ap||||||1d8|20m|mo
+Hôtel (nom non renseigné)|h||||||1c3|1g8|mo
+Hôtel (nom non renseigné)|h||||||1av|21n|mo
+Hôtel (nom non renseigné)|h||||||1c0|1g7|mo
+Hôtel (nom non renseigné)|h||||||1c2|1fy|mo
+Hôtel (nom non renseigné)|h||||||1c5|1g3|mo
+Quinta da Calma|ch||||||1d9|287|mo
+Villa 33|ap||||||1ag|1qh|mo
+Villa 46|ap||||||1ae|1q4|mo
+Villa Moinho|ch||||||1p2|u7|mo

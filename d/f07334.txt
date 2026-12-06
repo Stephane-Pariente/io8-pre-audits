@@ -2,13 +2,13 @@
 Résidence Terres de France - Domaine des Vans|rt|3|40|Domaine les Vans|07140||1md|10i
 Hôtel le Vanséen|h|3|32|110 route des Gras|07140||1kf|10w
 Hôtel Mas  de l'Espaïre|h|3|32|70 Route de Saint Paul|07140||1i5|1a2
-Hôtel Le Vivarais|h||||07140||1lb|10u
-Hôtel Les Cévennes|h||||07140||1kw|10f
-La Magnanerie|mh||||07140||1md|10n
-La Seigneurie de Naves|mh|||26|07140||1jk|vn
-Le Carmel|h|||Montée du Carmel 7|07140||1la|100
+Hôtel Le Vivarais|h||||07140||1lb|10u|o
+Hôtel Les Cévennes|h||||07140||1kw|10f|o
+La Magnanerie|mh||||07140||1md|10n|o
+La Seigneurie de Naves|mh|||26|07140||1jk|vn|o
+Le Carmel|h|||Montée du Carmel 7|07140||1la|100|o
 Camping Domaine des Chênes|cp|4||275 route de chassagnes|07140||1m5|1ap|m
 Camping Lou Rouchetou|cp|3||Lieu-dit chassagnes|07140||1m2|1ac|m
 Camping le Pradal|cp|3||35 route de Villefort|07140||1lu|ul|m
-Domaine de la Jeanne|ch||||07140||1mt|v7|m
-Manoir de Champvert|ch||||07140||1m9|133|m
+Domaine de la Jeanne|ch||||07140||1mt|v7|mo
+Manoir de Champvert|ch||||07140||1m9|133|mo

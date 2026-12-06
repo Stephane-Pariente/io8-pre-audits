@@ -7,15 +7,15 @@ Hostellerie du Passeur|h|3|19|1 PLACE DE LA MAIRIE|24620||11s|vb
 Hôtel du Centenaire|h|4|19|2 avenue du Cingle|24620||119|w2
 Hôtel le Cro-Magnon|h|3|15|54 Avenue de la préhistoire|24620||12u|ul
 Hôtel la Rivière|h|2|6|3 route du Sorcier|24620||11x|tj
-B&B Ferme de Tayac|mh||||24620||142|t3
-Hôtel De France|h|||Rue du Moulin 1|24620||11t|vr
-L'Auberge de l'Étang Joli|mh||||24620||vt|un
-Le Queylou|ch||1||24620||y9|st|m
+B&B Ferme de Tayac|mh||||24620||142|t3|o
+Hôtel De France|h|||Rue du Moulin 1|24620||11t|vr|o
+L'Auberge de l'Étang Joli|mh||||24620||vt|un|o
+Le Queylou|ch||1||24620||y9|st|mo
 Camping au Brin d'Amour|cp|3||Lieu-Dit FONVIDAL|24260||13y|h2|m
 Camping la Rivière|cp|4||3 route du Sorcier|24620||11x|tj|m
 Camping le Mas de Sireuil|cp|3||Le mas de sireuil|24620||12b|1ex|m
 Camping le Pech Charmant|cp|4||Le Pech|24620||yg|zk|m
-Gite de Pagenal|ch||||24620||wy|r6|m
-Gîte le Grabou|ch||||24620||xm|xx|m
-Gîtes Accromagnon|ch||||24620||vo|wk|m
-Maison d'hôtes (nom non renseigné)|mh||||24620||12f|1ev|m
+Gite de Pagenal|ch||||24620||wy|r6|mo
+Gîte le Grabou|ch||||24620||xm|xx|mo
+Gîtes Accromagnon|ch||||24620||vo|wk|mo
+Maison d'hôtes (nom non renseigné)|mh||||24620||12f|1ev|mo

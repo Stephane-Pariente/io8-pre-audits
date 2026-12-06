@@ -1,16 +1,16 @@
 @psantana|32.6|-17.1|pt|Santana
-Santana Houses - Mountain Shelter Bungalows|mh||3|Caminho do Pico das Pedras 3|9230-108||1dx|1l1
-Casa Turismo Rural da Fajã Alta|mh||||||1of|1j4
-Casa da Tia Clementina|mh||||||1l6|1qc
-Casa do Manuel|mh||||||1kk|1qj
-Casas da Quinta Pomar|mh||||||1k6|1qw
-Hotel O Colmo|h|||Avenida Manuel Marques da Trindade n°42|9230-116||1kv|1ov
-King's villa Madeira|mh||||||1p9|1d3
-Lagar da Avô|mh||||||1sv|1hf
-Pousada de Juventude de Santana|ah|||Rua Tenente Domingos Cardoso|9230-085||1mb|1nn
-Residencial do Til|mh||||||1ku|1o8
-Residencial o curtado|mh||||||1ie|1sy
-Ribeiro Frio Cottage|mh||||||108|1mc
-Appartement touristique (nom non renseigné)|ap||||||1o0|1n7|m
-Casa da Mãe - Alojamento Local|ap|||Rua do Sacristão 10|9230-116||1l4|1oc|m
-Refúgio das Camélias|ch||||||1ed|1s4|m
+Santana Houses - Mountain Shelter Bungalows|mh||3|Caminho do Pico das Pedras 3|9230-108||1dx|1l1|o
+Casa Turismo Rural da Fajã Alta|mh||||||1of|1j4|o
+Casa da Tia Clementina|mh||||||1l6|1qc|o
+Casa do Manuel|mh||||||1kk|1qj|o
+Casas da Quinta Pomar|mh||||||1k6|1qw|o
+Hotel O Colmo|h|||Avenida Manuel Marques da Trindade n°42|9230-116||1kv|1ov|o
+King's villa Madeira|mh||||||1p9|1d3|o
+Lagar da Avô|mh||||||1sv|1hf|o
+Pousada de Juventude de Santana|ah|||Rua Tenente Domingos Cardoso|9230-085||1mb|1nn|o
+Residencial do Til|mh||||||1ku|1o8|o
+Residencial o curtado|mh||||||1ie|1sy|o
+Ribeiro Frio Cottage|mh||||||108|1mc|o
+Appartement touristique (nom non renseigné)|ap||||||1o0|1n7|mo
+Casa da Mãe - Alojamento Local|ap|||Rua do Sacristão 10|9230-116||1l4|1oc|mo
+Refúgio das Camélias|ch||||||1ed|1s4|mo

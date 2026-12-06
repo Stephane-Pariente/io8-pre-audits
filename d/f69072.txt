@@ -6,8 +6,8 @@ Résidence Westlodge Dardilly Lyon Nord|rt|3|88|11 chemin de Gargantua|69570||x4
 Hôtel ibis Lyon Nord|h|3|82|Allée du Camping International|69570||xh|18n
 Hotel Kyriad Direct Lyon Nord Dardilly|h|2|54|8 AVENUE DE LA PORTE DE LYON|69570||xt|196
 Hôtel Campanile Lyon Nord Dardilly|h|3|45|9 Chemin de Gargantua|69570||x9|180
-Brit Hotel|h||||69570||wt|18a
-Formule 1|h||||69570||xk|18d
-Ibis|h||||69570||xb|195
-Les Cabanons|mh|||Allée du Vallon 25B|69570||ui|149
+Brit Hotel|h||||69570||wt|18a|o
+Formule 1|h||||69570||xk|18d|o
+Ibis|h||||69570||xb|195|o
+Les Cabanons|mh|||Allée du Vallon 25B|69570||ui|149|o
 Camping de Lyon|cp|4||Porte de Lyon|69570||xg|195|m

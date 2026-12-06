@@ -40,23 +40,23 @@ Hôtel du Fornet|h|3|12|Le Fornet|73150||15h|1lb
 Résidence Chalet Hôtelier les Équinoxes|rt|4|12|69 rue des Étroits|73150||18e|19l
 Résidence le Cairn|rt|4|10|44 Passage du Cairn|73150||15g|1dj
 Hôtel Silverstone|h|5|6|Rue de la Legettaz|73150||13b|1d3
-Chalets Izia|h||||73150||143|1cz
-Hôtel Champs Avalins|h||||73150||196|19g
-Hôtel Christiana|h|5||Rue du Parc des Sports|73152||15b|1d7
-Hôtel Le Brussel's|h||||73150||14x|1dx
-Hôtel Le Parc|h||||73150||15o|1dl
-La Bailletta|h||||73150||14y|1fr
-La Tovière|h||||73150||18n|1a2
-Le Crêt|h||||73150||16z|1bp
-Les Chalets de Solaise|h||||73150||193|19z
-Les Chalets de Solaise|h||||73150||167|1ct
-Les Jardins de Val|h||||73150||15z|1c5
-Les Verdets|h||||73150||15x|1c2
-Lores|h||||73150||14s|1fi
-Village Vacances de Val d'Isère|h||||73150||16t|1bf
-Chalet Arosa|ch||||73150||17a|1bw|m
-Chalet Les Grand' Pares|ap||||73150||15s|1mf|m
-Le Turia|ch||||73150||15a|1mc|m
+Chalets Izia|h||||73150||143|1cz|o
+Hôtel Champs Avalins|h||||73150||196|19g|o
+Hôtel Christiana|h|5||Rue du Parc des Sports|73152||15b|1d7|o
+Hôtel Le Brussel's|h||||73150||14x|1dx|o
+Hôtel Le Parc|h||||73150||15o|1dl|o
+La Bailletta|h||||73150||14y|1fr|o
+La Tovière|h||||73150||18n|1a2|o
+Le Crêt|h||||73150||16z|1bp|o
+Les Chalets de Solaise|h||||73150||193|19z|o
+Les Chalets de Solaise|h||||73150||167|1ct|o
+Les Jardins de Val|h||||73150||15z|1c5|o
+Les Verdets|h||||73150||15x|1c2|o
+Lores|h||||73150||14s|1fi|o
+Village Vacances de Val d'Isère|h||||73150||16t|1bf|o
+Chalet Arosa|ch||||73150||17a|1bw|mo
+Chalet Les Grand' Pares|ap||||73150||15s|1mf|mo
+Le Turia|ch||||73150||15a|1mc|mo
 Village de Vacances Atscaf le Perce-Neige|vv|1||Rue de Picheru|73150||15u|1cm|m
 Village de Vacances Club Med Val-D'isère|vv|5||La Légettaz|73150||13b|1d3|m
 Village de Vacances Cévéo de Val d'Isere|vv|3||Avenue Olympique|73150||160|1cx|m

@@ -25,29 +25,29 @@ Hôtel de France|h|2|12|6 rue Rossini|11100||1e7|1ld
 Le C Boutique Hôtel|h|4|10|15 RUE SUFFREN|11100||1f6|1mf
 Hôtel Château Capitoul|h|4|8|Route de Gruissan|11100||190|1ww
 Hôtel Galla Placidia|h|3|7|21 rue des Colonnes|11100||1gi|1la
-La Maison Gustave|mh||5|Rue Gustave Fabre 5|11100||1f7|1kc
-Bed & Breakfast DU TOURNEBELLE|mh||3||11100||u7|1s3
-Domaine des Amarats|h||2|Route de Moussan|11100||1kx|1db
-Ancien Couvent des Carmes|mh|||Rue Louis David 4|11100||1f6|1jk
-Appart'City Narbonne|h||||11100||1fl|1m4
-B&B Hôtel|h|1||Rue d'Espagne 224|11100||1an|1fa
-B&B Hôtel|h|1||Rue d'Espagne 225|11100||1as|1ey
-Château de Jonquières|h||||11100||15d|167
-Domaine de Livière Haute|mh||||11100||1nb|1ho
-Hôtel d'Occitanie|h||||11100||1ef|1qs
-Hôtel de la Gare|h||||11100||1gs|1lg
-L'Oasis|h||||11100||18a|2u7
-La Caravelle|h|||Promenade du Front de Mer (plage) 10|11100||180|2tw
-La Villa Ambrosia|mh|||Allée Ambrosia 3|11100||1fz|1if
-Le Provençal|h||||11100||18f|2tt
-Le RétroMirabeau|mh|4|||11100||1en|1kg
-Les Chambres des Barques|mh||||11100||1et|1l7
+La Maison Gustave|mh||5|Rue Gustave Fabre 5|11100||1f7|1kc|o
+Bed & Breakfast DU TOURNEBELLE|mh||3||11100||u7|1s3|o
+Domaine des Amarats|h||2|Route de Moussan|11100||1kx|1db|o
+Ancien Couvent des Carmes|mh|||Rue Louis David 4|11100||1f6|1jk|o
+Appart'City Narbonne|h||||11100||1fl|1m4|o
+B&B Hôtel|h|1||Rue d'Espagne 224|11100||1an|1fa|o
+B&B Hôtel|h|1||Rue d'Espagne 225|11100||1as|1ey|o
+Château de Jonquières|h||||11100||15d|167|o
+Domaine de Livière Haute|mh||||11100||1nb|1ho|o
+Hôtel d'Occitanie|h||||11100||1ef|1qs|o
+Hôtel de la Gare|h||||11100||1gs|1lg|o
+L'Oasis|h||||11100||18a|2u7|o
+La Caravelle|h|||Promenade du Front de Mer (plage) 10|11100||180|2tw|o
+La Villa Ambrosia|mh|||Allée Ambrosia 3|11100||1fz|1if|o
+Le Provençal|h||||11100||18f|2tt|o
+Le RétroMirabeau|mh|4|||11100||1en|1kg|o
+Les Chambres des Barques|mh||||11100||1et|1l7|o
 Camping Capfun la Barbacane|cp|4||Chaussée de Mandirac|11100||zd|1nm|m
 Camping Falaise Narbonne Plage|cp|4||8 avenue des vacances|11100||18g|2so|m
 Camping Soleil d'Oc|cp|4||Route de Gruissan|11100||190|1ww|m
 Camping la Côte des Roses|cp|5||Route de Gruissan|11100||190|1ww|m
 Camping la Nautique|cp|4||254 avenue des Etangs|11100||14t|1kp|m
 Camping les Floralys|cp|2||38 chemin du Maritime|11100||1a8|1u6|m
-Chalet (nom non renseigné)|ch||||11100||176|1hs|m
-Domaine Du Petit Tournebelle Appartement|ch||||11100||uh|1sm|m
-Odalys Résidence Beau Soleil|ap|||Chemin de la Falaise|11100||18y|2rz|m
+Chalet (nom non renseigné)|ch||||11100||176|1hs|mo
+Domaine Du Petit Tournebelle Appartement|ch||||11100||uh|1sm|mo
+Odalys Résidence Beau Soleil|ap|||Chemin de la Falaise|11100||18y|2rz|mo

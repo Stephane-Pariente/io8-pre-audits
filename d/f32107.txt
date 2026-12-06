@@ -2,15 +2,15 @@
 Hôtel le Continental|h|3|29|20 rue Maréchal Foch|32100||17p|1aq
 Hôtel Logis des Cordeliers|h|2|21|2 bis rue de la paix|32100||16w|1c6
 Hôtel les Trois Lys|h|3|12|38  rue Gambetta|32100||17o|1co
-Au Plaisir d'Étape|ah||||32100||178|1ct
-Domaine de La Brette|mh|||Route de Courrejot 4829|32100||1ko|18x
-Gîte d'étape - Le Champ d'étoiles|mh|||Avenue du Maréchal Joffre 18|32100||17l|1dm
-Gîte de Gabarre|ah|||Avenue des Mousquetaires 42 bis|32100||15z|19k
-L'Ancien Carmel de Condom|ah||||32100||169|1ej
-La Halte du Kiosque|ah||||32100||176|1c8
-Les Bruhasses|mh||||32100||zc|13o
-Pause ton sac|ah||||32100||17o|1d6
-Bouchat|ch||||32100||1hm|yo|m
+Au Plaisir d'Étape|ah||||32100||178|1ct|o
+Domaine de La Brette|mh|||Route de Courrejot 4829|32100||1ko|18x|o
+Gîte d'étape - Le Champ d'étoiles|mh|||Avenue du Maréchal Joffre 18|32100||17l|1dm|o
+Gîte de Gabarre|ah|||Avenue des Mousquetaires 42 bis|32100||15z|19k|o
+L'Ancien Carmel de Condom|ah||||32100||169|1ej|o
+La Halte du Kiosque|ah||||32100||176|1c8|o
+Les Bruhasses|mh||||32100||zc|13o|o
+Pause ton sac|ah||||32100||17o|1d6|o
+Bouchat|ch||||32100||1hm|yo|mo
 Camping de l'Argenté - Onlycamp|cp|3||CHEMIN DE L'ARGENTÉ|32100||155|19p|m
-Les Chalets de Grazimis|ap||||32100||1gl|13t|m
+Les Chalets de Grazimis|ap||||32100||1gl|13t|mo
 Prl les Chalets de Grazimis|pr|3||Grazimis|32100||1cz|16j|m

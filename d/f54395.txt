@@ -26,22 +26,22 @@ Hôtel la Résidence|h|3|23|30 boulevard jean jaurès|54000||1ep|1db
 Hôtel le Stanislas|h|2|17|22 rue Sainte-Catherine|54000||1i2|1fy
 Hôtel les Portes d'Or|h|2|16|21 RUE STANISLAS|54000||1hl|1ef
 Hôtel d'Haussonville|h|4|7|9 rue Monseigneur Trouillet|54000||1il|1dj
-Villa Emilia|h||2||54000||1gu|1e9
-Acadia Resid'Hôtel|h||||54000||1er|1bp
-Express Bar|h||||54000||1gl|1cp
-Hotel Bar Azur|h||||54000||1gc|1f5
-Hôtel New-York|h|2||65|54000||1g9|1g1
-Hôtel Poincaré|h|2||81|54000||1gd|1ag
-Hôtel Saint-Georges|h||||54000||1hf|1h4
-Hôtel de Flore|h|||8|54000||1h1|1ch
-La Villa 1901|mh|||63|54000||1e8|1eo
-Maison d'Hôte de Myon|mh|||7|54000||1gy|1g3
-Meublé de tourisme|mh|3|||54000||1gl|1hp
-Nemea Appart'Hotel|ap|||12|54000||1fm|1el
-Quality Aparthotel Nancy Center|h||||54000||1gi|1i5
-Résidence Art' & Facts|h|||83|54000||1d1|1b3
-Le Relais des Cordeliers|ap||2||54000||1iw|1dn|m
-Hédoné|ch||||54000||1iq|1bz|m
-La Casa Victoria|ap||||54000||1gy|1f8|m
-Studio Maison Schott|ap||||54000||1jy|1b0|m
-Suites N°31 Bis|ap|||Rue du Haut Bourgeois 31 bis|54000||1ir|1cy|m
+Villa Emilia|h||2||54000||1gu|1e9|o
+Acadia Resid'Hôtel|h||||54000||1er|1bp|o
+Express Bar|h||||54000||1gl|1cp|o
+Hotel Bar Azur|h||||54000||1gc|1f5|o
+Hôtel New-York|h|2||65|54000||1g9|1g1|o
+Hôtel Poincaré|h|2||81|54000||1gd|1ag|o
+Hôtel Saint-Georges|h||||54000||1hf|1h4|o
+Hôtel de Flore|h|||8|54000||1h1|1ch|o
+La Villa 1901|mh|||63|54000||1e8|1eo|o
+Maison d'Hôte de Myon|mh|||7|54000||1gy|1g3|o
+Meublé de tourisme|mh|3|||54000||1gl|1hp|o
+Nemea Appart'Hotel|ap|||12|54000||1fm|1el|o
+Quality Aparthotel Nancy Center|h||||54000||1gi|1i5|o
+Résidence Art' & Facts|h|||83|54000||1d1|1b3|o
+Le Relais des Cordeliers|ap||2||54000||1iw|1dn|mo
+Hédoné|ch||||54000||1iq|1bz|mo
+La Casa Victoria|ap||||54000||1gy|1f8|mo
+Studio Maison Schott|ap||||54000||1jy|1b0|mo
+Suites N°31 Bis|ap|||Rue du Haut Bourgeois 31 bis|54000||1ir|1cy|mo

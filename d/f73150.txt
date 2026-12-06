@@ -25,55 +25,55 @@ Résidence les Chalets du Vallon|rt|2|12|Les chalets du Vallon|73210||16d|1bd
 Résidence Lodges des Alpages|rt|3|11|La Plagne Soleil|73210||u2|1fu
 Résidence Hoteliere Bellecote|rt|4|10|1|73210||17i|1i1
 Residence le Chalet Turquoise|rt|2|9|BELLE PLAGNE|73210||vk|1iz
-Chalet Le Paradou|mh||6|Route Départementale 86 4550|73210||1bf|1bu
-Auberge Le Valezan|ah|||Allée de l’Auberge 16|73210||1ct|1he
-Auberge de Cassiel|h||||73210||196|19r
-Chalet Stéphie|mh|||Route de Plangagnant 437|73210||102|1cl
-Ho36|h|||Route de Plagne Centre 1415|73210||tf|1c9
-Hôtel Bellecôte|h|||Rue de la Glisse 1|73210||18e|1t7
-Hôtel Graciosa|h||||73210||tc|1bs
-Hôtel Terra Nova|h||||73210||tx|1ds
-Le Chalet Savoyard|mh|||Route de Plangagnant 270|73210||zp|1cu
-Le Cocoon|h|||Route de la Grande Rochette 3834|73210||vo|1cq
-Le Rhododendrons|h|||Rue des Ingénieurs 323|73210||uw|1dg
-Manaka Résidence & Spa|h|||Route de Plagne Centre 1740|73210||tq|1bv
-Résidence Pierre & Vacances|h|||Rue de la Desserte 62|73210||vo|1dk
-UCPA Plagne 1800|ah|||Rue des Ingénieurs|73210||v7|1d6
-UCPA Plagne Centre|ah|||Le Impasse de la Cembraie 128|73210||te|1dh
-Chalet Pure Paradise|ch||9|Route des Jeux|73210||176|1s3|m
-Apartements Avenir 1800|ap|||Route de la Grande Rochette|73210||vk|1cr|m
-Apartments Les Centaurées|ap||||73210||v5|1di|m
-Appartement touristique (nom non renseigné)|ap||||73210||t0|1g0|m
-Belvédère|ap||||73210||sy|1g0|m
-Bonin|ch||||73210||t0|1g7|m
+Chalet Le Paradou|mh||6|Route Départementale 86 4550|73210||1bf|1bu|o
+Auberge Le Valezan|ah|||Allée de l’Auberge 16|73210||1ct|1he|o
+Auberge de Cassiel|h||||73210||196|19r|o
+Chalet Stéphie|mh|||Route de Plangagnant 437|73210||102|1cl|o
+Ho36|h|||Route de Plagne Centre 1415|73210||tf|1c9|o
+Hôtel Bellecôte|h|||Rue de la Glisse 1|73210||18e|1t7|o
+Hôtel Graciosa|h||||73210||tc|1bs|o
+Hôtel Terra Nova|h||||73210||tx|1ds|o
+Le Chalet Savoyard|mh|||Route de Plangagnant 270|73210||zp|1cu|o
+Le Cocoon|h|||Route de la Grande Rochette 3834|73210||vo|1cq|o
+Le Rhododendrons|h|||Rue des Ingénieurs 323|73210||uw|1dg|o
+Manaka Résidence & Spa|h|||Route de Plagne Centre 1740|73210||tq|1bv|o
+Résidence Pierre & Vacances|h|||Rue de la Desserte 62|73210||vo|1dk|o
+UCPA Plagne 1800|ah|||Rue des Ingénieurs|73210||v7|1d6|o
+UCPA Plagne Centre|ah|||Le Impasse de la Cembraie 128|73210||te|1dh|o
+Chalet Pure Paradise|ch||9|Route des Jeux|73210||176|1s3|mo
+Apartements Avenir 1800|ap|||Route de la Grande Rochette|73210||vk|1cr|mo
+Apartments Les Centaurées|ap||||73210||v5|1di|mo
+Appartement touristique (nom non renseigné)|ap||||73210||t0|1g0|mo
+Belvédère|ap||||73210||sy|1g0|mo
+Bonin|ch||||73210||t0|1g7|mo
 Camping Caravaneige Montchavin|cp|2||2 allée du Mont Blanc|73210||18m|1uj|m
 Camping le Bioley|cp|2||Petite Bergerie|73210||1cd|1cn|m
-Chalet Annika|ch||||73210||ve|1du|m
-Chalet Cristal du Paradis|ch|||Route des Jeux 15|73210||177|1s0|m
-Chalet Delphine|ch|||Rue des Ingénieurs 629|73210||vc|1d5|m
-Chalet Java|ch||||73210||v3|1df|m
-Chalet Le Grand Paradis|ch|||Rue des Lauzes 1|73210||16n|1qg|m
-Chalet Mont Blanc|ch|||Route de la Grande Rochette|73210||vp|1cr|m
-Chalet Nicole|ch|||Rue des Ingénieurs|73210||v8|1dc|m
-Chalet Pierra Menta 1|ch|||Route de la Grande Rochette|73210||vn|1co|m
-Chalet Ski Dream|ch||||73210||172|1rx|m
-ChaletAppart|ch|||D 221|73210||va|1dv|m
-Chalets des Alpages|ch||||73210||u6|1g2|m
-Chalets des Praz|ch||||73210||tr|1f9|m
-L'Edelweiss|ap||||73210||tc|1fv|m
-Le Plein-soleil|ap||||73210||tg|1fn|m
-Le Sambro|ap||||73210||yo|1cl|m
-Les Aollets|ap||||73210||tg|1ew|m
-Les Chalets Edelweiss|ch|||Rue des Ingénieurs|73210||uq|1d9|m
-Les Cristaux de La Plagne|ap|||Route du Boulevard 57|73210||ty|1d8|m
-Les Hameaux 1|ap||||73210||tg|1fd|m
-Les Hameaux 2|ap||||73210||td|1f2|m
-Les Soldanelles|ap||||73210||tj|1ep|m
-Odalys Prestige Front de Neige A-B-C|ap||||73210||ti|1g0|m
-Plein Sud|ap||||73210||t3|1g3|m
-Résidence La Marelle et Le Rami|ap||||73210||16v|1tb|m
-Sapporo|ap||||73210||sw|1g4|m
-Squaw Valley|ap||||73210||sv|1ga|m
-V V F Résidence Les Arolles|ap|||Rue des Ingénieurs 474|73210||v0|1d8|m
+Chalet Annika|ch||||73210||ve|1du|mo
+Chalet Cristal du Paradis|ch|||Route des Jeux 15|73210||177|1s0|mo
+Chalet Delphine|ch|||Rue des Ingénieurs 629|73210||vc|1d5|mo
+Chalet Java|ch||||73210||v3|1df|mo
+Chalet Le Grand Paradis|ch|||Rue des Lauzes 1|73210||16n|1qg|mo
+Chalet Mont Blanc|ch|||Route de la Grande Rochette|73210||vp|1cr|mo
+Chalet Nicole|ch|||Rue des Ingénieurs|73210||v8|1dc|mo
+Chalet Pierra Menta 1|ch|||Route de la Grande Rochette|73210||vn|1co|mo
+Chalet Ski Dream|ch||||73210||172|1rx|mo
+ChaletAppart|ch|||D 221|73210||va|1dv|mo
+Chalets des Alpages|ch||||73210||u6|1g2|mo
+Chalets des Praz|ch||||73210||tr|1f9|mo
+L'Edelweiss|ap||||73210||tc|1fv|mo
+Le Plein-soleil|ap||||73210||tg|1fn|mo
+Le Sambro|ap||||73210||yo|1cl|mo
+Les Aollets|ap||||73210||tg|1ew|mo
+Les Chalets Edelweiss|ch|||Rue des Ingénieurs|73210||uq|1d9|mo
+Les Cristaux de La Plagne|ap|||Route du Boulevard 57|73210||ty|1d8|mo
+Les Hameaux 1|ap||||73210||tg|1fd|mo
+Les Hameaux 2|ap||||73210||td|1f2|mo
+Les Soldanelles|ap||||73210||tj|1ep|mo
+Odalys Prestige Front de Neige A-B-C|ap||||73210||ti|1g0|mo
+Plein Sud|ap||||73210||t3|1g3|mo
+Résidence La Marelle et Le Rami|ap||||73210||16v|1tb|mo
+Sapporo|ap||||73210||sw|1g4|mo
+Squaw Valley|ap||||73210||sv|1ga|mo
+V V F Résidence Les Arolles|ap|||Rue des Ingénieurs 474|73210||v0|1d8|mo
 Village Vacances Mmv Plagne 2000|vv|4||Lieu-dit Le Biolet|73210||ts|1lm|m
 Vvf Villages Club Intense le Balcon du Mont Blanc à Montchavin la Plagne|vv|3||8 route du Replat|73210||18m|1uc|m

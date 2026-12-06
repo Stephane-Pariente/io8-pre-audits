@@ -1,7 +1,7 @@
 @f23008|45.8|2.0|fr|Aubusson
 Hôtel de France|h|3|21|6 RUE DES DÉPORTéS|23200||17a|1ai
 Hôtel la Beauze|h|3|10|14 Avenue de la République|23200||16v|19s
-Château Sallandrouze|h||||23200||16f|1b8
-Le Colbert|h|4|||23200||17n|1be
-Le chapitre|h||||23200||17l|1bd
-Les Maisons du Pont|h|4|||23200||17p|1ac
+Château Sallandrouze|h||||23200||16f|1b8|o
+Le Colbert|h|4|||23200||17n|1be|o
+Le chapitre|h||||23200||17l|1bd|o
+Les Maisons du Pont|h|4|||23200||17p|1ac|o

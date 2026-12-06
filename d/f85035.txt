@@ -1,6 +1,6 @@
 @f85035|46.5|-2.0|fr|Bretignolles-sur-Mer
 Hôtel les Brisants|h|4|14|63 avenue de la Grande Roche|85470||x5|zo
-L'Atlantic|h||||85470||z3|yz
+L'Atlantic|h||||85470||z3|yz|o
 Camping Amitié Nature|cp|2||Rue du gournail|85470||th|170|m
 Camping Cabestan|cp|4||24 route de Saint-Gilles|85470||11t|116|m
 Camping Caravaning les Vagues|cp|4||20 boulevard du Nord|85470||104|134|m
@@ -12,4 +12,4 @@ Camping les Dunes|cp|5||50 avenue des Dunes|85470||tv|161|m
 Camping les Gatinelles|cp|2||17 Avenue de Verdun|85470||z0|135|m
 Camping les Marsouins|cp|3||20 rue du Prégneau|85470||10v|11n|m
 Domaine la Corniche|cp|2||Rue de la martinière|85470||11h|zl|m
-La Borderie du Peuble|ch|||11|85470||11r|1a5|m
+La Borderie du Peuble|ch|||11|85470||11r|1a5|mo

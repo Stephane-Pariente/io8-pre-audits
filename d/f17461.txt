@@ -1,8 +1,8 @@
 @f17461|45.5|-1.2|fr|Vaux-sur-Mer
 Hôtel B&B Royan la Palmyre|h|2|51|Rue des pâquerettes|17640||157|16u
 Hôtel Résidence de Rohan|h|3|42|7 avenue de Rohan|17640||125|z0
-Le Logis de Mélisandre|mh||||17640||13c|134
-Les Sens|h||||17640||11o|10q
+Le Logis de Mélisandre|mh||||17640||13c|134|o
+Les Sens|h||||17640||11o|10q|o
 Camping Chauchamps|cp|3||15 chemin de Chauchamps|17640||15m|12k|m
 Camping Parc de la Roche|cp|2||182 rue de la Roche|17640||17d|178|m
 Camping Val Vert|cp|3||108 avenue Frédéric Garnier|17640||13s|11o|m

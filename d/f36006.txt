@@ -1,13 +1,13 @@
 @f36006|46.4|1.4|fr|Argenton-sur-Creuse
 Hôtel Manoir de Boisvillers|h|3|16|11 rue du moulin de bord|36200||1fl|wy
-Le Cheval Noir|h||17||36200||1g4|xj
-Les Vieilles Maisons du Pont|mh|3|2||36200||1fu|ww
-Café de la Place|h|2|||36200||1gh|x5
-Hôtel Beauséjour|h|2|||36200||1gi|x5
-Gîte Les Chemisières|ap||6||36200||1gc|w3|m
-Gîte La Villa 33|ap||4||36200||1gq|ww|m
-Gîte Au P'tit Bonheur|ap|2|3||36200||1e2|w6|m
-Les Cendrilles|ap|3|3||36200||1fg|w3|m
-La Tannière|ap|3|2||36200||1gl|xh|m
-Gîte Le Pigeonnier|ap|3|1||36200||18p|wc|m
+Le Cheval Noir|h||17||36200||1g4|xj|o
+Les Vieilles Maisons du Pont|mh|3|2||36200||1fu|ww|o
+Café de la Place|h|2|||36200||1gh|x5|o
+Hôtel Beauséjour|h|2|||36200||1gi|x5|o
+Gîte Les Chemisières|ap||6||36200||1gc|w3|mo
+Gîte La Villa 33|ap||4||36200||1gq|ww|mo
+Gîte Au P'tit Bonheur|ap|2|3||36200||1e2|w6|mo
+Les Cendrilles|ap|3|3||36200||1fg|w3|mo
+La Tannière|ap|3|2||36200||1gl|xh|mo
+Gîte Le Pigeonnier|ap|3|1||36200||18p|wc|mo
 Camping les Chambons|cp|3||37 rue des Chambons|36200||1ij|th|m

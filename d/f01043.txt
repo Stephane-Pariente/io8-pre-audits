@@ -1,4 +1,4 @@
 @f01043|45.7|4.8|fr|Beynost
-Hôtel Lyon-Est|h|3||Chemin du Pilon|01700||x7|1g6
-Ibis|h||||01700||yc|1ia
-Première Classe|h||||01700||y0|1hc
+Hôtel Lyon-Est|h|3||Chemin du Pilon|01700||x7|1g6|o
+Ibis|h||||01700||yc|1ia|o
+Première Classe|h||||01700||y0|1hc|o
